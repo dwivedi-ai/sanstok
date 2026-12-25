@@ -1,0 +1,499 @@
+about: {hi: 'झगड़ा, रुकावट, धोखा, युद्ध', en: 'Conflict, hindrance, deceit, war'}
+entries:
+
+- id: yuD.v4
+  lemma: yuD
+  pos: v
+  verb: {root: yuD, gana: 4, prefixes: [], upadesha: yu\Da~\, padas: [A]}
+  present: yuDyate
+  level: 3
+  topics: [conflict]
+  related: [yudDa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: yuD.v4#1
+      hi: लड़ना, युद्ध करना
+      en: to fight
+      usage: classical
+      cases: {hi: 'जिससे लड़ें, वह तृतीया (रामेण) में, सह हो या न हो।', en: 'The opponent is in the instrumental (rāmeṇa), with or without saha.'}
+      examples:
+        - {sa: vIraH SatruRA saha yuDyate, hi: वीर शत्रु से लड़ता है।, en: The hero fights with the enemy., composed: true}
+      source: {id: vaidya, where: 'yuD, p. 599'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ji.v1
+  lemma: ji
+  pos: v
+  verb: {root: ji, gana: 1, prefixes: [], upadesha: ji\, padas: [P]}
+  present: jayati
+  level: 2
+  topics: [conflict, virtue]
+  related: [jaya.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ji.v1#1
+      hi: जीतना
+      en: to win, to conquer
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: satyam jayati, hi: सच की जीत होती है।, en: Truth triumphs., composed: true}
+        - {sa: akroDena jayet kroDam, hi: क्रोध को शांति से जीते।, en: One should conquer anger with calm., composed: false, source: {id: dcs, where: Mahābhārata 5.39.58}}
+      source: {id: vaidya, where: 'ji, p. 290'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-ji.v1
+  lemma: viji
+  pos: v
+  verb: {root: ji, gana: 1, prefixes: [vi], upadesha: ji\, padas: [A]}
+  present: vijayate
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-ji.v1#1
+      hi: जीतना, हराना
+      en: to conquer, to defeat
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      note: {hi: 'वि और परा के साथ आत्मनेपद: विजयते, पराजयते।', en: 'With vi and parā the middle voice: vijayate, parājayate.'}
+      examples:
+        - {sa: rAjA SatrUn vijayate, hi: राजा शत्रुओं को जीतता है।, en: The king conquers his enemies., composed: true}
+      source: {id: vaidya, where: 'ji, p. 290'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parA-ji.v1
+  lemma: parAji
+  pos: v
+  verb: {root: ji, gana: 1, prefixes: [parA], upadesha: ji\, padas: [A]}
+  present: parAjayate
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: parA-ji.v1#1
+      hi: हराना
+      en: to defeat
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: vIraH SatrUn parAjayate, hi: वीर शत्रुओं को हराता है।, en: The hero defeats the enemy., composed: true}
+      source: {id: vaidya, where: 'ji, p. 290'}
+      hi_by: sanstok
+      reviewed: false
+    - id: parA-ji.v1#2
+      hi: हार मानना, ऊब जाना
+      en: to find unbearable, to give up on
+      usage: classical
+      cases: {hi: 'जिससे हार मानें, वह पंचमी (रामात्) में।', en: What one cannot bear is in the ablative (rāmāt).}
+      source: {id: notes-cases, where: '§4, parā-ji'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: han.v2
+  lemma: han
+  pos: v
+  verb: {root: han, gana: 2, prefixes: [], upadesha: ha\na~, padas: [P]}
+  present: hanti
+  level: 3
+  topics: [conflict, death]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: han.v2#1
+      hi: मारना, मार डालना
+      en: to kill, to strike
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      note: {hi: 'यह वर्तमान "हन्ति"; भूत में "अहन्", भविष्य में "हनिष्यति"।', en: 'Present hanti, past ahan, future haniṣyati.'}
+      examples:
+        - {sa: rAmaH rAvaRam hanti, hi: राम रावण को मारता है।, en: Rama kills Ravana., composed: true}
+      source: {id: vaidya, where: 'han, p. 826'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: taq.v10
+  lemma: taq
+  pos: v
+  verb: {root: taq, gana: 10, prefixes: [], upadesha: taqa~, padas: [P]}
+  present: tAqayati
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: taq.v10#1
+      hi: पीटना, मारना
+      en: to beat, to strike
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kfzakaH vfzaBam na tAqayati, hi: किसान बैल को नहीं मारता।, en: The farmer does not beat the ox., composed: true}
+      source: {id: vaidya, where: 'taq, p. 299'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tud.v6
+  lemma: tud
+  pos: v
+  verb: {root: tud, gana: 6, prefixes: [], upadesha: tu\da~^, padas: [P, A]}
+  present: tudati
+  level: 5
+  topics: [conflict, feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tud.v6#1
+      hi: चुभाना, दुखाना
+      en: to prick, to pierce, to hurt
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kaRwakaH caraRam tudati, hi: काँटा पैर में चुभता है।, en: The thorn pricks his foot., composed: true}
+      source: {id: dcs_lookup, where: '157233'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hiMs.v7
+  lemma: hiMs
+  pos: v
+  verb: {root: hiMs, gana: 7, prefixes: [], upadesha: hisi~, padas: [P]}
+  present: hinasti
+  level: 4
+  topics: [conflict, faults]
+  related: [hiMsA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: hiMs.v7#1
+      hi: हिंसा करना, चोट पहुँचाना
+      en: to injure, to harm
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kam api mA hiMsyAt, hi: किसी को चोट न पहुँचाए।, en: One should harm no one., composed: true}
+      source: {id: vaidya, where: 'hiMs, p. 832'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Cid.v7
+  lemma: Cid
+  pos: v
+  verb: {root: Cid, gana: 7, prefixes: [], upadesha: Ci\di~^r, padas: [P, A]}
+  present: Cinatti
+  level: 3
+  topics: [conflict, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Cid.v7#1
+      hi: काटना
+      en: to cut
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kuWAreRa vfkzam Cinatti, hi: वह कुल्हाड़ी से पेड़ काटता है।, en: He cuts down the tree with an axe., composed: true}
+      source: {id: vaidya, where: 'Cid, p. 280'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kft.v6
+  lemma: kft
+  pos: v
+  verb: {root: kft, gana: 6, prefixes: [], upadesha: kftI~, padas: [P]}
+  present: kfntati
+  level: 5
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kft.v6#1
+      hi: काटना
+      en: to cut
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH SAKAm kfntati, hi: वह डाली काटता है।, en: He cuts the branch., composed: true}
+      source: {id: vaidya, where: 'kft, p. 203'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lU.v9
+  lemma: lU
+  pos: v
+  verb: {root: lU, gana: 9, prefixes: [], upadesha: lUY, padas: [P, A]}
+  present: lunAti
+  level: 5
+  topics: [work, nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: lU.v9#1
+      hi: काटना (फ़सल)
+      en: to cut, to reap
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kfzakaH DAnyam lunAti, hi: किसान अनाज काटता है।, en: The farmer reaps the grain., composed: true}
+      source: {id: vaidya, where: 'lU, p. 628'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bid.v7
+  lemma: Bid
+  pos: v
+  verb: {root: Bid, gana: 7, prefixes: [], upadesha: Bi\di~^r, padas: [P, A]}
+  present: Binatti
+  level: 4
+  topics: [conflict]
+  related: [Beda.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Bid.v7#1
+      hi: तोड़ना, भेदना, फाड़ना
+      en: to split, to break, to pierce
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: vajram parvatam Binatti, hi: वज्र पहाड़ को तोड़ देता है।, en: The thunderbolt splits the mountain., composed: true}
+      source: {id: vaidya, where: 'Bid, p. 527'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BaYj.v7
+  lemma: BaYj
+  pos: v
+  verb: {root: BaYj, gana: 7, prefixes: [], upadesha: Ba\njo~, padas: [P]}
+  present: Banakti
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: BaYj.v7#1
+      hi: तोड़ना
+      en: to break, to shatter
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: gajaH vfkzam Banakti, hi: हाथी पेड़ तोड़ता है।, en: The elephant breaks the tree., composed: true}
+      source: {id: vaidya, where: 'BaYj, p. 518'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ruD.v7
+  lemma: ruD
+  pos: v
+  verb: {root: ruD, gana: 7, prefixes: [], upadesha: ru\Di~^r, padas: [P, A]}
+  present: ruRadDi
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ruD.v7#1
+      hi: रोकना, घेरना
+      en: to obstruct, to stop, to besiege
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: setuH jalam ruRadDi, hi: बाँध पानी को रोकता है।, en: The dam holds back the water., composed: true}
+      source: {id: vaidya, where: 'ruD, p. 613'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-ruD.v7
+  lemma: viruD
+  pos: v
+  verb: {root: ruD, gana: 7, prefixes: [vi], upadesha: ru\Di~^r, padas: [P, A]}
+  present: viruRadDi
+  level: 5
+  topics: [conflict]
+  related: [viroDa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-ruD.v7#1
+      hi: रोकना, विरोध करना
+      en: to obstruct, to oppose
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      note: {hi: '"से अनबन होना, उलटा पड़ना" के लिए कर्मवाच्य विरुध्यते लिखें; दूसरा पक्ष तृतीया में।', en: 'For "to be at odds with, to conflict with" use the passive virudhyate; the other side is in the instrumental.'}
+      source: {id: vaidya, where: 'ruD, p. 613'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ni-siD.v1
+  lemma: niziD
+  pos: v
+  verb: {root: siD, gana: 1, prefixes: [ni], upadesha: ziDa~, padas: [P]}
+  present: nizeDati
+  level: 4
+  topics: [speech, conflict]
+  related: [nizeDa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ni-siD.v1#1
+      hi: मना करना, रोकना
+      en: to forbid, to prohibit
+      usage: classical
+      cases: {hi: 'जिसे रोकें, वह द्वितीया (रामम्) में; जिससे, वह पंचमी (रामात्) में।', en: 'The person is in the accusative (rāmam), what they are kept from in the ablative (rāmāt).'}
+      note: {hi: 'स् का ष् हो जाता है: निषेधति।', en: 'The s becomes ṣ: niṣedhati.'}
+      examples:
+        - {sa: guruH SizyAn pApAt nizeDati, hi: गुरु शिष्यों को पाप से रोकते हैं।, en: The teacher forbids his pupils to do wrong., composed: true}
+      source: {id: vaidya, where: 'siD, p. 780'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ni-vf.v10
+  lemma: nivf
+  pos: v
+  verb: {root: vf, gana: 10, prefixes: [ni], upadesha: vfY, padas: [P]}
+  present: nivArayati
+  level: 4
+  topics: [conflict]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ni-vf.v10#1
+      hi: रोकना, हटाना
+      en: to keep off, to prevent, to restrain
+      usage: classical
+      cases: {hi: 'जिसे रोकें, वह द्वितीया (रामम्) में; जिससे, वह पंचमी (रामात्) में।', en: 'The one held back is in the accusative (rāmam), what it is kept from in the ablative (rāmāt).'}
+      examples:
+        - {sa: kfzakaH paSUn kzetrAt nivArayati, hi: किसान पशुओं को खेत से हटाता है।, en: The farmer keeps the animals off the field., composed: true}
+      source: {id: dcs_lookup, where: '161479'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vaYc.v10
+  lemma: vaYc
+  pos: v
+  verb: {root: vaYc, gana: 10, prefixes: [], upadesha: vancu~, padas: [A]}
+  present: vaYcayate
+  level: 4
+  topics: [faults, conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vaYc.v10#1
+      hi: ठगना, धोखा देना
+      en: to cheat, to deceive
+      usage: classical
+      cases: {hi: 'जिसे ठगें, वह द्वितीया (रामम्) में; जिस चीज़ से ठगें, वह पंचमी (रामात्) में।', en: 'The victim is in the accusative (rāmam), what they are cheated out of in the ablative (rāmāt).'}
+      note: {hi: वर्तमान "वञ्चयते"; वञ्चित का पुराना अर्थ "ठगा हुआ" है।, en: Present vañcayate. The old meaning of vañcita is "cheated".}
+      examples:
+        - {sa: DUrtaH janAn vaYcayate, hi: धूर्त लोगों को ठगता है।, en: The rogue cheats people., composed: true}
+      source: {id: vaidya, where: 'vaYc, p. 635'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cur.v10
+  lemma: cur
+  pos: v
+  verb: {root: cur, gana: 10, prefixes: [], upadesha: cura~, padas: [P]}
+  present: corayati
+  level: 2
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: cur.v10#1
+      hi: चुराना
+      en: to steal
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: coraH Danam corayati, hi: चोर धन चुराता है।, en: The thief steals the money., composed: true}
+      source: {id: vaidya, where: 'cur, p. 276'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muz.v9
+  lemma: muz
+  pos: v
+  verb: {root: muz, gana: 9, prefixes: [], upadesha: muza~, padas: [P]}
+  present: muzRAti
+  level: 5
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: muz.v9#1
+      hi: चुराना, लूटना
+      en: to steal, to rob
+      usage: classical
+      cases: {hi: 'जो चुराएँ, वह द्वितीया (रामम्) में; जिससे, वह भी द्वितीया (रामम्) या पंचमी (रामात्) में।', en: 'What is stolen is in the accusative (rāmam); so is the victim, or in the ablative (rāmāt).'}
+      examples:
+        - {sa: coraH vaRijaH Danam muzRAti, hi: चोर व्यापारी से धन लूट लेता है।, en: The thief robs the merchant of his money., composed: true}
+      source: {id: vaidya, where: 'muz, p. 579'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: apa-rAD.v4
+  lemma: aparAD
+  pos: v
+  verb: {root: rAD, gana: 4, prefixes: [apa], upadesha: rA\Da~, padas: [P]}
+  present: aparADyati
+  level: 4
+  topics: [faults]
+  related: [aparADa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: apa-rAD.v4#1
+      hi: अपराध करना, ग़लत करना
+      en: to do wrong, to offend
+      usage: classical
+      cases: {hi: 'जिसका अपराध हो, वह सप्तमी (रामे) या षष्ठी (रामस्य) में।', en: The person wronged is in the locative (rāme) or the genitive (rāmasya).}
+      examples:
+        - {sa: kim mayA aparAdDam, hi: 'मुझसे क्या अपराध हुआ?', en: 'What wrong have I done?', composed: true}
+      source: {id: vaidya, where: 'rAD, p. 610'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-mad.v4
+  lemma: pramad
+  pos: v
+  verb: {root: mad, gana: 4, prefixes: [pra], upadesha: madI~, padas: [P]}
+  present: pramAdyati
+  level: 4
+  topics: [faults]
+  related: [pramAda.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-mad.v4#1
+      hi: लापरवाही करना, चूकना
+      en: to be careless, to neglect
+      usage: classical
+      cases: {hi: 'जिसमें लापरवाही हो, वह पंचमी (रामात्) में।', en: What is neglected is in the ablative (rāmāt).}
+      examples:
+        - {sa: svADyAyAt mA pramadaH, hi: पढ़ाई में लापरवाही मत करो।, en: Do not neglect your study., composed: false, source: {id: dcs, where: Taittirīyopaniṣad 1.11}}
+      source: {id: vaidya, where: 'mad, p. 546'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mad.v4
+  lemma: mad
+  pos: v
+  verb: {root: mad, gana: 4, prefixes: [], upadesha: madI~, padas: [P]}
+  present: mAdyati
+  level: 5
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: mad.v4#1
+      hi: मस्त होना, मतवाला होना
+      en: to be drunk, to be frantic with joy
+      usage: classical
+      source: {id: dcs_lookup, where: '157953'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ni-han.v2
+  lemma: nihan
+  pos: v
+  verb: {root: han, gana: 2, prefixes: [ni], upadesha: ha\na~, padas: [P]}
+  present: nihanti
+  level: 4
+  topics: [conflict, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ni-han.v2#1
+      hi: मारना, नष्ट करना
+      en: to strike down, to destroy
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: OzaDam rogAn nihanti, hi: दवा रोगों को नष्ट करती है।, en: Medicine destroys disease., composed: true}
+      source: {id: vaidya, where: 'han, p. 826'}
+      hi_by: sanstok
+      reviewed: false

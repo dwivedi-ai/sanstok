@@ -1,0 +1,198 @@
+id: E01
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब तक आपने सीखा कि संस्कृत में सही कैसे लिखें। यहाँ से प्रश्न बदलता है: क्या पढ़ने वाले के मन में वही उतरा जो आपके मन में था?
+
+        **प्रसादः** = यहाँ वाक्य की स्वच्छता; पढ़ते ही अर्थ दिख जाए। (मंदिर वाला “प्रसाद” इसी शब्द का दूसरा अर्थ है।) आलोचक कुन्तक ने इसकी चार शर्तें बताई हैं। हर शर्त एक प्रश्न है:
+
+        | शर्त | प्रश्न | धुँधला | साफ़ |
+        |---|---|---|---|
+        | खुले शब्द | क्या समास के बिना कह सकता हूँ? | **ग्रामवृद्धवचनश्रवणम्** | **ग्रामस्य वृद्धानां वचनानि शृणोमि।** |
+        | जाने-पहचाने नाम | क्या पाठक यह शब्द जानता है? | **कमलजन्मभूमिः** | **जलम्** |
+        | अटूट **सम्बन्धः** = जुड़ाव | क्या साथ के शब्द साथ हैं? | **मम वृद्धा गृहे तिष्ठति माता।** | **मम वृद्धा माता गृहे तिष्ठति।** |
+        | अपने आप खुलता समास | क्या इसे एक ही तरह खोला जा सकता है? | **वीरपुत्रः** (वीर का पुत्र, या वीर पुत्र?) | **वीरस्य पुत्रः** |
+
+        **प्रसिद्धः** = जिसे सब जानते हों।
+      en: |
+        So far you have learnt to write correct Sanskrit. From here the question changes: did the reader receive what you had in mind?
+
+        **प्रसादः** = here, the clearness of a sentence; the meaning shows as soon as one reads. (The food given in temples is another sense of the same word.) The critic Kuntaka names four conditions for it. Each condition is a question:
+
+        | Condition | Question | Cloudy | Clear |
+        |---|---|---|---|
+        | open words | can I say it without a compound? | **ग्रामवृद्धवचनश्रवणम्** | **ग्रामस्य वृद्धानां वचनानि शृणोमि।** |
+        | well-known names | does the reader know this word? | **कमलजन्मभूमिः** | **जलम्** |
+        | unbroken **सम्बन्धः** = connection | are the words that belong together side by side? | **मम वृद्धा गृहे तिष्ठति माता।** | **मम वृद्धा माता गृहे तिष्ठति।** |
+        | a compound that opens itself | can it be opened in only one way? | **वीरपुत्रः** (a hero's son, or a brave son?) | **वीरस्य पुत्रः** |
+
+        **प्रसिद्धः** = known to all.
+  - kind: explain
+    text:
+      hi: |
+        ### पाँचवाँ प्रश्न: काम का कितना है?
+
+        **सङ्क्षेपः** = थोड़े में कहना। वामन की सलाह है कि उतना ही लीजिए जितने का काम है। छोटा करने का अर्थ रहस्यमय करना नहीं है: कर्ता, क्रिया और **यत् … तत्** की जोड़ी नहीं कटती।
+
+        | पहले | बाद में |
+        |---|---|
+        | **अहं मम मनसि चिन्तनं करोमि यत् सः आगमिष्यति।** | **मन्ये, सः आगमिष्यति।** |
+        | **तस्य गृहस्य यत् द्वारम् अस्ति तत् उद्घाटितम् अस्ति।** | **गृहस्य द्वारम् उद्घाटितम्।** |
+
+        **मन्ये** = मुझे लगता है, **उद्घाटितम्** = खुला हुआ, **चिन्तनम्** = सोचना।
+
+        ### साफ़ और सपाट एक नहीं
+
+        साफ़ वाक्य में भी कुछ कहने लायक होना चाहिए। क्रम यह रखिए: पहले साफ़, फिर सार, सबसे अंत में बल।
+      en: |
+        ### A fifth question: how much of it works?
+
+        **सङ्क्षेपः** = saying it briefly. Vāmana's advice is to take in only what serves the purpose. To be brief is not to be mysterious: the doer, the verb and the pair **यत् … तत्** are never cut.
+
+        | Before | After |
+        |---|---|
+        | **अहं मम मनसि चिन्तनं करोमि यत् सः आगमिष्यति।** | **मन्ये, सः आगमिष्यति।** |
+        | **तस्य गृहस्य यत् द्वारम् अस्ति तत् उद्घाटितम् अस्ति।** | **गृहस्य द्वारम् उद्घाटितम्।** |
+
+        **मन्ये** = I think, **उद्घाटितम्** = opened, **चिन्तनम्** = thinking.
+
+        ### Clear is not the same as flat
+
+        A clear sentence still needs something worth saying. Keep this order: clear first, then substance, and force last of all.
+  - kind: read
+    text:
+      hi: |
+        दण्डी “साफ़” की परिभाषा उदाहरण के साथ देते हैं। (**प्रसादवत्** = स्वच्छ, **इन्दुः** = चाँद, **इन्दीवरम्** = नीला कमल, **द्युतिः** = चमक, **लक्ष्म** = दाग, **तनोति** = फैलाता है, **प्रतीतिः** = समझ में आ जाना, **सुभगम्** = सुहावना)
+
+        अगले श्लोक में वे उलटा नमूना रखते हैं: चाँद के दाग के लिए ऐसा शब्द जो व्याकरण से सही है पर जिसे कोई बोलता नहीं। उनका फ़ैसला सीधा है: सही होना काफ़ी नहीं, पहचाना जाना भी चाहिए।
+      en: |
+        Daṇḍin defines “clear” and gives the example in the same breath. (**प्रसादवत्** = clear, **इन्दुः** = moon, **इन्दीवरम्** = blue lotus, **द्युतिः** = glow, **लक्ष्म** = spot, **तनोति** = spreads, **प्रतीतिः** = the coming of understanding, **सुभगम्** = pleasing)
+
+        In the next verse he sets out the opposite: a word for the moon's spot that is right by grammar and that nobody uses. His verdict is plain: it is not enough to be correct, one must also be recognised.
+    example:
+      text: "प्रसादवत् प्रसिद्धार्थमिन्दोरिन्दीवरद्युति। लक्ष्म लक्ष्मीं तनोतीति प्रतीतिसुभगं वचः॥"
+      meaning: {hi: "जिसका अर्थ सबका जाना हो, वह वचन स्वच्छ है। जैसे “चाँद का दाग, नीले कमल-सा चमकता, उसकी शोभा फैलाता है”: सुनते ही समझ आने वाला, सुहावना वचन।", en: "Clear speech has a well-known meaning. “The moon's spot, glowing like a blue lotus, spreads its beauty”: such words please because they are understood at once."}
+      source: {id: dcs, where: "Kāvyādarśa 1.45"}
+  - kind: exercise
+    exercise:
+      id: E01-1
+      kind: match
+      prompt: {hi: "धुँधले टुकड़े को उस शर्त से जोड़िए जो टूटी है।", en: "Match each cloudy piece with the condition it breaks."}
+      options: ["**कमलजन्मभूमिः** (= **जलम्**)|जाने-पहचाने नाम · well-known names", "**मम वृद्धा तिष्ठति माता।**|अटूट जुड़ाव · unbroken connection", "**वीरपुत्रः**|अपने आप खुलता समास · a compound that opens itself", "**अहं मनसा चिन्तनं करोमि।** (= **चिन्तयामि**)|थोड़े में कहना · saying it briefly"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "हर टुकड़े से पूछिए: पाठक कहाँ अटका?", en: "Ask of each piece: where did the reader stop?"}]
+      skills: [style.clarity]
+  - kind: exercise
+    exercise:
+      id: E01-2
+      kind: choose
+      prompt: {hi: "गाँव का बच्चा कौन-सा वाक्य एक बार में समझेगा?", en: "Which sentence would a village child understand at first hearing?"}
+      options: ["**चन्द्रस्य प्रकाशः नद्यां पतति।**", "**इन्दुद्युतिः सरिति पतति।**", "**नद्यां पतति यः सः चन्द्रस्य अस्ति प्रकाशः।**"]
+      answers: ["0"]
+      hints: [{hi: "दो जाँच: शब्द जाने-पहचाने हैं? कोई शब्द बेकार तो नहीं?", en: "Two tests: are the words familiar, and is any of them idle?"}]
+      skills: [style.clarity, "word:prasidDa.adj"]
+  - kind: exercise
+    exercise:
+      id: E01-3
+      kind: type_form
+      prompt: {hi: "समास को खोलिए।", en: "Open the compound."}
+      show: "नदीजलम्"
+      answers: ["(नद्याः/नद्यां) जलम्"]
+      hints: [{hi: "“नदी का”: स्त्रीलिंग की षष्ठी।", en: "“Of the river”: a feminine genitive."}]
+      skills: [style.clarity, compound.tatpurusha]
+  - kind: exercise
+    exercise:
+      id: E01-4
+      kind: fill
+      prompt: {hi: "जो तुमने कहा, वह मैं नहीं भूलूँगा/भूलूँगी।", en: "What you said I shall not forget."}
+      show: "यत् त्वया उक्तं, ___ अहं न विस्मरिष्यामि।"
+      answers: ["तत्"]
+      hints: [{hi: "छोटा कीजिए, पर जोड़ी मत तोड़िए।", en: "Be brief, but do not break the pair."}]
+      skills: [syntax.relative, style.clarity]
+  - kind: exercise
+    exercise:
+      id: E01-5
+      kind: type_form
+      prompt: {hi: "छह शब्दों का काम एक शब्द से लीजिए।", en: "Let one word do the work of these."}
+      show: "मम मनसि एषः विचारः अस्ति"
+      answers: ["मन्ये", "चिन्तयामि"]
+      hints: [{hi: "“मुझे लगता है”।", en: "“I think”."}]
+      skills: [style.clarity, "word:saNkzepa.n"]
+  - kind: exercise
+    exercise:
+      id: E01-6
+      kind: fix
+      prompt: {hi: "साथ के शब्द बिखर गए हैं। पास लाइए: मेरा छोटा भाई मीठा दूध पीता है।", en: "Words that belong together are scattered. Bring them close: My little brother drinks sweet milk."}
+      show: "मम मधुरं कनिष्ठः दुग्धं पिबति भ्राता।"
+      answers: ["मम_कनिष्ठः_भ्राता मधुरं_दुग्धं पिबति"]
+      hints: [{hi: "दो गट्ठर बनाइए: कौन, और क्या।", en: "Make two bundles: who, and what."}]
+      skills: [style.clarity, agree.adj, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E01-7
+      kind: fix
+      prompt: {hi: "यहाँ **सा** कौन है, माँ या बेटी? बीमार माँ है। उसी के मुँह से कहलवाकर साफ़ कीजिए। (**पुत्री** = बेटी, **रुग्णा** = बीमार)", en: "Who is **सा** here, the mother or the daughter? It is the mother who is ill. Make it clear by giving her own words. (**पुत्री** = daughter, **रुग्णा** = ill)"}
+      show: "माता पुत्रीम् अवदत् यत् सा रुग्णा अस्ति।"
+      answers: ["अहं_रुग्णा_इति माता पुत्रीम् अवदत्", "अहं_रुग्णा_अस्मि_इति माता पुत्रीम् अवदत्", "माता पुत्रीम् अवदत् । अहं रुग्णा [अस्मि] इति"]
+      hints: [{hi: "उसने “मैं” कहा होगा। उद्धरण को **इति** से बंद कीजिए।", en: "She must have said “I”. Close the quotation with **इति**."}]
+      skills: [syntax.iti, style.clarity]
+  - kind: exercise
+    exercise:
+      id: E01-8
+      kind: order
+      prompt: {hi: "सबसे साफ़ क्रम में रखिए: बूढ़े किसान का बेटा नगर में काम करता है।", en: "Put it in the clearest order: The old farmer's son works in the city."}
+      options: ["कृषकस्य", "नगरे", "पुत्रः", "करोति", "वृद्धस्य", "कार्यं"]
+      answers: ["वृद्धस्य_कृषकस्य_पुत्रः नगरे कार्यं करोति"]
+      hints: [{hi: "“किसका” वाले शब्द अपने शब्द से सटे रहें।", en: "The words for “whose” stay close to their noun."}]
+      skills: [syntax.order, case.6.s, "word:sambanDa.n"]
+  - kind: exercise
+    exercise:
+      id: E01-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**आवश्यकम्** = ज़रूरी, **परीक्षकः** = जाँचने वाला)", en: "Write the meaning. (**आवश्यकम्** = necessary, **परीक्षकः** = examiner)"}
+      show: "यत् प्रसिद्धं तत् लिख। यत् न आवश्यकं तत् त्यज। पाठकः तव मित्रम्, न परीक्षकः।"
+      answers: ["hi:जो सबका जाना है, वह लिखो। जो ज़रूरी नहीं, उसे छोड़ दो। पाठक तुम्हारा मित्र है, परीक्षक नहीं।", "hi:जाना-पहचाना लिखो, अनावश्यक छोड़ो; पढ़ने वाला तुम्हारा दोस्त है, इम्तिहान लेने वाला नहीं।", "en:Write what is well known. Leave out what is not needed. The reader is your friend, not your examiner.", "en:Write what everyone knows and drop what is unnecessary. Your reader is a friend and not an examiner."]
+      hints: [{hi: "दो **यत् … तत्**, और अंत में एक बिना क्रिया का वाक्य।", en: "Two pairs of **यत् … तत्**, then a sentence without a verb."}]
+      skills: [style.clarity, syntax.relative, tense.lot.2.s]
+  - kind: exercise
+    exercise:
+      id: E01-10
+      kind: to_sanskrit
+      prompt: {hi: "मुझे लगता है, वर्षा होगी। (सबसे छोटे ढंग से; **वृष्टिः** = बारिश)", en: "I think it will rain. (in the briefest way; **वृष्टिः** = rain)"}
+      answers: ["मन्ये वृष्टिः भविष्यति", "वृष्टिः_भविष्यति_इति (मन्ये/चिन्तयामि)"]
+      hints: [{hi: "“मुझे” के लिए अलग शब्द नहीं चाहिए।", en: "You need no separate word for “I”."}]
+      skills: [style.clarity, tense.lrt]
+  - kind: exercise
+    exercise:
+      id: E01-11
+      kind: to_sanskrit
+      prompt: {hi: "जिस घर में दीया जलता है, वहाँ मेरी माँ जागती है। (**जागर्ति** = जागता है, **ज्वलति** = जलता है)", en: "In the house where a lamp burns my mother is awake. (**जागर्ति** = is awake, **ज्वलति** = burns)"}
+      answers: ["यस्मिन् गृहे दीपः ज्वलति तत्र मम_माता जागर्ति", "यत्र गृहे दीपः ज्वलति तत्र मम_माता जागर्ति", "यस्मिन् गृहे दीपः ज्वलति तस्मिन् मम_माता जागर्ति"]
+      hints: [{hi: "“जिस … में” सप्तमी में, और उत्तर में “वहाँ”।", en: "“In which” is locative, answered by “there”."}]
+      skills: [syntax.relative, style.clarity]
+  - kind: write
+    text:
+      hi: |
+        आज का टुकड़ा छोटा है और रखने लायक होगा: एक चीज़ जो आप दस साल के बच्चे को समझाना चाहते हैं। तारे कहाँ जाते हैं दिन में? दादा-दादी के हाथ क्यों काँपते हैं? लोग लड़ते क्यों हैं?
+
+        पहले जैसा आए वैसा लिखिए। फिर दूसरा रूप बनाइए:
+        1. हर वाक्य से चारों प्रश्न पूछिए।
+        2. जो शब्द बच्चा नहीं जानता, उसकी जगह दूसरा।
+        3. जो शब्द हटाने से कुछ न घटे, वह हटे।
+
+        दोनों रूप रखिए, तिथि के साथ। छह महीने बाद फिर देखिएगा।
+      en: |
+        Today's piece is small, and it will be worth keeping: something you would like to explain to a child of ten. Where do the stars go by day? Why do a grandparent's hands shake? Why do people fight?
+
+        First write it as it comes. Then make a second version:
+        1. Put the four questions to every sentence.
+        2. Change any word that the child does not know.
+        3. If nothing is lost when a word goes, let it go.
+
+        Keep both versions, with the date. Look at them again in six months.
+    exercise:
+      id: E01-12
+      kind: free_write
+      prompt: {hi: "बच्चे के लिए एक समझाने वाला टुकड़ा, आठ वाक्यों में, दो रूपों में।", en: "A piece that explains something to a child, in eight sentences and two versions."}
+      skills: [style.clarity, write.explain]

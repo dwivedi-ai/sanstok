@@ -1,0 +1,182 @@
+id: B11
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "पढ़ना चाहता हूँ", "पढ़ने जाता हूँ", "पढ़ सकता हूँ": हिन्दी में तीन ढंग, संस्कृत में एक रूप। अंत है **-तुम्** या **-इतुम्**।
+
+        **अहं पठितुम् इच्छामि** = मैं पढ़ना चाहता/चाहती हूँ।
+
+        | क्रिया | -ना, -ने को | |
+        |---|---|---|
+        | **पठति** | **पठितुम्** | पढ़ना, पढ़ने को |
+        | **लिखति** | **लेखितुम्** | लिखना |
+        | **गच्छति** | **गन्तुम्** | जाना |
+        | **करोति** | **कर्तुम्** | करना |
+        | **पश्यति** | **द्रष्टुम्** | देखना |
+        | **पिबति** | **पातुम्** | पीना |
+        | **यच्छति** | **दातुम्** | देना |
+        | **वदति** | **वक्तुम्** | बोलना, कहना |
+        | **शृणोति** | **श्रोतुम्** | सुनना |
+
+        यह रूप भी कभी नहीं बदलता।
+      en: |
+        "I want to read", "I go to read", "I can read": one form does for all three. It ends in **-तुम्** or **-इतुम्**.
+
+        **अहं पठितुम् इच्छामि** = I want to read.
+
+        | Verb | to do it | |
+        |---|---|---|
+        | **पठति** | **पठितुम्** | to read |
+        | **लिखति** | **लेखितुम्** | to write |
+        | **गच्छति** | **गन्तुम्** | to go |
+        | **करोति** | **कर्तुम्** | to do |
+        | **पश्यति** | **द्रष्टुम्** | to see |
+        | **पिबति** | **पातुम्** | to drink |
+        | **यच्छति** | **दातुम्** | to give |
+        | **वदति** | **वक्तुम्** | to say |
+        | **शृणोति** | **श्रोतुम्** | to hear |
+
+        This form never changes either.
+  - kind: explain
+    text:
+      hi: |
+        ### किनके साथ
+
+        | | | उदाहरण |
+        |---|---|---|
+        | **इच्छति** | चाहता है | **गन्तुम् इच्छति** |
+        | **शक्नोति** | सकता है | **गन्तुं शक्नोति** |
+        | **अर्हति** | योग्य है; (आदर से) कृपा करे | **भवान् वक्तुम् अर्हति** |
+        | **आरभते** | आरंभ करता है | **लेखितुम् आरभते** |
+        | **समर्थः** | समर्थ | **कर्तुं समर्थः** |
+        | **कालः** | समय | **गन्तुं कालः** = जाने का समय |
+
+        **शक्नोति** के जो रूप अभी चाहिए: **शक्नोमि** = सकता/सकती हूँ, **शक्नोषि** = सकते हो, **शक्नुवन्ति** = (वे) सकते हैं।
+
+        ### दो सीमाएँ
+        1. दोनों क्रियाओं का करने वाला एक हो। "मैं चाहता हूँ कि तुम जाओ" इससे नहीं बनता।
+        2. हिन्दी में "पढ़ना अच्छा है" कहते हैं। वहाँ **पठितुम्** नहीं, संज्ञा चाहिए: **पठनम् उत्तमम्** (**पठनम्** = पढ़ना)।
+
+        - **तरति** = तैरता है, पार करता है; **तरितुम्** = तैरना
+        - **साहाय्यम्** = सहायता: **साहाय्यं कर्तुम्** = सहायता करना
+      en: |
+        ### What it goes with
+
+        | | | Example |
+        |---|---|---|
+        | **इच्छति** | wants | **गन्तुम् इच्छति** |
+        | **शक्नोति** | can, is able | **गन्तुं शक्नोति** |
+        | **अर्हति** | is worthy to; (politely) please do | **भवान् वक्तुम् अर्हति** |
+        | **आरभते** | begins | **लेखितुम् आरभते** |
+        | **समर्थः** | capable | **कर्तुं समर्थः** |
+        | **कालः** | time | **गन्तुं कालः** = time to go |
+
+        The forms of **शक्नोति** you need now: **शक्नोमि** = I can, **शक्नोषि** = you can, **शक्नुवन्ति** = they can.
+
+        ### Two limits
+        1. Both verbs must have the same doer. "I want you to go" cannot be said this way.
+        2. "To read is good" needs a noun, not **पठितुम्**: **पठनम् उत्तमम्** (**पठनम्** = reading).
+
+        - **तरति** = swims, crosses; **तरितुम्** = to swim, to cross
+        - **साहाय्यम्** = help: **साहाय्यं कर्तुम्** = to help
+  - {kind: example, example: {text: "अहं संस्कृतेन लेखितुम् इच्छामि।", meaning: {hi: "मैं संस्कृत में लिखना चाहता/चाहती हूँ।", en: "I want to write in Sanskrit."}, composed: true}}
+  - {kind: example, example: {text: "श्रान्तः अहं चलितुं न शक्नोमि।", meaning: {hi: "थका हुआ हूँ, चल नहीं सकता। (**चलितुम्** = चलना)", en: "I am tired; I cannot walk. (**चलितुम्** = to walk)"}, composed: true}}
+  - {kind: example, example: {text: "बालकाः चित्राणि द्रष्टुम् आगताः।", meaning: {hi: "लड़के चित्र देखने आए।", en: "The boys came to see the pictures."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B11-1
+      kind: match
+      prompt: {hi: "क्रिया को उसके \"-ना\" वाले रूप से जोड़िए।", en: "Match the verb with its \"to do\" form."}
+      options: ["**गच्छति**|**गन्तुम्**", "**पश्यति**|**द्रष्टुम्**", "**करोति**|**कर्तुम्**", "**पिबति**|**पातुम्**", "**वदति**|**वक्तुम्**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "भविष्य के रूप याद कीजिए: **द्रक्ष्यति**, **पास्यति**। वैसी ही धातु यहाँ है।", en: "Recall the futures **द्रक्ष्यति** and **पास्यति**. The same root shows here."}]
+      skills: [krt.tum]
+  - kind: exercise
+    exercise:
+      id: B11-2
+      kind: type_form
+      prompt: {hi: "\"देना, देने को\" लिखिए।", en: "Write \"to give\"."}
+      show: "यच्छति"
+      answers: ["दातुम्"]
+      hints: [{hi: "भविष्य **दास्यति** है। आगे का हिस्सा वही।", en: "The future is **दास्यति**. The front part is the same."}]
+      skills: [krt.tum, "word:dA.v1"]
+  - kind: exercise
+    exercise:
+      id: B11-3
+      kind: choose
+      prompt: {hi: "इनमें से कौन-सी बात **-तुम्** से नहीं कही जा सकती?", en: "Which of these cannot be said with **-तुम्**?"}
+      options: ["मैं गाना चाहती हूँ · I want to sing", "मैं चाहती हूँ कि तुम गाओ · I want you to sing", "मैं गा सकती हूँ · I can sing"]
+      answers: ["1"]
+      hints: [{hi: "चाहने वाला कौन है और गाने वाला कौन?", en: "Who wants, and who sings?"}]
+      skills: [krt.tum]
+  - kind: exercise
+    exercise:
+      id: B11-4
+      kind: fill
+      prompt: {hi: "क्या तुम पहाड़ पर जा सकते हो?", en: "Can you go to the mountain?"}
+      show: "किं त्वं पर्वतं गन्तुं ___?"
+      answers: ["शक्नोषि"]
+      hints: [{hi: "\"सकता है\" का अंत \"तुम\" के लिए बदलिए। **करोषि** जैसा सुनाई देगा।", en: "Give \"can\" its \"you\" ending. It will sound like **करोषि**."}]
+      skills: ["word:Sak.v5", krt.tum]
+  - kind: exercise
+    exercise:
+      id: B11-5
+      kind: fix
+      prompt: {hi: "\"चाहना\" के साथ पूरी क्रिया लगा दी गई है। सुधारिए: मैं पानी पीना चाहता/चाहती हूँ।", en: "There are two full verbs here. Repair: I want to drink water."}
+      show: "अहं जलं पिबामि इच्छामि।"
+      answers: ["[अहं] जलं_पातुम् इच्छामि"]
+      hints: [{hi: "पहली क्रिया को न बदलने वाला रूप दीजिए।", en: "Give the first verb the form that never changes."}]
+      skills: [krt.tum, "word:iz.v6"]
+  - kind: exercise
+    exercise:
+      id: B11-6
+      kind: fix
+      prompt: {hi: "यहाँ संज्ञा चाहिए। सुधारिए: पढ़ना मुझे अच्छा लगता है।", en: "A noun is wanted here. Repair: I like reading."}
+      show: "मह्यं पठितुं रोचते।"
+      answers: ["मह्यं (पठनं/अध्ययनं) रोचते"]
+      hints: [{hi: "जो अच्छा लगता है, वह कर्ता है। कर्ता **-तुम्** वाला रूप नहीं हो सकता।", en: "What pleases is the subject, and a form in **-तुम्** cannot be a subject."}]
+      skills: [krt.tum, govern.ruc]
+  - kind: exercise
+    exercise:
+      id: B11-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह (स्त्री) कहानी लिखना आरंभ करती है।", en: "Build the sentence: She begins to write a story."}
+      options: ["आरभते", "लेखितुम्", "कथाम्", "सा"]
+      answers: ["सा कथां_लेखितुम् आरभते"]
+      hints: [{hi: "कहानी लिखने का कर्म है, इसलिए उसी के पास।", en: "The story is the object of writing, so keep the two together."}]
+      skills: ["word:A-raB.v1", krt.tum]
+  - kind: exercise
+    exercise:
+      id: B11-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अहं तव साहाय्यं कर्तुं समर्थः अस्मि, किन्तु अधुना गन्तुं कालः।"
+      answers: ["hi:मैं तुम्हारी सहायता करने में समर्थ हूँ, लेकिन अब जाने का समय है", "hi:मैं तुम्हारी मदद कर सकता हूँ, लेकिन अब जाने का समय है", "en:I am able to help you, but now it is time to go", "en:I can help you, but now it is time to go"]
+      hints: [{hi: "दो **-तुम्** हैं: एक समर्थ के साथ, एक समय के साथ।", en: "There are two forms in **-तुम्**: one with \"capable\", one with \"time\"."}]
+      skills: [krt.tum, "word:samarTa.adj", "word:kAla.n"]
+  - kind: exercise
+    exercise:
+      id: B11-9
+      kind: to_sanskrit
+      prompt: {hi: "हम गीत सुनना चाहते हैं।", en: "We want to hear a song."}
+      answers: ["[वयं] (गीतं/गीतानि/गानं)_श्रोतुम् इच्छामः"]
+      hints: [{hi: "\"सुनना\" तालिका की अंतिम पंक्ति में है।", en: "\"To hear\" is in the last row of the table."}]
+      skills: [krt.tum, tense.lat.1.p, "word:Sru.v1"]
+  - kind: exercise
+    exercise:
+      id: B11-10
+      kind: to_sanskrit
+      prompt: {hi: "वह (पुरुष) नया घर देखने शहर गया।", en: "He went to the city to see the new house."}
+      answers: ["सः नूतनं_गृहं_द्रष्टुं नगरं (गतः/गतवान्)"]
+      hints: [{hi: "घर देखने का कर्म है, शहर जाने का लक्ष्य।", en: "The house is what he sees; the city is where he goes."}]
+      skills: [krt.tum, govern.gam, krt.ta-motion]
+  - kind: write
+    text:
+      hi: "आप क्या करना चाहते हैं? क्या कर सकते हैं? क्या अभी नहीं कर सकते, पर एक दिन करेंगे?"
+      en: "What do you want to do? What can you do? What can you not do yet, but will one day?"
+    exercise:
+      id: B11-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **इच्छामि**, **शक्नोमि** और भविष्य की एक क्रिया ज़रूर आए।", en: "Write six sentences. Use **इच्छामि**, **शक्नोमि** and one verb in the future."}
+      skills: [krt.tum, tense.lrt]

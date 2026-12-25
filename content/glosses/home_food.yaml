@@ -1,0 +1,1574 @@
+about: {hi: 'घर, सामान, कपड़े और खाना', en: 'Home, things, clothes and food'}
+entries:
+
+- id: gfha.n
+  lemma: gfha
+  pos: n
+  nominal: {stem: gfha, genders: [n]}
+  level: 1
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gfha.n#1
+      hi: घर
+      en: house, home
+      usage: classical
+      note: {hi: 'एकवचन में नपुंसक: गृहम्। बहुवचन गृहाः (पुल्लिंग) भी मिलता है।', en: Neuter gṛham; a masculine plural gṛhāḥ is also found.}
+      examples:
+        - {sa: mama gfham nadyAH samIpe asti, hi: मेरा घर नदी के पास है।, en: My house is near the river., composed: true}
+      source: {id: vaidya, where: 'gfha, p. 248'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bavana.n
+  lemma: Bavana
+  pos: n
+  nominal: {stem: Bavana, genders: [n]}
+  level: 3
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Bavana.n#1
+      hi: मकान, भवन
+      en: house, building, mansion
+      usage: classical
+      source: {id: vaidya, where: 'Bavana, p. 521'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Bavana.n#2
+      hi: होना
+      en: being, coming to be
+      usage: classical
+      source: {id: vaidya, where: 'Bavana, p. 521'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: geha.n
+  lemma: geha
+  pos: n
+  nominal: {stem: geha, genders: [n]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: geha.n#1
+      hi: घर
+      en: house, home
+      usage: classical
+      source: {id: vaidya, where: 'geha, p. 249'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvAra.n
+  lemma: dvAra
+  pos: n
+  nominal: {stem: dvAra, genders: [n]}
+  level: 1
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dvAra.n#1
+      hi: दरवाज़ा
+      en: door, gate
+      usage: classical
+      source: {id: vaidya, where: 'dvAra, p. 350'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gavAkza.n
+  lemma: gavAkza
+  pos: n
+  nominal: {stem: gavAkza, genders: [m]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: gavAkza.n#1
+      hi: खिड़की
+      en: window
+      usage: classical
+      source: {id: vaidya, where: 'gavAkza, p. 239'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bitti.n
+  lemma: Bitti
+  pos: n
+  nominal: {stem: Bitti, genders: [f]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bitti.n#1
+      hi: दीवार
+      en: wall
+      usage: classical
+      source: {id: vaidya, where: 'Bitti, p. 527'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: stamBa.n
+  lemma: stamBa
+  pos: n
+  nominal: {stem: stamBa, genders: [m]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: stamBa.n#1
+      hi: खंभा
+      en: pillar, post
+      usage: classical
+      source: {id: vaidya, where: 'stamBa, p. 803'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kakza.n
+  lemma: kakza
+  pos: n
+  nominal: {stem: kakza, genders: [m]}
+  level: 3
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kakza.n#1
+      hi: कमरा
+      en: room, chamber
+      usage: classical
+      source: {id: wiktionary, where: 'skt:kakza'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prAsAda.n
+  lemma: prAsAda
+  pos: n
+  nominal: {stem: prAsAda, genders: [m]}
+  level: 3
+  topics: [home, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prAsAda.n#1
+      hi: महल
+      en: palace, mansion
+      usage: classical
+      source: {id: vaidya, where: 'prAsAda, p. 491'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aNgana.n
+  lemma: aNgana
+  pos: n
+  nominal: {stem: aNgana, genders: [n]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aNgana.n#1
+      hi: आँगन
+      en: courtyard
+      usage: classical
+      source: {id: vaidya, where: 'aNgana, p. 6'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sopAna.n
+  lemma: sopAna
+  pos: n
+  nominal: {stem: sopAna, genders: [n]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sopAna.n#1
+      hi: सीढ़ी
+      en: stairs, steps
+      usage: classical
+      source: {id: vaidya, where: 'sopAna, p. 797'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: agni.n
+  lemma: agni
+  pos: n
+  nominal: {stem: agni, genders: [m]}
+  level: 1
+  topics: [nature, home]
+  false_friend: {hi: पुल्लिंग; हिंदी में "आग" और "अग्नि" स्त्रीलिंग हैं।, en: 'Masculine, though feminine in Hindi.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: agni.n#1
+      hi: आग, अग्नि
+      en: fire
+      usage: classical
+      examples:
+        - {sa: agniH dahati, hi: आग जलाती है।, en: Fire burns., composed: true}
+      source: {id: vaidya, where: 'agni, p. 4'}
+      hi_by: sanstok
+      reviewed: false
+    - id: agni.n#2
+      hi: अग्नि देवता
+      en: the god of fire
+      usage: classical
+      source: {id: vaidya, where: 'agni, p. 4'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dIpa.n
+  lemma: dIpa
+  pos: n
+  nominal: {stem: dIpa, genders: [m]}
+  level: 2
+  topics: [home, light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dIpa.n#1
+      hi: दीपक, दीया
+      en: lamp
+      usage: classical
+      examples:
+        - {sa: dIpaH gfham prakASayati, hi: दीपक घर को रोशन करता है।, en: The lamp lights the house., composed: true}
+      source: {id: vaidya, where: 'dIpa, p. 334'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAtra.n
+  lemma: pAtra
+  pos: n
+  nominal: {stem: pAtra, genders: [n]}
+  level: 2
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pAtra.n#1
+      hi: बर्तन
+      en: vessel, pot, dish
+      usage: classical
+      source: {id: vaidya, where: 'pAtra, p. 429'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pAtra.n#2
+      hi: योग्य व्यक्ति, हक़दार
+      en: a worthy person, one fit to receive
+      usage: classical
+      source: {id: vaidya, where: 'pAtra, p. 429'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Gawa.n
+  lemma: Gawa
+  pos: n
+  nominal: {stem: Gawa, genders: [m]}
+  level: 2
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Gawa.n#1
+      hi: घड़ा
+      en: pot, water jar
+      usage: classical
+      examples:
+        - {sa: Gawe jalam nAsti, hi: घड़े में पानी नहीं है।, en: There is no water in the pot., composed: true}
+      source: {id: vaidya, where: 'Gawa, p. 257'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sTAlI.n
+  lemma: sTAlI
+  pos: n
+  nominal: {stem: sTAlI, genders: [f]}
+  level: 4
+  topics: [home, food]
+  false_friend: {hi: हिंदी "थाली" नहीं; यह पकाने का बर्तन है।, en: 'Not Hindi thālī, a plate; this is a pot for cooking.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sTAlI.n#1
+      hi: पतीली, हाँडी
+      en: cooking pot
+      usage: classical
+      source: {id: vaidya, where: 'sTAlI, p. 809'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Asana.n
+  lemma: Asana
+  pos: n
+  nominal: {stem: Asana, genders: [n]}
+  level: 2
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Asana.n#1
+      hi: बैठने की जगह, आसन
+      en: seat
+      usage: classical
+      examples:
+        - {sa: atra Asanam asti, hi: यहाँ बैठने की जगह है।, en: Here is a seat., composed: true}
+      source: {id: vaidya, where: 'Asana, p. 113'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AsandI.n
+  lemma: AsandI
+  pos: n
+  nominal: {stem: AsandI, genders: [f]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: AsandI.n#1
+      hi: कुर्सी
+      en: chair
+      usage: classical
+      source: {id: vaidya, where: 'AsandI, p. 113'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SayyA.n
+  lemma: SayyA
+  pos: n
+  nominal: {stem: SayyA, genders: [f]}
+  level: 3
+  topics: [home, rest]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SayyA.n#1
+      hi: बिस्तर, पलंग
+      en: bed
+      usage: classical
+      source: {id: vaidya, where: 'SayyA, p. 710'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vastra.n
+  lemma: vastra
+  pos: n
+  nominal: {stem: vastra, genders: [n]}
+  level: 1
+  topics: [dress]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vastra.n#1
+      hi: कपड़ा, वस्त्र
+      en: cloth, garment, clothes
+      usage: classical
+      examples:
+        - {sa: SvetAni vastrARi SoBante, hi: सफ़ेद कपड़े अच्छे लगते हैं।, en: White clothes look beautiful., composed: true}
+      source: {id: vaidya, where: 'vastra, p. 648'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vasana.n
+  lemma: vasana
+  pos: n
+  nominal: {stem: vasana, genders: [n]}
+  level: 4
+  topics: [dress]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vasana.n#1
+      hi: कपड़ा, पहनावा
+      en: garment, clothes
+      usage: classical
+      source: {id: vaidya, where: 'vasana, p. 647'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upAnah.n
+  lemma: upAnah
+  pos: n
+  nominal: {stem: upAnah, genders: [f]}
+  level: 5
+  topics: [dress]
+  checked: [dcs_lookup, wiktionary]
+  senses:
+    - id: upAnah.n#1
+      hi: जूता
+      en: shoe, sandal
+      usage: classical
+      source: {id: dcs_lookup, where: '46026'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Catra.n
+  lemma: Catra
+  pos: n
+  nominal: {stem: Catra, genders: [n]}
+  level: 4
+  topics: [dress, home]
+  checked: [vaidya, wiktionary]
+  senses:
+    - id: Catra.n#1
+      hi: छाता
+      en: umbrella
+      usage: classical
+      source: {id: vaidya, where: 'Catra, p. 278'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: alaNkAra.n
+  lemma: alaNkAra
+  pos: n
+  nominal: {stem: alaNkAra, genders: [m]}
+  level: 3
+  topics: [dress, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: alaNkAra.n#1
+      hi: गहना
+      en: ornament, jewel
+      usage: classical
+      source: {id: vaidya, where: 'alaNkAra, p. 69'}
+      hi_by: sanstok
+      reviewed: false
+    - id: alaNkAra.n#2
+      hi: अलंकार (काव्य)
+      en: figure of speech
+      usage: classical
+      source: {id: vaidya, where: 'alaNkAra, p. 69'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BUzaRa.n
+  lemma: BUzaRa
+  pos: n
+  nominal: {stem: BUzaRa, genders: [n]}
+  level: 3
+  topics: [dress]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BUzaRa.n#1
+      hi: गहना, आभूषण
+      en: ornament, jewel
+      usage: classical
+      examples:
+        - {sa: vidyA narasya BUzaRam, hi: विद्या मनुष्य का गहना है।, en: Learning is a man's ornament., composed: true}
+      source: {id: vaidya, where: 'BUzaRa, p. 534'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAlA.n
+  lemma: mAlA
+  pos: n
+  nominal: {stem: mAlA, genders: [f]}
+  level: 2
+  topics: [dress, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAlA.n#1
+      hi: माला
+      en: garland
+      usage: classical
+      source: {id: vaidya, where: 'mAlA, p. 571'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sUtra.n
+  lemma: sUtra
+  pos: n
+  nominal: {stem: sUtra, genders: [n]}
+  level: 4
+  topics: [dress, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sUtra.n#1
+      hi: धागा
+      en: thread
+      usage: classical
+      source: {id: vaidya, where: 'sUtra, p. 791'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sUtra.n#2
+      hi: सूत्र, छोटा नियम
+      en: short rule, aphorism
+      usage: classical
+      source: {id: vaidya, where: 'sUtra, p. 791'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sUcI.n
+  lemma: sUcI
+  pos: n
+  nominal: {stem: sUcI, genders: [f]}
+  level: 4
+  topics: [dress]
+  checked: [vaidya, vidyut_kosha, wiktionary]
+  senses:
+    - id: sUcI.n#1
+      hi: सुई
+      en: needle
+      usage: classical
+      source: {id: wiktionary, where: 'skt:sUcI'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rajju.n
+  lemma: rajju
+  pos: n
+  nominal: {stem: rajju, genders: [f]}
+  level: 3
+  topics: [home, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rajju.n#1
+      hi: रस्सी
+      en: rope
+      usage: classical
+      examples:
+        - {sa: saH rajjvA gAm baDnAti, hi: वह रस्सी से गाय को बाँधता है।, en: He ties the cow with a rope., composed: true}
+      source: {id: vaidya, where: 'rajju, p. 603'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: daRqa.n
+  lemma: daRqa
+  pos: n
+  nominal: {stem: daRqa, genders: [m]}
+  level: 3
+  topics: [home, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: daRqa.n#1
+      hi: लाठी, डंडा
+      en: stick, staff
+      usage: classical
+      source: {id: vaidya, where: 'daRqa, p. 323'}
+      hi_by: sanstok
+      reviewed: false
+    - id: daRqa.n#2
+      hi: सज़ा, दंड
+      en: punishment
+      usage: classical
+      source: {id: vaidya, where: 'daRqa, p. 323'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: darpaRa.n
+  lemma: darpaRa
+  pos: n
+  nominal: {stem: darpaRa, genders: [m]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: darpaRa.n#1
+      hi: आईना
+      en: mirror
+      usage: classical
+      source: {id: vaidya, where: 'darpaRa, p. 326'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: CurikA.n
+  lemma: CurikA
+  pos: n
+  nominal: {stem: CurikA, genders: [f]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: CurikA.n#1
+      hi: छुरी
+      en: knife
+      usage: classical
+      source: {id: vaidya, where: 'CurikA, p. 281'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mUlya.n
+  lemma: mUlya
+  pos: n
+  nominal: {stem: mUlya, genders: [n]}
+  level: 3
+  topics: [trade]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mUlya.n#1
+      hi: दाम, क़ीमत
+      en: price, value
+      usage: classical
+      examples:
+        - {sa: asya Palasya kim mUlyam, hi: 'इस फल का क्या दाम है?', en: 'What is the price of this fruit?', composed: true}
+      source: {id: vaidya, where: 'mUlya, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Dana.n
+  lemma: Dana
+  pos: n
+  nominal: {stem: Dana, genders: [n]}
+  level: 1
+  topics: [trade, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Dana.n#1
+      hi: धन, पैसा
+      en: wealth, money
+      usage: classical
+      examples:
+        - {sa: vidyA paramam Danam, hi: विद्या सबसे बड़ा धन है।, en: Learning is the greatest wealth., composed: true}
+      source: {id: vaidya, where: 'Dana, p. 352'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vastu.n
+  lemma: vastu
+  pos: n
+  nominal: {stem: vastu, genders: [n]}
+  level: 2
+  topics: [things]
+  false_friend: {hi: 'नपुंसक: महत् वस्तु। हिंदी में स्त्रीलिंग है।', en: 'Neuter: mahat vastu. In Hindi it is feminine.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vastu.n#1
+      hi: चीज़, वस्तु
+      en: thing, object
+      usage: classical
+      examples:
+        - {sa: etat vastu mama nAsti, hi: यह चीज़ मेरी नहीं है।, en: This thing is not mine., composed: true}
+      source: {id: vaidya, where: 'vastu, p. 648'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dravya.n
+  lemma: dravya
+  pos: n
+  nominal: {stem: dravya, genders: [n]}
+  level: 4
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dravya.n#1
+      hi: पदार्थ, चीज़, माल
+      en: substance, thing, object
+      usage: classical
+      source: {id: vaidya, where: 'dravya, p. 348'}
+      hi_by: sanstok
+      reviewed: false
+    - id: dravya.n#2
+      hi: धन
+      en: wealth, money
+      usage: classical
+      source: {id: vaidya, where: 'dravya, p. 348'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: padArTa.n
+  lemma: padArTa
+  pos: n
+  nominal: {stem: padArTa, genders: [m]}
+  level: 4
+  topics: [things, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: padArTa.n#1
+      hi: चीज़, पदार्थ
+      en: thing, object, substance
+      usage: classical
+      source: {id: vaidya, where: 'padArTa, p. 409'}
+      hi_by: sanstok
+      reviewed: false
+    - id: padArTa.n#2
+      hi: शब्द का अर्थ
+      en: meaning of a word
+      usage: classical
+      source: {id: vaidya, where: 'padArTa, p. 409'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BAra.n
+  lemma: BAra
+  pos: n
+  nominal: {stem: BAra, genders: [m]}
+  level: 3
+  topics: [work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BAra.n#1
+      hi: बोझ, भार
+      en: load, burden
+      usage: classical
+      source: {id: vaidya, where: 'BAra, p. 524'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anna.n
+  lemma: anna
+  pos: n
+  nominal: {stem: anna, genders: [n]}
+  level: 1
+  topics: [food]
+  false_friend: {hi: 'हिंदी में "अन्न" प्रायः अनाज है; संस्कृत में कोई भी भोजन, प्रायः पका भात।', en: 'Hindi ann is mostly grain; in Sanskrit it is food in general, often cooked rice.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anna.n#1
+      hi: खाना, अन्न
+      en: food
+      usage: classical
+      examples:
+        - {sa: annam brahma, hi: अन्न ब्रह्म है।, en: Food is Brahman., composed: false, source: {id: dcs, where: Taittirīyopaniṣad 3.2}}
+      source: {id: vaidya, where: 'anna, p. 32'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bojana.n
+  lemma: Bojana
+  pos: n
+  nominal: {stem: Bojana, genders: [n]}
+  level: 2
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bojana.n#1
+      hi: भोजन, खाना
+      en: meal, food, eating
+      usage: classical
+      examples:
+        - {sa: BojanAt param saH svapiti, hi: भोजन के बाद वह सोता है।, en: After his meal he sleeps., composed: true}
+      source: {id: vaidya, where: 'Bojana, p. 537'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AhAra.n
+  lemma: AhAra
+  pos: n
+  nominal: {stem: AhAra, genders: [m]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AhAra.n#1
+      hi: भोजन, आहार
+      en: food
+      usage: classical
+      source: {id: vaidya, where: 'AhAra, p. 114'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: odana.n
+  lemma: odana
+  pos: n
+  nominal: {stem: odana, genders: [m, n]}
+  level: 2
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: odana.n#1
+      hi: भात, पका चावल
+      en: cooked rice
+      usage: classical
+      source: {id: vaidya, where: 'odana, p. 156'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: taRqula.n
+  lemma: taRqula
+  pos: n
+  nominal: {stem: taRqula, genders: [m]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: taRqula.n#1
+      hi: चावल (कच्चा)
+      en: rice, grain of rice
+      usage: classical
+      source: {id: vaidya, where: 'taRqula, p. 299'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DAnya.n
+  lemma: DAnya
+  pos: n
+  nominal: {stem: DAnya, genders: [n]}
+  level: 3
+  topics: [food, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DAnya.n#1
+      hi: अनाज
+      en: grain, corn
+      usage: classical
+      source: {id: vaidya, where: 'DAnya, p. 358'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: goDUma.n
+  lemma: goDUma
+  pos: n
+  nominal: {stem: goDUma, genders: [m]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: goDUma.n#1
+      hi: गेहूँ
+      en: wheat
+      usage: classical
+      source: {id: vaidya, where: 'goDUma, p. 250'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jala.n
+  lemma: jala
+  pos: n
+  nominal: {stem: jala, genders: [n]}
+  level: 1
+  topics: [water, food, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jala.n#1
+      hi: पानी, जल
+      en: water
+      usage: classical
+      examples:
+        - {sa: jalam jIvanam, hi: पानी ही जीवन है।, en: Water is life., composed: true}
+      source: {id: vaidya, where: 'jala, p. 286'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vAri.n
+  lemma: vAri
+  pos: n
+  nominal: {stem: vAri, genders: [n]}
+  level: 3
+  topics: [water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vAri.n#1
+      hi: पानी
+      en: water
+      usage: classical
+      source: {id: vaidya, where: 'vAri, p. 654'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udaka.n
+  lemma: udaka
+  pos: n
+  nominal: {stem: udaka, genders: [n]}
+  level: 3
+  topics: [water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: udaka.n#1
+      hi: पानी
+      en: water
+      usage: classical
+      source: {id: vaidya, where: 'udaka, p. 129'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ap.n
+  lemma: ap
+  pos: n
+  nominal: {stem: ap, genders: [f], only_number: 3}
+  level: 5
+  topics: [water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ap.n#1
+      hi: पानी
+      en: water
+      usage: classical
+      note: {hi: 'सदा बहुवचन: आपः, अपः, अद्भिः।', en: 'Always plural: āpaḥ, apaḥ, adbhiḥ.'}
+      source: {id: vaidya, where: 'ap, p. 35'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dugDa.n
+  lemma: dugDa
+  pos: n
+  nominal: {stem: dugDa, genders: [n]}
+  level: 1
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dugDa.n#1
+      hi: दूध
+      en: milk
+      usage: classical
+      source: {id: vaidya, where: 'dugDa, p. 335'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzIra.n
+  lemma: kzIra
+  pos: n
+  nominal: {stem: kzIra, genders: [n]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kzIra.n#1
+      hi: दूध
+      en: milk
+      usage: classical
+      source: {id: vaidya, where: 'kzIra, p. 221'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: payas.n
+  lemma: payas
+  pos: n
+  nominal: {stem: payas, genders: [n]}
+  level: 4
+  topics: [food, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: payas.n#1
+      hi: दूध
+      en: milk
+      usage: classical
+      source: {id: vaidya, where: 'payas, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+    - id: payas.n#2
+      hi: पानी
+      en: water
+      usage: classical
+      source: {id: vaidya, where: 'payas, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: daDi.n
+  lemma: daDi
+  pos: n
+  nominal: {stem: daDi, genders: [n]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: daDi.n#1
+      hi: दही
+      en: curd, yoghurt
+      usage: classical
+      note: {hi: 'रूप अनियमित: दधि, पर दध्ना, दध्नः।', en: 'Irregular: dadhi, but dadhnā, dadhnaḥ.'}
+      source: {id: vaidya, where: 'daDi, p. 324'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Gfta.n
+  lemma: Gfta
+  pos: n
+  nominal: {stem: Gfta, genders: [n]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Gfta.n#1
+      hi: घी
+      en: ghee, clarified butter
+      usage: classical
+      source: {id: vaidya, where: 'Gfta, p. 260'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: navanIta.n
+  lemma: navanIta
+  pos: n
+  nominal: {stem: navanIta, genders: [n]}
+  level: 4
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: navanIta.n#1
+      hi: मक्खन
+      en: fresh butter
+      usage: classical
+      source: {id: vaidya, where: 'navanIta, p. 371'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maDu.n
+  lemma: maDu
+  pos: n
+  nominal: {stem: maDu, genders: [n]}
+  level: 2
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maDu.n#1
+      hi: शहद
+      en: honey
+      usage: classical
+      source: {id: vaidya, where: 'maDu, p. 548'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lavaRa.n
+  lemma: lavaRa
+  pos: n
+  nominal: {stem: lavaRa, genders: [n]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: lavaRa.n#1
+      hi: नमक
+      en: salt
+      usage: classical
+      examples:
+        - {sa: lavaRam vinA SAkam na rocate, hi: नमक के बिना सब्ज़ी अच्छी नहीं लगती।, en: Without salt vegetables do not taste good., composed: true}
+      source: {id: vaidya, where: 'lavaRa, p. 623'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SarkarA.n
+  lemma: SarkarA
+  pos: n
+  nominal: {stem: SarkarA, genders: [f]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SarkarA.n#1
+      hi: शक्कर
+      en: sugar
+      usage: classical
+      source: {id: vaidya, where: 'SarkarA, p. 711'}
+      hi_by: sanstok
+      reviewed: false
+    - id: SarkarA.n#2
+      hi: कंकड़
+      en: gravel, pebbles
+      usage: classical
+      source: {id: vaidya, where: 'SarkarA, p. 711'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: guqa.n
+  lemma: guqa
+  pos: n
+  nominal: {stem: guqa, genders: [m]}
+  level: 4
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: guqa.n#1
+      hi: गुड़
+      en: jaggery, raw sugar
+      usage: classical
+      source: {id: dcs_lookup, where: '124490'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tEla.n
+  lemma: tEla
+  pos: n
+  nominal: {stem: tEla, genders: [n]}
+  level: 3
+  topics: [food, home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tEla.n#1
+      hi: तेल
+      en: oil
+      usage: classical
+      source: {id: vaidya, where: 'tEla, p. 316'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SAka.n
+  lemma: SAka
+  pos: n
+  nominal: {stem: SAka, genders: [m, n]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SAka.n#1
+      hi: सब्ज़ी, साग
+      en: vegetable
+      usage: classical
+      source: {id: vaidya, where: 'SAka, p. 713'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Pala.n
+  lemma: Pala
+  pos: n
+  nominal: {stem: Pala, genders: [n]}
+  level: 1
+  topics: [food, nature]
+  false_friend: {hi: 'हिंदी में पुल्लिंग, संस्कृत में नपुंसकलिंग।', en: 'Masculine in Hindi, neuter in Sanskrit.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Pala.n#1
+      hi: फल
+      en: fruit
+      usage: classical
+      examples:
+        - {sa: bAlaH maDuram Palam KAdati, hi: बच्चा मीठा फल खाता है।, en: The child eats a sweet fruit., composed: true}
+      source: {id: vaidya, where: 'Pala, p. 497'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Pala.n#2
+      hi: नतीजा, परिणाम
+      en: result, reward
+      usage: classical
+      source: {id: vaidya, where: 'Pala, p. 497'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Amra.n
+  lemma: Amra
+  pos: n
+  nominal: {stem: Amra, genders: [n]}
+  level: 2
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Amra.n#1
+      hi: आम (फल)
+      en: mango (the fruit)
+      usage: classical
+      note: {hi: पेड़ के लिए आम्रः (पुल्लिंग) या आम्रवृक्षः।, en: For the tree use the masculine āmraḥ or āmravṛkṣaḥ.}
+      source: {id: vaidya, where: 'Amra, p. 105'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kadalI.n
+  lemma: kadalI
+  pos: n
+  nominal: {stem: kadalI, genders: [f]}
+  level: 4
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kadalI.n#1
+      hi: केला, केले का पेड़
+      en: banana, plantain tree
+      usage: classical
+      source: {id: vaidya, where: 'kadalI, p. 165'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dAqima.n
+  lemma: dAqima
+  pos: n
+  nominal: {stem: dAqima, genders: [m, n]}
+  level: 5
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dAqima.n#1
+      hi: अनार
+      en: pomegranate
+      usage: classical
+      source: {id: vaidya, where: 'dAqima, p. 329'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rowikA.n
+  lemma: rowikA
+  pos: n
+  nominal: {stem: rowikA, genders: [f]}
+  level: 3
+  topics: [food]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rowikA.n#1
+      hi: रोटी
+      en: bread, flat bread
+      usage: classical
+      source: {id: dcs_lookup, where: '79928'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: modaka.n
+  lemma: modaka
+  pos: n
+  nominal: {stem: modaka, genders: [m, n]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: modaka.n#1
+      hi: लड्डू
+      en: a round sweet
+      usage: classical
+      source: {id: vaidya, where: 'modaka, p. 587'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rasa.n
+  lemma: rasa
+  pos: n
+  nominal: {stem: rasa, genders: [m]}
+  level: 3
+  topics: [senses, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rasa.n#1
+      hi: स्वाद
+      en: taste, flavour
+      usage: classical
+      source: {id: vaidya, where: 'rasa, p. 607'}
+      hi_by: sanstok
+      reviewed: false
+    - id: rasa.n#2
+      hi: रस, निचोड़
+      en: juice, sap, essence
+      usage: classical
+      source: {id: vaidya, where: 'rasa, p. 607'}
+      hi_by: sanstok
+      reviewed: false
+    - id: rasa.n#3
+      hi: काव्य का रस, भाव का आनंद
+      en: aesthetic mood, relish in poetry
+      usage: classical
+      source: {id: vaidya, where: 'rasa, p. 607'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svAda.n
+  lemma: svAda
+  pos: n
+  nominal: {stem: svAda, genders: [m]}
+  level: 3
+  topics: [senses, food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svAda.n#1
+      hi: स्वाद
+      en: taste, flavour
+      usage: classical
+      source: {id: vaidya, where: 'svAda, p. 823'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAka.n
+  lemma: pAka
+  pos: n
+  nominal: {stem: pAka, genders: [m]}
+  level: 4
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pAka.n#1
+      hi: पकाना, पकना
+      en: cooking, ripening
+      usage: classical
+      source: {id: vaidya, where: 'pAka, p. 427'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAkaSAlA.n
+  lemma: pAkaSAlA
+  pos: n
+  nominal: {stem: pAkaSAlA, genders: [f]}
+  level: 3
+  topics: [home, food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pAkaSAlA.n#1
+      hi: रसोई
+      en: kitchen
+      usage: classical
+      source: {id: vaidya, where: 'pAkaSAlA, p. 427'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BAjana.n
+  lemma: BAjana
+  pos: n
+  nominal: {stem: BAjana, genders: [n]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BAjana.n#1
+      hi: बर्तन, पात्र
+      en: vessel, dish
+      usage: classical
+      source: {id: vaidya, where: 'BAjana, p. 523'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viza.n
+  lemma: viza
+  pos: n
+  nominal: {stem: viza, genders: [n]}
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viza.n#1
+      hi: ज़हर, विष
+      en: poison
+      usage: classical
+      examples:
+        - {sa: akAle Bojanam vizam, hi: बेवक़्त का खाना ज़हर है।, en: Food at the wrong time is poison., composed: true, source: {id: dcs, where: Garuḍapurāṇa 1.114.26}}
+      source: {id: vaidya, where: 'viza, p. 679'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: surA.n
+  lemma: surA
+  pos: n
+  nominal: {stem: surA, genders: [f]}
+  level: 4
+  topics: [food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: surA.n#1
+      hi: शराब
+      en: liquor, wine
+      usage: classical
+      source: {id: vaidya, where: 'surA, p. 787'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yAtrA.n
+  lemma: yAtrA
+  pos: n
+  nominal: {stem: yAtrA, genders: [f]}
+  level: 3
+  topics: [travel]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yAtrA.n#1
+      hi: यात्रा, सफ़र
+      en: journey, travel
+      usage: classical
+      examples:
+        - {sa: yAtrA suKena samAptA, hi: यात्रा सुख से पूरी हुई।, en: The journey ended happily., composed: true}
+      source: {id: vaidya, where: 'yAtrA, p. 596'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mArga.n
+  lemma: mArga
+  pos: n
+  nominal: {stem: mArga, genders: [m]}
+  level: 1
+  topics: [places, travel]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mArga.n#1
+      hi: रास्ता, मार्ग
+      en: road, way, path
+      usage: classical
+      examples:
+        - {sa: ayam mArgaH nagaram gacCati, hi: यह रास्ता शहर को जाता है।, en: This road goes to the city., composed: true}
+      source: {id: vaidya, where: 'mArga, p. 570'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paTin.n
+  lemma: paTin
+  pos: n
+  nominal: {stem: paTin, genders: [m]}
+  level: 3
+  topics: [places, travel]
+  checked: [vaidya, dcs_lookup]
+  senses:
+    - id: paTin.n#1
+      hi: रास्ता
+      en: path, road
+      usage: classical
+      note: {hi: 'रूप अनियमित: पन्थाः, पन्थानम्, पथा, पथि।', en: 'Irregular: panthāḥ, panthānam, pathā, pathi.'}
+      source: {id: vaidya, where: 'paTin, p. 408'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paTika.n
+  lemma: paTika
+  pos: n
+  nominal: {stem: paTika, genders: [m]}
+  level: 2
+  topics: [people, travel]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paTika.n#1
+      hi: यात्री, राही
+      en: traveller
+      usage: classical
+      source: {id: vaidya, where: 'paTika, p. 408'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: raTa.n
+  lemma: raTa
+  pos: n
+  nominal: {stem: raTa, genders: [m]}
+  level: 2
+  topics: [travel]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: raTa.n#1
+      hi: रथ
+      en: chariot
+      usage: classical
+      source: {id: vaidya, where: 'raTa, p. 605'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cakra.n
+  lemma: cakra
+  pos: n
+  nominal: {stem: cakra, genders: [n]}
+  level: 3
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cakra.n#1
+      hi: पहिया, चक्र
+      en: wheel, circle, discus
+      usage: classical
+      source: {id: vaidya, where: 'cakra, p. 261'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nO.n
+  lemma: nO
+  pos: n
+  nominal: {stem: nO, genders: [f]}
+  level: 4
+  topics: [travel, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nO.n#1
+      hi: नाव
+      en: boat, ship
+      usage: classical
+      source: {id: vaidya, where: 'nO, p. 399'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nOkA.n
+  lemma: nOkA
+  pos: n
+  nominal: {stem: nOkA, genders: [f]}
+  level: 2
+  topics: [travel, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nOkA.n#1
+      hi: नाव
+      en: boat
+      usage: classical
+      source: {id: vaidya, where: 'nOkA, p. 400'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: setu.n
+  lemma: setu
+  pos: n
+  nominal: {stem: setu, genders: [m]}
+  level: 3
+  topics: [travel, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: setu.n#1
+      hi: पुल, बाँध
+      en: bridge, dam
+      usage: classical
+      source: {id: vaidya, where: 'setu, p. 795'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yAna.n
+  lemma: yAna
+  pos: n
+  nominal: {stem: yAna, genders: [n]}
+  level: 3
+  topics: [travel]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yAna.n#1
+      hi: सवारी, गाड़ी
+      en: vehicle, carriage
+      usage: classical
+      source: {id: vaidya, where: 'yAna, p. 596'}
+      hi_by: sanstok
+      reviewed: false
+    - id: yAna.n#2
+      hi: जाना
+      en: going
+      usage: classical
+      source: {id: vaidya, where: 'yAna, p. 596'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kuYcikA.n
+  lemma: kuYcikA
+  pos: n
+  nominal: {stem: kuYcikA, genders: [f]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kuYcikA.n#1
+      hi: चाबी
+      en: key
+      usage: classical
+      source: {id: vaidya, where: 'kuYcikA, p. 192'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tAlaka.n
+  lemma: tAlaka
+  pos: n
+  nominal: {stem: tAlaka, genders: [n]}
+  level: 5
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tAlaka.n#1
+      hi: ताला
+      en: lock
+      usage: classical
+      source: {id: dcs_lookup, where: '82020'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pewikA.n
+  lemma: pewikA
+  pos: n
+  nominal: {stem: pewikA, genders: [f]}
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pewikA.n#1
+      hi: पेटी, डिब्बा
+      en: box, small basket
+      usage: classical
+      source: {id: vaidya, where: 'pewikA, p. 453'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kanduka.n
+  lemma: kanduka
+  pos: n
+  nominal: {stem: kanduka, genders: [m]}
+  level: 3
+  topics: [play]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: kanduka.n#1
+      hi: गेंद
+      en: ball
+      usage: classical
+      source: {id: vaidya, where: 'kanduka, p. 165'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: krIqanaka.n
+  lemma: krIqanaka
+  pos: n
+  nominal: {stem: krIqanaka, genders: [n]}
+  level: 3
+  topics: [play, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: krIqanaka.n#1
+      hi: खिलौना
+      en: toy, plaything
+      usage: classical
+      examples:
+        - {sa: bAlaH krIqanakena krIqati, hi: बच्चा खिलौने से खेलता है।, en: The child plays with a toy., composed: true}
+      source: {id: vaidya, where: 'krIqanaka, p. 216'}
+      hi_by: sanstok
+      reviewed: false

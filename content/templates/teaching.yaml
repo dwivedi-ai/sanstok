@@ -1,0 +1,61 @@
+title: {hi: "सिखाने वाला पाठ", en: "Teaching text"}
+what:
+  hi: "जो आप जानते हैं उसे इस तरह लिखने के लिए कि कोई अनजान व्यक्ति उससे सीख सके।"
+  en: "For writing down what you know so that a stranger can learn it."
+parts:
+  - id: preliminaries
+    name: "अनुबन्धचतुष्टयम्"
+    title: {hi: "किसके लिए, क्या, क्यों", en: "For whom, what and why"}
+    what:
+      hi: "शुरू में ही बता दीजिए कि यह किसके लिए है, किस विषय पर है, पाठ उस विषय से कैसे जुड़ता है और पढ़कर क्या मिलेगा।"
+      en: "Say at once whom it is for, what it is about, how the text relates to the subject, and what the reader will gain."
+    questions:
+      - {hi: "पढ़ने वाले को पहले से क्या आना चाहिए?", en: "What must the reader already know?"}
+      - {hi: "पढ़कर वह क्या कर सकेगा?", en: "What will they be able to do afterwards?"}
+  - id: terms
+    title: {hi: "शब्दों के अर्थ", en: "Terms"}
+    what:
+      hi: "हर विशेष शब्द को इस्तेमाल करने से पहले समझाइए।"
+      en: "Explain each special word before you use it."
+    questions:
+      - {hi: "कौन-से शब्द आपके लिए आसान, पर नए व्यक्ति के लिए कठिन हैं?", en: "Which words are easy for you but hard for a newcomer?"}
+  - id: steps
+    title: {hi: "एक-एक करके", en: "One thing at a time"}
+    what:
+      hi: "पहले विषयों की सूची दीजिए, फिर उसी क्रम से एक-एक समझाइए।"
+      en: "List the topics first, then take them up one by one in the same order."
+    questions:
+      - {hi: "सबसे पहले क्या समझना ज़रूरी है?", en: "What must be understood first?"}
+      - {hi: "हर बात का एक उदाहरण क्या है?", en: "What is one example of each point?"}
+  - id: doubts
+    title: {hi: "शंका और उत्तर", en: "Doubts and answers"}
+    optional: true
+    what:
+      hi: "पढ़ने वाले के मन का सवाल पूरा लिखिए, फिर उत्तर दीजिए।"
+      en: "Write out the reader's question in full, then answer it."
+    questions:
+      - {hi: "लोग यहाँ आमतौर पर क्या गलत समझते हैं?", en: "What do people usually get wrong here?"}
+  - id: close
+    title: {hi: "सार और नाम", en: "Summary and name"}
+    what:
+      hi: "कुछ पंक्तियों में सार दीजिए, फिर रचना और अपना नाम।"
+      en: "Sum up in a few lines, then name the work and yourself."
+    questions:
+      - {hi: "पूरा पाठ तीन वाक्यों में क्या है?", en: "What is the whole text in three sentences?"}
+tips:
+  - hi: "मूल बात छोटी रखिए और अपनी व्याख्या साथ में अलग से लिखिए। अन्नम्भट्ट ने तर्कसंग्रह और उसकी दीपिका, दोनों खुद लिखीं।"
+    en: "Keep the main text short and write your own explanation beside it. Annambhaṭṭa wrote both the Tarkasaṃgraha and its commentary."
+  - {hi: "किसी ऐसे व्यक्ति से पढ़वाइए जो विषय नहीं जानता।", en: "Have someone read it who does not know the subject."}
+formulas:
+  - part: preliminaries
+    text: "निधाय हृदि विश्वेशं विधाय गुरुवन्दनम् । बालानां सुखबोधाय क्रियते तर्कसंग्रहः ॥"
+    meaning:
+      hi: "विश्व के स्वामी को हृदय में रखकर और गुरु को प्रणाम करके, नए सीखने वाले सहज समझ सकें इसलिए यह तर्कसंग्रह रचा जाता है।"
+      en: "Having set the Lord of all in the heart and saluted the teacher, this digest of reasoning is made so that beginners may understand easily."
+    note:
+      hi: "एक ही श्लोक में वंदना, पाठक, उद्देश्य और रचना का नाम।"
+      en: "One verse holds the homage, the reader, the purpose and the name of the work."
+    source: {id: tarkasamgraha, where: "1"}
+sources:
+  - {id: vedantasara, where: "5–6"}
+  - {id: tarkasamgraha, where: "1–2 and end"}

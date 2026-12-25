@@ -1,0 +1,165 @@
+id: A01
+steps:
+  - kind: explain
+    text:
+      hi: |
+        संस्कृत का पहला सच्चा वाक्य आप अभी लिखेंगे। लिपि आपकी अपनी है, और शब्द भी आधे जाने हुए हैं: पढ़ना, लिखना, हँसना।
+
+        - **अहम्** = मैं
+        - **अहं पठामि** = मैं पढ़ता/पढ़ती हूँ
+        - **अहं लिखामि** = मैं लिखता/लिखती हूँ
+        - **अहं हसामि** = मैं हँसता/हँसती हूँ
+        - **अहं गच्छामि** = मैं जाता/जाती हूँ
+
+        तीन बातें देखिए।
+
+        1. "हूँ" के लिए अलग शब्द नहीं चाहिए। अंत का **-आमि** ही कहता है: मैं।
+        2. बोलने वाला पुरुष हो या स्त्री, क्रिया नहीं बदलती।
+        3. **पठामि** का अर्थ "पढ़ता हूँ" भी है और "पढ़ रहा हूँ" भी।
+      en: |
+        You will write your first true Sanskrit sentence now. The script is your own, and half the words are too: to read, to write, to laugh.
+
+        - **अहम्** = I
+        - **अहं पठामि** = I read
+        - **अहं लिखामि** = I write
+        - **अहं हसामि** = I laugh
+        - **अहं गच्छामि** = I go
+
+        Notice three things.
+
+        1. There is no separate word for "am". The ending **-आमि** itself says "I".
+        2. The verb is the same for a man and a woman.
+        3. **पठामि** means both "I read" and "I am reading".
+  - kind: explain
+    text:
+      hi: |
+        चार छोटे शब्द, जिनसे बात सच्ची बनती है:
+
+        - **अद्य** = आज
+        - **अत्र** = यहाँ
+        - **सदा** = हमेशा
+        - **न** = नहीं; यह क्रिया से ठीक पहले आता है: **अहं न हसामि** = मैं नहीं हँसता/हँसती।
+
+        ### पढ़ने का नियम
+        हिन्दी में हम "आज" के अंत का अ नहीं बोलते। संस्कृत में हर अ बोला जाता है। **अत्र** के अंत में साफ़ "अ" है। अ तभी चुप है जब नीचे हलन्त का चिह्न हो, जैसे **अहम्** में।
+      en: |
+        Four small words that help you say something true:
+
+        - **अद्य** = today
+        - **अत्र** = here
+        - **सदा** = always
+        - **न** = not; it stands right before the verb: **अहं न हसामि** = I do not laugh.
+
+        ### How to read
+        Hindi drops the final "a" of a word like “आज”. Sanskrit speaks every "a". **अत्र** ends in a clear "a". It is silent only under the stroke called halanta, as in **अहम्**.
+  - {kind: example, example: {text: "अद्य अहं पठामि।", meaning: {hi: "आज मैं पढ़ रहा/रही हूँ।", en: "Today I am reading."}, composed: true}}
+  - {kind: example, example: {text: "अहम् अत्र लिखामि।", meaning: {hi: "मैं यहाँ लिखता/लिखती हूँ।", en: "I write here."}, composed: true}}
+  - {kind: example, example: {text: "सदा लिखामि।", meaning: {hi: "मैं हमेशा लिखता/लिखती हूँ।", en: "I always write."}, composed: true}}
+  - kind: explain
+    text:
+      hi: |
+        अंतिम उदाहरण में **अहम्** नहीं है, फिर भी अर्थ पूरा है, क्योंकि **-आमि** में "मैं" मौजूद है। दोनों ढंग सही हैं।
+
+        लिखावट की एक बात: शब्द के अंत का **म्** अगले व्यंजन से पहले बिंदी बन जाता है (**अहं पठामि**), और स्वर से पहले **म्** ही रहता है (**अहम् अत्र**)।
+      en: |
+        The last example has no **अहम्**, yet nothing is missing: **-आमि** already contains "I". Both ways are correct.
+
+        One point of spelling: a final **म्** becomes a dot before a consonant (**अहं पठामि**) and stays **म्** before a vowel (**अहम् अत्र**).
+  - kind: exercise
+    exercise:
+      id: A01-1
+      kind: match
+      prompt: {hi: "शब्द को उसके अर्थ से जोड़िए।", en: "Match each word with its meaning."}
+      options: ["**पठामि**|पढ़ता/पढ़ती हूँ · I read", "**लिखामि**|लिखता/लिखती हूँ · I write", "**हसामि**|हँसता/हँसती हूँ · I laugh", "**गच्छामि**|जाता/जाती हूँ · I go"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "तीन क्रियाएँ हिन्दी जैसी सुनाई देती हैं। जो बचे, वही चौथी है।", en: "Three of the verbs sound like Hindi. The fourth is the one left over."}]
+      skills: [tense.lat.1.s, "word:gam.v1"]
+  - kind: exercise
+    exercise:
+      id: A01-2
+      kind: choose
+      prompt: {hi: "**गच्छामि** में \"मैं\" कहाँ छिपा है?", en: "Where is \"I\" hidden in **गच्छामि**?"}
+      options: ["आरंभ में · at the start", "अंत के **-आमि** में · in the ending **-आमि**", "कहीं नहीं, **अहम्** लिखना ज़रूरी है · nowhere, **अहम्** must be written"]
+      answers: ["1"]
+      hints: [{hi: "**पठामि** और **लिखामि** से मिलाकर देखिए: तीनों में क्या एक-सा है?", en: "Compare **पठामि** and **लिखामि**: what do all three share?"}]
+      skills: [tense.lat.1.s]
+  - kind: exercise
+    exercise:
+      id: A01-3
+      kind: choose
+      prompt: {hi: "**अत्र** को कैसे पढ़ेंगे?", en: "How is **अत्र** read?"}
+      options: ["अंत का अ बोलकर: अ-त्र-अ · with the final a: atra", "अंत का अ छोड़कर, जैसे हिन्दी \"मित्र\" · without it, as Hindi says \"mitr\""]
+      answers: ["0"]
+      hints: [{hi: "क्या अंतिम अक्षर के नीचे हलन्त का चिह्न है?", en: "Is there a halanta stroke under the last letter?"}]
+      skills: [script.final-a]
+  - kind: exercise
+    exercise:
+      id: A01-4
+      kind: type_form
+      prompt: {hi: "**पठामि** = पढ़ता/पढ़ती हूँ। अब इसी ढंग से **हस्** (हँसना) से \"मैं हँसता/हँसती हूँ\" बनाइए, एक शब्द में।", en: "**पठामि** = I read. In the same way, make \"I laugh\" from **हस्** (to laugh), in one word."}
+      answers: ["हसामि"]
+      hints: [{hi: "**हस्** के बाद **-आमि** जोड़िए।", en: "Add **-आमि** to **हस्**."}]
+      skills: [tense.lat.1.s, "word:has.v1"]
+  - kind: exercise
+    exercise:
+      id: A01-5
+      kind: fill
+      prompt: {hi: "आज मैं जा रहा/रही हूँ।", en: "Today I am going."}
+      show: "___ अहं गच्छामि।"
+      answers: ["अद्य"]
+      hints: [{hi: "\"आज\" के लिए कौन-सा शब्द है? उसमें \"द्य\" है।", en: "Which word means \"today\"? It contains \"dya\"."}]
+      skills: ["word:adya.ind"]
+  - kind: exercise
+    exercise:
+      id: A01-6
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मैं यहाँ नहीं लिखता/लिखती।", en: "Build the sentence: I do not write here."}
+      options: ["लिखामि", "न", "अहम्", "अत्र"]
+      answers: ["अहम् अत्र न_लिखामि"]
+      hints: [{hi: "**न** किस शब्द से सटकर रहता है?", en: "Which word does **न** stay close to?"}]
+      explain: {hi: "बाकी शब्द आगे-पीछे हो सकते हैं: **अत्र अहं न लिखामि** भी सही है।", en: "The other words may change places: **अत्र अहं न लिखामि** is also correct."}
+      skills: [syntax.negation]
+  - kind: exercise
+    exercise:
+      id: A01-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अद्य अहं न गच्छामि।"
+      answers: ["hi:आज मैं नहीं जाता", "hi:आज मैं नहीं जाती", "hi:आज मैं नहीं जा रहा हूँ", "hi:आज मैं नहीं जा रही हूँ", "en:Today I do not go", "en:Today I am not going", "en:I am not going today"]
+      hints: [{hi: "पहला शब्द समय बताता है, **न** निषेध।", en: "The first word tells the time; **न** denies."}]
+      skills: [syntax.negation, "word:gam.v1"]
+  - kind: exercise
+    exercise:
+      id: A01-8
+      kind: to_sanskrit
+      prompt: {hi: "मैं हमेशा पढ़ता/पढ़ती हूँ।", en: "I always read."}
+      answers: ["[अहम्] सदा पठामि"]
+      hints: [{hi: "\"हमेशा\" दो अक्षरों का शब्द है और \"स\" से शुरू होता है।", en: "\"Always\" is a word of two syllables that begins with \"s\"."}]
+      skills: [tense.lat.1.s, "word:sadA.ind"]
+  - kind: exercise
+    exercise:
+      id: A01-9
+      kind: to_sanskrit
+      prompt: {hi: "आज मैं यहाँ लिखता/लिखती हूँ।", en: "Today I write here."}
+      answers: ["अद्य [अहम्] अत्र लिखामि"]
+      hints: [{hi: "पहले समय, फिर जगह, अंत में क्रिया। दूसरा क्रम भी चलेगा।", en: "Time first, then place, the verb last. Another order is fine too."}]
+      skills: [tense.lat.1.s, "word:atra.ind"]
+  - kind: exercise
+    exercise:
+      id: A01-10
+      kind: fix
+      prompt: {hi: "एक शब्द हिन्दी के ढंग से फ़ालतू है। वाक्य सुधारिए: मैं पढ़ता/पढ़ती हूँ। (**अस्मि** = हूँ)", en: "One word is extra, a Hindi habit. Repair the sentence: I read. (**अस्मि** = am)"}
+      show: "अहं पठामि अस्मि।"
+      answers: ["[अहम्] पठामि"]
+      hints: [{hi: "हिन्दी का \"हूँ\" यहाँ किस शब्द में घुस आया है?", en: "Which word has crept in for Hindi \"hūṃ\"?"}]
+      explain: {hi: "**पठामि** में \"हूँ\" पहले से है।", en: "**पठामि** already contains the \"am\"."}
+      skills: [tense.lat.1.s]
+  - kind: write
+    text:
+      hi: "अब अपनी बात। नीचे के शब्दों में से चुनिए और वही लिखिए जो आज सच है: **अद्य**, **अत्र**, **सदा**, **न**, और चार क्रियाएँ।"
+      en: "Now your own words. Choose from these and write only what is true today: **अद्य**, **अत्र**, **सदा**, **न**, and the four verbs."
+    exercise:
+      id: A01-11
+      kind: free_write
+      prompt: {hi: "अपने बारे में दो या तीन सच्चे वाक्य लिखिए।", en: "Write two or three true sentences about yourself."}
+      skills: [tense.lat.1.s, write.day]

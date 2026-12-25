@@ -1,0 +1,171 @@
+id: B07
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **करोति** सबसे काम की क्रिया है, और उसके रूप थोड़े टेढ़े हैं। "कर-", "कुर्-" और "कुरु-" तीन चेहरे हैं।
+
+        | | एक | दो | कई |
+        |---|---|---|---|
+        | मैं | **करोमि** | **कुर्वः** | **कुर्मः** |
+        | तुम | **करोषि** | **कुरुथः** | **कुरुथ** |
+        | वह | **करोति** | **कुरुतः** | **कुर्वन्ति** |
+
+        आज्ञा में: **कुरु** = करो, **करोतु** = कीजिए।
+
+        एकवचन में "करो-" है, बाकी में "कुर्-"। **कुर्वन्ति** को अलग से याद रखिए।
+      en: |
+        **करोति** is the most useful verb of all, and its forms are a little crooked. It shows three faces: karo-, kuru- and kurv-.
+
+        | | One | Two | Several |
+        |---|---|---|---|
+        | I, we | **करोमि** | **कुर्वः** | **कुर्मः** |
+        | you | **करोषि** | **कुरुथः** | **कुरुथ** |
+        | he, they | **करोति** | **कुरुतः** | **कुर्वन्ति** |
+
+        For requests: **कुरु** = do!, **करोतु** = please do.
+
+        The singular has karo-, the rest has kur-. Learn **कुर्वन्ति** by itself.
+  - kind: explain
+    text:
+      hi: |
+        ### "करना" कब छोड़ें
+        हिन्दी में बहुत-सी क्रियाएँ "करना" से बनती हैं: चिंतन करना, रचना करना, स्मरण करना। संस्कृत में इनके लिए अपनी-अपनी क्रिया है, और वही वाक्य को बल देती है।
+
+        | हिन्दी | सटीक क्रिया |
+        |---|---|
+        | चिंतन करता है, सोचता है | **चिन्तयति** |
+        | कहता है, सुनाता है | **कथयति** |
+        | रचना करता है, बनाता है | **रचयति** |
+        | गिनती करता है, गिनता है | **गणयति** |
+        | स्मरण करता है | **स्मरति** |
+        | रक्षा करता है | **रक्षति** |
+        | अध्ययन करता है | **पठति** |
+
+        **-अयति** वाली क्रियाएँ **पठति** की तरह चलती हैं: **चिन्तयामि**, **चिन्तयसि**, **चिन्तयन्ति**। भूत में: **चिन्तितम्** = सोचा, **कथितम्** = कहा, **रचितम्** = रचा, **गणितम्** = गिना।
+
+        **चिन्तनम्** = चिंतन और **स्मरणम्** = स्मरण जैसे शब्दों के साथ **करोति** गलत नहीं है, केवल ढीला है। **करोति** वहाँ रखिए जहाँ सचमुच "करना" ही कहना हो: **कार्यं करोति**, **प्रयत्नं करोति**।
+
+        - **प्रयत्नः** = प्रयत्न, **निश्चयः** = निश्चय, **अध्ययनम्** = अध्ययन
+        - **भवति** = होता है; बनता है। भूत में **भूतम्** = हुआ।
+      en: |
+        ### When to leave out "do"
+        Hindi builds a great many verbs with "do": to do thinking, to do composition, to do remembering. Sanskrit has a verb of its own for each, and that verb gives the sentence its strength.
+
+        | Meaning | The exact verb |
+        |---|---|
+        | thinks | **चिन्तयति** |
+        | tells, relates | **कथयति** |
+        | composes, makes | **रचयति** |
+        | counts | **गणयति** |
+        | remembers | **स्मरति** |
+        | protects | **रक्षति** |
+        | studies | **पठति** |
+
+        Verbs in **-अयति** go like **पठति**: **चिन्तयामि**, **चिन्तयसि**, **चिन्तयन्ति**. In the past: **चिन्तितम्** = thought, **कथितम्** = told, **रचितम्** = composed, **गणितम्** = counted.
+
+        With nouns such as **चिन्तनम्** = thinking and **स्मरणम्** = remembering, **करोति** is not wrong, only slack. Keep **करोति** for places where you really mean "do" or "make": **कार्यं करोति**, **प्रयत्नं करोति**.
+
+        - **प्रयत्नः** = effort, **निश्चयः** = resolve, decision, **अध्ययनम्** = study
+        - **भवति** = becomes, happens, is. In the past **भूतम्** = became, happened.
+  - {kind: example, example: {text: "सा कथाः रचयति, बालकेभ्यः च कथयति।", meaning: {hi: "वह कहानियाँ रचती है और बच्चों को सुनाती है।", en: "She makes up stories and tells them to the children."}, composed: true}}
+  - {kind: example, example: {text: "कृषकाः परिश्रमं कुर्वन्ति।", meaning: {hi: "किसान मेहनत करते हैं।", en: "Farmers work hard."}, composed: true}}
+  - {kind: example, example: {text: "परिश्रमेण जनः पण्डितः भवति।", meaning: {hi: "मेहनत से मनुष्य विद्वान बनता है। (**पण्डितः** = विद्वान)", en: "By hard work a person becomes learned. (**पण्डितः** = learned person)"}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B07-1
+      kind: match
+      prompt: {hi: "कर्ता को क्रिया से जोड़िए।", en: "Match the subject with the verb."}
+      options: ["**अहम्**|**करोमि**", "**वयम्**|**कुर्मः**", "**यूयम्**|**कुरुथ**", "**सः**|**करोति**", "**ते सर्वे**|**कुर्वन्ति**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "अंत वही हैं जो **पठति** में थे। केवल आगे का हिस्सा बदलता है।", en: "The endings are those of **पठति**. Only the front part changes."}]
+      skills: [verb.kf]
+  - kind: exercise
+    exercise:
+      id: B07-2
+      kind: type_form
+      prompt: {hi: "एक से कई: \"करता है\" से \"करते हैं\"।", en: "From one to many: \"does\" to \"they do\"."}
+      show: "करोति"
+      answers: ["कुर्वन्ति"]
+      hints: [{hi: "आरंभ में \"कुर्\" आता है और बीच में व।", en: "It begins with kur, and a v follows."}]
+      skills: [verb.kf]
+  - kind: exercise
+    exercise:
+      id: B07-3
+      kind: type_form
+      prompt: {hi: "\"वह सोचता है\" से \"हम सोचते हैं\"।", en: "From \"he thinks\" to \"we think\"."}
+      show: "चिन्तयति"
+      answers: ["चिन्तयामः"]
+      hints: [{hi: "**पठति** से \"हम\" कैसे बना था? वही यहाँ।", en: "How did you make \"we\" from **पठति**? Do the same."}]
+      skills: [verb.gana10, "word:cint.v10"]
+  - kind: exercise
+    exercise:
+      id: B07-4
+      kind: choose
+      prompt: {hi: "\"वह अपने गाँव का स्मरण करता है\": सबसे चुस्त वाक्य चुनिए।", en: "\"He remembers his village\": choose the tightest sentence."}
+      options: ["**सः ग्रामस्य स्मरणं करोति**", "**सः ग्रामं स्मरति**"]
+      answers: ["1"]
+      hints: [{hi: "कौन-सा वाक्य \"करना\" के बिना काम चला लेता है?", en: "Which one manages without \"do\"?"}]
+      explain: {hi: "पहला वाक्य भी शुद्ध है। दूसरा छोटा और सीधा है।", en: "The first is correct too. The second is shorter and more direct."}
+      skills: [hindi.karna]
+  - kind: exercise
+    exercise:
+      id: B07-5
+      kind: fix
+      prompt: {hi: "क्रिया का रूप गलत है। सुधारिए: हम प्रयत्न करते हैं।", en: "The verb form is wrong. Repair: We make an effort."}
+      show: "वयं प्रयत्नं करोमः।"
+      answers: ["वयं प्रयत्नं कुर्मः"]
+      hints: [{hi: "\"करो-\" केवल एकवचन में रहता है।", en: "karo- belongs to the singular only."}]
+      skills: [verb.kf, "word:prayatna.n"]
+  - kind: exercise
+    exercise:
+      id: B07-6
+      kind: fill
+      prompt: {hi: "शिक्षक एक कहानी सुनाता है।", en: "The teacher tells a story."}
+      show: "शिक्षकः कथां ___।"
+      answers: ["कथयति"]
+      hints: [{hi: "क्रिया \"कथा\" की बहन है।", en: "The verb is a sister of the word for story."}]
+      skills: ["word:kaT.v10", hindi.karna]
+  - kind: exercise
+    exercise:
+      id: B07-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: बालक रात को तारे गिनता है।", en: "Build the sentence: The boy counts the stars at night."}
+      options: ["गणयति", "नक्षत्राणि", "रात्रौ", "बालकः"]
+      answers: ["बालकः रात्रौ नक्षत्राणि गणयति"]
+      hints: [{hi: "कौन, कब, क्या, क्रिया।", en: "Who, when, what, verb."}]
+      skills: ["word:gaR.v10", case.2.p]
+  - kind: exercise
+    exercise:
+      id: B07-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "त्वं किं करोषि? अहं चिन्तयामि। चिन्तया किं भवति? कार्यं कुरु।"
+      answers: ["hi:तुम क्या करते हो? मैं सोचता हूँ। चिंता से क्या होता है? काम करो।", "hi:तुम क्या कर रहे हो? मैं सोच रही हूँ। चिंता से क्या होगा? काम करो।", "en:What are you doing? I am thinking. What comes of worrying? Do the work.", "en:What are you doing? I am thinking. What happens by worry? Do your work."]
+      hints: [{hi: "**चिन्तया** में **चिन्ता** की विभक्ति पहचानिए।", en: "Find the case of **चिन्ता** in **चिन्तया**."}]
+      skills: [verb.kf, "word:BU.v1", case.3.s]
+  - kind: exercise
+    exercise:
+      id: B07-9
+      kind: to_sanskrit
+      prompt: {hi: "वे (पुरुष) देश की रक्षा करते हैं।", en: "They protect the country."}
+      answers: ["ते देशं रक्षन्ति", "ते देशस्य_रक्षां कुर्वन्ति"]
+      hints: [{hi: "\"रक्षा करना\" के लिए एक ही शब्द की क्रिया है। तब देश कर्म होगा।", en: "There is one verb for \"protect\". The country is then its object."}]
+      skills: [hindi.karna, "word:rakz.v1", tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: B07-10
+      kind: to_sanskrit
+      prompt: {hi: "मैं रोज़ सुबह अध्ययन करता/करती हूँ।", en: "I study every morning."}
+      answers: ["[अहं] प्रतिदिनं प्रातः (पठामि/अध्ययनं_करोमि)"]
+      hints: [{hi: "दोनों तरह से कह सकते हैं; एक शब्द वाला ढंग चुस्त है।", en: "It can be said in two ways; the one with a single verb is tighter."}]
+      skills: [hindi.karna, "word:aDyayana.n"]
+  - kind: write
+    text:
+      hi: "आप अपने काम में दिन भर क्या-क्या करते हैं? लिखते समय हर **करोति** पर रुककर पूछिए: क्या इसके लिए अपनी क्रिया है?"
+      en: "What do you do in the course of a working day? At every **करोति**, stop and ask whether there is a verb of its own for it."
+    exercise:
+      id: B07-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए, जिनमें **करोति** का कोई रूप अधिक से अधिक दो बार आए।", en: "Write six sentences with at most two forms of **करोति**."}
+      skills: [hindi.karna, verb.gana10]

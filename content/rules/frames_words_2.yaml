@@ -1,0 +1,789 @@
+# Case frames of adjectives and nouns.
+# Source: docs/research_notes/How to write correct Sanskrit/06, sections 3, 5 and 6.
+- id: priya.adj
+  same: [vallaBa.adj]
+  means:
+    hi: प्यारा
+    en: dear to
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसका प्यारा?
+        en: to whom?
+      status: rule
+  examples:
+    - sa: प्रकृत्यैव प्रिया सीता रामस्यासीत्
+      hi: सीता स्वभाव से ही राम को प्यारी थीं
+      en: Sita was by nature dear to Rama
+      source: apte §106
+  sources: [apte §106, speijer §129]
+
+- id: vipriya.adj
+  same: [anukUla.adj, pratikUla.adj]
+  means:
+    hi: अप्रिय; अनुकूल; प्रतिकूल
+    en: unpleasant; favourable; adverse to
+  frames:
+    - role: relation
+      cases: [6]
+      ask: to_which
+      status: rule
+  examples:
+    - sa: आत्मनः प्रतिकूलानि परेषां न समाचरेत्
+      hi: जो अपने को बुरा लगे, वह दूसरों के साथ न करे
+      en: one should not do to others what is unpleasant to oneself
+      source: speijer §129
+  sources: [speijer §129]
+
+- id: sadfSa.adj
+  same: [tulya.adj, sama.adj, samAna.adj]
+  means:
+    hi: जैसा, बराबर
+    en: like, equal to
+  rules: ["2.3.72"]
+  frames:
+    - role: relation
+      cases: [3, 6]
+      ask:
+        hi: किसके जैसा?
+        en: like whom?
+      status: rule
+  examples:
+    - sa: तुल्यो देवदत्तेन
+      hi: देवदत्त के बराबर
+      en: equal to Devadatta
+      source: kashika 2.3.72
+    - sa: तुल्यो देवदत्तस्य
+      hi: देवदत्त के बराबर
+      en: equal to Devadatta
+      source: kashika 2.3.72
+  sources: [kashika 2.3.72, apte §117, speijer §61]
+
+- id: tulA.n
+  same: [upamA.n]
+  means:
+    hi: तुलना, उपमा
+    en: comparison
+  rules: ["2.3.72"]
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किससे?
+        en: with whom?
+      status: rule
+    - role: relation
+      cases: [3]
+      ask:
+        hi: किससे?
+        en: with whom?
+      status: disputed
+      note:
+        hi: पाणिनि तृतीया नहीं मानते, पर कालिदास और माघ लिखते हैं
+        en: Panini bars the instrumental, but Kalidasa and Magha use it
+  examples:
+    - sa: कृष्णस्य तुला नास्ति
+      hi: कृष्ण की कोई तुलना नहीं
+      en: there is no comparison to Krishna
+      source: kashika 2.3.72
+  sources: [kashika 2.3.72, apte §117, kale §860]
+
+- id: anurUpa.adj
+  same: [ucita.adj, yogya.adj]
+  means:
+    hi: योग्य, उचित
+    en: worthy of, fitting
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसके योग्य?
+        en: of whom?
+      status: rule
+  examples:
+    - sa: नैतद् अनुरूपं भवतः
+      hi: यह आपके योग्य नहीं
+      en: this is not worthy of you
+      source: apte §117
+  sources: [apte §117, speijer §129]
+
+- id: yukta.adj#fit
+  same: [upapanna.adj]
+  means:
+    hi: उचित
+    en: fit for, proper in
+  frames:
+    - role: other
+      cases: [7, 6]
+      ask:
+        hi: किसके लिए उचित?
+        en: for whom?
+      status: rule
+  examples:
+    - sa: युक्तरूपम् इदं त्वयि
+      hi: यह तुम्हें शोभा देता है
+      en: this befits you
+      source: apte §96
+  sources: [apte §96, speijer §129]
+
+- id: yukta.adj
+  same: [sahita.adj, samAyukta.adj, sanATa.adj]
+  means:
+    hi: से युक्त, के साथ
+    en: endowed with
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  examples:
+    - sa: समायुक्तो ऽप्य् अर्थैः
+      hi: धन से युक्त होकर भी
+      en: though possessed of wealth
+      source: kale §818
+  sources: [kale §818, speijer §198]
+
+- id: hIna.adj
+  same: [rahita.adj, viyukta.adj]
+  means:
+    hi: से रहित, के बिना
+    en: without, lacking
+  frames:
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किससे रहित?
+        en: without what?
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किससे रहित?
+        en: without what?
+      status: attested
+  examples:
+    - sa: अर्थेन हीनः
+      hi: धन से रहित
+      en: without money
+      source: kale §818
+  sources: [kale §818, speijer §62]
+
+- id: hIna.adj#than
+  same: [aDika.adj]
+  means:
+    hi: (किसी से) घटकर; बढ़कर
+    en: inferior; superior to someone
+  frames:
+    - role: source
+      cases: [5]
+      ask: than_whom
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किस बात में?
+        en: in what respect?
+      status: rule
+    - role: source
+      cases: [7]
+      ask: than_whom
+      status: attested
+      note:
+        hi: अधिक के साथ
+        en: with adhika
+  examples:
+    - sa: अयम् अपरस्माद् बलेन हीनो ऽधिको वा
+      hi: यह दूसरे से बल में कम है या अधिक
+      en: he is weaker or stronger than the other
+      source: kale §863
+  sources: [kale §863, kaumudi 2.3.7]
+
+- id: pUrRa.adj
+  means:
+    hi: भरा हुआ
+    en: full of
+  frames:
+    - role: instrument
+      cases: [3, 6]
+      ask:
+        hi: किससे भरा?
+        en: of what?
+      status: rule
+  sources: [speijer §123, speijer §124]
+
+- id: tfpta.adj
+  means:
+    hi: तृप्त
+    en: sated with
+  rules: ["2.3.50"]
+  frames:
+    - role: instrument
+      cases: [6, 3]
+      ask: with_what
+      status: rule
+  examples:
+    - sa: फलानां तृप्तः
+      hi: फलों से तृप्त
+      en: sated with fruit
+      source: kaumudi 2.3.50
+  sources: [kaumudi 2.3.50, speijer §123]
+
+- id: samarTa.adj
+  same: [praBu.adj, Sakta.adj, paryApta.adj]
+  means:
+    hi: (किसी के लिए) काफ़ी, टक्कर का
+    en: a match for, sufficient for
+  rules: ["2.3.16"]
+  frames:
+    - role: recipient
+      cases: [4, 6]
+      ask: for_whom
+      status: rule
+  examples:
+    - sa: शक्तो मल्लो मल्लाय
+      hi: पहलवान पहलवान की टक्कर का है
+      en: one wrestler is a match for another
+      source: kashika 2.3.16
+  sources: [kashika 2.3.16, kaumudi 2.3.16]
+
+- id: Sakta.adj#able
+  same: [asamarTa.adj]
+  means:
+    hi: (काम में) समर्थ; असमर्थ
+    en: able to; unable to
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस काम में?
+        en: to do what?
+      status: attested
+      note:
+        hi: '-तुम् भी ठीक है: समर्थो भोक्तुम्'
+        en: 'the infinitive is also right: samartho bhoktum'
+  sources: [speijer §146]
+
+- id: hita.adj
+  means:
+    hi: भला, हितकर
+    en: good for
+  rules: ["2.3.73"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसके लिए?
+        en: for whom?
+      status: rule
+    - role: recipient
+      cases: [7, 6]
+      ask:
+        hi: किसके लिए?
+        en: for whom?
+      status: attested
+  examples:
+    - sa: हितम् आमयाविने
+      hi: रोगी के लिए हितकर
+      en: good for a sick man
+      source: apte §66
+  sources: [apte §66, kashika 2.3.73]
+
+- id: suKa.n
+  same: [Badra.n, kuSala.n, Ayuzya.n]
+  means:
+    hi: (आशीर्वाद में) सुख, कुशल
+    en: welfare to (in blessings)
+  rules: ["2.3.73"]
+  frames:
+    - role: recipient
+      cases: [4, 6]
+      ask:
+        hi: किसका?
+        en: to whom?
+      status: rule
+  examples:
+    - sa: कुशलं देवदत्ताय भूयात्
+      hi: देवदत्त का कुशल हो
+      en: may Devadatta be well
+      source: kashika 2.3.73
+  sources: [kashika 2.3.73]
+
+- id: kuSala.adj
+  same: [nipuRa.adj, pawu.adj, pravIRa.adj, paRqita.adj, SORqa.adj]
+  means:
+    hi: कुशल, निपुण
+    en: skilled in
+  rules: ["2.3.40"]
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस काम में?
+        en: in what?
+      status: rule
+    - role: other
+      cases: [6]
+      ask:
+        hi: किस काम में?
+        en: in what?
+      status: attested
+      note:
+        hi: कुशल और आयुक्त में, जब लगन का भाव हो
+        en: with kuśala and āyukta, in the sense of devotion
+  examples:
+    - sa: रामो ऽक्षद्यूते निपुणः
+      hi: राम पासों के खेल में निपुण है
+      en: Rama is good at dice
+      source: apte §100
+  sources: [apte §100, kashika 2.3.40]
+
+- id: Ayukta.adj
+  means:
+    hi: लगा हुआ
+    en: devoted to
+  rules: ["2.3.40"]
+  frames:
+    - role: other
+      cases: [7, 6]
+      ask:
+        hi: किस काम में?
+        en: to what?
+      status: rule
+  sources: [kashika 2.3.40]
+
+- id: DUrta.adj
+  same: [kitava.adj]
+  means:
+    hi: चालाक, धूर्त
+    en: a rogue at
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस काम में?
+        en: at what?
+      status: rule
+  sources: [apte §100]
+
+- id: vyApfta.adj
+  same: [Asakta.adj, vyagra.adj, tatpara.adj]
+  means:
+    hi: लगा हुआ, व्यस्त
+    en: busy with, intent on
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस काम में?
+        en: with what?
+      status: rule
+  examples:
+    - sa: गृहकर्मणि व्यापृता
+      hi: घर के काम में लगी हुई
+      en: busy with housework
+      source: apte §100
+  sources: [apte §100]
+
+- id: prasita.adj
+  same: [utsuka.adj]
+  means:
+    hi: उत्सुक, लगा हुआ
+    en: eager for
+  rules: ["2.3.44"]
+  frames:
+    - role: other
+      cases: [7, 3]
+      ask: for_what
+      status: rule
+  examples:
+    - sa: निद्रायाम् उत्सुकः
+      hi: नींद के लिए उत्सुक
+      en: eager for sleep
+      source: kashika 2.3.44
+  sources: [kashika 2.3.44, apte §100]
+
+- id: sADu.adj
+  same: [asADu.adj]
+  means:
+    hi: (किसी के प्रति) भला; बुरा
+    en: good; bad towards
+  rules: ["2.3.43"]
+  frames:
+    - role: other
+      cases: [7]
+      ask: toward_whom
+      status: rule
+      note:
+        hi: 'प्रति के साथ द्वितीया: मातरं प्रति'
+        en: 'with prati, the accusative: mātaraṃ prati'
+  examples:
+    - sa: मातरि साधुः
+      hi: माता के प्रति भला
+      en: good to his mother
+      source: kashika 2.3.43
+  sources: [kashika 2.3.43]
+
+- id: anurakta.adj
+  means:
+    hi: अनुरक्त, प्रेम रखने वाला
+    en: devoted to
+  frames:
+    - role: other
+      cases: [7]
+      ask: toward_whom
+      status: rule
+    - role: other
+      cases: [2]
+      ask: toward_whom
+      status: attested
+  examples:
+    - sa: देवे चन्द्रगुप्ते दृढम् अनुरक्ताः प्रकृतयः
+      hi: प्रजा महाराज चन्द्रगुप्त से दृढ़ प्रेम रखती है
+      en: the subjects are firmly loyal to Chandragupta
+      source: apte §94
+  sources: [apte §94]
+
+- id: rata.adj
+  same: [nirata.adj, Bakta.adj]
+  means:
+    hi: लगा हुआ, भक्त
+    en: delighting in, devoted to
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किसमें?
+        en: in or to what?
+      status: rule
+  sources: [speijer §148]
+
+- id: aDItin.adj
+  same: [gfhItin.adj]
+  means:
+    hi: पढ़ चुका, पारंगत
+    en: well read in, having mastered
+  rules: ["2.3.36"]
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस विषय में?
+        en: in what?
+      status: rule
+  examples:
+    - sa: अधीती चतुर्ष्व् आम्नायेषु
+      hi: चारों वेदों में पारंगत
+      en: versed in the four Vedas
+      source: apte §99
+  sources: [apte §99, kashika 2.3.36]
+
+- id: aBijYa.adj
+  same: [anaBijYa.adj, kovida.adj]
+  means:
+    hi: जानने वाला; न जानने वाला
+    en: knowing; ignorant of
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसका?
+        en: of what?
+      status: rule
+    - role: relation
+      cases: [7]
+      ask:
+        hi: किसका?
+        en: of what?
+      status: attested
+  examples:
+    - sa: अनभिज्ञो गुणानाम्
+      hi: गुणों को न पहचानने वाला
+      en: not appreciating merits
+      source: apte §113
+  sources: [apte §113, speijer §124]
+
+- id: svAmin.n
+  same: [ISvara.n, aDipati.n, dAyAda.n, sAkzin.n, pratiBU.n, prasUta.adj]
+  means:
+    hi: स्वामी; उत्तराधिकारी; साक्षी; ज़ामिन
+    en: owner, lord; heir; witness; surety of
+  rules: ["2.3.39"]
+  frames:
+    - role: relation
+      cases: [6, 7]
+      ask: whose
+      status: rule
+  examples:
+    - sa: गवां स्वामी
+      hi: गायों का स्वामी
+      en: owner of cows
+      source: kashika 2.3.39
+    - sa: गोषु स्वामी
+      hi: गायों का स्वामी
+      en: owner of cows
+      source: kashika 2.3.39
+  sources: [kashika 2.3.39]
+
+- id: Ayatta.adj
+  means:
+    hi: (किसी के) अधीन
+    en: dependent on
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसके?
+        en: on whom?
+      status: rule
+  sources: [speijer §124]
+
+- id: anaGa.adj
+  same: [anfRa.adj]
+  means:
+    hi: (किसी के प्रति) निर्दोष; ऋणमुक्त
+    en: guiltless towards; free of debt to
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसके प्रति?
+        en: towards whom?
+      status: rule
+  examples:
+    - sa: पितॄणाम् अनृणः
+      hi: पितरों के ऋण से मुक्त
+      en: free of his debt to the ancestors
+      source: speijer §129
+  sources: [speijer §129]
+
+- id: anya.pron
+  same: [anya.adj, itara.pron, itara.adj, Binna.adj, vilakzaRa.adj, para.adj]
+  means:
+    hi: (किसी से) अलग, दूसरा
+    en: other than, different from
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  examples:
+    - sa: अन्यो देवदत्तात्
+      hi: देवदत्त से अलग कोई दूसरा
+      en: someone other than Devadatta
+      source: kashika 2.3.29
+  sources: [kashika 2.3.29, apte §81]
+
+- id: pUrva.adj
+  same: [uttara.adj, para.adj#later]
+  means:
+    hi: (किसी से) पहला; अगला
+    en: earlier; later than
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+      note:
+        hi: 'किसी चीज़ का ही भाग हो तो षष्ठी: पूर्वं कायस्य'
+        en: 'for a part of the thing itself, the genitive: pūrvaṃ kāyasya'
+  examples:
+    - sa: चैत्रात् पूर्वः फाल्गुनः
+      hi: फाल्गुन चैत्र से पहले आता है
+      en: Phalguna comes before Chaitra
+      source: kaumudi 2.3.29
+  sources: [kaumudi 2.3.29]
+
+- id: anUna.adj
+  means:
+    hi: (किसी से) कम नहीं
+    en: not inferior to
+  frames:
+    - role: source
+      cases: [5]
+      ask: than_whom
+      status: rule
+  sources: [apte §74]
+
+- id: sukara.adj
+  same: [duzkara.adj, sulaBa.adj, durlaBa.adj]
+  means:
+    hi: (किसी के लिए) आसान; कठिन
+    en: easy; hard (for someone)
+  rules: ["2.3.69"]
+  frames:
+    - role: agent
+      cases: [3, 6]
+      ask: for_whom
+      status: rule
+      note:
+        hi: नियम तृतीया का है; साहित्य में षष्ठी भी बहुत मिलती है
+        en: the rule is the instrumental; the genitive is frequent in literature
+  examples:
+    - sa: नेयं मम मही दुर्लभा
+      hi: यह धरती मेरे लिए दुर्लभ नहीं
+      en: this earth is not hard for me to win
+      source: speijer §129
+  sources: [kashika 2.3.69, speijer §129]
+
+- id: dUra.adj
+  same: [vidUra.adj, Asanna.adj, antika.adj]
+  means:
+    hi: दूर; पास
+    en: far from; close to
+  rules: ["2.3.34"]
+  frames:
+    - role: source
+      cases: [5, 6]
+      ask: from_what
+      status: rule
+  examples:
+    - sa: प्रत्यासन्नो माधवीमण्डपस्य
+      hi: माधवी-मण्डप के पास
+      en: close to the Madhavi bower
+      source: kale §849
+  sources: [kale §849, kashika 2.3.34]
+
+- id: vimuKa.adj
+  means:
+    hi: विमुख
+    en: averse to
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किससे?
+        en: to whom?
+      status: rule
+  examples:
+    - sa: क एवं विमुखो ऽस्माकम्
+      hi: हमसे इतना विमुख कौन है?
+      en: who is so averse to us?
+      source: speijer §129
+  sources: [speijer §129]
+
+- id: kAmuka.adj
+  means:
+    hi: कामी, चाहने वाला
+    en: lusting after
+  rules: ["2.3.69"]
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसका?
+        en: after whom?
+      status: rule
+  examples:
+    - sa: लक्ष्म्याः कामुकः
+      hi: लक्ष्मी को चाहने वाला
+      en: desirous of Lakshmi
+      source: kaumudi 2.3.69
+  sources: [kaumudi 2.3.69]
+
+- id: didfkzu.adj
+  same: [cikIrzu.adj]
+  means:
+    hi: देखना चाहने वाला; करना चाहने वाला
+    en: wanting to see; wanting to do
+  rules: ["2.3.69"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      status: rule
+  examples:
+    - sa: हरिं दिदृक्षुः
+      hi: हरि को देखना चाहने वाला
+      en: wanting to see Hari
+      source: kaumudi 2.3.69
+  sources: [kaumudi 2.3.69]
+
+- id: sneha.n
+  same: [viSvAsa.n, aBilAza.n, Adara.n, yatna.n, anukampA.n]
+  means:
+    hi: स्नेह; विश्वास; चाह; आदर; यत्न; दया
+    en: affection; trust; desire; respect; effort; pity
+  frames:
+    - role: other
+      cases: [7]
+      ask: toward_whom
+      status: rule
+  sources: [kale §874, apte §93, apte §98, speijer §146, speijer §43]
+
+- id: spfhA.n
+  means:
+    hi: चाह
+    en: longing
+  frames:
+    - role: other
+      cases: [7]
+      ask: for_what
+      status: rule
+    - role: other
+      cases: [4]
+      ask: for_what
+      status: attested
+  sources: [apte §62]
+
+- id: prayojana.n
+  same: [kArya.n, arTa.n]
+  means:
+    hi: काम, ज़रूरत
+    en: need of, use for
+  frames:
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किस चीज़ की ज़रूरत?
+        en: of what?
+      status: rule
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसको?
+        en: who needs it?
+      status: rule
+  examples:
+    - sa: देवपादानां सेवकैर् न प्रयोजनम्
+      hi: महाराज को सेवकों की ज़रूरत नहीं
+      en: Your Majesty has no need of servants
+      source: apte §59
+  sources: [apte §59, kaumudi 2.3.23]
+
+- id: kAraRa.n
+  means:
+    hi: कारण
+    en: cause
+  frames:
+    - role: other
+      cases: [7, 6]
+      ask:
+        hi: किस बात का?
+        en: of what?
+      status: rule
+  examples:
+    - sa: वृद्धौ क्षये कारणम्
+      hi: बढ़ने और घटने का कारण
+      en: cause of growth and decay
+      source: apte §95
+  sources: [apte §95]
+
+- id: viSeza.n
+  same: [antara.n]
+  means:
+    hi: अन्तर, फ़र्क
+    en: difference
+  frames:
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किन-किनका?
+        en: between whom?
+      status: rule
+      note:
+        hi: दोनों षष्ठी में
+        en: both in the genitive
+  sources: [apte §106]

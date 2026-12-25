@@ -1,0 +1,163 @@
+# Sources of the rule cards, case frames and false friends.
+# `where` in a citation is a sutra number, a section (§) or a page of the source named here.
+# "cited only": the source is named as evidence for a fact; none of its wording is copied.
+sutrapatha:
+  label: Pāṇini, Aṣṭādhyāyī, sūtra text (with Vidyut's data)
+  url: https://github.com/ambuda-org/vidyut
+  licence: ancient text; Vidyut data MIT
+kashika:
+  label: Kāśikāvṛtti of Jayāditya and Vāmana, by sūtra number
+  url: https://ashtadhyayi.com/sutraani/
+  licence: ancient text; read on ashtadhyayi.com (free to use with credit)
+kaumudi:
+  label: Siddhāntakaumudī of Bhaṭṭoji Dīkṣita, by sūtra number
+  url: https://ashtadhyayi.com/sutraani/
+  licence: old text, out of copyright; read on ashtadhyayi.com (free to use with credit)
+varttika:
+  label: Vārttikas of Kātyāyana, as quoted under the sūtra
+  url: https://ashtadhyayi.com/sutraani/
+  licence: ancient text
+ganapatha:
+  label: Gaṇapāṭha, the word lists that belong to the sūtras
+  url: https://raw.githubusercontent.com/ashtadhyayi-com/data/master/ganapath/data.txt
+  licence: ancient text
+balamanorama:
+  label: Bālamanoramā of Vāsudeva Dīkṣita, by sūtra number
+  url: https://ashtadhyayi.com/sutraani/
+  licence: old text, out of copyright
+paribhasha:
+  label: Paribhāṣās, the interpretive maxims of the grammarians
+  url: https://ashtadhyayi.com/sutraani/
+  licence: ancient text
+prayoga:
+  label: Verses by classical authors, listed as examples for verbs on ashtadhyayi.com
+  url: https://github.com/ashtadhyayi-com/data
+  licence: ancient texts; list free to use with credit to ashtadhyayi.com
+dhatu_data:
+  label: Verb root data of ashtadhyayi.com (transitivity, meanings, prefixes)
+  url: https://github.com/ashtadhyayi-com/data
+  licence: free to use with credit to ashtadhyayi.com
+speijer:
+  label: J. S. Speijer, Sanskrit Syntax, 1886, by section
+  url: https://archive.org/details/SanskritSyntaxSpeijerOCR
+  licence: out of copyright
+apte:
+  label: V. S. Apte, The Student's Guide to Sanskrit Composition, by section
+  url: https://archive.org/details/StudentsGuideToSanskritComposition-VsApte1925
+  licence: out of copyright
+kale:
+  label: M. R. Kale, A Higher Sanskrit Grammar, by section
+  url: https://archive.org/details/HigherSanskritGrammarKale7thEdition
+  licence: cited only
+whitney:
+  label: W. D. Whitney, Sanskrit Grammar, 2nd edition, 1889, by section
+  url: https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)
+  licence: out of copyright
+whitney_roots:
+  label: W. D. Whitney, The Roots, Verb-forms and Primary Derivatives of the Sanskrit Language, 1885
+  url: https://archive.org/details/rootsverbformspr00whitrich
+  licence: out of copyright
+macdonell:
+  label: A. A. Macdonell, A Sanskrit Grammar for Students, by section
+  url: https://archive.org/details/sanskritgrammarf014425mbp
+  licence: cited only
+scl_guidelines:
+  label: Tagging guidelines of the Saṃsādhanī project, University of Hyderabad
+  url: https://sanskrit.uohyd.ac.in/scl/GOLD_DATA/Tagging_Guidelines/Dependency_Tagset_July_2019_Eng.pdf
+  licence: cited only
+scl_mismatch:
+  label: Table of case mismatches between Sanskrit and Hindi, Saṃsādhanī project
+  url: https://sanskrit.uohyd.ac.in/scl/
+  licence: cited only
+dwivedi:
+  label: Kapildev Dwivedi, Racanānuvāda-kaumudī
+  url: https://archive.org/details/RachnanuvadKaumudiKapildevDwivedi
+  licence: cited only
+charudeva:
+  label: Charudeva Shastri, Vāgvyavahārādarśa and Prastāvataraṅgiṇī
+  url: https://archive.org/details/vAgvyavahArAdarshaH
+  licence: cited only
+csu:
+  label: Saralamānakasaṃskṛtam, 3rd edition, Central Sanskrit University, 2025
+  url: https://sanskrit.nic.in/uploads/2025_12_16_SSS.pdf
+  licence: cited only
+sss_report:
+  label: Simple Standard Sanskrit, report
+  url: https://archive.org/details/simple-standard-sanskrit_202302
+  licence: cited only
+dcs:
+  label: Digital Corpus of Sanskrit, Oliver Hellwig (counts made for this project)
+  url: https://github.com/OliverHellwig/sanskrit
+  licence: CC BY 4.0
+tubb_boose:
+  label: G. Tubb and E. Boose, Scholastic Sanskrit, by section
+  url: https://archive.org/details/scholastic-sanskrit-a-manual-for-students
+  licence: cited only
+hock:
+  label: H. H. Hock, paper on Sanskrit word order, by section
+  url: https://sanskritlibrary.org/syntaxParis/papers/hock.pdf
+  licence: cited only
+kulkarni_order:
+  label: A. Kulkarni and others, study of word order in Sanskrit texts
+  url: https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/papers/sktsynOffprintAKulkarnietal.pdf
+  licence: cited only
+panchal_kulkarni:
+  label: Panchal and Kulkarni 2019, on agreement of coordinated words
+  url: https://aclanthology.org/W19-7502v2.pdf
+  licence: cited only
+snell:
+  label: R. Snell, "Ne Cracker", table of Hindi verbs that take ne
+  url: https://hindi.la.utexas.edu/wp-content/uploads/sites/8/2022/03/Ne_Cracker.pdf
+  licence: cited only
+butt_ahmed:
+  label: M. Butt and T. Ahmed, paper on case markers in Hindi and Urdu
+  url: https://ling.sprachwiss.uni-konstanz.de/pages/home/butt/main/papers/butt-ahmed-final.pdf
+  licence: cited only
+hindi_dicts:
+  label: Dictionaries of Hindi (McGregor, Bahri, Hindi Śabdasāgara), for the Hindi meaning and gender
+  url: https://dsal.uchicago.edu/dictionaries/dasa-hindi/
+  licence: cited only
+cbse:
+  label: CBSE Sanskrit syllabus and NCERT class 10 textbook
+  url: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Sanskrit_SecP1_2026-27.pdf
+  licence: cited only
+unicode:
+  label: The Unicode Standard, chapter on Devanagari
+  url: https://www.unicode.org/versions/latest/core-spec/chapter-12/
+  licence: cited only
+dandin:
+  label: Daṇḍin, Kāvyādarśa
+  url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_daNDin-kAvyAdarza-1-2.txt
+  licence: ancient text; cited only
+vamana:
+  label: Vāmana, Kāvyālaṅkārasūtra
+  url: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAmana-kAvyAlaMkArasUtra.txt
+  licence: ancient text; cited only
+mw:
+  label: Monier-Williams, A Sanskrit-English Dictionary, 1899, by page
+  url: https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php
+  licence: cited only
+apte_dict:
+  label: V. S. Apte, The Practical Sanskrit-English Dictionary, 1890
+  url: https://www.sanskrit-lexicon.uni-koeln.de/scans/AP90Scan/2020/web/webtc/indexcaller.php
+  licence: cited only
+vaidya:
+  label: L. R. Vaidya, The Standard Sanskrit-English Dictionary, 1889, by headword
+  url: https://github.com/sanskrit-lexicon
+  licence: GPL 3 (digital text); only single meanings are cited
+linganushasana:
+  label: Pāṇinian Liṅgānuśāsana with the Siddhāntakaumudī comment, by rule
+  url: https://raw.githubusercontent.com/ashtadhyayi-com/data/master/linganushasanam/data.txt
+  licence: ancient text; cited only
+sa_wikipedia:
+  label: Sanskrit Wikipedia, article Bhāratam (modern usage)
+  url: https://sa.wikipedia.org/wiki/भारतम्
+  licence: CC BY-SA 4.0
+air_news:
+  label: All India Radio, Sanskrit news bulletin of 24 March 2026 (modern usage)
+  url: https://www.newsonair.gov.in/wp-content/uploads/2026/03/Sanskrit.pdf
+  licence: cited only
+max_muller:
+  label: F. Max Müller, A Sanskrit Grammar for Beginners, by section
+  url: https://archive.org/details/sanskritgrammarf00mluoft
+  licence: cited only

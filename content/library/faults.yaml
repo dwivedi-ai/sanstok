@@ -1,0 +1,234 @@
+# Ten faults that weaken a sentence. `weak` is the old critics' own example; a `better` marked composed was written for sanstok.
+
+- id: main-point-in-compound
+  order: 1
+  question:
+    hi: क्या मुख्य बात किसी समास के भीतर दब गई है?
+    en: Is the main point buried in a compound?
+  weak:
+    sa: अमुक्ता भवता नाथ मुहूर्तमपि सा पुरा
+    hi: हे नाथ, पहले वह पल भर को भी आपसे अन-छोड़ी थी
+    en: before, lord, she was un-left by you even for a moment
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: ज़ोर "नहीं" पर है, पर "अ" बनकर वह शब्द में छिप गया। न को अलग रखिए, तब वह सुनाई देगा
+    en: The stress is on "not", but as a- it has vanished into the word. Let na stand alone and it will be heard
+  better:
+    sa: न मुक्ता भवता नाथ मुहूर्तमपि सा पुरा
+    hi: हे नाथ, पहले आपने उसे पल भर भी नहीं छोड़ा
+    en: before, lord, you did not leave her even for a moment
+    composed: true
+  check: checked
+
+- id: news-not-in-verb
+  order: 2
+  question:
+    hi: क्या असली ख़बर मुख्य क्रिया में है?
+    en: Is the news in the main verb?
+  weak:
+    sa: आनन्दितस्वपक्षोऽसौ परपक्षान् हनिष्यति
+    hi: अपने पक्ष को आनंदित कर चुका वह शत्रु-पक्ष को मारेगा
+    en: having gladdened his own side, he will kill the enemy
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: कहना यह था कि वह अपनों को आनंद देगा, पर वह बात विशेषण में छिप गई। जो नई बात है, उसे क्रिया बनाइए
+    en: The point was that he will gladden his own, and it is hidden in an adjective. Put what is new into the verb
+  better:
+    sa: परपक्षान् हत्वा स्वपक्षम् आनन्दयिष्यति
+    hi: शत्रुओं को मारकर वह अपनों को आनंदित करेगा
+    en: having killed the enemy, he will gladden his own side
+    composed: true
+  check: checked
+
+- id: broken-parallel
+  order: 3
+  question:
+    hi: क्या साथ-साथ आई बातों का रूप एक जैसा है?
+    en: Do parallel members have the same form?
+  weak:
+    sa: यशोऽधिगन्तुं सुखलिप्सया वा मनुष्यसंख्यामतिवर्तितुं वा
+    hi: यश पाने को, या सुख की चाह से, या मनुष्यों की गिनती से आगे निकलने को
+    en: to win fame, or from desire of happiness, or to surpass the count of men
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: दो जगह "-तुम्" है और बीच में एक संज्ञा आ गई। कान ने जो चाल पकड़ी थी, वह टूट गई। तीनों को एक ही रूप दीजिए
+    en: Two infinitives with a noun between them. The ear had caught the step and loses it. Give all three one form
+  better:
+    sa: यशः अधिगन्तुं सुखं लब्धुं वा मनुष्यसंख्याम् अतिवर्तितुं वा
+    hi: यश पाने को, या सुख पाने को, या मनुष्यों की गिनती से आगे निकलने को
+    en: to win fame, or to gain happiness, or to surpass the count of men
+    composed: true
+  check: checked
+
+- id: word-changed-for-nothing
+  order: 4
+  question:
+    hi: एक ही बात के लिए क्या एक ही शब्द रखा है?
+    en: Does the same idea keep the same word?
+  weak:
+    sa: एवमुक्तो मन्त्रिमुख्यैः रावणः प्रत्यभाषत
+    hi: मुख्य मंत्रियों के ऐसा कहने पर रावण बोला
+    en: thus told by his chief ministers, Rāvaṇa replied
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: '"उक्त" वच् धातु से है, इसलिए उत्तर भी उसी धातु से हो तो दोनों बातें जुड़ती हैं'
+    en: ukta is from the root vac; an answer from the same root ties the two together
+  better:
+    sa: एवमुक्तो मन्त्रिमुख्यैः रावणः प्रत्यवोचत
+    hi: मुख्य मंत्रियों के ऐसा कहने पर रावण ने उत्तर दिया
+    en: thus told by his chief ministers, Rāvaṇa told them in turn
+    composed: true
+  check: checked
+
+- id: idle-word
+  order: 5
+  question:
+    hi: क्या कोई शब्द बेकार बैठा है?
+    en: Is any word idle?
+  weak:
+    sa: वाचमुवाच कौत्सः
+    hi: कौत्स ने बोली बोली
+    en: Kautsa spoke speech
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: बोलने में "वाणी" तो है ही। या तो उसे हटाइए, या उसके साथ कोई काम का विशेषण दीजिए
+    en: Speaking already contains speech. Drop the noun, or give it an adjective that earns its place
+  better:
+    sa: उवाच मधुरां वाचम्
+    hi: वह मीठी वाणी बोला
+    en: he spoke sweet speech
+    composed: true
+  check: checked
+
+- id: detail-without-work
+  order: 6
+  question:
+    hi: क्या हर ब्योरा मुख्य बात की मदद करता है?
+    en: Does each detail help the point?
+  weak:
+    sa: विलोक्य वितते व्योम्नि विधुं मुञ्च रुषं प्रिये
+    hi: फैले हुए आकाश में चाँद देखकर, प्रिये, क्रोध छोड़ो
+    en: Seeing the moon in the wide sky, give up your anger, dear
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: आकाश के फैले होने से क्रोध छोड़ने का कोई संबंध नहीं। जो विशेषण कुछ न करे, उसे काट दीजिए
+    en: That the sky is wide has nothing to do with giving up anger. Cut an adjective that does no work
+  better:
+    sa: विधुं विलोक्य मुञ्च रुषं प्रिये
+    hi: चाँद को देखकर, प्रिये, क्रोध छोड़ो
+    en: Seeing the moon, give up your anger, dear
+    composed: true
+  check: checked
+
+- id: riddle
+  order: 7
+  question:
+    hi: क्या पाठक को पहेली बूझनी पड़ेगी?
+    en: Must the reader decode it?
+  weak:
+    sa: क्षीरोदजावसतिजन्मभुवः प्रसन्नाः
+    hi: क्षीरसागर की बेटी के घर की जन्मभूमियाँ निर्मल हैं
+    en: clear are the birthplaces of the home of the milk-ocean's daughter
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: क्षीरसागर की बेटी लक्ष्मी, उनका घर कमल, कमल की जन्मभूमि जल। इतना घुमाकर कहना था बस "जल"
+    en: The milk-ocean's daughter is Lakṣmī, her home the lotus, its birthplace water. All that was meant was "water"
+  better:
+    sa: आपः प्रसन्नाः
+    hi: जल निर्मल है
+    en: the waters are clear
+    composed: true
+  check: checked
+
+- id: tangled-clauses
+  order: 8
+  question:
+    hi: एक बात पूरी होने से पहले दूसरी तो नहीं शुरू हो गई?
+    en: Is one clause finished before the next begins?
+  weak:
+    sa: चन्द्रं मुञ्च कुरङ्गाक्षि पश्य मानं नभोऽङ्गने
+    hi: चाँद को छोड़ो, हे मृगनयनी, देखो मान को आकाश के आँगन में
+    en: drop the moon, doe-eyed one, look at your pride in the sky
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: दोनों क्रियाओं के कर्म आपस में बदल गए। जिस क्रिया का जो शब्द है, उसे उसी के पास रखिए
+    en: The two verbs have swapped objects. Keep each word next to the verb it belongs to
+  better:
+    sa: मुञ्च मानं कुरङ्गाक्षि पश्य चन्द्रं नभोऽङ्गने
+    hi: हे मृगनयनी, मान छोड़ो, आकाश के आँगन में चाँद देखो
+    en: drop your pride, doe-eyed one, look at the moon in the sky
+    composed: true
+  check: checked
+
+- id: unwanted-second-sense
+  order: 9
+  question:
+    hi: कहीं कोई अनचाहा अर्थ तो नहीं निकलता?
+    en: Could it carry an unwanted message?
+  weak:
+    sa: कुमारस्ते नराधीश श्रियं समधिगच्छतु
+    hi: हे राजन्, आपका कुमार राजलक्ष्मी पाए
+    en: May your son, O king, gain the royal fortune
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: कुमार को राज्य तभी मिलेगा जब राजा न रहे, इसलिए आशीर्वाद शाप बन जाता है। अपनी बात सामनेवाले के कान से सुनिए
+    en: The son gets the throne only when the king is dead, so the blessing turns into a curse. Listen with the other person's ears
+  better:
+    sa: कुमारः ते नराधीश चिरं जीवतु
+    hi: हे राजन्, आपका कुमार बहुत दिन जिए
+    en: May your son, O king, live long
+    composed: true
+  check: checked
+
+- id: feeling-named
+  order: 10
+  question:
+    hi: भाव दिखाया है, या केवल उसका नाम लिया है?
+    en: Did you name the feeling instead of showing it?
+  weak:
+    sa: जाता लज्जावती मुग्धा प्रियस्य परिचुम्बने
+    hi: प्रिय के चूमने पर वह भोली लड़की लजा गई
+    en: the girl became bashful when her beloved kissed her
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  why:
+    hi: '"लजा गई" सुनकर पाठक जान लेता है, देखता नहीं। लाज में जो होता है, वह लिखिए'
+    en: Told that she was bashful, the reader knows it but does not see it. Write what bashfulness does
+  better:
+    sa: आसीन्मुकुलिताक्षी सा
+    hi: उसकी आँखें कली-सी मुँद गईं
+    en: her eyes closed like buds
+    source:
+      id: sahityadarpana
+      where: '7'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/सप्तमः_परिच्छेदः
+  check: checked

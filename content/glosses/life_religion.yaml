@@ -1,0 +1,1583 @@
+about: {hi: 'जीवन, मृत्यु, धर्म-कर्म, दर्शन', en: 'Life, death, religion, philosophy'}
+entries:
+
+- id: jIvana.n
+  lemma: jIvana
+  pos: n
+  nominal: {stem: jIvana, genders: [n]}
+  level: 2
+  topics: [life]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jIvana.n#1
+      hi: जीवन, ज़िंदगी
+      en: life
+      usage: classical
+      examples:
+        - {sa: jIvanam alpam vidyA anantA, hi: 'जीवन छोटा है, विद्या अनंत।', en: 'Life is short, knowledge endless.', composed: true}
+      source: {id: vaidya, where: 'jIvana, p. 292'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jIvita.n
+  lemma: jIvita
+  pos: n
+  nominal: {stem: jIvita, genders: [n]}
+  level: 3
+  topics: [life]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jIvita.n#1
+      hi: जीवन
+      en: life
+      usage: classical
+      source: {id: vaidya, where: 'jIvita, p. 292'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jIva.n
+  lemma: jIva
+  pos: n
+  nominal: {stem: jIva, genders: [m]}
+  level: 3
+  topics: [life, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jIva.n#1
+      hi: जीव, जान
+      en: living being, individual soul
+      usage: classical
+      source: {id: vaidya, where: 'jIva, p. 291'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: janman.n
+  lemma: janman
+  pos: n
+  nominal: {stem: janman, genders: [n]}
+  level: 3
+  topics: [life, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: janman.n#1
+      hi: जन्म
+      en: birth
+      usage: classical
+      source: {id: vaidya, where: 'janman, p. 284'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maraRa.n
+  lemma: maraRa
+  pos: n
+  nominal: {stem: maraRa, genders: [n]}
+  level: 3
+  topics: [death]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maraRa.n#1
+      hi: मरना, मृत्यु
+      en: dying, death
+      usage: classical
+      examples:
+        - {sa: maraRam prakftiH SarIriRAm, hi: मरना शरीरधारियों का स्वभाव है।, en: To die is natural to embodied beings., composed: false, source: {id: notes-idioms, where: Raghuvaṃśa 8.87}}
+      source: {id: vaidya, where: 'maraRa, p. 556'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mftyu.n
+  lemma: mftyu
+  pos: n
+  nominal: {stem: mftyu, genders: [m]}
+  level: 2
+  topics: [death]
+  false_friend: {hi: पुल्लिंग; हिंदी में स्त्रीलिंग है।, en: Masculine; in Hindi it is feminine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mftyu.n#1
+      hi: मौत, मृत्यु
+      en: death
+      usage: classical
+      examples:
+        - {sa: mftyuH na kam api tyajati, hi: मौत किसी को नहीं छोड़ती।, en: Death spares no one., composed: true}
+      source: {id: vaidya, where: 'mftyu, p. 583'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nASa.n
+  lemma: nASa
+  pos: n
+  nominal: {stem: nASa, genders: [m]}
+  level: 3
+  topics: [death, change]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nASa.n#1
+      hi: नाश, विनाश
+      en: destruction, ruin, loss
+      usage: classical
+      source: {id: vaidya, where: 'nASa, p. 376'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: citA.n
+  lemma: citA
+  pos: n
+  nominal: {stem: citA, genders: [f]}
+  level: 4
+  topics: [death]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: citA.n#1
+      hi: चिता
+      en: funeral pyre
+      usage: classical
+      source: {id: vaidya, where: 'citA, p. 273'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sava.n
+  lemma: Sava
+  pos: n
+  nominal: {stem: Sava, genders: [m, n]}
+  level: 4
+  topics: [death]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Sava.n#1
+      hi: लाश, शव
+      en: corpse, dead body
+      usage: classical
+      source: {id: vaidya, where: 'Sava, p. 712'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: amfta.n
+  lemma: amfta
+  pos: n
+  nominal: {stem: amfta, genders: [n]}
+  level: 3
+  topics: [life, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: amfta.n#1
+      hi: अमृत
+      en: nectar
+      usage: classical
+      source: {id: dcs_lookup, where: '31884'}
+      hi_by: sanstok
+      reviewed: false
+    - id: amfta.n#2
+      hi: अमरता, मोक्ष
+      en: immortality, final release
+      usage: classical
+      source: {id: vaidya, where: 'amfta, p. 57'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: deva.n
+  lemma: deva
+  pos: n
+  nominal: {stem: deva, genders: [m]}
+  level: 1
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: deva.n#1
+      hi: देवता
+      en: god, deity
+      usage: classical
+      examples:
+        - {sa: BaktaH devam namati, hi: भक्त देवता को प्रणाम करता है।, en: The devotee bows to the god., composed: true}
+      source: {id: vaidya, where: 'deva, p. 342'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: devI.n
+  lemma: devI
+  pos: n
+  nominal: {stem: devI, genders: [f]}
+  level: 1
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: devI.n#1
+      hi: देवी
+      en: goddess
+      usage: classical
+      source: {id: vaidya, where: 'devI, p. 342'}
+      hi_by: sanstok
+      reviewed: false
+    - id: devI.n#2
+      hi: रानी
+      en: queen
+      usage: classical
+      source: {id: vaidya, where: 'devI, p. 342'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: devatA.n
+  lemma: devatA
+  pos: n
+  nominal: {stem: devatA, genders: [f]}
+  level: 3
+  topics: [religion]
+  false_friend: {hi: 'स्त्रीलिंग: सा देवता, चाहे देव पुरुष हो। हिंदी में पुल्लिंग है।', en: 'Feminine even for a male god: sā devatā. In Hindi it is masculine.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: devatA.n#1
+      hi: देवता
+      en: deity, god
+      usage: classical
+      source: {id: vaidya, where: 'devatA, p. 343'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ISvara.n
+  lemma: ISvara
+  pos: n
+  nominal: {stem: ISvara, genders: [m]}
+  level: 2
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ISvara.n#1
+      hi: ईश्वर
+      en: God, the Supreme Being
+      usage: classical
+      source: {id: vaidya, where: 'ISvara, p. 121'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ISvara.n#2
+      hi: मालिक, स्वामी
+      en: lord, master
+      usage: classical
+      source: {id: vaidya, where: 'ISvara, p. 121'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bagavat.n
+  lemma: Bagavat
+  pos: n
+  nominal: {stem: Bagavat, genders: [m]}
+  level: 3
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bagavat.n#1
+      hi: भगवान
+      en: the Lord, the adorable one
+      usage: classical
+      note: {hi: 'रूप: भगवान्, भगवन्तम्, भगवतः, संबोधन भगवन्।', en: 'Forms bhagavān, bhagavantam, bhagavataḥ, vocative bhagavan.'}
+      source: {id: dcs_lookup, where: '48468'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: brahman.n
+  lemma: brahman
+  pos: n
+  nominal: {stem: brahman, genders: [n]}
+  level: 4
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: brahman.n#1
+      hi: ब्रह्म, परम सत्य
+      en: Brahman, the supreme spirit
+      usage: classical
+      source: {id: vaidya, where: 'brahman, p. 512'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: brahman.n.2
+  lemma: brahman
+  pos: n
+  nominal: {stem: brahman, genders: [m]}
+  level: 4
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: brahman.n.2#1
+      hi: ब्रह्मा, सृष्टि करने वाले देवता
+      en: Brahma, the creator
+      usage: classical
+      note: {hi: 'रूप: पुल्लिंग ब्रह्मा; नपुंसक ब्रह्म।', en: Masculine brahmā is the god; neuter brahma is the Absolute.}
+      source: {id: vaidya, where: 'brahman, p. 512'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Atman.n
+  lemma: Atman
+  pos: n
+  nominal: {stem: Atman, genders: [m]}
+  level: 2
+  topics: [religion, thinking]
+  false_friend: {hi: 'पुल्लिंग: महान् आत्मा। हिंदी में स्त्रीलिंग है।', en: Masculine. In Hindi it is feminine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Atman.n#1
+      hi: आत्मा
+      en: soul, spirit
+      usage: classical
+      source: {id: vaidya, where: 'Atman, p. 97'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Atman.n#2
+      hi: अपना आप, ख़ुद
+      en: self, oneself
+      usage: classical
+      examples:
+        - {sa: AtmAnam vidDi, hi: अपने को जानो।, en: Know yourself., composed: true}
+      source: {id: vaidya, where: 'Atman, p. 97'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mokza.n
+  lemma: mokza
+  pos: n
+  nominal: {stem: mokza, genders: [m]}
+  level: 3
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mokza.n#1
+      hi: मोक्ष, मुक्ति
+      en: final liberation, release
+      usage: classical
+      source: {id: vaidya, where: 'mokza, p. 586'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mukti.n
+  lemma: mukti
+  pos: n
+  nominal: {stem: mukti, genders: [f]}
+  level: 4
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mukti.n#1
+      hi: मुक्ति, छुटकारा
+      en: release, liberation
+      usage: classical
+      source: {id: vaidya, where: 'mukti, p. 575'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yoga.n
+  lemma: yoga
+  pos: n
+  nominal: {stem: yoga, genders: [m]}
+  level: 3
+  topics: [religion, body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yoga.n#1
+      hi: योग (साधना)
+      en: yoga, discipline of the mind
+      usage: classical
+      source: {id: vaidya, where: 'yoga, p. 599'}
+      hi_by: sanstok
+      reviewed: false
+    - id: yoga.n#2
+      hi: जोड़, मेल
+      en: union, joining, connection
+      usage: classical
+      source: {id: vaidya, where: 'yoga, p. 599'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yogin.n
+  lemma: yogin
+  pos: n
+  nominal: {stem: yogin, genders: [m]}
+  level: 3
+  topics: [religion, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yogin.n#1
+      hi: योगी
+      en: yogi, ascetic
+      usage: classical
+      source: {id: vaidya, where: 'yogin, p. 600'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samADi.n
+  lemma: samADi
+  pos: n
+  nominal: {stem: samADi, genders: [m]}
+  level: 4
+  topics: [religion]
+  false_friend: {hi: हिंदी में "समाधि" किसी की क़ब्र या स्मारक भी है; पुराना अर्थ गहरा ध्यान है।, en: Hindi samādhi is also a tomb or memorial; the old meaning is deep absorption.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: samADi.n#1
+      hi: समाधि, गहरा ध्यान
+      en: profound meditation, absorption in thought
+      usage: classical
+      note: {hi: पुल्लिंग; हिंदी में स्त्रीलिंग है।, en: Masculine; in Hindi it is feminine.}
+      source: {id: vaidya, where: 'samADi, p. 759'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: fzi.n
+  lemma: fzi
+  pos: n
+  nominal: {stem: fzi, genders: [m]}
+  level: 2
+  topics: [religion, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: fzi.n#1
+      hi: ऋषि
+      en: seer, sage
+      usage: classical
+      source: {id: vaidya, where: 'fzi, p. 151'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muni.n
+  lemma: muni
+  pos: n
+  nominal: {stem: muni, genders: [m]}
+  level: 2
+  topics: [religion, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: muni.n#1
+      hi: मुनि
+      en: sage, hermit
+      usage: classical
+      source: {id: vaidya, where: 'muni, p. 578'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bikzu.n
+  lemma: Bikzu
+  pos: n
+  nominal: {stem: Bikzu, genders: [m]}
+  level: 3
+  topics: [religion, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bikzu.n#1
+      hi: भिक्षु, संन्यासी
+      en: beggar, mendicant monk
+      usage: classical
+      source: {id: vaidya, where: 'Bikzu, p. 527'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMnyAsin.n
+  lemma: saMnyAsin
+  pos: n
+  nominal: {stem: saMnyAsin, genders: [m]}
+  level: 4
+  topics: [religion, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saMnyAsin.n#1
+      hi: संन्यासी
+      en: ascetic, one who has renounced the world
+      usage: classical
+      source: {id: vaidya, where: 'saMnyAsin, p. 755'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: brAhmaRa.n
+  lemma: brAhmaRa
+  pos: n
+  nominal: {stem: brAhmaRa, genders: [m]}
+  level: 3
+  topics: [society, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: brAhmaRa.n#1
+      hi: ब्राह्मण
+      en: brahmin
+      usage: classical
+      source: {id: vaidya, where: 'brAhmaRa, p. 515'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzatriya.n
+  lemma: kzatriya
+  pos: n
+  nominal: {stem: kzatriya, genders: [m]}
+  level: 4
+  topics: [society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kzatriya.n#1
+      hi: क्षत्रिय
+      en: member of the warrior class
+      usage: classical
+      source: {id: vaidya, where: 'kzatriya, p. 218'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pUjA.n
+  lemma: pUjA
+  pos: n
+  nominal: {stem: pUjA, genders: [f]}
+  level: 2
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pUjA.n#1
+      hi: पूजा
+      en: worship
+      usage: classical
+      source: {id: vaidya, where: 'pUjA, p. 448'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yajYa.n
+  lemma: yajYa
+  pos: n
+  nominal: {stem: yajYa, genders: [m]}
+  level: 3
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yajYa.n#1
+      hi: यज्ञ
+      en: sacrifice
+      usage: classical
+      source: {id: vaidya, where: 'yajYa, p. 589'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mantra.n
+  lemma: mantra
+  pos: n
+  nominal: {stem: mantra, genders: [m]}
+  level: 3
+  topics: [religion, speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mantra.n#1
+      hi: मंत्र
+      en: sacred verse, hymn, prayer
+      usage: classical
+      source: {id: vaidya, where: 'mantra, p. 553'}
+      hi_by: sanstok
+      reviewed: false
+    - id: mantra.n#2
+      hi: सलाह, मंत्रणा
+      en: counsel, advice
+      usage: classical
+      source: {id: vaidya, where: 'mantra, p. 553'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: veda.n
+  lemma: veda
+  pos: n
+  nominal: {stem: veda, genders: [m]}
+  level: 3
+  topics: [religion, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: veda.n#1
+      hi: वेद
+      en: the Veda, sacred knowledge
+      usage: classical
+      source: {id: vaidya, where: 'veda, p. 690'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vrata.n
+  lemma: vrata
+  pos: n
+  nominal: {stem: vrata, genders: [n, m]}
+  level: 4
+  topics: [religion, virtue]
+  false_friend: {hi: हिंदी में "व्रत" प्रायः उपवास है; संस्कृत में कोई भी पक्का नियम या संकल्प।, en: Hindi vrat is mostly a fast; in Sanskrit it is any vow or rule of life.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vrata.n#1
+      hi: व्रत
+      en: vow
+      usage: classical
+      source: {id: vaidya, where: 'vrata, p. 702'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upavAsa.n
+  lemma: upavAsa
+  pos: n
+  nominal: {stem: upavAsa, genders: [m]}
+  level: 4
+  topics: [religion, food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: upavAsa.n#1
+      hi: उपवास
+      en: fast, fasting
+      usage: classical
+      source: {id: vaidya, where: 'upavAsa, p. 142'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: snAna.n
+  lemma: snAna
+  pos: n
+  nominal: {stem: snAna, genders: [n]}
+  level: 3
+  topics: [body, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: snAna.n#1
+      hi: नहाना, स्नान
+      en: bathing, bath
+      usage: classical
+      source: {id: vaidya, where: 'snAna, p. 811'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ASIrvAda.n
+  lemma: ASIrvAda
+  pos: n
+  nominal: {stem: ASIrvAda, genders: [m]}
+  level: 3
+  topics: [religion, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ASIrvAda.n#1
+      hi: आशीर्वाद
+      en: blessing, benediction
+      usage: classical
+      source: {id: dcs_lookup, where: '62651'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ASis.n
+  lemma: ASis
+  pos: n
+  nominal: {stem: ASis, genders: [f]}
+  level: 4
+  topics: [religion, hope]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ASis.n#1
+      hi: आशीर्वाद, शुभकामना
+      en: blessing, benediction
+      usage: classical
+      note: {hi: 'रूप: आशीः, आशिषम्, आशीर्भिः।', en: 'Forms āśīḥ, āśiṣam, āśīrbhiḥ.'}
+      source: {id: vaidya, where: 'ASis, p. 110'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SApa.n
+  lemma: SApa
+  pos: n
+  nominal: {stem: SApa, genders: [m]}
+  level: 4
+  topics: [speech, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SApa.n#1
+      hi: शाप, बददुआ
+      en: curse
+      usage: classical
+      source: {id: vaidya, where: 'SApa, p. 714'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: namaskAra.n
+  lemma: namaskAra
+  pos: n
+  nominal: {stem: namaskAra, genders: [m]}
+  level: 2
+  topics: [society, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: namaskAra.n#1
+      hi: नमस्कार
+      en: salutation, respectful greeting
+      usage: classical
+      source: {id: vaidya, where: 'namaskAra, p. 369'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: praRAma.n
+  lemma: praRAma
+  pos: n
+  nominal: {stem: praRAma, genders: [m]}
+  level: 3
+  topics: [society, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: praRAma.n#1
+      hi: प्रणाम
+      en: bow, respectful salutation
+      usage: classical
+      source: {id: vaidya, where: 'praRAma, p. 461'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BAgya.n
+  lemma: BAgya
+  pos: n
+  nominal: {stem: BAgya, genders: [n]}
+  level: 3
+  topics: [hope, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BAgya.n#1
+      hi: क़िस्मत, भाग्य
+      en: luck, fortune, fate
+      usage: classical
+      source: {id: vaidya, where: 'BAgya, p. 523'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dEva.n
+  lemma: dEva
+  pos: n
+  nominal: {stem: dEva, genders: [n]}
+  level: 3
+  topics: [hope, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dEva.n#1
+      hi: भाग्य, होनी
+      en: fate, destiny
+      usage: classical
+      examples:
+        - {sa: dEvam na cintayet, hi: भाग्य की चिंता न करे।, en: One should not brood on fate., composed: true}
+      source: {id: vaidya, where: 'dEva, p. 345'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vipad.n
+  lemma: vipad
+  pos: n
+  nominal: {stem: vipad, genders: [f]}
+  level: 4
+  topics: [feelings, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vipad.n#1
+      hi: मुसीबत, विपत्ति
+      en: misfortune, calamity, adversity
+      usage: classical
+      source: {id: vaidya, where: 'vipad, p. 668'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sampad.n
+  lemma: sampad
+  pos: n
+  nominal: {stem: sampad, genders: [f]}
+  level: 4
+  topics: [trade, hope]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sampad.n#1
+      hi: संपत्ति, समृद्धि
+      en: prosperity, wealth, success
+      usage: classical
+      source: {id: vaidya, where: 'sampad, p. 762'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sampatti.n
+  lemma: sampatti
+  pos: n
+  nominal: {stem: sampatti, genders: [f]}
+  level: 4
+  topics: [trade]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sampatti.n#1
+      hi: संपत्ति, समृद्धि
+      en: prosperity, wealth
+      usage: classical
+      source: {id: vaidya, where: 'sampatti, p. 762'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sidDi.n
+  lemma: sidDi
+  pos: n
+  nominal: {stem: sidDi, genders: [f]}
+  level: 4
+  topics: [work, hope]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sidDi.n#1
+      hi: सफलता, सिद्धि
+      en: accomplishment, success, fulfilment
+      usage: classical
+      source: {id: vaidya, where: 'sidDi, p. 780'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfdDi.n
+  lemma: vfdDi
+  pos: n
+  nominal: {stem: vfdDi, genders: [f]}
+  level: 4
+  topics: [change]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vfdDi.n#1
+      hi: बढ़ती, वृद्धि
+      en: growth, increase
+      usage: classical
+      source: {id: vaidya, where: 'vfdDi, p. 688'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jAti.n
+  lemma: jAti
+  pos: n
+  nominal: {stem: jAti, genders: [f]}
+  level: 4
+  topics: [society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jAti.n#1
+      hi: जाति
+      en: caste, birth, race
+      usage: classical
+      source: {id: vaidya, where: 'jAti, p. 288'}
+      hi_by: sanstok
+      reviewed: false
+    - id: jAti.n#2
+      hi: क़िस्म, वर्ग
+      en: kind, class, species
+      usage: classical
+      source: {id: vaidya, where: 'jAti, p. 288'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saNgati.n
+  lemma: saNgati
+  pos: n
+  nominal: {stem: saNgati, genders: [f]}
+  level: 4
+  topics: [virtue, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: saNgati.n#1
+      hi: साथ, संगत
+      en: company, association, society
+      usage: classical
+      examples:
+        - {sa: satAm saNgatiH suKAya Bavati, hi: भले लोगों की संगत सुख देती है।, en: The company of the good brings happiness., composed: true}
+      source: {id: vaidya, where: 'saNgati, p. 747'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saNga.n
+  lemma: saNga
+  pos: n
+  nominal: {stem: saNga, genders: [m]}
+  level: 4
+  topics: [society, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saNga.n#1
+      hi: संगत, साथ
+      en: company, association
+      usage: classical
+      source: {id: vaidya, where: 'saNga, p. 747'}
+      hi_by: sanstok
+      reviewed: false
+    - id: saNga.n#2
+      hi: लगाव, आसक्ति
+      en: attachment
+      usage: classical
+      examples:
+        - {sa: saNgAt saYjAyate kAmaH, hi: लगाव से इच्छा पैदा होती है।, en: From attachment comes desire., composed: false, source: {id: dcs, where: Bhagavadgītā 2.62}}
+      source: {id: vaidya, where: 'saNga, p. 747'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parivartana.n
+  lemma: parivartana
+  pos: n
+  nominal: {stem: parivartana, genders: [n]}
+  level: 4
+  topics: [change]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: parivartana.n#1
+      hi: घूमना, चक्कर
+      en: revolving, turning round
+      usage: classical
+      source: {id: vaidya, where: 'parivartana, p. 419'}
+      hi_by: sanstok
+      reviewed: false
+    - id: parivartana.n#2
+      hi: अदल-बदल, परिवर्तन
+      en: exchange, change
+      usage: classical
+      source: {id: vaidya, where: 'parivartana, p. 419'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pariRAma.n
+  lemma: pariRAma
+  pos: n
+  nominal: {stem: pariRAma, genders: [m]}
+  level: 4
+  topics: [change]
+  false_friend: {hi: 'हिंदी में "परिणाम" नतीजा है; संस्कृत में पहले बदलना, पकना।', en: 'Hindi pariṇām is a result; in Sanskrit first of all change, ripening.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pariRAma.n#1
+      hi: बदलाव, रूपांतर
+      en: change, transformation
+      usage: classical
+      source: {id: vaidya, where: 'pariRAma, p. 416'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pariRAma.n#2
+      hi: नतीजा
+      en: result, consequence, end
+      usage: classical
+      source: {id: vaidya, where: 'pariRAma, p. 416'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: praBAva.n
+  lemma: praBAva
+  pos: n
+  nominal: {stem: praBAva, genders: [m]}
+  level: 4
+  topics: [change, society]
+  false_friend: {hi: हिंदी में "प्रभाव" असर है; संस्कृत में पहले तेज और शक्ति।, en: 'Hindi prabhāv is "influence, effect"; in Sanskrit it is first of all power, majesty.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: praBAva.n#1
+      hi: ताक़त, प्रभाव
+      en: power, might, majesty
+      usage: classical
+      source: {id: vaidya, where: 'praBAva, p. 474'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sfzwi.n
+  lemma: sfzwi
+  pos: n
+  nominal: {stem: sfzwi, genders: [f]}
+  level: 4
+  topics: [religion, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sfzwi.n#1
+      hi: सृष्टि, रचना
+      en: creation
+      usage: classical
+      source: {id: vaidya, where: 'sfzwi, p. 795'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mUrti.n
+  lemma: mUrti
+  pos: n
+  nominal: {stem: mUrti, genders: [f]}
+  level: 4
+  topics: [art, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mUrti.n#1
+      hi: मूर्ति, रूप
+      en: form, image, figure
+      usage: classical
+      source: {id: vaidya, where: 'mUrti, p. 580'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: darSana.n
+  lemma: darSana
+  pos: n
+  nominal: {stem: darSana, genders: [n]}
+  level: 3
+  topics: [senses, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: darSana.n#1
+      hi: देखना, दर्शन
+      en: seeing, sight
+      usage: classical
+      source: {id: vaidya, where: 'darSana, p. 326'}
+      hi_by: sanstok
+      reviewed: false
+    - id: darSana.n#2
+      hi: दर्शनशास्त्र
+      en: system of philosophy
+      usage: classical
+      source: {id: vaidya, where: 'darSana, p. 326'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dfzwi.n
+  lemma: dfzwi
+  pos: n
+  nominal: {stem: dfzwi, genders: [f]}
+  level: 3
+  topics: [senses]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dfzwi.n#1
+      hi: नज़र, दृष्टि
+      en: sight, look, glance
+      usage: classical
+      source: {id: vaidya, where: 'dfzwi, p. 341'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SravaRa.n
+  lemma: SravaRa
+  pos: n
+  nominal: {stem: SravaRa, genders: [n]}
+  level: 4
+  topics: [senses]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SravaRa.n#1
+      hi: सुनना
+      en: hearing
+      usage: classical
+      source: {id: vaidya, where: 'SravaRa, p. 731'}
+      hi_by: sanstok
+      reviewed: false
+    - id: SravaRa.n#2
+      hi: कान
+      en: ear
+      usage: classical
+      source: {id: vaidya, where: 'SravaRa, p. 731'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aYjali.n
+  lemma: aYjali
+  pos: n
+  nominal: {stem: aYjali, genders: [m]}
+  level: 4
+  topics: [body, religion]
+  false_friend: {hi: पुल्लिंग; हिंदी में स्त्रीलिंग है।, en: Masculine; in Hindi it is feminine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aYjali.n#1
+      hi: जुड़े हाथ, अंजुलि
+      en: the joined hands, two hands put together
+      usage: classical
+      source: {id: vaidya, where: 'aYjali, p. 8'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gati.n
+  lemma: gati
+  pos: n
+  nominal: {stem: gati, genders: [f]}
+  level: 3
+  topics: [motion, life]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gati.n#1
+      hi: चाल, गति
+      en: movement, gait, going
+      usage: classical
+      source: {id: vaidya, where: 'gati, p. 233'}
+      hi_by: sanstok
+      reviewed: false
+    - id: gati.n#2
+      hi: हालत, सहारा, अंतिम गति
+      en: state, refuge, final state
+      usage: classical
+      source: {id: vaidya, where: 'gati, p. 233'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gamana.n
+  lemma: gamana
+  pos: n
+  nominal: {stem: gamana, genders: [n]}
+  level: 3
+  topics: [motion]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gamana.n#1
+      hi: जाना
+      en: going
+      usage: classical
+      examples:
+        - {sa: mama gamanasya samayaH, hi: मेरे जाने का समय है।, en: It is time for me to go., composed: true}
+      source: {id: vaidya, where: 'gamana, p. 236'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Agamana.n
+  lemma: Agamana
+  pos: n
+  nominal: {stem: Agamana, genders: [n]}
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Agamana.n#1
+      hi: आना
+      en: arrival, coming
+      usage: classical
+      source: {id: vaidya, where: 'Agamana, p. 94'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samAgama.n
+  lemma: samAgama
+  pos: n
+  nominal: {stem: samAgama, genders: [m]}
+  level: 4
+  topics: [society, motion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: samAgama.n#1
+      hi: मिलना, मुलाक़ात
+      en: meeting, union
+      usage: classical
+      source: {id: vaidya, where: 'samAgama, p. 759'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sTiti.n
+  lemma: sTiti
+  pos: n
+  nominal: {stem: sTiti, genders: [f]}
+  level: 4
+  topics: [being]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sTiti.n#1
+      hi: ठहराव, बने रहना
+      en: staying, standing, continuance
+      usage: classical
+      source: {id: vaidya, where: 'sTiti, p. 810'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sTiti.n#2
+      hi: हालत
+      en: state, condition, situation
+      usage: classical
+      source: {id: vaidya, where: 'sTiti, p. 810'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: guhA.n
+  lemma: guhA
+  pos: n
+  nominal: {stem: guhA, genders: [f]}
+  level: 3
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: guhA.n#1
+      hi: गुफा
+      en: cave
+      usage: classical
+      source: {id: vaidya, where: 'guhA, p. 247'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SaraRa.n
+  lemma: SaraRa
+  pos: n
+  nominal: {stem: SaraRa, genders: [n]}
+  level: 3
+  topics: [trust, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SaraRa.n#1
+      hi: शरण, सहारा
+      en: refuge, shelter, protection
+      usage: classical
+      source: {id: vaidya, where: 'SaraRa, p. 710'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ASraya.n
+  lemma: ASraya
+  pos: n
+  nominal: {stem: ASraya, genders: [m]}
+  level: 4
+  topics: [trust, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ASraya.n#1
+      hi: सहारा, आसरा
+      en: refuge, support, shelter
+      usage: classical
+      source: {id: vaidya, where: 'ASraya, p. 111'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Beda.n
+  lemma: Beda
+  pos: n
+  nominal: {stem: Beda, genders: [m]}
+  level: 4
+  topics: [change, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Beda.n#1
+      hi: फ़र्क़, भेद
+      en: difference, distinction
+      usage: classical
+      source: {id: vaidya, where: 'Beda, p. 536'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Beda.n#2
+      hi: तोड़ना, फूट
+      en: breaking, splitting, disunion
+      usage: classical
+      source: {id: vaidya, where: 'Beda, p. 536'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BAga.n
+  lemma: BAga
+  pos: n
+  nominal: {stem: BAga, genders: [m]}
+  level: 3
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BAga.n#1
+      hi: हिस्सा, भाग
+      en: part, portion, share
+      usage: classical
+      source: {id: vaidya, where: 'BAga, p. 522'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aMSa.n
+  lemma: aMSa
+  pos: n
+  nominal: {stem: aMSa, genders: [m]}
+  level: 4
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aMSa.n#1
+      hi: हिस्सा, अंश
+      en: part, share, portion
+      usage: classical
+      source: {id: vaidya, where: 'aMSa, p. 1'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aNga.n
+  lemma: aNga
+  pos: n
+  nominal: {stem: aNga, genders: [n]}
+  level: 3
+  topics: [body, things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: aNga.n#1
+      hi: अंग
+      en: limb, body, part of the body
+      usage: classical
+      source: {id: vaidya, where: 'aNga, p. 6'}
+      hi_by: sanstok
+      reviewed: false
+    - id: aNga.n#2
+      hi: हिस्सा
+      en: part, division
+      usage: classical
+      source: {id: vaidya, where: 'aNga, p. 6'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samUha.n
+  lemma: samUha
+  pos: n
+  nominal: {stem: samUha, genders: [m]}
+  level: 3
+  topics: [society, things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: samUha.n#1
+      hi: समूह, झुंड
+      en: multitude, collection, group
+      usage: classical
+      source: {id: vaidya, where: 'samUha, p. 762'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cihna.n
+  lemma: cihna
+  pos: n
+  nominal: {stem: cihna, genders: [n]}
+  level: 4
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: cihna.n#1
+      hi: निशान, चिह्न
+      en: mark, sign
+      usage: classical
+      source: {id: vaidya, where: 'cihna, p. 275'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lakzaRa.n
+  lemma: lakzaRa
+  pos: n
+  nominal: {stem: lakzaRa, genders: [n]}
+  level: 4
+  topics: [things, thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: lakzaRa.n#1
+      hi: लक्षण, निशानी
+      en: mark, characteristic, sign
+      usage: classical
+      source: {id: vaidya, where: 'lakzaRa, p. 617'}
+      hi_by: sanstok
+      reviewed: false
+    - id: lakzaRa.n#2
+      hi: परिभाषा, पहचान बताने वाला वाक्य
+      en: definition
+      usage: technical
+      source: {id: vaidya, where: 'lakzaRa, p. 617'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AkAra.n
+  lemma: AkAra
+  pos: n
+  nominal: {stem: AkAra, genders: [m]}
+  level: 3
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AkAra.n#1
+      hi: आकार, शक्ल
+      en: form, shape, appearance
+      usage: classical
+      source: {id: vaidya, where: 'AkAra, p. 91'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prakAra.n
+  lemma: prakAra
+  pos: n
+  nominal: {stem: prakAra, genders: [m]}
+  level: 3
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: prakAra.n#1
+      hi: तरह, प्रकार
+      en: kind, sort, manner
+      usage: classical
+      source: {id: vaidya, where: 'prakAra, p. 456'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: krama.n
+  lemma: krama
+  pos: n
+  nominal: {stem: krama, genders: [m]}
+  level: 4
+  topics: [things, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: krama.n#1
+      hi: क्रम, सिलसिला
+      en: order, sequence, course
+      usage: classical
+      source: {id: vaidya, where: 'krama, p. 214'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parimARa.n
+  lemma: parimARa
+  pos: n
+  nominal: {stem: parimARa, genders: [n]}
+  level: 5
+  topics: [things]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: parimARa.n#1
+      hi: नाप, मात्रा
+      en: measure, size
+      usage: classical
+      source: {id: vaidya, where: 'parimARa, p. 419'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viGna.n
+  lemma: viGna
+  pos: n
+  nominal: {stem: viGna, genders: [m]}
+  level: 4
+  topics: [work, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viGna.n#1
+      hi: रुकावट, विघ्न
+      en: obstacle, hindrance
+      usage: classical
+      examples:
+        - {sa: SreyAMsi bahuviGnAni, hi: अच्छे कामों में बहुत रुकावटें आती हैं।, en: Good things meet many obstacles., composed: false, source: {id: dcs, where: Bṛhatkathāślokasaṃgraha 19.53}}
+      source: {id: vaidya, where: 'viGna, p. 660'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viroDa.n
+  lemma: viroDa
+  pos: n
+  nominal: {stem: viroDa, genders: [m]}
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: viroDa.n#1
+      hi: विरोध
+      en: opposition, conflict, contradiction
+      usage: classical
+      source: {id: vaidya, where: 'viroDa, p. 673'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pravftti.n
+  lemma: pravftti
+  pos: n
+  nominal: {stem: pravftti, genders: [f]}
+  level: 5
+  topics: [work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pravftti.n#1
+      hi: काम में लगना, झुकाव
+      en: activity, inclination, engaging in
+      usage: classical
+      source: {id: dcs_lookup, where: '155624'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nivftti.n
+  lemma: nivftti
+  pos: n
+  nominal: {stem: nivftti, genders: [f]}
+  level: 5
+  topics: [work, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: nivftti.n#1
+      hi: हट जाना, छोड़ देना
+      en: cessation, abstaining, turning away
+      usage: classical
+      source: {id: vaidya, where: 'nivftti, p. 390'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nizeDa.n
+  lemma: nizeDa
+  pos: n
+  nominal: {stem: nizeDa, genders: [m]}
+  level: 5
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: nizeDa.n#1
+      hi: मनाही
+      en: prohibition
+      usage: classical
+      source: {id: vaidya, where: 'nizeDa, p. 391'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prasaNga.n
+  lemma: prasaNga
+  pos: n
+  nominal: {stem: prasaNga, genders: [m]}
+  level: 4
+  topics: [language, time]
+  false_friend: {hi: 'हिंदी में "प्रसंग" बात का संदर्भ है; संस्कृत में लगाव, आसक्ति भी।', en: Hindi prasaṅg is the context; in Sanskrit it is also attachment.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prasaNga.n#1
+      hi: प्रसंग, मौक़ा
+      en: occasion, topic, connection
+      usage: classical
+      source: {id: vaidya, where: 'prasaNga, p. 481'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prasaNga.n#2
+      hi: लगाव
+      en: attachment, devotion
+      usage: classical
+      source: {id: vaidya, where: 'prasaNga, p. 481'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prasAda.n
+  lemma: prasAda
+  pos: n
+  nominal: {stem: prasAda, genders: [m]}
+  level: 4
+  topics: [religion, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prasAda.n#1
+      hi: कृपा
+      en: favour, grace
+      usage: classical
+      source: {id: vaidya, where: 'prasAda, p. 482'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prasAda.n#2
+      hi: साफ़ और शांत होना
+      en: clearness, tranquillity
+      usage: classical
+      source: {id: vaidya, where: 'prasAda, p. 482'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prasAda.n#3
+      hi: प्रसाद
+      en: food offered to a deity, remnants of an offering
+      usage: classical
+      source: {id: vaidya, where: 'prasAda, p. 482'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kfpA.n
+  lemma: kfpA
+  pos: n
+  nominal: {stem: kfpA, genders: [f]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kfpA.n#1
+      hi: कृपा, दया
+      en: pity, compassion, kindness
+      usage: classical
+      source: {id: vaidya, where: 'kfpA, p. 205'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anugraha.n
+  lemma: anugraha
+  pos: n
+  nominal: {stem: anugraha, genders: [m]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anugraha.n#1
+      hi: कृपा, अनुग्रह
+      en: favour, kindness
+      usage: classical
+      source: {id: vaidya, where: 'anugraha, p. 22'}
+      hi_by: sanstok
+      reviewed: false

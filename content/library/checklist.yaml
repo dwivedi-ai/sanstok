@@ -1,0 +1,274 @@
+# Steps for revising a finished piece, in order. No `kinds` = for every kind of piece.
+
+- id: read-aloud
+  order: 1
+  ask:
+    hi: क्या पूरा लेख एक बार ज़ोर से पढ़ा?
+    en: Have you read the whole piece aloud once?
+  do:
+    hi: जहाँ साँस टूटे या ज़ुबान अटके, वहाँ वाक्य दो कर दीजिए
+    en: Where your breath runs out or your tongue catches, make two sentences
+
+- id: grammar
+  order: 2
+  ask:
+    hi: क्या जाँच में कोई व्याकरण की भूल बची है?
+    en: Does the checker still show an error of grammar?
+  do:
+    hi: 'पहले भूलें सुधारिए: कर्ता और क्रिया का मेल, विशेषण और संज्ञा का मेल, विभक्ति'
+    en: 'Mend errors first: subject with verb, adjective with noun, and the case each verb asks for'
+
+- id: complete-pairs
+  order: 3
+  ask:
+    hi: क्या हर वाक्य पूरा है?
+    en: Is every sentence complete?
+  do:
+    hi: कर्ता और कर्म ढूँढिए; यद् के साथ तद्, यदा के साथ तदा, यथा के साथ तथा या एवम् है या नहीं, देखिए
+    en: Find the subject and the object; see that yad has its tad, yadā its tadā, yathā its tathā or evam
+
+- id: news-in-verb
+  order: 4
+  ask:
+    hi: क्या हर वाक्य की मुख्य बात क्रिया में है, या समास में छिपी है?
+    en: Is the main point of each sentence in the verb, or hidden in a compound?
+  do:
+    hi: दो-तीन शब्दों से लंबा समास खोल दीजिए; जो बात नई है, उसे अलग शब्द दीजिए
+    en: Open any compound longer than two or three members; give what is new a word of its own
+
+- id: exact-verbs
+  order: 5
+  ask:
+    hi: करोति, भवति और अस्ति कितनी बार आए?
+    en: How often do karoti, bhavati and asti occur?
+  do:
+    hi: 'जहाँ वे किसी ठीक क्रिया की जगह बैठे हैं, वहाँ वह क्रिया लाइए: गमनं करोति नहीं, गच्छति'
+    en: 'Where they stand in for an exact verb, use that verb: gacchati, not gamanaṃ karoti'
+
+- id: hindi-shadow
+  order: 6
+  ask:
+    hi: क्या वाक्य हिंदी का शब्द-शब्द अनुवाद लगता है?
+    en: Does the sentence go back into Hindi word for word?
+  do:
+    hi: ऐसा हो तो देखिए कि कोई पुराना लेखक यह बात कैसे कहता है। आवश्यकता, शिक्षा, प्रबन्ध, अत्याचार, प्रभाव जैसे साझे शब्दों का अर्थ कोश में जाँचिए
+    en: If so, look up how an old author says it. Check shared words such as āvaśyakatā, śikṣā, prabandha, atyācāra and prabhāva in the dictionary
+
+- id: parallels
+  order: 7
+  ask:
+    hi: साथ-साथ आई बातों का रूप एक है?
+    en: Do things said side by side have one form?
+  do:
+    hi: तीन बातें हों तो तीनों संज्ञा, या तीनों क्रिया; एक ही विचार के लिए एक ही शब्द
+    en: 'Three items: all nouns, or all verbs. One idea keeps one word'
+
+- id: small-words
+  order: 8
+  ask:
+    hi: च, एव, अपि और न अपने-अपने शब्द के पास हैं?
+    en: Do ca, eva, api and na stand next to the words they govern?
+  do:
+    hi: हर छोटे शब्द को हटाकर पढ़िए। अर्थ वही रहे तो उसे जाने दीजिए
+    en: Read the sentence without each small word. If nothing changes, let it go
+
+- id: cut
+  order: 9
+  ask:
+    hi: क्या कोई शब्द बेकार है?
+    en: Is any word idle?
+  do:
+    hi: स्व, अत्यन्त और एक ही अर्थ के दो शब्द काटिए। जो वाक्य पिछली बात को बस समझा रहा है, उसे भी
+    en: Cut sva, atyanta and paired synonyms, and any sentence that only explains the one before
+
+- id: second-meaning
+  order: 10
+  ask:
+    hi: क्या किसी वाक्य का कोई और अर्थ निकल सकता है?
+    en: Could any sentence be taken another way?
+  do:
+    hi: लेख को उस व्यक्ति के कान से सुनिए जिसके लिए लिखा है
+    en: Listen with the ears of the person you wrote it for
+
+- id: show-feeling
+  order: 11
+  ask:
+    hi: क्या कहीं भाव का केवल नाम लिया है?
+    en: Have you only named a feeling somewhere?
+  do:
+    hi: दुख, हर्ष, लज्जा जैसे शब्दों के नीचे रेखा खींचिए और उनकी जगह एक क्रिया या दृश्य रखकर देखिए
+    en: Underline words such as sorrow, joy and shame, and try an action or a sight in their place
+
+- id: short-sentence
+  order: 12
+  ask:
+    hi: क्या हर अनुच्छेद में एक छोटा वाक्य है जो अकेला खड़ा रह सके?
+    en: Does each paragraph have one short sentence that could stand alone?
+  do:
+    hi: न हो तो सबसे ज़रूरी बात को तीन-चार शब्दों में कहिए और लंबे वाक्य के बाद रखिए
+    en: If not, say the most important thing in three or four words and put it after a long sentence
+
+- id: fit
+  order: 13
+  ask:
+    hi: क्या यह बोलनेवाला, इस जगह, इस ढंग से बोलेगा?
+    en: Would this speaker say this, here, in this way?
+  do:
+    hi: पिता को, मित्र को और सभा को अलग-अलग ढंग से कहते हैं। संबोधन और भवान्/त्वम् को अंत तक एक-सा रखिए
+    en: One speaks differently to a parent, a friend and an assembly. Keep the form of address, bhavān or tvam, the same to the end
+
+- id: quotations
+  order: 14
+  ask:
+    hi: जो पंक्ति उद्धृत की, उसका स्रोत पक्का है?
+    en: Is the source of every quotation certain?
+  do:
+    hi: 'चार बातें देखिए: चित्र बिना समझाए दिखता है, स्रोत पक्का है, कहनेवाला पात्र आपकी बात के उलट तो नहीं, और एक पन्ने पर दूसरा उद्धरण तो नहीं। स्रोत पक्का न हो तो "एक पारंपरिक उक्ति" लिखिए'
+    en: 'Four tests: the picture is clear without help, the source is certain, the speaker in the story does not work against you, and there is no other quotation on the page. If the source is not certain, write "a traditional saying"'
+
+- id: journal-true
+  order: 15
+  kinds: [journal]
+  ask:
+    hi: क्या आज की एक ठोस बात लिखी है?
+    en: Is there one solid thing from today?
+  do:
+    hi: एक नाम, एक जगह, एक समय लिखिए। "अच्छा दिन था" की जगह वह लिखिए जिसने उसे अच्छा बनाया
+    en: Give a name, a place, an hour. Instead of "it was a good day", write what made it good
+
+- id: letter-six
+  order: 16
+  kinds: [letter]
+  ask:
+    hi: क्या पत्र में कौटिल्य के बताए छह गुण हैं?
+    en: Does the letter have Kauṭilya's six merits?
+  do:
+    hi: क्रम, आपसी संबंध, पूर्णता, मिठास, गरिमा और स्पष्टता। मुख्य बात पहले; बाद की कोई बात पहली बात को न काटे
+    en: Order, connection, completeness, sweetness, dignity, clarity. The main matter first, and nothing later that contradicts it
+
+- id: letter-ends
+  order: 17
+  kinds: [letter]
+  ask:
+    hi: क्या आरंभ और अंत पत्र पानेवाले के योग्य हैं?
+    en: Do the opening and the close suit the person?
+  do:
+    hi: संबोधन, कुशल-प्रश्न, अपनी बात, और अंत में शुभकामना; तारीख़ और जगह भी
+    en: Address, a question after their health, your matter, and a good wish at the end; also date and place
+
+- id: story-start
+  order: 18
+  kinds: [story]
+  ask:
+    hi: क्या जगह, व्यक्ति और संकट पहले तीन-चार वाक्यों में आ गए?
+    en: Do place, person and trouble come in the first few sentences?
+  do:
+    hi: 'हर एक को अपना वाक्य दीजिए: अस्ति … नाम नगरम्। तत्र … । सः …'
+    en: 'Give each its own sentence: asti … nāma nagaram. tatra … . saḥ …'
+
+- id: story-lesson
+  order: 19
+  kinds: [story]
+  ask:
+    hi: क्या सीख घटना से निकलती है, या ऊपर से चिपकाई है?
+    en: Does the lesson come from the events, or is it pasted on?
+  do:
+    hi: सीख का वाक्य हटाकर पढ़िए। कहानी फिर भी कह दे, तो उसे हटा रहने दीजिए
+    en: Read it without the moral. If the story still says it, leave the moral out
+
+- id: essay-one-topic
+  order: 20
+  kinds: [essay]
+  ask:
+    hi: क्या हर अनुच्छेद में एक ही बात है?
+    en: Does each paragraph hold one topic?
+  do:
+    hi: पहले वाक्य में बात कहिए, आख़िरी में समेटिए। भूमिका मुख्य भाग से छोटी रहे
+    en: State it in the first sentence and gather it in the last. Keep the introduction smaller than the body
+
+- id: essay-objection
+  order: 21
+  kinds: [essay, teaching]
+  ask:
+    hi: क्या पाठक की सबसे बड़ी शंका का उत्तर दिया?
+    en: Have you met the reader's strongest doubt?
+  do:
+    hi: ननु से शंका पूरी ईमानदारी से रखिए, उच्यते से उत्तर दीजिए, तस्मात् से निष्कर्ष
+    en: Put the doubt fairly with nanu, answer with ucyate, conclude with tasmāt
+
+- id: speech-end
+  order: 22
+  kinds: [speech]
+  ask:
+    hi: क्या भाषण का अंत याद रहेगा?
+    en: Will the end of the speech be remembered?
+  do:
+    hi: अंत में दो-तीन छोटे आज्ञा-वाक्य या एक प्रार्थना रखिए, फिर रुक जाइए
+    en: End with two or three short commands or one prayer, and stop
+
+- id: speech-listeners
+  order: 23
+  kinds: [speech]
+  ask:
+    hi: क्या पहली बार सुननेवाला समझ लेगा?
+    en: Will someone who hears it only once follow it?
+  do:
+    hi: मुख्य शब्द बार-बार लाइए, समास छोटे रखिए, और एक ही समस्या पर रहिए
+    en: Repeat the key word, keep compounds short, and stay with one problem
+
+- id: memoir-plain
+  order: 24
+  kinds: [memoir, journal]
+  ask:
+    hi: क्या सबसे कठिन बात सबसे सादे शब्दों में है?
+    en: Is the hardest thing in the plainest words?
+  do:
+    hi: 'अपने दुख या भूल की पंक्ति से विशेषण हटा दीजिए। बाण ने पिता के लिए बस इतना लिखा: मातृतामकरोत्, वे माँ बन गए'
+    en: 'Take the adjectives out of the line about your grief or mistake. Of his father Bāṇa wrote only mātṛtām akarot: he himself became a mother to him'
+
+- id: teaching-order
+  order: 25
+  kinds: [teaching]
+  ask:
+    hi: क्या पहले नाम, फिर लक्षण, फिर जाँच है?
+    en: Do you name, then define, then test?
+  do:
+    hi: चीज़ का नाम लीजिए, बताइए कि वह क्या है, फिर एक उदाहरण और एक उलटा उदाहरण दीजिए
+    en: Name the thing, say what it is, then give one example and one counter-example
+
+- id: verse-alone
+  order: 26
+  kinds: [verse]
+  ask:
+    hi: क्या श्लोक अकेला पढ़ने पर भी पूरा है?
+    en: Is the stanza complete when read alone?
+  do:
+    hi: मात्राएँ गिनिए, फिर अर्थ को गद्य में लिखिए। गद्य में जो शब्द फ़ालतू लगे, वह श्लोक में भी भरती का है
+    en: Count the syllables, then write the sense in prose. A word that is idle in the prose is padding in the verse
+
+- id: package-head
+  order: 27
+  ask:
+    hi: क्या अनजान पाठक जान सकेगा कि यह किसका, कब का और किसके लिए है?
+    en: Could a stranger tell whose this is, from when, and for whom?
+  do:
+    hi: 'शीर्षक, अपना नाम, जगह और पूरी तारीख़ लिखिए, फिर दो वाक्य: किसके लिए, किस विषय पर, क्यों'
+    en: 'Give a title, your name, place and full date, then two sentences: for whom, about what, and why'
+
+- id: package-gloss
+  order: 28
+  ask:
+    hi: क्या नए शब्द, नाम और जगहें समझाई हैं?
+    en: Are new words, names and places explained?
+  do:
+    hi: व्याकरण सौ साल बाद भी समझ में आएगा, आज के शब्द शायद नहीं। उनका अर्थ सरल संस्कृत में लिखिए, साथ में हिंदी अनुवाद दीजिए
+    en: The grammar will still be understood in a hundred years; today's words may not be. Explain them in simple Sanskrit and add a Hindi translation
+
+- id: package-copies
+  order: 29
+  ask:
+    hi: क्या इसकी एक से ज़्यादा प्रतियाँ हैं?
+    en: Is there more than one copy?
+  do:
+    hi: 'कम से कम तीन: एक काग़ज़ पर, एक किसी और शहर में, एक इंटरनेट से अलग। राजशेखर ने भी यही कहा है कि पूरी रचना की कई प्रतियाँ कराओ'
+    en: 'At least three: one on paper, one in another town, one offline. Rājaśekhara said it long ago: put a finished work into many copies'

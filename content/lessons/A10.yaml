@@ -1,0 +1,176 @@
+id: A10
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "ठंडा पानी", "ठंडी हवा": हिन्दी में भी कुछ विशेषण अपना अंत बदलते हैं, पर "सुंदर" या "विशाल" जैसे शब्द नहीं बदलते। संस्कृत में हर विशेषण बदलता है। वह अपने शब्द का अंत पहन लेता है।
+
+        | लिंग | "विशाल" | "मीठा" |
+        |---|---|---|
+        | पुल्लिंग | **विशालः वृक्षः** | **मधुरः शब्दः** |
+        | स्त्रीलिंग | **विशाला पाठशाला** | **मधुरा कथा** |
+        | नपुंसक | **विशालं गृहम्** | **मधुरं फलम्** |
+
+        (**शब्दः** = शब्द, आवाज़)
+
+        लिंग शब्द का देखिए, हिन्दी का नहीं: **नूतनं पुस्तकम्** = नई पुस्तक।
+      en: |
+        In Hindi some describing words change their ending and others do not. In Sanskrit every one of them changes. A describing word, an adjective, puts on the same kind of ending as the word it describes.
+
+        | Gender | "large" | "sweet" |
+        |---|---|---|
+        | masculine | **विशालः वृक्षः** | **मधुरः शब्दः** |
+        | feminine | **विशाला पाठशाला** | **मधुरा कथा** |
+        | neuter | **विशालं गृहम्** | **मधुरं फलम्** |
+
+        (**शब्दः** = word, sound)
+
+        Go by the gender of the Sanskrit word, not the Hindi one: **नूतनं पुस्तकम्** = a new book.
+  - kind: explain
+    text:
+      hi: |
+        ### विशेषण
+
+        | शब्द | अर्थ |
+        |---|---|
+        | **नूतनः**, **नूतना**, **नूतनम्** | नया, नई |
+        | **शीतलः**, **शीतला**, **शीतलम्** | ठंडा, ठंडी |
+        | **प्रियः**, **प्रिया**, **प्रियम्** | प्यारा, प्रिय |
+        | **उत्तमः**, **उत्तमा**, **उत्तमम्** | बहुत अच्छा, सबसे अच्छा |
+        | **श्वेतः**, **श्वेता**, **श्वेतम्** | सफ़ेद |
+        | **रम्यः**, **रम्या**, **रम्यम्** | मन को भाने वाला, सुहाना |
+
+        **अतीव** = बहुत ही। इसका रूप नहीं बदलता: **अतीव मधुरम्**।
+      en: |
+        ### Describing words
+
+        | Word | Meaning |
+        |---|---|
+        | **नूतनः**, **नूतना**, **नूतनम्** | new |
+        | **शीतलः**, **शीतला**, **शीतलम्** | cool, cold |
+        | **प्रियः**, **प्रिया**, **प्रियम्** | dear |
+        | **उत्तमः**, **उत्तमा**, **उत्तमम्** | excellent, best |
+        | **श्वेतः**, **श्वेता**, **श्वेतम्** | white |
+        | **रम्यः**, **रम्या**, **रम्यम्** | pleasant, lovely |
+
+        **अतीव** = very. It never changes: **अतीव मधुरम्**.
+  - kind: explain
+    text:
+      hi: |
+        ### केवल लिंग नहीं, विभक्ति भी
+        शब्द कर्म बने या "में" वाला रूप ले, विशेषण साथ-साथ चलता है:
+
+        - **नूतनां कथां पठामि** = नई कहानी पढ़ता/पढ़ती हूँ
+        - **विशाले नगरे वसामि** = बड़े शहर में रहता/रहती हूँ
+
+        ### "मीठा फल" या "फल मीठा है"?
+        विशेषण पहले हो तो प्रायः "मीठा फल" समझा जाता है: **मधुरं फलम्**। बाद में हो तो "फल मीठा है": **फलं मधुरम्**। यहाँ भी "है" छूट जाता है।
+      en: |
+        ### Case as well as gender
+        When the word becomes an object, or takes the "in" form, the adjective goes with it:
+
+        - **नूतनां कथां पठामि** = I read a new story
+        - **विशाले नगरे वसामि** = I live in a large city
+
+        ### "Sweet fruit" or "the fruit is sweet"?
+        With the adjective first, people usually understand "sweet fruit": **मधुरं फलम्**. With the adjective after, "the fruit is sweet": **फलं मधुरम्**. "Is" is left out here too.
+  - {kind: example, example: {text: "एतत् जलम् अतीव शीतलम्।", meaning: {hi: "यह पानी बहुत ही ठंडा है।", en: "This water is very cold."}, composed: true}}
+  - {kind: example, example: {text: "मम प्रियं मित्रं रम्ये ग्रामे वसति।", meaning: {hi: "मेरा प्रिय मित्र एक सुहाने गाँव में रहता है।", en: "My dear friend lives in a lovely village."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A10-1
+      kind: match
+      prompt: {hi: "विशेषण को उसके शब्द से जोड़िए।", en: "Pair each adjective with its word."}
+      options: ["**श्वेतः**|**कलमः**", "**श्वेता**|**लता**", "**श्वेतम्**|**पुष्पम्**"]
+      answers: ["0", "1", "2"]
+      hints: [{hi: "दोनों के अंत मिलाइए।", en: "Match the endings."}]
+      skills: [agree.adj]
+  - kind: exercise
+    exercise:
+      id: A10-2
+      kind: choose
+      prompt: {hi: "\"नई पुस्तक\" के लिए कौन-सा सही है?", en: "Which one is right for \"a new book\"?"}
+      options: ["**नूतना पुस्तकम्**", "**नूतनं पुस्तकम्**", "**नूतनः पुस्तकम्**"]
+      answers: ["1"]
+      hints: [{hi: "\"नई\" हिन्दी का लिंग है। शब्द स्वयं किस पर समाप्त होता है?", en: "Do not think of the Hindi gender. How does the noun itself end?"}]
+      skills: [agree.adj, hindi.gender]
+  - kind: exercise
+    exercise:
+      id: A10-3
+      kind: type_form
+      prompt: {hi: "**विशालः** को **पाठशाला** के साथ रखने लायक बनाइए।", en: "Change **विशालः** so that it goes with **पाठशाला**."}
+      show: "विशालः"
+      answers: ["विशाला"]
+      hints: [{hi: "स्त्रीलिंग शब्द के साथ विशेषण भी उसी स्वर पर समाप्त होगा।", en: "With a feminine noun the adjective ends in the same vowel."}]
+      skills: [agree.adj]
+  - kind: exercise
+    exercise:
+      id: A10-4
+      kind: fill
+      prompt: {hi: "वह (स्त्री) ठंडा पानी पीती है।", en: "She drinks cold water."}
+      show: "सा ___ जलं पिबति।"
+      answers: ["शीतलं"]
+      hints: [{hi: "\"पानी\" नपुंसक है और कर्म है।", en: "The word for water is neuter, and it is the object."}]
+      skills: [agree.adj, "word:SItala.adj"]
+  - kind: exercise
+    exercise:
+      id: A10-5
+      kind: fill
+      prompt: {hi: "मैं बड़े शहर में रहता/रहती हूँ।", en: "I live in a large city."}
+      show: "अहं ___ नगरे वसामि।"
+      answers: ["विशाले"]
+      hints: [{hi: "\"में\" का अंत केवल \"शहर\" पर नहीं, उसके विशेषण पर भी आता है।", en: "The \"in\" ending goes on the adjective too, not only on the city."}]
+      skills: [agree.adj, case.7.s]
+  - kind: exercise
+    exercise:
+      id: A10-6
+      kind: fix
+      prompt: {hi: "विशेषण पीछे छूट गया है। सुधारिए: वह (पुरुष) नई कहानी लिखता है।", en: "The adjective has not kept up. Repair: He writes a new story."}
+      show: "सः नूतना कथां लिखति।"
+      answers: ["सः नूतनां कथां लिखति"]
+      hints: [{hi: "\"कहानी\" पर कर्म का चिह्न है। विशेषण पर?", en: "The story has the mark of the object. Does the adjective?"}]
+      skills: [agree.adj, case.2.s]
+  - kind: exercise
+    exercise:
+      id: A10-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "एषः मार्गः रम्यः, किन्तु गृहं दूरे।"
+      answers: ["hi:यह रास्ता सुहाना है लेकिन घर दूर है", "en:This road is pleasant but the house is far away", "en:This road is lovely but home is far"]
+      hints: [{hi: "**दूरे** = दूर, दूरी पर। \"है\" दो बार समझना है।", en: "**दूरे** = far away. \"Is\" is understood twice."}]
+      skills: [agree.adj, syntax.copula]
+  - kind: exercise
+    exercise:
+      id: A10-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह वृक्ष बहुत विशाल है।", en: "Build the sentence: That tree is very large."}
+      options: ["विशालः", "अतीव", "वृक्षः", "सः"]
+      answers: ["सः वृक्षः अतीव_विशालः"]
+      hints: [{hi: "\"बहुत\" अपने विशेषण से ठीक पहले।", en: "\"Very\" goes right before its adjective."}]
+      skills: [agree.adj, "word:atIva.ind"]
+  - kind: exercise
+    exercise:
+      id: A10-9
+      kind: to_sanskrit
+      prompt: {hi: "यह फल मीठा है।", en: "This fruit is sweet."}
+      answers: ["एतत् फलं मधुरम् [अस्ति]"]
+      hints: [{hi: "तीन शब्द, तीनों नपुंसक।", en: "Three words, all three neuter."}]
+      skills: [agree.adj, syntax.copula]
+  - kind: exercise
+    exercise:
+      id: A10-10
+      kind: to_sanskrit
+      prompt: {hi: "गीता एक बहुत अच्छी (उत्तम) कहानी पढ़ती है।", en: "Gita reads an excellent story."}
+      answers: ["गीता उत्तमां कथां पठति"]
+      hints: [{hi: "\"कहानी\" स्त्रीलिंग है और कर्म है। दोनों बातें विशेषण पर भी दिखेंगी।", en: "The story is feminine and is the object. The adjective must show both."}]
+      explain: {hi: "\"एक\" लिखने की ज़रूरत नहीं। संस्कृत में **कथा** का अर्थ \"कहानी\" भी है और \"एक कहानी\" भी।", en: "There is no word for \"a\" or \"the\": **कथा** is \"story\", \"a story\" and \"the story\"."}
+      skills: [agree.adj, case.2.s, "word:uttama.adj"]
+  - kind: write
+    text:
+      hi: "अपना घर, अपनी सड़क या अपनी पसंद की एक जगह मन में लाइए।"
+      en: "Picture your home, your street, or a place you like."
+    exercise:
+      id: A10-11
+      kind: free_write
+      prompt: {hi: "उसके बारे में चार वाक्य लिखिए। हर वाक्य में एक विशेषण हो।", en: "Write four sentences about it, with one adjective in each."}
+      skills: [agree.adj, write.day]

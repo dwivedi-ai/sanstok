@@ -1,0 +1,217 @@
+id: C21
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "वाक्", "दिक्", "विद्युत्", "शरत्", "सम्राट्": ये शब्द व्यंजन पर रुकते हैं। सुनने में अजीब लगते हैं, पर इनका चलना बहुत सीधा है, क्योंकि अंत सीधे जुड़ जाते हैं:
+
+        **विद्युत्**, **विद्युतम्**, **विद्युता**, **विद्युते**, **विद्युतः**, **विद्युति**
+
+        पुल्लिंग हो या स्त्रीलिंग, अंत यही रहते हैं।
+
+        एक ही बात देखनी है: शब्द का असली आख़िरी व्यंजन कौन-सा है। अकेले आने पर वह छिप जाता है, स्वर आगे आते ही दिखता है:
+
+        | अकेला | स्वर के आगे | भ के आगे | सु के आगे | |
+        |---|---|---|---|---|
+        | **वाक्** | **वाचा** | **वाग्भिः** | **वाक्षु** | वाणी |
+        | **दिक्** | **दिशा** | **दिग्भिः** | **दिक्षु** | दिशा |
+        | **शरत्** | **शरदा** | **शरद्भिः** | **शरत्सु** | शरद ऋतु; साल |
+        | **सुहृत्** | **सुहृदा** | **सुहृद्भिः** | **सुहृत्सु** | मित्र |
+        | **सरित्** | **सरिता** | **सरिद्भिः** | **सरित्सु** | नदी |
+        | **सम्राट्** | **सम्राजा** | **सम्राड्भिः** | **सम्राट्सु** | सम्राट |
+
+        इसीलिए शब्दकोश में ये वाच्, दिश्, शरद्, सुहृद्, सम्राज् के रूप में मिलते हैं।
+      en: |
+        Speech, direction, lightning, autumn, emperor: these words stop at a consonant. They sound odd at first, but they are simple to use, for the endings are just added on:
+
+        **विद्युत्**, **विद्युतम्**, **विद्युता**, **विद्युते**, **विद्युतः**, **विद्युति**
+
+        The endings are the same for masculine and feminine words.
+
+        There is one thing to watch: which consonant the word really ends in. It hides when the word stands alone, and shows as soon as a vowel follows:
+
+        | alone | before a vowel | before bh | before su | |
+        |---|---|---|---|---|
+        | **वाक्** | **वाचा** | **वाग्भिः** | **वाक्षु** | speech |
+        | **दिक्** | **दिशा** | **दिग्भिः** | **दिक्षु** | direction |
+        | **शरत्** | **शरदा** | **शरद्भिः** | **शरत्सु** | autumn; year |
+        | **सुहृत्** | **सुहृदा** | **सुहृद्भिः** | **सुहृत्सु** | friend |
+        | **सरित्** | **सरिता** | **सरिद्भिः** | **सरित्सु** | river |
+        | **सम्राट्** | **सम्राजा** | **सम्राड्भिः** | **सम्राट्सु** | emperor |
+
+        That is why the dictionary lists them as vāc, diś, śarad, suhṛd and samrāj.
+  - kind: explain
+    text:
+      hi: |
+        ### शब्द
+        - **वाक्** = वाणी, बात (स्त्रीलिंग)
+        - **विद्युत्** = बिजली (स्त्रीलिंग)
+        - **शरत्** = शरद ऋतु; कविता में "साल" भी (स्त्रीलिंग)
+        - **सुहृत्** = मित्र, जिसका हृदय अच्छा हो (पुल्लिंग)
+        - **दिक्** = दिशा, ओर (स्त्रीलिंग)
+        - **सरित्** = नदी (स्त्रीलिंग)
+        - **सम्राट्** = सम्राट (पुल्लिंग)
+        - **सम्पत्** = संपत्ति, अच्छे दिन; **विपत्**, **आपत्** = विपत्ति, बुरे दिन (तीनों स्त्रीलिंग)
+
+        हिन्दी में "सम्राट का", "विद्युत से" कहकर काम चल जाता है। संस्कृत में ~~सम्राटस्य~~ नहीं, **सम्राजः**।
+      en: |
+        ### Words
+        - **वाक्** = speech, voice (feminine)
+        - **विद्युत्** = lightning (feminine)
+        - **शरत्** = autumn; in poetry also "year" (feminine)
+        - **सुहृत्** = friend, literally one with a good heart (masculine)
+        - **दिक्** = direction, quarter of the sky (feminine)
+        - **सरित्** = river (feminine)
+        - **सम्राट्** = emperor (masculine)
+        - **सम्पत्** = wealth, good days; **विपत्**, **आपत्** = trouble, bad days (all three feminine)
+
+        Hindi simply adds its little words to the bare form. Sanskrit does not: "of the emperor" is not ~~सम्राटस्य~~ but **सम्राजः**.
+  - kind: table
+    text: {hi: "**वाक्** की पूरी तालिका। स्वर के आगे च्, बाकी जगह क् या ग्।", en: "The whole table of **वाक्**: c before a vowel, k or g elsewhere."}
+    table: {entry: vAc.n, table: f}
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश की प्रसिद्ध कथा, सरल शब्दों में। दो हंस, दो आदमी: इसलिए द्विवचन बार-बार आता है। (**कूर्मः** = कछुआ, **हंसौ** = दो हंस, **एकदा** = एक दिन, **दण्डम्** = डंडा, **नेष्यावः** = हम दोनों ले जाएँगे, **ज्ञात्वा** = जानकर, **गृहीत्वा** = पकड़कर, **आकाशेन** = आकाश से होकर, **आस्ताम्** = दोनों थे)
+      en: |
+        A famous story from the Hitopadeśa in simple words. Two geese and two men: that is why the dual keeps coming. (**कूर्मः** = turtle, **हंसौ** = two geese, **एकदा** = one day, **दण्डम्** = stick, **नेष्यावः** = we two shall take away, **ज्ञात्वा** = having learned, **गृहीत्वा** = having taken hold, **आकाशेन** = through the sky, **आस्ताम्** = the two were)
+    example:
+      text: "एकस्याः सरितः तीरे कूर्मः वसति स्म। द्वौ हंसौ तस्य सुहृदौ आस्ताम्। एकदा हंसौ नरयोः वाचम् अशृणुताम्, \"श्वः कूर्मं नेष्यावः\" इति। आपदं ज्ञात्वा तौ दण्डम् आनयताम्। कूर्मः मुखेन दण्डम् अगृह्णात्। हंसौ तं दण्डं गृहीत्वा आकाशेन अगच्छताम्। हंसौ अवदताम्, \"मार्गे तूष्णीं भव।\" नगरस्य जनाः कूर्मं दृष्ट्वा सर्वाभ्यः दिग्भ्यः अधावन्। तेषां कोलाहलं श्रुत्वा कूर्मः क्रुद्धः अभवत्। सः \"मूर्खाः, पश्यत\" इति वदन् एव अपतत्। यः विपदि सुहृदोः वाचं न स्मरति, सः पतति।"
+      meaning: {hi: "एक नदी के किनारे कछुआ रहता था। दो हंस उसके मित्र थे। एक दिन हंसों ने दो आदमियों की बात सुनी, \"कल कछुए को ले जाएँगे।\" विपत्ति जानकर वे एक डंडा लाए। कछुए ने मुँह से डंडा पकड़ा। हंस उस डंडे को पकड़कर आकाश के रास्ते चले। हंसों ने कहा था, \"रास्ते में चुप रहना।\" नगर के लोग कछुए को देखकर सब दिशाओं से दौड़े। उनका शोर सुनकर कछुए को क्रोध आया। \"मूर्खो, देखो\", यह कहते-कहते ही वह गिर पड़ा। जो विपत्ति में मित्रों की बात याद नहीं रखता, वह गिरता है।", en: "On the bank of a river lived a turtle. Two geese were its friends. One day the geese heard two men say, \"Tomorrow we shall take the turtle away.\" Seeing the danger, they brought a stick. The turtle took hold of the stick with its mouth. The geese held the stick and went through the air. The geese had said, \"On the way, keep silent.\" The people of a town saw the turtle and ran up from all directions. Hearing their noise, the turtle grew angry. Even as it was saying \"Fools, look\", it fell. Whoever does not remember the words of friends in time of trouble, falls."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        तीन शब्द, तीनों आपके। **आपत्सु** सप्तमी, बहुवचन; **जानीयात्** पिछले पाठ की क्रिया का "चाहिए" वाला रूप।
+      en: |
+        Three words, all of them yours. **आपत्सु** is the locative plural; **जानीयात्** is the "should" form of a verb from an earlier lesson.
+    example:
+      text: "आपत्सु मित्रं जानीयात्।"
+      meaning: {hi: "विपत्तियों में मित्र को पहचानना चाहिए।", en: "In times of trouble one should learn who is a friend."}
+      source: {id: dcs, where: "Hitopadeśa 1.73, पंक्ति का आरंभ · the beginning of the line (DCS: Hitop, 1, 73.15)"}
+  - kind: exercise
+    exercise:
+      id: C21-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**वाचा**|वाणी से · with speech", "**दिक्षु**|दिशाओं में · in the directions", "**शरदि**|शरद ऋतु में · in autumn", "**सम्राजः**|सम्राट का · of the emperor", "**सुहृद्भिः**|मित्रों के द्वारा · by friends", "**विपदे**|विपत्ति के लिए · for trouble"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "व्यंजन के बाद का टुकड़ा ही विभक्ति बताता है।", en: "What comes after the consonant tells the case."}]
+      skills: [stem.consonant]
+  - kind: exercise
+    exercise:
+      id: C21-2
+      kind: type_form
+      prompt: {hi: "\"वाणी से\" लिखिए।", en: "Write \"with speech\"."}
+      show: "वाक्"
+      answers: ["वाचा"]
+      hints: [{hi: "स्वर आगे आने पर क् अपना असली रूप दिखाता है।", en: "Before a vowel the k shows what it really is."}]
+      skills: [stem.consonant, case.3.s, "word:vAc.n"]
+  - kind: exercise
+    exercise:
+      id: C21-3
+      kind: type_form
+      prompt: {hi: "\"दिशाएँ\" लिखिए।", en: "Write \"directions\" (subject, many)."}
+      show: "दिक्"
+      answers: ["दिशः"]
+      hints: [{hi: "असली व्यंजन हिन्दी शब्द \"दिशा\" में सुनाई देता है।", en: "The true consonant is ś, as in the dictionary form diś."}]
+      skills: [stem.consonant, case.1.p, "word:diS.n"]
+  - kind: exercise
+    exercise:
+      id: C21-4
+      kind: type_form
+      prompt: {hi: "\"मित्र के लिए\" लिखिए।", en: "Write \"for a friend\"."}
+      show: "सुहृत्"
+      answers: ["सुहृदे"]
+      hints: [{hi: "\"हृदय\" का द याद कीजिए। चतुर्थी का अंत ए है।", en: "Think of the d in suhṛd. The dative ending is e."}]
+      skills: [stem.consonant, case.4.s, "word:suhfd.n"]
+  - kind: exercise
+    exercise:
+      id: C21-5
+      kind: choose
+      prompt: {hi: "\"बच्चा बिजली से डरता है।\"", en: "\"The child is afraid of lightning.\""}
+      options: ["**शिशुः विद्युता बिभेति**", "**शिशुः विद्युतः बिभेति**", "**शिशुः विद्युत् बिभेति**"]
+      answers: ["1"]
+      hints: [{hi: "डर जिससे हो, वह पंचमी में रहता है।", en: "What one fears stands in the ablative."}]
+      skills: [stem.consonant, case.5.s, "word:vidyut.n"]
+  - kind: exercise
+    exercise:
+      id: C21-6
+      kind: fill
+      prompt: {hi: "जो मुसीबत में सहायता करता है, वही मित्र है।", en: "Whoever helps in trouble is a true friend."}
+      show: "यः ___ साहाय्यं करोति सः एव सुहृत्।"
+      answers: ["(विपदि/आपदि/विपत्सु/आपत्सु/विपत्तौ/आपत्तौ)"]
+      hints: [{hi: "इस पाठ में मुसीबत के दो शब्द हैं। सप्तमी में रखिए।", en: "This lesson has two words for trouble. Put one in the locative."}]
+      skills: [stem.consonant, case.7.s, "word:vipad.n", "word:Apad.n"]
+  - kind: exercise
+    exercise:
+      id: C21-7
+      kind: fill
+      prompt: {hi: "राजा सब दिशाओं में सैनिक भेजता है।", en: "The king sends soldiers in all directions."}
+      show: "नृपः सर्वासु ___ सैनिकान् प्रेषयति।"
+      answers: ["(दिक्षु/दिशासु)"]
+      hints: [{hi: "सु के आगे श् क् बन जाता है, और सु षु।", en: "Before su, ś turns into k, and su into ṣu."}]
+      skills: [stem.consonant, case.7.p, "word:diS.n"]
+  - kind: exercise
+    exercise:
+      id: C21-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: शरद में नदी का जल शीतल होता है।", en: "Build the sentence: In autumn the water of the river is cool."}
+      options: ["शीतलम्", "सरितः", "भवति", "शरदि", "जलम्"]
+      answers: ["शरदि सरितः_जलं शीतलं भवति"]
+      hints: [{hi: "पहले समय, फिर \"नदी का जल\", फिर वह कैसा है।", en: "First the time, then \"the river's water\", then what it is like."}]
+      skills: [stem.consonant, "word:Sarad.n", "word:sarit.n"]
+  - kind: exercise
+    exercise:
+      id: C21-9
+      kind: fix
+      prompt: {hi: "हिन्दी के रूप में षष्ठी जोड़ दी गई। सुधारिए: सम्राट का पुत्र वन में जाता है।", en: "The ending was stuck on to the bare form. Repair: The emperor's son goes to the forest."}
+      show: "सम्राटस्य पुत्रः वनं गच्छति।"
+      answers: ["सम्राजः पुत्रः वनं गच्छति"]
+      hints: [{hi: "असली व्यंजन ज् है, और उसके आगे अंत केवल अः।", en: "The true consonant is j, and the ending after it is just aḥ."}]
+      skills: [stem.consonant, case.6.s, "word:samrAj.n"]
+  - kind: exercise
+    exercise:
+      id: C21-10
+      kind: fix
+      prompt: {hi: "शब्द **बालकः** जैसा चल गया। सुधारिए: मैं मित्र को याद करता हूँ।", en: "The word has been declined like **बालकः**. Repair: I remember my friend."}
+      show: "अहं सुहृतं स्मरामि।"
+      answers: ["[अहं] (सुहृदं/सुहृदः) स्मरामि"]
+      hints: [{hi: "अंत ठीक है, उसके पहले का व्यंजन नहीं।", en: "The ending is right. The consonant before it is not."}]
+      skills: [stem.consonant, case.2.s, "word:suhfd.n"]
+  - kind: exercise
+    exercise:
+      id: C21-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "यस्य वाक् मधुरा तस्य सर्वासु दिक्षु सुहृदः भवन्ति।"
+      answers: ["hi:जिसकी वाणी मधुर है, उसके सब दिशाओं में मित्र होते हैं", "hi:जिसकी बोली मीठी होती है, उसके मित्र हर ओर होते हैं", "en:One whose speech is sweet has friends in all directions", "en:He whose words are sweet has friends everywhere"]
+      hints: [{hi: "**यस्य ... तस्य** = जिसकी ... उसके।", en: "**यस्य ... तस्य** = whose ... his."}]
+      skills: [stem.consonant, syntax.relative, "word:vAc.n"]
+  - kind: exercise
+    exercise:
+      id: C21-12
+      kind: to_sanskrit
+      prompt: {hi: "बादल में बिजली दिखती है।", en: "Lightning is seen in the cloud."}
+      answers: ["मेघे विद्युत् दृश्यते", "मेघेषु विद्युत् दृश्यते"]
+      hints: [{hi: "\"दिखती है\" = देखी जाती है।", en: "\"Is seen\": one word, the passive."}]
+      skills: [stem.consonant, voice.passive, "word:vidyut.n"]
+  - kind: exercise
+    exercise:
+      id: C21-13
+      kind: to_sanskrit
+      prompt: {hi: "अच्छे दिनों में सब मित्र हैं, बुरे दिनों में एक ही। (मित्र: **सुहृत्**; दोनों बार एकवचन की सप्तमी)", en: "In good days all are friends, in bad days only one. (Friend: **सुहृत्**; use the locative singular both times.)"}
+      answers: ["सम्पदि सर्वे सुहृदः [सन्ति], (विपदि/आपदि) एकः एव"]
+      hints: [{hi: "**सम्पत्** और **विपत्** की जोड़ी से वाक्य अपने आप तुल जाता है।", en: "The pair **सम्पत्** and **विपत्** balances the sentence for you."}]
+      skills: [stem.consonant, "word:sampad.n", "word:vipad.n"]
+  - kind: write
+    text:
+      hi: |
+        एक सुहृत् के बारे में लिखिए जो बुरे दिनों में आपके साथ रहा या रही। वह विपत्ति क्या थी, उसकी कौन-सी बात याद है, और आप उसके लिए क्या करते हैं?
+      en: |
+        Write about a friend who stayed with you in bad days. What was the trouble, which of their words do you remember, and what do you do for them?
+    exercise:
+      id: C21-14
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **सुहृत्**, **वाक्**, **विपत्** के कम से कम चार अलग रूप आएँ।", en: "Write six sentences with at least four different forms of **सुहृत्**, **वाक्** and **विपत्**."}
+      skills: [stem.consonant]

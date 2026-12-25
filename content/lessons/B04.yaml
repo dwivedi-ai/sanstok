@@ -1,0 +1,208 @@
+id: B04
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मुझे, मुझसे, मेरे लिए, मुझमें": सर्वनाम हर वाक्य में आते हैं, और उनके रूप किसी दूसरे शब्द जैसे नहीं हैं। कई आप पहले से जानते हैं। अब पूरी पंक्ति देखिए।
+
+        | हिन्दी | मैं | तुम |
+        |---|---|---|
+        | कर्ता | **अहम्** | **त्वम्** |
+        | मुझे (देखता है) | **माम्** | **त्वाम्** |
+        | मैंने, मेरे साथ | **मया** | **त्वया** |
+        | मुझे (देता है), मेरे लिए | **मह्यम्** | **तुभ्यम्** |
+        | मुझसे (दूर, अलग) | **मत्** | **त्वत्** |
+        | मेरा | **मम** | **तव** |
+        | मुझमें, मुझ पर | **मयि** | **त्वयि** |
+
+        रटने से अच्छा है हर रूप के साथ एक छोटा वाक्य: **मां पश्य**, **मया सह**, **मह्यं यच्छ**, **मम गृहम्**, **मयि स्नेहः**।
+      en: |
+        "Me, by me, for me, in me": pronouns appear in every sentence, and their forms are like no other word's. Several of them you know already. Here is the whole row.
+
+        | Meaning | I | you |
+        |---|---|---|
+        | the doer | **अहम्** | **त्वम्** |
+        | me (sees me) | **माम्** | **त्वाम्** |
+        | by me, with me | **मया** | **त्वया** |
+        | to me, for me | **मह्यम्** | **तुभ्यम्** |
+        | from me | **मत्** | **त्वत्** |
+        | my | **मम** | **तव** |
+        | in me, on me | **मयि** | **त्वयि** |
+
+        Better than cramming: tie each form to a tiny sentence. **मां पश्य**, **मया सह**, **मह्यं यच्छ**, **मम गृहम्**, **मयि स्नेहः**.
+  - kind: explain
+    text:
+      hi: |
+        ### वह
+
+        | हिन्दी | वह (पुरुष) | वह (स्त्री) |
+        |---|---|---|
+        | उसे (देखता है) | **तम्** | **ताम्** |
+        | उसने, उसके साथ | **तेन** | **तया** |
+        | उसे (देता है) | **तस्मै** | **तस्यै** |
+        | उससे (दूर, अलग) | **तस्मात्** | **तस्याः** |
+        | उसका | **तस्य** | **तस्याः** |
+        | उसमें, उस पर | **तस्मिन्** | **तस्याम्** |
+
+        नपुंसक में केवल पहले दो रूप अलग हैं: **तत्**, **तत्**। बाकी पुल्लिंग जैसे।
+
+        ये रूप शब्द के आगे "उस" का काम भी करते हैं: **तस्मिन् ग्रामे** = उस गाँव में। **एतद्** के रूप भी ऐसे ही हैं, आगे "ए" लगाकर: **एतस्मिन् गृहे** = इस घर में।
+
+        ### हम, तुम लोग
+
+        **अस्मान्** = हमें, **अस्माभिः** = हमने, **अस्मभ्यम्** = हमारे लिए, **अस्माकम्** = हमारा
+
+        **युष्मान्** = तुम लोगों को, **युष्माभिः** = तुम लोगों ने, **युष्मभ्यम्** = तुम लोगों के लिए, **युष्माकम्** = तुम लोगों का
+      en: |
+        ### He and she
+
+        | Meaning | he | she |
+        |---|---|---|
+        | him, her (sees) | **तम्** | **ताम्** |
+        | by him, with him | **तेन** | **तया** |
+        | to him, for him | **तस्मै** | **तस्यै** |
+        | from him | **तस्मात्** | **तस्याः** |
+        | his, her | **तस्य** | **तस्याः** |
+        | in him, on him | **तस्मिन्** | **तस्याम्** |
+
+        The neuter differs only in the first two: **तत्**, **तत्**. The rest is like the masculine.
+
+        Before a noun these forms mean "that": **तस्मिन् ग्रामे** = in that village. The forms of **एतद्** are the same with e- in front: **एतस्मिन् गृहे** = in this house.
+
+        ### We and you all
+
+        **अस्मान्** = us, **अस्माभिः** = by us, **अस्मभ्यम्** = for us, **अस्माकम्** = our
+
+        **युष्मान्** = you all (object), **युष्माभिः** = by you all, **युष्मभ्यम्** = for you all, **युष्माकम्** = your (of you all)
+  - kind: explain
+    text:
+      hi: |
+        ### छोटे रूप
+        पुस्तकों में और बोलचाल में ये छोटे रूप बहुत मिलेंगे:
+
+        - **मे** = मेरा, मुझे (देने में); **ते** = तेरा, तुझे (देने में)
+        - **नः** = हमारा, हमें; **वः** = तुम लोगों का, तुम लोगों को
+
+        दो बातें याद रखिए। ये वाक्य के आरंभ में नहीं आते, और **च**, **वा**, **एव** से ठीक पहले भी नहीं। **मम गृहम्** कहिए, या **गृहं मे**; पर ~~मे गृहम्~~ से वाक्य शुरू न कीजिए।
+
+        ### नए शब्द
+
+        - **आह्वयति** = बुलाता है, **नमति** = प्रणाम करता है, झुकता है
+        - **उपहारः** = उपहार, **आदरः** = आदर
+        - **स्वयम्** = ख़ुद, **अधुना** = अब
+      en: |
+        ### Short forms
+        In books and in speech you will often meet these short forms:
+
+        - **मे** = my, to me; **ते** = your, to you
+        - **नः** = our, us, to us; **वः** = your, you, to you (several people)
+
+        Two things to remember. They never begin a sentence, and they never stand right before **च**, **वा** or **एव**. Say **मम गृहम्**, or **गृहं मे**; but do not begin a sentence with ~~मे गृहम्~~.
+
+        ### New words
+
+        - **आह्वयति** = calls, invites, **नमति** = bows to
+        - **उपहारः** = gift, **आदरः** = respect
+        - **स्वयम्** = oneself, by oneself, **अधुना** = now
+  - {kind: example, example: {text: "जनकः माम् आह्वयति, मह्यम् उपहारं च यच्छति।", meaning: {hi: "पिता मुझे बुलाते हैं और मुझे उपहार देते हैं।", en: "Father calls me and gives me a gift."}, composed: true}}
+  - {kind: example, example: {text: "तस्मिन् ग्रामे मम मित्रं वसति। अहं तं स्मरामि।", meaning: {hi: "उस गाँव में मेरा मित्र रहता है। मैं उसे याद करता/करती हूँ।", en: "My friend lives in that village. I remember him."}, composed: true}}
+  - {kind: example, example: {text: "तया एतत् कार्यं स्वयं कृतम्।", meaning: {hi: "उसने (स्त्री ने) यह काम ख़ुद किया।", en: "She did this work herself."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B04-1
+      kind: match
+      prompt: {hi: "हर \"मुझे, मुझसे, मुझमें\" का सही रूप चुनिए।", en: "Match each form with its meaning."}
+      options: ["**माम्**|मुझे (देखता है) · me", "**मह्यम्**|मुझे (देता है) · to me", "**मया**|मैंने, मेरे साथ · by me, with me", "**मत्**|मुझसे (दूर) · from me", "**मयि**|मुझमें, मुझ पर · in me"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "जो रूप जानते हैं, उन्हें पहले जोड़िए। बचे हुए अपने आप बैठ जाएँगे।", en: "Join the ones you know first. The rest will fall into place."}]
+      skills: [pron.asmad]
+  - kind: exercise
+    exercise:
+      id: B04-2
+      kind: choose
+      prompt: {hi: "\"वह मुझे देखती है\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"She sees me\"."}
+      options: ["**सा मह्यं पश्यति**", "**सा मां पश्यति**", "**सा मया पश्यति**"]
+      answers: ["1"]
+      hints: [{hi: "क्या यहाँ कुछ दिया जा रहा है?", en: "Is anything being given here?"}]
+      skills: [pron.asmad, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: B04-3
+      kind: type_form
+      prompt: {hi: "\"मुझमें\" से \"तुममें\" में बदलिए।", en: "Change \"in me\" to \"in you\"."}
+      show: "मयि"
+      answers: ["त्वयि"]
+      hints: [{hi: "**मया** और **त्वया** की जोड़ी को देखिए।", en: "Look at the pair **मया** and **त्वया**."}]
+      skills: [pron.yuzmad]
+  - kind: exercise
+    exercise:
+      id: B04-4
+      kind: fill
+      prompt: {hi: "मैं उसे (पुरुष को) पुस्तक देता/देती हूँ।", en: "I give him a book."}
+      show: "अहं ___ पुस्तकं यच्छामि।"
+      answers: ["तस्मै"]
+      hints: [{hi: "वह पाने वाला है। \"किसे\" के लिए **कस्मै** था।", en: "He is the receiver. The question word was **कस्मै**."}]
+      skills: [pron.tad, govern.dA]
+  - kind: exercise
+    exercise:
+      id: B04-5
+      kind: fill
+      prompt: {hi: "उस घर में कौन रहता है?", en: "Who lives in that house?"}
+      show: "___ गृहे कः वसति?"
+      answers: ["तस्मिन्"]
+      hints: [{hi: "\"उस\" भी वही विभक्ति लेगा जो \"घर\" की है।", en: "\"That\" takes the same case as the house."}]
+      skills: [pron.tad, case.7.s, agree.adj]
+  - kind: exercise
+    exercise:
+      id: B04-6
+      kind: fix
+      prompt: {hi: "छोटा रूप गलत जगह है। सुधारिए: मेरा मित्र आया।", en: "The short form is in the wrong place. Repair: My friend has come."}
+      show: "मे मित्रम् आगतम्।"
+      answers: ["मम_मित्रम् (आगतम्/आगतवत्)", "मित्रं_मे (आगतम्/आगतवत्)"]
+      hints: [{hi: "या पूरा रूप लिखिए, या शब्दों की जगह बदलिए।", en: "Either use the full form or change places."}]
+      skills: [pron.asmad, krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: B04-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: शिष्य गुरु को आदर से प्रणाम करता है।", en: "Build the sentence: The pupil bows to the guru with respect."}
+      options: ["नमति", "आदरेण", "गुरुम्", "शिष्यः"]
+      answers: ["शिष्यः आदरेण गुरुं नमति"]
+      hints: [{hi: "**गुरुम्** = गुरु को। ढंग बताने वाला शब्द क्रिया से दूर न रखिए।", en: "**गुरुम्** = the guru (object). Keep the word of manner before the object or the verb."}]
+      explain: {hi: "**नमः** के साथ चतुर्थी (**गुरवे नमः**), पर क्रिया **नमति** के साथ द्वितीया (**गुरुं नमति**)।", en: "The word **नमः** takes the dative (**गुरवे नमः**), but the verb **नमति** takes the accusative (**गुरुं नमति**)."}
+      skills: ["word:nam.v1", case.3.s, "word:Adara.n"]
+  - kind: exercise
+    exercise:
+      id: B04-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अस्माभिः तत् गृहं दृष्टम्। अधुना तस्य द्वारं नूतनम् अस्ति।"
+      answers: ["hi:हमने वह घर देखा। अब उसका दरवाज़ा नया है।", "en:We saw that house. Now its door is new.", "en:We have seen that house. Its door is new now."]
+      hints: [{hi: "**तस्य** यहाँ घर के लिए है।", en: "**तस्य** refers to the house."}]
+      skills: [pron.asmad, pron.tad, krt.ta]
+  - kind: exercise
+    exercise:
+      id: B04-9
+      kind: to_sanskrit
+      prompt: {hi: "मेरे मित्र ने मुझे बुलाया। (**आहूतः** = बुलाया गया)", en: "My friend called me. (**आहूतः** = called)"}
+      answers: ["मम_मित्रेण अहम् (आहूतः/आहूता)", "मम_मित्रं माम् आहूतवत्"]
+      hints: [{hi: "\"मित्र ने\" का रूप पहले। फिर \"मुझे\" कर्ता के रूप में, जैसे पाठ B02 में **लेखः** आया था।", en: "First \"by my friend\". The one called then stands in the subject form, as **लेखः** did in lesson B02."}]
+      explain: {hi: "**मम मित्रं माम् आह्वयति** वर्तमान है। भूत में \"बुलाया गया\" व्यक्ति कर्ता के रूप में आता है: **अहम्**।", en: "In the present: **मम मित्रं माम् आह्वयति**. In the past with -ta, the person called stands in the subject form: **अहम्**."}
+      skills: [krt.ta, pron.asmad, "word:A-hve.v1"]
+  - kind: exercise
+    exercise:
+      id: B04-10
+      kind: to_sanskrit
+      prompt: {hi: "तुम ख़ुद उसे (स्त्री को) उपहार दो।", en: "Give her the gift yourself. (to a close friend)"}
+      answers: ["[त्वं] स्वयं तस्यै उपहारं (यच्छ/देहि)"]
+      hints: [{hi: "\"दो\" घनिष्ठ मित्र से है: बिना अंत वाली क्रिया।", en: "You are speaking to a friend, so the verb has no ending."}]
+      skills: [pron.tad, govern.dA, tense.lot.2.s, "word:svayam.ind"]
+  - kind: write
+    text:
+      hi: "किसी ऐसे व्यक्ति के बारे में लिखिए जिसने आपके लिए कुछ किया हो।"
+      en: "Write about someone who once did something for you."
+    exercise:
+      id: B04-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। उस व्यक्ति का नाम केवल पहले वाक्य में आए, बाद में सर्वनाम। \"मुझे\", \"मेरे लिए\" और \"उसने\" ज़रूर आएँ।", en: "Write six sentences. Name the person only in the first; after that use pronouns, among them \"me\", \"for me\" and \"by him\" or \"by her\"."}
+      skills: [pron.asmad, pron.tad, krt.ta]

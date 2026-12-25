@@ -1,0 +1,181 @@
+id: B08
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "जाऊँगा, जाएगी, जाएँगे।" संस्कृत में भविष्य बनाने के लिए **-इष्य-** या **-स्य-** बीच में आता है। उसके बाद अंत वही हैं जो वर्तमान में थे।
+
+        | वर्तमान | भविष्य | अर्थ |
+        |---|---|---|
+        | **पठामि** | **पठिष्यामि** | पढ़ूँगा, पढ़ूँगी |
+        | **पठसि** | **पठिष्यसि** | पढ़ोगे |
+        | **पठति** | **पठिष्यति** | पढ़ेगा, पढ़ेगी |
+        | **पठामः** | **पठिष्यामः** | पढ़ेंगे (हम) |
+        | **पठन्ति** | **पठिष्यन्ति** | पढ़ेंगे (वे) |
+
+        **खादति** का **खादिष्यति** = खाएगा, **वदति** का **वदिष्यति** = बोलेगा: ये भी इसी ढंग से।
+      en: |
+        "I shall go, she will go, they will go." To make the future, Sanskrit puts **-इष्य-** or **-स्य-** in the middle. After it come the very endings you know from the present.
+
+        | Present | Future | Meaning |
+        |---|---|---|
+        | **पठामि** | **पठिष्यामि** | I shall read |
+        | **पठसि** | **पठिष्यसि** | you will read |
+        | **पठति** | **पठिष्यति** | he, she will read |
+        | **पठामः** | **पठिष्यामः** | we shall read |
+        | **पठन्ति** | **पठिष्यन्ति** | they will read |
+
+        In the same way **खादति** gives **खादिष्यति** = will eat, and **वदति** gives **वदिष्यति** = will speak.
+  - kind: explain
+    text:
+      hi: |
+        ### जिनका आगे का हिस्सा बदलता है
+        भविष्य धातु से बनता है, वर्तमान के बदले हुए रूप से नहीं। इसलिए **गच्छ-**, **पश्य-**, **पिब-** यहाँ नहीं मिलेंगे।
+
+        | वर्तमान | भविष्य | |
+        |---|---|---|
+        | **गच्छति** | **गमिष्यति** | जाएगा |
+        | **आगच्छति** | **आगमिष्यति** | आएगा |
+        | **वसति** | **वत्स्यति** | रहेगा |
+        | **करोति** | **करिष्यति** | करेगा |
+        | **भवति** | **भविष्यति** | होगा |
+        | **लिखति** | **लेखिष्यति** | लिखेगा |
+        | **यच्छति** | **दास्यति** | देगा |
+        | **पश्यति** | **द्रक्ष्यति** | देखेगा |
+        | **पिबति** | **पास्यति** | पिएगा |
+
+        "भविष्य" शब्द स्वयं **भविष्यति** से बना है।
+
+        ### कब
+
+        - **श्वः** = आने वाला कल, **परश्वः** = परसों (आने वाला)
+        - **सप्ताहः** = सप्ताह, **मासः** = महीना, **वर्षम्** = वर्ष
+        - **अवश्यम्** = ज़रूर, **सङ्कल्पः** = संकल्प
+        - **जीवति** = जीता है, **जीविष्यति** = जिएगा
+      en: |
+        ### Verbs whose front part changes
+        The future is made from the root, not from the altered form of the present. So you will not find **गच्छ-**, **पश्य-** or **पिब-** here.
+
+        | Present | Future | |
+        |---|---|---|
+        | **गच्छति** | **गमिष्यति** | will go |
+        | **आगच्छति** | **आगमिष्यति** | will come |
+        | **वसति** | **वत्स्यति** | will live |
+        | **करोति** | **करिष्यति** | will do |
+        | **भवति** | **भविष्यति** | will be |
+        | **लिखति** | **लेखिष्यति** | will write |
+        | **यच्छति** | **दास्यति** | will give |
+        | **पश्यति** | **द्रक्ष्यति** | will see |
+        | **पिबति** | **पास्यति** | will drink |
+
+        The Hindi word for future, “भविष्य”, comes from **भविष्यति** itself.
+
+        ### When
+
+        - **श्वः** = tomorrow, **परश्वः** = the day after tomorrow
+        - **सप्ताहः** = week, **मासः** = month, **वर्षम्** = year
+        - **अवश्यम्** = certainly, without fail, **सङ्कल्पः** = resolve
+        - **जीवति** = lives, **जीविष्यति** = will live
+  - {kind: example, example: {text: "श्वः अहं तव गृहम् आगमिष्यामि।", meaning: {hi: "कल मैं तुम्हारे घर आऊँगा/आऊँगी।", en: "Tomorrow I shall come to your house."}, composed: true}}
+  - {kind: example, example: {text: "अस्मिन् वर्षे वयं संस्कृतं पठिष्यामः।", meaning: {hi: "इस वर्ष हम संस्कृत पढ़ेंगे। (**अस्मिन्** = इस में)", en: "This year we shall study Sanskrit. (**अस्मिन्** = in this)"}, composed: true}}
+  - {kind: example, example: {text: "चिन्ता मास्तु। सर्वम् उत्तमं भविष्यति।", meaning: {hi: "चिंता मत कीजिए। सब अच्छा होगा। (**सर्वम्** = सब कुछ)", en: "Do not worry. All will be well. (**सर्वम्** = everything)"}, composed: true}}
+  - kind: table
+    text: {hi: "भविष्य के नौ रूप। अंत आपके जाने हुए हैं।", en: "The nine forms of the future. You know the endings already."}
+    table: {entry: gam.v1, table: lrt.P.active}
+  - kind: exercise
+    exercise:
+      id: B08-1
+      kind: match
+      prompt: {hi: "वर्तमान को भविष्य से जोड़िए।", en: "Match the present with the future."}
+      options: ["**गच्छति**|**गमिष्यति**", "**पश्यति**|**द्रक्ष्यति**", "**पिबति**|**पास्यति**", "**यच्छति**|**दास्यति**", "**भवति**|**भविष्यति**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "धातु याद कीजिए: गम्, दृश्, पा, दा, भू।", en: "Think of the roots: gam, dṛś, pā, dā, bhū."}]
+      skills: [tense.lrt]
+  - kind: exercise
+    exercise:
+      id: B08-2
+      kind: type_form
+      prompt: {hi: "\"हम जाते हैं\" से \"हम जाएँगे\"।", en: "From \"we go\" to \"we shall go\"."}
+      show: "गच्छामः"
+      answers: ["गमिष्यामः"]
+      hints: [{hi: "आगे का हिस्सा बदलेगा, अंत नहीं।", en: "The front part changes, the ending does not."}]
+      skills: [tense.lrt]
+  - kind: exercise
+    exercise:
+      id: B08-3
+      kind: type_form
+      prompt: {hi: "\"वे खाते हैं\" से \"वे खाएँगे\"। यह क्रिया **पठति** जैसी है।", en: "From \"they eat\" to \"they will eat\". This verb goes like **पठति**."}
+      show: "खादन्ति"
+      answers: ["खादिष्यन्ति"]
+      hints: [{hi: "**पठन्ति** और भविष्य का उसका रूप आमने-सामने रखिए।", en: "Set **पठन्ति** beside its future form."}]
+      skills: [tense.lrt, "word:KAd.v1"]
+  - kind: exercise
+    exercise:
+      id: B08-4
+      kind: choose
+      prompt: {hi: "\"कल मैं दफ़्तर नहीं जाऊँगा\" में \"कल\" के लिए कौन-सा शब्द आएगा?", en: "\"Tomorrow I shall not go to the office\": which word is right for \"tomorrow\"?"}
+      options: ["**ह्यः**", "**श्वः**", "**अद्य**"]
+      answers: ["1"]
+      hints: [{hi: "हिन्दी का \"कल\" धोखा देता है; क्रिया का काल देखिए।", en: "Look at the tense: is the day behind you or ahead?"}]
+      skills: ["word:Svas.ind", "word:hyas.ind"]
+  - kind: exercise
+    exercise:
+      id: B08-5
+      kind: fill
+      prompt: {hi: "मैं कल तुम्हें पुस्तक ज़रूर दूँगा/दूँगी।", en: "Tomorrow I shall certainly give you the book."}
+      show: "श्वः अहं तुभ्यं पुस्तकम् अवश्यं ___।"
+      answers: ["दास्यामि"]
+      hints: [{hi: "**यच्छति** का भविष्य \"दा\" से बनता है।", en: "The future of **यच्छति** is made from dā."}]
+      skills: [tense.lrt, govern.dA, "word:avaSyam.ind"]
+  - kind: exercise
+    exercise:
+      id: B08-6
+      kind: fix
+      prompt: {hi: "भविष्य वर्तमान के रूप से बना दिया गया है। सुधारिए: वह (स्त्री) चित्र देखेगी।", en: "The future has been built on the present form. Repair: She will see the picture."}
+      show: "सा चित्रं पश्यिष्यति।"
+      answers: ["सा चित्रं द्रक्ष्यति"]
+      hints: [{hi: "**पश्य-** केवल वर्तमान और आज्ञा में आता है।", en: "**पश्य-** lives only in the present and in requests."}]
+      skills: [tense.lrt, "word:dfS.v1"]
+  - kind: exercise
+    exercise:
+      id: B08-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: परसों गाँव में उत्सव होगा।", en: "Build the sentence: The day after tomorrow there will be a festival in the village."}
+      options: ["भविष्यति", "उत्सवः", "ग्रामे", "परश्वः"]
+      answers: ["परश्वः ग्रामे उत्सवः भविष्यति"]
+      hints: [{hi: "कब, कहाँ, क्या, क्रिया।", en: "When, where, what, verb."}]
+      skills: ["word:paraSvas.ind", tense.lrt]
+  - kind: exercise
+    exercise:
+      id: B08-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मम सङ्कल्पः अस्ति: अहं प्रतिदिनं पत्रम् एकं लेखिष्यामि।"
+      answers: ["hi:मेरा संकल्प है: मैं रोज़ एक पत्र लिखूँगा", "hi:मेरा संकल्प है: मैं रोज़ एक पत्र लिखूँगी", "en:My resolve is this: I shall write one letter every day", "en:I have a resolve: every day I shall write one letter"]
+      hints: [{hi: "**एकम्** = एक। क्रिया का काल देखिए।", en: "**एकम्** = one. Look at the tense of the verb."}]
+      skills: [tense.lrt, "word:saNkalpa.n"]
+  - kind: exercise
+    exercise:
+      id: B08-9
+      kind: to_sanskrit
+      prompt: {hi: "तुम कल क्या करोगे?", en: "What will you do tomorrow?"}
+      answers: ["[त्वं] श्वः किं करिष्यसि"]
+      hints: [{hi: "आने वाला कल, और **करोति** का भविष्य।", en: "The day ahead, and the future of **करोति**."}]
+      skills: [tense.lrt, "word:Svas.ind", syntax.question]
+  - kind: exercise
+    exercise:
+      id: B08-10
+      kind: to_sanskrit
+      prompt: {hi: "इस वर्ष हम नए घर में रहेंगे।", en: "This year we shall live in a new house."}
+      answers: ["(अस्मिन्/एतस्मिन्)_वर्षे [वयं] नूतने_गृहे (वत्स्यामः/निवत्स्यामः)"]
+      hints: [{hi: "\"इस\" और \"में\" ऊपर के एक उदाहरण में साथ आए हैं। **वसति** का भविष्य तालिका में है।", en: "One of the examples above has \"in this\". The future of **वसति** is in the table."}]
+      skills: [tense.lrt, case.7.s, agree.adj]
+  - kind: write
+    text:
+      hi: "आने वाले सप्ताह के लिए एक योजना, और अपने लिए एक संकल्प।"
+      en: "A plan for the coming week, and one resolve for yourself."
+    exercise:
+      id: B08-11
+      kind: free_write
+      prompt: {hi: "**श्वः** से शुरू करके छह वाक्य लिखिए: कहाँ जाएँगे, किसे देखेंगे, क्या लिखेंगे। अंतिम वाक्य में **अवश्यम्** आए।", en: "Begin with **श्वः** and write six sentences: where you will go, whom you will see, what you will write. Use **अवश्यम्** in the last one."}
+      skills: [tense.lrt, write.day]

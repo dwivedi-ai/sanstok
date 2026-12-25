@@ -1,0 +1,215 @@
+id: D05
+steps:
+  - kind: explain
+    text:
+      hi: |
+        हिन्दी के हज़ारों शब्द संस्कृत के इन्हीं चार अंतों से बने हैं: महत्त्व, मनुष्यता, सामाजिक, राष्ट्रीय। इसलिए आधा पाठ आप जानते हैं। दूसरा आधा यह है कि हिन्दी ने कुछ शब्द अपने ढंग से गढ़ लिए, और वे संस्कृत में अशुद्ध हैं।
+
+        ### -त्व और -ता: “…पन”
+
+        किसी भी संज्ञा या विशेषण के मूल रूप में **-त्वम्** (नपुंसक) या **-ता** (स्त्रीलिंग) जोड़िए।
+
+        | मूल रूप | -त्वम् | -ता |
+        |---|---|---|
+        | **मनुष्यः** (मनुष्य) | **मनुष्यत्वम्** | **मनुष्यता** |
+        | **गुरुः** (भारी, बड़ा) | **गुरुत्वम्** | **गुरुता** |
+        | **महत्** (बड़ा) | **महत्त्वम्** | **महत्ता** |
+        | **विद्वस्** (विद्वान्) | **विद्वत्त्वम्** | **विद्वत्ता** |
+
+        सावधान: जोड़ मूल रूप में लगता है, **महान्** या **विद्वान्** में नहीं। इसलिए ~~महानता~~ और ~~विद्वानता~~ नहीं।
+      en: |
+        Thousands of Hindi words are built with these four endings: “महत्त्व”, “मनुष्यता”, “सामाजिक”, “राष्ट्रीय”. So you know half the lesson already. The other half is that Hindi has coined a few in its own way, and those are wrong in Sanskrit.
+
+        ### -tva and -tā: “-ness”
+
+        Add **-त्वम्** (neuter) or **-ता** (feminine) to the bare stem of any noun or adjective.
+
+        | Stem | -tva | -tā |
+        |---|---|---|
+        | **मनुष्यः** (human being) | **मनुष्यत्वम्** | **मनुष्यता** |
+        | **गुरुः** (heavy, weighty) | **गुरुत्वम्** | **गुरुता** |
+        | **महत्** (great) | **महत्त्वम्** | **महत्ता** |
+        | **विद्वस्** (learned) | **विद्वत्त्वम्** | **विद्वत्ता** |
+
+        Take care: the ending goes on the stem and not on **महान्** or **विद्वान्**. So not ~~महानता~~ and not ~~विद्वानता~~.
+  - kind: explain
+    text:
+      hi: |
+        ### जो पहले से भाववाचक है
+
+        **सुन्दरः** से **सौन्दर्यम्** = सुंदरता। पहला स्वर बढ़ा, अंत में **-यम्** आया। **धीरः** = धीर, न घबराने वाला; उससे **धैर्यम्** भी ऐसे ही बना। इनमें “-पन” पहले से है, इसलिए दूसरा अंत नहीं लगता: ~~सौन्दर्यता~~ नहीं।
+
+        ### -इक और -ईय: “… से जुड़ा”
+
+        | मूल | बना | |
+        |---|---|---|
+        | **धर्मः** | **धार्मिकः** | धर्म से जुड़ा |
+        | **समाजः** (समाज) | **सामाजिकः** | समाज से जुड़ा |
+        | **वेदः** (वेद) | **वैदिकः** | वेद से जुड़ा |
+        | **भारतम्** | **भारतीयः** | भारत का |
+        | **राष्ट्रम्** (देश) | **राष्ट्रियः**, **राष्ट्रीयः** | देश का |
+
+        **-इकः** के साथ पहला स्वर बढ़ता है: अ का आ, इ-ए का ऐ, उ-ओ का औ। स्त्रीलिंग **-इकी** है: **सामाजिकी**, **धार्मिकी**। **-ईयः** का स्त्रीलिंग **-ईया** है: **भारतीया**।
+
+        **राष्ट्रियः** में इ छोटी है; पाणिनि का नियम यही देता है। आज के लेखों में **राष्ट्रीयः** भी बहुत मिलता है। मेरी सलाह है कि पहला लिखिए, पर दूसरे को गलत न कहिए।
+
+        पुराने ग्रंथों में **सामाजिकः** प्रायः सभा या नाटक का दर्शक है; “समाज से जुड़ा” आज का प्रचलित अर्थ है।
+
+        **-त्वम्** और **-ता** आप स्वयं बना सकते हैं। **-इकः**, **-ईयः** और **-यम्** वाले शब्द कोश में देखकर लिखिए।
+      en: |
+        ### What is abstract already
+
+        **सुन्दरः** gives **सौन्दर्यम्** = beauty. The first vowel is strengthened and **-यम्** is added. **धीरः** = steadfast; it gives **धैर्यम्** in the same way. The “-ness” is already inside, so no second ending is added: not ~~सौन्दर्यता~~.
+
+        ### -ika and -īya: “connected with”
+
+        | From | Made | |
+        |---|---|---|
+        | **धर्मः** | **धार्मिकः** | connected with dharma, righteous |
+        | **समाजः** (society) | **सामाजिकः** | social |
+        | **वेदः** (the Veda) | **वैदिकः** | Vedic |
+        | **भारतम्** | **भारतीयः** | Indian |
+        | **राष्ट्रम्** (country) | **राष्ट्रियः**, **राष्ट्रीयः** | national |
+
+        With **-इकः** the first vowel is strengthened: a to ā, i and e to ai, u and o to au. The feminine is **-इकी**: **सामाजिकी**, **धार्मिकी**. The feminine of **-ईयः** is **-ईया**: **भारतीया**.
+
+        **राष्ट्रियः** has a short i; that is what Pāṇini's rule gives. In present-day writing **राष्ट्रीयः** is also very common. I would write the first, but do not call the second wrong.
+
+        In old books **सामाजिकः** is usually a member of an assembly or audience; “social” is the sense current today.
+
+        You may form **-त्वम्** and **-ता** yourself. Look up words in **-इकः**, **-ईयः** and **-यम्** before you use them.
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश के आरंभ से। (**विनयः** = विनम्रता, **पात्रम्** = योग्य व्यक्ति, **पात्रता** = योग्यता)
+
+        जो पहले आधे में कर्म है, वही दूसरे आधे में कारण बनता है: विद्या से विनय, विनय से योग्यता। **विनयात् याति** मिलकर **विनयाद्याति** बना।
+      en: |
+        From the opening of the Hitopadeśa. (**विनयः** = humility, **पात्रम्** = a worthy person, **पात्रता** = worthiness)
+
+        What is the object in the first half becomes the cause in the second: from learning humility, from humility worthiness. **विनयात् याति** has become **विनयाद्याति**.
+    example:
+      text: "विद्या ददाति विनयं विनयाद्याति पात्रताम्।"
+      meaning: {hi: "विद्या विनय देती है; विनय से मनुष्य योग्यता पाता है।", en: "Learning gives humility; through humility one comes to worthiness."}
+      source: {id: dcs, where: "Hitopadeśa 0.6"}
+  - kind: exercise
+    exercise:
+      id: D05-1
+      kind: match
+      prompt: {hi: "मूल शब्द को उसके भाववाचक से मिलाइए।", en: "Match each word with its abstract noun."}
+      options: ["**महत्**|**महत्त्वम्**", "**सुन्दरः**|**सौन्दर्यम्**", "**विद्वान्**|**विद्वत्ता**", "**धीरः**|**धैर्यम्**", "**मनुष्यः**|**मनुष्यत्वम्**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "दो शब्दों का पहला स्वर बढ़ा है, तीन में केवल अंत जुड़ा है।", en: "In two of them the first vowel has grown; the other three only add an ending."}]
+      skills: [derive.taddhita, "word:sOndarya.n", "word:vidvattA.n"]
+  - kind: exercise
+    exercise:
+      id: D05-2
+      kind: type_form
+      prompt: {hi: "“भारी होने का भाव” (भारीपन, गंभीरता) लिखिए।", en: "Write the word for “weightiness, seriousness”."}
+      show: "गुरुः"
+      answers: ["(गुरुत्वम्/गुरुता/गौरवम्)"]
+      hints: [{hi: "विसर्ग हटाकर मूल रूप लीजिए, फिर दो में से कोई अंत।", en: "Take off the visarga to get the stem, then add either ending."}]
+      explain: {hi: "**गौरवम्** = भारीपन, आदर; यह भी शुद्ध है और पुस्तकों में बहुत मिलता है।", en: "**गौरवम्** = weight, esteem; it is right too, and common in books."}
+      skills: [derive.taddhita]
+  - kind: exercise
+    exercise:
+      id: D05-3
+      kind: type_form
+      prompt: {hi: "“… से जुड़ा” (पुल्लिंग) बनाइए।", en: "Make “connected with …” (masculine)."}
+      show: "समाजः"
+      answers: ["सामाजिकः"]
+      hints: [{hi: "पहला अ बढ़ेगा और अंत में **-इकः** आएगा।", en: "The first a grows, and **-इकः** goes on the end."}]
+      skills: [derive.taddhita, "word:sAmAjika.adj"]
+  - kind: exercise
+    exercise:
+      id: D05-4
+      kind: letter
+      prompt: {hi: "छूटा हुआ अक्षर लगाइए: “सुंदरता”।", en: "Put in the missing letter: “beauty”."}
+      show: "सौन्दर्_म्"
+      answers: ["सौन्दर्यम्"]
+      hints: [{hi: "**धैर्यम्** का अंत देखिए।", en: "Look at the end of **धैर्यम्**."}]
+      skills: [derive.taddhita, "word:sOndarya.n"]
+  - kind: exercise
+    exercise:
+      id: D05-5
+      kind: choose
+      prompt: {hi: "“सामाजिक शक्ति” के लिए सही रूप चुनिए।", en: "Choose the right form for “social power”."}
+      options: ["**सामाजिकः शक्तिः**", "**सामाजिकी शक्तिः**", "**सामाजिकं शक्तिः**"]
+      answers: ["1"]
+      hints: [{hi: "**शक्तिः** का लिंग क्या है? हिन्दी में “सामाजिक” नहीं बदलता, यहाँ बदलता है।", en: "What gender is **शक्तिः**? The adjective has to follow it."}]
+      skills: [agree.adj, derive.taddhita]
+  - kind: exercise
+    exercise:
+      id: D05-6
+      kind: fill
+      prompt: {hi: "मनुष्य का महत्त्व गुणों से होता है, धन से नहीं।", en: "A person's greatness comes from virtues, not from wealth."}
+      show: "मनुष्यस्य ___ गुणैः भवति, न धनेन।"
+      answers: ["(महत्त्वं/महत्ता)"]
+      hints: [{hi: "**महत्** में अंत जोड़िए। त् दो बार लिखा जाएगा।", en: "Add the ending to **महत्**. The t is written twice."}]
+      skills: [derive.taddhita, "word:mahattva.n"]
+  - kind: exercise
+    exercise:
+      id: D05-7
+      kind: fix
+      prompt: {hi: "एक शब्द हिन्दी का गढ़ा हुआ है। सुधारिए: उसकी विद्वत्ता सब जगह दिखती है।", en: "One word is a Hindi coinage. Repair: His learning shows everywhere."}
+      show: "तस्य विद्वानता सर्वत्र दृश्यते।"
+      answers: ["तस्य_(विद्वत्ता/विद्वत्त्वं) सर्वत्र दृश्यते"]
+      hints: [{hi: "अंत मूल रूप में जुड़ता है, कर्ता वाले रूप में नहीं।", en: "The ending goes on the stem, not on the form used for the doer."}]
+      skills: [derive.taddhita, "word:vidvattA.n"]
+  - kind: exercise
+    exercise:
+      id: D05-8
+      kind: fix
+      prompt: {hi: "भाव दो बार जोड़ दिया गया है। सुधारिए: फूल की सुंदरता मन को आनंद देती है।", en: "The “-ness” has been added twice. Repair: The beauty of the flower delights the mind."}
+      show: "पुष्पस्य सौन्दर्यता मनः मोदयति।"
+      answers: ["पुष्पस्य_(सौन्दर्यं/सुन्दरता/सुन्दरत्वं) मनः मोदयति"]
+      hints: [{hi: "बीच वाला रूप अपने-आप में पूरा है।", en: "Without its last ending the word is already complete."}]
+      explain: {hi: "**सौन्दर्यम्** या **सुन्दरता**, दोनों शुद्ध हैं; दोनों को मिलाना नहीं।", en: "**सौन्दर्यम्** and **सुन्दरता** are both right; just do not blend them."}
+      skills: [derive.taddhita, "word:sOndarya.n"]
+  - kind: exercise
+    exercise:
+      id: D05-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "धनेन महत्त्वं न लभ्यते। विनयेन एव मनुष्यः महत्त्वं याति।"
+      answers: ["hi:धन से महत्त्व नहीं मिलता। विनय से ही मनुष्य महत्त्व पाता है।", "hi:धन से बड़प्पन नहीं मिलता। मनुष्य विनम्रता से ही बड़ा बनता है।", "en:Greatness is not got by wealth. Only through humility does a person come to greatness.", "en:Wealth does not bring greatness. It is by humility that one attains it."]
+      hints: [{hi: "भाववाचक + **याति** = उस दशा को पाना, “बनना”।", en: "An abstract noun + **याति** means to reach that state, to become so."}]
+      explain: {hi: "**महत्त्वं याति**, **पात्रतां याति**: यह संस्कृत का अपना मुहावरा है। इसे अपने लेख में बरतिए।", en: "**महत्त्वं याति**, **पात्रतां याति**: this turn of phrase is truly Sanskrit. Use it in your own writing."}
+      skills: [derive.taddhita, voice.passive]
+  - kind: exercise
+    exercise:
+      id: D05-10
+      kind: to_sanskrit
+      prompt: {hi: "मनुष्यता ही सबसे बड़ा धर्म है।", en: "Humanity itself is the highest dharma."}
+      answers: ["(मनुष्यत्वम्/मनुष्यता)_एव (परमः/श्रेष्ठः/उत्तमः/महत्तमः)_धर्मः [अस्ति]"]
+      hints: [{hi: "“ही” अपने शब्द के ठीक बाद। **धर्मः** का विशेषण पुल्लिंग।", en: "“Itself” follows its word directly. The adjective of **धर्मः** is masculine."}]
+      skills: [derive.taddhita, degree.superlative, "word:manuzyatva.n"]
+  - kind: exercise
+    exercise:
+      id: D05-11
+      kind: to_sanskrit
+      prompt: {hi: "यह हमारा सामाजिक कर्तव्य है।", en: "This is our social duty."}
+      answers: ["(एतत्/इदम्) अस्माकं सामाजिकं_कर्तव्यम् [अस्ति]"]
+      hints: [{hi: "**कर्तव्यम्** नपुंसक है। “यह” और विशेषण, दोनों उसी के पीछे चलेंगे।", en: "**कर्तव्यम्** is neuter. Both “this” and the adjective follow it."}]
+      skills: [derive.taddhita, agree.adj, "word:kartavya.n"]
+  - kind: write
+    text:
+      hi: |
+        एक गुण चुनिए जो आपको सचमुच चाहिए या जो आपने किसी में देखा: **धैर्यम्**, **मनुष्यत्वम्**, **गुरुत्वम्**, या अपना बनाया हुआ। उसकी परिभाषा मत दीजिए। वह गुण किस दिन, किस काम में दिखा, वह लिखिए। अंतिम वाक्य में उसका नाम लीजिए।
+
+        फिर जाँचिए:
+        - हर भाववाचक शब्द मूल रूप से बना है? कोई ~~महानता~~ तो नहीं घुस आया?
+        - **-त्वम्** के साथ नपुंसक, **-ता** के साथ स्त्रीलिंग विशेषण है?
+        - एक वाक्य में दो से अधिक भाववाचक शब्द तो नहीं?
+      en: |
+        Choose a quality that you truly want, or have seen in someone: **धैर्यम्**, **मनुष्यत्वम्**, **गुरुत्वम्**, or one you form yourself. Do not define it. Write on which day and in what act it showed itself. Name it only in the last sentence.
+
+        Then check:
+        - Is every abstract word built on the stem? Has no ~~महानता~~ crept in?
+        - Neuter adjectives with **-त्वम्**, feminine ones with **-ता**?
+        - No sentence with more than two abstract words?
+    exercise:
+      id: D05-12
+      kind: free_write
+      prompt: {hi: "एक गुण की कहानी, सात-आठ वाक्यों में। नाम अंत में।", en: "The story of one quality, in seven or eight sentences. Its name comes last."}
+      skills: [derive.taddhita, write.story]

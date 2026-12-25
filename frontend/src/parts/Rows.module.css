@@ -1,0 +1,14 @@
+.rows { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+.lines { gap: 0; }
+.lines > li + li { border-top: 1px solid var(--border); }
+.lines .row { min-height: 5.5rem; }
+.row { display: flex; align-items: center; gap: 1.125rem; width: calc(100% + 0.75rem); min-height: 4rem; margin-inline: -0.375rem; padding: 0.5rem 0.375rem; border-radius: 0.625rem; }
+a.row:hover, button.row:hover { background: color-mix(in srgb, var(--soft) 45%, transparent); }
+.icon { display: grid; place-items: center; flex-shrink: 0; width: 2.75rem; height: 2.75rem; border-radius: 0.625rem; background: var(--soft); }
+.accent { color: var(--accent); }
+.good { color: var(--good); }
+.check { color: var(--check); }
+.text { display: grid; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.title { font-size: 1.0625rem; line-height: 1.75rem; font-weight: 550; }
+.more { color: var(--secondary); font-size: 0.875rem; line-height: 1.375rem; }
+.after { color: var(--secondary); }

@@ -1,0 +1,9 @@
+.name { display: inline-flex; align-items: center; gap: 0.5625rem; color: var(--name-ink, #fff3dc); font: 600 2.125rem/2.875rem var(--iast); letter-spacing: -0.1rem; }
+.name svg { width: 2.5rem; height: 2.125rem; }
+.name path { fill: var(--name-lotus, #f4c16c); }
+.name circle { fill: var(--name-sun, #ffe4a9); }
+.rule { display: flex; align-items: center; gap: 0.25rem; color: var(--gold); }
+.rule::before, .rule::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: 0.6; }
+.surya { width: 11.25rem; height: 3.375rem; color: var(--gold); }
+.suryaPetals { fill: var(--accent); }
+.suryaHeart { fill: #f9b451; }

@@ -1,0 +1,206 @@
+id: D11
+steps:
+  - kind: explain
+    text:
+      hi: |
+        बोलते समय आप आवाज़ से ज़ोर देते हैं। लिखे हुए वाक्य में यह काम दो चीज़ें करती हैं: शब्द की जगह, और छोटे शब्द।
+
+        ### जगह
+
+        साधारण क्रम आप जानते हैं: कर्ता, कर्म, क्रिया। जिस शब्द पर ज़ोर हो, उसे आगे लाइए।
+
+        - **अहं श्वः गमिष्यामि।** = मैं कल जाऊँगा। (साधारण)
+        - **श्वः अहं गमिष्यामि।** = कल ही जाऊँगा, आज नहीं।
+        - **अस्ति उपायः।** = उपाय है! (**उपायः** = उपाय, रास्ता)
+
+        वाक्य का अंतिम शब्द भी कान में रह जाता है। इसलिए सबसे बड़ी बात पहले रखिए या अंत में; बीच में वह दब जाती है।
+      en: |
+        When you speak, you stress with your voice. In a written sentence two things do that work: the place of a word, and the small words.
+
+        ### Place
+
+        You know the plain order: doer, object, verb. Bring forward the word you want to stress.
+
+        - **अहं श्वः गमिष्यामि।** = I shall go tomorrow. (plain)
+        - **श्वः अहं गमिष्यामि।** = It is tomorrow that I go, not today.
+        - **अस्ति उपायः।** = There is a way! (**उपायः** = means, way)
+
+        The last word of a sentence stays in the ear as well. So put the weightiest thing first or last; in the middle it gets lost.
+  - kind: explain
+    text:
+      hi: |
+        ### छोटे शब्द
+
+        | शब्द | भाव | कहाँ बैठता है |
+        |---|---|---|
+        | **खलु** | सचमुच, देखिए | कभी पहले नहीं; ज़ोर वाले शब्द के बाद |
+        | **हि** | क्योंकि, सच में | दूसरा शब्द |
+        | **किल** | कहते हैं कि, सुना है | अपने शब्द के बाद |
+        | **नाम** | नाम का; भला | अपने शब्द के बाद |
+        | **तावत्** | पहले तो, ज़रा | अपने शब्द के बाद |
+        | **नु** | भला (प्रश्न में) | प्रश्न वाले शब्द के बाद |
+        | **ननु** | क्यों नहीं, है न? | सबसे पहले, कभी शब्द के बाद भी |
+        | **नूनम्** | ज़रूर, लगता है | अक्सर पहले |
+        | **अहो** | अरे वाह! हाय! | सबसे पहले |
+
+        - **सः खलु पण्डितः।** = वह सचमुच पंडित है।
+        - **अत्र किल एकः मुनिः अवसत्।** = कहते हैं यहाँ एक मुनि रहते थे।
+        - **शृणु तावत्।** = पहले सुनो तो।
+        - **कः नु एषः?** = भला यह कौन है?
+
+        एक वाक्य में एक या दो, बस। भरती के लिए रखा हुआ **खलु** हिन्दी के बेकार “वैसे” जैसा सुनाई देता है।
+      en: |
+        ### Small words
+
+        | Word | Sense | Where it sits |
+        |---|---|---|
+        | **खलु** | indeed, you see | never first; after the stressed word |
+        | **हि** | for, truly | second in the clause |
+        | **किल** | they say, I am told | after its word |
+        | **नाम** | by name; pray | after its word |
+        | **तावत्** | first of all, just | after its word |
+        | **नु** | “I wonder”, in a question | after the question word |
+        | **ननु** | why, surely? | first of all, sometimes after a word |
+        | **नूनम्** | surely, it must be | often first |
+        | **अहो** | ah! oh! | first of all |
+
+        - **सः खलु पण्डितः।** = He is indeed a scholar.
+        - **अत्र किल एकः मुनिः अवसत्।** = They say a sage once lived here.
+        - **शृणु तावत्।** = Just listen first.
+        - **कः नु एषः?** = Who, I wonder, is this?
+
+        One or two in a sentence, no more. A **खलु** put in as padding sounds like a stray “well, you know”.
+  - {kind: rule, rule: order.emphasis}
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश का एक श्लोक। (**सम्पत्तिः** = धन-वैभव, **सन्तुष्टः** = संतुष्ट, **मानसम्** = मन, **उपानह्** = जूता, **गूढः** = ढका हुआ, **चर्म** = चमड़ा, **आवृतः** = ढका, लिपटा, **भूः** = धरती)
+
+        पहली पंक्ति बात कहती है, दूसरी उसे दिखाती है। **ननु** वहाँ बैठा है जहाँ लेखक पाठक की ओर मुड़कर पूछता है: है न?
+      en: |
+        A verse from the Hitopadeśa. (**सम्पत्तिः** = wealth, **सन्तुष्टः** = content, **मानसम्** = mind, **उपानह्** = shoe, **गूढः** = covered, **चर्म** = leather, **आवृतः** = wrapped, **भूः** = the earth)
+
+        The first line says it; the second makes you see it. **ननु** sits where the writer turns to the reader: is it not so?
+    example:
+      text: "सर्वाः सम्पत्तयस्तस्य सन्तुष्टं यस्य मानसम्। उपानद्गूढपादस्य ननु चर्मावृतेव भूः॥"
+      meaning: {hi: "जिसका मन संतुष्ट है, सारी संपत्तियाँ उसी की हैं। जिसके पाँव जूते में हैं, उसके लिए तो सारी धरती ही चमड़े से मढ़ी है, है न?", en: "All riches belong to one whose mind is content. For one whose feet are in shoes, is not the whole earth covered with leather?"}
+      source: {id: dcs, where: "Hitopadeśa 1.136"}
+  - kind: exercise
+    exercise:
+      id: D11-1
+      kind: match
+      prompt: {hi: "छोटे शब्द को उसके भाव से जोड़िए।", en: "Match each small word with its sense."}
+      options: ["**किल**|कहते हैं कि · they say", "**नूनम्**|ज़रूर · surely", "**अहो**|अरे वाह! · ah!", "**ननु**|है न? · is it not so?", "**तावत्**|पहले तो · first of all"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "कौन-सा सुनी हुई बात का है, कौन-सा प्रश्न का, कौन-सा विस्मय का?", en: "Which one is for hearsay, which for a question, which for wonder?"}]
+      skills: [syntax.particles, "word:kila.ind", "word:nUnam.ind", "word:nanu.ind"]
+  - kind: exercise
+    exercise:
+      id: D11-2
+      kind: choose
+      prompt: {hi: "“जल ही जीवन है”: ज़ोर जल पर है। कौन-सा वाक्य सबसे अच्छा है?", en: "“It is water that is life”: the stress is on water. Which sentence is best?"}
+      options: ["**खलु जलं जीवनम्।**", "**जलं खलु जीवनम्।**", "**जीवनं जलं च खलु।**"]
+      answers: ["1"]
+      hints: [{hi: "यह शब्द वाक्य खोलता नहीं, और जिस पर ज़ोर है उसके पीछे चलता है।", en: "This word never opens a sentence, and it follows the word it stresses."}]
+      skills: ["word:Kalu.ind", syntax.particles]
+  - kind: exercise
+    exercise:
+      id: D11-3
+      kind: choose
+      prompt: {hi: "किस वाक्य में ज़ोर “आज” पर है?", en: "In which sentence is the stress on “today”?"}
+      options: ["**त्वम् अद्य गन्तुम् अर्हसि।**", "**गन्तुं त्वम् अद्य अर्हसि।**", "**अद्य एव त्वं गन्तुम् अर्हसि।**"]
+      answers: ["2"]
+      hints: [{hi: "पहला स्थान देखिए, और उस छोटे शब्द को जो “ही” कहता है।", en: "Look at the first place, and for the small word that means “itself, only”."}]
+      skills: [syntax.order, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: D11-4
+      kind: fill
+      prompt: {hi: "सुना है, इस कुएँ में एक साँप रहता था। (**सर्पः** = साँप)", en: "They say a snake used to live in this well. (**सर्पः** = snake)"}
+      show: "अस्मिन् कूपे ___ सर्पः अवसत्।"
+      answers: ["किल"]
+      hints: [{hi: "सुनी हुई बात का शब्द।", en: "The word for hearsay."}]
+      skills: ["word:kila.ind", pron.idam]
+  - kind: exercise
+    exercise:
+      id: D11-5
+      kind: fill
+      prompt: {hi: "वाह! कितनी सुंदर है यह नदी!", en: "Ah, how lovely this river is!"}
+      show: "___ रम्या एषा नदी!"
+      answers: ["अहो"]
+      hints: [{hi: "विस्मय का शब्द, सबसे पहले।", en: "The word of wonder, first of all."}]
+      skills: ["word:aho.ind", agree.adj]
+  - kind: exercise
+    exercise:
+      id: D11-6
+      kind: fix
+      prompt: {hi: "एक छोटा शब्द गलत जगह है। सुधारिए: वह सचमुच मेरा मित्र है।", en: "A small word is in the wrong place. Repair: He is indeed my friend."}
+      show: "खलु सः मम मित्रम् अस्ति।"
+      answers: ["सः_खलु मम_मित्रम् [अस्ति]", "मम_मित्रं_खलु सः [अस्ति]", "सः मम_मित्रं_खलु [अस्ति]", "मित्रं_खलु सः मम [अस्ति]"]
+      hints: [{hi: "यह शब्द किसी दूसरे शब्द का सहारा लेकर ही खड़ा होता है।", en: "This word can only stand leaning on another."}]
+      skills: ["word:Kalu.ind", syntax.order]
+  - kind: exercise
+    exercise:
+      id: D11-7
+      kind: fix
+      prompt: {hi: "भरती के शब्द हटाइए और वाक्य को साँस लेने दीजिए: सुख सदा नहीं रहता।", en: "Take out the padding and let the sentence breathe: Happiness does not last for ever."}
+      show: "सुखं खलु नाम तावत् हि सदा न तिष्ठति।"
+      answers: ["सुखं [खलु/हि/तावत्] सदा न तिष्ठति", "सुखं [खलु/हि/तावत्] न सदा तिष्ठति"]
+      hints: [{hi: "चार छोटे शब्द हैं। अधिक से अधिक एक बचाइए।", en: "There are four small words. Keep at most one."}]
+      explain: {hi: "एक **खलु** या **हि** रह सकता है; बिना उसके भी वाक्य पूरा है।", en: "One **खलु** or **हि** may stay; the sentence is complete without it too."}
+      skills: [syntax.particles, style.clarity]
+  - kind: exercise
+    exercise:
+      id: D11-8
+      kind: order
+      prompt: {hi: "“सत्य” पर ज़ोर देते हुए बनाइए: सत्य ही धर्म का मूल है। (**मूलम्** = जड़)", en: "Build it with the stress on “truth”: Truth itself is the root of dharma. (**मूलम्** = root)"}
+      options: ["मूलम्", "एव", "धर्मस्य", "सत्यम्"]
+      answers: ["सत्यम्_एव धर्मस्य_मूलम्"]
+      hints: [{hi: "ज़ोर वाला शब्द पहले, और “ही” ठीक उसके पीछे।", en: "The stressed word first, with “itself” right behind it."}]
+      skills: [syntax.order, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: D11-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए, और छोटे शब्दों का स्वाद भी बचाइए।", en: "Write the meaning, and keep the flavour of the small words."}
+      show: "कुत्र नु सः गतः? नूनं सः नदीतीरे उपविष्टः।"
+      answers: ["hi:भला वह कहाँ गया? ज़रूर वह नदी के किनारे बैठा है।", "hi:वह कहाँ चला गया होगा? निश्चय ही वह नदी किनारे बैठा होगा।", "en:Where, I wonder, has he gone? Surely he is sitting on the river bank.", "en:Where can he have gone? He must be sitting by the river."]
+      hints: [{hi: "**नु** प्रश्न को सोच में बदलता है, **नूनम्** अनुमान को पक्का करता है।", en: "**नु** turns the question into a wondering; **नूनम्** makes the guess firm."}]
+      skills: ["word:nu.ind", "word:nUnam.ind", krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: D11-10
+      kind: to_sanskrit
+      prompt: {hi: "पहले सोचो, फिर बोलो। (**तावत्** के साथ)", en: "First think, then speak. (with **तावत्**)"}
+      answers: ["(चिन्तय/विचिन्तय/विचारय)_तावत् (ततः/पश्चात्/अनन्तरं/तदनन्तरं) (वद/ब्रूहि/कथय)", "प्रथमं_तावत् (चिन्तय/विचिन्तय/विचारय) (ततः/पश्चात्/अनन्तरं/तदनन्तरं) (वद/ब्रूहि/कथय)"]
+      hints: [{hi: "दो आदेश हैं। **तावत्** पहले आदेश के पीछे।", en: "Two commands. **तावत्** goes behind the first."}]
+      skills: ["word:tAvat.ind", tense.lot]
+  - kind: exercise
+    exercise:
+      id: D11-11
+      kind: to_sanskrit
+      prompt: {hi: "यही मेरी जन्मभूमि है! (“यही” पर ज़ोर; **जन्मभूमिः** = जन्मभूमि)", en: "This is the land of my birth! (stress “this”; **जन्मभूमिः** = land of one's birth)"}
+      answers: ["(एषा/इयम्)_एव मम जन्मभूमिः [अस्ति]", "(एषा/इयं)_खलु मम जन्मभूमिः [अस्ति]", "(एषा/इयम्)_एव मे जन्मभूमिः [अस्ति]"]
+      hints: [{hi: "“यह” स्त्रीलिंग में, सबसे पहले, और उसके पीछे “ही”।", en: "“This” in the feminine, first of all, and the word for “itself” behind it."}]
+      skills: [syntax.order, pron.idam]
+  - kind: write
+    text:
+      hi: |
+        किसी ऐसी जगह का दृश्य लिखिए जहाँ कुछ होने वाला है: स्टेशन, अस्पताल, परीक्षा का कमरा, बिदाई। पहले सीधे वाक्यों में लिखिए। फिर दोबारा लिखिए: तीन जगह शब्द-क्रम बदलकर ज़ोर दीजिए, और तीन जगह एक-एक छोटा शब्द रखिए।
+
+        फिर जाँचिए:
+        - हर बदले हुए क्रम का कारण आप बता सकते हैं?
+        - **खलु**, **हि**, **किल**, **नु** कहीं वाक्य के आरंभ में तो नहीं?
+        - किसी छोटे शब्द को हटाकर पढ़िए। कुछ न बदले, तो उसे हटा ही दीजिए।
+      en: |
+        Write a scene where something is about to happen: a station, a hospital, an examination room, a farewell. First write it in plain sentences. Then write it again: in three places stress by changing the word order, and in three places put in one small word.
+
+        Then check:
+        - Can you say why each order was changed?
+        - Does **खलु**, **हि**, **किल** or **नु** begin a sentence anywhere?
+        - Read it with a small word taken out. If nothing changes, leave it out.
+    exercise:
+      id: D11-12
+      kind: free_write
+      prompt: {hi: "एक दृश्य, दो बार: पहले सीधा, फिर ज़ोर के साथ।", en: "One scene, twice: first plain, then with emphasis."}
+      skills: [syntax.particles, syntax.order]

@@ -1,0 +1,2011 @@
+# Glossed passages. One entry of `words` for every word of the text, in order; see ../README.md for the short form codes.
+
+- id: matrdevo-bhava
+  level: 1
+  kind: reader
+  title:
+    hi: माता को देवता मानो
+    en: Honour your mother as a god
+  text: मातृदेवो भव । पितृदेवो भव । आचार्यदेवो भव । अतिथिदेवो भव ।
+  words:
+    - at: मातृदेवो
+      word: मातृदेवः
+      lemma: मातृदेव
+      form: adj.m.1.1
+      parts:
+        - मातृ
+        - देव
+      hi: जिसके लिए माता देवता है
+      en: one whose god is the mother
+    - word: भव
+      lemma: भू
+      form: v.lot.2.1
+      hi: बनो, हो
+      en: be
+    - at: पितृदेवो
+      word: पितृदेवः
+      lemma: पितृदेव
+      form: adj.m.1.1
+      parts:
+        - पितृ
+        - देव
+      hi: जिसके लिए पिता देवता है
+      en: one whose god is the father
+    - word: भव
+      lemma: भू
+      form: v.lot.2.1
+      hi: बनो, हो
+      en: be
+    - at: आचार्यदेवो
+      word: आचार्यदेवः
+      lemma: आचार्यदेव
+      form: adj.m.1.1
+      parts:
+        - आचार्य
+        - देव
+      hi: जिसके लिए गुरु देवता है
+      en: one whose god is the teacher
+    - word: भव
+      lemma: भू
+      form: v.lot.2.1
+      hi: बनो, हो
+      en: be
+    - at: अतिथिदेवो
+      word: अतिथिदेवः
+      lemma: अतिथिदेव
+      form: adj.m.1.1
+      parts:
+        - अतिथि
+        - देव
+      hi: जिसके लिए अतिथि देवता है
+      en: one whose god is the guest
+    - word: भव
+      lemma: भू
+      form: v.lot.2.1
+      hi: बनो, हो
+      en: be
+  translation:
+    hi: माता को देवता मानो। पिता को देवता मानो। गुरु को देवता मानो। अतिथि को देवता मानो।
+    en: Let your mother be a god to you. Let your father be a god to you. Let your teacher be a god to you. Let your guest be a god to you.
+  works:
+    - hi: चार वाक्य, एक ही साँचा, हर बार एक शब्द नया। सुनते ही याद हो जाता है
+      en: Four sentences in one mould, with one new word each time. One hearing is enough to remember it
+    - hi: माता से शुरू होकर अनजान अतिथि तक घेरा बढ़ता जाता है
+      en: The circle widens from the mother to the guest one has never met
+  exercise:
+    hi: '"…देवो भव" के साँचे में अपना एक वाक्य जोड़िए: आप किसे इतना आदर देना चाहते हैं?'
+    en: 'Add one line of your own in the same mould: whom would you honour like this?'
+  author:
+    hi: अज्ञात ऋषि
+    en: unknown seers
+  work:
+    hi: तैत्तिरीय उपनिषद्
+    en: Taittirīya Upaniṣad
+  location: 1.11.2
+  source:
+    id: taittiriyopanisad
+    where: 1.11.2
+    url: https://sa.wikisource.org/wiki/तैत्तिरीयोपनिषदत्/शिक्षावल्ली
+  tags: [relations, duty, teaching, posterity]
+  check: checked
+
+- id: asato-ma
+  level: 1
+  kind: reader
+  title:
+    hi: मुझे ले चलो
+    en: Lead me
+  text: असतो मा सद् गमय । तमसो मा ज्योतिर् गमय । मृत्योर् मामृतं गमय ।
+  words:
+    - at: असतो
+      word: असतः
+      lemma: असत्
+      form: n.n.5.1
+      hi: जो नहीं है, झूठ
+      en: from what is not, from untruth
+    - word: मा
+      lemma: अस्मद्
+      form: pron.-.2.1
+      hi: मुझे
+      en: me
+    - at: सद्
+      word: सत्
+      lemma: सत्
+      form: n.n.2.1
+      hi: जो है, सत्य
+      en: what is, truth
+    - word: गमय
+      lemma: गम्
+      form: v.lot.2.1.caus
+      hi: ले चलो
+      en: make go, lead
+    - at: तमसो
+      word: तमसः
+      lemma: तमस्
+      form: n.n.5.1
+      hi: अँधेरे से
+      en: from darkness
+    - word: मा
+      lemma: अस्मद्
+      form: pron.-.2.1
+      hi: मुझे
+      en: me
+    - at: ज्योतिर्
+      word: ज्योतिः
+      lemma: ज्योतिस्
+      form: n.n.2.1
+      hi: उजाला
+      en: light
+    - word: गमय
+      lemma: गम्
+      form: v.lot.2.1.caus
+      hi: ले चलो
+      en: make go, lead
+    - at: मृत्योर्
+      word: मृत्योः
+      lemma: मृत्यु
+      form: n.m.5.1
+      hi: मृत्यु से
+      en: from death
+    - at: मामृतं
+      word: मा
+      lemma: अस्मद्
+      form: pron.-.2.1
+      hi: मुझे
+      en: me
+    - at: मामृतं
+      word: अमृतम्
+      lemma: अमृत
+      form: n.n.2.1
+      hi: अमरता
+      en: what does not die
+    - word: गमय
+      lemma: गम्
+      form: v.lot.2.1.caus
+      hi: ले चलो
+      en: make go, lead
+  translation:
+    hi: असत् से मुझे सत् की ओर ले चलो। अँधेरे से मुझे उजाले की ओर ले चलो। मृत्यु से मुझे अमरता की ओर ले चलो।
+    en: Lead me from what is not to what is. Lead me from darkness to light. Lead me from death to what does not die.
+  works:
+    - hi: '"से … की ओर": पंचमी और द्वितीया आमने-सामने। बीच में छोटा-सा "मा" (मुझे)'
+      en: 'From … to …: ablative and accusative face each other, with the little mā, "me", between them'
+    - hi: तीनों वाक्य एक ही क्रिया पर रुकते हैं, इसलिए यह प्रार्थना साँस की तरह चलती है
+      en: All three stop on the same verb, so the prayer moves like breathing
+  exercise:
+    hi: '"… मा … गमय" में अपनी एक प्रार्थना भरिए: आप कहाँ से कहाँ जाना चाहते हैं?'
+    en: 'Fill "… mā … gamaya" with a prayer of your own: from where, to where?'
+  author:
+    hi: अज्ञात ऋषि
+    en: unknown seers
+  work:
+    hi: बृहदारण्यक उपनिषद्
+    en: Bṛhadāraṇyaka Upaniṣad
+  location: 1.3.28
+  source:
+    id: brhadaranyakopanisad
+    where: 1.3.28
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Bṛhadāraṇyakopaniṣad/Bṛhadāraṇyakopaniṣad-0002-BĀU, 1, 3-9102.conllu
+  tags: [prayer, truth, courage]
+  check: checked
+
+- id: udyamena-hi
+  level: 1
+  kind: reader
+  title:
+    hi: सोता हुआ सिंह
+    en: The sleeping lion
+  text: उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः । न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः ॥
+  words:
+    - word: उद्यमेन
+      lemma: उद्यम
+      form: n.m.3.1
+      hi: मेहनत से
+      en: by effort
+    - word: हि
+      lemma: हि
+      form: ind
+      hi: ही, क्योंकि
+      en: indeed, for
+    - word: सिध्यन्ति
+      lemma: सिध्
+      form: v.lat.3.3
+      hi: पूरे होते हैं
+      en: succeed
+    - word: कार्याणि
+      lemma: कार्य
+      form: n.n.1.3
+      hi: काम
+      en: tasks
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: मनोरथैः
+      lemma: मनोरथ
+      form: n.m.3.3
+      parts:
+        - मनस्
+        - रथ
+      hi: इच्छाओं से
+      en: by wishes
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: हि
+      lemma: हि
+      form: ind
+      hi: ही, क्योंकि
+      en: indeed, for
+    - word: सुप्तस्य
+      lemma: स्वप्
+      form: v.ta.m.6.1
+      hi: सोए हुए के
+      en: of the sleeping
+    - word: सिंहस्य
+      lemma: सिंह
+      form: n.m.6.1
+      hi: सिंह के
+      en: of a lion
+    - word: प्रविशन्ति
+      lemma: प्र-विश्
+      form: v.lat.3.3
+      hi: घुसते हैं
+      en: enter
+    - word: मुखे
+      lemma: मुख
+      form: n.n.7.1
+      hi: मुँह में
+      en: into the mouth
+    - word: मृगाः
+      lemma: मृग
+      form: n.m.1.3
+      hi: हिरन
+      en: deer
+  translation:
+    hi: काम मेहनत से पूरे होते हैं, इच्छाओं से नहीं। सोते हुए सिंह के मुँह में हिरन अपने आप नहीं घुसते।
+    en: Work is done by effort, not by wishes. Deer do not walk into the mouth of a sleeping lion.
+  works:
+    - hi: पहली पंक्ति में नियम, दूसरी में चित्र। नियम भूल भी जाएँ, सोता सिंह याद रहता है
+      en: A rule in the first line, a picture in the second. One may forget the rule but not the sleeping lion
+    - hi: '"उद्यमेन … न मनोरथैः": इससे, उससे नहीं। दोनों शब्द तृतीया (से) में हैं'
+      en: '"By effort … not by wishes": both words are in the instrumental, the case for "by"'
+  exercise:
+    hi: 'पहली पंक्ति रखिए और अपनी दूसरी पंक्ति बनाइए: कौन-सी चीज़ सोनेवाले के पास अपने आप नहीं आती?'
+    en: 'Keep the first line and make your own second: what does not come by itself to one who sleeps?'
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: '0.36'
+  source:
+    id: hitopadesa
+    where: '0.36'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  tags: [effort, learning, animals]
+  check: checked
+
+- id: vidya-vinayam
+  level: 2
+  kind: reader
+  title:
+    hi: विद्या से सुख तक
+    en: From learning to happiness
+  text: विद्या ददाति विनयं विनयाद् याति पात्रताम् । पात्रत्वाद् धनम् आप्नोति धनाद् धर्मं ततः सुखम् ॥
+  words:
+    - word: विद्या
+      lemma: विद्या
+      form: n.f.1.1
+      hi: विद्या
+      en: learning
+    - word: ददाति
+      lemma: दा
+      form: v.lat.3.1
+      hi: देती है
+      en: gives
+    - at: विनयं
+      word: विनयम्
+      lemma: विनय
+      form: n.m.2.1
+      hi: विनय
+      en: humility
+    - at: विनयाद्
+      word: विनयात्
+      lemma: विनय
+      form: n.m.5.1
+      hi: विनय से
+      en: from humility
+    - word: याति
+      lemma: या
+      form: v.lat.3.1
+      hi: जाता है, पहुँचता है
+      en: goes to, reaches
+    - word: पात्रताम्
+      lemma: पात्रता
+      form: n.f.2.1
+      hi: योग्यता को
+      en: worthiness
+    - at: पात्रत्वाद्
+      word: पात्रत्वात्
+      lemma: पात्रत्व
+      form: n.n.5.1
+      hi: योग्यता से
+      en: from being worthy
+    - word: धनम्
+      lemma: धन
+      form: n.n.2.1
+      hi: धन
+      en: wealth
+    - word: आप्नोति
+      lemma: आप्
+      form: v.lat.3.1
+      hi: पाता है
+      en: gains
+    - at: धनाद्
+      word: धनात्
+      lemma: धन
+      form: n.n.5.1
+      hi: धन से
+      en: from wealth
+    - at: धर्मं
+      word: धर्मम्
+      lemma: धर्म
+      form: n.m.2.1
+      hi: धर्म
+      en: right action
+    - word: ततः
+      lemma: ततस्
+      form: ind
+      hi: उससे, फिर
+      en: from that, then
+    - word: सुखम्
+      lemma: सुख
+      form: n.n.2.1
+      hi: सुख
+      en: happiness
+  translation:
+    hi: विद्या विनय देती है, विनय से मनुष्य योग्य बनता है। योग्यता से धन पाता है, धन से धर्म, और उससे सुख।
+    en: Learning gives humility; through humility one becomes worthy. Through worth one gains wealth, through wealth the means to do right, and from that, happiness.
+  works:
+    - hi: 'एक कड़ी से दूसरी कड़ी: जो पिछले वाक्य का फल है, वही अगले का कारण बनता है'
+      en: 'A chain: what one step yields is the cause of the next'
+    - hi: 'कारण पंचमी में आता है: विनयात्, पात्रत्वात्, धनात्, "उससे"'
+      en: 'The cause stands in the ablative: vinayāt, pātratvāt, dhanāt, "from that"'
+  exercise:
+    hi: '"पठनात् … , … " से शुरू करके अपनी तीन कड़ियों की ज़ंजीर बनाइए'
+    en: Begin with paṭhanāt, "from reading", and build a chain of three links
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: '0.6'
+  source:
+    id: hitopadesa
+    where: '0.6'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  tags: [learning, character]
+  check: checked
+
+- id: ayam-nijah
+  level: 2
+  kind: reader
+  title:
+    hi: अपना और पराया
+    en: Mine and not mine
+  text: अयं निजः परो वेति गणना लघुचेतसाम् । उदारचरितानां तु वसुधैव कुटुम्बकम् ॥
+  words:
+    - at: अयं
+      word: अयम्
+      lemma: इदम्
+      form: pron.m.1.1
+      hi: यह
+      en: this one
+    - word: निजः
+      lemma: निज
+      form: adj.m.1.1
+      hi: अपना
+      en: one's own
+    - at: परो
+      word: परः
+      lemma: पर
+      form: pron.m.1.1
+      hi: पराया
+      en: a stranger, other
+    - at: वेति
+      word: वा
+      lemma: वा
+      form: ind
+      hi: या
+      en: or
+    - at: वेति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: thus (ends the words quoted)
+    - word: गणना
+      lemma: गणना
+      form: n.f.1.1
+      hi: गिनती
+      en: counting
+    - word: लघुचेतसाम्
+      lemma: लघुचेतस्
+      form: adj.m.6.3
+      parts:
+        - लघु
+        - चेतस्
+      hi: छोटे मनवालों की
+      en: of the small-minded
+    - at: उदारचरितानां
+      word: उदारचरितानाम्
+      lemma: उदारचरित
+      form: adj.m.6.3
+      parts:
+        - उदार
+        - चरित
+      hi: उदार आचरणवालों के लिए
+      en: of the great-hearted
+    - word: तु
+      lemma: तु
+      form: ind
+      hi: पर, तो
+      en: but
+    - at: वसुधैव
+      word: वसुधा
+      lemma: वसुधा
+      form: n.f.1.1
+      hi: पृथ्वी
+      en: the earth
+    - at: वसुधैव
+      word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: itself
+    - word: कुटुम्बकम्
+      lemma: कुटुम्बक
+      form: n.n.1.1
+      hi: परिवार
+      en: a family
+  translation:
+    hi: '"यह अपना है या पराया", ऐसी गिनती छोटे मनवाले करते हैं। उदार लोगों के लिए तो सारी पृथ्वी ही परिवार है।'
+    en: '"Is he one of us, or a stranger?" is how small minds count. For the great-hearted the earth itself is a family.'
+  works:
+    - hi: पहली पंक्ति छोटे मन की आवाज़ सुनाती है; "इति" बताता है कि यह किसी और की बात है
+      en: The first line lets us hear the small mind speak; iti shows that the words are someone else's
+    - hi: '"तु" (पर) आते ही दूसरी दुनिया खुल जाती है'
+      en: With tu, "but", another world opens
+    - hi: 'सावधान: कहानी में यह श्लोक एक धूर्त सियार भरोसा जीतने के लिए बोलता है। उद्धृत करें तो यह जानकर करें'
+      en: 'Take care: in the story a cunning jackal recites it to win trust. Quote it knowing that'
+  exercise:
+    hi: '"… इति गणना लघुचेतसाम्" में अपनी ओर से कोई छोटी सोच रखिए'
+    en: Put another small thought into "… iti gaṇanā laghucetasām"
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: '1.71'
+  source:
+    id: hitopadesa
+    where: '1.71'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  tags: [society, character, wisdom]
+  check: checked
+
+- id: matrvat
+  level: 2
+  kind: reader
+  title:
+    hi: सच्चा पंडित
+    en: Who is wise?
+  text: मातृवत् परदारेषु परद्रव्येषु लोष्टवत् । आत्मवत् सर्वभूतेषु यः पश्यति स पण्डितः ॥
+  words:
+    - word: मातृवत्
+      lemma: मातृवत्
+      form: ind
+      hi: माता जैसा
+      en: like a mother
+    - word: परदारेषु
+      lemma: परदार
+      form: n.m.7.3
+      parts:
+        - पर
+        - दार
+      hi: पराई स्त्रियों में
+      en: in others' wives
+    - word: परद्रव्येषु
+      lemma: परद्रव्य
+      form: n.n.7.3
+      parts:
+        - पर
+        - द्रव्य
+      hi: पराए धन में
+      en: in others' goods
+    - word: लोष्टवत्
+      lemma: लोष्टवत्
+      form: ind
+      hi: मिट्टी के ढेले जैसा
+      en: like a clod of earth
+    - word: आत्मवत्
+      lemma: आत्मवत्
+      form: ind
+      hi: अपने जैसा
+      en: like oneself
+    - word: सर्वभूतेषु
+      lemma: सर्वभूत
+      form: n.n.7.3
+      parts:
+        - सर्व
+        - भूत
+      hi: सब प्राणियों में
+      en: in all beings
+    - word: यः
+      lemma: यद्
+      form: pron.m.1.1
+      hi: जो
+      en: whoever
+    - word: पश्यति
+      lemma: दृश्
+      form: v.lat.3.1
+      hi: देखता है
+      en: sees
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: that one
+    - word: पण्डितः
+      lemma: पण्डित
+      form: n.m.1.1
+      hi: पंडित, समझदार
+      en: wise
+  translation:
+    hi: जो पराई स्त्री में माता को, पराए धन में मिट्टी के ढेले को, और सब प्राणियों में अपने को देखता है, वही पंडित है।
+    en: Whoever sees a mother in another's wife, a clod of earth in another's wealth, and themself in all beings is truly wise.
+  works:
+    - hi: '"-वत्" (जैसा) तीन बार आता है और तीनों बार चित्र ऊपर उठता है: माता, मिट्टी, अपना आप'
+      en: '-vat, "like", comes three times, and each time the picture deepens: a mother, a clod, oneself'
+    - hi: 'परिभाषा उलटी चलती है: पहले काम गिनाए, अंत में नाम, "स पण्डितः"'
+      en: 'The definition runs backwards: first the deeds, and at the end the name, sa paṇḍitaḥ'
+  exercise:
+    hi: '"यः … सः …" से बताइए कि आपकी नज़र में सच्चा मित्र कौन है'
+    en: Use yaḥ … saḥ … to say who you think is a true friend
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: '1.14'
+  source:
+    id: hitopadesa
+    where: '1.14'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  tags: [wisdom, character, duty]
+  check: checked
+
+- id: karmanyeva
+  level: 2
+  kind: reader
+  title:
+    hi: काम पर अधिकार
+    en: Your claim is to the work
+  text: कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर् भूर् मा ते सङ्गो ऽस्त्वकर्मणि ॥
+  words:
+    - at: कर्मण्येवाधिकारस्ते
+      word: कर्मणि
+      lemma: कर्मन्
+      form: n.n.7.1
+      hi: काम में
+      en: in the work
+    - at: कर्मण्येवाधिकारस्ते
+      word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: alone
+    - at: कर्मण्येवाधिकारस्ते
+      word: अधिकारः
+      lemma: अधिकार
+      form: n.m.1.1
+      hi: अधिकार
+      en: claim, right
+    - at: कर्मण्येवाधिकारस्ते
+      word: ते
+      lemma: युष्मद्
+      form: pron.-.6.1
+      hi: तुम्हारा
+      en: your
+    - word: मा
+      lemma: मा
+      form: ind
+      hi: मत, नहीं
+      en: not, do not
+    - word: फलेषु
+      lemma: फल
+      form: n.n.7.3
+      hi: फलों में
+      en: in the fruits
+    - word: कदाचन
+      lemma: कदाचन
+      form: ind
+      hi: कभी भी
+      en: ever
+    - word: मा
+      lemma: मा
+      form: ind
+      hi: मत, नहीं
+      en: not, do not
+    - at: कर्मफलहेतुर्
+      word: कर्मफलहेतुः
+      lemma: कर्मफलहेतु
+      form: adj.m.1.1
+      parts:
+        - कर्मन्
+        - फल
+        - हेतु
+      hi: जिसका कारण कर्म का फल है
+      en: one moved by the fruit of action
+    - at: भूर्
+      word: भूः
+      lemma: भू
+      form: v.lun.2.1
+      hi: 'बनो (मा के साथ: मत बनो)'
+      en: 'be (with mā: do not be)'
+    - word: मा
+      lemma: मा
+      form: ind
+      hi: मत, नहीं
+      en: not, do not
+    - word: ते
+      lemma: युष्मद्
+      form: pron.-.6.1
+      hi: तुम्हारा
+      en: your
+    - at: सङ्गो
+      word: सङ्गः
+      lemma: सङ्ग
+      form: n.m.1.1
+      hi: लगाव
+      en: attachment
+    - at: ऽस्त्वकर्मणि
+      word: अस्तु
+      lemma: अस्
+      form: v.lot.3.1
+      hi: हो
+      en: let there be
+    - at: ऽस्त्वकर्मणि
+      word: अकर्मणि
+      lemma: अकर्मन्
+      form: n.n.7.1
+      hi: काम न करने में
+      en: in not acting
+  translation:
+    hi: तुम्हारा अधिकार केवल कर्म पर है, फलों पर कभी नहीं। फल की चाह को काम का कारण मत बनाओ, और काम न करने से भी मन मत लगाओ।
+    en: Your claim is to the work alone, never to its fruits. Do not let the fruit be your motive, and do not cling to doing nothing.
+  works:
+    - hi: तीन बार "मा" (मत)। तीसरा सबसे ज़रूरी है, क्योंकि वह आलस का रास्ता भी बंद कर देता है
+      en: 'mā, "do not", three times. The third matters most: it also shuts the door on idleness'
+    - hi: '"एव" ठीक "कर्मणि" के बाद है। एव जिस शब्द के पीछे लगे, ज़ोर उसी पर पड़ता है'
+      en: eva stands right after karmaṇi. The stress falls on whatever word eva follows
+  exercise:
+    hi: '"… एव अधिकारः ते, मा …" में अपनी एक सलाह रखिए'
+    en: Put a piece of advice of your own into "… eva adhikāraḥ te, mā …"
+  author:
+    hi: व्यास (परंपरा से)
+    en: Vyāsa, by tradition
+  work:
+    hi: भगवद्गीता
+    en: Bhagavadgītā
+  location: '2.47'
+  source:
+    id: gita
+    where: '2.47'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  tags: [duty, effort, wisdom]
+  check: checked
+
+- id: patram-pushpam
+  level: 2
+  kind: reader
+  title:
+    hi: एक पत्ता, एक फूल
+    en: A leaf, a flower
+  text: पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति । तद् अहं भक्त्युपहृतम् अश्नामि प्रयतात्मनः ॥
+  words:
+    - at: पत्रं
+      word: पत्रम्
+      lemma: पत्र
+      form: n.n.2.1
+      hi: पत्ता
+      en: a leaf
+    - at: पुष्पं
+      word: पुष्पम्
+      lemma: पुष्प
+      form: n.n.2.1
+      hi: फूल
+      en: a flower
+    - at: फलं
+      word: फलम्
+      lemma: फल
+      form: n.n.2.1
+      hi: फल
+      en: a fruit
+    - at: तोयं
+      word: तोयम्
+      lemma: तोय
+      form: n.n.2.1
+      hi: पानी
+      en: water
+    - at: यो
+      word: यः
+      lemma: यद्
+      form: pron.m.1.1
+      hi: जो
+      en: whoever
+    - word: मे
+      lemma: अस्मद्
+      form: pron.-.4.1
+      hi: मुझे
+      en: to me
+    - word: भक्त्या
+      lemma: भक्ति
+      form: n.f.3.1
+      hi: भक्ति से
+      en: with devotion
+    - word: प्रयच्छति
+      lemma: प्र-यम्
+      form: v.lat.3.1
+      hi: देता है
+      en: gives
+    - at: तद्
+      word: तत्
+      lemma: तद्
+      form: pron.n.2.1
+      hi: वह
+      en: that
+    - at: अहं
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: भक्त्युपहृतम्
+      lemma: भक्त्युपहृत
+      form: adj.n.2.1
+      parts:
+        - भक्ति
+        - उपहृत
+      hi: भक्ति से लाया हुआ
+      en: offered with devotion
+    - word: अश्नामि
+      lemma: अश्
+      form: v.lat.1.1
+      hi: खाता हूँ, स्वीकार करता हूँ
+      en: I eat, accept
+    - word: प्रयतात्मनः
+      lemma: प्रयतात्मन्
+      form: adj.m.6.1
+      parts:
+        - प्रयत
+        - आत्मन्
+      hi: शुद्ध मनवाले का
+      en: of the pure-hearted
+  translation:
+    hi: पत्ता, फूल, फल या पानी, जो मुझे भक्ति से देता है, उस शुद्ध मनवाले का प्रेम से लाया हुआ वह उपहार मैं ग्रहण करता हूँ।
+    en: 'A leaf, a flower, a fruit, some water: whoever gives it to me with devotion, that gift of love from a pure heart I accept.'
+  works:
+    - hi: चार छोटी-छोटी चीज़ें बिना "और" के एक साँस में; देनेवाले की ग़रीबी और उदारता दोनों दिखती हैं
+      en: Four small things in one breath, without "and"; one sees both how poor and how generous the giver is
+    - hi: '"भक्त्या" दो बार लौटता है, क्योंकि मूल्य चीज़ का नहीं, भाव का है'
+      en: The word for devotion comes twice, because the worth is in the feeling and not in the thing
+  exercise:
+    hi: 'किसी को दिए गए छोटे उपहार पर लिखिए: चार चीज़ों के नाम, फिर "यः मे … प्रयच्छति"'
+    en: 'Write about a small gift: name four things, then yaḥ me … prayacchati'
+  author:
+    hi: व्यास (परंपरा से)
+    en: Vyāsa, by tradition
+  work:
+    hi: भगवद्गीता
+    en: Bhagavadgītā
+  location: '9.26'
+  source:
+    id: gita
+    where: '9.26'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0891-MBh, 6, BhaGī 9-7697.conllu
+  tags: [prayer, relations, thanks]
+  check: checked
+
+- id: kim-gurutaram
+  level: 2
+  kind: reader
+  title:
+    hi: यक्ष के प्रश्न
+    en: The yakṣa's questions
+  text: किं स्विद् गुरुतरं भूमेः किं स्विद् उच्चतरं च खात् । किं स्विच् छीघ्रतरं वायोः किं स्विद् बहुतरं नृणाम् ॥ माता गुरुतरा भूमेः पिता उच्चतरश्च खात् । मनः शीघ्रतरं वायोश् चिन्ता बहुतरी नृणाम् ॥
+  words:
+    - at: किं
+      word: किम्
+      lemma: किम्
+      form: pron.n.1.1
+      hi: क्या
+      en: what
+    - at: स्विद्
+      word: स्वित्
+      lemma: स्विद्
+      form: ind
+      hi: भला (प्रश्न में)
+      en: pray (in questions)
+    - at: गुरुतरं
+      word: गुरुतरम्
+      lemma: गुरु
+      form: adj.n.1.1.comp
+      hi: ज़्यादा भारी
+      en: weightier
+    - word: भूमेः
+      lemma: भूमि
+      form: n.f.5.1
+      hi: पृथ्वी से
+      en: than the earth
+    - at: किं
+      word: किम्
+      lemma: किम्
+      form: pron.n.1.1
+      hi: क्या
+      en: what
+    - at: स्विद्
+      word: स्वित्
+      lemma: स्विद्
+      form: ind
+      hi: भला (प्रश्न में)
+      en: pray (in questions)
+    - at: उच्चतरं
+      word: उच्चतरम्
+      lemma: उच्च
+      form: adj.n.1.1.comp
+      hi: ज़्यादा ऊँचा
+      en: higher
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - word: खात्
+      lemma: ख
+      form: n.n.5.1
+      hi: आकाश से
+      en: than the sky
+    - at: किं
+      word: किम्
+      lemma: किम्
+      form: pron.n.1.1
+      hi: क्या
+      en: what
+    - at: स्विच्
+      word: स्वित्
+      lemma: स्विद्
+      form: ind
+      hi: भला (प्रश्न में)
+      en: pray (in questions)
+    - at: छीघ्रतरं
+      word: शीघ्रतरम्
+      lemma: शीघ्र
+      form: adj.n.1.1.comp
+      hi: ज़्यादा तेज़
+      en: swifter
+    - word: वायोः
+      lemma: वायु
+      form: n.m.5.1
+      hi: हवा से
+      en: than the wind
+    - at: किं
+      word: किम्
+      lemma: किम्
+      form: pron.n.1.1
+      hi: क्या
+      en: what
+    - at: स्विद्
+      word: स्वित्
+      lemma: स्विद्
+      form: ind
+      hi: भला (प्रश्न में)
+      en: pray (in questions)
+    - at: बहुतरं
+      word: बहुतरम्
+      lemma: बहु
+      form: adj.n.1.1.comp
+      hi: ज़्यादा
+      en: more numerous
+    - word: नृणाम्
+      lemma: नृ
+      form: n.m.6.3
+      hi: मनुष्यों का
+      en: of people
+    - word: माता
+      lemma: मातृ
+      form: n.f.1.1
+      hi: माता
+      en: a mother
+    - word: गुरुतरा
+      lemma: गुरु
+      form: adj.f.1.1.comp
+      hi: ज़्यादा भारी
+      en: weightier
+    - word: भूमेः
+      lemma: भूमि
+      form: n.f.5.1
+      hi: पृथ्वी से
+      en: than the earth
+    - word: पिता
+      lemma: पितृ
+      form: n.m.1.1
+      hi: पिता
+      en: a father
+    - at: उच्चतरश्च
+      word: उच्चतरः
+      lemma: उच्च
+      form: adj.m.1.1.comp
+      hi: ज़्यादा ऊँचा
+      en: higher
+    - at: उच्चतरश्च
+      word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - word: खात्
+      lemma: ख
+      form: n.n.5.1
+      hi: आकाश से
+      en: than the sky
+    - word: मनः
+      lemma: मनस्
+      form: n.n.1.1
+      hi: मन
+      en: the mind
+    - at: शीघ्रतरं
+      word: शीघ्रतरम्
+      lemma: शीघ्र
+      form: adj.n.1.1.comp
+      hi: ज़्यादा तेज़
+      en: swifter
+    - at: वायोश्
+      word: वायोः
+      lemma: वायु
+      form: n.m.5.1
+      hi: हवा से
+      en: than the wind
+    - word: चिन्ता
+      lemma: चिन्ता
+      form: n.f.1.1
+      hi: चिंता
+      en: worry
+    - word: बहुतरी
+      lemma: बहु
+      form: adj.f.1.1.comp
+      hi: ज़्यादा (महाभारत का रूप; आम रूप बहुतरा)
+      en: more numerous (epic form; the usual one is bahutarā)
+    - word: नृणाम्
+      lemma: नृ
+      form: n.m.6.3
+      hi: मनुष्यों का
+      en: of people
+  translation:
+    hi: पृथ्वी से भारी क्या है? आकाश से ऊँचा क्या है? हवा से तेज़ क्या है? मनुष्यों के पास सबसे अधिक क्या है? माता पृथ्वी से भारी है, पिता आकाश से ऊँचा। मन हवा से तेज़ है, और मनुष्यों के पास चिंताएँ सबसे अधिक हैं।
+    en: What is weightier than the earth? What is higher than the sky? What is swifter than the wind? What do people have most of? A mother is weightier than the earth, a father higher than the sky. The mind is swifter than the wind, and what people have most of is worry.
+  works:
+    - hi: '"-तर" (से ज़्यादा) के साथ तुलना की चीज़ पंचमी में आती है: भूमेः गुरुतरा, "पृथ्वी से भारी"'
+      en: 'With -tara, "more", the thing compared to stands in the ablative: bhūmeḥ gurutarā, "weightier than the earth"'
+    - hi: प्रश्न का हर शब्द उत्तर में लौटता है, केवल "किम्" की जगह नाम आ जाता है
+      en: Every word of the question comes back in the answer; only kim gives way to a name
+  exercise:
+    hi: 'अपना एक प्रश्न और उत्तर बनाइए: किं … तरं …? … … तरम्'
+    en: Make one question and answer of your own with -tara
+  author:
+    hi: व्यास (परंपरा से)
+    en: Vyāsa, by tradition
+  work:
+    hi: महाभारत, वनपर्व
+    en: Mahābhārata, Book 3
+  location: 3.297.41–42
+  source:
+    id: mahabharata
+    where: 3.297.41–42
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0594-MBh, 3, 297-2876.conllu
+  tags: [relations, wisdom, time]
+  check: checked
+
+- id: vasamsi-jirnani
+  level: 3
+  kind: reader
+  title:
+    hi: पुराने कपड़े
+    en: Worn-out clothes
+  text: वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरो ऽपराणि । तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही ॥
+  words:
+    - word: वासांसि
+      lemma: वासस्
+      form: n.n.2.3
+      hi: कपड़े
+      en: clothes
+    - word: जीर्णानि
+      lemma: जॄ
+      form: v.ta.n.2.3
+      hi: पुराने, घिसे हुए
+      en: worn out
+    - word: यथा
+      lemma: यथा
+      form: ind
+      hi: जैसे
+      en: as
+    - word: विहाय
+      lemma: वि-हा
+      form: v.ya_absolutive
+      hi: छोड़कर
+      en: having left
+    - word: नवानि
+      lemma: नव
+      form: adj.n.2.3
+      hi: नए
+      en: new
+    - word: गृह्णाति
+      lemma: ग्रह्
+      form: v.lat.3.1
+      hi: लेता है
+      en: takes
+    - at: नरो
+      word: नरः
+      lemma: नर
+      form: n.m.1.1
+      hi: मनुष्य
+      en: a person
+    - at: ऽपराणि
+      word: अपराणि
+      lemma: अपर
+      form: pron.n.2.3
+      hi: दूसरे
+      en: others
+    - word: तथा
+      lemma: तथा
+      form: ind
+      hi: वैसे
+      en: so
+    - word: शरीराणि
+      lemma: शरीर
+      form: n.n.2.3
+      hi: शरीर
+      en: bodies
+    - word: विहाय
+      lemma: वि-हा
+      form: v.ya_absolutive
+      hi: छोड़कर
+      en: having left
+    - at: जीर्णान्यन्यानि
+      word: जीर्णानि
+      lemma: जॄ
+      form: v.ta.n.2.3
+      hi: पुराने
+      en: worn out
+    - at: जीर्णान्यन्यानि
+      word: अन्यानि
+      lemma: अन्य
+      form: pron.n.2.3
+      hi: दूसरे
+      en: others
+    - word: संयाति
+      lemma: सम्-या
+      form: v.lat.3.1
+      hi: जाता है
+      en: goes to
+    - word: नवानि
+      lemma: नव
+      form: adj.n.2.3
+      hi: नए
+      en: new
+    - word: देही
+      lemma: देहिन्
+      form: n.m.1.1
+      hi: शरीर में रहनेवाला, आत्मा
+      en: the one who has a body
+  translation:
+    hi: जैसे मनुष्य पुराने कपड़े छोड़कर दूसरे नए कपड़े पहनता है, वैसे ही शरीर में रहनेवाला पुराने शरीर छोड़कर दूसरे नए शरीरों में जाता है।
+    en: As a person puts off worn-out clothes and takes others that are new, so the one who lives in the body puts off worn-out bodies and goes to others that are new.
+  works:
+    - hi: 'यथा … तथा: रोज़ की बात से अनदेखी बात तक। कपड़े सबने बदले हैं'
+      en: 'yathā … tathā: from an everyday thing to one that cannot be seen. Everyone has changed clothes'
+    - hi: 'दोनों आधे भागों में वही शब्द लौटते हैं: जीर्णानि, विहाय, नवानि। समानता कही नहीं, सुनाई गई है'
+      en: 'The same words return in both halves: jīrṇāni, vihāya, navāni. The likeness is heard and not only stated'
+  exercise:
+    hi: यथा … तथा … से किसी कठिन बात को रसोई या खेत की किसी चीज़ से समझाइए
+    en: Explain something hard with yathā … tathā … and a thing from the kitchen or the field
+  author:
+    hi: व्यास (परंपरा से)
+    en: Vyāsa, by tradition
+  work:
+    hi: भगवद्गीता
+    en: Bhagavadgītā
+  location: '2.22'
+  source:
+    id: gita
+    where: '2.22'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  tags: [mortality, consolation]
+  check: checked
+
+- id: atmanam-rathinam
+  level: 2
+  kind: reader
+  title:
+    hi: शरीर एक रथ
+    en: The body is a chariot
+  text: आत्मानं रथिनं विद्धि शरीरं रथम् एव तु । बुद्धिं तु सारथिं विद्धि मनः प्रग्रहम् एव च ॥
+  words:
+    - at: आत्मानं
+      word: आत्मानम्
+      lemma: आत्मन्
+      form: n.m.2.1
+      hi: आत्मा को
+      en: the self
+    - at: रथिनं
+      word: रथिनम्
+      lemma: रथिन्
+      form: n.m.2.1
+      hi: रथ का स्वामी
+      en: the owner of the chariot
+    - word: विद्धि
+      lemma: विद्
+      form: v.lot.2.1
+      hi: जानो
+      en: know
+    - at: शरीरं
+      word: शरीरम्
+      lemma: शरीर
+      form: n.n.2.1
+      hi: शरीर को
+      en: the body
+    - word: रथम्
+      lemma: रथ
+      form: n.m.2.1
+      hi: रथ
+      en: the chariot
+    - word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: just
+    - word: तु
+      lemma: तु
+      form: ind
+      hi: और, तो
+      en: and, but
+    - at: बुद्धिं
+      word: बुद्धिम्
+      lemma: बुद्धि
+      form: n.f.2.1
+      hi: बुद्धि को
+      en: the intellect
+    - word: तु
+      lemma: तु
+      form: ind
+      hi: और, तो
+      en: and, but
+    - at: सारथिं
+      word: सारथिम्
+      lemma: सारथि
+      form: n.m.2.1
+      hi: सारथि
+      en: the driver
+    - word: विद्धि
+      lemma: विद्
+      form: v.lot.2.1
+      hi: जानो
+      en: know
+    - word: मनः
+      lemma: मनस्
+      form: n.n.2.1
+      hi: मन को
+      en: the mind
+    - word: प्रग्रहम्
+      lemma: प्रग्रह
+      form: n.m.2.1
+      hi: लगाम
+      en: the reins
+    - word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: just
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+  translation:
+    hi: आत्मा को रथ का स्वामी जानो और शरीर को रथ। बुद्धि को सारथि जानो और मन को लगाम।
+    en: Know the self as the owner of the chariot, and the body as the chariot. Know the intellect as the driver, and the mind as the reins.
+  works:
+    - hi: 'एक चित्र चुना और उसी के हिस्से करते गए: स्वामी, रथ, सारथि, लगाम। अनदेखी चीज़ें हाथ में आ जाती हैं'
+      en: 'One picture, taken apart piece by piece: owner, chariot, driver, reins. What cannot be seen becomes something one can hold'
+    - hi: '"विद्धि" (जानो) के साथ दोनों शब्द द्वितीया में रहते हैं: इसको वह जानो'
+      en: 'With viddhi, "know", both words stand in the accusative: know this as that'
+  exercise:
+    hi: '"… विद्धि" से बताइए कि आपका घर या काम किस चीज़ जैसा है, और उसके दो हिस्से मिलाइए'
+    en: With viddhi, say what your home or work is like, and match two of its parts
+  author:
+    hi: अज्ञात ऋषि
+    en: unknown seers
+  work:
+    hi: कठ उपनिषद्
+    en: Kaṭha Upaniṣad
+  location: '3.3'
+  source:
+    id: kathopanisad
+    where: '3.3'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kaṭhopaniṣad/Kaṭhopaniṣad-0002-KaṭhUp, 3-10358.conllu
+  tags: [teaching, wisdom, character]
+  check: checked
+
+- id: nyagrodha
+  level: 3
+  kind: reader
+  title:
+    hi: बरगद का बीज
+    en: The seed of the fig tree
+  text: न्यग्रोधफलम् अत आहरेति । इदं भगव इति । भिन्द्धीति । भिन्नं भगव इति । किम् अत्र पश्यसीति । अण्व्य इवेमा धाना भगव इति । आसाम् अङ्गैकां भिन्द्धीति । भिन्ना भगव इति । किम् अत्र पश्यसीति । न किंचन भगव इति ।
+  words:
+    - word: न्यग्रोधफलम्
+      lemma: न्यग्रोधफल
+      form: n.n.2.1
+      parts:
+        - न्यग्रोध
+        - फल
+      hi: बरगद का फल
+      en: a fig from the banyan
+    - at: अत
+      word: अतः
+      lemma: अतस्
+      form: ind
+      hi: वहाँ से, इससे
+      en: from there
+    - at: आहरेति
+      word: आहर
+      lemma: आ-हृ
+      form: v.lot.2.1
+      hi: लाओ
+      en: bring
+    - at: आहरेति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा (बात यहाँ ख़त्म)
+      en: ends the words spoken
+    - at: इदं
+      word: इदम्
+      lemma: इदम्
+      form: pron.n.1.1
+      hi: यह
+      en: this, here it is
+    - at: भगव
+      word: भगवः
+      lemma: भगवत्
+      form: n.m.8.1
+      hi: हे भगवन् (पुराना रूप)
+      en: sir (an old form)
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - at: भिन्द्धीति
+      word: भिन्द्धि
+      lemma: भिद्
+      form: v.lot.2.1
+      hi: तोड़ो
+      en: break
+    - at: भिन्द्धीति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - at: भिन्नं
+      word: भिन्नम्
+      lemma: भिद्
+      form: v.ta.n.1.1
+      hi: टूटा हुआ
+      en: broken
+    - at: भगव
+      word: भगवः
+      lemma: भगवत्
+      form: n.m.8.1
+      hi: हे भगवन् (पुराना रूप)
+      en: sir (an old form)
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: किम्
+      lemma: किम्
+      form: pron.n.2.1
+      hi: क्या
+      en: what
+    - word: अत्र
+      lemma: अत्र
+      form: ind
+      hi: यहाँ, इसमें
+      en: here, in it
+    - at: पश्यसीति
+      word: पश्यसि
+      lemma: दृश्
+      form: v.lat.2.1
+      hi: देखते हो
+      en: do you see
+    - at: पश्यसीति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - at: अण्व्य
+      word: अण्व्यः
+      lemma: अणु
+      form: adj.f.1.3
+      hi: बहुत छोटे
+      en: tiny
+    - at: इवेमा
+      word: इव
+      lemma: इव
+      form: ind
+      hi: जैसे, मानो
+      en: as it were
+    - at: इवेमा
+      word: इमाः
+      lemma: इदम्
+      form: pron.f.1.3
+      hi: ये
+      en: these
+    - at: धाना
+      word: धानाः
+      lemma: धाना
+      form: n.f.1.3
+      hi: दाने
+      en: seeds
+    - at: भगव
+      word: भगवः
+      lemma: भगवत्
+      form: n.m.8.1
+      hi: हे भगवन् (पुराना रूप)
+      en: sir (an old form)
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: आसाम्
+      lemma: इदम्
+      form: pron.f.6.3
+      hi: इनमें से
+      en: of these
+    - at: अङ्गैकां
+      word: अङ्ग
+      lemma: अङ्ग
+      form: ind
+      hi: अरे, प्यारे (पुकारने में)
+      en: come now, dear
+    - at: अङ्गैकां
+      word: एकाम्
+      lemma: एक
+      form: num.f.2.1
+      hi: एक को
+      en: one
+    - at: भिन्द्धीति
+      word: भिन्द्धि
+      lemma: भिद्
+      form: v.lot.2.1
+      hi: तोड़ो
+      en: break
+    - at: भिन्द्धीति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: भिन्ना
+      lemma: भिद्
+      form: v.ta.f.1.1
+      hi: टूटी हुई
+      en: broken
+    - at: भगव
+      word: भगवः
+      lemma: भगवत्
+      form: n.m.8.1
+      hi: हे भगवन् (पुराना रूप)
+      en: sir (an old form)
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: किम्
+      lemma: किम्
+      form: pron.n.2.1
+      hi: क्या
+      en: what
+    - word: अत्र
+      lemma: अत्र
+      form: ind
+      hi: यहाँ, इसमें
+      en: here, in it
+    - at: पश्यसीति
+      word: पश्यसि
+      lemma: दृश्
+      form: v.lat.2.1
+      hi: देखते हो
+      en: do you see
+    - at: पश्यसीति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: किंचन
+      lemma: किम्
+      form: pron.n.2.1
+      hi: कुछ भी
+      en: anything
+    - at: भगव
+      word: भगवः
+      lemma: भगवत्
+      form: n.m.8.1
+      hi: हे भगवन् (पुराना रूप)
+      en: sir (an old form)
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+  translation:
+    hi: '"वहाँ से बरगद का एक फल लाओ।" "यह रहा, भगवन्।" "इसे तोड़ो।" "तोड़ दिया, भगवन्।" "इसमें क्या देखते हो?" "ये बहुत छोटे-छोटे दाने, भगवन्।" "इनमें से एक को तोड़ो।" "तोड़ दिया, भगवन्।" "इसमें क्या देखते हो?" "कुछ भी नहीं, भगवन्।"'
+    en: '"Bring me a fruit from that fig tree." "Here it is, sir." "Break it." "It is broken, sir." "What do you see in it?" "These seeds, sir, very tiny." "Break one of them." "It is broken, sir." "What do you see in it?" "Nothing at all, sir."'
+  works:
+    - hi: पिता समझाता नहीं, करवाता है। पुत्र अपने हाथ से उस "कुछ नहीं" तक पहुँचता है जिससे पूरा पेड़ निकला
+      en: The father does not explain; he makes his son do it. With his own hands the son arrives at the "nothing" from which the whole tree came
+    - hi: '"पश्यसि?" दो बार पूछा गया, और दूसरा उत्तर पहले से छोटा है'
+      en: The question "what do you see?" comes twice, and the second answer is the shorter
+    - hi: कौन बोल रहा है, यह कहीं नहीं लिखा। "भगवः" (भगवन्) से ही पुत्र की आवाज़ पहचान में आ जाती है
+      en: It never says who is speaking. The word "sir" is enough to tell the son's voice
+  exercise:
+    hi: 'किसी को कोई बात प्रश्नों से समझाइए: तीन छोटे प्रश्न, तीन छोटे उत्तर, हर बात के बाद इति'
+    en: 'Teach someone something by questions: three short questions, three short answers, each closed with iti'
+  author:
+    hi: अज्ञात ऋषि
+    en: unknown seers
+  work:
+    hi: छान्दोग्य उपनिषद्
+    en: Chāndogya Upaniṣad
+  location: 6.12.1
+  source:
+    id: chandogyopanisad
+    where: 6.12.1
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Chāndogyopaniṣad/Chāndogyopaniṣad-0108-ChU, 6, 12-8722.conllu
+  tags: [teaching, dialogue, wisdom]
+  check: checked
+
+- id: satyakama
+  level: 3
+  kind: reader
+  title:
+    hi: सत्यकाम का उत्तर
+    en: Satyakāma's answer
+  text: सा हैनम् उवाच । नाहम् एतद् वेद तात यद्गोत्रस् त्वम् असि । बह्वहं चरन्ती परिचारिणी यौवने त्वाम् अलभे । जबाला तु नामाहम् अस्मि । सत्यकामो नाम त्वम् असि ।
+  words:
+    - word: सा
+      lemma: तद्
+      form: pron.f.1.1
+      hi: वह, उसने
+      en: she
+    - at: हैनम्
+      word: ह
+      lemma: ह
+      form: ind
+      hi: (पुरानी कथा का छोटा शब्द)
+      en: a particle of old story-telling
+    - at: हैनम्
+      word: एनम्
+      lemma: एनद्
+      form: pron.m.2.1
+      hi: उससे
+      en: to him
+    - word: उवाच
+      lemma: वच्
+      form: v.lit.3.1
+      hi: कहा
+      en: said
+    - at: नाहम्
+      word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: नाहम्
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - at: एतद्
+      word: एतत्
+      lemma: एतद्
+      form: pron.n.2.1
+      hi: यह
+      en: this
+    - word: वेद
+      lemma: विद्
+      form: v.lat.1.1
+      hi: जानती हूँ
+      en: know
+    - word: तात
+      lemma: तात
+      form: n.m.8.1
+      hi: बेटा
+      en: my child
+    - at: यद्गोत्रस्
+      word: यद्गोत्रः
+      lemma: यद्गोत्र
+      form: adj.m.1.1
+      parts:
+        - यद्
+        - गोत्र
+      hi: जिस गोत्र का
+      en: of which family
+    - word: त्वम्
+      lemma: युष्मद्
+      form: pron.-.1.1
+      hi: तू
+      en: you
+    - word: असि
+      lemma: अस्
+      form: v.lat.2.1
+      hi: है
+      en: are
+    - at: बह्वहं
+      word: बहु
+      lemma: बहु
+      form: ind
+      hi: बहुत
+      en: a great deal
+    - at: बह्वहं
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: चरन्ती
+      lemma: चर्
+      form: v.at.f.1.1
+      hi: घूमती हुई, काम करती हुई
+      en: going about
+    - word: परिचारिणी
+      lemma: परिचारिन्
+      form: adj.f.1.1
+      hi: सेवा करनेवाली
+      en: serving
+    - word: यौवने
+      lemma: यौवन
+      form: n.n.7.1
+      hi: जवानी में
+      en: in youth
+    - word: त्वाम्
+      lemma: युष्मद्
+      form: pron.-.2.1
+      hi: तुझे
+      en: you
+    - word: अलभे
+      lemma: लभ्
+      form: v.lan.1.1
+      hi: पाया
+      en: I got
+    - word: जबाला
+      lemma: जबाला
+      form: name.f.1.1
+      hi: जबाला (नाम)
+      en: Jabālā, a name
+    - word: तु
+      lemma: तु
+      form: ind
+      hi: पर
+      en: but
+    - at: नामाहम्
+      word: नाम
+      lemma: नाम
+      form: ind
+      hi: नाम से
+      en: by name
+    - at: नामाहम्
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: अस्मि
+      lemma: अस्
+      form: v.lat.1.1
+      hi: हूँ
+      en: am
+    - at: सत्यकामो
+      word: सत्यकामः
+      lemma: सत्यकाम
+      form: name.m.1.1
+      parts:
+        - सत्य
+        - काम
+      hi: 'सत्यकाम (नाम: सच चाहनेवाला)'
+      en: Satyakāma, "lover of truth"
+    - word: नाम
+      lemma: नाम
+      form: ind
+      hi: नाम से
+      en: by name
+    - word: त्वम्
+      lemma: युष्मद्
+      form: pron.-.1.1
+      hi: तू
+      en: you
+    - word: असि
+      lemma: अस्
+      form: v.lat.2.1
+      hi: है
+      en: are
+  translation:
+    hi: उसने उससे कहा, "बेटा, मैं नहीं जानती कि तू किस गोत्र का है। जवानी में मैं दासी बनकर बहुत घूमती रही, तब तू मिला। मेरा नाम जबाला है। तेरा नाम सत्यकाम है।"
+    en: She said to him, "I do not know, my child, of what family you are. In my youth I went about a great deal as a servant, and then I had you. But my name is Jabālā. Your name is Satyakāma."
+  works:
+    - hi: माँ छिपाती नहीं और सफ़ाई भी नहीं देती। सबसे कठिन बात सबसे छोटे शब्दों में कही गई है
+      en: The mother neither hides nor excuses. The hardest thing is said in the smallest words
+    - hi: '"नहीं जानती" के बाद वह देती है जो जानती है: दो नाम। "तु" (पर) से दुख सहारे में बदलता है'
+      en: 'After "I do not know" she gives what she does know: two names. With tu, "but", loss turns into something to stand on'
+    - hi: आगे की कथा में बेटा यही शब्द ज्यों के त्यों गुरु को सुना देता है, और गुरु उसे सच बोलने के लिए ही अपना लेते हैं
+      en: Later the boy repeats these very words to his teacher, and it is for this truth that the teacher accepts him
+  exercise:
+    hi: 'किसी कठिन सच को दो वाक्यों में लिखिए: पहले "न अहं वेद …", फिर "… तु …"'
+    en: 'Write a hard truth in two sentences: first na ahaṃ veda …, then … tu …'
+  author:
+    hi: अज्ञात ऋषि
+    en: unknown seers
+  work:
+    hi: छान्दोग्य उपनिषद्
+    en: Chāndogya Upaniṣad
+  location: 4.4.1–4
+  source:
+    id: chandogyopanisad
+    where: 4.4.1–4
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Chāndogyopaniṣad/Chāndogyopaniṣad-0059-ChU, 4, 4-7573.conllu
+  tags: [truth, relations, story, courage]
+  check: checked
+
+- id: caran-vai-madhu
+  level: 3
+  kind: reader
+  title:
+    hi: चलते रहो
+    en: Keep moving
+  text: आस्ते भग आसीनस्योर्ध्वस् तिष्ठति तिष्ठतः । शेते निपद्यमानस्य चराति चरतो भगश् चरैवेति ॥
+  words:
+    - word: आस्ते
+      lemma: आस्
+      form: v.lat.3.1
+      hi: बैठा रहता है
+      en: sits
+    - at: भग
+      word: भगः
+      lemma: भग
+      form: n.m.1.1
+      hi: भाग्य
+      en: fortune
+    - at: आसीनस्योर्ध्वस्
+      word: आसीनस्य
+      lemma: आस्
+      form: v.ana.m.6.1
+      hi: बैठे हुए का
+      en: of one sitting
+    - at: आसीनस्योर्ध्वस्
+      word: ऊर्ध्वः
+      lemma: ऊर्ध्व
+      form: adj.m.1.1
+      hi: सीधा, खड़ा
+      en: upright
+    - word: तिष्ठति
+      lemma: स्था
+      form: v.lat.3.1
+      hi: खड़ा रहता है
+      en: stands
+    - word: तिष्ठतः
+      lemma: स्था
+      form: v.at.m.6.1
+      hi: खड़े हुए का
+      en: of one standing
+    - word: शेते
+      lemma: शी
+      form: v.lat.3.1
+      hi: सोता है
+      en: lies, sleeps
+    - word: निपद्यमानस्य
+      lemma: नि-पद्
+      form: v.ana.m.6.1
+      hi: लेटते हुए का
+      en: of one lying down
+    - word: चराति
+      lemma: चर्
+      form: v.lat.3.1
+      hi: चलता है (वैदिक रूप)
+      en: moves (Vedic form)
+    - at: चरतो
+      word: चरतः
+      lemma: चर्
+      form: v.at.m.6.1
+      hi: चलनेवाले का
+      en: of one moving
+    - at: भगश्
+      word: भगः
+      lemma: भग
+      form: n.m.1.1
+      hi: भाग्य
+      en: fortune
+    - at: चरैवेति
+      word: चर
+      lemma: चर्
+      form: v.lot.2.1
+      hi: चलो
+      en: move
+    - at: चरैवेति
+      word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: just
+    - at: चरैवेति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: so (ends the words)
+  translation:
+    hi: बैठे हुए का भाग्य बैठा रहता है, खड़े हुए का खड़ा हो जाता है, लेटे हुए का सो जाता है, और चलनेवाले का भाग्य चलता है। इसलिए चलते ही रहो।
+    en: The fortune of one who sits, sits; of one who stands, it stands up; of one who lies down, it sleeps; and the fortune of one who moves, moves. So keep moving.
+  works:
+    - hi: 'मनुष्य जो करता है, भाग्य वही करता है: आसीनस्य आस्ते, चरतः चराति। क्रिया और उसी से बना शब्द साथ-साथ'
+      en: 'Fortune does what the person does: āsīnasya āste, carataḥ carāti. The verb and a word made from it stand together'
+    - hi: 'चार बातें एक साँचे में, और अंत में दो शब्द की टेक: चरैव, "चलते ही रहो"'
+      en: 'Four things in one mould, and then a refrain of two words: caraiva, "just keep moving"'
+  exercise:
+    hi: '"…तः भाग्यं …ति" के साँचे में "पढ़नेवाले का" या "सोनेवाले का" भाग्य लिखिए'
+    en: In the same mould write about the fortune of one who reads, or one who sleeps
+  author:
+    hi: अज्ञात ऋषि
+    en: unknown seers
+  work:
+    hi: ऐतरेय ब्राह्मण
+    en: Aitareya Brāhmaṇa
+  location: '7.15'
+  source:
+    id: aitareyabrahmana
+    where: '7.15'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Aitareyabrāhmaṇa/Aitareyabrāhmaṇa-0237-AB, 7, 15-12128.conllu
+  tags: [effort, time, courage]
+  check: checked
+  note:
+    hi: 'यह वैदिक भाषा है: "चराति" का आज का रूप "चरति" है'
+    en: 'This is Vedic: today''s form of carāti is carati'
+
+- id: keyurani
+  level: 3
+  kind: reader
+  title:
+    hi: वाणी का गहना
+    en: The ornament of speech
+  text: केयूराणि न भूषयन्ति पुरुषं हारा न चन्द्रोज्ज्वला न स्नानं न विलेपनं न कुसुमं नालङ्कृता मूर्धजाः । वाण्येका समलङ्करोति पुरुषं या संस्कृता धार्यते क्षीयन्ते खलु भूषणानि सततं वाग्भूषणं भूषणम् ॥
+  words:
+    - word: केयूराणि
+      lemma: केयूर
+      form: n.n.1.3
+      hi: बाजूबंद
+      en: armlets
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: भूषयन्ति
+      lemma: भूष्
+      form: v.lat.3.3
+      hi: सजाते हैं
+      en: adorn
+    - at: पुरुषं
+      word: पुरुषम्
+      lemma: पुरुष
+      form: n.m.2.1
+      hi: मनुष्य को
+      en: a person
+    - at: हारा
+      word: हाराः
+      lemma: हार
+      form: n.m.1.3
+      hi: हार
+      en: necklaces
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: चन्द्रोज्ज्वला
+      word: चन्द्रोज्ज्वलाः
+      lemma: चन्द्रोज्ज्वल
+      form: adj.m.1.3
+      parts:
+        - चन्द्र
+        - उज्ज्वल
+      hi: चाँद जैसे उजले
+      en: bright as the moon
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: स्नानं
+      word: स्नानम्
+      lemma: स्नान
+      form: n.n.1.1
+      hi: स्नान
+      en: bathing
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: विलेपनं
+      word: विलेपनम्
+      lemma: विलेपन
+      form: n.n.1.1
+      hi: उबटन, चंदन
+      en: sandal paste
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: कुसुमं
+      word: कुसुमम्
+      lemma: कुसुम
+      form: n.n.1.1
+      hi: फूल
+      en: a flower
+    - at: नालङ्कृता
+      word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: नालङ्कृता
+      word: अलङ्कृताः
+      lemma: अलम्-कृ
+      form: v.ta.m.1.3
+      hi: सँवारे हुए
+      en: dressed, adorned
+    - word: मूर्धजाः
+      lemma: मूर्धज
+      form: n.m.1.3
+      hi: बाल
+      en: hair
+    - at: वाण्येका
+      word: वाणी
+      lemma: वाणी
+      form: n.f.1.1
+      hi: वाणी
+      en: speech
+    - at: वाण्येका
+      word: एका
+      lemma: एक
+      form: num.f.1.1
+      hi: अकेली
+      en: alone
+    - word: समलङ्करोति
+      lemma: सम्-अलम्-कृ
+      form: v.lat.3.1
+      hi: सजाती है
+      en: adorns
+    - at: पुरुषं
+      word: पुरुषम्
+      lemma: पुरुष
+      form: n.m.2.1
+      hi: मनुष्य को
+      en: a person
+    - word: या
+      lemma: यद्
+      form: pron.f.1.1
+      hi: जो
+      en: which
+    - word: संस्कृता
+      lemma: सम्-कृ
+      form: v.ta.f.1.1
+      hi: सँवारी हुई, शुद्ध
+      en: refined
+    - word: धार्यते
+      lemma: धृ
+      form: v.lat.3.1.pass.caus
+      hi: धारण की जाती है
+      en: is kept, worn
+    - word: क्षीयन्ते
+      lemma: क्षि
+      form: v.lat.3.3.pass
+      hi: घिसते हैं
+      en: wear away
+    - word: खलु
+      lemma: खलु
+      form: ind
+      hi: सचमुच, तो
+      en: indeed
+    - word: भूषणानि
+      lemma: भूषण
+      form: n.n.1.3
+      hi: गहने
+      en: ornaments
+    - at: सततं
+      word: सततम्
+      lemma: सततम्
+      form: ind
+      hi: लगातार
+      en: constantly
+    - at: वाग्भूषणं
+      word: वाग्भूषणम्
+      lemma: वाग्भूषण
+      form: n.n.1.1
+      parts:
+        - वाच्
+        - भूषण
+      hi: वाणी का गहना
+      en: the ornament of speech
+    - word: भूषणम्
+      lemma: भूषण
+      form: n.n.1.1
+      hi: गहना
+      en: the ornament
+  translation:
+    hi: मनुष्य को न बाजूबंद सजाते हैं, न चाँद जैसे उजले हार, न स्नान, न उबटन, न फूल, न सँवारे हुए बाल। अकेली वह वाणी उसे सजाती है जो सँवारकर रखी गई हो। गहने तो सदा घिसते रहते हैं; वाणी का गहना ही गहना है।
+    en: Armlets do not adorn a person, nor necklaces bright as the moon, nor bathing, nor sandal paste, nor flowers, nor hair well dressed. Speech alone adorns, when it is kept refined. Ornaments keep wearing away; the ornament of speech is the ornament.
+  works:
+    - hi: '"न" की लंबी क़तार एक-एक गहना उतारती जाती है, फिर एक शब्द में उत्तर: वाणी एका'
+      en: 'A long row of na takes off one ornament after another; then the answer in two words: speech alone'
+    - hi: '"भूषण" शब्द अंत में तीन बार आता है और आख़िरी बार उसका अर्थ बदल चुका होता है'
+      en: The word bhūṣaṇa, "ornament", comes three times at the end, and by the last it means something else
+  exercise:
+    hi: चार "न …" वाक्यांश लिखिए और फिर एक चीज़ जो सचमुच सजाती है
+    en: Write four phrases with na, and then the one thing that truly adorns
+  author:
+    hi: भर्तृहरि
+    en: Bhartṛhari
+  work:
+    hi: नीतिशतक
+    en: Nītiśataka
+  location: '1.19'
+  source:
+    id: satakatraya
+    where: '1.19'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0000-ŚTr, 1-9676.conllu
+  tags: [writing, learning, character]
+  check: checked

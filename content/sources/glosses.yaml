@@ -1,0 +1,58 @@
+# Sources of content/glosses: what each is, where it comes from and on what terms.
+# The notes-* are this project's own research notes; each fact in them names the book or page it comes from.
+vaidya:
+  label: "L. R. Vaidya, The Standard Sanskrit-English Dictionary, 1889 (digitised by the Cologne Digital Sanskrit Lexicon)"
+  url: https://github.com/sanskrit-lexicon/csl-orig/tree/main/v02/lrv
+  licence: GNU GPL 3.0
+dcs_lookup:
+  label: "Oliver Hellwig, Digital Corpus of Sanskrit (DCS), word list and sense annotations, 2010–2024"
+  url: https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/lookup
+  licence: CC BY 4.0
+dcs:
+  label: "Oliver Hellwig, Digital Corpus of Sanskrit (DCS), 2010–2024"
+  url: https://github.com/OliverHellwig/sanskrit/tree/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu
+  licence: CC BY 4.0
+ashtadhyayi:
+  label: "ashtadhyayi.com, list of verbal roots with meanings"
+  url: https://github.com/ashtadhyayi-com/data/tree/master/dhatu
+  licence: Free to use with credit
+wiktionary:
+  label: "English Wiktionary, Sanskrit and Hindi entries and translation tables (extracted by wiktextract, kaikki.org)"
+  url: https://en.wiktionary.org/wiki/Category:Sanskrit_lemmas
+  licence: CC BY-SA 4.0
+vidyut_kosha:
+  label: "Vidyut Kosha by the Ambuda project, used to propose words for a form"
+  url: https://github.com/ambuda-org/vidyut
+  licence: MIT
+notes-dictionary:
+  label: "sanstok research notes: dictionary check"
+  url: docs/research_notes/Early code check/02_dictionary.md
+  licence: Own work
+notes-modern:
+  label: "sanstok research notes: modern usage"
+  url: docs/research_notes/How to write correct Sanskrit/09_modern_usage_english_mapping.md
+  licence: Own work
+notes-learning:
+  label: "sanstok research notes: learning to write, with a list of Hindi false friends"
+  url: docs/research_notes/Writing powerful Sanskrit/03_learning_to_write.md
+  licence: Own work
+notes-idioms:
+  label: "sanstok research notes: idioms, maxims, sayings"
+  url: docs/research_notes/Writing powerful Sanskrit/05_idioms_maxims_sayings.md
+  licence: Own work
+notes-cases:
+  label: "sanstok research notes: roles and cases"
+  url: docs/research_notes/How to write correct Sanskrit/06_karaka_case_usage.md
+  licence: Own work
+notes-dates:
+  label: "sanstok research notes: numbers, dates, time; the section is named with each word"
+  url: docs/research_notes/How to write correct Sanskrit/08_numerals_dates_metre.md
+  licence: Own work
+by_rule:
+  label: "In none of the dictionaries above; made from words in them by the rule of Pāṇini named with each word"
+  url: docs/research_notes/How to write correct Sanskrit/05_derivation_compounds_nonfinite.md
+  licence: Own work
+notes-syntax:
+  label: "sanstok research notes: sentence syntax"
+  url: docs/research_notes/How to write correct Sanskrit/07_sentence_syntax.md
+  licence: Own work

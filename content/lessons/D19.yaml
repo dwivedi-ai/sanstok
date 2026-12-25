@@ -1,0 +1,224 @@
+id: D19
+steps:
+  - kind: explain
+    text:
+      hi: |
+        भाषण कान के लिए लिखा जाता है। सुनने वाला पन्ना पलटकर पीछे नहीं जा सकता, इसलिए वाक्य छोटे हों और मुख्य बात लौट-लौटकर आए।
+
+        **सभा** = सभा, **सभ्यः** = सभा में बैठा व्यक्ति (“शिष्ट” भी इसका एक अर्थ है), **श्रोतृगणः** = सुनने वाले, **मान्यः** = आदरणीय।
+
+        ### पहला मिनट
+
+        | काम | वाक्य |
+        |---|---|
+        | पुकारना | **मान्याः सभ्याः!** · **भगिन्यः भ्रातरः च!** |
+        | स्वागत | **भवतां सर्वेषां स्वागतम्।** |
+        | ध्यान माँगना | **श्रूयतां मम वचनम्।** = मेरी बात सुनी जाए |
+        | बधाई | **विजेतृभ्यः अभिनन्दनम्।** = जीतने वालों को बधाई |
+        | पहले से क्षमा | **मम दोषाः क्षम्यन्ताम्।** = मेरी भूलें क्षमा हों |
+
+        **अभिनन्दनम्** = बधाई। **क्षम्यताम्** एक के लिए, **क्षम्यन्ताम्** बहुतों के लिए।
+
+        एक व्यक्ति के आदर में बहुवचन की ज़रूरत नहीं; **भवान्** काफ़ी है। सभा में लोग बहुत हैं, इसलिए वहाँ बहुवचन अपने आप आता है: **भवन्तः शृण्वन्तु।**
+      en: |
+        A speech is written for the ear. A listener cannot turn back the page, so keep the sentences short and let the main point return.
+
+        **सभा** = assembly, **सभ्यः** = a member of the assembly (“polite” is another of its senses), **श्रोतृगणः** = audience, **मान्यः** = respected.
+
+        ### The first minute
+
+        | Job | Sentence |
+        |---|---|
+        | to address | **मान्याः सभ्याः!** · **भगिन्यः भ्रातरः च!** |
+        | to welcome | **भवतां सर्वेषां स्वागतम्।** |
+        | to ask for attention | **श्रूयतां मम वचनम्।** = may my words be heard |
+        | to congratulate | **विजेतृभ्यः अभिनन्दनम्।** = congratulations to the winners |
+        | to ask pardon beforehand | **मम दोषाः क्षम्यन्ताम्।** = may my faults be forgiven |
+
+        **अभिनन्दनम्** = congratulation. **क्षम्यताम्** is for one fault, **क्षम्यन्ताम्** for many.
+
+        You need no plural to honour a single person; **भवान्** is enough. An assembly has many people, so the plural comes by itself: **भवन्तः शृण्वन्तु।**
+  - kind: explain
+    text:
+      hi: |
+        ### बीच का रास्ता
+
+        1. सुनने वालों की एक अच्छी बात, सच्ची।
+        2. अपनी एक सीमा या भूल। इससे भरोसा बनता है।
+        3. एक समस्या, केवल एक।
+        4. एक प्रश्न जिसका उत्तर वे मन में खुद दें।
+        5. **आह्वानम्** = पुकार, बुलावा: अब क्या करना है।
+
+        ### लौटने वाला वाक्य
+
+        एक ही साँचा तीन बार, केवल एक शब्द बदलता है:
+
+        **वयं लेखिष्यामः। वयं गास्यामः। वयं स्मरिष्यामः।**
+
+        ### अंत
+
+        आखिरी वाक्य सबसे छोटा हो: एक आज्ञा, एक आशीर्वाद या एक पंक्ति। **उत्तिष्ठत!** = उठो! · **सर्वे सुखिनः सन्तु।** = सब सुखी हों। इसके बाद चुप हो जाइए। “बस इतना ही कहना था” मत जोड़िए।
+      en: |
+        ### The way through the middle
+
+        1. One good thing about your listeners, and a true one.
+        2. One limit or mistake of your own. It earns trust.
+        3. One problem, and only one.
+        4. A question they will answer for themselves in silence.
+        5. **आह्वानम्** = a call, a summons: what is to be done now.
+
+        ### The sentence that returns
+
+        The same frame three times, with only one word changing:
+
+        **वयं लेखिष्यामः। वयं गास्यामः। वयं स्मरिष्यामः।**
+
+        ### The end
+
+        Make the last sentence the shortest: a command, a blessing or a single line. **उत्तिष्ठत!** = arise! · **सर्वे सुखिनः सन्तु।** = may all be happy. Then be silent. Do not add “that is all I wanted to say”.
+  - kind: read
+    text:
+      hi: |
+        महाभारत में विदुला का बेटा युद्ध हारकर लेट गया है। माँ उसे उठाती है। (**कापुरुषः** = कायर, **शेष्व** = लेटा रह, **पराजितः** = हारा हुआ, **मुहूर्तम्** = क्षण भर, **ज्वलितम्** = जलना, **श्रेयः** = अधिक अच्छा, **धूमायितम्** = धुआँ देते रहना, **चिरम्** = देर तक)
+
+        पहले आज्ञा, फिर मनाही, फिर एक चित्र जिसमें चुनाव साफ़ है: भभककर जलना, या देर तक धुआँ देना। चित्र उधार लीजिए; “कायर” कहना माँ का अधिकार था, हमारा नहीं।
+      en: |
+        In the Mahābhārata the son of Vidulā has lost a battle and lies down in despair. His mother rouses him. (**कापुरुषः** = coward, **शेष्व** = lie there, **पराजितः** = defeated, **मुहूर्तम्** = for a moment, **ज्वलितम्** = blazing, **श्रेयः** = better, **धूमायितम्** = giving off smoke, **चिरम्** = for a long time)
+
+        First a command, then a prohibition, then a picture in which the choice is plain: to blaze up, or to go on smoking. Borrow the picture. To say “coward” was a mother's right, and is not ours.
+    example:
+      text: "उत्तिष्ठ हे कापुरुष मा शेष्वैवं पराजितः। … मुहूर्तं ज्वलितं श्रेयो न तु धूमायितं चिरम्॥"
+      meaning: {hi: "उठ, अरे कायर! हारकर यों पड़ा मत रह। … क्षण भर धधकना अच्छा है, देर तक धुआँ देते रहना नहीं।", en: "Get up, you coward! Do not lie there like this, defeated. … Better to blaze for a moment than to smoke for long."}
+      source: {id: dcs, where: "Mahābhārata 5.131.7 and 5.131.13"}
+  - kind: exercise
+    exercise:
+      id: D19-1
+      kind: match
+      prompt: {hi: "वाक्य को उसके काम से जोड़िए।", en: "Match each sentence with its job."}
+      options: ["**मान्याः सभ्याः!**|पुकारना · to address", "**श्रूयतां मम वचनम्।**|ध्यान माँगना · to ask for attention", "**मम दोषाः क्षम्यन्ताम्।**|पहले से क्षमा · to ask pardon beforehand", "**विजेतृभ्यः अभिनन्दनम्।**|बधाई देना · to congratulate", "**उत्तिष्ठत!**|काम के लिए बुलाना · to call to action"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "पहले मिनट की तालिका और अंत वाला हिस्सा देखिए।", en: "Look at the table of the first minute and at the part on the end."}]
+      skills: [write.speech]
+  - kind: exercise
+    exercise:
+      id: D19-2
+      kind: choose
+      prompt: {hi: "भाषण का सबसे असरदार अंत कौन-सा है? (**समाप्तम्** = पूरा हुआ, **विषयः** = विषय)", en: "Which is the strongest end for a speech? (**समाप्तम्** = finished, **विषयः** = subject)"}
+      options: ["**इदानीं मम भाषणं समाप्तम्, अन्यत् किमपि वक्तुं न इच्छामि।**", "**दीपं ज्वालयत। मार्गः दृश्यते।**", "**एतस्मिन् विषये बहूनि मतानि सन्ति।**"]
+      answers: ["1"]
+      hints: [{hi: "किस वाक्य के बाद चुप्पी अच्छी लगेगी?", en: "After which one would silence feel right?"}]
+      skills: [write.speech, "word:AhvAna.n"]
+  - kind: exercise
+    exercise:
+      id: D19-3
+      kind: type_form
+      prompt: {hi: "एक से कहते हैं **उत्तिष्ठ**। पूरी सभा से कहिए।", en: "To one person you say **उत्तिष्ठ**. Say it to a whole assembly."}
+      show: "उत्तिष्ठ"
+      answers: ["उत्तिष्ठत", "उत्तिष्ठन्तु"]
+      hints: [{hi: "मध्यम पुरुष, बहुवचन: **पठत** के समान। **भवन्तः** के साथ प्रथम पुरुष भी चलेगा।", en: "Second person plural, like **पठत**. With **भवन्तः** the third person also works."}]
+      skills: [tense.lot, write.speech]
+  - kind: exercise
+    exercise:
+      id: D19-4
+      kind: fill
+      prompt: {hi: "आप सबका स्वागत है।", en: "Welcome to you all."}
+      show: "___ सर्वेषां स्वागतम्।"
+      answers: ["(भवतां/युष्माकं)"]
+      hints: [{hi: "**सर्वेषाम्** की विभक्ति देखिए।", en: "Look at the case of **सर्वेषाम्**."}]
+      skills: [use.bhavat, case.6.p, write.speech]
+  - kind: exercise
+    exercise:
+      id: D19-5
+      kind: fill
+      prompt: {hi: "भाइयो और बहनो, मेरी बात सुनी जाए।", en: "Brothers and sisters, may my words be heard."}
+      show: "भ्रातरः भगिन्यः च, ___ मम वचनम्।"
+      answers: ["श्रूयताम्"]
+      hints: [{hi: "“सुना जाता है” की आज्ञा वाली शक्ल, एकवचन।", en: "The command form of “is heard”, singular."}]
+      skills: [voice.passive, tense.lot, write.speech]
+  - kind: exercise
+    exercise:
+      id: D19-6
+      kind: fix
+      prompt: {hi: "आप और तुम एक ही वाक्य में मिल गए हैं। सुधारिए: आप लोग सुनें।", en: "The respectful and the familiar “you” are mixed in one sentence. Repair: Please listen, all of you."}
+      show: "भवन्तः शृणुत।"
+      answers: ["भवन्तः शृण्वन्तु", "यूयं शृणुत"]
+      hints: [{hi: "**भवत्** के साथ क्रिया प्रथम पुरुष में रहती है।", en: "With **भवत्** the verb stays in the third person."}]
+      skills: [use.bhavat, tense.lot]
+  - kind: exercise
+    exercise:
+      id: D19-7
+      kind: fix
+      prompt: {hi: "भूलें बहुत हैं, क्रिया एक की है। सुधारिए: मेरी भूलें क्षमा हों।", en: "The faults are many and the verb is for one. Repair: May my faults be forgiven."}
+      show: "मम दोषाः क्षम्यताम्।"
+      answers: ["मम दोषाः क्षम्यन्ताम्"]
+      hints: [{hi: "कर्मवाच्य में क्रिया उसी के साथ चलती है जिसे क्षमा किया जाना है।", en: "In the passive the verb goes with what is to be forgiven."}]
+      skills: [voice.passive, agree.verb]
+  - kind: exercise
+    exercise:
+      id: D19-8
+      kind: order
+      prompt: {hi: "पुकार बनाइए: अपने घर में एक दीया जलाओ। (सबसे)", en: "Build the call: Light one lamp in your own house. (to everyone)"}
+      options: ["दीपं", "गृहे", "ज्वालयत", "एकं", "स्वस्य"]
+      answers: ["स्वस्य_गृहे एकं_दीपं ज्वालयत"]
+      hints: [{hi: "पहले जगह, फिर चीज़, अंत में पुकार।", en: "First the place, then the thing, the call last."}]
+      skills: [write.speech, tense.lot]
+  - kind: exercise
+    exercise:
+      id: D19-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**बहुवारम्** = कई बार, **किमर्थम्** = किसलिए)", en: "Write the meaning. (**बहुवारम्** = many times, **किमर्थम्** = what for)"}
+      show: "अहम् अपि बहुवारं पराजितः। तथापि अद्य भवतां पुरतः तिष्ठामि। भवन्तः किमर्थं भीताः?"
+      answers: ["hi:मैं भी कई बार हारा हूँ। फिर भी आज आपके सामने खड़ा हूँ। आप लोग क्यों डरे हुए हैं?", "hi:मैं भी बहुत बार पराजित हुआ, तो भी आज आप लोगों के सामने खड़ा हूँ। आप किसलिए डरते हैं?", "en:I too have been defeated many times. Even so I stand before you today. Why are you afraid?", "en:I have also lost many times, yet today I am standing in front of you. What are you afraid for?"]
+      hints: [{hi: "**पुरतः** = सामने, षष्ठी के साथ।", en: "**पुरतः** = in front of, with the genitive."}]
+      skills: [write.speech]
+  - kind: exercise
+    exercise:
+      id: D19-10
+      kind: to_sanskrit
+      prompt: {hi: "डरो मत। हम सब साथ चलेंगे। (बहुतों से; **भेतव्यम्** = डरना चाहिए)", en: "Do not be afraid. We shall all go together. (to many; **भेतव्यम्** = one should fear)"}
+      answers: ["न भेतव्यम् । वयं सर्वे (सह/सहैव/मिलित्वा/एकत्र) (चलिष्यामः/गमिष्यामः)", "मा_(बिभीत/भैष्ट) । वयं सर्वे (सह/सहैव/मिलित्वा/एकत्र) (चलिष्यामः/गमिष्यामः)"]
+      hints: [{hi: "पहला वाक्य दो शब्दों का है।", en: "The first sentence has two words."}]
+      skills: [krt.tavya, tense.lrt, write.speech]
+  - kind: exercise
+    exercise:
+      id: D19-11
+      kind: to_sanskrit
+      prompt: {hi: "यदि हम आज नहीं लिखेंगे, तो कल कौन याद रखेगा?", en: "If we do not write today, who will remember tomorrow?"}
+      answers: ["यदि वयम् अद्य न लेखिष्यामः (तर्हि/तदा) श्वः कः स्मरिष्यति", "यदि वयम् अद्य न लिखामः (तर्हि/तदा) श्वः कः स्मरिष्यति"]
+      hints: [{hi: "दोनों क्रियाएँ भविष्य में; जोड़ीदार शब्द मत भूलिए।", en: "Both verbs are future; do not forget the partner word."}]
+      skills: [syntax.condition, tense.lrt, write.speech]
+  - kind: write
+    text:
+      hi: |
+        पाँच मिनट का भाषण लिखिए: लगभग पच्चीस छोटे वाक्य। सुनने वाले सचमुच के हों: परिवार, मोहल्ला, बच्चों की कक्षा, या वे जो सौ साल बाद सुनेंगे।
+
+        1. पुकार और स्वागत।
+        2. उनकी एक अच्छी बात, अपनी एक भूल।
+        3. एक समस्या, एक चित्र के साथ।
+        4. एक प्रश्न।
+        5. लौटने वाला वाक्य, तीन बार।
+        6. **आह्वानम्**, और सबसे छोटा अंत।
+
+        फिर ज़ोर से पढ़िए, खड़े होकर:
+        - जहाँ साँस टूटी, वहाँ वाक्य तोड़िए।
+        - **भवन्तः** और **यूयम्** में से एक ही शुरू से अंत तक रहा?
+        - अंत के बाद कुछ और तो नहीं जुड़ा?
+      en: |
+        Write a five-minute speech: about twenty-five short sentences. Let the listeners be real: your family, the neighbourhood, a class of children, or those who will hear it a hundred years from now.
+
+        1. The address and welcome.
+        2. One good thing about them, one mistake of your own.
+        3. One problem, with one picture.
+        4. One question.
+        5. The sentence that returns, three times.
+        6. The **आह्वानम्**, and the shortest of endings.
+
+        Then read it aloud, standing:
+        - Where your breath broke, break the sentence.
+        - Did you keep either **भवन्तः** or **यूयम्** from beginning to end?
+        - Has anything been added after the end?
+    exercise:
+      id: D19-12
+      kind: free_write
+      prompt: {hi: "पाँच मिनट का भाषण, लगभग पच्चीस वाक्यों में।", en: "A five-minute speech, in about twenty-five sentences."}
+      skills: [write.speech]

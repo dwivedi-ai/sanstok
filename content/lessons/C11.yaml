@@ -1,0 +1,232 @@
+id: C11
+steps:
+  - kind: explain
+    text:
+      hi: |
+        आप आधा रास्ता पहले ही चल चुके हैं। **मया पत्रं लिखितम्** में करने वाला तृतीया में है और चीज़ आगे है। उसी वाक्य का वर्तमान है:
+
+        **मया पत्रं लिख्यते** = मेरे द्वारा पत्र लिखा जाता है।
+
+        हिन्दी में ऐसे वाक्य भारी लगते हैं। संस्कृत में ये उतने ही सहज हैं जितना सीधा वाक्य, और बड़े लेखक इन्हें बहुत लिखते हैं।
+
+        बदलने के तीन कदम:
+
+        | | सीधा वाक्य | बदला हुआ |
+        |---|---|---|
+        | 1. करने वाला तृतीया में | **बालकः** | **बालकेन** |
+        | 2. चीज़ कर्ता के रूप में | **कथाम्** | **कथा** |
+        | 3. क्रिया में **-य-** और **-ते** | **पठति** | **पठ्यते** |
+
+        **बालकः कथां पठति** से **बालकेन कथा पठ्यते**।
+
+        क्रिया अब चीज़ से मिलती है, करने वाले से नहीं: **बालकेन कथाः पठ्यन्ते** = लड़के के द्वारा कहानियाँ पढ़ी जाती हैं। चीज़ "मैं" या "तुम" हो तो भी: **त्वया अहं दृश्ये** = मैं तुम्हें दिखता, दिखती हूँ।
+
+        परंपरा में इसका नाम कर्मवाच्य है, यानी वह वाक्य जिसमें क्रिया कर्म की बात कहती है।
+      en: |
+        You have already come half the way. In **मया पत्रं लिखितम्** the doer stands in the instrumental and the thing comes to the front. The present of that sentence is:
+
+        **मया पत्रं लिख्यते** = a letter is written by me.
+
+        In English and Hindi such sentences feel heavy. In Sanskrit they come as easily as the plain sentence, and good writers use them all the time.
+
+        Three steps turn one into the other:
+
+        | | plain sentence | turned round |
+        |---|---|---|
+        | 1. the doer goes into the instrumental | **बालकः** | **बालकेन** |
+        | 2. the thing becomes the subject | **कथाम्** | **कथा** |
+        | 3. the verb takes **-य-** and **-ते** | **पठति** | **पठ्यते** |
+
+        **बालकः कथां पठति** becomes **बालकेन कथा पठ्यते**.
+
+        The verb now agrees with the thing, not with the doer: **बालकेन कथाः पठ्यन्ते** = stories are read by the boy. So too when the "thing" is I or you: **त्वया अहं दृश्ये** = I am seen by you.
+
+        This is the passive. Its traditional name is karmavācya, the sentence in which the verb speaks of the object.
+  - kind: explain
+    text:
+      hi: |
+        ### क्रिया का रूप
+        **-य-** धातु से सीधे जुड़ता है। इसलिए **पश्यति** से नहीं, **दृष्टः** वाले दृश् से **दृश्यते**। कुछ धातुएँ सिकुड़ती या फैलती हैं:
+
+        | | | |
+        |---|---|---|
+        | सीधे | **लिख्यते**, **दृश्यते**, **खाद्यते**, **पच्यते** | लिखा, देखा, खाया, पकाया जाता है |
+        | अंत का आ या ऐ बने ई | **दीयते**, **पीयते**, **गीयते** | दिया, पिया, गाया जाता है |
+        | अंत का इ, उ लंबा | **श्रूयते** | सुना जाता है |
+        | ऋ बने रि | **क्रियते** | किया जाता है |
+        | दो व्यंजनों के बाद ऋ बने अर् | **स्मर्यते** | याद किया जाता है |
+        | व बने उ | **उच्यते**, **उद्यते**, **उह्यते** | कहा, बोला, ढोया जाता है |
+        | **-अय-** हटे | **कथ्यते** | कहा, सुनाया जाता है |
+
+        बाकी चलन जाना-पहचाना है, **लभते** जैसा: भूत **अलिख्यत** = लिखा गया, आज्ञा **लिख्यताम्** = लिखा जाए।
+
+        ### शब्द
+        - **वाक्यम्** = वाक्य
+        - **अर्थः** = अर्थ, मतलब; धन; काम
+        - **कथनम्** = कहना, कथन
+        - **विधानम्** = करने का ढंग, विधान
+        - **प्रवृत्तिः** = किसी काम में लगना, रुझान
+        - **ध्वनिः** = आवाज़। शब्द पुल्लिंग है।
+      en: |
+        ### The form of the verb
+        **-य-** is added straight to the root. So "is seen" comes not from **पश्यति** but from the dṛś you know in **दृष्टः**: **दृश्यते**. Some roots shrink or stretch:
+
+        | | | |
+        |---|---|---|
+        | straight | **लिख्यते**, **दृश्यते**, **खाद्यते**, **पच्यते** | is written, seen, eaten, cooked |
+        | final ā or ai becomes ī | **दीयते**, **पीयते**, **गीयते** | is given, drunk, sung |
+        | final i, u becomes long | **श्रूयते** | is heard |
+        | ṛ becomes ri | **क्रियते** | is done |
+        | ṛ after two consonants becomes ar | **स्मर्यते** | is remembered |
+        | va becomes u | **उच्यते**, **उद्यते**, **उह्यते** | is said, spoken, carried |
+        | **-अय-** drops out | **कथ्यते** | is told |
+
+        The rest runs as you know it from **लभते**: past **अलिख्यत** = was written, command **लिख्यताम्** = let it be written.
+
+        ### Words
+        - **वाक्यम्** = sentence
+        - **अर्थः** = meaning; wealth; purpose
+        - **कथनम्** = saying, statement
+        - **विधानम्** = way of doing, arrangement
+        - **प्रवृत्तिः** = turning to a task, inclination
+        - **ध्वनिः** = sound. The word is masculine.
+  - {kind: rule, rule: voice.passive}
+  - kind: example
+    text: {hi: "एक सुबह, पाँच क्रियाएँ, सब **-यते** वाली। हिन्दी अर्थ सीधे वाक्यों में दिया है, क्योंकि संस्कृत में ये उतने ही सहज हैं। (**मन्दिरस्य** = मंदिर का)", en: "One morning, five verbs, all of them in **-यते**. The translation uses plain sentences where English would, because in Sanskrit these are just as natural. (**मन्दिरस्य** = of the temple)"}
+    example:
+      text: "प्रातः मन्दिरस्य ध्वनिः श्रूयते। मार्गे जनाः दृश्यन्ते। गृहे जनन्या भोजनं पच्यते, पितामहेन समाचारपत्रं पठ्यते, मया दुग्धं पीयते।"
+      meaning: {hi: "सुबह मंदिर की आवाज़ सुनाई देती है। रास्ते पर लोग दिखते हैं। घर में माँ खाना पकाती हैं, दादाजी अख़बार पढ़ते हैं, मैं दूध पीता, पीती हूँ।", en: "In the morning the sound of the temple is heard. People are seen on the road. At home Mother cooks, Grandfather reads the newspaper, I drink my milk."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        एक प्रसिद्ध पंक्ति। **पूज्यन्ते** और **रमन्ते** दोनों का अंत एक है, पर अर्थ नहीं: पहले में **-य-** है, दूसरा पिछले पाठ का **रमते** है। (**पूज्यन्ते** = पूजे जाते हैं, **देवताः** = देवता। **तु** = पर, तो; यहाँ केवल लय के लिए है।)
+      en: |
+        A famous line. **पूज्यन्ते** and **रमन्ते** end alike but do not work alike: the first has **-य-**, the second is the **रमते** of the last lesson. (**पूज्यन्ते** = are honoured, **देवताः** = gods. **तु** = but; here it only fills the metre.)
+    example:
+      text: "यत्र नार्यस्तु पूज्यन्ते रमन्ते तत्र देवताः।"
+      meaning: {hi: "जहाँ स्त्रियों का सम्मान होता है, वहाँ देवता रमते हैं।", en: "Where women are honoured, there the gods delight to dwell."}
+      source: {id: dcs, where: "Manusmṛti 3.56 (DCS: ManuS, 3, 56.1)"}
+  - kind: exercise
+    exercise:
+      id: C11-1
+      kind: match
+      prompt: {hi: "सीधी क्रिया को उसके **-यते** रूप से जोड़िए।", en: "Match the plain verb with its **-यते** form."}
+      options: ["**पश्यति**|**दृश्यते**", "**पिबति**|**पीयते**", "**करोति**|**क्रियते**", "**शृणोति**|**श्रूयते**", "**यच्छति**|**दीयते**", "**वदति**|**उद्यते**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**दृष्टः**, **पीतः**, **कृतः**, **श्रुतः**, **दत्तः**: इन रूपों की धातु देखिए।", en: "Look at the roots in **दृष्टः**, **पीतः**, **कृतः**, **श्रुतः**, **दत्तः**."}]
+      skills: [voice.passive]
+  - kind: exercise
+    exercise:
+      id: C11-2
+      kind: type_form
+      prompt: {hi: "\"लिखे जाते हैं\" (बहुत) लिखिए।", en: "Write \"are written\" (many things)."}
+      show: "लिखति"
+      answers: ["लिख्यन्ते"]
+      hints: [{hi: "धातु, फिर य, फिर **लभन्ते** वाला अंत।", en: "The root, then ya, then the ending of **लभन्ते**."}]
+      skills: [voice.passive, "word:liK.v6"]
+  - kind: exercise
+    exercise:
+      id: C11-3
+      kind: choose
+      prompt: {hi: "\"सीता के द्वारा फल खाया जाता है।\"", en: "\"The fruit is eaten by Sītā.\""}
+      options: ["**सीता फलं खाद्यते**", "**सीतया फलं खाद्यते**", "**सीतया फलं खादति**"]
+      answers: ["1"]
+      hints: [{hi: "करने वाली का रूप और क्रिया का रूप, दोनों साथ बदलते हैं।", en: "The form of the doer and the form of the verb change together."}]
+      skills: [voice.passive, hindi.ne]
+  - kind: exercise
+    exercise:
+      id: C11-4
+      kind: to_sanskrit
+      prompt: {hi: "कर्मवाच्य में बदलिए: **बालकः जलं पिबति**।", en: "Turn into the passive: **बालकः जलं पिबति**."}
+      answers: ["बालकेन जलं पीयते"]
+      hints: [{hi: "तीन कदम: करने वाला, चीज़, क्रिया। **जलम्** नपुंसक है, इसलिए दूसरे कदम में वह बदला हुआ नहीं दिखेगा।", en: "Three steps: doer, thing, verb. Being neuter, **जलम्** will look the same after step two."}]
+      skills: [voice.passive, case.3.s]
+  - kind: exercise
+    exercise:
+      id: C11-5
+      kind: to_sanskrit
+      prompt: {hi: "कर्मवाच्य में बदलिए: **जनाः कथां शृण्वन्ति**।", en: "Turn into the passive: **जनाः कथां शृण्वन्ति**."}
+      answers: ["जनैः कथा श्रूयते"]
+      hints: [{hi: "लोग बहुत हैं, कहानी एक। क्रिया किससे मिलेगी?", en: "The people are many, the story is one. Which will the verb agree with?"}]
+      skills: [voice.passive, case.3.p, agree.verb]
+  - kind: exercise
+    exercise:
+      id: C11-6
+      kind: to_sanskrit
+      prompt: {hi: "अब उलटी दिशा। सीधा वाक्य बनाइए: **छात्रैः वाक्यानि लिख्यन्ते**।", en: "Now the other way. Make the plain sentence: **छात्रैः वाक्यानि लिख्यन्ते**."}
+      answers: ["छात्राः वाक्यानि लिखन्ति"]
+      hints: [{hi: "छात्र फिर कर्ता बन जाते हैं, और क्रिया उन्हीं से मिलती है।", en: "The students become the subject again, and the verb agrees with them."}]
+      skills: [voice.passive, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: C11-7
+      kind: to_sanskrit
+      prompt: {hi: "सीधा वाक्य बनाइए: **मया मित्रं स्मर्यते**।", en: "Make the plain sentence: **मया मित्रं स्मर्यते**."}
+      answers: ["अहं मित्रं स्मरामि", "मित्रं स्मरामि"]
+      hints: [{hi: "याद करने वाला कौन है? क्रिया का अंत उसी से मिलेगा।", en: "Who is remembering? The ending of the verb will show that person."}]
+      skills: [voice.passive, tense.lat.1.s]
+  - kind: exercise
+    exercise:
+      id: C11-8
+      kind: fill
+      prompt: {hi: "उस (स्त्री) के द्वारा गीत गाया जाता है।", en: "A song is sung by her."}
+      show: "तया गीतं ___।"
+      answers: ["गीयते"]
+      hints: [{hi: "**गायति** की धातु गै है। अंत का ऐ यहाँ ई बनता है।", en: "The root of **गायति** is gai. Its final ai becomes ī here."}]
+      skills: [voice.passive, "word:gE.v1"]
+  - kind: exercise
+    exercise:
+      id: C11-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: गुरु के द्वारा शब्द का अर्थ बताया जाता है।", en: "Build the sentence: The meaning of the word is told by the teacher."}
+      options: ["कथ्यते", "शब्दस्य", "गुरुणा", "अर्थः"]
+      answers: ["गुरुणा शब्दस्य_अर्थः कथ्यते"]
+      hints: [{hi: "किसके द्वारा, किसका, क्या, और अंत में क्रिया।", en: "By whom, of what, what, and the verb at the end."}]
+      skills: [voice.passive, "word:arTa.n", "word:kaT.v10"]
+  - kind: exercise
+    exercise:
+      id: C11-10
+      kind: fix
+      prompt: {hi: "क्रिया चीज़ से नहीं मिलती। सुधारिए: मेरे द्वारा पत्र लिखे जाते हैं।", en: "The verb does not agree with the thing. Repair: Letters are written by me."}
+      show: "मया पत्राणि लिख्यते।"
+      answers: ["मया पत्राणि लिख्यन्ते"]
+      hints: [{hi: "करने वाला एक है, पर पत्र कितने हैं?", en: "The doer is one, but how many letters are there?"}]
+      skills: [voice.passive, agree.verb]
+  - kind: exercise
+    exercise:
+      id: C11-11
+      kind: fix
+      prompt: {hi: "आधा वाक्य सीधा है, आधा बदला हुआ। सुधारिए: राम के द्वारा पुस्तक पढ़ी जाती है।", en: "Half the sentence is plain, half is turned round. Repair: The book is read by Rāma."}
+      show: "रामः पुस्तकं पठ्यते।"
+      answers: ["रामेण पुस्तकं पठ्यते", "रामः पुस्तकं पठति"]
+      hints: [{hi: "क्रिया ठीक है। करने वाले को देखिए।", en: "The verb is right. Look at the doer."}]
+      skills: [voice.passive, case.3.s]
+  - kind: exercise
+    exercise:
+      id: C11-12
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "संस्कृते एकस्य वाक्यस्य बहवः अर्थाः दृश्यन्ते।"
+      answers: ["hi:संस्कृत में एक वाक्य के बहुत से अर्थ दिखते हैं", "hi:संस्कृत में एक वाक्य के कई अर्थ देखे जाते हैं", "en:In Sanskrit many meanings are seen in one sentence", "en:In Sanskrit one sentence is seen to have many meanings"]
+      hints: [{hi: "क्रिया **अर्थाः** से मिलती है। देखने वाला बताया ही नहीं गया। (**संस्कृते** = संस्कृत में)", en: "The verb agrees with **अर्थाः**. Who sees them is not said at all. (**संस्कृते** = in Sanskrit)"}]
+      skills: [voice.passive, "word:vAkya.n", "word:arTa.n"]
+  - kind: exercise
+    exercise:
+      id: C11-13
+      kind: to_sanskrit
+      prompt: {hi: "मेरे देश में बहुत भाषाएँ बोली जाती हैं।", en: "In my country many languages are spoken."}
+      answers: ["मम_देशे (बह्व्यः/बहवः/अनेकाः)_भाषाः (उद्यन्ते/भाष्यन्ते/उच्यन्ते)"]
+      hints: [{hi: "बोलने वाले बताए नहीं गए, इसलिए तृतीया की ज़रूरत नहीं। भाषाएँ कर्ता के रूप में हैं।", en: "The speakers are not named, so no instrumental is needed. The languages are the subject."}]
+      skills: [voice.passive, "word:BAzA.n"]
+  - kind: write
+    text:
+      hi: |
+        किसी जगह का वर्णन कीजिए जहाँ बहुत कुछ हो रहा है: रसोई, बाज़ार, विद्यालय, दफ़्तर। कौन कर रहा है, इससे अधिक ध्यान इस पर दीजिए कि क्या हो रहा है: क्या देखा जाता है, क्या सुना जाता है, क्या बनाया जाता है।
+      en: |
+        Describe a place where much is going on: a kitchen, a market, a school, an office. Let the reader notice what is being done rather than who does it: what is seen, what is heard, what is made.
+    exercise:
+      id: C11-14
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य कर्मवाच्य में लिखिए। फिर उनमें से एक को सीधे वाक्य में भी लिखिए।", en: "Write five sentences in the passive. Then write one of them again as a plain sentence."}
+      skills: [voice.passive]

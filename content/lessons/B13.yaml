@@ -1,0 +1,187 @@
+id: B13
+steps:
+  - kind: explain
+    text:
+      hi: |
+        पहले एक चेतावनी। हिन्दी में "आग जलती है", "हवा चलती है": आग और हवा स्त्रीलिंग हैं। संस्कृत में **अग्निः** और **वायुः** दोनों पुल्लिंग हैं। "ध्वनि", "मृत्यु" और "विधि" के साथ भी यही होता है।
+
+        इसलिए इन शब्दों को विशेषण के साथ याद कीजिए: **शीतलः वायुः** = ठंडी हवा, **रम्यः अग्निः** = सुहानी आग।
+
+        ### इ और उ वाले पुल्लिंग शब्द
+
+        | हिन्दी | **अग्निः** | **गुरुः** |
+        |---|---|---|
+        | कर्ता | **अग्निः** | **गुरुः** |
+        | को (कर्म) | **अग्निम्** | **गुरुम्** |
+        | से, के साथ, ने | **अग्निना** | **गुरुणा** |
+        | के लिए, को (देना) | **अग्नये** | **गुरवे** |
+        | से (अलग), का | **अग्नेः** | **गुरोः** |
+        | में, पर | **अग्नौ** | **गुरौ** |
+        | हे | **अग्ने** | **गुरो** |
+
+        दोनों जुड़वाँ हैं: जहाँ इ का ए बनता है, वहाँ उ का ओ। **गुरवे**, **गुरोः**, **गुरो** आप पहले ही जानते हैं।
+      en: |
+        First a warning. In Hindi, fire and wind are feminine. In Sanskrit **अग्निः** and **वायुः** are both masculine. The same goes for the words for sound, death and rule: “ध्वनि”, “मृत्यु”, “विधि”.
+
+        So learn these words together with an adjective: **शीतलः वायुः** = a cool wind, **रम्यः अग्निः** = a pleasant fire.
+
+        ### Masculine words in i and u
+
+        | Meaning | **अग्निः** | **गुरुः** |
+        |---|---|---|
+        | subject | **अग्निः** | **गुरुः** |
+        | object | **अग्निम्** | **गुरुम्** |
+        | by, with | **अग्निना** | **गुरुणा** |
+        | for, to | **अग्नये** | **गुरवे** |
+        | from, of | **अग्नेः** | **गुरोः** |
+        | in, on | **अग्नौ** | **गुरौ** |
+        | O | **अग्ने** | **गुरो** |
+
+        The two are twins: where i turns into e, u turns into o. **गुरवे**, **गुरोः** and **गुरो** you know already.
+  - kind: explain
+    text:
+      hi: |
+        ### बहुवचन
+
+        | हिन्दी | **अग्निः** | **गुरुः** |
+        |---|---|---|
+        | कर्ता | **अग्नयः** | **गुरवः** |
+        | को (कर्म) | **अग्नीन्** | **गुरून्** |
+        | से, के साथ | **अग्निभिः** | **गुरुभिः** |
+        | के लिए, से | **अग्निभ्यः** | **गुरुभ्यः** |
+        | का | **अग्नीनाम्** | **गुरूणाम्** |
+        | में | **अग्निषु** | **गुरुषु** |
+
+        दो: **अग्नी**, **गुरू**।
+
+        ### इस परिवार के लोग और चीज़ें
+
+        - **कविः** = कवि, **मुनिः** = मुनि, **अतिथिः** = अतिथि, **गिरिः** = पहाड़, **रविः** = सूर्य
+        - **वायुः** = हवा, **शिशुः** = शिशु, बच्चा, **साधुः** = साधु, भला व्यक्ति, **मृत्युः** = मृत्यु
+        - **दहति** = जलाता है
+
+        ### एक नपुंसक शब्द
+        **वस्तु** = चीज़। हिन्दी में स्त्रीलिंग, संस्कृत में नपुंसक: **एतत् वस्तु नूतनम्** = यह चीज़ नई है। कई: **वस्तूनि**।
+      en: |
+        ### The plural
+
+        | Meaning | **अग्निः** | **गुरुः** |
+        |---|---|---|
+        | subject | **अग्नयः** | **गुरवः** |
+        | object | **अग्नीन्** | **गुरून्** |
+        | by, with | **अग्निभिः** | **गुरुभिः** |
+        | for, from | **अग्निभ्यः** | **गुरुभ्यः** |
+        | of | **अग्नीनाम्** | **गुरूणाम्** |
+        | in | **अग्निषु** | **गुरुषु** |
+
+        Two: **अग्नी**, **गुरू**.
+
+        ### People and things of this family
+
+        - **कविः** = poet, **मुनिः** = sage, **अतिथिः** = guest, **गिरिः** = hill, mountain, **रविः** = sun
+        - **वायुः** = wind, **शिशुः** = infant, child, **साधुः** = holy man, good person, **मृत्युः** = death
+        - **दहति** = burns (something)
+
+        ### One neuter word
+        **वस्तु** = thing. In Hindi it is feminine, in Sanskrit neuter: **एतत् वस्तु नूतनम्** = this thing is new. Several: **वस्तूनि**.
+  - {kind: example, example: {text: "अग्निः वनं दहति, वायुः च वहति।", meaning: {hi: "आग वन को जलाती है और हवा बहती है।", en: "The fire burns the forest and the wind blows."}, composed: true}}
+  - {kind: example, example: {text: "वयम् अतिथिभ्यः जलं भोजनं च यच्छामः।", meaning: {hi: "हम अतिथियों को पानी और भोजन देते हैं।", en: "We give water and food to the guests."}, composed: true}}
+  - {kind: example, example: {text: "कवेः वचनं मधुरम्।", meaning: {hi: "कवि की बात मीठी है। (**वचनम्** = बात, वचन)", en: "The poet's words are sweet. (**वचनम्** = saying, words)"}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B13-1
+      kind: choose
+      prompt: {hi: "\"ठंडी हवा\" के लिए सही रूप चुनिए।", en: "Choose the right form for \"a cool wind\"."}
+      options: ["**शीतला वायुः**", "**शीतलः वायुः**", "**शीतलं वायुः**"]
+      answers: ["1"]
+      hints: [{hi: "हिन्दी का लिंग छोड़िए। शब्द का अंत **गुरुः** जैसा है।", en: "Leave the Hindi gender aside. The word ends like **गुरुः**."}]
+      skills: [hindi.gender, stem.u-m]
+  - kind: exercise
+    exercise:
+      id: B13-2
+      kind: match
+      prompt: {hi: "एक-सी विभक्ति वाले रूप जोड़िए।", en: "Pair the forms that are in the same case."}
+      options: ["**अग्नये**|**गुरवे**", "**अग्नेः**|**गुरोः**", "**अग्नौ**|**गुरौ**", "**अग्निना**|**गुरुणा**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "ए के सामने ओ, अय् के सामने अव्।", en: "e answers to o, ay to av."}]
+      skills: [stem.i-m, stem.u-m]
+  - kind: exercise
+    exercise:
+      id: B13-3
+      kind: type_form
+      prompt: {hi: "\"कवि का\" लिखिए।", en: "Write \"of the poet\"."}
+      show: "कविः"
+      answers: ["कवेः"]
+      hints: [{hi: "**अग्निः** की तालिका में \"का\" वाली पंक्ति।", en: "The row \"from, of\" in the table of **अग्निः**."}]
+      skills: [stem.i-m, "word:kavi.n"]
+  - kind: exercise
+    exercise:
+      id: B13-4
+      kind: type_form
+      prompt: {hi: "\"शिशु को\" (कुछ देने में) लिखिए।", en: "Write \"to the child\" (giving something)."}
+      show: "शिशुः"
+      answers: ["शिशवे"]
+      hints: [{hi: "**गुरवे नमः** याद कीजिए।", en: "Remember **गुरवे नमः**."}]
+      skills: [stem.u-m, "word:SiSu.n"]
+  - kind: exercise
+    exercise:
+      id: B13-5
+      kind: fill
+      prompt: {hi: "अतिथि आ गए। (कई अतिथि)", en: "The guests have come."}
+      show: "___ आगताः।"
+      answers: ["अतिथयः"]
+      hints: [{hi: "कर्ता का बहुवचन, **अग्नयः** जैसा।", en: "The plural subject, made like **अग्नयः**."}]
+      skills: [stem.i-m, "word:atiTi.n"]
+  - kind: exercise
+    exercise:
+      id: B13-6
+      kind: fix
+      prompt: {hi: "यहाँ \"राम\" वाली पट्टी चढ़ गई है। सुधारिए: मैं गुरु के साथ जाता/जाती हूँ।", en: "The word follows the pattern of \"Rāma\" by mistake. Repair: I go with the guru."}
+      show: "अहं गुरुएण सह गच्छामि।"
+      answers: ["[अहं] गुरुणा_सह गच्छामि"]
+      hints: [{hi: "उ वाले पुल्लिंग शब्द में \"से\" का अंत **-ना** है, और शब्द में र है।", en: "Masculine words in u take **-ना** here, and the word contains an r."}]
+      skills: [stem.u-m, govern.saha, script.natva]
+  - kind: exercise
+    exercise:
+      id: B13-7
+      kind: fix
+      prompt: {hi: "दो शब्दों का लिंग हिन्दी से आया है। सुधारिए: ये चीज़ें सुंदर हैं।", en: "Two words have the wrong gender. Repair: These things are beautiful."}
+      show: "एताः वस्तूनि सुन्दर्यः।"
+      answers: ["एतानि वस्तूनि सुन्दराणि [सन्ति]"]
+      hints: [{hi: "**वस्तूनि** का अंत **फलानि** जैसा है। बाकी दोनों को उसी के साथ चलाइए।", en: "**वस्तूनि** ends like **फलानि**. Make the other two match."}]
+      skills: [stem.u-n, hindi.gender, agree.adj]
+  - kind: exercise
+    exercise:
+      id: B13-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मुनि पहाड़ पर रहता है और लोगों को ज्ञान देता है।", en: "Build the sentence: The sage lives on the hill and gives people knowledge."}
+      options: ["यच्छति", "ज्ञानम्", "च", "जनेभ्यः", "वसति", "गिरौ", "मुनिः"]
+      answers: ["मुनिः गिरौ वसति। जनेभ्यः_च ज्ञानं यच्छति", "मुनिः गिरौ वसति। जनेभ्यः ज्ञानं_च यच्छति", "मुनिः गिरौ वसति। ज्ञानं_च जनेभ्यः यच्छति"]
+      hints: [{hi: "पहला वाक्य पूरा कीजिए। **च** दूसरे वाक्य के पहले शब्द के बाद।", en: "Finish the first part. **च** follows the first word of the second."}]
+      skills: [stem.i-m, syntax.particles, case.4.p]
+  - kind: exercise
+    exercise:
+      id: B13-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "साधूनां गृहेषु अतिथयः सदा मोदन्ते।"
+      answers: ["hi:भले लोगों के घरों में अतिथि हमेशा प्रसन्न होते हैं", "hi:सज्जनों के घरों में अतिथि सदा आनंदित होते हैं", "hi:साधुओं के घरों में मेहमान हमेशा खुश रहते हैं", "en:In the homes of good people guests are always happy", "en:Guests always rejoice in the houses of good people"]
+      hints: [{hi: "तीन बहुवचन हैं: एक \"का\", एक \"में\", एक कर्ता।", en: "There are three plurals: one \"of\", one \"in\", one subject."}]
+      skills: [stem.u-m, stem.i-m, case.7.p]
+  - kind: exercise
+    exercise:
+      id: B13-10
+      kind: to_sanskrit
+      prompt: {hi: "कवि ने गुरु से प्रश्न पूछा।", en: "The poet asked the guru a question."}
+      answers: ["कविना गुरुः प्रश्नं पृष्टः", "कविः गुरुं प्रश्नं पृष्टवान्"]
+      hints: [{hi: "सरल रास्ता: कवि कर्ता, **पृष्टवान्** क्रिया, और पूछने के दो कर्म।", en: "The easy way: the poet as subject, **पृष्टवान्** as the verb, and the two objects of asking."}]
+      skills: [stem.i-m, stem.u-m, govern.pracC]
+  - kind: write
+    text:
+      hi: "घर में अतिथि आने वाले हैं, या आकर गए हैं।"
+      en: "Guests are about to arrive at your home, or have just left."
+    exercise:
+      id: B13-11
+      kind: free_write
+      prompt: {hi: "सात वाक्य लिखिए। **अतिथिः**, **शिशुः**, **गुरुः** और **वायुः** में से तीन शब्द अलग-अलग रूपों में आएँ।", en: "Write seven sentences. Use three of **अतिथिः**, **शिशुः**, **गुरुः** and **वायुः**, in different forms."}
+      skills: [stem.i-m, stem.u-m, agree.adj]

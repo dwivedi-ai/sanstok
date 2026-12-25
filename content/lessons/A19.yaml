@@ -1,0 +1,178 @@
+id: A19
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब किसी को बुलाना और उससे कुछ करने को कहना।
+
+        ### बुलाना
+
+        | शब्द | बुलाते समय | |
+        |---|---|---|
+        | **बालकः** | **हे बालक** | **ः** हट जाता है |
+        | **सीता** | **हे सीते** | आ की जगह **-ए** |
+        | **मित्रम्** | **हे मित्र** | **म्** हट जाता है |
+
+        **हे** = हे, अरे। इसे छोड़ भी सकते हैं: **मित्र, कुत्र गच्छसि?**
+
+        गुरु को बुलाना हो तो **हे गुरो** = हे गुरु। इसे पूरा याद रखिए।
+      en: |
+        Now you call someone and ask them to do something.
+
+        ### Calling
+
+        | Word | When calling | |
+        |---|---|---|
+        | **बालकः** | **हे बालक** | **ः** drops |
+        | **सीता** | **हे सीते** | **-ए** in place of ā |
+        | **मित्रम्** | **हे मित्र** | **म्** drops |
+
+        **हे** = O, hey. You may leave it out: **मित्र, कुत्र गच्छसि?**
+
+        To call a guru, say **हे गुरो** = O guru. Learn it as it is.
+  - kind: explain
+    text:
+      hi: |
+        ### कहना
+
+        | किससे | रूप | अर्थ |
+        |---|---|---|
+        | **त्वम्** | **पठ** | पढ़ो |
+        | **भवान्**, **भवती** | **पठतु** | पढ़िए |
+        | कई लोग (**ते**, **सर्वे**) | **पठन्तु** | पढ़ें |
+
+        "तुम" के लिए कोई अंत नहीं लगता: **गच्छ**, **आगच्छ**, **लिख**, **उपविश**, **तिष्ठ**।
+
+        "आप" के लिए **-ति** की जगह **-तु**: **आगच्छतु**, **उपविशतु**, **लिखतु**। यह रूप आदर का है। यही "ऐसा हो" भी कहता है: **सः गच्छतु** = वह जाए।
+
+        ### सभ्यता के शब्द
+
+        - **कृपया** = कृपया
+        - **धन्यवादः** = धन्यवाद
+        - **स्वागतम्** = स्वागत
+        - **चिन्ता मास्तु** = चिंता मत कीजिए (**चिन्ता** = चिंता)
+        - **क्षणम्** = एक क्षण, ज़रा देर
+        - **तूष्णीम्** = चुपचाप
+        - **शुभम्** = शुभ, भला; **शुभा रात्रिः** = शुभ रात्रि
+      en: |
+        ### Asking
+
+        | To whom | Form | Meaning |
+        |---|---|---|
+        | **त्वम्** | **पठ** | read! |
+        | **भवान्**, **भवती** | **पठतु** | please read |
+        | several people (**ते**, **सर्वे**) | **पठन्तु** | let them read, please read |
+
+        For a close "you" there is no ending at all: **गच्छ**, **आगच्छ**, **लिख**, **उपविश**, **तिष्ठ**.
+
+        For the polite "you", put **-तु** in place of **-ति**: **आगच्छतु**, **उपविशतु**, **लिखतु**. This is the respectful form. It also says "may it be so": **सः गच्छतु** = let him go.
+
+        ### Polite words
+
+        - **कृपया** = please
+        - **धन्यवादः** = thank you
+        - **स्वागतम्** = welcome
+        - **चिन्ता मास्तु** = do not worry (**चिन्ता** = worry)
+        - **क्षणम्** = for a moment
+        - **तूष्णीम्** = silently, quiet
+        - **शुभम्** = good, auspicious; **शुभा रात्रिः** = good night
+  - {kind: example, example: {text: "स्वागतम्! कृपया अत्र उपविशतु।", meaning: {hi: "स्वागत है! कृपया यहाँ बैठिए।", en: "Welcome! Please sit here."}, composed: true}}
+  - {kind: example, example: {text: "मित्र, मया सह आगच्छ। चिन्ता मास्तु।", meaning: {hi: "मित्र, मेरे साथ आओ। चिंता मत करो।", en: "Friend, come with me. Do not worry."}, composed: true}}
+  - {kind: example, example: {text: "सर्वे तूष्णीम् उपविशन्तु।", meaning: {hi: "सब लोग चुपचाप बैठें।", en: "Let everyone sit quietly."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A19-1
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**कृपया**|कृपया · please", "**तूष्णीम्**|चुपचाप · silently", "**क्षणम्**|एक क्षण · for a moment", "**धन्यवादः**|धन्यवाद · thank you", "**चिन्ता मास्तु**|चिंता मत कीजिए · do not worry"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "चार शब्द हिन्दी में भी हैं। जो बचे, वही नया है।", en: "Several are the same in Hindi. The one left over is the new one."}]
+      skills: ["word:tUzRIm.ind", "word:kzaRa.n", "word:cintA.n"]
+  - kind: exercise
+    exercise:
+      id: A19-2
+      kind: type_form
+      prompt: {hi: "\"जाते हैं आप\" से \"जाइए\" बनाइए।", en: "Turn \"you go\" (polite) into \"please go\"."}
+      show: "गच्छति"
+      answers: ["गच्छतु"]
+      hints: [{hi: "केवल अंतिम स्वर बदलता है।", en: "Only the last vowel changes."}]
+      skills: [tense.lot.3.s]
+  - kind: exercise
+    exercise:
+      id: A19-3
+      kind: type_form
+      prompt: {hi: "मित्र से कहिए: लिखो।", en: "Tell a friend: write!"}
+      show: "लिखसि"
+      answers: ["लिख"]
+      hints: [{hi: "अंत हटा दीजिए, कुछ जोड़िए मत।", en: "Take the ending off and add nothing."}]
+      skills: [tense.lot.2.s]
+  - kind: exercise
+    exercise:
+      id: A19-4
+      kind: type_form
+      prompt: {hi: "राधा को बुलाइए।", en: "Call Rādhā."}
+      show: "राधा"
+      answers: ["राधे", "हे राधे"]
+      hints: [{hi: "**सीता** को कैसे बुलाया था?", en: "How did we call **सीता**?"}]
+      skills: [case.8.s]
+  - kind: exercise
+    exercise:
+      id: A19-5
+      kind: choose
+      prompt: {hi: "अपने शिक्षक से कहना है: यहाँ बैठिए। कौन-सा उचित है?", en: "You want to ask your teacher to sit here. Which one is fitting?"}
+      options: ["**अत्र उपविश**", "**अत्र उपविशतु**", "**अत्र उपविशति**"]
+      answers: ["1"]
+      hints: [{hi: "आदर के लिए \"आप\" वाला रूप।", en: "Use the form that goes with the polite \"you\"."}]
+      skills: [tense.lot.3.s, use.bhavat]
+  - kind: exercise
+    exercise:
+      id: A19-6
+      kind: fix
+      prompt: {hi: "आदर और अपनापन मिल गए हैं। सुधारिए: आप (पुरुष) आइए।", en: "Two ways of saying \"you\" are mixed. Repair: Please come, sir."}
+      show: "भवान् आगच्छ।"
+      answers: ["भवान् आगच्छतु"]
+      hints: [{hi: "**भवान्** हमेशा \"वह\" वाली क्रिया लेता है, आज्ञा में भी।", en: "**भवान्** always takes the \"he\" form, in requests too."}]
+      skills: [use.bhavat, tense.lot.3.s]
+  - kind: exercise
+    exercise:
+      id: A19-7
+      kind: fill
+      prompt: {hi: "लड़के बगीचे में खेलें।", en: "Let the boys play in the garden."}
+      show: "बालकाः उद्याने ___।"
+      answers: ["क्रीडन्तु"]
+      hints: [{hi: "\"खेलते हैं\" बनाइए, फिर अंतिम स्वर बदलिए।", en: "Make \"they play\", then change the last vowel."}]
+      skills: [tense.lot.3.p, case.7.s]
+  - kind: exercise
+    exercise:
+      id: A19-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "हे सीते, क्षणं तिष्ठ। अहम् अपि त्वया सह गच्छामि।"
+      answers: ["hi:हे सीता, एक क्षण ठहरो। मैं भी तुम्हारे साथ चलता हूँ।", "hi:सीता, ज़रा रुको। मैं भी तुम्हारे साथ जाती हूँ।", "hi:हे सीता, ज़रा ठहरो। मैं भी तुम्हारे साथ जाता हूँ।", "en:Sita, wait a moment. I am going with you too.", "en:O Sita, stay for a moment. I too go with you."]
+      hints: [{hi: "**तिष्ठ** खड़े रहने या ठहरने की बात है।", en: "**तिष्ठ** is about standing or waiting."}]
+      skills: [tense.lot.2.s, case.8.s, govern.saha]
+  - kind: exercise
+    exercise:
+      id: A19-9
+      kind: to_sanskrit
+      prompt: {hi: "मित्र, जल्दी आओ। (एक घनिष्ठ मित्र से)", en: "Friend, come quickly."}
+      answers: ["[हे] मित्र। शीघ्रम् आगच्छ"]
+      hints: [{hi: "\"मित्र\" को बुलाने का रूप चाहिए, फिर बिना अंत वाली क्रिया।", en: "Use the calling form of the word for friend, then the verb without an ending."}]
+      skills: [case.8.s, tense.lot.2.s]
+  - kind: exercise
+    exercise:
+      id: A19-10
+      kind: to_sanskrit
+      prompt: {hi: "कृपया मुझे पानी दीजिए। (आदर से)", en: "Please give me water. (politely)"}
+      answers: ["कृपया [भवान्/भवती] मह्यं जलं (यच्छतु/ददातु)"]
+      hints: [{hi: "\"मुझे\" यहाँ पाने वाला है। \"देता है\" के अंत को बदलिए।", en: "\"Me\" is the receiver here. Change the ending of \"gives\"."}]
+      skills: [tense.lot.3.s, govern.dA, "word:kfpayA.ind"]
+  - kind: write
+    text:
+      hi: "कोई अतिथि आपके घर आए हैं।"
+      en: "A guest has come to your home."
+    exercise:
+      id: A19-11
+      kind: free_write
+      prompt: {hi: "उनका स्वागत कीजिए, बैठने को कहिए, पानी दीजिए, एक प्रश्न पूछिए और विदा में एक अच्छी बात कहिए: पाँच वाक्य।", en: "Welcome them, ask them to sit, offer water, ask one question, and say something kind on parting: five sentences."}
+      skills: [tense.lot.3.s, use.bhavat, case.8.s]

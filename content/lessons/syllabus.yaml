@@ -1,0 +1,878 @@
+# The whole course, stages A to E. One entry per lesson; the lesson itself is in <id>.yaml.
+# `writer` is for the person who writes the lesson: sources in docs/research_notes and traps. It is never shown.
+# n01..n10 = "How to write correct Sanskrit/01..10"; w01..w06 = "Writing powerful Sanskrit/01..06"; R = report "Writing powerful Sanskrit".
+# Skill names are explained in skills.yaml. Words are entry ids (sanstok.contracts.Entry).
+
+stages:
+  A:
+    title: {hi: "नींव", en: "Foundations"}
+    goal: {hi: "आप अपने दिन के बारे में छोटे, सही वाक्य लिख लेंगे।", en: "You can write short, correct sentences about your own day."}
+  B:
+    title: {hi: "वाक्य", en: "Sentences"}
+    goal: {hi: "आप बीती और आने वाली बातें, कारण और इच्छा लिख लेंगे, और एक निजी पत्र भेज सकेंगे।", en: "You can write what happened, what will happen, why, and what you want, and send a personal letter."}
+  C:
+    title: {hi: "अनुच्छेद", en: "Paragraphs"}
+    goal: {hi: "आप जुड़े हुए वाक्यों में कहानी सुना सकेंगे और बात समझा सकेंगे, और संधि वाला पाठ पढ़ सकेंगे।", en: "You can tell a story and explain a thing in linked sentences, and read text whose words are joined."}
+  D:
+    title: {hi: "निबंध और भाषण", en: "Essays and speeches"}
+    goal: {hi: "आप अपना मत तर्क के साथ निबंध में लिख सकेंगे और भाषण तैयार कर सकेंगे।", en: "You can argue a view of your own in an essay and prepare a speech."}
+  E:
+    title: {hi: "शैली और पद्य", en: "Style and verse"}
+    goal: {hi: "आप कई सही ढंगों में से असर के लिए एक चुन सकेंगे, श्लोक रच सकेंगे और रचना को टिकने लायक बनाकर रख सकेंगे।", en: "You can choose among correct wordings for effect, compose a śloka, and finish a piece so that it lasts."}
+
+lessons:
+
+# ------------------------------------------------------------------ A
+
+- id: A01
+  title: {hi: "आज मैं लिखता हूँ", en: "Today I write"}
+  goal: {hi: "आप अपने बारे में एक सच्चा वाक्य लिख सकेंगे।", en: "You can write one true sentence about yourself."}
+  minutes: 15
+  needs: []
+  words: [asmad.pron, paW.v1, liK.v6, gam.v1, has.v1, adya.ind, atra.ind, sadA.ind, na.ind]
+  skills: [tense.lat.1.s, script.final-a, syntax.negation]
+  writer: 'The ending -Ami carries "I". No case yet. Final a is spoken, unlike Hindi.'
+- id: A02
+  title: {hi: "मेरा नाम", en: "My name"}
+  goal: {hi: "आप अपना परिचय दे सकेंगे।", en: "You can introduce yourself."}
+  minutes: 20
+  needs: [A01]
+  words: [nAman.n, as.v2, CAtra.n, CAtrA.n, Sikzaka.n, SikzikA.n, leKaka.n, leKikA.n, cikitsaka.n, cikitsikA.n, BAratIya.adj]
+  skills: [script.visarga, stem.a-m, stem.aa-f, case.1.s, syntax.copula]
+  writer: 'Hindi "hai" is needed, Sanskrit asti usually not (n07 §3). mama and nAma are taught whole.'
+- id: A03
+  title: {hi: "वह क्या करता है", en: "What he does, what she does"}
+  goal: {hi: "आप किसी और के बारे में लिख सकेंगे।", en: "You can write about someone else."}
+  minutes: 20
+  needs: [A02]
+  words: [tad.pron, bAlaka.n, bAlikA.n, nara.n, mahilA.n, vad.v1, KAd.v1, pA.v1, dfS.v1, krIq.v1, tatra.ind]
+  skills: [tense.lat.3.s, agree.verb]
+  writer: 'gacCati is the same for he and she; Hindi changes the verb. pA -> pib, dfS -> paSy are taught as words.'
+- id: A04
+  title: {hi: "आप क्या करते हैं?", en: "What do you do?"}
+  goal: {hi: "आप सवाल पूछ सकेंगे और उत्तर दे सकेंगे।", en: "You can ask questions and answer them."}
+  minutes: 20
+  needs: [A03]
+  words: [yuzmad.pron, Bavat.pron, kim.pron, kutra.ind, kadA.ind, kaTam.ind, idAnIm.ind, Am.ind]
+  skills: [tense.lat.2.s, syntax.question, use.bhavat]
+  writer: 'BavAn takes the he-form (n04 §8, n07 §1). Question word first.'
+- id: A05
+  title: {hi: "यह क्या है? तीसरा लिंग", en: "What is this? The third gender"}
+  goal: {hi: "आप चीज़ों के नाम उनके सही लिंग के साथ बता सकेंगे।", en: "You can name things with their right gender."}
+  minutes: 20
+  needs: [A04]
+  words: [etad.pron, Pala.n, pustaka.n, gfha.n, jala.n, mitra.n, puzpa.n, vfkza.n, latA.n, kalama.n]
+  skills: [stem.a-n, hindi.gender]
+  writer: 'pustaka is f. in Hindi, n. in Sanskrit; mitra n. (w03 §10).'
+- id: A06
+  title: {hi: "क्या खाता हूँ", en: "What I eat, what I read"}
+  goal: {hi: "आप बता सकेंगे कि काम किस चीज़ पर हो रहा है।", en: "You can say what the action is done to."}
+  minutes: 25
+  needs: [A05]
+  words: [Bojana.n, dugDa.n, patra.n, gIta.n, kaTA.n, gE.v1, smf.v1, pac.v1]
+  skills: [case.2.s, script.anusvara]
+  writer: 'Object -m. Spelling of final m before a consonant and a vowel (n01 §3).'
+- id: A07
+  title: {hi: "कहाँ जाते हैं", en: "Where we go"}
+  goal: {hi: "आप लिख सकेंगे कि कौन कहाँ जाता और कहाँ आता है।", en: "You can write where someone goes and comes."}
+  minutes: 20
+  needs: [A06]
+  words: [vidyAlaya.n, grAma.n, nagara.n, kAryAlaya.n, udyAna.n, ApaRa.n, devAlaya.n, A-gam.v1, nI.v1, SIGram.ind]
+  skills: [govern.gam]
+  writer: 'Goal of motion: accusative, dative also right (P. 2.3.12); not the locative (w03 §8, §10 item 1).'
+- id: A08
+  title: {hi: "और, भी, ही, लेकिन", en: "And, also, only, but"}
+  goal: {hi: "आप दो बातें जोड़ सकेंगे।", en: "You can join two thoughts."}
+  minutes: 20
+  needs: [A07]
+  words: [ca.ind, api.ind, eva.ind, kintu.ind, vA.ind, prAtar.ind, sAyam.ind, punar.ind]
+  skills: [syntax.particles]
+  writer: 'ca, api, eva, vA stand after their word, never first; kintu stands first (n07 §4, §10).'
+- id: A09
+  title: {hi: "कहाँ और कब: घर में, रात को", en: "Where and when: at home, at night"}
+  goal: {hi: "आप जगह और समय बता सकेंगे।", en: "You can say where and when."}
+  minutes: 25
+  needs: [A08]
+  words: [vas.v1, sTA.v1, upa-viS.v6, vana.n, mArga.n, pAWaSAlA.n, ravivAsara.n, dina.n, rAtri.n]
+  skills: [case.7.s]
+  writer: 'Contrast vidyAlaye paWati and vidyAlayaM gacCati. rAtrO whole; Hindi "raat ko".'
+- id: A10
+  title: {hi: "कैसा? मीठा फल, ठंडा पानी", en: "What kind? Sweet fruit, cold water"}
+  goal: {hi: "आप चीज़ों का वर्णन कर सकेंगे।", en: "You can describe things."}
+  minutes: 25
+  needs: [A09]
+  words: [nUtana.adj, maDura.adj, SItala.adj, viSAla.adj, priya.adj, uttama.adj, Sveta.adj, ramya.adj, atIva.ind]
+  skills: [agree.adj]
+  writer: 'Adjective copies gender, number, case (n07 §1). sundara waits for A12 because its feminine is sundarI.'
+- id: A11
+  title: {hi: "हम, तुम सब, वे", en: "We, you all, they"}
+  goal: {hi: "आप बहुत लोगों के बारे में लिख सकेंगे।", en: "You can write about many people."}
+  minutes: 25
+  needs: [A10]
+  words: [jana.n, kfzaka.n, sEnika.n, gaja.n, Kaga.n, sarva.pron, DAv.v1, cal.v1, nft.v4]
+  skills: [case.1.p, tense.lat.1.p, tense.lat.2.p, tense.lat.3.p]
+  writer: 'Plural of m. and f. only. Neuter plural is the next lesson. Hindi respect-plural does not carry over.'
+- id: A12
+  title: {hi: "फलानि, पुष्पाणि", en: "Fruits and flowers: neuter plural"}
+  goal: {hi: "आप कई चीज़ों के बारे में लिख सकेंगे, जैसे “ये फूल सुंदर हैं”।", en: "You can write about several things, as in “these flowers are beautiful”."}
+  minutes: 25
+  needs: [A11]
+  words: [sundara.adj, vastra.n, citra.n, nakzatra.n, SAka.n, kusuma.n, bahu.adj, iz.v6]
+  skills: [case.1.p, case.2.p, script.natva, agree.adj]
+  writer: 'Placement item 3. n -> R after r, z (n02 §6). Neuter nominative = accusative.'
+- id: A13
+  title: {hi: "जब कर्म कई हों", en: "Many as the object"}
+  goal: {hi: "आप लिख सकेंगे कि कोई किन-किन को देखता या पूछता है।", en: "You can say whom, and which things, someone sees or asks."}
+  minutes: 20
+  needs: [A12]
+  words: [Sizya.n, praSna.n, Sloka.n, Sabda.n, mAlA.n, rakz.v1, tyaj.v1, pracC.v6]
+  skills: [case.2.p, govern.pracC]
+  writer: 'bAlakAn, bAlikAH, PalAni. The person asked is accusative, Hindi "se" (P. 1.4.51).'
+- id: A14
+  title: {hi: "दो: केवल दो के लिए अलग रूप", en: "Two: a form for exactly two"}
+  goal: {hi: "आप दो लोगों या दो चीज़ों के बारे में लिख सकेंगे।", en: "You can write about two people or two things."}
+  minutes: 25
+  needs: [A13]
+  words: [dvi.num, hasta.n, pAda.n, netra.n, aSva.n, kapota.n]
+  skills: [case.1.d, case.2.d, tense.lat.1.d, tense.lat.2.d, tense.lat.3.d]
+  writer: 'Placement item 2. Dual is obligatory for two (n07 §1).'
+- id: A15
+  title: {hi: "किसका? और “मेरे पास है”", en: "Whose? And “I have”"}
+  goal: {hi: "आप संबंध और अपने पास की चीज़ें बता सकेंगे।", en: "You can say whose something is and what you have."}
+  minutes: 25
+  needs: [A14]
+  words: [putra.n, kanyA.n, janaka.n, deSa.n, BAzA.n, varRa.n, Bavana.n, dvAra.n]
+  skills: [case.6.s, use.have, syntax.exist]
+  writer: 'kaa/ke/kii change in Hindi, the genitive does not. "Have" = genitive + asti (n07 §3). asti, staH, santi.'
+- id: A16
+  title: {hi: "किससे? किसके साथ?", en: "With what? With whom?"}
+  goal: {hi: "आप साधन और साथ बता सकेंगे।", en: "You can say with what tool and in whose company."}
+  minutes: 25
+  needs: [A15]
+  words: [saha.ind, daRqa.n, lokayAna.n, pariSrama.n, sneha.n, jihvA.n, karRa.n, sic.v6]
+  skills: [case.3.s, govern.saha]
+  writer: 'saha takes the instrumental, not the genitive of Hindi "ke saath" (P. 2.3.19).'
+- id: A17
+  title: {hi: "किसके लिए? किसको दिया?", en: "For whom? Given to whom?"}
+  goal: {hi: "आप देने की और उद्देश्य की बात लिख सकेंगे।", en: "You can write about giving, and about purpose."}
+  minutes: 25
+  needs: [A16]
+  words: [dA.v1, namas.ind, Dana.n, jYAna.n, sevA.n, Bikzuka.n, guru.n, Siva.name]
+  skills: [case.4.s, govern.dA, govern.namas, hindi.ko]
+  writer: 'Two kinds of Hindi "ko". gurave whole. namaH + dative, not accusative (P. 2.3.16).'
+- id: A18
+  title: {hi: "कहाँ से? “से” के दो घर", en: "From where? The two homes of से"}
+  goal: {hi: "आप अलग होना बता सकेंगे और दोनों “से” पहचान सकेंगे।", en: "You can say where something comes from, and tell the two kinds of से apart."}
+  minutes: 25
+  needs: [A17]
+  words: [pat.v1, nis-gam.v1, ava-tF.v1, kutas.ind, tatas.ind, parvata.n, kUpa.n, meGa.n, dUra.adj]
+  skills: [case.5.s, hindi.se]
+  writer: 'Instrumental against ablative. Learning from someone is ablative (P. 1.4.29).'
+- id: A19
+  title: {hi: "आइए, बैठिए", en: "Please come, please sit"}
+  goal: {hi: "आप किसी को पुकार सकेंगे और विनम्रता से कुछ करने को कह सकेंगे।", en: "You can call someone and ask them politely to do something."}
+  minutes: 20
+  needs: [A18]
+  words: [kfpayA.ind, DanyavAda.n, svAgata.n, SuBa.adj, cintA.n, kzaRa.n, tUzRIm.ind]
+  skills: [case.8.s, tense.lot.2.s, tense.lot.3.s, tense.lot.3.p]
+  writer: 'he rAma, he sIte, mitra. Only gacCa, gacCatu, gacCantu here; the whole mood is C09. Formulas in n09 §5.'
+- id: A20
+  title: {hi: "मेरा दिन", en: "My day"}
+  goal: {hi: "आप अपने दिन पर आठ-दस वाक्यों का छोटा लेख लिख सकेंगे।", en: "You can write a short piece of eight to ten sentences about your day."}
+  minutes: 35
+  needs: [A19]
+  words: [ud-sTA.v1, snA.v2, svap.v2, kf.v8, kArya.n, jIvana.n, praTamam.ind, anantaram.ind]
+  skills: [write.day, hindi.postpositions]
+  writer: 'The map of Hindi postpositions to cases, then the first timed sample.'
+
+# ------------------------------------------------------------------ B
+
+- id: B01
+  title: {hi: "कल मैं गया: -वान्, -वती", en: "Yesterday I went: -vān, -vatī"}
+  goal: {hi: "आप बीती बात लिख सकेंगे।", en: "You can write about the past."}
+  minutes: 25
+  needs: [A20]
+  words: [hyas.ind, utsava.n, yAtrA.n, calaccitra.n, krI.v9, pra-Ap.v5, vi-smf.v1, Sru.v1]
+  skills: [krt.tavat, agree.ta]
+  writer: 'Active past; agrees with the doer in gender and number (n05 §1). AsIt whole.'
+- id: B02
+  title: {hi: "“ने” वाला भूतकाल: मया लिखितम्", en: "The past with ने: mayā likhitam"}
+  goal: {hi: "आप “मैंने पत्र लिखा” को संस्कृत के सबसे सहज ढंग में लिख सकेंगे।", en: "You can write “I wrote a letter” in the most natural Sanskrit way."}
+  minutes: 30
+  needs: [B01]
+  words: [kAvya.n, leKa.n, grah.v9, Buj.v7, A-nI.v1, vac.v2, jYA.v9, satya.n, vArtA.n]
+  skills: [krt.ta, hindi.ne, agree.ta]
+  writer: 'Bridge and its limits: w03 §10. Agreement follows the Sanskrit gender of the object. Placement item 6.'
+- id: B03
+  title: {hi: "गया, आया, सो गया", en: "Went, came, fell asleep"}
+  goal: {hi: "आप तीन भूतकालों में से सही चुन सकेंगे।", en: "You can choose the right one of the past forms."}
+  minutes: 25
+  needs: [B02]
+  words: [jan.v4, mf.v6, BI.v3, Sram.v4, pra-viS.v6, A-ruh.v1, vfdDa.adj, rugRa.adj, sahasA.ind]
+  skills: [krt.ta, krt.ta-motion]
+  writer: 'saH gataH; tena gatam is also correct (P. 3.4.72), never mark it wrong.'
+- id: B04
+  title: {hi: "मुझे, मुझसे, मेरे लिए", en: "Me, by me, for me"}
+  goal: {hi: "आप “मैं, तू, वह” को हर ज़रूरी रूप में लिख सकेंगे।", en: "You can use “I, you, he, she” in every form you need."}
+  minutes: 30
+  needs: [B03]
+  words: [A-hve.v1, nam.v1, upahAra.n, Adara.n, svayam.ind, aDunA.ind]
+  skills: [pron.asmad, pron.yuzmad, pron.tad]
+  writer: 'Short forms me, te: never first, never before ca, vA, eva (n07 §4, n03 §7.2).'
+- id: B05
+  title: {hi: "बहुतों के साथ, बहुतों के लिए", en: "With many, for many"}
+  goal: {hi: "आप बहुवचन को हर विभक्ति में लिख सकेंगे।", en: "You can use the plural in every case."}
+  minutes: 30
+  needs: [B04]
+  words: [aDyApaka.n, vidyA.n, SAKA.n, guRa.n, doza.n, deva.n, prajA.n, loka.n]
+  skills: [case.3.p, case.4.p, case.5.p, case.6.p, case.7.p, case.3.d, case.4.d, case.5.d, case.6.d, case.7.d, case.8.p]
+  writer: 'a-stems and A-stems only. The dual has just two more forms: hastAByAm, hastayoH.'
+- id: B06
+  title: {hi: "मुझे अच्छा लगता है: -ते वाली क्रियाएँ", en: "I like it: verbs in -te"}
+  goal: {hi: "आप पसंद और -ते वाली क्रियाएँ लिख सकेंगे।", en: "You can say what you like and use verbs in -te."}
+  minutes: 30
+  needs: [B05]
+  words: [ruc.v1, laB.v1, sev.v1, vand.v1, SuB.v1, mud.v1, BAz.v1, kruD.v4, saNgIta.n, modaka.n]
+  skills: [verb.atmanepada, govern.ruc, govern.kruD]
+  writer: 'Placement item 5. Dative with ruc (P. 1.4.33) and kruD (P. 1.4.37).'
+- id: B07
+  title: {hi: "“करना” और उससे अच्छी क्रियाएँ", en: "“Do”, and better verbs than “do”"}
+  goal: {hi: "आप करोति के रूप जानेंगे, और यह भी कि कब उसे छोड़ देना है।", en: "You know the forms of karoti, and when to leave it out."}
+  minutes: 30
+  needs: [B06]
+  words: [BU.v1, cint.v10, kaT.v10, rac.v10, gaR.v10, prayatna.n, aDyayana.n, niScaya.n]
+  skills: [verb.kf, verb.gana10, hindi.karna]
+  writer: 'Exact verb instead of noun + karoti (R, "Hindi is your head start").'
+- id: B08
+  title: {hi: "कल मैं जाऊँगा", en: "Tomorrow I shall go"}
+  goal: {hi: "आप योजना और वादा लिख सकेंगे।", en: "You can write plans and promises."}
+  minutes: 25
+  needs: [B07]
+  words: [Svas.ind, paraSvas.ind, jIv.v1, saptAha.n, mAsa.n, varza.n, avaSyam.ind, saNkalpa.n]
+  skills: [tense.lrt]
+  writer: 'gamizyati, paWizyati, but dAsyati, drakzyati (n04 §3).'
+- id: B09
+  title: {hi: "करके: गत्वा, पीत्वा", en: "Having done: gatvā, pītvā"}
+  goal: {hi: "आप कई कामों को एक वाक्य में पिरो सकेंगे।", en: "You can string several actions into one sentence."}
+  minutes: 25
+  needs: [B08]
+  words: [pra-kzal.v10, muKa.n, danta.n, samAcArapatra.n, dUraBAza.n, snAna.n]
+  skills: [krt.tva]
+  writer: 'Same doer for both actions (P. 3.4.21). Placement item 7. pItvA, dfzwvA, not *pAtvA, *paSyatvA.'
+- id: B10
+  title: {hi: "आगत्य, उपविश्य: उपसर्ग के साथ", en: "āgatya, upaviśya: with a prefix"}
+  goal: {hi: "आप उपसर्ग वाली क्रिया का “करके” बना सकेंगे।", en: "You can form “having done” from verbs with a prefix."}
+  minutes: 25
+  needs: [B09]
+  words: [pra-nam.v1, vi-hA.v3, A-dA.v3, anu-BU.v1, vi-cint.v10, pari-tyaj.v1, upasarga.n]
+  skills: [krt.ya, verb.prefix]
+  writer: '-ya, or -tya after a short vowel (n05 §3).'
+- id: B11
+  title: {hi: "जाना चाहता हूँ, कर सकता हूँ", en: "I want to go, I can do"}
+  goal: {hi: "आप इच्छा और सामर्थ्य लिख सकेंगे।", en: "You can write what you want and what you can do."}
+  minutes: 25
+  needs: [B10]
+  words: [Sak.v5, arh.v1, A-raB.v1, samarTa.adj, kAla.n, tF.v1, sAhAyya.n]
+  skills: [krt.tum]
+  writer: 'Only when both verbs have one doer; never as subject of a sentence (n05 §4).'
+- id: B12
+  title: {hi: "नदी, भगिनी, नगरी", en: "River, sister, town: words in -ī"}
+  goal: {hi: "आप -ई वाले स्त्रीलिंग शब्द हर विभक्ति में लिख सकेंगे।", en: "You can use feminine words in -ī in every case."}
+  minutes: 25
+  needs: [B11]
+  words: [nadI.n, BaginI.n, patnI.n, jananI.n, nArI.n, pfTivI.n, leKanI.n, devI.n, tIra.n, vah.v1]
+  skills: [stem.ii-f]
+  writer: 'n03 §2.5.'
+- id: B13
+  title: {hi: "अग्नि, वायु, गुरु: पुल्लिंग हैं!", en: "Fire, wind, teacher: they are masculine"}
+  goal: {hi: "आप -इ और -उ वाले पुल्लिंग शब्द लिख सकेंगे।", en: "You can use masculine words in -i and -u."}
+  minutes: 30
+  needs: [B12]
+  words: [agni.n, vAyu.n, kavi.n, muni.n, atiTi.n, SiSu.n, sADu.n, mftyu.n, giri.n, ravi.n, dah.v1, vastu.n]
+  skills: [stem.i-m, stem.u-m, stem.u-n, hindi.gender]
+  writer: 'Gender traps of w03 §10. Learn each with an adjective.'
+- id: B14
+  title: {hi: "बुद्धि, शान्ति, रात्रि", en: "Mind, peace, night: feminine -i"}
+  goal: {hi: "आप -ति वाले स्त्रीलिंग शब्द लिख सकेंगे।", en: "You can use feminine words in -i."}
+  minutes: 25
+  needs: [B13]
+  words: [budDi.n, SAnti.n, BUmi.n, Sakti.n, smfti.n, prIti.n, Bakti.n, vfzwi.n, Denu.n]
+  skills: [stem.i-f, stem.u-f]
+  writer: 'budDyA, not *budDinA. Two allowed forms in cases 4 to 7 (n03 §9).'
+- id: B15
+  title: {hi: "माता, पिता, भाई", en: "Mother, father, brother"}
+  goal: {hi: "आप अपने परिवार के बारे में लिख सकेंगे।", en: "You can write about your family."}
+  minutes: 30
+  needs: [B14]
+  words: [pitf.n, mAtf.n, BrAtf.n, duhitf.n, pitAmaha.n, pitAmahI.n, kuwumba.n, snih.v4, jyezWa.adj, kanizWa.adj]
+  skills: [stem.f, hindi.friends]
+  writer: 'parivAra means retinue in the old language; kuwumba is safe (w03 §10). snih + locative (n06 §3).'
+- id: B16
+  title: {hi: "राजा, आत्मा, नाम, कर्म", en: "King, self, name, deed"}
+  goal: {hi: "आप -अन् वाले शब्द सही लिख सकेंगे।", en: "You can use words in -an correctly."}
+  minutes: 30
+  needs: [B15]
+  words: [rAjan.n, Atman.n, karman.n, janman.n, rAjYI.n, AjYA.n, DErya.n, nindA.n]
+  skills: [stem.an]
+  writer: 'rAjYA, not *rAjena; but mahArAjena at the end of a compound (P. 5.4.91). Placement item 8. Atman is m.'
+- id: B17
+  title: {hi: "मन्त्री, विद्यार्थी, पक्षी", en: "Minister, student, bird: words in -in"}
+  goal: {hi: "आप -इन् वाले शब्द लिख सकेंगे।", en: "You can use words in -in."}
+  minutes: 25
+  needs: [B16]
+  words: [mantrin.n, vidyArTin.n, svAmin.n, pakzin.n, yogin.n, Danin.adj, suKin.adj, guRin.adj]
+  skills: [stem.in]
+  writer: 'Hindi keeps only the nominative mantrI. n03 §2.10.'
+- id: B18
+  title: {hi: "भगवान्, महान्, बलवान्", en: "Lord, great, strong: words in -vat"}
+  goal: {hi: "आप -वत्/-मत् वाले शब्द और महत् लिख सकेंगे।", en: "You can use words in -vat and -mat, and mahat."}
+  minutes: 25
+  needs: [B17]
+  words: [mahat.adj, balavat.adj, budDimat.adj, Danavat.adj, Bagavat.n, SrImat.adj, puruza.n]
+  skills: [stem.vat]
+  writer: 'BavAn and gatavAn follow the same table. DanavataH, not *DanavAnasya. mahat vastu.'
+- id: B19
+  title: {hi: "एक से दस, और घड़ी", en: "One to ten, and the clock"}
+  goal: {hi: "आप गिनती और समय लिख सकेंगे।", en: "You can write numbers and times."}
+  minutes: 30
+  needs: [B18]
+  words: [eka.num, tri.num, catur.num, paYcan.num, zaz.num, saptan.num, azwan.num, navan.num, daSan.num, kati.pron, vAdana.n, somavAsara.n]
+  skills: [num.1-10, time.clock]
+  writer: '1 to 4 change with gender; 5 to 10 do not (n08 A2). paYcavAdane (n08 A6).'
+- id: B20
+  title: {hi: "बिना, ओर, पास, बाद", en: "Without, towards, near, after"}
+  goal: {hi: "आप वे शब्द जानेंगे जो अपने पड़ोसी की विभक्ति तय करते हैं।", en: "You know the words that decide the case of their neighbour."}
+  minutes: 30
+  needs: [B19]
+  words: [prati.ind, vinA.ind, alam.ind, pUrvam.ind, samIpe.ind, upari.ind, aDas.ind, puratas.ind, maDya.n, praBfti.ind, kolAhala.n]
+  skills: [govern.words]
+  writer: 'n06 §5. alaM vivAdena, not *vivAdasya.'
+- id: B21
+  title: {hi: "जब–तब, जहाँ–वहाँ, यदि–तो", en: "When, where, if"}
+  goal: {hi: "आप समय, जगह और शर्त को जोड़कर लिख सकेंगे।", en: "You can link time, place and condition."}
+  minutes: 25
+  needs: [B20]
+  words: [yadA.ind, tadA.ind, yatra.ind, yadi.ind, tarhi.ind, yaTA.ind, taTA.ind, sUrya.n, candra.n]
+  skills: [syntax.pairs]
+  writer: 'ya- clause first, ta- answer after (n07 §5, §6). Open conditions only.'
+- id: B22
+  title: {hi: "जो … वह", en: "He who … he"}
+  goal: {hi: "आप “जो” वाले वाक्य लिख सकेंगे।", en: "You can write sentences with “who” and “which”."}
+  minutes: 30
+  needs: [B21]
+  words: [yad.pron, anya.pron, paRqita.n, sajjana.n, mUrKa.n, upakAra.n, viSvAsa.n]
+  skills: [syntax.relative, pron.yad]
+  writer: 'Gender and number from the noun, case from its own clause (n07 §1, §5).'
+- id: B23
+  title: {hi: "“कि” के बदले इति", en: "iti: what was said and thought"}
+  goal: {hi: "आप किसी की कही या सोची बात और उसका कारण लिख सकेंगे।", en: "You can write what someone said or thought, and why."}
+  minutes: 30
+  needs: [B22]
+  words: [iti.ind, yatas.ind, atas.ind, hi.ind, man.v4, kAraRa.n, saMSaya.n, ASA.n]
+  skills: [syntax.iti, syntax.cause]
+  writer: 'Keep the speaker''s own words and person; iti closes them (n07 §7).'
+- id: B24
+  title: {hi: "पहला पत्र", en: "Your first letter"}
+  goal: {hi: "आप एक निजी पत्र लिख सकेंगे।", en: "You can write a personal letter."}
+  minutes: 45
+  needs: [B23]
+  words: [kuSala.n, sasneham.ind, sAdaram.ind, praRAma.n, BavadIya.adj, prati-Ikz.v1, uttara.n, svAsTya.n]
+  skills: [write.letter, hindi.friends]
+  writer: 'n09 §5: modern letter with iti Sam. samAcAra: conduct or news; vArtA is safe.'
+
+# ------------------------------------------------------------------ C
+
+- id: C01
+  title: {hi: "अपठत्, अगच्छत्: कहानी का भूतकाल", en: "apaṭhat, agacchat: the storytelling past"}
+  goal: {hi: "आप छोटी घटना क्रम से सुना सकेंगे।", en: "You can tell a short event in order."}
+  minutes: 30
+  needs: [B24]
+  words: [ekadA.ind, vyAGra.n, SfgAla.n, siMha.n, mfga.n, DAvana.n, akasmAt.ind, Baya.n]
+  skills: [tense.lan]
+  writer: 'n04 §1, §2: augment a-, endings. Easy classes only. mfga is any wild animal, especially deer.'
+- id: C02
+  title: {hi: "आगच्छत्, अकरोत्, वसति स्म", en: "āgacchat, akarot, vasati sma"}
+  goal: {hi: "आप उपसर्ग के साथ और “करता था” वाला भूतकाल लिख सकेंगे।", en: "You can write the past with prefixes, and “used to”."}
+  minutes: 30
+  needs: [C01]
+  words: [sma.ind, purA.ind, rAjya.n, sEnya.n, yudDa.n, vijaya.n, parA-ji.v1, prati-vas.v1]
+  skills: [tense.lan, syntax.sma, verb.prefix]
+  writer: 'The augment stands between prefix and root: pratyagacCat, not *apratigacCat (n04 §7, n09 §7). AsIt, Asan, akarot, abravIt.'
+- id: C03
+  title: {hi: "यह, वह, सब, दूसरा", en: "This, that, all, other"}
+  goal: {hi: "आप इदम्, सर्व, अन्य जैसे शब्द हर रूप में लिख सकेंगे।", en: "You can use idam, sarva, anya and their kind in every form."}
+  minutes: 30
+  needs: [C02]
+  words: [idam.pron, adas.pron, uBaya.pron, para.pron, sva.pron, nija.adj, itara.pron]
+  skills: [pron.idam, pron.sarva]
+  writer: 'n03 §7.4 to 7.6. sva and Atman for one''s own (§7.8, 7.9).'
+- id: C04
+  title: {hi: "कोई, कुछ, कभी नहीं", en: "Someone, something, never"}
+  goal: {hi: "आप “कोई, कुछ, कहीं” और उनका निषेध लिख सकेंगे।", en: "You can write “someone, something, somewhere” and deny them."}
+  minutes: 25
+  needs: [C03]
+  words: [kaScit.pron, kadAcit.ind, kvacit.ind, kadApi.ind, sarvadA.ind, sarvatra.ind, cirAt.ind]
+  skills: [pron.indefinite, syntax.negation]
+  writer: 'One na only; two make a strong yes (n07 §8).'
+- id: C05
+  title: {hi: "जुड़ा पाठ पढ़ना १: रामो गच्छति", en: "Reading joined text 1: rāmo gacchati"}
+  goal: {hi: "आप विसर्ग के बदले रूप पहचान सकेंगे।", en: "You can recognise the changed forms of visarga."}
+  minutes: 30
+  needs: [C04]
+  words: [nfpa.n, mUzika.n, viDi.n, udyama.n, sidDi.n, manoraTa.n]
+  skills: [sandhi.read.visarga]
+  writer: 'Reading only. n02 §4. so ''pi, rAma iva, rAmaS ca, punar api.'
+- id: C06
+  title: {hi: "जुड़ा पाठ पढ़ना २: नास्ति, इत्यपि", en: "Reading joined text 2: nāsti, ityapi"}
+  goal: {hi: "आप जुड़े स्वर खोल सकेंगे।", en: "You can take joined vowels apart."}
+  minutes: 30
+  needs: [C05]
+  words: [hita.adj, upadeSa.n, aBAva.n, antara.n, ekAnta.n, aBiprAya.n]
+  skills: [sandhi.read.vowel]
+  writer: 'n02 §3 and §10 (ambiguity). Avagraha.'
+- id: C07
+  title: {hi: "जुड़ा पाठ पढ़ना ३: तच्च, तन्न", en: "Reading joined text 3: tac ca, tan na"}
+  goal: {hi: "आप जुड़े व्यंजन खोल सकेंगे और एक पूरा अनुच्छेद पढ़ सकेंगे।", en: "You can take joined consonants apart and read a whole paragraph."}
+  minutes: 30
+  needs: [C06]
+  words: [jagat.n, hfdaya.n, vacana.n, aTa.ind, vfttAnta.n]
+  skills: [sandhi.read.consonant]
+  writer: 'n02 §5. Text: Hitopadesa prose in words apart and joined, from the library.'
+- id: C08
+  title: {hi: "चाहिए, हो सकता है: पठेत्", en: "Should, may, would: paṭhet"}
+  goal: {hi: "आप सलाह, संभावना और विनम्र इच्छा लिख सकेंगे।", en: "You can write advice, possibility and polite wishes."}
+  minutes: 30
+  needs: [C07]
+  words: [ucita.adj, hitakara.adj, AcaraRa.n, tyAga.n, A-car.v1, anu-sf.v1]
+  skills: [tense.vidhilin]
+  writer: 'n04 §2, §8. syAt. Supposed conditions: optative in both clauses (n07 §6).'
+- id: C09
+  title: {hi: "करो, करूँ, मत करो", en: "Do, let me do, do not"}
+  goal: {hi: "आप आज्ञा, निमंत्रण और मना करना लिख सकेंगे।", en: "You can command, invite and forbid."}
+  minutes: 30
+  needs: [C08]
+  words: [mA.ind, ava-DA.v3, kzam.v1, vismaya.n, kopa.n, tvarA.n, kfta.adj]
+  skills: [tense.lot, syntax.prohibition]
+  writer: 'alaM + instrumental, mA + short past (whole forms only), mAstu. n04 §8, n07 §8.'
+- id: C10
+  title: {hi: "-ते वाली क्रियाएँ हर काल में", en: "Verbs in -te in every tense"}
+  goal: {hi: "आप लभते जैसी क्रियाओं का भूत, भविष्य और आज्ञा लिख सकेंगे।", en: "You can use verbs like labhate in the past, future and command."}
+  minutes: 30
+  needs: [C09]
+  words: [yat.v1, ram.v1, vft.v1, vfD.v1, sah.v1, lajj.v6, Ikz.v1, saMsAra.n]
+  skills: [verb.atmanepada, tense.lan, tense.lrt, tense.lot]
+  writer: 'n04 §4 for which verbs.'
+- id: C11
+  title: {hi: "पढ़ी जाती है: कर्मवाच्य", en: "Is read: the passive"}
+  goal: {hi: "आप वाक्य को कर्मवाच्य में बदल सकेंगे।", en: "You can turn a sentence into the passive."}
+  minutes: 35
+  needs: [C10]
+  words: [viDAna.n, kaTana.n, vAkya.n, arTa.n, pravftti.n, Dvani.n]
+  skills: [voice.passive]
+  writer: 'n04 §5, n06 §2. Hardest measured topic (w03 §8), so drill both directions. Placement item 9.'
+- id: C12
+  title: {hi: "श्रूयताम्, गम्यताम्", en: "Let it be heard, let us go"}
+  goal: {hi: "आप विनम्र कर्मवाच्य आज्ञा और भाववाच्य लिख सकेंगे।", en: "You can use the polite passive command and the impersonal."}
+  minutes: 25
+  needs: [C11]
+  words: [Asana.n, aBi-DA.v3, prArTanA.n, nivedana.n, anugraha.n]
+  skills: [voice.impersonal, voice.passive]
+  writer: 'n04 §5: gamyatAm, SrUyatAm, AsyatAm, mayA gamyate.'
+- id: C13
+  title: {hi: "करना चाहिए: कर्तव्यम्, करणीयम्", en: "Must be done: kartavyam, karaṇīyam"}
+  goal: {hi: "आप कर्तव्य और योग्यता लिख सकेंगे।", en: "You can write what must or deserves to be done."}
+  minutes: 30
+  needs: [C12]
+  words: [kartavya.n, smaraRIya.adj, darSanIya.adj, pUjya.adj, Dyeya.adj, aBi-lakz.v10, niyama.n]
+  skills: [krt.tavya, krt.aniya, krt.ya-gerundive]
+  writer: 'mayA Bojanam KAditavyam, not *ahaM KAditavyaH. Bavitavyam. n05 §2.'
+- id: C14
+  title: {hi: "जाते हुए: गच्छन्, गच्छन्ती", en: "While going: gacchan, gacchantī"}
+  goal: {hi: "आप एक साथ होते दो काम एक वाक्य में लिख सकेंगे।", en: "You can put two simultaneous actions into one sentence."}
+  minutes: 30
+  needs: [C13]
+  words: [paTika.n, CAyA.n, rudat.adj, krandana.n, anu-gam.v1, ava-lok.v10]
+  skills: [krt.at]
+  writer: 'Not a predicate: gacCati, not gacCann asti; call that disputed, not wrong (w03 §8). n03 §2.11, n05 §1.'
+- id: C15
+  title: {hi: "लभमानः, सेवमाना, क्रियमाणम्", en: "Receiving, serving, being done"}
+  goal: {hi: "आप -मान वाले रूप और उनसे छोटे उपवाक्य लिख सकेंगे।", en: "You can use forms in -māna and make short clauses with them."}
+  minutes: 25
+  needs: [C14]
+  words: [vartamAna.adj, vidyamAna.adj, SayAna.adj, AsIna.adj, kampamAna.adj, kamp.v1, prakASa.n]
+  skills: [krt.ana, krt.ya-passive]
+  writer: 'n05 §1.'
+- id: C16
+  title: {hi: "मेरे आने पर: सति सप्तमी", en: "When I had come: the locative absolute"}
+  goal: {hi: "आप दो अलग कर्ताओं के काम एक वाक्य में जोड़ सकेंगे।", en: "You can join actions of two different doers in one sentence."}
+  minutes: 35
+  needs: [C15]
+  words: [asta.n, udaya.n, sUryodaya.n, atIta.adj, samAgama.n, duHsaha.adj, viyoga.n]
+  skills: [syntax.absolute]
+  writer: 'mayi gfham Agate; a woman Agate -> AgatAyAm. Genitive for "in spite of". n06 §7. Placement item 11.'
+- id: C17
+  title: {hi: "करवाना, दिखाना: णिच्", en: "To make do, to show: the causative"}
+  goal: {hi: "आप किसी से काम करवाने की बात लिख सकेंगे।", en: "You can write that someone makes another do something."}
+  minutes: 35
+  needs: [C16]
+  words: [dfS.v1.2, pA.v1.2, sTA.v1.2, jan.v4.2, pra-iz.v4.2, Bftya.n, karmakAra.n]
+  skills: [verb.causative]
+  writer: 'With kf the person made to act may be instrumental or accusative (P. 1.4.53). n04 §6, n09 §6. Placement item 10.'
+- id: C18
+  title: {hi: "सीधी क्रियाएँ १: अस्ति, याति, ब्रवीति, ददाति", en: "Strong verbs 1: asti, yāti, bravīti, dadāti"}
+  goal: {hi: "आप दूसरे और तीसरे गण की ज़रूरी क्रियाएँ लिख सकेंगे।", en: "You can use the needed verbs of classes 2 and 3."}
+  minutes: 40
+  needs: [C17]
+  words: [yA.v2, brU.v2, han.v2, rud.v2, SI.v2, aDi-i.v2, dA.v3, DA.v3, hu.v3]
+  skills: [verb.gana2, verb.gana3]
+  writer: 'n04 §1: strong and weak stem. aDIte, bibheti + ablative.'
+- id: C19
+  title: {hi: "सीधी क्रियाएँ २: शृणोति, जानाति, भुङ्क्ते", en: "Strong verbs 2: śṛṇoti, jānāti, bhuṅkte"}
+  goal: {hi: "आप पाँचवें, सातवें, आठवें और नौवें गण की ज़रूरी क्रियाएँ लिख सकेंगे।", en: "You can use the needed verbs of classes 5, 7, 8 and 9."}
+  minutes: 40
+  needs: [C18]
+  words: [Ap.v5, ci.v5, tan.v8, yuj.v7, Bid.v7, Cid.v7, ruD.v7, banD.v9, prI.v9, pU.v9]
+  skills: [verb.gana5, verb.gana7, verb.gana8, verb.gana9]
+  writer: 'n04 §1.'
+- id: C20
+  title: {hi: "मनः, यशः, आयुः", en: "Mind, fame, life: words in -as, -is, -us"}
+  goal: {hi: "आप मनस्, यशस्, चक्षुस् जैसे शब्द और विद्वस् लिख सकेंगे।", en: "You can use words like manas, yaśas, cakṣus, and vidvas."}
+  minutes: 30
+  needs: [C19]
+  words: [manas.n, yaSas.n, tejas.n, vacas.n, tapas.n, cetas.n, Ayus.n, cakzus.n, Danus.n, vidvas.adj]
+  skills: [stem.as, stem.is-us, stem.vas]
+  writer: 'manas and Ayus are neuter. n03 §2.12, §2.14.'
+- id: C21
+  title: {hi: "वाक्, विद्युत्, दिक्", en: "Speech, lightning, direction: words ending in a consonant"}
+  goal: {hi: "आप व्यंजन पर समाप्त होने वाले शब्द लिख सकेंगे।", en: "You can use words that end in a consonant."}
+  minutes: 30
+  needs: [C20]
+  words: [vAc.n, vidyut.n, Sarad.n, suhfd.n, diS.n, sarit.n, samrAj.n, Apad.n, sampad.n, vipad.n]
+  skills: [stem.consonant]
+  writer: 'n03 §2.15.'
+- id: C22
+  title: {hi: "उससे बड़ा, सबसे अच्छा, के समान", en: "Bigger than, best of, like"}
+  goal: {hi: "आप तुलना और उपमा लिख सकेंगे।", en: "You can compare and liken."}
+  minutes: 30
+  needs: [C21]
+  words: [iva.ind, samAna.adj, sadfSa.adj, SrezWa.adj, garIyas.adj, varam.ind, aDika.adj, laGu.adj, parama.adj]
+  skills: [degree.comparative, degree.superlative, syntax.likeness]
+  writer: 'Ablative of the thing compared; no double comparison (*aDikaM caturataraH). n03 §8, n07 §11.'
+- id: C23
+  title: {hi: "राजपुत्रः, नीलकमलम्: दो शब्दों का समास", en: "King's son, blue lotus: compounds of two"}
+  goal: {hi: "आप दो शब्दों के समास पढ़ और बना सकेंगे।", en: "You can read and make compounds of two words."}
+  minutes: 35
+  needs: [C22]
+  words: [samAsa.n, kamala.n, nIla.adj, mahArAja.n, rAjaputra.n, vidyArTa.n, vigraha.n]
+  skills: [compound.tatpurusha, compound.karmadharaya]
+  writer: 'n05 §7. Only the last member takes an ending. mahA- for mahat.'
+- id: C24
+  title: {hi: "सौ तक गिनती, तारीख, उम्र", en: "Numbers to a hundred, dates, age"}
+  goal: {hi: "आप संख्याएँ, तारीख, वर्ष और उम्र लिख सकेंगे।", en: "You can write numbers, dates, years and ages."}
+  minutes: 40
+  needs: [C23]
+  words: [viMSati.num, triMSat.num, Sata.num, sahasra.num, praTama.adj, dvitIya.adj, tftIya.adj, dinANka.n, arDa.n, mUlya.n]
+  skills: [num.11-100, num.ordinal, time.date, time.age]
+  writer: '20 and above are singular nouns (n07 §1, n08 A1 to A6). Date in the locative, month in the genitive.'
+- id: C25
+  title: {hi: "सुनी हुई कहानी अपने शब्दों में", en: "A story retold in your own words"}
+  goal: {hi: "आप एक पूरी कहानी जुड़े अनुच्छेदों में सुना सकेंगे।", en: "You can retell a whole story in linked paragraphs."}
+  minutes: 60
+  needs: [C24]
+  words: [tadanantaram.ind, aTavA.ind, taTApi.ind, nIti.n, tAtparya.n]
+  skills: [write.story, syntax.linking]
+  writer: 'Linkers by who acts next: same doer -tvA, object -ta, other doer sati saptamI (n07 §12). Read: Hitopadesa.'
+
+# ------------------------------------------------------------------ D
+
+- id: D01
+  title: {hi: "संधि लिखना १: स्वर और विसर्ग", en: "Writing joins 1: vowels and visarga"}
+  goal: {hi: "आप अपने वाक्य में स्वर और विसर्ग की संधि सही लिख सकेंगे।", en: "You can join vowels and visarga correctly in your own sentences."}
+  minutes: 40
+  needs: [C25]
+  words: [sanDi.n, svara.n, visarga.n, avagraha.n, hrasva.adj, dIrGa.adj]
+  skills: [sandhi.write.vowel, sandhi.write.visarga]
+  writer: 'n02 §3, §4. saH and eSaH lose the visarga before every consonant.'
+- id: D02
+  title: {hi: "संधि लिखना २: व्यंजन, और कहाँ न जोड़ें", en: "Writing joins 2: consonants, and where not to join"}
+  goal: {hi: "आप व्यंजन संधि लिख सकेंगे और तय कर सकेंगे कि कहाँ शब्द अलग रहें।", en: "You can join consonants, and decide where words stay apart."}
+  minutes: 40
+  needs: [D01]
+  words: [vyaYjana.n, varga.n, virAma.n, pada.n, pragfhya.n, pAWaka.n]
+  skills: [sandhi.write.consonant, sandhi.when, script.punctuation]
+  writer: 'n02 §5, §8; dual -I, -U, -e never join; n01 §5, §6. Finished text joined within the phrase, plus a word-separated copy (R).'
+- id: D03
+  title: {hi: "उपसर्ग: एक धातु, बीस अर्थ", en: "Prefixes: one root, twenty meanings"}
+  goal: {hi: "आप एक धातु से कई सटीक क्रियाएँ बना सकेंगे।", en: "You can draw many exact verbs from one root."}
+  minutes: 40
+  needs: [D02]
+  words: [vi-hf.v1, pra-hf.v1, A-hf.v1, sam-hf.v1, ava-gam.v1, sam-gam.v1, upa-kf.v8, pari-BU.v1, vi-ji.v1, pra-sTA.v1]
+  skills: [verb.prefix, verb.pada-shift]
+  writer: 'n04 §4 and §7: saNgacCate, vijayate, pratizWate change voice.'
+- id: D04
+  title: {hi: "क्रिया से संज्ञा: गमनम्, गतिः, कर्ता", en: "Nouns from verbs: gamanam, gatiḥ, kartā"}
+  goal: {hi: "आप क्रिया से भाव और कर्ता के शब्द बना सकेंगे।", en: "You can make action nouns and doer nouns from verbs."}
+  minutes: 35
+  needs: [D03]
+  words: [gamana.n, gati.n, pAka.n, tyAgin.adj, kartf.n, vaktf.n, Srotf.n, racanA.n, pAlaka.n]
+  skills: [krt.nouns, case.6.objective]
+  writer: 'Object and doer of such nouns in the genitive (n05 §5).'
+- id: D05
+  title: {hi: "संज्ञा से नया शब्द: -त्व, -ता, -इक, -ईय", en: "New words from nouns: -tva, -tā, -ika, -īya"}
+  goal: {hi: "आप भाववाचक और संबंधवाचक शब्द सही बना सकेंगे।", en: "You can form abstract and relational words correctly."}
+  minutes: 35
+  needs: [D04]
+  words: [mahattva.n, mahattA.n, vidvattA.n, sOndarya.n, DArmika.adj, sAmAjika.adj, rAzwrIya.adj, manuzyatva.n]
+  skills: [derive.taddhita]
+  writer: '*mahAnatA, *vidvAnatA, *sOndaryatA are wrong (w03 §8). n05 §6.'
+- id: D06
+  title: {hi: "और समास: रामलक्ष्मणौ, यथाशक्ति, पीताम्बरः", en: "More compounds: pairs, adverbs, “whose”"}
+  goal: {hi: "आप द्वन्द्व, अव्ययीभाव और बहुव्रीहि पहचान और बना सकेंगे।", en: "You can recognise and make pair, adverb and “whose” compounds."}
+  minutes: 45
+  needs: [D05]
+  words: [yaTASakti.ind, pratidinam.ind, saparivAra.adj, pItAmbara.n, dvandva.n, aBaya.n, durlaBa.adj, kumBakAra.n]
+  skills: [compound.dvandva, compound.avyayibhava, compound.bahuvrihi, compound.upapada]
+  writer: 'n05 §7.'
+- id: D07
+  title: {hi: "कितना लंबा समास?", en: "How long should a compound be?"}
+  goal: {hi: "आप तय कर सकेंगे कि कब जोड़ना है और कब अलग लिखना है।", en: "You can decide when to compound and when to keep words apart."}
+  minutes: 30
+  needs: [D06]
+  words: [spazwa.adj, klizwa.adj, pratIti.n, aNga.n, viSezaRa.n, viSezya.n]
+  skills: [compound.choice, style.clarity]
+  writer: 'n05 §8; R, "The dispute over compounds". The main point never inside a compound.'
+- id: D08
+  title: {hi: "ताकि, इतना कि, क्योंकि, फिर भी", en: "So that, so much that, because, even so"}
+  goal: {hi: "आप उद्देश्य, परिणाम, कारण और विरोध को साफ़ जोड़ सकेंगे।", en: "You can link purpose, result, cause and contrast clearly."}
+  minutes: 40
+  needs: [D07]
+  words: [yena.ind, yasmAt.ind, tasmAt.ind, yadyapi.ind, tAdfSa.adj, etAvat.adj, prayojana.n]
+  skills: [syntax.purpose, syntax.result, syntax.cause, syntax.concession]
+  writer: 'n07 §6. Purpose: present or optative; result: past with taTA ... yaTA.'
+- id: D09
+  title: {hi: "यदि ऐसा होता", en: "If it had been so"}
+  goal: {hi: "आप खुली, काल्पनिक और असत्य शर्तें अलग-अलग लिख सकेंगे।", en: "You can tell open, supposed and unreal conditions apart."}
+  minutes: 35
+  needs: [D08]
+  words: [cet.ind, anyaTA.ind, no.ind, sTiti.n, parivartana.n, kalpanA.n]
+  skills: [tense.lrn, syntax.condition]
+  writer: 'n07 §6 with the disagreement between Apte and Speijer. cet never first.'
+- id: D10
+  title: {hi: "बभूव, उवाच, मा भैषीः", en: "babhūva, uvāca, mā bhaiṣīḥ: tenses you meet in books"}
+  goal: {hi: "आप लिट्, लुङ्, लुट् और आशीर्लिङ् पहचानेंगे और कुछ रूप स्वयं लिखेंगे।", en: "You recognise the perfect, aorist, second future and blessing, and can use a few forms."}
+  minutes: 45
+  needs: [D09]
+  words: [vikrama.n, vaMSa.n, itihAsa.n, SApa.n, vara.n, kalyARa.n]
+  skills: [tense.lit, tense.lun, tense.lut, tense.ashirlin]
+  writer: 'n04 §2, §3, §9. Perfect: third person, unseen past. mA + aorist without a-.'
+- id: D11
+  title: {hi: "छोटे शब्द, बड़ा असर: खलु, हि, ननु", en: "Small words with weight: khalu, hi, nanu"}
+  goal: {hi: "आप निपात और शब्द-क्रम से ज़ोर दे सकेंगे।", en: "You can place emphasis with particles and word order."}
+  minutes: 35
+  needs: [D10]
+  words: [Kalu.ind, nanu.ind, nu.ind, kila.ind, nAma.ind, tAvat.ind, nUnam.ind, aho.ind]
+  skills: [syntax.particles, syntax.order]
+  writer: 'n07 §2, §10. One or two particles a sentence, never padding.'
+- id: D12
+  title: {hi: "संस्कृत के कपड़े में हिन्दी", en: "Hindi in Sanskrit dress"}
+  goal: {hi: "आप अपने लेख में हिन्दी-ढंग के वाक्य पहचानकर बदल सकेंगे।", en: "You can find and repair Hindi habits in your own text."}
+  minutes: 40
+  needs: [D11]
+  words: [nirBara.adj, sAhasa.n, GfRA.n, samAcAra.n, upanyAsa.n, SoDa.n, vijYApana.n, avakASa.n, vyavasAya.n]
+  skills: [hindi.idiom, hindi.friends]
+  writer: 'R, "Hindi is your head start"; w02 §5; w03 §10 table. Placement item 12.'
+- id: D13
+  title: {hi: "आज की चीज़ें, विदेशी नाम", en: "Modern things, foreign names"}
+  goal: {hi: "आप नई चीज़ों और विदेशी नामों के लिए शब्द चुन और समझा सकेंगे।", en: "You can choose and explain words for new things and foreign names."}
+  minutes: 35
+  needs: [D12]
+  words: [saNgaRaka.n, antarjAla.n, yantra.n, vijYAna.n, vimAna.n, pariBAzA.n, pratiSata.n]
+  skills: [vocab.modern, vocab.names]
+  writer: 'n09 §3, §4. Gloss a new word once, in the text.'
+- id: D14
+  title: {hi: "विशेष शब्द: सखा, पति, स्त्री, गौः, पन्थाः", en: "Special words: friend, lord, woman, cow, path"}
+  goal: {hi: "आप अनियमित संज्ञाएँ सही लिख सकेंगे।", en: "You can use the irregular nouns correctly."}
+  minutes: 40
+  needs: [D13]
+  words: [saKi.n, pati.n, strI.n, go.n, paTin.n, puMs.n, ahan.n, ap.n, dAra.n, akzi.n, asTi.n, SrI.n, BU.n, nO.n, Svan.n, yuvan.n]
+  skills: [stem.irregular, number.fixed]
+  writer: 'n03 §3, §2.5, §2.6, §2.8; always-plural words n03 §6, n07 §1.'
+- id: D15
+  title: {hi: "राम और सीता गए: मेल के कठिन मामले", en: "Rāma and Sītā went: hard cases of agreement"}
+  goal: {hi: "आप मिले-जुले लिंग, पुरुष और “या” वाले कर्ता का मेल बिठा सकेंगे।", en: "You can handle agreement with mixed genders, persons and “or”."}
+  minutes: 30
+  needs: [D14]
+  words: [pAtra.n, pramARa.n, Aspada.n, dvaya.n, yugala.n]
+  skills: [agree.mixed]
+  writer: 'n07 §1, with the disagreement on masculine + feminine things.'
+- id: D16
+  title: {hi: "चाहना, चमकना, सफ़ेद करना", en: "Wishing, repeating, making white"}
+  goal: {hi: "आप सन्नन्त, यङन्त और च्वि रूप पहचानेंगे और कुछ लिखेंगे।", en: "You recognise desiderative, intensive and “make into” forms, and can use some."}
+  minutes: 35
+  needs: [D15]
+  words: [jijYAsA.n, jijYAsu.adj, pipAsA.n, mumukzu.adj, kf.v8.3, dedIpyamAna.adj, svI-kf.v8, spazwI-kf.v8]
+  skills: [verb.desiderative, verb.intensive, derive.cvi]
+  writer: 'n04 §6, n07 §3 (cvi), n05 §9.'
+- id: D17
+  title: {hi: "समझाना: परिभाषा, उदाहरण, आपत्ति", en: "Explaining: definition, example, objection"}
+  goal: {hi: "आप किसी विचार को क्रम से समझाता हुआ लेख लिख सकेंगे।", en: "You can write a piece that explains an idea step by step."}
+  minutes: 60
+  needs: [D16]
+  words: [lakzaRa.n, udAharaRa.n, Akzepa.n, samADAna.n, pakza.n, hetu.n, sidDAnta.n]
+  skills: [write.explain]
+  writer: 'R, "To explain"; w02 on Sankara; w04. nanu ... iti cet, na.'
+- id: D18
+  title: {hi: "अपना मत, निबंध में", en: "An essay with a view of your own"}
+  goal: {hi: "आप मत, तर्क, विरोधी पक्ष और निष्कर्ष वाला निबंध लिख सकेंगे।", en: "You can write an essay with a claim, reasons, the other side and a conclusion."}
+  minutes: 75
+  needs: [D17]
+  words: [mata.n, vicAra.n, tarka.n, nizkarza.n, prastAvanA.n, upasaMhAra.n, viroDa.n]
+  skills: [write.essay]
+  writer: 'R, passages and openings; w04 genres. Back-translate a master''s paragraph first.'
+- id: D19
+  title: {hi: "भाषण: आरंभ, आग्रह, अंत", en: "A speech: opening, appeal, close"}
+  goal: {hi: "आप सुनने वालों के लिए पाँच मिनट का भाषण लिख सकेंगे।", en: "You can write a five-minute speech for listeners."}
+  minutes: 75
+  needs: [D18]
+  words: [saBA.n, saBya.n, SrotfgaRa.n, mAnya.adj, aBinandana.n, AhvAna.n]
+  skills: [write.speech]
+  writer: 'R, "To persuade" and passage 5 (Vidula); set openings n09 §5, w04.'
+- id: D20
+  title: {hi: "उद्धरण, न्याय और सुभाषित", en: "Quotations, maxims and sayings"}
+  goal: {hi: "आप सही जगह पर सही पंक्ति, उसके स्रोत के साथ, रख सकेंगे।", en: "You can put the right line in the right place, with its source."}
+  minutes: 40
+  needs: [D19]
+  words: [suBAzita.n, nyAya.n, ukti.n, udDaraRa.n, granTa.n, kartftva.n]
+  skills: [write.quote]
+  writer: 'w05; R, "Before you quote".'
+
+# ------------------------------------------------------------------ E
+
+- id: E01
+  title: {hi: "साफ़ वाक्य की चार शर्तें", en: "Four conditions of a clear sentence"}
+  goal: {hi: "आप अपने वाक्य को चार प्रश्नों से जाँच सकेंगे।", en: "You can test your sentence with four questions."}
+  minutes: 40
+  needs: [D20]
+  words: [prasAda.n, prasidDa.adj, sambanDa.n, saNkzepa.n]
+  skills: [style.clarity]
+  writer: 'R, "Clarity comes first"; w01.'
+- id: E02
+  title: {hi: "दस दोष और उनका इलाज", en: "Ten faults and their cure"}
+  goal: {hi: "आप पुराने लेख को दोष-सूची से सुधार सकेंगे।", en: "You can revise an old piece with the list of faults."}
+  minutes: 50
+  needs: [E01]
+  words: [punarukti.n, aprasidDa.adj, sandeha.n, krama.n]
+  skills: [style.faults, write.revise]
+  writer: 'R, "Ten faults"; w01.'
+- id: E03
+  title: {hi: "सादे शब्दों में बल", en: "Force in plain words"}
+  goal: {hi: "आप क्रिया, छोटे वाक्य और लय से बल ला सकेंगे।", en: "You can gain force with verbs, short sentences and rhythm."}
+  minutes: 45
+  needs: [E02]
+  words: [ojas.n, mADurya.n, laya.n, bala.n, udDIpana.n]
+  skills: [style.force, style.rhythm]
+  writer: 'R, "Force by plain words"; w02 on prose rhythm.'
+- id: E04
+  title: {hi: "उपमा और रूपक", en: "Simile and metaphor"}
+  goal: {hi: "आप ताज़ा और सटीक उपमा दे सकेंगे।", en: "You can make a fresh and exact comparison."}
+  minutes: 45
+  needs: [E03]
+  words: [upamA.n, rUpaka.n, upameya.n, upamAna.n, candramas.n, sAgara.n]
+  skills: [figure.simile, figure.metaphor]
+  writer: 'R, "Learn eight figures"; w01. Four parts of a simile.'
+- id: E05
+  title: {hi: "विचार के अलंकार", en: "Figures that carry an argument"}
+  goal: {hi: "आप अर्थान्तरन्यास, परिसंख्या और कारणमाला अपने निबंध में रख सकेंगे।", en: "You can use the clinching truth, the “this, not that” and the causal chain in an essay."}
+  minutes: 50
+  needs: [E04]
+  words: [alaNkAra.n, dfzwAnta.n, sAmAnya.adj, viSeza.n, SfNKalA.n]
+  skills: [figure.argument]
+  writer: 'R table: arthAntaranyAsa, parikara, tulyayogitA, parisaMKyA, kAraRamAlA, viSezokti, kva-kva.'
+- id: E06
+  title: {hi: "ध्वनि का खेल, संयम के साथ", en: "Sound, used with restraint"}
+  goal: {hi: "आप अनुप्रास और वर्ण-चयन से भाव उभार सकेंगे।", en: "You can support a feeling with alliteration and choice of sounds."}
+  minutes: 35
+  needs: [E05]
+  words: [anuprAsa.n, yamaka.n, nAda.n, komala.adj, kaWora.adj]
+  skills: [figure.sound]
+  writer: 'w01.'
+- id: E07
+  title: {hi: "भाव दिखाना, नाम न लेना: रस", en: "Show the feeling, do not name it: rasa"}
+  goal: {hi: "आप किसी भाव को संकेतों और परिवेश से जगा सकेंगे।", en: "You can raise a feeling through signs and setting."}
+  minutes: 50
+  needs: [E06]
+  words: [rasa.n, BAva.n, karuRA.n, Soka.n, aSru.n]
+  skills: [style.rasa]
+  writer: 'R, "Feeling, suggestion and fitness"; passage 3 (a child loses two parents).'
+- id: E08
+  title: {hi: "अनकही बात: ध्वनि", en: "What is left unsaid: dhvani"}
+  goal: {hi: "आप सबसे ज़रूरी बात को बिना कहे समझा सकेंगे।", en: "You can let the most important thing be understood without saying it."}
+  minutes: 45
+  needs: [E07]
+  words: [vyaYjanA.n, saNketa.n, mOna.n, avasAna.n]
+  skills: [style.dhvani]
+  writer: 'R; the verse of Parvati counting petals.'
+- id: E09
+  title: {hi: "कौन, किससे, कहाँ: औचित्य", en: "Who, to whom, where: fitness"}
+  goal: {hi: "आप हर शब्द को वक्ता, श्रोता और अवसर से मिला सकेंगे।", en: "You can fit every word to speaker, listener and occasion."}
+  minutes: 40
+  needs: [E08]
+  words: [Ocitya.n, prasaNga.n, samboDana.n, maryAdA.n]
+  skills: [style.aucitya]
+  writer: 'R; w01 on Ksemendra.'
+- id: E10
+  title: {hi: "एक आचार्य के पीछे चलना", en: "Following one master"}
+  goal: {hi: "आप एक लेखक की रीति को अपने विषय पर उतार सकेंगे।", en: "You can carry one author's manner over to your own subject."}
+  minutes: 60
+  needs: [E09]
+  words: [rIti.n, anukaraRa.n, gadya.n, aBinava.adj, pratiBA.n]
+  skills: [style.imitation]
+  writer: 'R, "Seven passages"; w02. Translate and compare.'
+- id: E11
+  title: {hi: "लघु और गुरु: कान की तैयारी", en: "Light and heavy: training the ear"}
+  goal: {hi: "आप किसी पंक्ति के लघु-गुरु गिन सकेंगे।", en: "You can count the light and heavy syllables of a line."}
+  minutes: 40
+  needs: [E10]
+  words: [Candas.n, guru.adj, mAtrA.n, yati.n, akzara.n]
+  skills: [metre.weight]
+  writer: 'n08 B1, B2.'
+- id: E12
+  title: {hi: "अनुष्टुभ्: बत्तीस अक्षर", en: "Anuṣṭubh: thirty-two syllables"}
+  goal: {hi: "आप श्लोक का ढाँचा पहचान और जाँच सकेंगे।", en: "You can recognise and test the pattern of a śloka."}
+  minutes: 50
+  needs: [E11]
+  words: [anuzwuB.n, padya.n, caraRa.n, pUrvArDa.n]
+  skills: [metre.anustubh]
+  writer: 'n08 B3: pathyA first.'
+- id: E13
+  title: {hi: "अपना पहला श्लोक", en: "Your first śloka"}
+  goal: {hi: "आप दी हुई पंक्ति पूरी करके अपना श्लोक रच सकेंगे।", en: "You can complete a given line and then compose a śloka of your own."}
+  minutes: 60
+  needs: [E12]
+  words: [samasyA.n, pUraRa.n, kavitA.n, kavitva.n, aByAsa.n]
+  skills: [write.verse, metre.anustubh]
+  writer: 'samasyApUraRa; vipulA forms n08 B3; aByAso hi karmaRAm (R).'
+- id: E14
+  title: {hi: "दूसरे छन्द: इन्द्रवज्रा से आर्या तक", en: "Other metres: from indravajrā to āryā"}
+  goal: {hi: "आप विषय के अनुसार छन्द चुन सकेंगे।", en: "You can choose a metre to suit the subject."}
+  minutes: 60
+  needs: [E13]
+  words: [vftta.n, jAti.n, gaRa.n, gIti.n, vasantatilakA.n, AryA.n]
+  skills: [metre.others]
+  writer: 'n08 B2, B4.'
+- id: E15
+  title: {hi: "संस्मरण, और जो अभी जन्मे नहीं उनके लिए", en: "Memoir, and words for those not yet born"}
+  goal: {hi: "आप अपने जीवन का एक प्रसंग दूर के पाठक के लिए लिख सकेंगे।", en: "You can write an episode of your life for a distant reader."}
+  minutes: 90
+  needs: [E14]
+  words: [saMsmaraRa.n, bAlya.n, anuBava.n, BAvin.adj, santati.n, sAkzin.n]
+  skills: [write.memoir]
+  writer: 'R, passages 3 and 7; w04.'
+- id: E16
+  title: {hi: "रचना को टिकने लायक बनाना", en: "Making a piece last"}
+  goal: {hi: "आप टीका, शब्दार्थ, तिथि और पुष्पिका के साथ रचना पूरी करके रख सकेंगे।", en: "You can finish a piece with its notes, glosses, date and closing lines, and preserve it."}
+  minutes: 90
+  needs: [E15]
+  words: [puzpikA.n, wIkA.n, padacCeda.n, anvaya.n, saMvat.ind, pratilipi.n]
+  skills: [write.finish]
+  writer: 'R, "A text lasts by being finished, copied and explained"; w04; eras n08 A5.'

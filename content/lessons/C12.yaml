@@ -1,0 +1,216 @@
+id: C12
+steps:
+  - kind: explain
+    text:
+      hi: |
+        निमंत्रण-पत्र पर "पधारिए" लिखने का संस्कृत ढंग है **आगम्यताम्** = आइए। किसी से "तुम आओ" कहना सीधा है; "आया जाए" कहना आदर है, क्योंकि उसमें किसी पर उँगली नहीं उठती।
+
+        यह पिछले पाठ का कर्मवाच्य ही है, आज्ञा में: **-ते** की जगह **-ताम्**।
+
+        | | |
+        |---|---|
+        | **आगम्यताम्**, **गम्यताम्** | आइए, जाइए |
+        | **आस्यताम्**, **उपविश्यताम्** | बैठिए |
+        | **स्थीयताम्** | ठहरिए |
+        | **श्रूयताम्**, **दृश्यताम्** | सुनिए, देखिए |
+        | **दीयताम्**, **नीयताम्** | दीजिए, ले जाइए |
+        | **क्रियताम्** | कीजिए |
+        | **अभिधीयताम्**, **कथ्यताम्** | कहिए, बताइए |
+        | **क्षम्यताम्** | क्षमा कीजिए |
+
+        चीज़ बताई जाए तो वह कर्ता के रूप में, और क्रिया उसी से मिलेगी: **इयं कथा श्रूयताम्** = यह कहानी सुनिए; **इमानि फलानि नीयन्ताम्** = ये फल ले जाइए।
+
+        किससे कह रहे हैं, यह बताना हो तो तृतीया: **भवता अत्र आस्यताम्** = आप यहाँ बैठिए।
+      en: |
+        On an invitation, Sanskrit says **आगम्यताम्** = please come. To say "you come" is direct; to say "let there be a coming" is respectful, for it points a finger at no one.
+
+        It is simply the passive of the last lesson turned into a command: **-ताम्** instead of **-ते**.
+
+        | | |
+        |---|---|
+        | **आगम्यताम्**, **गम्यताम्** | please come, please go |
+        | **आस्यताम्**, **उपविश्यताम्** | please sit |
+        | **स्थीयताम्** | please wait, stay |
+        | **श्रूयताम्**, **दृश्यताम्** | please listen, please look |
+        | **दीयताम्**, **नीयताम्** | please give, please take away |
+        | **क्रियताम्** | please do |
+        | **अभिधीयताम्**, **कथ्यताम्** | please speak, please tell |
+        | **क्षम्यताम्** | please forgive |
+
+        If a thing is named, it is the subject, and the verb agrees with it: **इयं कथा श्रूयताम्** = please listen to this story; **इमानि फलानि नीयन्ताम्** = please take these fruits.
+
+        To say whom you are asking, use the instrumental: **भवता अत्र आस्यताम्** = please sit here.
+  - kind: explain
+    text:
+      hi: |
+        ### जहाँ कोई चीज़ है ही नहीं
+        "सोना", "हँसना", "बैठना" में कर्म नहीं होता। फिर भी क्रिया **-यते** ले सकती है। तब वह किसी से नहीं मिलती, हमेशा "वह, एक" वाले रूप में रहती है:
+
+        - **मया सुप्यते** = मैं सोता, सोती हूँ
+        - **अस्माभिः सुप्यते** = हम सोते हैं
+        - **बालकैः हस्यते** = बच्चे हँसते हैं
+        - **मित्रैः क्रीड्यते** = मित्र खेलते हैं
+        - **त्वया कुत्र स्थीयते** = तुम कहाँ ठहरते हो
+
+        इसका नाम भाववाच्य है: वाक्य केवल काम की बात करता है।
+
+        हिन्दी से सावधान: "मुझसे सोया नहीं जाता" का मतलब है कि मैं सो नहीं पाता। **मया न सुप्यते** इतना ही कहता है कि मैं नहीं सोता। "नहीं पाता" के लिए **न शक्नोमि** लिखिए।
+
+        ### शब्द
+        - **आसनम्** = बैठने की जगह, आसन
+        - **अभिदधाति** = कहता है; अधिकतर **अभिधीयते** = कहा जाता है, के रूप में मिलेगा
+        - **प्रार्थना** = प्रार्थना, विनती
+        - **निवेदनम्** = निवेदन
+        - **अनुग्रहः** = कृपा, मेहरबानी
+      en: |
+        ### Where there is no thing at all
+        Sleeping, laughing and sitting have no object. The verb can still take **-यते**. It then agrees with nothing and always keeps the form of "he, one person":
+
+        - **मया सुप्यते** = I sleep
+        - **अस्माभिः सुप्यते** = we sleep
+        - **बालकैः हस्यते** = the children laugh
+        - **मित्रैः क्रीड्यते** = the friends play
+        - **त्वया कुत्र स्थीयते** = where are you staying
+
+        It is called bhāvavācya, the impersonal: the sentence speaks only of the action.
+
+        A warning about Hindi: “मुझसे सोया नहीं जाता” means that I am unable to sleep. **मया न सुप्यते** says no more than that I do not sleep. For "cannot", write **न शक्नोमि**.
+
+        ### Words
+        - **आसनम्** = seat
+        - **अभिदधाति** = says; mostly met as **अभिधीयते** = is said, is called
+        - **प्रार्थना** = prayer, request
+        - **निवेदनम्** = a respectful request or statement
+        - **अनुग्रहः** = favour, kindness
+  - kind: example
+    example:
+      text: "स्वागतम्। आगम्यताम्। इदम् आसनम्, अत्र उपविश्यताम्। जलं पीयताम्। अनन्तरं सर्वं कथ्यताम्।"
+      meaning: {hi: "स्वागत है। आइए। यह आसन है, यहाँ बैठिए। पानी पीजिए। फिर सब बताइए।", en: "Welcome. Please come in. Here is a seat, please sit. Please have some water. Then tell us everything."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश ऐसे ही शुरू होता है। गुरु कहानी सुनाने को कहते हैं, और राजकुमार उत्तर देते हैं। अलग शब्दों में: **राजपुत्रैः उक्तम्, आर्य, कथ्यताम्।** (**राजपुत्रैः** = राजकुमारों ने, **आर्य** = माननीय)
+      en: |
+        This is how the Hitopadeśa sets out. The teacher offers to tell stories, and the princes answer. With the words apart: **राजपुत्रैः उक्तम्, आर्य, कथ्यताम्।** (**राजपुत्रैः** = by the princes, **आर्य** = honoured sir)
+    example:
+      text: "राजपुत्रैरुक्तम्, आर्य, कथ्यताम्।"
+      meaning: {hi: "राजकुमारों ने कहा, \"आर्य, कहिए।\"", en: "The princes said, \"Sir, please tell us.\""}
+      source: {id: dcs, where: "Hitopadeśa 1 (DCS: Hitop, 1, 2.2)"}
+  - kind: exercise
+    exercise:
+      id: C12-1
+      kind: match
+      prompt: {hi: "विनम्र आज्ञा को अर्थ से जोड़िए।", en: "Match the polite request with its meaning."}
+      options: ["**आगम्यताम्**|आइए · please come", "**गम्यताम्**|जाइए · please go", "**आस्यताम्**|बैठिए · please sit", "**श्रूयताम्**|सुनिए · please listen", "**दीयताम्**|दीजिए · please give", "**क्षम्यताम्**|क्षमा कीजिए · please forgive"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**-यताम्** हटाकर धातु देखिए।", en: "Take **-यताम्** away and look at the root."}]
+      skills: [voice.passive, voice.impersonal]
+  - kind: exercise
+    exercise:
+      id: C12-2
+      kind: type_form
+      prompt: {hi: "\"कीजिए\" (विनम्र ढंग से) एक शब्द में लिखिए।", en: "Write \"please do\" (politely) in one word."}
+      show: "क्रियते"
+      answers: ["क्रियताम्"]
+      hints: [{hi: "\"किया जाता है\" को \"किया जाए\" बनाना है। केवल अंत बदलेगा।", en: "Turn \"is done\" into \"let it be done\". Only the ending changes."}]
+      skills: [voice.passive, tense.lot, "word:kf.v8"]
+  - kind: exercise
+    exercise:
+      id: C12-3
+      kind: type_form
+      prompt: {hi: "\"ले जाइए\" लिखिए, जब चीज़ें बहुत हों।", en: "Write \"please take away\" when there are many things."}
+      show: "नीयते"
+      answers: ["नीयन्ताम्"]
+      hints: [{hi: "**लभन्ताम्** जैसा अंत।", en: "The ending is that of **लभन्ताम्**."}]
+      skills: [voice.passive, tense.lot, "word:nI.v1"]
+  - kind: exercise
+    exercise:
+      id: C12-4
+      kind: choose
+      prompt: {hi: "\"हम हँसते हैं\" का भाववाच्य चुनिए।", en: "Choose the impersonal of \"we laugh\"."}
+      options: ["**अस्माभिः हस्यते**", "**वयं हस्यते**", "**अस्माभिः हस्यामहे**"]
+      answers: ["0"]
+      hints: [{hi: "करने वाले तृतीया में हैं, और क्रिया किसी को नहीं गिनती।", en: "The doers are in the instrumental, and the verb counts no one."}]
+      skills: [voice.impersonal, "word:has.v1"]
+  - kind: exercise
+    exercise:
+      id: C12-5
+      kind: fill
+      prompt: {hi: "कृपया इस आसन पर बैठिए।", en: "Please sit on this seat."}
+      show: "कृपया अस्मिन् आसने ___।"
+      answers: ["(आस्यताम्/उपविश्यताम्/स्थीयताम्/उपविशतु/उपविश/उपविशन्तु)"]
+      hints: [{hi: "\"बैठा जाए\" कहिए।", en: "Say \"let there be sitting\"."}]
+      explain: {hi: "सबसे विनम्र **आस्यताम्** या **उपविश्यताम्** है। **उपविशतु** भी ठीक है।", en: "**आस्यताम्** or **उपविश्यताम्** is the most courteous. **उपविशतु** is right too."}
+      skills: [voice.impersonal, "word:Asana.n"]
+  - kind: exercise
+    exercise:
+      id: C12-6
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: कृपया मेरा निवेदन सुनिए।", en: "Build the sentence: Please listen to my request."}
+      options: ["निवेदनम्", "श्रूयताम्", "मम", "कृपया"]
+      answers: ["कृपया मम_निवेदनं श्रूयताम्"]
+      hints: [{hi: "विनती का शब्द आगे, क्रिया अंत में।", en: "The word for \"please\" goes first, the verb last."}]
+      skills: [voice.passive, "word:nivedana.n"]
+  - kind: exercise
+    exercise:
+      id: C12-7
+      kind: fix
+      prompt: {hi: "क्रिया चीज़ से नहीं मिलती। सुधारिए: मेरी बातें सुनिए।", en: "The verb does not agree with the thing. Repair: Please listen to my words."}
+      show: "मम वचनानि श्रूयताम्।"
+      answers: ["मम वचनानि श्रूयन्ताम्", "मम वचनं श्रूयताम्"]
+      hints: [{hi: "बातें कितनी हैं?", en: "How many words are there?"}]
+      skills: [voice.passive, agree.verb]
+  - kind: exercise
+    exercise:
+      id: C12-8
+      kind: fix
+      prompt: {hi: "\"आप\" का रूप क्रिया से मेल नहीं खाता। सुधारिए: आप यहाँ बैठिए।", en: "The form of \"you\" does not suit the verb. Repair: Please sit here."}
+      show: "भवान् अत्र उपविश्यताम्।"
+      answers: ["(भवता/भवत्या) अत्र उपविश्यताम्", "(भवान्/भवती) अत्र उपविशतु"]
+      hints: [{hi: "**-यताम्** के साथ करने वाला किस विभक्ति में रहता है?", en: "With **-यताम्**, which case does the doer take?"}]
+      skills: [voice.impersonal, use.bhavat, case.3.s]
+  - kind: exercise
+    exercise:
+      id: C12-9
+      kind: to_sanskrit
+      prompt: {hi: "भाववाच्य में बदलिए: **बालकाः अत्र क्रीडन्ति**।", en: "Turn into the impersonal: **बालकाः अत्र क्रीडन्ति**."}
+      answers: ["बालकैः अत्र क्रीड्यते"]
+      hints: [{hi: "खेलने वाले बहुत हैं, पर क्रिया अब उन्हें नहीं गिनती।", en: "There are many players, but the verb no longer counts them."}]
+      skills: [voice.impersonal, "word:krIq.v1"]
+  - kind: exercise
+    exercise:
+      id: C12-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "क्षम्यताम्। भवत्या किम् उच्यते? कृपया पुनः कथ्यताम्।"
+      answers: ["hi:क्षमा कीजिए। आप क्या कह रही हैं? कृपया फिर से कहिए।", "hi:माफ़ कीजिए। आप क्या कहती हैं? कृपया दोबारा बताइए।", "en:Forgive me. What are you saying? Please say it again.", "en:Excuse me. What do you say? Please tell me again."]
+      hints: [{hi: "बोलने वाली स्त्री है, और उसे \"आप\" कहा गया है।", en: "The one who speaks is a woman, and she is addressed with the polite \"you\"."}]
+      skills: [voice.passive, use.bhavat, "word:vac.v2"]
+  - kind: exercise
+    exercise:
+      id: C12-11
+      kind: to_sanskrit
+      prompt: {hi: "सब लोग आइए। यह कहानी सुनिए। (विनम्र ढंग से)", en: "Please come, everyone. Please listen to this story. (Politely)"}
+      answers: ["सर्वैः आगम्यताम्। (इयं/एषा) कथा श्रूयताम्", "सर्वैः_जनैः आगम्यताम्। (इयं/एषा) कथा श्रूयताम्", "सर्वे [जनाः] आगच्छन्तु। (इमां/एताम्) कथां शृण्वन्तु"]
+      hints: [{hi: "पहले वाक्य में \"सब के द्वारा\"। दूसरे में कहानी कर्ता है।", en: "In the first sentence, \"by all\". In the second the story is the subject."}]
+      skills: [voice.impersonal, voice.passive, "word:kaTA.n"]
+  - kind: exercise
+    exercise:
+      id: C12-12
+      kind: to_sanskrit
+      prompt: {hi: "भगवान की कृपा से सब कुशल है। (कृपा: इस पाठ का शब्द)", en: "By the grace of God all is well. (For grace, use the word from this lesson.)"}
+      answers: ["भगवतः (अनुग्रहेण/अनुग्रहात्/कृपया) सर्वं कुशलम् [अस्ति]"]
+      hints: [{hi: "\"की\": संबंध। \"से\": यहाँ कारण है।", en: "\"Of God\" shows whose; \"by\" gives the cause."}]
+      skills: ["word:anugraha.n", "word:Bagavat.n", case.3.s]
+  - kind: write
+    text:
+      hi: |
+        आपके घर एक छोटा उत्सव है। एक निमंत्रण लिखिए: कब, कहाँ, किस बात का उत्सव है। अतिथि से क्या करने की विनती है? अंत में कोई एक बात जो केवल आप अपने अतिथियों से कहते हैं।
+      en: |
+        There is a small celebration at your home. Write an invitation: when, where, and what for. What do you ask of your guests? End with one thing that only you would say to them.
+    exercise:
+      id: C12-13
+      kind: free_write
+      prompt: {hi: "पाँच वाक्यों का निमंत्रण लिखिए। **आगम्यताम्** और एक और **-यताम्** वाला रूप ज़रूर आए।", en: "Write an invitation of five sentences. Use **आगम्यताम्** and at least one more form in **-यताम्**."}
+      skills: [voice.passive, voice.impersonal, "word:prArTanA.n"]

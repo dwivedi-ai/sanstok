@@ -1,0 +1,164 @@
+id: A07
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मैं विद्यालय जाता हूँ।" हिन्दी में "विद्यालय" पर कोई चिह्न नहीं, इसलिए मन करता है कि संस्कृत में "में" वाला रूप लगा दें। संस्कृत का ढंग सीधा है: जहाँ पहुँचना है, वह जगह कर्म की तरह **-म्** लेती है।
+
+        - **अहं विद्यालयं गच्छामि** = मैं विद्यालय जाता/जाती हूँ
+        - **सा ग्रामं गच्छति** = वह गाँव जाती है
+
+        **विद्यालये** = विद्यालय में, यानी वहाँ पहले से होना। वह रूप पाठ A09 में आएगा। इसलिए ~~विद्यालये गच्छामि~~ मत लिखिए।
+
+        पुस्तकों में कभी **ग्रामाय गच्छति** = गाँव (के लिए) जाता है, भी मिलेगा। वह भी शुद्ध है। हम **-म्** वाला रूप लिखेंगे।
+      en: |
+        "I go to school." Hindi puts no mark on the place, so one is tempted to use the form that means "in". Sanskrit is direct: the place you are going to takes **-म्**, just like an object.
+
+        - **अहं विद्यालयं गच्छामि** = I go to school
+        - **सा ग्रामं गच्छति** = she goes to the village
+
+        **विद्यालये** = in the school, being there already. That form comes in lesson A09. So do not write ~~विद्यालये गच्छामि~~.
+
+        In books you may also meet **ग्रामाय गच्छति** = goes to the village. That is correct as well. We shall use the form in **-म्**.
+  - kind: explain
+    text:
+      hi: |
+        ### जगहें
+
+        | पुल्लिंग | नपुंसक |
+        |---|---|
+        | **विद्यालयः** (विद्यालय) | **नगरम्** (नगर, शहर) |
+        | **ग्रामः** (गाँव) | **उद्यानम्** (बगीचा) |
+        | **कार्यालयः** (दफ़्तर) | **गृहम्** (घर) |
+        | **आपणः** (दुकान, बाज़ार) | |
+        | **देवालयः** (मंदिर) | |
+
+        ### आना, ले जाना
+
+        - **आगच्छति** = आता है। **गच्छति** के आगे "आ" जुड़ा और दिशा पलट गई।
+        - **नयति** = ले जाता है
+        - **शीघ्रम्** = जल्दी
+        - **प्रतिदिनम्** = रोज़
+      en: |
+        ### Places
+
+        | Masculine | Neuter |
+        |---|---|
+        | **विद्यालयः** (school) | **नगरम्** (town, city) |
+        | **ग्रामः** (village) | **उद्यानम्** (garden, park) |
+        | **कार्यालयः** (office) | **गृहम्** (home) |
+        | **आपणः** (shop, market) | |
+        | **देवालयः** (temple) | |
+
+        ### To come, to take along
+
+        - **आगच्छति** = comes. Put ā before **गच्छति** and the direction turns round.
+        - **नयति** = leads, takes along
+        - **शीघ्रम्** = quickly, soon
+        - **प्रतिदिनम्** = every day
+  - {kind: example, example: {text: "अहं प्रतिदिनं कार्यालयं गच्छामि।", meaning: {hi: "मैं रोज़ दफ़्तर जाता/जाती हूँ।", en: "I go to the office every day."}, composed: true}}
+  - {kind: example, example: {text: "मोहनः शीघ्रं गृहम् आगच्छति।", meaning: {hi: "मोहन जल्दी घर आता है।", en: "Mohana comes home soon."}, composed: true}}
+  - {kind: example, example: {text: "सा बालकम् उद्यानं नयति।", meaning: {hi: "वह लड़के को बगीचे ले जाती है।", en: "She takes the boy to the park."}, composed: true}}
+  - kind: explain
+    text:
+      hi: |
+        अंतिम उदाहरण में **-म्** दो शब्दों पर है: जिसे ले जाते हैं (**बालकम्**), और जहाँ ले जाते हैं (**उद्यानम्**)। दोनों ठीक हैं; ले जाने में दोनों चाहिए।
+      en: |
+        In the last example two words have **-म्**: the one who is taken (**बालकम्**) and the place he is taken to (**उद्यानम्**). Both are right; taking needs both.
+  - kind: exercise
+    exercise:
+      id: A07-1
+      kind: choose
+      prompt: {hi: "\"राधा गाँव जाती है\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"Rādhā goes to the village\"."}
+      options: ["**राधा ग्रामः गच्छति**", "**राधा ग्रामं गच्छति**", "**राधा ग्रामं गच्छामि**"]
+      answers: ["1"]
+      hints: [{hi: "जाने वाली राधा है। गाँव वह जगह है जहाँ पहुँचना है।", en: "Rādhā does the going. The village is where she will arrive."}]
+      skills: [govern.gam]
+  - kind: exercise
+    exercise:
+      id: A07-2
+      kind: match
+      prompt: {hi: "जगह को अर्थ से जोड़िए।", en: "Match each place with its meaning."}
+      options: ["**आपणः**|दुकान, बाज़ार · shop, market", "**उद्यानम्**|बगीचा · garden", "**कार्यालयः**|दफ़्तर · office", "**देवालयः**|मंदिर · temple"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "**-आलयः** का अर्थ है \"घर, स्थान\": देव का, कार्य का।", en: "**-आलयः** means a house or place: of a god, of work."}]
+      skills: ["word:ApaRa.n", "word:udyAna.n"]
+  - kind: exercise
+    exercise:
+      id: A07-3
+      kind: type_form
+      prompt: {hi: "\"जाता है\" से \"आता है\" बनाइए।", en: "Turn \"goes\" into \"comes\"."}
+      show: "गच्छति"
+      answers: ["आगच्छति"]
+      hints: [{hi: "क्रिया के आगे एक स्वर जोड़ना है।", en: "Put one vowel in front of the verb."}]
+      skills: ["word:A-gam.v1"]
+  - kind: exercise
+    exercise:
+      id: A07-4
+      kind: fill
+      prompt: {hi: "मैं शहर जाता/जाती हूँ।", en: "I go to the city."}
+      show: "अहं ___ गच्छामि।"
+      answers: ["नगरं"]
+      hints: [{hi: "शब्द नपुंसक है। अगला अक्षर व्यंजन है, इसलिए बिंदी।", en: "The word is neuter. The next letter is a consonant, so write the dot."}]
+      skills: [govern.gam, "word:nagara.n"]
+  - kind: exercise
+    exercise:
+      id: A07-5
+      kind: fix
+      prompt: {hi: "\"में\" वाला रूप यहाँ ठीक नहीं है। सुधारिए: वह (पुरुष) विद्यालय जाता है।", en: "The form for \"in\" does not belong here. Repair: He goes to school."}
+      show: "सः विद्यालये गच्छति।"
+      answers: ["सः (विद्यालयं/पाठशालां/विद्यालयाय) गच्छति"]
+      hints: [{hi: "जाना है, वहाँ होना नहीं। कर्म वाला चिह्न लगाइए।", en: "This is about going, not about being there. Use the mark of the object."}]
+      explain: {hi: "जाने, आने और ले जाने की क्रियाओं में लक्ष्य द्वितीया में आता है।", en: "With verbs of going, coming and taking, the goal stands in the accusative."}
+      skills: [govern.gam]
+  - kind: exercise
+    exercise:
+      id: A07-6
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: तुम कब घर आते हो?", en: "Build the sentence: When do you come home?"}
+      options: ["आगच्छसि", "गृहम्", "कदा", "त्वम्"]
+      answers: ["कदा त्वं गृहम् आगच्छसि"]
+      hints: [{hi: "प्रश्न का शब्द आगे रखिए।", en: "Put the question word first."}]
+      skills: [syntax.question, tense.lat.2.s, "word:A-gam.v1"]
+  - kind: exercise
+    exercise:
+      id: A07-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "शिक्षकः बालिकां गृहं नयति।"
+      answers: ["hi:शिक्षक लड़की को घर ले जाता है", "hi:शिक्षक लड़की को घर ले जा रहे हैं", "hi:शिक्षक लड़की को घर ले जाते हैं", "en:The teacher takes the girl home", "en:The teacher is taking the girl home"]
+      hints: [{hi: "दो शब्दों पर बिंदी है: एक व्यक्ति है, एक जगह।", en: "Two words carry the dot: one is a person, the other a place."}]
+      skills: ["word:nI.v1", case.2.s]
+  - kind: exercise
+    exercise:
+      id: A07-8
+      kind: to_sanskrit
+      prompt: {hi: "आप (पुरुष) कहाँ जा रहे हैं? मैं बाज़ार जा रहा/रही हूँ।", en: "Where are you (sir) going? I am going to the market."}
+      answers: ["भवान् कुत्र गच्छति। [अहम्] आपणं गच्छामि"]
+      hints: [{hi: "\"आप\" के साथ क्रिया का कौन-सा अंत आता है? \"बाज़ार\" पुल्लिंग है।", en: "Which ending does the verb take with the polite \"you\"? The word for market is masculine."}]
+      skills: [govern.gam, use.bhavat, "word:ApaRa.n"]
+  - kind: exercise
+    exercise:
+      id: A07-9
+      kind: to_sanskrit
+      prompt: {hi: "लड़का जल्दी मंदिर जाता है।", en: "The boy goes quickly to the temple."}
+      answers: ["(बालकः/बालः) शीघ्रं (देवालयं/मन्दिरं/देवालयाय) गच्छति"]
+      hints: [{hi: "\"जल्दी\" का शब्द नहीं बदलता। \"मंदिर\" को लक्ष्य का चिह्न दीजिए।", en: "The word for quickly does not change. Give the temple the mark of the goal."}]
+      skills: [govern.gam, "word:SIGram.ind"]
+  - kind: exercise
+    exercise:
+      id: A07-10
+      kind: to_sanskrit
+      prompt: {hi: "आज मैं दफ़्तर नहीं जाता/जाती। मैं पुस्तक पढ़ता/पढ़ती हूँ।", en: "Today I do not go to the office. I read a book."}
+      answers: ["अद्य [अहं] कार्यालयं न_गच्छामि। [अहं] पुस्तकं पठामि"]
+      hints: [{hi: "दोनों वाक्यों में एक-एक शब्द पर **-म्** है, पर कारण अलग है: एक लक्ष्य है, एक कर्म।", en: "Each sentence has one word with **-म्**, for different reasons: one is a goal, one an object."}]
+      skills: [govern.gam, case.2.s, syntax.negation]
+  - kind: write
+    text:
+      hi: "सोचिए कि आप रोज़ कहाँ जाते हैं, और वहाँ क्या करते हैं।"
+      en: "Think of where you go every day and what you do there."
+    exercise:
+      id: A07-11
+      kind: free_write
+      prompt: {hi: "तीन या चार सच्चे वाक्य: आप कहाँ जाते हैं, कब घर आते हैं, और एक जगह जहाँ आप नहीं जाते।", en: "Three or four true sentences: where you go, when you come home, and one place you do not go to."}
+      skills: [govern.gam, write.day]

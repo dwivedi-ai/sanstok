@@ -1,0 +1,348 @@
+# Rule cards: joining two statements, reported speech, comparison.
+# Source: docs/research_notes/How to write correct Sanskrit/07 sections 5, 6, 7 and 11; 03 section 8.
+- id: clause.relative
+  level: 2
+  title:
+    hi: 'जो … वह: दोनों शब्द लिखिए'
+    en: 'Who … he: write both words'
+  say:
+    hi: 'संस्कृत में “जो” वाला हिस्सा पहले आता है और “वह” वाला बाद में: यः … सः, यत्र … तत्र (जहाँ … वहाँ), यदा
+      … तदा (जब … तब)। हिन्दी का “जो … वह” बिल्कुल यही है।'
+    en: 'Sanskrit puts the “who” part first and answers it with “he”: yaḥ … saḥ. The same goes for yatra … tatra,
+      where … there, and yadā … tadā, when … then. Both words are written.'
+  detail:
+    hi: '“जो कोई” के लिए दोहराइए: यो यः … स सः। बात ज़रूरी न हो, बस जोड़ी गई हो, तो यः की जगह विशेषण या क्रिया से
+      बना शब्द बेहतर है।'
+    en: 'For “whoever” repeat it: yo yaḥ … sa saḥ. If the clause only adds an aside, an adjective or participle
+      is better than yaḥ.'
+  examples:
+    - sa: बुध्धिर् यस्य बलं तस्य
+      hi: जिसकी बुद्धि, उसका बल।
+      en: He who has wit has strength.
+      source: apte §23
+    - sa: यत्र धूमः तत्र अग्निः
+      hi: जहाँ धुआँ, वहाँ आग।
+      en: Where there is smoke, there is fire.
+      composed: true
+  sources: [speijer §451, speijer §452, apte §23, apte §382]
+  see: [agree.relative, clause.condition, clause.time]
+
+- id: clause.condition
+  level: 2
+  title:
+    hi: अगर … तो
+    en: If … then
+  say:
+    hi: '“अगर” के लिए यदि और “तो” के लिए तर्हि या तदा: यदि … तर्हि। चेत् का भी यही अर्थ है, पर वह वाक्य के आगे कभी
+      नहीं आता।'
+    en: “If” is yadi and “then” is tarhi or tadā. cet also means “if”, but it never comes first.
+  detail:
+    hi: सच हो सकने वाली बात में वर्तमान, भविष्य या विधिलिङ् (“हो” वाला रूप) लिख सकते हैं। “नहीं तो” के लिए नो चेत्
+      या अन्यथा।
+    en: For something that may be true use the present, the future or the optative (the may-form). “Otherwise” is
+      no cet or anyathā.
+  examples:
+    - sa: यदि देवो वर्षति तर्हि वयं बहिर् गन्तुं न शक्ष्यामः
+      hi: अगर बारिश होती है, तो हम बाहर नहीं जा सकेंगे।
+      en: If it rains, we shall not be able to go out.
+      source: apte §205
+  wrong:
+    - sa: चेत् देवः वर्षति
+      hi: अगर बारिश होती है (ग़लत)
+      en: if it rains (wrong)
+      composed: true
+  sources: [apte §205, apte §239, apte §412, speijer §484, speijer §485]
+  see: [clause.unreal, order.clitic, tense.vidhilin]
+
+- id: clause.unreal
+  level: 4
+  title:
+    hi: अगर ऐसा हुआ होता …
+    en: If it had been so …
+  say:
+    hi: 'जो बात हुई ही नहीं, उसके लिए दोनों हिस्सों में लृङ् लिखिए: अभविष्यत् … अदास्यत। यह “होता” वाला रूप है:
+      आगे भूतकाल का अ- और बीच में भविष्य का -स्य-।'
+    en: 'For something that did not happen, use the conditional in both parts: abhaviṣyat … adāsyata, “had been
+      … would have been given”. It has the a- of the past in front and the -sya- of the future inside.'
+  examples:
+    - sa: यदि तत् पुस्तकं ग्रन्थालये ऽभविष्यत् तर्हि तद् युष्मभ्यम् अदास्यत
+      hi: वह पुस्तक पुस्तकालय में होती, तो तुम्हें दे दी जाती।
+      en: If that book had been in the library, it would have been given to you.
+      source: apte §240
+  disputed:
+    hi: आप्टे कहते हैं कि झूठी शर्त में विधिलिङ् नहीं चलता, लृङ् ही चाहिए। स्पेयर कहते हैं कि साहित्य में विधिलिङ्
+      भी आता है। लृङ् दोनों को मान्य है।
+    en: Apte says the optative cannot be used for a condition known to be false; only the conditional will do. Speijer
+      says literature uses the optative too. The conditional satisfies both.
+  sources: [sutrapatha 3.3.139, apte §216, apte §240, speijer §347, speijer §489]
+  see: [clause.condition, tense.lrn, "3.3.139"]
+
+- id: clause.purpose
+  level: 3
+  title:
+    hi: इसलिए कि, ताकि
+    en: So that, in order to
+  say:
+    hi: 'एक ही आदमी दोनों काम करे तो -तुम् वाला शब्द सबसे आसान है: पठितुं गच्छति (पढ़ने जाता है)। करने वाले अलग
+      हों तो येन या यथा … तथा लिखिए। चतुर्थी और -अर्थम् भी चलते हैं: पठनार्थम्।'
+    en: 'If the same person does both, the -tum form is easiest: paṭhituṃ gacchati, goes to read. If the doers differ,
+      use yena or yathā … tathā. The dative and -artham also work: paṭhanārtham, for reading.'
+  detail:
+    hi: “कहीं … न हो जाए” के लिए यथा … न या मा + लुङ्।
+    en: For “lest” use yathā … na, or mā with the aorist.
+  examples:
+    - sa: यथा मम मनोरथाः सिद्धिं यान्ति तथानुष्ठीयताम्
+      hi: ऐसा करो कि मेरी इच्छाएँ पूरी हों।
+      en: Act so that my wishes are fulfilled.
+      source: speijer §471
+  sources: [speijer §468, speijer §471, apte §296, sutrapatha 3.3.10]
+  see: [voice.infinitive, clause.result, "2.3.14"]
+
+- id: clause.result
+  level: 4
+  title:
+    hi: इतना … कि
+    en: So … that
+  say:
+    hi: 'सच में हुए नतीजे के लिए तथा … यथा और भूतकाल लिखिए: ऐसी लात मारी कि घड़ा टूट गया। “इतना, ऐसा” के लिए तादृश
+      भी चलता है।'
+    en: 'For a result that really happened, use tathā … yathā with a past verb: gave such a kick that the pot broke.
+      tādṛśa, such, also works.'
+  examples:
+    - sa: तथैव पादप्रहारो दत्तो यथा स घटो भग्नः
+      hi: ऐसी लात मारी कि घड़ा टूट गया।
+      en: He gave such a kick that the pot broke.
+      source: speijer §471
+  sources: [speijer §471, apte §297]
+  see: [clause.purpose]
+
+- id: clause.cause
+  level: 2
+  title:
+    hi: क्योंकि, इसलिए
+    en: Because, therefore
+  say:
+    hi: कारण पहले कहें तो यतः … ततः या यस्मात् … तस्मात्। कारण बाद में कहें तो दूसरे वाक्य में हि या यतः लगाइए।
+      “इसलिए” अकेले तस्मात् या अतः से भी कहते हैं।
+    en: 'Reason first: yataḥ … tataḥ or yasmāt … tasmāt. Reason added after: put hi or yataḥ in the second sentence.
+      “Therefore” on its own is tasmāt or ataḥ.'
+  detail:
+    hi: 'मन की बात कारण हो तो इति: वैदेशिको ऽस्मीति पृच्छामि (परदेसी हूँ, इसलिए पूछता हूँ)।'
+    en: 'When the reason is a thought, iti is enough: vaideśiko ''smīti pṛcchāmi, I ask because I am a stranger
+      here.'
+  examples:
+    - sa: वैदेशिको ऽस्मीति पृच्छामि
+      hi: परदेसी हूँ, इसलिए पूछता हूँ।
+      en: I ask because I am a stranger here.
+      source: apte §256
+  sources: [speijer §465, speijer §443, apte §297, apte §307, apte §256]
+  see: ["2.3.23", clause.iti, order.clitic]
+
+- id: clause.time
+  level: 2
+  title:
+    hi: जब … तब, जब तक … तब तक
+    en: When … then, as long as
+  say:
+    hi: '“जब … तब”: यदा … तदा। “जब तक … तब तक”: यावत् … तावत्। पहले एक काम, फिर उसी का दूसरा काम हो, तो -त्वा सबसे
+      आसान है: भुक्त्वा गच्छति (खाकर जाता है)।'
+    en: 'When … then: yadā … tadā. As long as, until: yāvat … tāvat. If the same person does one thing and then
+      another, the -tvā form is easiest: bhuktvā gacchati, having eaten, he goes.'
+  detail:
+    hi: 'काम करने वाले अलग हों तो सप्तमी वाला ढंग लीजिए: सूर्ये उदिते।'
+    en: 'If the doers differ, use the locative pattern: sūrye udite, when the sun had risen.'
+  examples:
+    - sa: रथं स्थापय यावद् अवतरामि
+      hi: मैं उतरता हूँ, तब तक रथ रोको।
+      en: Hold the chariot while I get down.
+      source: speijer §478
+  sources: [apte §299, apte §300, speijer §473, speijer §476]
+  see: [voice.absolutive, voice.absolute, clause.relative]
+
+- id: clause.concession
+  level: 3
+  title:
+    hi: यद्यपि … तथापि
+    en: Although … yet
+  say:
+    hi: “हालाँकि … फिर भी” के लिए यद्य् अपि … तथापि। क्रिया से बने शब्द के बाद अपि से भी यही अर्थ आता है। किसी की
+      परवाह न करना हो, तो षष्ठी वाला ढंग।
+    en: For “although … yet” use yady api … tathāpi. A participle followed by api says the same. For “in spite of
+      someone” use the genitive pattern.
+  examples:
+    - sa: पश्यतो बकमूर्खस्य नकुलैर् भक्षिताः सुताः
+      hi: मूर्ख बगुला देखता रहा और नेवले उसके बच्चे खा गए।
+      en: The mongooses ate the young of the foolish heron before its very eyes.
+      source: speijer §483
+  sources: [speijer §483, apte §247, apte §265, kashika 2.3.38]
+  see: ["2.3.38", clause.condition]
+
+- id: clause.iti
+  level: 2
+  title:
+    hi: 'उसने कहा कि …: असली शब्द + इति'
+    en: 'He said that …: the real words + iti'
+  say:
+    hi: 'संस्कृत में बोलने वाले के असली शब्द ज्यों के त्यों लिखकर उनके बाद इति लगाते हैं: “मैं जाता हूँ” इति सः
+      वदति। हिन्दी का “कि” आगे आता है, संस्कृत का इति पीछे।'
+    en: 'Sanskrit gives the speaker''s own words unchanged and puts iti after them: “I go” iti saḥ vadati, he says
+      that he goes. English changes “I” to “he”; Sanskrit does not.'
+  detail:
+    hi: 'सोच, इच्छा और कारण भी इति से बताते हैं। इति के साथ नाम प्रथमा में रहता है: अवैमि चैनाम् अनघेति।'
+    en: 'Thoughts, wishes and reasons take iti too. With iti a name stays in the nominative: avaimi cainām anagheti,
+      I know her to be blameless.'
+  examples:
+    - sa: आगमिष्यामीत्य् अवादीः
+      hi: तुमने कहा था कि आऊँगा।
+      en: You said you would come.
+      source: speijer §492
+    - sa: न मां कश्चित् पश्यतीति चिन्तयति
+      hi: वह सोचता है कि उसे कोई नहीं देखता।
+      en: He thinks nobody sees him.
+      source: speijer §492
+  sources: [speijer §492, speijer §493, speijer §495, apte §255]
+  see: [clause.cause, hindi.ki]
+
+- id: compare.two
+  level: 2
+  title:
+    hi: 'इससे बड़ा: -तर + पञ्चमी'
+    en: 'Bigger than this: -tara + ablative'
+  say:
+    hi: 'दो में से एक को ज़्यादा बताना हो, तो विशेषण में -तर जोड़िए और जिससे तुलना हो उसे पञ्चमी में रखिए: रामात्
+      श्यामः उच्चतरः। हिन्दी का “उच्चतर” यही है।'
+    en: 'To say that one of two is more, add -tara to the adjective and put the one compared in the ablative: rāmāt
+      śyāmaḥ uccataraḥ, Shyama is taller than Rama.'
+  detail:
+    hi: 'कुछ शब्दों में दूसरा अन्त लगता है: लघीयस् (और हल्का), गरीयस् (और भारी), ज्यायस् (और बड़ा)। शक हो तो -तर
+      हमेशा सुरक्षित है।'
+    en: 'Some words use another ending: laghīyas, lighter; garīyas, heavier; jyāyas, older. When in doubt -tara
+      is always safe.'
+  examples:
+    - sa: रामात् श्यामः लघुतरः
+      hi: श्याम राम से हल्का है।
+      en: Shyama is lighter than Rama.
+      composed: true
+  wrong:
+    - sa: रामेण श्यामः लघुतरः
+      hi: श्याम राम से हल्का है (ग़लत)
+      en: Shyama is lighter than Rama (wrong)
+      composed: true
+  sources: [kashika 2.3.42, sutrapatha 5.3.57, kale §887, speijer §244]
+  see: ["2.3.42", "5.3.57", compare.many, hindi.se]
+
+- id: compare.many
+  level: 2
+  title:
+    hi: 'सबसे बड़ा: -तम + षष्ठी'
+    en: 'The biggest of all: -tama + genitive'
+  say:
+    hi: 'तीन या ज़्यादा में सबसे ज़्यादा बताना हो, तो -तम जोड़िए और समूह को षष्ठी या सप्तमी के बहुवचन में रखिए:
+      बालकानां लघुतमः। अच्छे शब्द अपने हैं: श्रेष्ठ (सबसे अच्छा), ज्येष्ठ (सबसे बड़ा)।'
+    en: 'For the most of three or more, add -tama and put the group in the genitive or locative plural: bālakānāṃ
+      laghutamaḥ, the lightest of the boys. Common words have their own forms: śreṣṭha, best; jyeṣṭha, eldest.'
+  examples:
+    - sa: नृणां ब्राह्मणः श्रेष्ठः
+      hi: मनुष्यों में ब्राह्मण श्रेष्ठ है।
+      en: The brahmin is best among men.
+      source: kaumudi 2.3.41
+  sources: [kaumudi 2.3.41, sutrapatha 5.3.55, kale §888]
+  see: ["2.3.41", "5.3.55", compare.two]
+
+- id: compare.like
+  level: 2
+  title:
+    hi: 'जैसा, की तरह: इव'
+    en: 'Like, as: iva'
+  say:
+    hi: '“की तरह” के लिए इव जिस चीज़ से तुलना हो उसके ठीक बाद आता है: चन्द्र इव मुखम् (चाँद जैसा मुँह)। दोनों नाम
+      एक ही विभक्ति में रहते हैं। पूरे वाक्यों की तुलना में यथा … तथा।'
+    en: 'For “like”, iva goes right after the thing compared to: candra iva mukham, a face like the moon. Both nouns
+      stand in the same case. To compare whole statements use yathā … tathā.'
+  examples:
+    - sa: यथा वृक्षस् तथा फलम्
+      hi: जैसा पेड़, वैसा फल।
+      en: As the tree, so the fruit.
+      source: speijer §470
+  sources: [speijer §430, apte §257, speijer §470, apte §297]
+  see: ["2.3.72", clause.relative]
+
+- id: compare.varam
+  level: 4
+  title:
+    hi: बेहतर है … न कि
+    en: Better … than
+  say:
+    hi: “यह बेहतर है, वह नहीं” के लिए वरं … न। दोनों चीज़ें प्रथमा में रहती हैं।
+    en: For “better this than that” use varaṃ … na. Both things stand in the nominative.
+  examples:
+    - sa: वरं प्राणत्यागो न पुनर् अधमानाम् उपगमः
+      hi: नीचों के पास जाने से प्राण छोड़ना अच्छा।
+      en: Better to give up life than to go to base people.
+      source: apte §301
+  sources: [apte §301, speijer §250]
+  see: [compare.two]
+
+- id: "5.3.55"
+  level: 3
+  title:
+    hi: 'बहुतों में सबसे: -तम, -इष्ठ'
+    en: 'Most of many: -tama, -iṣṭha'
+  sutra: अतिशायने तमबिष्ठनौ
+  say:
+    hi: 'सबसे ज़्यादा के लिए विशेषण में -तम या -इष्ठ जोड़ते हैं: लघुतमः, लघिष्ठः (सबसे हल्का)। -इष्ठ गुण बताने वाले
+      शब्दों में ही लगता है।'
+    en: 'For “most” add -tama or -iṣṭha: laghutamaḥ, laghiṣṭhaḥ, lightest. -iṣṭha is only for words of quality.'
+  examples:
+    - sa: लघिष्ठः
+      hi: सबसे हल्का
+      en: lightest
+      source: kaumudi 5.3.55
+  sources: [kaumudi 5.3.55, sutrapatha 5.3.58]
+  see: [compare.many, "5.3.57"]
+  covers: ["5.3.58", "6.3.43"]
+
+- id: "5.3.57"
+  level: 3
+  title:
+    hi: 'दो में ज़्यादा: -तर, -ईयस्'
+    en: 'More of two: -tara, -īyas'
+  sutra: द्विवचनविभज्योपपदे तरबीयसुनौ
+  say:
+    hi: 'दो में से एक को ज़्यादा बताने के लिए -तर या -ईयस् जोड़ते हैं: लघुतरः, लघीयान् (और हल्का)।'
+    en: 'For “more” of two add -tara or -īyas: laghutaraḥ, laghīyān, lighter.'
+  detail:
+    hi: 'कुछ शब्द अपना रूप बदलते हैं: गुरु से गरीयान्, बहु से भूयान्, प्रशस्य (अच्छा) से श्रेयान्, वृद्ध (बूढ़ा)
+      से ज्यायान्।'
+    en: 'Some words change their stem: guru, heavy, gives garīyān; bahu, much, bhūyān; praśasya, good, śreyān; vṛddha,
+      old, jyāyān.'
+  examples:
+    - sa: लघीयान्
+      hi: और हल्का
+      en: lighter
+      source: kaumudi 5.3.57
+  sources: [kaumudi 5.3.57, sutrapatha 5.3.60, sutrapatha 5.3.61, sutrapatha 5.3.62, sutrapatha 6.4.157, sutrapatha
+      6.4.158]
+  see: [compare.two, "5.3.55"]
+  covers: ["5.3.60", "5.3.61", "5.3.62", "5.3.63", "5.3.64", "5.3.65", "6.4.155", "6.4.156", "6.4.157", "6.4.158",
+    "6.4.159", "6.4.160", "6.4.161", "6.4.163"]
+
+- id: "3.3.139"
+  level: 4
+  title:
+    hi: न हुई शर्त में लृङ्
+    en: The conditional for what did not happen
+  sutra: लिङ्निमित्ते लृङ् क्रियातिपत्तौ
+  say:
+    hi: 'काम न हो पाने की बात हो और शर्त जुड़ी हो, तो लृङ् आता है: आगे अ-, बीच में -स्य-, अन्त में भूतकाल वाले टुकड़े:
+      अभविष्यत् (होता)।'
+    en: 'When something did not come about and it hangs on a condition, use the conditional: a- in front, -sya-
+      inside, past endings: abhaviṣyat, would have been.'
+  examples:
+    - sa: यदि तत् पुस्तकं ग्रन्थालये ऽभविष्यत् तर्हि तद् युष्मभ्यम् अदास्यत
+      hi: वह पुस्तक पुस्तकालय में होती, तो तुम्हें दे दी जाती।
+      en: If that book had been in the library, it would have been given to you.
+      source: apte §240
+  sources: [sutrapatha 3.3.139, sutrapatha 3.3.140, apte §216]
+  see: [clause.unreal, tense.lrn]
+  covers: ["3.3.140"]

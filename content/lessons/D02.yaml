@@ -1,0 +1,246 @@
+id: D02
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब व्यंजन। **व्यञ्जनम्** = व्यंजन। **वर्गः** = वर्ग, जैसे क से ङ तक के पाँच अक्षर। शब्द के अंत में मुख्यतः त्, न्, म् और कभी क् आता है, इसलिए तालिका छोटी है।
+
+        | अंत | अगली ध्वनि | फल | अलग | जुड़ा |
+        |---|---|---|---|---|
+        | **-त्** | स्वर, ग द ब य र व | **-द्-** | **तत् एव** | **तदेव** |
+        | **-त्** | न, म | **-न्-** | **तत् न** | **तन्न** |
+        | **-त्** | च, छ | **-च्-** | **तत् च** | **तच्च** |
+        | **-त्** | ज | **-ज्-** | **तत् जलम्** | **तज्जलम्** |
+        | **-त्** | ल | **-ल्-** | **तत् लिखति** | **तल्लिखति** |
+        | **-त्** | श | **-च्छ-** | **तत् श्रुत्वा** | **तच्छ्रुत्वा** |
+        | **-क्** | स्वर, ग द ब य र व | **-ग्-** | **वाक् एव** | **वागेव** |
+
+        सूत्र एक ही है: अंतिम ध्वनि अगली ध्वनि के पास खिसक जाती है।
+      en: |
+        Now the consonants. **व्यञ्जनम्** = a consonant. **वर्गः** = a group, such as the five letters from k to ṅ. A word mostly ends in t, n, m, sometimes in k, so the table is short.
+
+        | End | Next sound | Result | Apart | Joined |
+        |---|---|---|---|---|
+        | **-त्** | a vowel, g d b y r v | **-द्-** | **तत् एव** | **तदेव** |
+        | **-त्** | n, m | **-न्-** | **तत् न** | **तन्न** |
+        | **-त्** | c, ch | **-च्-** | **तत् च** | **तच्च** |
+        | **-त्** | j | **-ज्-** | **तत् जलम्** | **तज्जलम्** |
+        | **-त्** | l | **-ल्-** | **तत् लिखति** | **तल्लिखति** |
+        | **-त्** | ś | **-च्छ-** | **तत् श्रुत्वा** | **तच्छ्रुत्वा** |
+        | **-क्** | a vowel, g d b y r v | **-ग्-** | **वाक् एव** | **वागेव** |
+
+        One idea runs through it: the last sound slides toward the next one.
+  - kind: explain
+    text:
+      hi: |
+        ### न् के तीन व्यवहार
+
+        | कब | फल | अलग | जुड़ा |
+        |---|---|---|---|
+        | पहले ह्रस्व स्वर, आगे कोई स्वर | न् दो बार | **तस्मिन् एव** | **तस्मिन्नेव** |
+        | आगे च | **-ंश्च** | **तान् च** | **तांश्च** |
+        | आगे त | **-ंस्त** | **तान् तत्र** | **तांस्तत्र** |
+
+        बाकी अधिकतर ध्वनियों से पहले न् वैसा ही रहता है: **तान् पश्यति**। ज और श से पहले वह ञ् बनता है: **तान् जनान्** से **ताञ्जनान्**।
+
+        म् आप जानते हैं: व्यंजन से पहले ं, स्वर से पहले सीधा जुड़ता है: **सत्यम् एव** से **सत्यमेव**।
+      en: |
+        ### Three habits of n
+
+        | When | Result | Apart | Joined |
+        |---|---|---|---|
+        | a short vowel before it, any vowel after it | n is doubled | **तस्मिन् एव** | **तस्मिन्नेव** |
+        | c follows | **-ंश्च** | **तान् च** | **तांश्च** |
+        | t follows | **-ंस्त** | **तान् तत्र** | **तांस्तत्र** |
+
+        Before most other sounds n stays as it is: **तान् पश्यति**. Before j and ś it becomes ñ: **तान् जनान्** gives **ताञ्जनान्**.
+
+        You know m already: a dot before a consonant, and simply joined before a vowel: **सत्यम् एव** gives **सत्यमेव**.
+  - kind: explain
+    text:
+      hi: |
+        ### कहाँ जोड़ना है, कहाँ नहीं
+
+        **पदम्** = पद, वाक्य में आया पूरा शब्द। **पाठकः** = पाठक।
+
+        | जगह | जोड़ें? |
+        |---|---|
+        | एक पद के भीतर, उपसर्ग और क्रिया के बीच, समास के भीतर | हमेशा। न जोड़ना अशुद्ध है |
+        | गद्य में दो पदों के बीच | आपकी इच्छा। दोनों शुद्ध हैं |
+        | श्लोक की आधी पंक्ति के भीतर | हाँ, यही अपेक्षा रहती है |
+        | जहाँ आप रुकते हैं | कभी नहीं। **विरामः** = ठहराव |
+
+        ### जो कभी नहीं जुड़ते
+
+        द्विवचन का ई, ऊ, ए अगले स्वर से नहीं मिलता। ऐसे स्वर को **प्रगृह्यम्** = प्रगृह्य (अलग रखा हुआ) कहते हैं: **फले अत्र** = दो फल यहाँ; **कवी आगतौ** = दो कवि आए। पर **वनेऽत्र** = यहाँ वन में, जुड़ जाता है, क्योंकि वह एकवचन है।
+
+        ### मेरी सलाह
+
+        1. कच्चा लेख और सिखाने वाला लेख अलग पदों में लिखिए।
+        2. पूरा हुआ साहित्यिक लेख उतनी दूर तक जोड़िए, जितना एक साँस में बोला जाता है।
+        3. साथ में अलग पदों वाली प्रति भी रखिए। दूर का पाठक आपको धन्यवाद देगा।
+
+        लिखने में जगह तब छोड़िए जब पद स्वर, ं या ः पर समाप्त हो। बाकी पद अगले पद से सटाकर लिखे जाते हैं: **तदेव सत्यम्**। वाक्य के अंत में ।, श्लोक के अंत में ॥।
+      en: |
+        ### Where to join and where not
+
+        **पदम्** = a finished word as it stands in a sentence. **पाठकः** = a reader.
+
+        | Place | Join? |
+        |---|---|
+        | inside one word, between prefix and verb, inside a compound | always; leaving it out is an error |
+        | between two words of prose | as you wish; both are correct |
+        | within half a verse | yes, it is expected |
+        | where you pause | never. **विरामः** = a pause |
+
+        ### What never joins
+
+        The ī, ū and e of a dual do not combine with the next vowel. Such a vowel is called **प्रगृह्यम्** = held apart: **फले अत्र** = two fruits here; **कवी आगतौ** = two poets came. But **वनेऽत्र** = here in the forest, does join, because it is a singular.
+
+        ### My advice
+
+        1. Keep drafts and teaching texts in separate words.
+        2. Join a finished literary piece as far as you would speak in one breath.
+        3. Keep a word-separated copy beside it. A distant reader will thank you.
+
+        In writing, leave a space after a word that ends in a vowel, ं or ः. Other words are written together with the next: **तदेव सत्यम्**. A sentence ends with ।, a verse with ॥.
+  - kind: read
+    text:
+      hi: |
+        तैत्तिरीय उपनिषद् में गुरु विदा होते शिष्य से कहते हैं। (**प्रमदितव्यम्** = लापरवाही करनी चाहिए; **न** के साथ: चूकना नहीं है)
+
+        अलग पद: **सत्यात् न प्रमदितव्यम्। धर्मात् न प्रमदितव्यम्। कुशलात् न प्रमदितव्यम्।**
+
+        **धर्मः** = धर्म, सही आचरण। ढाँचा एक है, केवल पहला शब्द बदलता है। और हर बार त् का न् हुआ है।
+      en: |
+        In the Taittirīya Upaniṣad a teacher speaks to a student who is leaving. (**प्रमदितव्यम्** = one should be careless; with **न**: one must not swerve)
+
+        Words apart: **सत्यात् न प्रमदितव्यम्। धर्मात् न प्रमदितव्यम्। कुशलात् न प्रमदितव्यम्।**
+
+        **धर्मः** = dharma, right conduct. The frame is one and only the first word changes. And each time t has become n.
+    example:
+      text: "सत्यान्न प्रमदितव्यम्। धर्मान्न प्रमदितव्यम्। कुशलान्न प्रमदितव्यम्।"
+      meaning: {hi: "सत्य से नहीं चूकना। धर्म से नहीं चूकना। भलाई से नहीं चूकना।", en: "Do not swerve from truth. Do not swerve from what is right. Do not swerve from what is good."}
+      source: {id: dcs, where: "Taittirīyopaniṣad 1.11"}
+  - {kind: rule, rule: sandhi.when}
+  - kind: exercise
+    exercise:
+      id: D02-1
+      kind: match
+      prompt: {hi: "जुड़े रूप को अलग पदों से मिलाइए।", en: "Match each joined form with its separate words."}
+      options: ["**तदेव**|तत् + एव", "**तच्च**|तत् + च", "**तन्न**|तत् + न", "**वागेव**|वाक् + एव", "**तांश्च**|तान् + च"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "अगले पद की पहली ध्वनि ने पिछली ध्वनि को अपने जैसा बनाया है।", en: "The first sound of the next word has pulled the last sound toward itself."}]
+      skills: [sandhi.read.consonant, sandhi.write.consonant]
+  - kind: exercise
+    exercise:
+      id: D02-2
+      kind: choose
+      prompt: {hi: "किस जोड़ी को जोड़ना मना है? एक चुनिए।", en: "Which pair must not be joined? Choose one."}
+      options: ["**फले** (दो फल · two fruits) + **अत्र**", "**वने** (वन में · in the forest) + **अत्र**", "**कवी** (दो कवि · two poets) + **आगतौ**", "**नदी** (एक · one river) + **अत्र**"]
+      answers: ["0", "2"]
+      hints: [{hi: "दो की गिनती कहाँ है?", en: "Where are there exactly two?"}]
+      skills: [sandhi.when]
+  - kind: exercise
+    exercise:
+      id: D02-3
+      kind: choose
+      prompt: {hi: "किस जगह जोड़ने में कोई छूट नहीं? एक चुनिए।", en: "In which place is joining not optional? Choose one."}
+      options: ["उपसर्ग और क्रिया के बीच · between prefix and verb", "गद्य के दो पदों के बीच · between two words of prose", "समास के भीतर · inside a compound", "एक वाक्य के अंत और अगले के आरंभ में · across two sentences"]
+      answers: ["0", "2"]
+      hints: [{hi: "जहाँ दो टुकड़े मिलकर एक पद बनते हैं।", en: "Look for two pieces that make up one word."}]
+      skills: [sandhi.when]
+  - kind: exercise
+    exercise:
+      id: D02-4
+      kind: type_form
+      prompt: {hi: "दोनों पद जोड़िए।", en: "Join the two words."}
+      show: "जगत् इदम्"
+      answers: ["जगदिदम्"]
+      hints: [{hi: "आगे स्वर है। त् का घोष साथी कौन है?", en: "A vowel follows. Which is the voiced partner of t?"}]
+      skills: [sandhi.write.consonant, "word:jagat.n"]
+  - kind: exercise
+    exercise:
+      id: D02-5
+      kind: type_form
+      prompt: {hi: "दोनों पद जोड़िए: “उस ही दिन” में “उस ही”।", en: "Join the two words for “in that very (place, day)”."}
+      show: "तस्मिन् एव"
+      answers: ["तस्मिन्नेव"]
+      hints: [{hi: "न् से पहले छोटी इ है और आगे स्वर। अब न् कितनी बार?", en: "A short i stands before n, and a vowel after it. How many times is n written now?"}]
+      skills: [sandhi.write.consonant]
+  - kind: exercise
+    exercise:
+      id: D02-6
+      kind: type_form
+      prompt: {hi: "दोनों पद जोड़िए: “यह सुनकर”।", en: "Join the two words: “having heard this”."}
+      show: "एतत् श्रुत्वा"
+      answers: ["एतच्छ्रुत्वा", "एतच्श्रुत्वा"]
+      hints: [{hi: "दोनों ध्वनियाँ बदलती हैं: त् भी और श् भी।", en: "Both sounds change, the t and the ś."}]
+      explain: {hi: "छपी पुस्तकों में लगभग हमेशा छ ही मिलता है, इसलिए वही लिखिए।", en: "Printed books almost always have ch here, so write that."}
+      skills: [sandhi.write.consonant]
+  - kind: exercise
+    exercise:
+      id: D02-7
+      kind: fix
+      prompt: {hi: "एक मेल गलत है। सुधारिए: माता को और गुरुओं को प्रणाम करता/करती हूँ।", en: "One join is wrong. Repair: I bow to my mother and to my teachers."}
+      show: "मातरं गुरून्च नमामि।"
+      answers: ["मातरं_गुरूंश्च नमामि", "मातरं_गुरून्_च नमामि"]
+      hints: [{hi: "न् के आगे च आया है। उसे अकेला न छोड़ें, बीच में एक ध्वनि आती है।", en: "c follows n. A sound slips in between them."}]
+      skills: [sandhi.write.consonant, stem.u-m]
+  - kind: exercise
+    exercise:
+      id: D02-8
+      kind: fix
+      prompt: {hi: "यहाँ जोड़ना मना था। सुधारिए: यहाँ दो कवि आए।", en: "Here joining was forbidden. Repair: Two poets came here."}
+      show: "कव्यत्रागतौ।"
+      answers: ["कवी_अत्रागतौ", "कवी अत्र आगतौ", "अत्र_कवी_आगतौ"]
+      hints: [{hi: "**आगतौ** बता रहा है कि कवि कितने हैं।", en: "**आगतौ** tells you how many poets there are."}]
+      explain: {hi: "द्विवचन का ई प्रगृह्य है। इसलिए दो स्वर पास-पास रह जाते हैं और यही शुद्ध है।", en: "The ī of a dual is held apart. Two vowels stay side by side, and that is correct."}
+      skills: [sandhi.when, case.1.d]
+  - kind: exercise
+    exercise:
+      id: D02-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "तद्वचनं श्रुत्वा राजा तूष्णीमभवत्।"
+      answers: ["hi:वह बात सुनकर राजा चुप हो गया", "hi:वह वचन सुनकर राजा चुप हो गए", "en:On hearing those words the king fell silent", "en:Having heard that, the king became silent"]
+      hints: [{hi: "पहला टुकड़ा **तत्** और **वचनम्** से बना है।", en: "The first piece is made of **तत्** and **वचनम्**."}]
+      skills: [sandhi.read.consonant, "word:tUzRIm.ind"]
+  - kind: exercise
+    exercise:
+      id: D02-10
+      kind: to_sanskrit
+      prompt: {hi: "जोड़कर लिखिए: वही सच है।", en: "Write with the words joined: That alone is true."}
+      answers: ["तदेव_सत्यम्", "तदेव_सत्यमस्ति", "सत्यं_तदेव"]
+      hints: [{hi: "“ही” अपने शब्द के ठीक बाद आता है, और यहाँ उससे जुड़ जाता है।", en: "The word for “alone” comes right after the word it stresses, and here it joins it."}]
+      skills: [sandhi.write.consonant, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: D02-11
+      kind: to_sanskrit
+      prompt: {hi: "जोड़कर लिखिए: सच से नहीं डरना चाहिए। (**भेतव्यम्** = डरना चाहिए)", en: "Write with the words joined: One should not fear the truth. (**भेतव्यम्** = one should fear)"}
+      answers: ["सत्यान्न_भेतव्यम्", "न_सत्याद्भेतव्यम्", "न_भेतव्यं सत्यात्"]
+      hints: [{hi: "जिससे डरते हैं वह पंचमी में आता है। फिर ऊपर के उपनिषद् के वाक्य का मेल देखिए।", en: "What one fears stands in the ablative. Then look at the join in the lines from the Upaniṣad."}]
+      explain: {hi: "डरने की क्रिया पंचमी लेती है: **सत्यात्**। यही ढाँचा आपने अभी उपनिषद् से लिया।", en: "The verb of fearing takes the ablative: **सत्यात्**. You have just borrowed a frame from the Upaniṣad."}
+      skills: [sandhi.write.consonant, case.5.s, krt.tavya]
+  - kind: write
+    text:
+      hi: |
+        आप किन तीन बातों से कभी नहीं चूकना चाहते? उपनिषद् का ढाँचा लीजिए: **… न प्रमदितव्यम्**। पहला शब्द हर बार आपका अपना, पंचमी में। चौथा वाक्य अपने ढंग का लिखिए और बताइए क्यों।
+
+        फिर जाँचिए:
+        - वाक्यों के बीच दण्ड है, और उसके पार कुछ जुड़ा नहीं?
+        - हर त्, न्, म् ने अगली ध्वनि की बात मानी?
+        - अलग पदों वाली प्रति भी लिखी?
+      en: |
+        Which three things do you never want to swerve from? Take the frame of the Upaniṣad: **… न प्रमदितव्यम्**. The first word is your own each time, in the ablative. Make the fourth sentence in your own way and say why.
+
+        Then check:
+        - Is there a daṇḍa between sentences, with nothing joined across it?
+        - Has every t, n and m listened to the next sound?
+        - Did you write the word-separated copy as well?
+    exercise:
+      id: D02-12
+      kind: free_write
+      prompt: {hi: "चार वाक्य, जुड़े हुए, और नीचे उनकी अलग पदों वाली प्रति।", en: "Four sentences, joined, with a word-separated copy below."}
+      skills: [sandhi.write.consonant, sandhi.when, script.punctuation]

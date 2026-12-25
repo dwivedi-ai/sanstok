@@ -1,0 +1,7 @@
+.under { margin: 0.5rem 0 1.625rem; color: var(--secondary); }
+.charts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.625rem; }
+.below { margin-top: 2.375rem; }
+.none { padding: 0.75rem 0; color: var(--secondary); }
+.below :global(.heading) { margin-bottom: 1rem; }
+@media (max-width: 1099px) { .charts { gap: 1rem; } }
+@media (max-width: 899px) { .charts { grid-template-columns: minmax(0, 1fr); gap: 0.75rem; } .below { margin-top: 1.625rem; } }

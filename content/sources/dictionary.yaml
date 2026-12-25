@@ -1,0 +1,21 @@
+# Sources of the dictionary: what each is, where it comes from and on what terms.
+dcs_lookup:
+  label: "Oliver Hellwig, Digital Corpus of Sanskrit (DCS), word list and sense annotations, 2010–2024"
+  url: https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/lookup
+  licence: CC BY 4.0
+wiktionary:
+  label: "English Wiktionary, Sanskrit and Hindi entries and translation tables (extracted by wiktextract, kaikki.org)"
+  url: https://en.wiktionary.org/wiki/Category:Sanskrit_lemmas
+  licence: CC BY-SA 4.0
+vaidya:
+  label: "L. R. Vaidya, The Standard Sanskrit-English Dictionary, 1889 (digitised by the Cologne Digital Sanskrit Lexicon)"
+  url: https://github.com/sanskrit-lexicon/csl-orig/tree/main/v02/lrv
+  licence: GNU GPL 3.0
+ashtadhyayi:
+  label: "ashtadhyayi.com, list of verbal roots with meanings"
+  url: https://github.com/ashtadhyayi-com/data/tree/master/dhatu
+  licence: Free to use with credit
+vidyut_kosha:
+  label: "Vidyut Kosha by the Ambuda project, used to propose words for a form"
+  url: https://github.com/ambuda-org/vidyut
+  licence: MIT

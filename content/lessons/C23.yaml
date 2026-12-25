@@ -1,0 +1,221 @@
+id: C23
+steps:
+  - kind: explain
+    text:
+      hi: |
+        आप पहले से कई समास बोलते हैं: **देवालयः**, **सूर्योदयः**, **समाचारपत्रम्**। हर एक दो शब्दों का जोड़ है। दो शब्द मिलकर एक हो जाएँ, यही **समासः** = समास है। उसे फिर अलग करके दिखाना **विग्रहः** = विग्रह है।
+
+        **राज्ञः पुत्रः** = राजा का पुत्र → **राजपुत्रः**
+        **नीलं कमलम्** = नीला कमल → **नीलकमलम्**
+
+        नियम छोटा है:
+
+        1. पहला शब्द अपनी विभक्ति उतार देता है।
+        2. आख़िरी शब्द ही विभक्ति, वचन और लिंग दिखाता है: **राजपुत्रस्य**, **राजपुत्राः**; **राजकन्या** स्त्रीलिंग, क्योंकि **कन्या** स्त्रीलिंग है।
+        3. अर्थ का मुख्य शब्द भी आख़िरी है: **राजपुत्रः** पुत्र है, राजा नहीं।
+
+        पहले शब्द में **-अन्** और **-इन्** वाले न् छोड़ देते हैं, और **महत्** का **महा-** हो जाता है:
+
+        | अलग | जुड़ा | |
+        |---|---|---|
+        | **नद्याः तीरम्** | **नदीतीरम्** | नदी का किनारा |
+        | **राज्ञः कन्या** | **राजकन्या** | राजा की बेटी |
+        | **विद्यार्थिनः धर्मः** | **विद्यार्थिधर्मः** | विद्यार्थी का धर्म |
+        | **महान् वृक्षः** | **महावृक्षः** | बड़ा पेड़ |
+        | **महान् राजा** | **महाराजः** | महाराज |
+
+        **राजन्** आख़िर में आए तो **-राजः** बनकर **बालकः** जैसा चलता है: **महाराजस्य**, **महाराजेन**।
+      en: |
+        You have already used several compounds: **देवालयः**, **सूर्योदयः**, **समाचारपत्रम्**. Each is made of two words. When two words become one, that is **समासः** = a compound. Taking it apart again is **विग्रहः** = analysis.
+
+        **राज्ञः पुत्रः** = the king's son → **राजपुत्रः**
+        **नीलं कमलम्** = a blue lotus → **नीलकमलम्**
+
+        The rule is short:
+
+        1. The first word takes off its case ending.
+        2. Only the last word shows case, number and gender: **राजपुत्रस्य**, **राजपुत्राः**; **राजकन्या** is feminine because **कन्या** is.
+        3. The last word also carries the main meaning: a **राजपुत्रः** is a son, not a king.
+
+        As first members, words in **-अन्** and **-इन्** drop their n, and **महत्** becomes **महा-**:
+
+        | apart | joined | |
+        |---|---|---|
+        | **नद्याः तीरम्** | **नदीतीरम्** | river bank |
+        | **राज्ञः कन्या** | **राजकन्या** | king's daughter |
+        | **विद्यार्थिनः धर्मः** | **विद्यार्थिधर्मः** | a student's duty |
+        | **महान् वृक्षः** | **महावृक्षः** | great tree |
+        | **महान् राजा** | **महाराजः** | great king |
+
+        When **राजन्** comes last, it becomes **-राजः** and runs like **बालकः**: **महाराजस्य**, **महाराजेन**.
+  - kind: explain
+    text:
+      hi: |
+        ### दो परिवार
+        - **राजपुत्रः**: पहला शब्द दूसरे से किसी विभक्ति का रिश्ता रखता है: राजा का पुत्र, विद्या के लिए, चोर से डर। इसका नाम तत्पुरुष है।
+        - **नीलकमलम्**: दोनों एक ही चीज़ की बात करते हैं, कमल ही नीला है। इसका नाम कर्मधारय है।
+
+        "के लिए" का एक बहुत काम का समास है **-अर्थम्**: **विद्यायै** = विद्या के लिए → **विद्यार्थम्**; **पुत्रार्थम्** = पुत्र के लिए।
+
+        ### कब न जोड़ें
+        समास कोई मजबूरी नहीं। **राज्ञः पुत्रः** उतना ही शुद्ध है जितना **राजपुत्रः**। अलग शब्द साफ़ होते हैं, जुड़े शब्द कसे हुए। अभी दो शब्दों तक ही रहिए।
+
+        पहले शब्द का कोई अपना विशेषण हो तो मत जोड़िए: "बूढ़े राजा का पुत्र" = **वृद्धस्य राज्ञः पुत्रः**, ~~वृद्धस्य राजपुत्रः~~ नहीं।
+
+        ### शब्द
+        - **कमलम्** = कमल, **नीलः** = नीला
+        - **महाराजः** = बड़ा राजा, **राजपुत्रः** = राजकुमार
+        - **धर्मः** = धर्म, कर्तव्य
+      en: |
+        ### Two families
+        - **राजपुत्रः**: the first word stands in some case relation to the second: son "of" the king, "for" learning, fear "of" thieves. This is called tatpuruṣa.
+        - **नीलकमलम्**: both words speak of the same thing; it is the lotus that is blue. This is called karmadhāraya.
+
+        A very useful compound for "for the sake of" is **-अर्थम्**: **विद्यायै** = for learning → **विद्यार्थम्**; **पुत्रार्थम्** = for a son's sake.
+
+        ### When not to join
+        You never have to make a compound. **राज्ञः पुत्रः** is as correct as **राजपुत्रः**. Separate words are clear, joined ones are tight. For now stay with two words.
+
+        Do not join when the first word has an adjective of its own: "the old king's son" is **वृद्धस्य राज्ञः पुत्रः**, not ~~वृद्धस्य राजपुत्रः~~.
+
+        ### Words
+        - **कमलम्** = lotus, **नीलः** = blue
+        - **महाराजः** = great king, **राजपुत्रः** = prince
+        - **धर्मः** = duty, right conduct
+  - kind: read
+    text:
+      hi: |
+        हर समास को मन में दो शब्दों में तोड़िए: **नद्याः तीरे**, **नद्याः जले**, **कृषकस्य कन्या**, **राज्ञः धर्मः**। (**प्रतिदिनम्** = रोज़, **एकदा** = एक दिन, **मम मातुः कृते** = मेरी माँ के लिए, **नेष्यामि** = ले जाऊँगा, **गृहीत्वा** = लेकर, **वत्स** = बेटा)
+      en: |
+        Take each compound apart in your mind: **नद्याः तीरे**, **नद्याः जले**, **कृषकस्य कन्या**, **राज्ञः धर्मः**. (**प्रतिदिनम्** = every day, **एकदा** = one day, **मम मातुः कृते** = for my mother, **नेष्यामि** = I shall take, **गृहीत्वा** = having taken, **वत्स** = child)
+    example:
+      text: "महाराजस्य एकः पुत्रः आसीत्। सः राजपुत्रः प्रतिदिनं नदीतीरे अक्रीडत्। एकदा सः नदीजले नीलकमलम् अपश्यत्। \"एतत् मम मातुः कृते नेष्यामि\" इति सः अचिन्तयत्। तत्र एका कृषककन्या अवदत्, \"राजपुत्र, गृहे कमलस्य जीवनम् एकं दिनम्, नदीजले बहूनि दिनानि।\" राजपुत्रः तूष्णीम् अभवत्। सः हस्तेन जलम् एव गृहीत्वा गृहम् अगच्छत्। माता तस्य कथां श्रुत्वा अवदत्, \"वत्स, इदम् एव राजधर्मः।\""
+      meaning: {hi: "महाराज का एक पुत्र था। वह राजकुमार रोज़ नदी के किनारे खेलता था। एक दिन उसने नदी के जल में नीला कमल देखा। उसने सोचा, \"इसे अपनी माँ के लिए ले जाऊँगा।\" वहाँ एक किसान की बेटी बोली, \"राजकुमार, घर में कमल का जीवन एक दिन का है, नदी के जल में बहुत दिनों का।\" राजकुमार चुप हो गया। वह हाथ में केवल जल लेकर घर गया। उसकी कहानी सुनकर माँ ने कहा, \"बेटा, यही राजधर्म है।\"", en: "A great king had one son. This prince used to play every day on the river bank. One day he saw a blue lotus in the water of the river. \"I shall take this to my mother,\" he thought. A farmer's daughter there said, \"Prince, at home a lotus lives one day; in the river's water, many days.\" The prince fell silent. He took only water in his hand and went home. When his mother heard his story she said, \"Child, this is what a king's duty is.\""}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        **पुरुषसिंहः** में दोनों शब्द एक ही आदमी के हैं: पुरुष, जो सिंह है। अलग करें तो **पुरुषसिंहम् उपैति**। (**उद्योगिनम्** = मेहनती को, **सिंहः** = सिंह, **उपैति** = पास आती है, **लक्ष्मीः** = लक्ष्मी)
+      en: |
+        In **पुरुषसिंहः** both words are the same person: a man who is a lion. Taken apart: **पुरुषसिंहम् उपैति**. (**उद्योगिनम्** = one who works hard, **सिंहः** = lion, **उपैति** = comes to, **लक्ष्मीः** = fortune)
+    example:
+      text: "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीः।"
+      meaning: {hi: "जो उद्यम करता है, उस सिंह-जैसे पुरुष के पास लक्ष्मी स्वयं आती है।", en: "Fortune comes of herself to the lion among men who strives."}
+      source: {id: dcs, where: "Hitopadeśa, प्रस्तावना 33 · prologue 33 (DCS: Hitop, 0, 33.2)"}
+  - kind: exercise
+    exercise:
+      id: C23-1
+      kind: match
+      prompt: {hi: "समास को उसके विग्रह से जोड़िए।", en: "Match the compound with its two words."}
+      options: ["**राजपुत्रः**|**राज्ञः पुत्रः**", "**नीलकमलम्**|**नीलं कमलम्**", "**महाराजः**|**महान् राजा**", "**सूर्योदयः**|**सूर्यस्य उदयः**", "**वनमार्गः**|**वनस्य मार्गः**", "**ग्रामजनाः**|**ग्रामस्य जनाः**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "दो में दोनों शब्द एक ही विभक्ति में हैं, बाकी में पहला षष्ठी में।", en: "In two pairs both words share a case; in the others the first is genitive."}]
+      skills: [compound.tatpurusha, compound.karmadharaya]
+  - kind: exercise
+    exercise:
+      id: C23-2
+      kind: type_form
+      prompt: {hi: "एक शब्द बनाइए: नदी का जल।", en: "Make one word: the river's water."}
+      show: "नद्याः जलम्"
+      answers: ["नदीजलम्"]
+      hints: [{hi: "पहले शब्द से षष्ठी उतारिए, मूल शब्द बचेगा।", en: "Take the genitive off the first word and the bare word is left."}]
+      skills: [compound.tatpurusha]
+  - kind: exercise
+    exercise:
+      id: C23-3
+      kind: type_form
+      prompt: {hi: "एक शब्द बनाइए: राजा का घर।", en: "Make one word: the king's house."}
+      show: "राज्ञः गृहम्"
+      answers: ["राजगृहम्"]
+      hints: [{hi: "**राजन्** समास में न् छोड़ देता है।", en: "In a compound **राजन्** drops its n."}]
+      skills: [compound.tatpurusha, "word:rAjan.n"]
+  - kind: exercise
+    exercise:
+      id: C23-4
+      kind: type_form
+      prompt: {hi: "एक शब्द बनाइए: महान कवि।", en: "Make one word: a great poet."}
+      show: "महान् कविः"
+      answers: ["महाकविः"]
+      hints: [{hi: "**महत्** समास के आरंभ में कैसा दिखता है?", en: "What does **महत्** look like at the head of a compound?"}]
+      skills: [compound.karmadharaya, "word:mahat.adj"]
+  - kind: exercise
+    exercise:
+      id: C23-5
+      kind: choose
+      prompt: {hi: "\"नदी का जल शीतल है।\"", en: "\"The river's water is cool.\""}
+      options: ["**नदीजलं शीतला**", "**नदीजलं शीतलम्**", "**नदीजलं शीतलः**"]
+      answers: ["1"]
+      hints: [{hi: "लिंग किस शब्द से आता है, पहले से या आख़िरी से?", en: "Which word gives the gender, the first or the last?"}]
+      skills: [compound.tatpurusha, agree.adj]
+  - kind: exercise
+    exercise:
+      id: C23-6
+      kind: fill
+      prompt: {hi: "शिष्य विद्या के लिए गुरु के पास रहता है।", en: "The pupil lives with the teacher for the sake of learning."}
+      show: "शिष्यः ___ गुरोः समीपे वसति।"
+      answers: ["(विद्यार्थं/विद्यायै/विद्यायाः_कृते/ज्ञानार्थं/ज्ञानाय/अध्ययनार्थं/अध्ययनाय)"]
+      hints: [{hi: "चतुर्थी चल जाएगी, पर इस पाठ का समास आज़माइए।", en: "The dative will do, but try the compound from this lesson."}]
+      skills: [compound.tatpurusha, "word:vidyArTa.n", case.4.s]
+  - kind: exercise
+    exercise:
+      id: C23-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: राजकुमार वन के रास्ते पर नीला कमल देखता है।", en: "Build the sentence: The prince sees a blue lotus on the forest path."}
+      options: ["नीलकमलम्", "राजपुत्रः", "पश्यति", "वनमार्गे"]
+      answers: ["राजपुत्रः वनमार्गे नीलकमलं पश्यति"]
+      hints: [{hi: "कौन, कहाँ, क्या, और अंत में क्रिया।", en: "Who, where, what, and the verb last."}]
+      skills: [compound.tatpurusha, compound.karmadharaya]
+  - kind: exercise
+    exercise:
+      id: C23-8
+      kind: fix
+      prompt: {hi: "पहला शब्द बदला नहीं गया। सुधारिए: बड़ा राजा आता है।", en: "The first word was not given its compound form. Repair: The great king comes."}
+      show: "महत्राजः आगच्छति।"
+      answers: ["महाराजः आगच्छति", "महान् राजा आगच्छति"]
+      hints: [{hi: "**महत्** आगे आए तो त् नहीं बचता, और आ लंबा हो जाता है।", en: "When **महत्** goes in front, the t is lost and the a grows long."}]
+      skills: [compound.karmadharaya, "word:mahArAja.n"]
+  - kind: exercise
+    exercise:
+      id: C23-9
+      kind: fix
+      prompt: {hi: "आख़िरी शब्द पुराने ढंग से चल गया। सुधारिए: महाराज का पुत्र गीत सुनता है।", en: "The last word has been declined in its old way. Repair: The great king's son listens to a song."}
+      show: "महाराज्ञः पुत्रः गीतं शृणोति।"
+      answers: ["महाराजस्य पुत्रः गीतं शृणोति", "महाराजपुत्रः गीतं शृणोति"]
+      hints: [{hi: "समास के अंत में **राजन्** का परिवार बदल जाता है। अब वह **बालकः** जैसा है।", en: "At the end of a compound **राजन्** changes families. Now it is like **बालकः**."}]
+      skills: [compound.karmadharaya, case.6.s]
+  - kind: exercise
+    exercise:
+      id: C23-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "विद्यार्थिनः गुरुगृहे वसन्ति गुरुवचनं च शृण्वन्ति।"
+      answers: ["hi:विद्यार्थी गुरु के घर में रहते हैं और गुरु की बात सुनते हैं", "hi:विद्यार्थी गुरु के घर रहते हैं और गुरु के वचन सुनते हैं", "en:The students live in the teacher's house and listen to the teacher's words", "en:Students stay at the teacher's home and hear the teacher's word"]
+      hints: [{hi: "दोनों समासों में पहला शब्द एक ही है।", en: "The first word is the same in both compounds."}]
+      skills: [compound.tatpurusha, "word:vac.v2"]
+  - kind: exercise
+    exercise:
+      id: C23-11
+      kind: to_sanskrit
+      prompt: {hi: "गाँव के लोग मंदिर के दरवाज़े पर खड़े हैं।", en: "The people of the village are standing at the temple door."}
+      answers: ["(ग्रामजनाः/ग्रामस्य_जनाः) (देवालयद्वारे/देवालयस्य_द्वारे/मन्दिरद्वारे/मन्दिरस्य_द्वारे) तिष्ठन्ति", "(ग्रामजनाः/ग्रामस्य_जनाः) (देवालयद्वारे/देवालयस्य_द्वारे/मन्दिरद्वारे/मन्दिरस्य_द्वारे) स्थिताः [सन्ति]"]
+      hints: [{hi: "समास लिखिए या अलग शब्द, दोनों ठीक हैं। सप्तमी केवल आख़िरी शब्द में।", en: "Write compounds or separate words, both are right. The locative goes on the last word only."}]
+      skills: [compound.tatpurusha, "word:dvAra.n"]
+  - kind: exercise
+    exercise:
+      id: C23-12
+      kind: to_sanskrit
+      prompt: {hi: "एक समास में लिखिए: मुझे नीला फूल अच्छा लगता है। (\"नीला फूल\" जोड़कर)", en: "I like the blue flower. (Write \"blue flower\" as one compound.)"}
+      answers: ["मह्यं (नीलपुष्पं/नीलकुसुमं) रोचते"]
+      hints: [{hi: "पहले \"नीला\" का मूल रूप, फिर फूल। \"अच्छा लगना\" में जिसे लगे, वह चतुर्थी में।", en: "First the bare form of \"blue\", then \"flower\". The one who likes it is in the dative."}]
+      skills: [compound.karmadharaya, govern.ruc, "word:nIla.adj"]
+  - kind: write
+    text:
+      hi: |
+        अपने आसपास की पाँच चीज़ों के नाम समास में सोचिए: घर का दरवाज़ा, पेड़ का फल, बड़ा रास्ता। फिर उनमें से कुछ लेकर अपने घर या गाँव का एक छोटा चित्र लिखिए।
+      en: |
+        Think of five things around you as compounds: house door, tree fruit, great road. Then use some of them in a small picture of your home or village.
+    exercise:
+      id: C23-13
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए जिनमें कम से कम चार समास आपके अपने बनाए हों। नीचे हर एक का विग्रह भी लिखिए।", en: "Write six sentences with at least four compounds of your own making. Below them write each compound taken apart."}
+      skills: [compound.tatpurusha, compound.karmadharaya]

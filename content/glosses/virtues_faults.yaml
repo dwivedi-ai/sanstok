@@ -1,0 +1,972 @@
+about: {hi: 'गुण, दोष, धर्म', en: 'Virtues, faults, right and wrong'}
+entries:
+
+- id: guRa.n
+  lemma: guRa
+  pos: n
+  nominal: {stem: guRa, genders: [m]}
+  level: 2
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: guRa.n#1
+      hi: गुण, ख़ूबी
+      en: good quality, virtue, merit
+      usage: classical
+      examples:
+        - {sa: sarve guRAn praSaMsanti, hi: सब गुणों की तारीफ़ करते हैं।, en: Everyone praises good qualities., composed: true}
+      source: {id: vaidya, where: 'guRa, p. 244'}
+      hi_by: sanstok
+      reviewed: false
+    - id: guRa.n#2
+      hi: रस्सी, डोरी
+      en: string, thread
+      usage: classical
+      source: {id: vaidya, where: 'guRa, p. 244'}
+      hi_by: sanstok
+      reviewed: false
+    - id: guRa.n#3
+      hi: प्रकृति के तीन गुण
+      en: the three qualities of nature (sattva, rajas, tamas)
+      usage: classical
+      source: {id: vaidya, where: 'guRa, p. 244'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: doza.n
+  lemma: doza
+  pos: n
+  nominal: {stem: doza, genders: [m]}
+  level: 2
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: doza.n#1
+      hi: दोष, ऐब, ग़लती
+      en: fault, defect
+      usage: classical
+      source: {id: vaidya, where: 'doza, p. 345'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Darma.n
+  lemma: Darma
+  pos: n
+  nominal: {stem: Darma, genders: [m]}
+  level: 2
+  topics: [virtue, religion]
+  false_friend: {hi: आज "धर्म" से लोग मज़हब समझते हैं; संस्कृत में मुख्य बात कर्तव्य और सही आचरण है।, en: Today people take dharm as "religion"; in Sanskrit it is chiefly duty and right conduct.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Darma.n#1
+      hi: धर्म, कर्तव्य, सही आचरण
+      en: duty, right conduct, virtue
+      usage: classical
+      examples:
+        - {sa: satyam eva paramaH DarmaH, hi: सच ही सबसे बड़ा धर्म है।, en: Truth alone is the highest duty., composed: true}
+      source: {id: vaidya, where: 'Darma, p. 354'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Darma.n#2
+      hi: क़ानून, नियम, विधान
+      en: law, usage, ordinance
+      usage: classical
+      source: {id: vaidya, where: 'Darma, p. 354'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Darma.n#3
+      hi: स्वभाव, लक्षण
+      en: nature, characteristic property
+      usage: classical
+      source: {id: vaidya, where: 'Darma, p. 354'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aDarma.n
+  lemma: aDarma
+  pos: n
+  nominal: {stem: aDarma, genders: [m]}
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aDarma.n#1
+      hi: अधर्म, अन्याय
+      en: unrighteousness, wrong, injustice
+      usage: classical
+      source: {id: vaidya, where: 'aDarma, p. 14'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puRya.n
+  lemma: puRya
+  pos: n
+  nominal: {stem: puRya, genders: [n]}
+  level: 3
+  topics: [virtue, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: puRya.n#1
+      hi: पुण्य
+      en: merit, virtue, good deed
+      usage: classical
+      examples:
+        - {sa: paropakAraH puRyAya Bavati, hi: दूसरों का भला करना पुण्य है।, en: Helping others brings merit., composed: true}
+      source: {id: vaidya, where: 'puRya, p. 442'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pApa.n
+  lemma: pApa
+  pos: n
+  nominal: {stem: pApa, genders: [n]}
+  level: 2
+  topics: [faults, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pApa.n#1
+      hi: पाप
+      en: sin, evil, crime
+      usage: classical
+      source: {id: vaidya, where: 'pApa, p. 431'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: satya.n
+  lemma: satya
+  pos: n
+  nominal: {stem: satya, genders: [n]}
+  level: 1
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: satya.n#1
+      hi: सच, सत्य
+      en: truth
+      usage: classical
+      examples:
+        - {sa: satyam vada Darmam cara, hi: 'सच बोलो, धर्म का आचरण करो।', en: 'Speak the truth, practise what is right.', composed: false, source: {id: dcs, where: Taittirīyopaniṣad 1.11}}
+      source: {id: vaidya, where: 'satya, p. 751'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: asatya.n
+  lemma: asatya
+  pos: n
+  nominal: {stem: asatya, genders: [n]}
+  level: 3
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: asatya.n#1
+      hi: झूठ
+      en: untruth, falsehood, lie
+      usage: classical
+      source: {id: vaidya, where: 'asatya, p. 86'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anfta.n
+  lemma: anfta
+  pos: n
+  nominal: {stem: anfta, genders: [n]}
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anfta.n#1
+      hi: झूठ
+      en: falsehood, lie
+      usage: classical
+      source: {id: dcs_lookup, where: '11570'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ahiMsA.n
+  lemma: ahiMsA
+  pos: n
+  nominal: {stem: ahiMsA, genders: [f]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ahiMsA.n#1
+      hi: अहिंसा, किसी को चोट न पहुँचाना
+      en: harmlessness, not injuring anything
+      usage: classical
+      examples:
+        - {sa: ahiMsA paramaH DarmaH, hi: अहिंसा सबसे बड़ा धर्म है।, en: Doing no harm is the highest duty., composed: false, source: {id: dcs, where: Hitopadeśa 1.65}}
+      source: {id: vaidya, where: 'ahiMsA, p. 90'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hiMsA.n
+  lemma: hiMsA
+  pos: n
+  nominal: {stem: hiMsA, genders: [f]}
+  level: 3
+  topics: [faults, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hiMsA.n#1
+      hi: हिंसा, चोट पहुँचाना
+      en: injury, harm, killing
+      usage: classical
+      source: {id: vaidya, where: 'hiMsA, p. 832'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzamA.n
+  lemma: kzamA
+  pos: n
+  nominal: {stem: kzamA, genders: [f]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kzamA.n#1
+      hi: क्षमा, माफ़ी
+      en: forgiveness, patience
+      usage: classical
+      examples:
+        - {sa: kzamA vIrasya BUzaRam, hi: क्षमा वीर का गहना है।, en: Forgiveness is the ornament of the brave., composed: true}
+      source: {id: vaidya, where: 'kzamA, p. 219'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DErya.n
+  lemma: DErya
+  pos: n
+  nominal: {stem: DErya, genders: [n]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DErya.n#1
+      hi: धीरज, धैर्य
+      en: firmness, courage, patience
+      usage: classical
+      source: {id: vaidya, where: 'DErya, p. 363'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAhasa.n
+  lemma: sAhasa
+  pos: n
+  nominal: {stem: sAhasa, genders: [n]}
+  level: 4
+  topics: [virtue, faults]
+  false_friend: {hi: हिंदी में "साहस" अच्छी बात है; पुराने संस्कृत में प्रायः उतावलापन या ज़ोर-ज़बरदस्ती। हिम्मत के लिए धैर्य या शौर्य लिखें।, en: Hindi sāhas is praise; in old Sanskrit it is often rashness or violence. For courage write dhairya or śaurya.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAhasa.n#1
+      hi: बिना सोचे किया काम, दुस्साहस
+      en: rashness, violence
+      usage: classical
+      source: {id: vaidya, where: 'sAhasa, p. 778'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sAhasa.n#2
+      hi: साहस, हिम्मत
+      en: boldness, daring
+      usage: classical
+      source: {id: vaidya, where: 'sAhasa, p. 778'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SOrya.n
+  lemma: SOrya
+  pos: n
+  nominal: {stem: SOrya, genders: [n]}
+  level: 4
+  topics: [virtue, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SOrya.n#1
+      hi: बहादुरी, शौर्य
+      en: heroism, valour, bravery
+      usage: classical
+      source: {id: vaidya, where: 'SOrya, p. 729'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parAkrama.n
+  lemma: parAkrama
+  pos: n
+  nominal: {stem: parAkrama, genders: [m]}
+  level: 4
+  topics: [virtue, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: parAkrama.n#1
+      hi: पराक्रम, वीरता
+      en: valour, heroism, power
+      usage: classical
+      source: {id: vaidya, where: 'parAkrama, p. 414'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vinaya.n
+  lemma: vinaya
+  pos: n
+  nominal: {stem: vinaya, genders: [m]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vinaya.n#1
+      hi: विनय, नम्रता
+      en: modesty, humility, good breeding
+      usage: classical
+      source: {id: vaidya, where: 'vinaya, p. 666'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SIla.n
+  lemma: SIla
+  pos: n
+  nominal: {stem: SIla, genders: [n]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SIla.n#1
+      hi: स्वभाव, अच्छा आचरण
+      en: character, good conduct
+      usage: classical
+      examples:
+        - {sa: SIlam param BUzaRam, hi: अच्छा आचरण सबसे बड़ा गहना है।, en: Good character is the finest ornament., composed: false, source: {id: dcs, where: 'Bhartṛhari, Śatakatraya 1.83'}}
+      source: {id: vaidya, where: 'SIla, p. 722'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cAritra.n
+  lemma: cAritra
+  pos: n
+  nominal: {stem: cAritra, genders: [n]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: cAritra.n#1
+      hi: चरित्र, आचरण
+      en: conduct, character
+      usage: classical
+      source: {id: vaidya, where: 'cAritra, p. 271'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: carita.n
+  lemma: carita
+  pos: n
+  nominal: {stem: carita, genders: [n]}
+  level: 4
+  topics: [virtue, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: carita.n#1
+      hi: काम, आचरण
+      en: deeds, behaviour
+      usage: classical
+      source: {id: vaidya, where: 'carita, p. 268'}
+      hi_by: sanstok
+      reviewed: false
+    - id: carita.n#2
+      hi: जीवन-कथा
+      en: life story, adventures
+      usage: classical
+      source: {id: vaidya, where: 'carita, p. 268'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dAna.n
+  lemma: dAna
+  pos: n
+  nominal: {stem: dAna, genders: [n]}
+  level: 2
+  topics: [virtue, giving]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dAna.n#1
+      hi: दान, देना
+      en: giving, gift, charity
+      usage: classical
+      source: {id: vaidya, where: 'dAna, p. 329'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tyAga.n
+  lemma: tyAga
+  pos: n
+  nominal: {stem: tyAga, genders: [m]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tyAga.n#1
+      hi: त्याग, छोड़ना
+      en: giving up, renunciation
+      usage: classical
+      source: {id: vaidya, where: 'tyAga, p. 302'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tyAga.n#2
+      hi: उदारता, दान
+      en: generosity, giving away
+      usage: classical
+      source: {id: vaidya, where: 'tyAga, p. 302'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tapas.n
+  lemma: tapas
+  pos: n
+  nominal: {stem: tapas, genders: [n]}
+  level: 3
+  topics: [religion, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tapas.n#1
+      hi: तप, तपस्या
+      en: austerity, penance
+      usage: classical
+      source: {id: vaidya, where: 'tapas, p. 303'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tapas.n#2
+      hi: गर्मी
+      en: heat
+      usage: classical
+      source: {id: vaidya, where: 'tapas, p. 303'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMyama.n
+  lemma: saMyama
+  pos: n
+  nominal: {stem: saMyama, genders: [m]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saMyama.n#1
+      hi: संयम, वश में रखना
+      en: restraint, self-control
+      usage: classical
+      source: {id: vaidya, where: 'saMyama, p. 739'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dama.n
+  lemma: dama
+  pos: n
+  nominal: {stem: dama, genders: [m]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dama.n#1
+      hi: इंद्रियों को वश में रखना
+      en: self-command, subduing the senses
+      usage: classical
+      source: {id: vaidya, where: 'dama, p. 325'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SOca.n
+  lemma: SOca
+  pos: n
+  nominal: {stem: SOca, genders: [n]}
+  level: 4
+  topics: [virtue]
+  false_friend: {hi: हिंदी में "शौच" प्रायः मल त्यागना है; संस्कृत में सफ़ाई और मन की पवित्रता।, en: Hindi śauc mostly means going to the toilet; in Sanskrit it is cleanliness and purity of mind.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: SOca.n#1
+      hi: सफ़ाई, पवित्रता
+      en: purity, cleanliness
+      usage: classical
+      source: {id: dcs_lookup, where: '127849'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Arjava.n
+  lemma: Arjava
+  pos: n
+  nominal: {stem: Arjava, genders: [n]}
+  level: 5
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Arjava.n#1
+      hi: सीधापन, सरलता
+      en: honesty, straightforwardness, sincerity
+      usage: classical
+      source: {id: vaidya, where: 'Arjava, p. 107'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kftajYatA.n
+  lemma: kftajYatA
+  pos: n
+  nominal: {stem: kftajYatA, genders: [f]}
+  level: 4
+  topics: [virtue]
+  checked: [vidyut_kosha]
+  senses:
+    - id: kftajYatA.n#1
+      hi: एहसान मानना, आभार
+      en: gratitude
+      usage: classical
+      source: {id: vaidya, where: 'kftajYa, with -tā by P. 5.1.119'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paropakAra.n
+  lemma: paropakAra
+  pos: n
+  nominal: {stem: paropakAra, genders: [m]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: paropakAra.n#1
+      hi: दूसरों का भला
+      en: doing good to others
+      usage: classical
+      source: {id: vaidya, where: 'paropakAra, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viveka.n
+  lemma: viveka
+  pos: n
+  nominal: {stem: viveka, genders: [m]}
+  level: 4
+  topics: [virtue, thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viveka.n#1
+      hi: भले-बुरे की समझ
+      en: discrimination, judgment
+      usage: classical
+      source: {id: vaidya, where: 'viveka, p. 676'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vErAgya.n
+  lemma: vErAgya
+  pos: n
+  nominal: {stem: vErAgya, genders: [n]}
+  level: 4
+  topics: [virtue, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vErAgya.n#1
+      hi: वैराग्य, मोह से छूटना
+      en: freedom from worldly desires, detachment
+      usage: classical
+      source: {id: vaidya, where: 'vErAgya, p. 694'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kartavya.n
+  lemma: kartavya
+  pos: n
+  nominal: {stem: kartavya, genders: [n]}
+  level: 3
+  topics: [virtue, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kartavya.n#1
+      hi: कर्तव्य, करने लायक़ काम
+      en: duty, what ought to be done
+      usage: classical
+      source: {id: vaidya, where: 'kartavya, p. 171'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hita.n
+  lemma: hita
+  pos: n
+  nominal: {stem: hita, genders: [n]}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hita.n#1
+      hi: भलाई, हित
+      en: benefit, good, welfare
+      usage: classical
+      source: {id: vaidya, where: 'hita, p. 833'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kalyARa.n
+  lemma: kalyARa
+  pos: n
+  nominal: {stem: kalyARa, genders: [n]}
+  level: 4
+  topics: [virtue, hope]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kalyARa.n#1
+      hi: भला, कल्याण
+      en: welfare, good fortune, happiness
+      usage: classical
+      source: {id: vaidya, where: 'kalyARa, p. 176'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maNgala.n
+  lemma: maNgala
+  pos: n
+  nominal: {stem: maNgala, genders: [n]}
+  level: 3
+  topics: [hope, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maNgala.n#1
+      hi: शुभ, मंगल
+      en: auspiciousness, good fortune, blessing
+      usage: classical
+      source: {id: vaidya, where: 'maNgala, p. 542'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kuSala.n
+  lemma: kuSala
+  pos: n
+  nominal: {stem: kuSala, genders: [n]}
+  level: 3
+  topics: [hope, body]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kuSala.n#1
+      hi: ख़ैरियत, कुशल
+      en: welfare, well-being
+      usage: classical
+      examples:
+        - {sa: api kuSalam BavataH, hi: 'आप कुशल से तो हैं?', en: 'Are you well?', composed: true}
+      source: {id: vaidya, where: 'kuSala, p. 198'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aparADa.n
+  lemma: aparADa
+  pos: n
+  nominal: {stem: aparADa, genders: [m]}
+  level: 3
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: aparADa.n#1
+      hi: अपराध, क़सूर
+      en: offence, fault, crime
+      usage: classical
+      source: {id: vaidya, where: 'aparADa, p. 38'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: loBa.n
+  lemma: loBa
+  pos: n
+  nominal: {stem: loBa, genders: [m]}
+  level: 3
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: loBa.n#1
+      hi: लालच
+      en: greed, avarice
+      usage: classical
+      examples:
+        - {sa: loBAt kroDaH praBavati, hi: लालच से क्रोध पैदा होता है।, en: From greed comes anger., composed: false, source: {id: dcs, where: Hitopadeśa 1.27}}
+      source: {id: vaidya, where: 'loBa, p. 631'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: moha.n
+  lemma: moha
+  pos: n
+  nominal: {stem: moha, genders: [m]}
+  level: 3
+  topics: [faults, feelings]
+  false_friend: {hi: 'हिंदी में "मोह" प्यार-लगाव है; संस्कृत में पहले भ्रम, होश खोना।', en: Hindi moh is fond attachment; in Sanskrit it is first of all delusion.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: moha.n#1
+      hi: भ्रम, अज्ञान
+      en: delusion, infatuation
+      usage: classical
+      source: {id: vaidya, where: 'moha, p. 587'}
+      hi_by: sanstok
+      reviewed: false
+    - id: moha.n#2
+      hi: बेहोशी
+      en: fainting, loss of consciousness
+      usage: classical
+      source: {id: vaidya, where: 'moha, p. 587'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mada.n
+  lemma: mada
+  pos: n
+  nominal: {stem: mada, genders: [m]}
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mada.n#1
+      hi: घमंड, नशा
+      en: pride, intoxication
+      usage: classical
+      source: {id: vaidya, where: 'mada, p. 547'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ahaNkAra.n
+  lemma: ahaNkAra
+  pos: n
+  nominal: {stem: ahaNkAra, genders: [m]}
+  level: 4
+  topics: [faults, thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: ahaNkAra.n#1
+      hi: घमंड, अहंकार
+      en: pride, egotism
+      usage: classical
+      source: {id: vaidya, where: 'ahaNkAra, p. 89'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: garva.n
+  lemma: garva
+  pos: n
+  nominal: {stem: garva, genders: [m]}
+  level: 4
+  topics: [faults]
+  false_friend: {hi: हिंदी में "मुझे तुम पर गर्व है" अच्छी बात है; संस्कृत में गर्व प्रायः घमंड है।, en: In Hindi garv can be a good pride; in Sanskrit it is mostly arrogance.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: garva.n#1
+      hi: घमंड, गर्व
+      en: pride, arrogance
+      usage: classical
+      source: {id: vaidya, where: 'garva, p. 238'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAtsarya.n
+  lemma: mAtsarya
+  pos: n
+  nominal: {stem: mAtsarya, genders: [n]}
+  level: 5
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAtsarya.n#1
+      hi: जलन, ईर्ष्या
+      en: envy, jealousy
+      usage: classical
+      source: {id: vaidya, where: 'mAtsarya, p. 567'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: IrzyA.n
+  lemma: IrzyA
+  pos: n
+  nominal: {stem: IrzyA, genders: [f]}
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: IrzyA.n#1
+      hi: ईर्ष्या, जलन
+      en: envy, jealousy
+      usage: classical
+      source: {id: vaidya, where: 'IrzyA, p. 120'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Alasya.n
+  lemma: Alasya
+  pos: n
+  nominal: {stem: Alasya, genders: [n]}
+  level: 3
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Alasya.n#1
+      hi: आलस
+      en: laziness, idleness
+      usage: classical
+      examples:
+        - {sa: Alasyam manuzyARAm mahAn ripuH, hi: आलस मनुष्यों का बड़ा दुश्मन है।, en: Laziness is man's great enemy., composed: true, source: {id: dcs, where: 'Bhartṛhari, Śatakatraya 1.86'}}
+      source: {id: vaidya, where: 'Alasya, p. 108'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ripu.n
+  lemma: ripu
+  pos: n
+  nominal: {stem: ripu, genders: [m]}
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ripu.n#1
+      hi: शत्रु
+      en: enemy
+      usage: classical
+      source: {id: vaidya, where: 'ripu, p. 612'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pramAda.n
+  lemma: pramAda
+  pos: n
+  nominal: {stem: pramAda, genders: [m]}
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pramAda.n#1
+      hi: लापरवाही, चूक
+      en: carelessness, negligence, mistake
+      usage: classical
+      source: {id: vaidya, where: 'pramAda, p. 475'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kapawa.n
+  lemma: kapawa
+  pos: n
+  nominal: {stem: kapawa, genders: [m, n]}
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kapawa.n#1
+      hi: छल, कपट
+      en: fraud, deceit, trickery
+      usage: classical
+      source: {id: vaidya, where: 'kapawa, p. 166'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Cala.n
+  lemma: Cala
+  pos: n
+  nominal: {stem: Cala, genders: [m, n]}
+  level: 5
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Cala.n#1
+      hi: छल, धोखा
+      en: fraud, deceit, trick
+      usage: classical
+      source: {id: vaidya, where: 'Cala, p. 279'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nindA.n
+  lemma: nindA
+  pos: n
+  nominal: {stem: nindA, genders: [f]}
+  level: 4
+  topics: [faults, speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nindA.n#1
+      hi: निंदा, बुराई
+      en: blame, abuse, censure
+      usage: classical
+      source: {id: vaidya, where: 'nindA, p. 380'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: stuti.n
+  lemma: stuti
+  pos: n
+  nominal: {stem: stuti, genders: [f]}
+  level: 4
+  topics: [speech, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: stuti.n#1
+      hi: स्तुति, तारीफ़
+      en: praise, hymn of praise
+      usage: classical
+      source: {id: vaidya, where: 'stuti, p. 804'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: praSaMsA.n
+  lemma: praSaMsA
+  pos: n
+  nominal: {stem: praSaMsA, genders: [f]}
+  level: 4
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: praSaMsA.n#1
+      hi: तारीफ़, प्रशंसा
+      en: praise, commendation
+      usage: classical
+      source: {id: vaidya, where: 'praSaMsA, p. 480'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ajYAna.n
+  lemma: ajYAna
+  pos: n
+  nominal: {stem: ajYAna, genders: [n]}
+  level: 3
+  topics: [faults, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ajYAna.n#1
+      hi: अज्ञान
+      en: ignorance
+      usage: classical
+      source: {id: vaidya, where: 'ajYAna, p. 8'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SAnti.n
+  lemma: SAnti
+  pos: n
+  nominal: {stem: SAnti, genders: [f]}
+  level: 2
+  topics: [feelings, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SAnti.n#1
+      hi: शांति
+      en: peace, calm, tranquillity
+      usage: classical
+      examples:
+        - {sa: manasaH SAntiH suKam dadAti, hi: मन की शांति सुख देती है।, en: Peace of mind gives happiness., composed: true}
+      source: {id: vaidya, where: 'SAnti, p. 714'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sADu.n
+  lemma: sADu
+  pos: n
+  nominal: {stem: sADu, genders: [m]}
+  level: 3
+  topics: [people, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sADu.n#1
+      hi: संत, भला आदमी
+      en: good man, saint, sage
+      usage: classical
+      source: {id: vaidya, where: 'sADu, p. 772'}
+      hi_by: sanstok
+      reviewed: false

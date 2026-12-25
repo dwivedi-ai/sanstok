@@ -1,0 +1,243 @@
+id: D09
+steps:
+  - kind: explain
+    text:
+      hi: |
+        “अगर” तीन तरह का होता है, और संस्कृत हर एक को अलग क्रिया देती है।
+
+        | शर्त | दोनों वाक्यों की क्रिया | उदाहरण |
+        |---|---|---|
+        | खुली: हो भी सकता है | वर्तमान या भविष्य | **यदि सः आगमिष्यति तर्हि अहं गमिष्यामि।** |
+        | सोची हुई: मान लो ऐसा हो | विधिलिङ् | **यदि सः अत्र भवेत् तर्हि अहं मोदेय।** |
+        | असत्य: ऐसा हुआ नहीं | लृङ् | **यदि सः अत्र अभविष्यत् तर्हि अहम् अमोदिष्ये।** |
+
+        1. अगर वह आएगा तो मैं जाऊँगा।
+        2. अगर वह यहाँ हो तो मुझे खुशी हो।
+        3. अगर वह यहाँ होता तो मुझे खुशी हुई होती। (पर वह नहीं था।)
+
+        - **स्थितिः** = दशा, हालत
+        - **परिवर्तनम्** = बदलाव
+        - **कल्पना** = कल्पना
+      en: |
+        There are three kinds of “if”, and Sanskrit gives each its own verb.
+
+        | Condition | Verb in both clauses | Example |
+        |---|---|---|
+        | open: it may be so | present or future | **यदि सः आगमिष्यति तर्हि अहं गमिष्यामि।** |
+        | supposed: imagine it were so | optative | **यदि सः अत्र भवेत् तर्हि अहं मोदेय।** |
+        | unreal: it was not so | conditional | **यदि सः अत्र अभविष्यत् तर्हि अहम् अमोदिष्ये।** |
+
+        1. If he comes, I shall go.
+        2. If he were here, I would be glad.
+        3. If he had been here, I would have been glad. (But he was not.)
+
+        - **स्थितिः** = state, situation
+        - **परिवर्तनम्** = change
+        - **कल्पना** = imagination
+  - kind: explain
+    text:
+      hi: |
+        ### लृङ्: भविष्य का बीच, भूत के सिरे
+
+        भविष्य का रूप लीजिए, आगे **अ-** लगाइए, और अंत **अगच्छत्** वाला:
+
+        **गमिष्यति** → **अगमिष्यत्**
+
+        | | एक | दो | बहुत |
+        |---|---|---|---|
+        | वह | **अगमिष्यत्** | **अगमिष्यताम्** | **अगमिष्यन्** |
+        | तुम | **अगमिष्यः** | **अगमिष्यतम्** | **अगमिष्यत** |
+        | मैं | **अगमिष्यम्** | **अगमिष्याव** | **अगमिष्याम** |
+
+        **अभविष्यत्** (हुआ होता), **अकरिष्यत्** (किया होता), **अलेखिष्यत्** (लिखा होता), **अदास्यत्** (दिया होता)।
+
+        यह रूप ग्रंथों में बहुत कम आता है: बस उस बात के लिए जो हुई नहीं।
+
+        ### चेत् और अन्यथा
+
+        - **चेत्** = अगर। वाक्य के आरंभ में कभी नहीं आता। शर्त के किसी शब्द के बाद बैठता है, प्रायः सबसे अंत में: **वृष्टिः भवति चेत् न गमिष्यामि।**
+        - **नो चेत्** या **अन्यथा** = नहीं तो: **शीघ्रम् आगच्छ, अन्यथा रात्रिः भविष्यति।** (**नो** = न)
+      en: |
+        ### The conditional: the middle of the future, the ends of the past
+
+        Take the future form, put **अ-** in front, and give it the endings of **अगच्छत्**:
+
+        **गमिष्यति** → **अगमिष्यत्**
+
+        | | one | two | many |
+        |---|---|---|---|
+        | he, she | **अगमिष्यत्** | **अगमिष्यताम्** | **अगमिष्यन्** |
+        | you | **अगमिष्यः** | **अगमिष्यतम्** | **अगमिष्यत** |
+        | I, we | **अगमिष्यम्** | **अगमिष्याव** | **अगमिष्याम** |
+
+        **अभविष्यत्** (would have been), **अकरिष्यत्** (would have done), **अलेखिष्यत्** (would have written), **अदास्यत्** (would have given).
+
+        The books use this form very rarely: only for what did not happen.
+
+        ### cet and anyathā
+
+        - **चेत्** = if. It never begins the sentence. It sits after some word of the condition, most often at its very end: **वृष्टिः भवति चेत् न गमिष्यामि।**
+        - **नो चेत्** or **अन्यथा** = otherwise: **शीघ्रम् आगच्छ, अन्यथा रात्रिः भविष्यति।** (**नो** = not)
+  - kind: read
+    text:
+      hi: |
+        शिव और पार्वती का विवाह। नगर की स्त्रियाँ दोनों को साथ देखकर बोल उठती हैं। (**परस्परेण** = एक-दूसरे से, **स्पृहणीया शोभा** = चाहने योग्य सुंदरता, **द्वन्द्वम्** = जोड़ी, **द्वयम्** = दो का जोड़ा, **योजयति** = मिलाता है, **विधानम्** = बनाना, **यत्नः** = मेहनत, **पतिः प्रजानाम्** = ब्रह्मा, **विफलः** = बेकार)
+
+        **न चेत्** … **अयोजयिष्यत्** और **अभविष्यत्**: दोनों ओर लृङ्, क्योंकि जोड़ी तो मिल चुकी है। प्रशंसा का यह ढंग याद रखिए: बताइए कि इनके बिना क्या अधूरा रह जाता।
+      en: |
+        The wedding of Śiva and Pārvatī. The women of the city see the two together and exclaim. (**परस्परेण** = by each other, **स्पृहणीया शोभा** = beauty to be envied, **द्वन्द्वम्** = pair, **द्वयम्** = the two, **योजयति** = joins, **विधानम्** = making, **यत्नः** = effort, **पतिः प्रजानाम्** = Brahmā, the lord of creatures, **विफलः** = fruitless)
+
+        **न चेत्** … **अयोजयिष्यत्** and **अभविष्यत्**: the conditional on both sides, because the pair has in fact been joined. Keep this way of praising in mind: say what would have been left unfinished without them.
+    example:
+      text: "परस्परेण स्पृहणीयशोभं न चेदिदं द्वन्द्वमयोजयिष्यत्। अस्मिन्द्वये रूपविधानयत्नः पत्युः प्रजानां विफलोऽभविष्यत्॥"
+      meaning: {hi: "एक-दूसरे के लिए चाहने योग्य सुंदरता वाली यह जोड़ी अगर ब्रह्मा ने न मिलाई होती, तो इन दोनों का रूप गढ़ने की उनकी सारी मेहनत बेकार गई होती।", en: "Had the Creator not joined this pair, each with a beauty the other might envy, all his labour in shaping the two would have been in vain."}
+      source: {id: dcs, where: "Kumārasaṃbhava 7.66"}
+  - kind: explain
+    text:
+      hi: |
+        ### जहाँ पंडित एकमत नहीं
+
+        असत्य शर्त में आप्टे लृङ् को अनिवार्य मानते हैं। स्पाइयर दिखाते हैं कि पुराने ग्रंथ वहाँ विधिलिङ् भी लिखते हैं, जैसे रामायण में: “राजा चेन्न भवेल्लोके” = अगर संसार में राजा न हो।
+
+        आपके लिए सीधा रास्ता: जो बात निश्चित ही नहीं हुई, वहाँ दोनों ओर लृङ्। इसे दोनों विद्वान् शुद्ध मानते हैं।
+      en: |
+        ### Where the scholars differ
+
+        For an unreal condition Apte demands the conditional. Speijer shows that the old books also use the optative there, as in the Rāmāyaṇa: “राजा चेन्न भवेल्लोके” = if there were no king in the world.
+
+        The simple road for you: where a thing certainly did not happen, use the conditional on both sides. Both scholars accept that as correct.
+  - {kind: rule, rule: clause.condition}
+  - kind: exercise
+    exercise:
+      id: D09-1
+      kind: match
+      prompt: {hi: "वाक्य को उसके भाव से जोड़िए।", en: "Match each sentence with its sense."}
+      options: ["**यदि सः पठति**|अगर वह पढ़ता है · if he reads", "**यदि सः पठेत्**|मान लो वह पढ़े · if he were to read", "**यदि सः अपठिष्यत्**|अगर उसने पढ़ा होता · if he had read", "**यदि सः पठिष्यति**|अगर वह पढ़ेगा · if he will read"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "आगे का अ और बीच का ष्य, दोनों साथ हों तो बात हुई ही नहीं।", en: "When a- in front and -ṣya- inside come together, the thing never happened."}]
+      skills: [tense.lrn, syntax.condition]
+  - kind: exercise
+    exercise:
+      id: D09-2
+      kind: type_form
+      prompt: {hi: "लृङ् बनाइए: “हुआ होता”।", en: "Make the conditional: “would have been”."}
+      show: "भविष्यति"
+      answers: ["अभविष्यत्"]
+      hints: [{hi: "आगे **अ-**, और अंत से इ हटाकर त् छोड़िए।", en: "Put **अ-** in front and take the i off the end, leaving t."}]
+      skills: [tense.lrn]
+  - kind: exercise
+    exercise:
+      id: D09-3
+      kind: type_form
+      prompt: {hi: "लृङ् बनाइए: “मैंने किया होता”।", en: "Make the conditional: “I would have done”."}
+      show: "करिष्यामि"
+      answers: ["अकरिष्यम्"]
+      hints: [{hi: "**अगच्छम्** का अंत लीजिए।", en: "Use the ending of **अगच्छम्**."}]
+      skills: [tense.lrn]
+  - kind: exercise
+    exercise:
+      id: D09-4
+      kind: choose
+      prompt: {hi: "मित्र कल नहीं आया। “अगर वह आया होता तो हमने साथ खाया होता।”", en: "Your friend did not come yesterday. “If he had come, we would have eaten together.”"}
+      options: ["**यदि सः आगमिष्यति तर्हि वयं सह खादिष्यामः।**", "**यदि सः आगच्छति तर्हि वयं सह खादामः।**", "**यदि सः आगमिष्यत् तर्हि वयं सह अखादिष्याम।**"]
+      answers: ["2"]
+      hints: [{hi: "बात बीत चुकी है और हुई नहीं। दोनों क्रियाओं के अंत देखिए।", en: "It is past, and it did not happen. Look at the ends of both verbs."}]
+      explain: {hi: "**आगमिष्यत्** = आ + **अगमिष्यत्**: उपसर्ग आ में भूत का अ मिल गया है।", en: "**आगमिष्यत्** = ā + **अगमिष्यत्**: the past a- has melted into the prefix."}
+      skills: [tense.lrn, syntax.condition]
+  - kind: exercise
+    exercise:
+      id: D09-5
+      kind: fix
+      prompt: {hi: "एक शब्द गलत जगह बैठा है। सुधारिए: अगर तुम चाहते हो तो हम चलते हैं।", en: "One word sits in the wrong place. Repair: If you wish, we go."}
+      show: "चेत् त्वम् इच्छसि वयं चलामः।"
+      answers: ["त्वम्_इच्छसि_चेत् [तर्हि] वयं चलामः", "त्वं_चेत्_इच्छसि [तर्हि] वयं चलामः", "यदि त्वम् इच्छसि [तर्हि] वयं चलामः"]
+      hints: [{hi: "यह शब्द वाक्य का मुँह कभी नहीं बनता।", en: "This word never stands at the head of a sentence."}]
+      skills: ["word:cet.ind", syntax.condition]
+  - kind: exercise
+    exercise:
+      id: D09-6
+      kind: fix
+      prompt: {hi: "दोनों ओर का मेल टूटा है। सुधारिए: अगर मैंने सच जाना होता तो मैंने कहा होता।", en: "The two halves do not match. Repair: If I had known the truth, I would have told it."}
+      show: "यदि अहं सत्यम् अज्ञास्यं तर्हि कथयिष्यामि।"
+      answers: ["यदि अहं सत्यम् अज्ञास्यं तर्हि [तत्/अहं] (अकथयिष्यम्/अवदिष्यम्/अवक्ष्यम्)"]
+      hints: [{hi: "पहला भाग बीत चुकी, असत्य बात है; दूसरा भी वैसा ही हो। **कथयति** का लृङ् बनाइए।", en: "The first half is a past that never was; the second must be the same. Make the conditional of **कथयति**."}]
+      skills: [tense.lrn, verb.gana10]
+  - kind: exercise
+    exercise:
+      id: D09-7
+      kind: fill
+      prompt: {hi: "सच बोलो, नहीं तो कोई विश्वास नहीं करेगा।", en: "Speak the truth, otherwise no one will trust you."}
+      show: "सत्यं वद, ___ कोऽपि विश्वासं न करिष्यति।"
+      answers: ["(अन्यथा/नो_चेत्/न_चेत्)"]
+      hints: [{hi: "एक शब्द से भी बनता है, दो से भी।", en: "One word will do it, and so will two."}]
+      skills: ["word:anyaTA.ind", "word:no.ind", pron.indefinite]
+  - kind: exercise
+    exercise:
+      id: D09-8
+      kind: fill
+      prompt: {hi: "मान लो सब लोग पढ़ें, तो देश की दशा बदल जाए।", en: "If everyone were to study, the state of the country would change."}
+      show: "यदि सर्वे ___, तर्हि देशस्य स्थितेः परिवर्तनं भवेत्।"
+      answers: ["पठेयुः"]
+      hints: [{hi: "दूसरी क्रिया विधिलिङ् है; पहली भी वही, बहुवचन में।", en: "The second verb is optative; make the first one so too, in the plural."}]
+      skills: [syntax.condition, tense.vidhilin, "word:sTiti.n"]
+  - kind: exercise
+    exercise:
+      id: D09-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: अगर वर्षा नहीं होगी तो हम बगीचे में खेलेंगे।", en: "Build the sentence: If it does not rain, we shall play in the garden."}
+      options: ["क्रीडिष्यामः", "यदि", "उद्याने", "भविष्यति", "वयम्", "वृष्टिः", "तर्हि", "न"]
+      answers: ["यदि वृष्टिः न भविष्यति तर्हि वयम् उद्याने क्रीडिष्यामः"]
+      hints: [{hi: "हर भाग अपनी क्रिया पर समाप्त होता है।", en: "Each half ends with its own verb."}]
+      skills: [syntax.condition, tense.lrt]
+  - kind: exercise
+    exercise:
+      id: D09-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "यदि मम माता न अपठिष्यत्, तर्हि अहम् अपि न अपठिष्यम्।"
+      answers: ["hi:अगर मेरी माँ न पढ़ी होती तो मैं भी न पढ़ा होता", "hi:यदि मेरी माता ने नहीं पढ़ा होता, तो मैंने भी नहीं पढ़ा होता", "en:If my mother had not studied, I would not have studied either", "en:Had my mother not read, neither would I"]
+      hints: [{hi: "जो हुआ, वह इसका उलटा है।", en: "What really happened is the opposite."}]
+      skills: [tense.lrn]
+  - kind: exercise
+    exercise:
+      id: D09-11
+      kind: to_sanskrit
+      prompt: {hi: "अगर तुम वहाँ न होते तो मैं डर गया होता / डर गई होती।", en: "If you had not been there, I would have been afraid."}
+      answers: ["यदि त्वं तत्र न अभविष्यः तर्हि अहं भीतः अभविष्यम्", "यदि त्वं तत्र न अभविष्यः तर्हि अहं भीता अभविष्यम्", "त्वं तत्र न अभविष्यः चेत् [तर्हि] अहं (भीतः/भीता) अभविष्यम्", "यदि त्वं तत्र न अभविष्यः तर्हि अहम् अभेष्यम्"]
+      hints: [{hi: "**भीतः** या **भीता** के साथ **भवति** का लृङ्, दोनों भागों में।", en: "Use **भीतः** or **भीता** with the conditional of **भवति**, and the same verb in both halves."}]
+      skills: [tense.lrn, krt.ta]
+  - kind: exercise
+    exercise:
+      id: D09-12
+      kind: to_sanskrit
+      prompt: {hi: "अगर समय मिलेगा तो मैं लिखूँगा/लिखूँगी। (**समयः** = समय)", en: "If I get time, I shall write. (**समयः** = time)"}
+      answers: ["यदि (समयः/कालः) (भविष्यति/भवति/लप्स्यते/लभ्यते/अस्ति) तर्हि [अहं] लेखिष्यामि", "(समयः/कालः) (भविष्यति/भवति/लभ्यते/अस्ति) चेत् [तर्हि] [अहं] लेखिष्यामि", "यदि [अहं] (समयं/कालं) (लप्स्ये/लभे) तर्हि [अहं] लेखिष्यामि"]
+      hints: [{hi: "यह खुली शर्त है। “समय होगा” कहना सबसे सरल है।", en: "This is an open condition. “If there will be time” is the simplest way."}]
+      skills: [syntax.condition, tense.lrt]
+  - kind: write
+    text:
+      hi: |
+        अपने जीवन का एक मोड़ चुनिए। तीन छोटे अनुच्छेद लिखिए:
+        1. क्या हुआ था (भूतकाल)।
+        2. अगर वह न हुआ होता तो क्या होता (लृङ्, दोनों ओर)।
+        3. आगे अगर ऐसा हो, तो आप क्या करेंगे (खुली शर्त)।
+
+        फिर जाँचिए:
+        - लृङ् केवल उसी बात में है जो सच में नहीं हुई?
+        - **चेत्** कहीं वाक्य के आरंभ में तो नहीं?
+        - दूसरे अनुच्छेद में एक वाक्य ऐसा है जिसमें कोई चीज़ दिखाई दे, केवल विचार न हो?
+      en: |
+        Choose a turning point in your life. Write three short paragraphs:
+        1. What happened (past).
+        2. What would have been, had it not happened (conditional on both sides).
+        3. What you will do if such a thing comes again (open condition).
+
+        Then check:
+        - Is the conditional used only for what did not in fact happen?
+        - Does **चेत्** begin a sentence anywhere?
+        - Does the second paragraph have one sentence in which something can be seen, and not only thought?
+    exercise:
+      id: D09-13
+      kind: free_write
+      prompt: {hi: "“अगर ऐसा न हुआ होता”: तीन छोटे अनुच्छेद।", en: "“Had it not been so”: three short paragraphs."}
+      skills: [tense.lrn, syntax.condition, write.story]

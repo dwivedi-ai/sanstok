@@ -1,0 +1,15 @@
+.rich { display: grid; gap: 1rem; min-width: 0; }
+.rich h3 { margin-top: 0.5rem; color: var(--title); font-size: 1.125rem; font-weight: 650; }
+.rich ul, .rich ol { display: grid; gap: 0.5rem; padding-left: 1.5rem; }
+.rich ul { list-style: disc; }
+.rich ol { list-style: decimal; }
+.rich li::marker { color: var(--gold); }
+.sanskrit { color: var(--accent); }
+.alone { font-weight: 400; font-size: 1.2em; }
+.wrong { color: var(--error); text-decoration-thickness: 1px; }
+.scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 0.75rem; background: var(--paper); }
+.scroll table { width: 100%; }
+.scroll th, .scroll td { padding: 0.625rem 1rem; text-align: left; vertical-align: top; border-top: 1px solid var(--border); }
+.scroll thead th { border-top: 0; background: var(--calm); color: var(--secondary); font-size: 0.9375rem; font-weight: 600; }
+.scroll tr > :first-child { position: sticky; left: 0; background: var(--paper); }
+.scroll thead tr > :first-child { background: var(--calm); }

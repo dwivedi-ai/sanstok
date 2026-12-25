@@ -1,0 +1,176 @@
+id: A17
+steps:
+  - kind: explain
+    text:
+      hi: |
+        देने में तीन लोग-चीज़ें होती हैं: देने वाला, दी गई चीज़ और पाने वाला। पाने वाले का रूप चतुर्थी विभक्ति है।
+
+        | शब्द | को, के लिए | |
+        |---|---|---|
+        | **बालकः** | **बालकाय** | पुल्लिंग और नपुंसक: **-आय** |
+        | **कन्या** | **कन्यायै** | स्त्रीलिंग: **-आयै** |
+
+        **यच्छति** = देता है। पुस्तकों में **ददाति** = देता है, भी मिलेगा; उसके रूप बाद में सीखेंगे।
+
+        **जनकः बालकाय फलं यच्छति** = पिता लड़के को फल देता है।
+
+        यहाँ हिन्दी का "को" धोखा देता है। "लड़के को देखता है" में **बालकम्**, "लड़के को देता है" में **बालकाय**। देखिए कि पाने वाला कौन है।
+      en: |
+        Giving involves three: the giver, the thing given, and the one who receives. The receiver takes the dative, the "fourth" case.
+
+        | Word | to, for | |
+        |---|---|---|
+        | **बालकः** | **बालकाय** | masculine and neuter: **-आय** |
+        | **कन्या** | **कन्यायै** | feminine: **-आयै** |
+
+        **यच्छति** = gives. In books you will also meet **ददाति** = gives; its forms come later.
+
+        **जनकः बालकाय फलं यच्छति** = the father gives the boy a fruit.
+
+        Hindi has the same “को” in "sees the boy" and "gives to the boy". Sanskrit keeps them apart: **बालकम्** for the one seen, **बालकाय** for the one who receives.
+  - kind: explain
+    text:
+      hi: |
+        ### किसलिए
+        उद्देश्य भी इसी रूप से बताते हैं:
+
+        - **ज्ञानाय पठामि** = ज्ञान के लिए पढ़ता/पढ़ती हूँ
+        - **सेवायै गच्छति** = सेवा के लिए जाता/जाती है
+
+        ### प्रणाम
+        **नमः** = नमस्कार। जिसे नमस्कार हो, वह चतुर्थी में: **शिवाय नमः**, **गुरवे नमः**।
+
+        **गुरुः** = गुरु, उ पर समाप्त होता है, इसलिए उसका रूप अलग है: **गुरवे** = गुरु को। इसे अभी एक शब्द की तरह रखिए।
+
+        | | |
+        |---|---|
+        | **मह्यम्** | मुझे, मेरे लिए |
+        | **तुभ्यम्** | तुम्हें, तुम्हारे लिए |
+        | **तस्मै**, **तस्यै** | उसे (पुरुष), उसे (स्त्री) |
+        | **कस्मै** | किसे, किसके लिए |
+
+        - **धनम्** = धन, **ज्ञानम्** = ज्ञान
+        - **सेवा** = सेवा, **भिक्षुकः** = भिखारी
+        - **शिवः** = शिव
+      en: |
+        ### What for
+        Purpose is told with the same form:
+
+        - **ज्ञानाय पठामि** = I study for knowledge
+        - **सेवायै गच्छति** = goes to serve
+
+        ### Greeting with respect
+        **नमः** = a bow, homage. The one who is greeted stands in the dative: **शिवाय नमः**, **गुरवे नमः**.
+
+        **गुरुः** = teacher, guru, ends in u, so its form is different: **गुरवे** = to the guru. Keep it as one word for now.
+
+        | | |
+        |---|---|
+        | **मह्यम्** | to me, for me |
+        | **तुभ्यम्** | to you, for you |
+        | **तस्मै**, **तस्यै** | to him, to her |
+        | **कस्मै** | to whom, for whom |
+
+        - **धनम्** = money, wealth, **ज्ञानम्** = knowledge
+        - **सेवा** = service, **भिक्षुकः** = beggar
+        - **शिवः** = Śiva
+  - {kind: example, example: {text: "सा भिक्षुकाय भोजनं यच्छति।", meaning: {hi: "वह भिखारी को भोजन देती है।", en: "She gives food to the beggar."}, composed: true}}
+  - {kind: example, example: {text: "एतत् पुस्तकं तुभ्यम्।", meaning: {hi: "यह पुस्तक तुम्हारे लिए है।", en: "This book is for you."}, composed: true}}
+  - {kind: example, example: {text: "सैनिकाः देशस्य सेवायै तत्र तिष्ठन्ति।", meaning: {hi: "सैनिक देश की सेवा के लिए वहाँ खड़े हैं।", en: "The soldiers stand there to serve the country."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A17-1
+      kind: type_form
+      prompt: {hi: "\"पुत्र को\" (देने में) लिखिए।", en: "Write \"to the son\" (giving)."}
+      show: "पुत्रः"
+      answers: ["पुत्राय"]
+      hints: [{hi: "**बालकः** का चौथा रूप देखिए।", en: "Look at the receiver form of **बालकः**."}]
+      skills: [case.4.s, "word:putra.n"]
+  - kind: exercise
+    exercise:
+      id: A17-2
+      kind: type_form
+      prompt: {hi: "\"बालिका के लिए\" लिखिए।", en: "Write \"for the girl\"."}
+      show: "बालिका"
+      answers: ["बालिकायै"]
+      hints: [{hi: "स्त्रीलिंग का यह अंत \"ऐ\" पर समाप्त होता है।", en: "This feminine ending finishes in ai."}]
+      skills: [case.4.s]
+  - kind: exercise
+    exercise:
+      id: A17-3
+      kind: choose
+      prompt: {hi: "\"राम को पुस्तक देता है\" में \"राम को\" क्या होगा?", en: "\"Gives Rāma a book\": which form does Rāma take?"}
+      options: ["**रामं**", "**रामाय**", "**रामेण**"]
+      answers: ["1"]
+      hints: [{hi: "राम पाने वाला है।", en: "Rāma is the one who receives."}]
+      skills: [govern.dA, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: A17-4
+      kind: match
+      prompt: {hi: "वाक्यांश को अर्थ से जोड़िए।", en: "Match the phrases with their meanings."}
+      options: ["**बालकं पश्यति**|लड़के को देखता है · sees the boy", "**बालकाय यच्छति**|लड़के को देता है · gives to the boy", "**बालकेन सह**|लड़के के साथ · with the boy", "**बालकस्य गृहम्**|लड़के का घर · the boy's house"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "चार विभक्तियाँ, चार काम। अंत देखिए, हिन्दी का \"को\" नहीं।", en: "Four cases, four jobs. Go by the endings."}]
+      skills: [case.4.s, case.2.s, case.3.s, case.6.s]
+  - kind: exercise
+    exercise:
+      id: A17-5
+      kind: fill
+      prompt: {hi: "वह मुझे पानी देती है।", en: "She gives me water."}
+      show: "सा ___ जलं यच्छति।"
+      answers: ["मह्यं"]
+      hints: [{hi: "\"मुझे\" ऊपर की तालिका में है।", en: "\"To me\" is in the table above."}]
+      skills: ["word:asmad.pron", govern.dA]
+  - kind: exercise
+    exercise:
+      id: A17-6
+      kind: fix
+      prompt: {hi: "नमस्कार में विभक्ति गलत है: शिव को नमस्कार।", en: "The greeting has the wrong case: Homage to Śiva."}
+      show: "शिवं नमः।"
+      answers: ["शिवाय नमः", "नमः शिवाय"]
+      hints: [{hi: "नमस्कार भी किसी को \"दिया\" जाता है।", en: "A greeting, too, is given to someone."}]
+      skills: [govern.namas]
+  - kind: exercise
+    exercise:
+      id: A17-7
+      kind: fix
+      prompt: {hi: "हिन्दी के \"को\" ने कर्म बना दिया। सुधारिए: मोहन भिखारी को धन देता है।", en: "The receiver has been marked as an object. Repair: Mohana gives money to the beggar."}
+      show: "मोहनः भिक्षुकं धनं यच्छति।"
+      answers: ["मोहनः भिक्षुकाय धनं (यच्छति/ददाति)"]
+      hints: [{hi: "धन कर्म है। भिखारी क्या है?", en: "The money is the object. What is the beggar?"}]
+      skills: [govern.dA, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: A17-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "कस्मै त्वं मालां यच्छसि? गुरवे यच्छामि।"
+      answers: ["hi:तुम माला किसे देते हो? गुरु को देता हूँ।", "hi:तुम माला किसको देती हो? गुरु को देती हूँ।", "hi:तुम किसे माला दे रहे हो? गुरु को दे रहा हूँ।", "en:To whom do you give the garland? I give it to the guru.", "en:To whom are you giving the garland? I am giving it to the teacher."]
+      hints: [{hi: "**कस्मै** पाने वाले को पूछता है।", en: "**कस्मै** asks for the receiver."}]
+      skills: [govern.dA, syntax.question]
+  - kind: exercise
+    exercise:
+      id: A17-9
+      kind: to_sanskrit
+      prompt: {hi: "शिक्षिका छात्रा को पुस्तक देती है।", en: "The teacher (a woman) gives the student (a girl) a book."}
+      answers: ["शिक्षिका (छात्रायै/शिष्यायै) पुस्तकं यच्छति"]
+      hints: [{hi: "तीन संज्ञाएँ, तीन काम: देने वाली, पाने वाली, चीज़।", en: "Three nouns, three jobs: giver, receiver, thing."}]
+      skills: [govern.dA, case.4.s, case.2.s]
+  - kind: exercise
+    exercise:
+      id: A17-10
+      kind: to_sanskrit
+      prompt: {hi: "हम ज्ञान के लिए विद्यालय जाते हैं।", en: "We go to school for knowledge."}
+      answers: ["[वयं] ज्ञानाय (विद्यालयं/पाठशालां) गच्छामः"]
+      hints: [{hi: "एक शब्द उद्देश्य बताता है, एक लक्ष्य।", en: "One word gives the purpose, one the destination."}]
+      skills: [case.4.s, govern.gam, tense.lat.1.p]
+  - kind: write
+    text:
+      hi: "आप किसे क्या देते हैं? कोई आपको क्या देता है? आप जो काम रोज़ करते हैं, वह किसलिए?"
+      en: "What do you give, and to whom? What does someone give you? What do you do your daily work for?"
+    exercise:
+      id: A17-11
+      kind: free_write
+      prompt: {hi: "एक नमस्कार से शुरू कीजिए (जिसे चाहें), फिर चार वाक्य लिखिए।", en: "Begin with a greeting to anyone you choose, then write four sentences."}
+      skills: [case.4.s, govern.dA, govern.namas]

@@ -1,0 +1,8 @@
+/* Six local files, cut down to Hindi, English, IAST and Sanskrit with every joining rule kept.
+   Licences (SIL OFL 1.1) lie beside them. Nothing is loaded from the web. */
+@font-face { font-family: "Shobhika"; src: url("../assets/fonts/shobhika-regular.woff2") format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Shobhika"; src: url("../assets/fonts/shobhika-bold.woff2") format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "DM Sans"; src: url("../assets/fonts/dm-sans.woff2") format("woff2"); font-weight: 400 700; font-display: block; }
+@font-face { font-family: "Noto Sans Devanagari"; src: url("../assets/fonts/noto-sans-devanagari.woff2") format("woff2"); font-weight: 400 700; font-display: block; }
+@font-face { font-family: "Noto Serif"; src: url("../assets/fonts/noto-serif.woff2") format("woff2"); font-weight: 400 700; font-display: block; }
+@font-face { font-family: "Noto Serif Devanagari"; src: url("../assets/fonts/noto-serif-devanagari.woff2") format("woff2"); font-weight: 400 700; font-display: block; }

@@ -1,0 +1,204 @@
+id: E02
+steps:
+  - kind: explain
+    text:
+      hi: |
+        आलोचकों के यहाँ **दोषः** वह है जो मुख्य अर्थ को चोट पहुँचाए। इसलिए दोष ढूँढने का मतलब अपने को कोसना नहीं, अर्थ का रास्ता साफ़ करना है। पहले वे पाँच जो वाक्य के भीतर छिपते हैं:
+
+        | प्रश्न | कमज़ोर | सुधरा |
+        |---|---|---|
+        | 1. मुख्य बात कहीं दब तो नहीं गई? | **सा अविस्मृता मया।** | **सा न विस्मृता मया।** |
+        | 2. खबर मुख्य क्रिया में है? | **दीपं निर्वाप्य सः अगच्छत्।** (खबर दीये की हो तो) | **गच्छन् सः दीपं निर्वापितवान्।** |
+        | 3. साथ के टुकड़ों का साँचा एक है? | **पठितुं लेखनाय च आगतः।** | **पठितुं लेखितुं च आगतः।** |
+        | 4. वही बात, वही शब्द? | **“आगच्छ” इति उक्तः सः अभाषत।** | **“आगच्छ” इति उक्तः सः प्रत्यवदत्।** |
+        | 5. कोई शब्द निठल्ला है? | **सः वचनम् अवदत्।** | **सः मधुरं वचनम् अवदत्।** या **सः अवदत्।** |
+
+        **निर्वाप्य** = बुझाकर, **निर्वापितवान्** = बुझा दिया, **प्रत्यवदत्** = उत्तर दिया।
+
+        पाँचवें को **पुनरुक्तिः** = दोहराव का भाई समझिए: “वचन” तो “बोला” में पहले से है।
+      en: |
+        For the critics a **दोषः** is whatever hurts the main meaning. So to look for faults is not to scold yourself; it is to clear a road for the sense. First, five that hide inside the sentence:
+
+        | Question | Weak | Repaired |
+        |---|---|---|
+        | 1. Is the main point buried? | **सा अविस्मृता मया।** | **सा न विस्मृता मया।** |
+        | 2. Is the news in the main verb? | **दीपं निर्वाप्य सः अगच्छत्।** (when the news is the lamp) | **गच्छन् सः दीपं निर्वापितवान्।** |
+        | 3. Do matching parts share one form? | **पठितुं लेखनाय च आगतः।** | **पठितुं लेखितुं च आगतः।** |
+        | 4. The same idea, the same word? | **“आगच्छ” इति उक्तः सः अभाषत।** | **“आगच्छ” इति उक्तः सः प्रत्यवदत्।** |
+        | 5. Is any word idle? | **सः वचनम् अवदत्।** | **सः मधुरं वचनम् अवदत्।** or **सः अवदत्।** |
+
+        **निर्वाप्य** = having put out, **निर्वापितवान्** = put out, **प्रत्यवदत्** = answered.
+
+        Think of the fifth as a brother of **पुनरुक्तिः** = repetition: “words” are already there in “spoke”.
+  - kind: explain
+    text:
+      hi: |
+        ### पाँच जो पाठक के मन में दिखते हैं
+
+        | प्रश्न | कमज़ोर | इलाज |
+        |---|---|---|
+        | 6. हर ब्योरा कुछ करता है? | **विशाले आकाशे चन्द्रं पश्य, कोपं त्यज।** | “विशाल” का कोप से क्या लेना? हटाइए |
+        | 7. शब्द **अप्रसिद्धः** = अनजाना तो नहीं? | **कमलजन्मभूमिः शीतला।** | **जलं शीतलम्।** |
+        | 8. एक वाक्य पूरा होने से पहले दूसरा घुस गया? | **चन्द्रं त्यज, पश्य कोपम् आकाशे।** | **कोपं त्यज। आकाशे चन्द्रं पश्य।** |
+        | 9. कोई अनचाहा अर्थ, कोई **सन्देहः** = शक? | **त्वं गतः, गृहे सुखम् आगतम्।** | **तव यात्रा सफला, गृहम् अपि सुखि।** |
+        | 10. भाव का नाम ले लिया, दिखाया नहीं? | **सा लज्जिता।** | **सा भूमिम् अपश्यत्।** |
+
+        **लज्जिता** = शरमाई हुई, **कोपः** = गुस्सा, **सुखी** = सुखी (नपुंसक में **सुखि**)।
+
+        ### जाँच का **क्रमः** = क्रम
+
+        पहले व्याकरण, फिर जोड़ियाँ (**यत् … तत्**), फिर ये दस, और सबसे अंत में ध्वनि। जो शब्द कल हटना है, आज उसकी मात्रा मत सुधारिए।
+
+        लिखने और सुधारने के बीच कम-से-कम एक रात रखिए। ताज़े लेख में लेखक को वही दिखता है जो उसके मन में था, पन्ने पर जो है वह नहीं।
+      en: |
+        ### Five that show in the reader's mind
+
+        | Question | Weak | Cure |
+        |---|---|---|
+        | 6. Does every detail do something? | **विशाले आकाशे चन्द्रं पश्य, कोपं त्यज।** | What has “wide” to do with anger? Remove it |
+        | 7. Is a word **अप्रसिद्धः** = unfamiliar? | **कमलजन्मभूमिः शीतला।** | **जलं शीतलम्।** |
+        | 8. Has a second clause pushed in before the first was finished? | **चन्द्रं त्यज, पश्य कोपम् आकाशे।** | **कोपं त्यज। आकाशे चन्द्रं पश्य।** |
+        | 9. An unwanted meaning, a **सन्देहः** = doubt? | **त्वं गतः, गृहे सुखम् आगतम्।** | **तव यात्रा सफला, गृहम् अपि सुखि।** |
+        | 10. Is the feeling named and not shown? | **सा लज्जिता।** | **सा भूमिम् अपश्यत्।** |
+
+        **लज्जिता** = ashamed, shy, **कोपः** = anger, **सुखी** = happy (neuter **सुखि**).
+
+        ### The **क्रमः** = order of checking
+
+        Grammar first, then the pairs (**यत् … तत्**), then these ten, and sound last of all. Do not polish today a word that will go tomorrow.
+
+        Leave at least one night between writing and revising. In a fresh piece the writer sees what was in the mind, and not what is on the page.
+  - kind: read
+    text:
+      hi: |
+        दोष हमेशा दोष नहीं होता। यहाँ एक ही शब्द दो बार है, और होना ही चाहिए। (**उदेति** = उगता है, **सविता** = सूर्य, **ताम्रः** = ताँबे-सा लाल, **अस्तम् एति** = डूबता है, **सम्पत्तिः** = अच्छे दिन, **विपत्तिः** = बुरे दिन, **एकरूपता** = एक-सा रहना)
+
+        दूसरी बार “लाल” के लिए कोई और शब्द रख देते, तो लगता कि सूर्य बदल गया। पर बात तो यही है कि वह नहीं बदला। दोहराव जब अर्थ उठाए, तब वह बल है।
+      en: |
+        A fault is not always a fault. Here one word comes twice, and must. (**उदेति** = rises, **सविता** = the sun, **ताम्रः** = red as copper, **अस्तम् एति** = sets, **सम्पत्तिः** = good fortune, **विपत्तिः** = misfortune, **एकरूपता** = remaining the same)
+
+        With a different word for “red” the second time, the sun would seem to have changed. The whole point is that it has not. When repetition carries meaning, it is strength.
+    example:
+      text: "उदेति सविता ताम्रस्ताम्र एवास्तमेति च। संपत्तौ च विपत्तौ च महतामेकरूपता॥"
+      meaning: {hi: "सूर्य लाल उगता है और लाल ही डूबता है। अच्छे दिनों में और बुरे दिनों में बड़े लोग एक-से रहते हैं।", en: "Red the sun rises, and red too he sets. In good fortune and in bad the great remain the same."}
+      source: {id: kavyaprakasha, where: "chapter 7, quoted as an example"}
+  - kind: exercise
+    exercise:
+      id: E02-1
+      kind: match
+      prompt: {hi: "वाक्य को उसके दोष से जोड़िए।", en: "Match each sentence with its fault."}
+      options: ["**सः वचनम् अवदत्।**|निठल्ला शब्द · an idle word", "**पठितुं लेखनाय च आगतः।**|बेमेल साँचा · parts that do not match", "**सा लज्जिता।**|भाव का नाम, दृश्य नहीं · the feeling named, not shown", "**कमलजन्मभूमिः शीतला।**|अनजाना नाम · an unfamiliar name", "**चन्द्रं त्यज, पश्य कोपम् आकाशे।**|उलझे वाक्य · tangled clauses"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "दसों प्रश्न एक-एक करके पूछिए।", en: "Ask the ten questions one by one."}]
+      skills: [style.faults]
+  - kind: exercise
+    exercise:
+      id: E02-2
+      kind: choose
+      prompt: {hi: "“मैं उसे नहीं भूला/भूली”, इसमें ज़ोर “नहीं” पर है। कौन-सा वाक्य उसे दबाता नहीं? (**रहितः** = बिना)", en: "“I have not forgotten him”: the stress is on “not”. Which sentence does not bury it? (**रहितः** = without)"}
+      options: ["**सः मया अविस्मृतः।**", "**सः न विस्मृतः मया।**", "**विस्मरणरहितः अहम्।**"]
+      answers: ["1"]
+      hints: [{hi: "“न” कहाँ खुला खड़ा है?", en: "Where does the “not” stand free?"}]
+      skills: [style.faults, syntax.negation]
+  - kind: exercise
+    exercise:
+      id: E02-3
+      kind: type_form
+      prompt: {hi: "साँचा एक कीजिए: “सुनने और …”।", en: "Make the parts match: “to hear and …”."}
+      show: "श्रोतुं + गानाय → श्रोतुं ___ च"
+      answers: ["गातुम्"]
+      hints: [{hi: "दूसरा टुकड़ा भी **-तुम्** में हो।", en: "Let the second part end in **-तुम्** as well."}]
+      skills: [style.faults, krt.tum]
+  - kind: exercise
+    exercise:
+      id: E02-4
+      kind: fill
+      prompt: {hi: "सूर्य लाल उगता है और लाल ही डूबता है। (ऊपर वाले श्लोक का विचार)", en: "The sun rises red and sets red. (the thought of the verse above)"}
+      show: "सूर्यः ताम्रः उदेति, ___ एव अस्तम् एति।"
+      answers: ["ताम्रः"]
+      hints: [{hi: "कुछ नहीं बदला, तो शब्द क्यों बदले?", en: "Nothing has changed, so why should the word?"}]
+      skills: [style.faults, "word:punarukti.n"]
+  - kind: exercise
+    exercise:
+      id: E02-5
+      kind: fix
+      prompt: {hi: "निठल्ला शब्द हटाइए, या उससे काम लीजिए: बूढ़े ने कहानी सुनाई।", en: "Remove the idle word, or give it work: The old man told a story."}
+      show: "वृद्धः मुखेन कथाम् अकथयत्।"
+      answers: ["वृद्धः कथाम् अकथयत्", "वृद्धः कथां कथितवान्", "वृद्धः (पुरातनीं/मधुरां/दीर्घां)_कथाम् अकथयत्"]
+      hints: [{hi: "कहानी और किससे सुनाई जाती है?", en: "What else would one tell a story with?"}]
+      skills: [style.faults]
+  - kind: exercise
+    exercise:
+      id: E02-6
+      kind: fix
+      prompt: {hi: "दो वाक्य एक-दूसरे में फँस गए हैं। अलग कीजिए: दीया जलाओ। किताब पढ़ो। (**ज्वालयति** = जलाता है)", en: "Two sentences are caught in each other. Part them: Light the lamp. Read the book. (**ज्वालयति** = lights)"}
+      show: "दीपं पठ, ज्वालय पुस्तकम्।"
+      answers: ["दीपं_ज्वालय । पुस्तकं_पठ", "दीपं_ज्वालय_पुस्तकं_पठ"]
+      hints: [{hi: "हर कर्म को उसकी क्रिया लौटाइए।", en: "Give each object back to its own verb."}]
+      skills: [style.faults, tense.lot.2.s]
+  - kind: exercise
+    exercise:
+      id: E02-7
+      kind: fix
+      prompt: {hi: "तीन काम, पर एक का साँचा अलग है। सुधारिए: वह पढ़ती है, लिखती है और गाती है।", en: "Three actions, and one has a different form. Repair: She reads, writes and sings."}
+      show: "सा पठति लिखति गायन्ती च।"
+      answers: ["सा पठति लिखति गायति च", "सा पठति लिखति च गायति [च]"]
+      hints: [{hi: "तीनों क्रियाएँ एक ही पोशाक में हों।", en: "Dress all three verbs alike."}]
+      skills: [style.faults, tense.lat.3.s]
+  - kind: exercise
+    exercise:
+      id: E02-8
+      kind: order
+      prompt: {hi: "सुधारने का सही क्रम एक वाक्य में: पहले व्याकरण देखो, फिर अर्थ, अंत में ध्वनि। (**पश्चात्** = फिर, **व्याकरणम्** = व्याकरण)", en: "The order of revising in one sentence: First look at the grammar, then the sense, the sound at the end. (**पश्चात्** = afterwards, **व्याकरणम्** = grammar)"}
+      options: ["ध्वनिम्", "पश्चात्", "प्रथमं", "अर्थम्", "व्याकरणं", "पश्य", "अन्ते"]
+      answers: ["प्रथमं_व्याकरणं पश्य पश्चात्_अर्थम् अन्ते_ध्वनिम्"]
+      hints: [{hi: "हर समय-शब्द के ठीक बाद उसकी चीज़। एक ही क्रिया तीनों का काम करेगी।", en: "After each word of time put its own thing. One verb serves all three."}]
+      skills: [style.faults, write.revise, "word:krama.n"]
+  - kind: exercise
+    exercise:
+      id: E02-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**केवलम्** = केवल, **प्रशंसति** = प्रशंसा करता है)", en: "Write the meaning. (**केवलम्** = only, **प्रशंसति** = praises)"}
+      show: "यः दोषं दर्शयति सः मित्रम्। यः केवलं प्रशंसति, तस्मिन् सन्देहः भवतु।"
+      answers: ["hi:जो दोष दिखाता है, वह मित्र है। जो केवल प्रशंसा करता है, उस पर शक होना चाहिए।", "hi:गलती दिखाने वाला मित्र होता है; जो सिर्फ़ तारीफ़ करे, उस पर संदेह हो।", "en:He who shows the fault is a friend. Let there be doubt about the one who only praises.", "en:Whoever points out a fault is a friend. Be doubtful of him who does nothing but praise."]
+      hints: [{hi: "**दर्शयति** = दिखाता है। **भवतु** = हो।", en: "**दर्शयति** = shows. **भवतु** = let there be."}]
+      skills: [style.faults, "word:sandeha.n", syntax.relative]
+  - kind: exercise
+    exercise:
+      id: E02-10
+      kind: to_sanskrit
+      prompt: {hi: "वह डरा हुआ था: भाव का नाम लिए बिना दिखाइए। लिखिए: उसके हाथ काँप रहे थे। (दो हाथ; **कम्पते** = काँपता है)", en: "He was afraid: show it without naming the feeling. Write: His hands were trembling. (two hands; **कम्पते** = trembles)"}
+      answers: ["तस्य (हस्तौ/करौ) (अकम्पेताम्/कम्पेते_स्म)"]
+      hints: [{hi: "दो हाथ, आत्मनेपद, बीता समय।", en: "Two hands, a middle verb, and past time."}]
+      skills: [style.faults, verb.atmanepada, tense.lan]
+  - kind: exercise
+    exercise:
+      id: E02-11
+      kind: to_sanskrit
+      prompt: {hi: "मैं तुम्हें देखने आया/आई हूँ, माँगने नहीं। (दोनों टुकड़े एक साँचे में; **याचितुम्** = माँगने)", en: "I have come to see you, not to ask for anything. (both parts in one form; **याचितुम्** = to ask for)"}
+      answers: ["अहं त्वां द्रष्टुम् आगच्छम् न_याचितुम्", "अहं त्वां द्रष्टुम् (आगतः/आगता/आगतवान्/आगतवती) [अस्मि] न_याचितुम्"]
+      hints: [{hi: "“देखने” भी **-तुम्** में: **द्र-** से शुरू।", en: "“To see” is also in **-तुम्**, beginning with **द्र-**."}]
+      skills: [style.faults, krt.tum]
+  - kind: write
+    text:
+      hi: |
+        अपना सबसे पुराना टुकड़ा निकालिए, जितना पुराना उतना अच्छा। उसे मिटाइए मत; साफ़ पन्ने पर नया रूप लिखिए।
+
+        1. दस प्रश्नों की सूची बगल में रखिए। हर दोष पर उसका अंक लिखिए।
+        2. गिनिए: कौन-सा अंक सबसे ज़्यादा आया? वही आपकी आदत है।
+        3. केवल उसी आदत के लिए एक कार्ड बनाइए और अगले पाँच लेखों में सबसे पहले वही देखिए।
+
+        अंत में एक वाक्य जोड़िए जो पुराने रूप में कहा ही नहीं गया था, पर जिसके लिए वह लिखा गया था।
+      en: |
+        Take out your oldest piece, the older the better. Do not erase it; write the new version on a clean page.
+
+        1. Keep the ten questions beside you. Write the number of the fault wherever you find one.
+        2. Count: which number came most often? That one is your habit.
+        3. Make a card for that habit alone, and look for it first in your next five pieces.
+
+        At the end add the one sentence that the old version never said, though it was written for its sake.
+    exercise:
+      id: E02-12
+      kind: free_write
+      prompt: {hi: "पुराने लेख का सुधरा रूप, और नीचे आपके सबसे बड़े दोष का नाम।", en: "The old piece revised, with your commonest fault named below it."}
+      skills: [write.revise, style.faults]

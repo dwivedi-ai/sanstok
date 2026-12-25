@@ -1,0 +1,12 @@
+# Sources of the reader (package sanstok.reader): where its counts, weights and word lists come from.
+dcs:
+  label: "Oliver Hellwig, Digital Corpus of Sanskrit (DCS), 2010–2024: word counts and the training sentences behind weights.json"
+  url: https://github.com/OliverHellwig/sanskrit/tree/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu
+  licence: CC BY 4.0
+vidyut_kosha:
+  label: "Vidyut Kosha by the Ambuda project, used to propose words for a form"
+  url: https://github.com/ambuda-org/vidyut
+  licence: MIT
+indian_names:
+  label: "content/names/indian.yaml: about 700 common given names, surnames and places, written from general knowledge for sanstok, not copied from a list"
+  licence: Own work

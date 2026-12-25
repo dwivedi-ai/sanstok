@@ -1,0 +1,171 @@
+id: A18
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "फल पेड़ से गिरता है।" "कलम से लिखता हूँ।" हिन्दी में दोनों जगह "से" है, पर बात अलग है। पहले में कोई चीज़ पेड़ से अलग होती है, दूसरे में कलम साधन है। संस्कृत इन्हें अलग रूप देती है।
+
+        अलग होने का रूप पंचमी विभक्ति है:
+
+        | शब्द | से (अलग होना) | |
+        |---|---|---|
+        | **वृक्षः** | **वृक्षात्** | पुल्लिंग और नपुंसक: **-आत्** |
+        | **पाठशाला** | **पाठशालायाः** | स्त्रीलिंग: **-आयाः** |
+
+        **फलं वृक्षात् पतति** = फल पेड़ से गिरता है। (**पतति** = गिरता है)
+
+        स्त्रीलिंग का रूप आप जानते हैं: "पाठशाला का" और "पाठशाला से" एक-से दिखते हैं।
+      en: |
+        "The fruit falls from the tree." "I write with a pen." Hindi uses the same little word “से” for both, though the ideas differ: in the first, something parts from the tree; in the second, the pen is a tool. Sanskrit, like English, keeps them apart.
+
+        The form for parting is the ablative, the "fifth" case:
+
+        | Word | from | |
+        |---|---|---|
+        | **वृक्षः** | **वृक्षात्** | masculine and neuter: **-आत्** |
+        | **पाठशाला** | **पाठशालायाः** | feminine: **-आयाः** |
+
+        **फलं वृक्षात् पतति** = the fruit falls from the tree. (**पतति** = falls)
+
+        You know the feminine form already: "of the school" and "from the school" look the same.
+  - kind: explain
+    text:
+      hi: |
+        ### "से" का नक्शा
+
+        | हिन्दी | सवाल | संस्कृत |
+        |---|---|---|
+        | हाथ से खाता है | किस साधन से? | **हस्तेन** |
+        | गाँव से आता है | कहाँ से अलग होकर? | **ग्रामात्** |
+        | शिक्षक से पूछता है | किससे पूछा? | **शिक्षकम्** |
+
+        लिखने से पहले पूछिए: साधन है, या कुछ छूट रहा है?
+
+        ### नए शब्द
+
+        - **कुतः** = कहाँ से, **ततः** = वहाँ से; फिर, उसके बाद
+        - **निर्गच्छति** = निकलता है
+        - **अवतरति** = उतरता है
+        - **पर्वतः** = पहाड़, **मेघः** = बादल, **कूपः** = कुआँ
+        - **दूरम्** = दूर; **दूरे** = दूरी पर
+      en: |
+        ### A map of “से”
+
+        | Meaning | Ask yourself | Sanskrit |
+        |---|---|---|
+        | eats with the hand | with what tool? | **हस्तेन** |
+        | comes from the village | parting from where? | **ग्रामात्** |
+        | asks the teacher | who is asked? | **शिक्षकम्** |
+
+        Before you write, ask: is it a tool, or is something being left behind?
+
+        ### New words
+
+        - **कुतः** = from where, **ततः** = from there; then, after that
+        - **निर्गच्छति** = goes out, leaves
+        - **अवतरति** = comes down, gets off
+        - **पर्वतः** = mountain, **मेघः** = cloud, **कूपः** = well
+        - **दूरम्** = far; **दूरे** = far away
+  - {kind: example, example: {text: "मेघात् जलं पतति।", meaning: {hi: "बादल से पानी गिरता है।", en: "Water falls from the cloud."}, composed: true}}
+  - {kind: example, example: {text: "भवान् कुतः आगच्छति? अहं नगरात् आगच्छामि।", meaning: {hi: "आप कहाँ से आ रहे हैं? मैं शहर से आ रहा/रही हूँ।", en: "Where are you coming from? I am coming from the city."}, composed: true}}
+  - {kind: example, example: {text: "मम गृहं कार्यालयात् दूरे अस्ति।", meaning: {hi: "मेरा घर दफ़्तर से दूर है।", en: "My home is far from the office."}, composed: true}}
+  - kind: table
+    text: {hi: "एकवचन की सातों विभक्तियाँ अब आपके पास हैं। हर पंक्ति के साथ एक वाक्य याद कीजिए।", en: "You now have all seven cases in the singular. Recall one sentence for each row."}
+    table: {entry: grAma.n, table: m, only: {case: [1, 2, 3, 4, 5, 6, 7], number: [1]}}
+  - kind: exercise
+    exercise:
+      id: A18-1
+      kind: type_form
+      prompt: {hi: "\"पहाड़ से\" (उतरने में) लिखिए।", en: "Write \"from the mountain\"."}
+      show: "पर्वतः"
+      answers: ["पर्वतात्"]
+      hints: [{hi: "**वृक्षः** का नया रूप देखिए।", en: "Look at the new form of **वृक्षः**."}]
+      skills: [case.5.s, "word:parvata.n"]
+  - kind: exercise
+    exercise:
+      id: A18-2
+      kind: choose
+      prompt: {hi: "\"बालक हाथ से खाता है\" में \"हाथ से\" क्या है?", en: "\"The boy eats with his hand\": which form?"}
+      options: ["**हस्तात्**", "**हस्तेन**"]
+      answers: ["1"]
+      hints: [{hi: "क्या खाने में हाथ छूट जाता है, या काम आता है?", en: "Is the hand left behind, or is it used?"}]
+      skills: [hindi.se, case.3.s]
+  - kind: exercise
+    exercise:
+      id: A18-3
+      kind: choose
+      prompt: {hi: "\"मोहन के हाथ से फल गिरता है\" में \"हाथ से\" क्या है?", en: "\"The fruit falls from Mohana's hand\": which form?"}
+      options: ["**हस्तात्**", "**हस्तेन**"]
+      answers: ["0"]
+      hints: [{hi: "फल हाथ को छोड़ रहा है।", en: "The fruit is leaving the hand."}]
+      skills: [hindi.se, case.5.s]
+  - kind: exercise
+    exercise:
+      id: A18-4
+      kind: match
+      prompt: {hi: "वाक्यांश को अर्थ से जोड़िए।", en: "Match the phrases with their meanings."}
+      options: ["**ग्रामं गच्छति**|गाँव जाता है · goes to the village", "**ग्रामात् आगच्छति**|गाँव से आता है · comes from the village", "**ग्रामे वसति**|गाँव में रहता है · lives in the village", "**ग्रामस्य मार्गः**|गाँव का रास्ता · the village road"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "शब्द एक है, अंत चार। अंत पढ़िए।", en: "One word, four endings. Read the endings."}]
+      skills: [case.2.s, case.5.s, case.6.s, case.7.s]
+  - kind: exercise
+    exercise:
+      id: A18-5
+      kind: fill
+      prompt: {hi: "लड़की पाठशाला से घर आती है।", en: "The girl comes home from school."}
+      show: "बालिका ___ गृहम् आगच्छति।"
+      answers: ["पाठशालायाः", "विद्यालयात्"]
+      hints: [{hi: "**पाठशाला** स्त्रीलिंग है। इसका रूप \"का\" वाले जैसा दिखता है।", en: "**पाठशाला** is feminine. The form looks like the one for \"of\"."}]
+      skills: [case.5.s, "word:pAWaSAlA.n"]
+  - kind: exercise
+    exercise:
+      id: A18-6
+      kind: fix
+      prompt: {hi: "यहाँ साधन वाला \"से\" लग गया है। सुधारिए: सैनिक घोड़े से उतरता है।", en: "The tool form is used by mistake. Repair: The soldier gets down from the horse."}
+      show: "सैनिकः अश्वेन अवतरति।"
+      answers: ["सैनिकः अश्वात् अवतरति"]
+      hints: [{hi: "उतरने के बाद घोड़ा पीछे छूट जाता है।", en: "Once he is down, the horse is left behind."}]
+      skills: [hindi.se, "word:ava-tF.v1"]
+  - kind: exercise
+    exercise:
+      id: A18-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वे (पुरुष) घर से जल्दी निकलते हैं।", en: "Build the sentence: They leave the house quickly."}
+      options: ["निर्गच्छन्ति", "शीघ्रम्", "गृहात्", "ते"]
+      answers: ["ते गृहात् शीघ्रं निर्गच्छन्ति"]
+      hints: [{hi: "कर्ता, कहाँ से, कैसे, क्रिया।", en: "Doer, from where, how, verb."}]
+      skills: ["word:nis-gam.v1", case.5.s, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: A18-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "महिला कूपात् जलं नयति, ततः भोजनं पचति।"
+      answers: ["hi:महिला कुएँ से पानी ले जाती है, फिर भोजन पकाती है", "hi:महिला कुएँ से पानी ले जाती है, उसके बाद खाना पकाती है", "en:The woman takes water from the well, then she cooks a meal", "en:The woman carries water from the well and then cooks food"]
+      hints: [{hi: "**ततः** यहाँ \"उसके बाद\" के अर्थ में है।", en: "**ततः** here means \"after that\"."}]
+      skills: [case.5.s, "word:tatas.ind", "word:kUpa.n"]
+  - kind: exercise
+    exercise:
+      id: A18-9
+      kind: to_sanskrit
+      prompt: {hi: "तुम कहाँ से आते हो? मैं गाँव से आता/आती हूँ।", en: "Where do you come from? I come from a village."}
+      answers: ["[त्वं] कुतः आगच्छसि। [अहं] ग्रामात् आगच्छामि"]
+      hints: [{hi: "\"कहाँ से\" के लिए एक ही शब्द है।", en: "\"From where\" is a single word."}]
+      skills: [case.5.s, "word:kutas.ind", syntax.question]
+  - kind: exercise
+    exercise:
+      id: A18-10
+      kind: to_sanskrit
+      prompt: {hi: "पेड़ से फूल गिरते हैं।", en: "Flowers fall from the tree."}
+      answers: ["वृक्षात् (पुष्पाणि/कुसुमानि) पतन्ति"]
+      hints: [{hi: "फूल कई हैं, इसलिए क्रिया भी बहुवचन में।", en: "There are several flowers, so the verb is plural."}]
+      skills: [case.5.s, case.1.p, "word:pat.v1"]
+  - kind: write
+    text:
+      hi: "अपने रोज़ के एक रास्ते को सोचिए: कहाँ से निकलते हैं, किससे जाते हैं, कहाँ उतरते हैं, कहाँ पहुँचते हैं।"
+      en: "Think of a journey you make every day: where you leave from, how you travel, where you get off, where you arrive."
+    exercise:
+      id: A18-11
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए। दोनों \"से\" आएँ: साधन वाला भी, अलग होने वाला भी।", en: "Write five sentences. Use both a tool (\"by bus\") and a point of departure (\"from home\")."}
+      skills: [hindi.se, case.5.s, case.3.s]

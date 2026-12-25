@@ -1,0 +1,3639 @@
+# Case frames of verbs, part 5: the everyday verbs of content/glosses that note 06 does not treat.
+# An object is entered when a dictionary or the root data calls the verb transitive and the Digital Corpus of Sanskrit agrees.
+# The corpus counts are our own: lines of at most 12 words that hold this one verb, not passive.
+- id: A-nI.v1
+  means:
+    hi: लाना
+    en: to bring
+  rules: ["2.3.2", "1.4.24"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  passive: [0]
+  sources: ['vaidya nI, p. 395', dcs accusative in 225 of 249 short lines, kaumudi 2.3.2, dcs ablative in 28 of
+      249 short lines, kashika 1.4.24]
+
+- id: DAv.v1
+  means:
+    hi: दौड़ना
+    en: to run
+  rules: ["2.3.12", "1.4.24"]
+  frames:
+    - role: place
+      cases: [2, 4]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya DAv, p. 359', dhatu_data karma, kashika 2.3.12, kashika 1.4.24, dcs accusative in 45 of 81 short
+      lines, dcs locative in 13 of 81 short lines]
+
+- id: KAd.v1
+  means:
+    hi: खाना
+    en: to eat
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya KAd, p. 227', dhatu_data karma, dcs accusative in 72 of 80 short lines, kaumudi 2.3.2]
+
+- id: liK.v6
+  means:
+    hi: लिखना
+    en: to write
+  rules: ["2.3.2", "1.4.32", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+    - role: place
+      cases: [7]
+      ask: on_what
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: rule
+  passive: [0]
+  sources: ['vaidya liK, p. 625', dhatu_data karma, dcs accusative in 58 of 70 short lines, kaumudi 2.3.2, dcs instrumental
+      in 21 of 70 short lines, dcs locative in 32 of 70 short lines, kashika 1.4.32, kaumudi 2.3.18]
+
+- id: paW.v1
+  means:
+    hi: पढ़ना, पाठ करना
+    en: to read, to recite
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya paW, p. 405', dhatu_data karma, dcs accusative in 67 of 92 short lines, kaumudi 2.3.2]
+
+- id: ud-sTA.v1
+  means:
+    hi: उठना, खड़े होना
+    en: to get up, to stand up
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya sTA, p. 807', dcs ablative in 41 of 190 short lines, kashika 1.4.24]
+
+- id: A-hve.v1
+  means:
+    hi: बुलाना, पुकारना
+    en: to call, to summon
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya hve, p. 839', dcs accusative in 118 of 131 short lines, kaumudi 2.3.2]
+
+- id: ava-gam.v1
+  means:
+    hi: समझना
+    en: to understand
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya gam, p. 235', dcs accusative in 46 of 57 short lines, kaumudi 2.3.2]
+
+- id: car.v1#roam
+  means:
+    hi: घूमना, चलना-फिरना
+    en: to move about, to roam
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where
+      status: attested
+  sources: ['vaidya car, p. 267', dcs locative in 243 of 872 short lines, dcs accusative in 543 of 872 short lines,
+    speijer §42]
+
+- id: car.v1#practise
+  means:
+    hi: आचरण करना, पालन करना
+    en: to practise, to observe
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya car, p. 267', dhatu_data karma, kaumudi 2.3.2]
+
+- id: car.v1#graze
+  means:
+    hi: चरना
+    en: to graze
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya car, p. 267']
+
+- id: gE.v1
+  means:
+    hi: गाना
+    en: to sing
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya gE, p. 250', dcs accusative in 194 of 246 short lines, kaumudi 2.3.2]
+
+- id: hfz.v4
+  means:
+    hi: ख़ुश होना, हर्षित होना
+    en: to rejoice, to be delighted
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: by_what
+      status: attested
+  sources: ['vaidya hfz, p. 836', dhatu_data karma, dcs instrumental in 8 of 20 short lines]
+
+- id: jAgf.v2
+  means:
+    hi: जागना, जागते रहना
+    en: to be awake, to stay awake
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya jAgf, p. 288', dhatu_data karma]
+
+- id: laB.v1
+  means:
+    hi: पाना, मिलना
+    en: to get, to obtain
+  rules: ["2.3.2", "1.4.24"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  passive: [0]
+  sources: ['vaidya laB, p. 621', dhatu_data karma, dcs accusative in 688 of 718 short lines, kaumudi 2.3.2, dcs
+      ablative in 125 of 718 short lines, kashika 1.4.24]
+
+- id: mf.v6
+  means:
+    hi: मरना
+    en: to die
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya mf, p. 581', dhatu_data karma]
+
+- id: nft.v4
+  means:
+    hi: नाचना
+    en: to dance
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya nft, p. 398', dhatu_data karma]
+
+- id: nis-gam.v1
+  means:
+    hi: निकलना, बाहर जाना
+    en: to go out, to leave
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya gam, p. 235', dcs ablative in 27 of 57 short lines, kashika 1.4.24]
+
+- id: pUj.v10
+  means:
+    hi: पूजना, आदर करना
+    en: to worship, to honour
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya pUj, p. 448', dhatu_data karma, dcs accusative in 493 of 597 short lines, kaumudi 2.3.2, dcs
+      instrumental in 245 of 597 short lines, kaumudi 2.3.18]
+
+- id: pra-Ap.v5
+  means:
+    hi: पाना, पहुँचना
+    en: to obtain, to reach
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ap, p. 102', dcs accusative in 844 of 903 short lines, kaumudi 2.3.2]
+
+- id: prati-A-gam.v1
+  means:
+    hi: लौटना, वापस आना
+    en: to come back, to return
+  rules: ["1.4.24", "2.3.12"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya gam, p. 235', dcs ablative in 2 of 12 short lines, dcs accusative in 8 of 12 short lines, kashika
+      1.4.24, kashika 2.3.12]
+
+- id: prati-Ikz.v1
+  means:
+    hi: इंतज़ार करना, बाट जोहना
+    en: to wait for
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ikz, p. 119', dcs accusative in 56 of 61 short lines, kaumudi 2.3.2]
+
+- id: rac.v10
+  means:
+    hi: रचना, बनाना
+    en: to compose, to make, to arrange
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya rac, p. 603', dhatu_data karma, dcs accusative in 6 of 7 short lines, kaumudi 2.3.2]
+
+- id: sah.v1
+  means:
+    hi: सहना, बर्दाश्त करना
+    en: to endure, to bear
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya sah, p. 768', dhatu_data karma, dcs accusative in 138 of 155 short lines, kaumudi 2.3.2]
+
+- id: snA.v2
+  means:
+    hi: नहाना
+    en: to bathe
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya snA, p. 811', dhatu_data karma, dcs locative in 105 of 154 short lines]
+
+- id: spfS.v6
+  means:
+    hi: छूना
+    en: to touch
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya spfS, p. 813', dhatu_data karma, dcs accusative in 135 of 154 short lines, kaumudi 2.3.2, dcs
+      instrumental in 60 of 154 short lines, kaumudi 2.3.18]
+
+- id: tF.v1#cross
+  means:
+    hi: पार करना
+    en: to cross
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya tF, p. 315', dhatu_data karma, dcs accusative in 169 of 196 short lines, kaumudi 2.3.2]
+
+- id: tF.v1#swim
+  means:
+    hi: तैरना
+    en: to swim, to float
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: attested
+  sources: ['vaidya tF, p. 315']
+
+- id: tyaj.v1
+  means:
+    hi: छोड़ना, त्याग देना
+    en: to leave, to give up, to abandon
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya tyaj, p. 317', dhatu_data karma, dcs accusative in 431 of 449 short lines, kaumudi 2.3.2]
+
+- id: ud-qI.v4
+  means:
+    hi: उड़ना
+    en: to fly, to fly up
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya qI, p. 298']
+
+- id: vfD.v1
+  means:
+    hi: बढ़ना
+    en: to grow, to increase
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya vfD, p. 688', dhatu_data karma]
+
+- id: A-car.v1
+  means:
+    hi: आचरण करना, व्यवहार करना
+    en: to practise, to behave
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya car, p. 267', dcs accusative in 254 of 272 short lines, kaumudi 2.3.2]
+
+- id: A-raB.v1
+  means:
+    hi: शुरू करना
+    en: to begin, to start
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  note:
+    hi: जो काम शुरू हो, वह -तुम् वाले रूप में भी आ सकता है।
+    en: What is begun may also be a form in -tum.
+  sources: ['vaidya raB, p. 605', dcs accusative in 89 of 106 short lines, kaumudi 2.3.2]
+
+- id: A-yA.v2
+  means:
+    hi: आना
+    en: to come
+  rules: ["1.4.24", "2.3.12"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya yA, p. 595', dcs ablative in 28 of 299 short lines, dcs accusative in 191 of 299 short lines,
+    kashika 1.4.24, kashika 2.3.12]
+
+- id: Cid.v7
+  means:
+    hi: काटना
+    en: to cut
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya Cid, p. 280', dhatu_data karma, dcs accusative in 378 of 439 short lines, kaumudi 2.3.2, dcs
+      instrumental in 207 of 439 short lines, kaumudi 2.3.18]
+
+- id: DA.v3#hold
+  means:
+    hi: धारण करना
+    en: to hold, to bear
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya DA, p. 356', dhatu_data karma, kaumudi 2.3.2]
+
+- id: DA.v3#put
+  means:
+    hi: रखना
+    en: to put, to place
+  rules: ["2.3.2", "2.3.36"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  passive: [0]
+  sources: ['vaidya DA, p. 356', dhatu_data karma, dcs accusative in 1266 of 1315 short lines, kaumudi 2.3.2, dcs
+      locative in 679 of 1315 short lines, kashika 2.3.36]
+
+- id: DyE.v1
+  means:
+    hi: ध्यान करना, चिंतन करना
+    en: to meditate on, to think of
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya DyE, p. 364', dhatu_data karma, dcs accusative in 157 of 181 short lines, kaumudi 2.3.2]
+
+- id: GrA.v1
+  means:
+    hi: सूँघना
+    en: to smell
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya GrA, p. 260', dhatu_data karma, dcs accusative in 23 of 23 short lines, kaumudi 2.3.2]
+
+- id: Sam.v4
+  means:
+    hi: शांत होना, थमना
+    en: to become calm, to subside
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya Sam, p. 708', dhatu_data karma]
+
+- id: Sikz.v1
+  means:
+    hi: सिखाना
+    en: to teach
+  derived: causative
+  rules: ["1.4.52"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: content
+      cases: [2]
+      ask: what
+      status: rule
+  passive: [0, 1]
+  sources: ['vaidya Sikz, p. 717', kashika 1.4.52]
+
+- id: Suz.v4
+  means:
+    hi: सूखना
+    en: to dry up, to become dry
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya Suz, p. 725', dhatu_data karma]
+
+- id: Svas.v2
+  means:
+    hi: साँस लेना
+    en: to breathe
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya Svas, p. 735', dhatu_data karma]
+
+- id: aDi-gam.v1
+  means:
+    hi: पाना, प्राप्त करना; जानना, सीख लेना
+    en: to obtain; to learn, to come to know
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya gam, p. 235', dcs accusative in 127 of 138 short lines, kaumudi 2.3.2]
+
+- id: anu-iz.v4
+  means:
+    hi: ढूँढ़ना, खोजना
+    en: to look for, to search
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya iz, p. 119', dcs accusative in 43 of 50 short lines, kaumudi 2.3.2]
+
+- id: anu-sf.v1
+  means:
+    hi: पीछे चलना, अनुसरण करना
+    en: to follow, to go after
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya sf, p. 793', dcs accusative in 8 of 12 short lines, kaumudi 2.3.2]
+
+- id: api-DA.v3
+  means:
+    hi: बंद करना, ढकना
+    en: to shut, to close, to cover
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya DA, p. 356', dcs accusative in 33 of 40 short lines, kaumudi 2.3.2, dcs instrumental in 9 of
+      40 short lines, kaumudi 2.3.18]
+
+- id: arh.v1
+  means:
+    hi: के योग्य होना
+    en: to deserve, to be worthy of
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  note:
+    hi: “चाहिए, उचित है” अर्थ में साथ में -तुम् वाला रूप आता है, नाम नहीं।
+    en: In the sense “should” it takes a form in -tum, not a noun.
+  sources: ['vaidya arh, p. 68', dhatu_data karma, dcs accusative in 228 of 237 short lines, kaumudi 2.3.2]
+
+- id: ava-lok.v10
+  means:
+    hi: देखना, नज़र डालना
+    en: to look at, to behold
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dcs accusative in 19 of 20 short lines, kaumudi 2.3.2]
+
+- id: buD.v4
+  means:
+    hi: जानना, समझना
+    en: to know, to understand
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya buD, p. 511', dhatu_data karma, dcs accusative in 153 of 202 short lines, kaumudi 2.3.2]
+
+- id: dah.v1
+  means:
+    hi: जलाना
+    en: to burn (something)
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya dah, p. 328', dhatu_data karma, dcs accusative in 263 of 300 short lines, kaumudi 2.3.2]
+
+- id: dviz.v2
+  means:
+    hi: द्वेष करना, नफ़रत करना
+    en: to hate
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya dviz, p. 351', dhatu_data karma, dcs accusative in 32 of 35 short lines, kaumudi 2.3.2]
+
+- id: jan.v4
+  means:
+    hi: पैदा करना, जन्म देना
+    en: to beget, to produce, to cause
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya jan, p. 283', dcs accusative in 504 of 537 short lines, kaumudi 2.3.2]
+
+- id: jval.v1
+  means:
+    hi: जलना, धधकना
+    en: to burn, to blaze
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya jval, p. 295', dhatu_data karma]
+
+- id: kamp.v1
+  means:
+    hi: काँपना, हिलना
+    en: to tremble, to shake
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: [dhatu_data karma]
+
+- id: mil.v6
+  means:
+    hi: मिलना, इकट्ठा होना
+    en: to meet, to come together
+  frames:
+    - role: companion
+      cases: [3]
+      ask: with_whom
+      status: attested
+    - role: place
+      cases: [7]
+      ask: in_what
+      status: attested
+  note:
+    hi: सह साथ में लग सकता है।
+    en: saha may be added.
+  sources: ['vaidya mil, p. 573', dhatu_data karma, dcs instrumental in 22 of 51 short lines, dcs locative in 18
+      of 51 short lines]
+
+- id: mud.v1
+  means:
+    hi: प्रसन्न होना
+    en: to be glad, to rejoice
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: by_what
+      status: attested
+    - role: place
+      cases: [7]
+      ask: in_what
+      status: attested
+  sources: ['vaidya mud, p. 577', dhatu_data karma, dcs instrumental in 31 of 75 short lines, dcs locative in 36
+      of 75 short lines]
+
+- id: naS.v4
+  means:
+    hi: नष्ट होना, मिट जाना
+    en: to perish, to be lost
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya naS, p. 372', dhatu_data karma]
+
+- id: naS.v4
+  means:
+    hi: नष्ट करना, मिटाना
+    en: to destroy
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya naS, p. 372', dcs accusative in 196 of 209 short lines, kaumudi 2.3.2]
+
+- id: ni-mantr.v10
+  means:
+    hi: न्योता देना, बुलाना (भोज आदि में)
+    en: to invite
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya mantr, p. 553', dcs accusative in 15 of 21 short lines, kaumudi 2.3.2]
+
+- id: ni-vas.v1
+  means:
+    hi: रहना, निवास करना
+    en: to reside, to dwell
+  rules: ["2.3.36"]
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya vas, p. 646', dcs locative in 102 of 168 short lines, kashika 2.3.36]
+
+- id: nind.v1
+  means:
+    hi: निंदा करना, बुराई करना
+    en: to blame, to speak ill of
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya nind, p. 380', dhatu_data karma, dcs accusative in 35 of 40 short lines, kaumudi 2.3.2]
+
+- id: pAl.v10
+  means:
+    hi: पालना, रक्षा करना
+    en: to protect, to take care of
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dhatu_data karma, dcs accusative in 120 of 132 short lines, kaumudi 2.3.2]
+
+- id: paW.v1
+  means:
+    hi: पढ़ाना
+    en: to teach (to read), to make recite
+  derived: causative
+  rules: ["1.4.52"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: content
+      cases: [2]
+      ask: what
+      status: rule
+  passive: [0, 1]
+  sources: ['vaidya paW, p. 405', kashika 1.4.52]
+
+- id: parA-ay.v1
+  means:
+    hi: भाग जाना
+    en: to run away, to flee
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  sources: ['vaidya ay, p. 59', kashika 1.4.24]
+
+- id: pari-DA.v3
+  means:
+    hi: पहनना
+    en: to put on, to wear
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya DA, p. 356', dcs accusative in 64 of 89 short lines, kaumudi 2.3.2]
+
+- id: pari-Ikz.v1
+  means:
+    hi: परखना, जाँचना
+    en: to examine, to test
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ikz, p. 119', dcs accusative in 45 of 52 short lines, kaumudi 2.3.2]
+
+- id: pari-vft.v1
+  means:
+    hi: घूमना, बदल जाना
+    en: to turn round, to change
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya vft, p. 686']
+
+- id: plu.v1
+  means:
+    hi: तैरना, बहना; कूदना
+    en: to float, to swim; to leap, to jump
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: attested
+  sources: ['vaidya plu, p. 496', dcs locative in 8 of 28 short lines]
+
+- id: pra-buD.v4
+  means:
+    hi: जागना, नींद खुलना
+    en: to wake up
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya buD, p. 511']
+
+- id: pra-kAS.v1
+  means:
+    hi: प्रकाशित होना, चमकना, दिखना
+    en: to shine, to become visible
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya kAS, p. 187']
+
+- id: pra-kzal.v10
+  means:
+    hi: धोना
+    en: to wash
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya kzal, p. 219', dcs accusative in 40 of 55 short lines, kaumudi 2.3.2, dcs instrumental in 24
+      of 55 short lines, kaumudi 2.3.18]
+
+- id: pra-sf.v1
+  means:
+    hi: फैलना
+    en: to spread
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya sf, p. 793']
+
+- id: pra-yA.v2
+  means:
+    hi: प्रस्थान करना, चल पड़ना
+    en: to set out, to depart
+  rules: ["2.3.12", "1.4.24"]
+  frames:
+    - role: place
+      cases: [2, 4]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya yA, p. 595', kashika 2.3.12, kashika 1.4.24, dcs accusative in 237 of 357 short lines, dcs locative
+      in 44 of 357 short lines]
+
+- id: pra-yat.v1
+  means:
+    hi: पूरी कोशिश करना, प्रयत्न करना
+    en: to strive, to make an effort
+  frames:
+    - role: other
+      cases: [7, 4]
+      ask: for_what
+      status: rule
+  note:
+    hi: -तुम् वाला रूप भी चलता है।
+    en: The infinitive in -tum is also used.
+  sources: ['vaidya yat, p. 590', dcs locative in 20 of 31 short lines, apte §65]
+
+- id: prati-vac.v2
+  means:
+    hi: जवाब देना
+    en: to answer, to reply
+  rules: ["2.3.2", "1.4.51"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: content
+      cases: [2]
+      ask: what
+      status: rule
+  passive: [0]
+  sources: ['vaidya vac, p. 634', dcs accusative in 145 of 162 short lines, kaumudi 2.3.2, kaumudi 1.4.51]
+
+- id: prati-vas.v1
+  means:
+    hi: रहना, बसना
+    en: to live, to dwell
+  rules: ["2.3.36"]
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya vas, p. 646', dcs locative in 24 of 33 short lines, kashika 2.3.36]
+
+- id: sTA.v1
+  means:
+    hi: रखना; स्थापित करना, बनाना (संस्था)
+    en: to put, to place; to establish, to found
+  derived: causative
+  rules: ["2.3.2", "2.3.36"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  passive: [0]
+  sources: ['vaidya sTA, p. 807', dcs accusative in 242 of 273 short lines, kaumudi 2.3.2, dcs locative in 141 of
+      273 short lines, kashika 2.3.36]
+
+- id: sam-Ap.v5
+  means:
+    hi: पूरा करना, समाप्त करना
+    en: to complete, to finish
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ap, p. 102', dcs accusative in 11 of 12 short lines, kaumudi 2.3.2]
+
+- id: sam-BAz.v1
+  means:
+    hi: बातचीत करना
+    en: to talk with, to converse
+  rules: ["2.3.19"]
+  frames:
+    - role: companion
+      cases: [3]
+      ask: with_whom
+      status: rule
+    - role: object
+      cases: [2]
+      ask: whom
+      status: attested
+  note:
+    hi: सह साथ में लग सकता है।
+    en: saha may be added.
+  sources: ['vaidya BAz, p. 526', dcs instrumental in 14 of 29 short lines, dcs accusative in 14 of 29 short lines,
+    kaumudi 2.3.19]
+
+- id: sam-BU.v1
+  means:
+    hi: संभव होना, पैदा होना
+    en: to be possible, to arise, to be born
+  rules: ["1.4.31"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  sources: ['vaidya BU, p. 530', dcs ablative in 66 of 464 short lines, kashika 1.4.31]
+
+- id: sfj.v6
+  means:
+    hi: रचना, सृष्टि करना; छोड़ना, बहाना
+    en: to create; to let go, to emit
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya sfj, p. 794', dhatu_data karma, dcs accusative in 753 of 794 short lines, kaumudi 2.3.2]
+
+- id: sic.v6
+  means:
+    hi: सींचना
+    en: to sprinkle, to water
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+    - role: place
+      cases: [7]
+      ask:
+        hi: किस पर, किसमें?
+        en: on or into what?
+      status: rule
+  passive: [0]
+  note:
+    hi: पानी डालना कहना हो तो पानी द्वितीया में और जगह सप्तमी में।
+    en: When you mean pouring, the water is accusative and the place locative.
+  sources: ['vaidya sic, p. 779', dhatu_data karma, dcs accusative in 95 of 110 short lines, kaumudi 2.3.2, dcs
+      instrumental in 50 of 110 short lines, dcs locative in 24 of 110 short lines, kaumudi 2.3.18]
+
+- id: smi.v1
+  means:
+    hi: मुस्कुराना
+    en: to smile
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya smi, p. 817', dhatu_data karma]
+
+- id: tvar.v1
+  means:
+    hi: जल्दी करना
+    en: to hurry
+  frames:
+    - role: other
+      cases: [4]
+      ask: for_what
+      status: attested
+  sources: ['vaidya tvar, p. 321', dhatu_data karma, dcs KSS 6.8]
+
+- id: ud-Gaw.v10
+  means:
+    hi: खोलना
+    en: to open
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Gaw, p. 257', dcs accusative in 7 of 8 short lines, kaumudi 2.3.2]
+
+- id: ud-pat.v1
+  means:
+    hi: उड़ जाना, ऊपर उछलना
+    en: to fly up, to leap up
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya pat, p. 406', dcs ablative in 18 of 64 short lines, kashika 1.4.24]
+
+- id: ud-tF.v1
+  means:
+    hi: पार उतरना, पार हो जाना
+    en: to cross over, to get across
+  rules: ["2.3.2", "1.4.24"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya tF, p. 315', dcs accusative in 11 of 23 short lines, kaumudi 2.3.2, dcs ablative in 11 of 23
+      short lines, kashika 1.4.24]
+
+- id: upa-diS.v6
+  means:
+    hi: उपदेश देना, सिखाना
+    en: to teach, to advise, to instruct
+  rules: ["2.3.2", "1.4.32"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: rule
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  sources: ['vaidya diS, p. 332', dcs accusative in 70 of 91 short lines, kaumudi 2.3.2, dcs dative in 11 of 91
+      short lines, dcs genitive in 35 of 91 short lines, kashika 1.4.32]
+
+- id: upa-gam.v1
+  means:
+    hi: पास जाना, पहुँचना
+    en: to go near, to approach
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya gam, p. 235', dcs accusative in 134 of 145 short lines, kaumudi 2.3.2]
+
+- id: vand.v1
+  means:
+    hi: वंदना करना, प्रणाम करना
+    en: to salute, to praise, to revere
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dhatu_data karma, dcs accusative in 68 of 74 short lines, kaumudi 2.3.2]
+
+- id: varR.v10
+  means:
+    hi: वर्णन करना
+    en: to describe
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  sources: ['vaidya varR, p. 642', dhatu_data karma, dcs accusative in 60 of 68 short lines, kaumudi 2.3.2, dcs
+      dative in 16 of 68 short lines]
+
+- id: vfD.v1
+  means:
+    hi: बढ़ाना
+    en: to increase, to make grow
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya vfD, p. 688', dcs accusative in 102 of 121 short lines, kaumudi 2.3.2]
+
+- id: vi-DA.v3
+  means:
+    hi: करना, बनाना, (नियम) ठहराना
+    en: to do, to make, to ordain
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya DA, p. 356', dcs accusative in 337 of 359 short lines, kaumudi 2.3.2]
+
+- id: vi-Sram.v4
+  means:
+    hi: आराम करना, सुस्ताना
+    en: to rest
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya Sram, p. 731']
+
+- id: vi-cal.v1
+  means:
+    hi: डगमगाना, विचलित होना
+    en: to waver, to swerve from
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  sources: ['vaidya cal, p. 268', kashika 1.4.24]
+
+- id: vi-car.v1
+  means:
+    hi: सोच-विचार करना, परखना
+    en: to consider, to deliberate, to examine
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya car, p. 267', dcs accusative in 27 of 37 short lines, kaumudi 2.3.2]
+
+- id: vi-hf.v1
+  means:
+    hi: घूमना-फिरना, मन बहलाना
+    en: to stroll, to spend time pleasantly
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya hf, p. 835', dcs locative in 62 of 137 short lines]
+
+- id: vid.v4
+  means:
+    hi: होना, मौजूद होना
+    en: to exist, to be found
+  rules: ["2.3.36"]
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya vid, p. 663', dhatu_data karma, kashika 2.3.36]
+
+- id: A-Cad.v10
+  means:
+    hi: ढकना
+    en: to cover
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya Cad, p. 279', dcs accusative in 27 of 36 short lines, kaumudi 2.3.2, dcs instrumental in 27
+      of 36 short lines, kaumudi 2.3.18]
+
+- id: A-SAs.v2
+  means:
+    hi: शुभकामना करना, चाहना
+    en: to wish for, to pray for (a blessing)
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya SAs, p. 716', dcs accusative in 50 of 54 short lines, kaumudi 2.3.2]
+
+- id: A-Svas.v2
+  means:
+    hi: दिलासा देना, ढाढ़स बँधाना
+    en: to console, to reassure
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Svas, p. 735', dcs accusative in 42 of 50 short lines, kaumudi 2.3.2]
+
+- id: A-df.v6
+  means:
+    hi: आदर करना
+    en: to respect, to honour
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dcs accusative in 25 of 26 short lines, kaumudi 2.3.2]
+
+- id: A-hf.v1
+  means:
+    hi: लाना, ले आना
+    en: to bring, to fetch
+  rules: ["2.3.2", "1.4.24"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  passive: [0]
+  sources: ['vaidya hf, p. 835', dcs accusative in 339 of 364 short lines, kaumudi 2.3.2, dcs ablative in 48 of
+      364 short lines, kashika 1.4.24]
+
+- id: A-jYA.v9
+  means:
+    hi: आज्ञा देना
+    en: to order, to command
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya jYA, p. 293', dcs accusative in 45 of 59 short lines, kaumudi 2.3.2]
+
+- id: A-kfz.v1
+  means:
+    hi: अपनी ओर खींचना
+    en: to attract, to draw towards oneself
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kfz, p. 205', dcs accusative in 23 of 26 short lines, kaumudi 2.3.2]
+
+- id: A-kram.v1
+  means:
+    hi: हमला करना
+    en: to attack
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kram, p. 213', dcs accusative in 48 of 61 short lines, kaumudi 2.3.2]
+
+- id: A-vf.v5
+  means:
+    hi: ढकना
+    en: to cover, to hide
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya vf, p. 685', dcs accusative in 53 of 56 short lines, kaumudi 2.3.2, dcs instrumental in 20 of
+      56 short lines, kaumudi 2.3.18]
+
+- id: Ap.v5
+  means:
+    hi: पाना, पहुँचना
+    en: to obtain, to reach
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ap, p. 102', dhatu_data karma, dcs accusative in 667 of 676 short lines, kaumudi 2.3.2]
+
+- id: BA.v2
+  means:
+    hi: चमकना
+    en: to shine
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya BA, p. 522', dhatu_data karma]
+
+- id: BUz.v10
+  means:
+    hi: सजाना
+    en: to adorn, to decorate
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya BUz, p. 534', dhatu_data karma, dcs accusative in 13 of 13 short lines, kaumudi 2.3.2, dcs instrumental
+      in 8 of 13 short lines, kaumudi 2.3.18]
+
+- id: BaR.v1
+  means:
+    hi: कहना, बोलना
+    en: to say, to speak
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya BaR, p. 519', dcs accusative in 4 of 5 short lines, kaumudi 2.3.2]
+
+- id: BaYj.v7
+  means:
+    hi: तोड़ना
+    en: to break, to shatter
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya BaYj, p. 518', dhatu_data karma, dcs accusative in 41 of 47 short lines, kaumudi 2.3.2]
+
+- id: Bid.v7
+  means:
+    hi: तोड़ना, भेदना, फाड़ना
+    en: to split, to break, to pierce
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya Bid, p. 527', dhatu_data karma, dcs accusative in 184 of 208 short lines, kaumudi 2.3.2, dcs
+      instrumental in 86 of 208 short lines, kaumudi 2.3.18]
+
+- id: Gaw.v1
+  means:
+    hi: होना, ठीक बैठना
+    en: to happen, to be possible, to suit
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya Gaw, p. 257', dhatu_data karma]
+
+- id: Guz.v10
+  means:
+    hi: घोषणा करना
+    en: to proclaim, to announce
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Guz, p. 259', dhatu_data karma, dcs accusative in 9 of 18 short lines, kaumudi 2.3.2]
+
+- id: Kan.v1
+  means:
+    hi: खोदना
+    en: to dig
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya Kan, p. 226', dhatu_data karma, dcs accusative in 66 of 81 short lines, kaumudi 2.3.2, dcs instrumental
+      in 19 of 81 short lines, kaumudi 2.3.18]
+
+- id: Sram.v4
+  means:
+    hi: थकना, मेहनत करना
+    en: to grow tired, to toil
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya Sram, p. 731']
+
+- id: SuB.v1
+  means:
+    hi: शोभा देना, सुंदर लगना
+    en: to look beautiful, to shine, to befit
+  rules: ["2.3.23"]
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: by_what
+      status: rule
+  sources: ['vaidya SuB, p. 724', dhatu_data karma, dcs instrumental in 69 of 193 short lines, kashika 2.3.23]
+
+- id: aBi-jYA.v9
+  means:
+    hi: पहचानना
+    en: to recognise
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya jYA, p. 293', dcs accusative in 64 of 72 short lines, kaumudi 2.3.2]
+
+- id: aBi-nand.v1
+  means:
+    hi: स्वागत करना, सराहना, बधाई देना
+    en: to welcome, to approve, to congratulate
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dcs accusative in 59 of 70 short lines, kaumudi 2.3.2]
+
+- id: aDi-kf.v8
+  means:
+    hi: अधिकार में करना, वश में करना
+    en: to have authority over, to overpower
+  pada: A
+  rules: ["2.3.2", "1.3.33"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: other
+      cases: [7]
+      ask: over_whom
+      status: attested
+  passive: [0]
+  sources: ['vaidya kf, p. 201', kaumudi 2.3.2, kashika 1.3.33]
+
+- id: anu-grah.v9
+  means:
+    hi: कृपा करना, अनुग्रह करना
+    en: to favour, to be kind to
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya grah, p. 254', dcs accusative in 27 of 36 short lines, kaumudi 2.3.2]
+
+- id: anu-jYA.v9
+  means:
+    hi: अनुमति देना, इजाज़त देना
+    en: to allow, to give leave
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: other
+      cases: [4]
+      ask: for_what
+      status: attested
+  passive: [0]
+  sources: ['vaidya jYA, p. 293', dcs accusative in 37 of 46 short lines, kaumudi 2.3.2]
+
+- id: anu-man.v4
+  means:
+    hi: अनुमति देना, मान लेना
+    en: to approve, to consent to
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya man, p. 550', dcs accusative in 38 of 46 short lines, kaumudi 2.3.2]
+
+- id: anu-sTA.v1
+  means:
+    hi: करना, पूरा करना (कर्तव्य), पालन करना
+    en: to carry out, to perform, to practise
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya sTA, p. 807', dcs accusative in 38 of 45 short lines, kaumudi 2.3.2]
+
+- id: anu-vad.v1
+  means:
+    hi: दोहराना, किसी के पीछे बोलना; अनुवाद करना
+    en: to repeat, to say after someone; to translate
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya vad, p. 637', dcs accusative in 10 of 10 short lines, kaumudi 2.3.2]
+
+- id: apa-Ikz.v1
+  means:
+    hi: ज़रूरत होना, आशा रखना
+    en: to need, to expect
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ikz, p. 119', dcs accusative in 28 of 32 short lines, kaumudi 2.3.2]
+
+- id: apa-nI.v1
+  means:
+    hi: दूर करना, हटाना
+    en: to take away, to remove
+  rules: ["2.3.2", "1.4.24"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya nI, p. 395', dcs accusative in 24 of 26 short lines, kaumudi 2.3.2, dcs ablative in 11 of 26
+      short lines, kashika 1.4.24]
+
+- id: apa-sf.v1
+  means:
+    hi: हट जाना, दूर होना
+    en: to go away, to move off
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  sources: ['vaidya sf, p. 793', kashika 1.4.24]
+
+- id: arc.v1
+  means:
+    hi: पूजना, अर्चना करना
+    en: to worship, to honour
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya arc, p. 64', dhatu_data karma, dcs accusative in 71 of 86 short lines, kaumudi 2.3.2, dcs instrumental
+      in 35 of 86 short lines, kaumudi 2.3.18]
+
+- id: ava-man.v4
+  means:
+    hi: अपमान करना, नीचा समझना
+    en: to despise, to disrespect
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya man, p. 550', dcs accusative in 77 of 80 short lines, kaumudi 2.3.2]
+
+- id: cal.v1
+  means:
+    hi: चलाना, हिलाना; (गाड़ी) चलाना
+    en: to set in motion, to shake; to drive (a vehicle)
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya cal, p. 268', dcs accusative in 24 of 31 short lines, kaumudi 2.3.2]
+
+- id: ci.v5
+  means:
+    hi: चुनना, इकट्ठा करना
+    en: to collect, to gather, to pile up
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ci, p. 271', dhatu_data karma, dcs accusative in 100 of 106 short lines, kaumudi 2.3.2]
+
+- id: cumb.v1
+  means:
+    hi: चूमना
+    en: to kiss
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dhatu_data karma, dcs accusative in 6 of 7 short lines, kaumudi 2.3.2]
+
+- id: dIp.v4
+  means:
+    hi: चमकना, जलना (दीपक)
+    en: to shine, to blaze
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya dIp, p. 334', dhatu_data karma]
+
+- id: daMS.v1
+  means:
+    hi: डसना, काटना
+    en: to bite, to sting
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya daMS, p. 321', dhatu_data karma, dcs accusative in 12 of 18 short lines, kaumudi 2.3.2]
+
+- id: dam.v4
+  means:
+    hi: वश में करना
+    en: to tame, to subdue
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya dam, p. 325', dhatu_data karma, kaumudi 2.3.2]
+
+- id: garj.v1
+  means:
+    hi: गरजना, दहाड़ना
+    en: to roar, to thunder
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya garj, p. 237', dhatu_data karma]
+
+- id: hiMs.v7
+  means:
+    hi: हिंसा करना, चोट पहुँचाना
+    en: to injure, to harm
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya hiMs, p. 832', dhatu_data karma, dcs accusative in 162 of 177 short lines, kaumudi 2.3.2]
+
+- id: jF.v4
+  means:
+    hi: बूढ़ा होना, जीर्ण होना
+    en: to grow old, to wear out
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya jF, p. 293', dhatu_data karma]
+
+- id: kANkz.v1
+  means:
+    hi: चाहना, लालसा करना
+    en: to desire, to long for
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kANkz, p. 178', dhatu_data karma, dcs accusative in 28 of 31 short lines, kaumudi 2.3.2]
+
+- id: kUrd.v1
+  means:
+    hi: कूदना
+    en: to leap, to jump
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: [dhatu_data karma]
+
+- id: kam.v1
+  means:
+    hi: चाहना, कामना करना
+    en: to desire, to love
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kam, p. 167', dhatu_data karma, dcs accusative in 17 of 18 short lines, kaumudi 2.3.2]
+
+- id: kfz.v6
+  means:
+    hi: जोतना, हल चलाना
+    en: to plough
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kfz, p. 205', dhatu_data karma, dcs accusative in 41 of 53 short lines, kaumudi 2.3.2]
+
+- id: krand.v1
+  means:
+    hi: रोना-चिल्लाना
+    en: to cry aloud, to wail
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya krand, p. 213', dhatu_data karma]
+
+- id: kruS.v1
+  means:
+    hi: चिल्लाना, ज़ोर से रोना
+    en: to cry out, to shout
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: किसको पुकारता है?
+        en: calling to whom?
+      status: attested
+  sources: ['vaidya kruS, p. 216']
+
+- id: kxp.v1
+  means:
+    hi: बनाना, सजाना, तैयार करना; मन में रचना, कल्पना करना
+    en: to form, to arrange, to prepare; to invent, to imagine
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kxp, p. 207', dcs accusative in 246 of 282 short lines, kaumudi 2.3.2]
+
+- id: kzi.v5
+  means:
+    hi: घटना, क्षीण होना
+    en: to waste away, to decrease
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya kzi, p. 220', dhatu_data karma]
+
+- id: laNG.v1
+  means:
+    hi: लाँघना
+    en: to leap over, to cross
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya laNG, p. 619', dcs accusative in 25 of 28 short lines, kaumudi 2.3.2]
+
+- id: mantr.v10
+  means:
+    hi: सलाह करना, मंत्रणा करना
+    en: to consult, to deliberate
+  rules: ["2.3.19"]
+  frames:
+    - role: companion
+      cases: [3]
+      ask: with_whom
+      status: rule
+    - role: content
+      cases: [2]
+      ask: what
+      status: rule
+  note:
+    hi: सह साथ में लग सकता है।
+    en: saha may be added.
+  sources: ['vaidya mantr, p. 553', dcs instrumental in 36 of 85 short lines, dcs accusative in 46 of 85 short lines,
+    kaumudi 2.3.19]
+
+- id: mfj.v2
+  means:
+    hi: पोंछना, साफ़ करना
+    en: to wipe, to clean
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya mfj, p. 582', dhatu_data karma, dcs accusative in 38 of 51 short lines, kaumudi 2.3.2]
+
+- id: ni-yam.v1
+  means:
+    hi: वश में रखना, रोकना
+    en: to restrain, to control
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya yam, p. 593', dcs accusative in 72 of 85 short lines, kaumudi 2.3.2]
+
+- id: nis-Ikz.v1
+  means:
+    hi: ध्यान से देखना
+    en: to look at closely, to observe
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ikz, p. 119', dcs accusative in 54 of 61 short lines, kaumudi 2.3.2]
+
+- id: nis-ci.v5
+  means:
+    hi: निश्चय करना, तय करना
+    en: to determine, to decide
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ci, p. 271', dcs accusative in 15 of 29 short lines, kaumudi 2.3.2]
+
+- id: nis-diS.v6
+  means:
+    hi: बताना, इशारा करके दिखाना
+    en: to point out, to indicate
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya diS, p. 332', dcs accusative in 35 of 44 short lines, kaumudi 2.3.2]
+
+- id: nis-mA.v3
+  means:
+    hi: बनाना, रचना
+    en: to build, to construct, to make
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किससे बनाता है?
+        en: out of what?
+      status: attested
+  passive: [0]
+  sources: ['vaidya mA, p. 565', dcs accusative in 59 of 63 short lines, kaumudi 2.3.2, dcs ablative in 33 of 63
+      short lines]
+
+- id: nis-nI.v1
+  means:
+    hi: निर्णय करना, तय करना
+    en: to decide, to settle
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya nI, p. 395', dcs accusative in 2 of 3 short lines, kaumudi 2.3.2]
+
+- id: nis-sf.v1
+  means:
+    hi: निकलना, बाहर आना
+    en: to come out, to go out
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya sf, p. 793', dcs ablative in 15 of 19 short lines, kashika 1.4.24]
+
+- id: pIq.v10
+  means:
+    hi: पीड़ा देना, सताना
+    en: to hurt, to torment
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya pIq, p. 439', dhatu_data karma, dcs accusative in 63 of 68 short lines, kaumudi 2.3.2]
+
+- id: pU.v9
+  means:
+    hi: पवित्र करना, साफ़ करना
+    en: to purify, to cleanse
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya pU, p. 448', dhatu_data karma, dcs accusative in 217 of 371 short lines, kaumudi 2.3.2]
+
+- id: pUr.v10
+  means:
+    hi: भरना, पूरा करना
+    en: to fill, to fulfil
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya pUr, p. 448', dhatu_data karma, dcs accusative in 134 of 154 short lines, kaumudi 2.3.2, dcs
+      instrumental in 105 of 154 short lines, kaumudi 2.3.18]
+
+- id: pari-Bram.v1
+  means:
+    hi: चारों ओर घूमना, भटकना
+    en: to wander about
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where
+      status: attested
+  sources: ['vaidya Bram, p. 538', dcs accusative in 5 of 12 short lines, speijer §42]
+
+- id: pari-aw.v1
+  means:
+    hi: घूमना, सैर करना
+    en: to travel around, to roam
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where
+      status: attested
+  sources: ['vaidya aw, p. 9', dcs accusative in 2 of 3 short lines]
+
+- id: pari-hf.v1
+  means:
+    hi: टालना, छोड़ना
+    en: to avoid, to shun
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya hf, p. 835', dcs accusative in 61 of 75 short lines, kaumudi 2.3.2]
+
+- id: pari-tyaj.v1
+  means:
+    hi: पूरी तरह छोड़ देना
+    en: to abandon, to forsake
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya tyaj, p. 317', dcs accusative in 107 of 112 short lines, kaumudi 2.3.2]
+
+- id: prI.v9
+  means:
+    hi: प्रसन्न करना
+    en: to please, to delight
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya prI, p. 493', dhatu_data karma, dcs accusative in 119 of 127 short lines, kaumudi 2.3.2]
+
+- id: pra-Ir.v2
+  means:
+    hi: प्रेरित करना, भेजना, चलाना
+    en: to urge on, to impel, to set in motion
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dcs accusative in 15 of 18 short lines, kaumudi 2.3.2]
+
+- id: pra-SaMs.v1
+  means:
+    hi: तारीफ़ करना, प्रशंसा करना
+    en: to praise
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya SaMs, p. 703', dcs accusative in 145 of 156 short lines, kaumudi 2.3.2]
+
+- id: pra-nI.v1
+  means:
+    hi: रचना (ग्रंथ)
+    en: to compose, to write (a work)
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya nI, p. 395', dcs accusative in 57 of 69 short lines, kaumudi 2.3.2]
+
+- id: pra-pad.v4
+  means:
+    hi: शरण लेना, पास जाना
+    en: to take refuge with, to resort to
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya pad, p. 408', dcs accusative in 157 of 177 short lines, kaumudi 2.3.2]
+
+- id: pra-yuj.v7
+  means:
+    hi: प्रयोग करना, काम में लाना
+    en: to use, to employ
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: in_what
+      status: attested
+  passive: [0]
+  sources: ['vaidya yuj, p. 598', dcs accusative in 150 of 168 short lines, kaumudi 2.3.2, dcs locative in 60 of
+      168 short lines]
+
+- id: prati-i.v2
+  means:
+    hi: भरोसा करना, मान लेना
+    en: to believe, to trust
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya i, p. 115', dcs accusative in 33 of 41 short lines, kaumudi 2.3.2]
+
+- id: puz.v4
+  means:
+    hi: पनपना, फलना-फूलना
+    en: to thrive, to flourish
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      status: attested
+  sources: ['vaidya puz, p. 446', dhatu_data karma, dcs ACint 1]
+
+- id: puz.v9
+  means:
+    hi: पालना, पोसना
+    en: to nourish, to rear
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya puz, p. 446', dhatu_data karma, kaumudi 2.3.2]
+
+- id: ruD.v7
+  means:
+    hi: रोकना, घेरना
+    en: to obstruct, to stop, to besiege
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ruD, p. 613', dhatu_data karma, dcs accusative in 71 of 86 short lines, kaumudi 2.3.2]
+
+- id: sKal.v1
+  means:
+    hi: लड़खड़ाना, फिसलना; चूकना, ग़लती करना
+    en: to stumble, to slip; to err, to blunder
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya sKal, p. 802', dhatu_data karma]
+
+- id: sUc.v10
+  means:
+    hi: इशारा करना, सूचित करना
+    en: to indicate, to point out, to reveal
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya sUc, p. 790', dhatu_data karma, dcs accusative in 8 of 9 short lines, kaumudi 2.3.2]
+
+- id: sam-ci.v5
+  means:
+    hi: इकट्ठा करना, जोड़ना
+    en: to collect, to accumulate
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ci, p. 271', dcs accusative in 8 of 12 short lines, kaumudi 2.3.2]
+
+- id: sam-hf.v1
+  means:
+    hi: समेटना, वापस खींचना; नष्ट करना
+    en: to draw together, to withdraw; to destroy
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya hf, p. 835', dcs accusative in 77 of 84 short lines, kaumudi 2.3.2]
+
+- id: sam-kf.v8
+  means:
+    hi: सँवारना, सुधारना, संस्कार करना
+    en: to refine, to adorn, to perfect
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kf, p. 201', dcs accusative in 6 of 9 short lines, kaumudi 2.3.2]
+
+- id: sam-man.v4
+  means:
+    hi: सम्मान करना
+    en: to honour
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya man, p. 550', dcs accusative in 10 of 13 short lines, kaumudi 2.3.2]
+
+- id: sf.v1
+  means:
+    hi: सरकना, चलना
+    en: to move, to glide
+  rules: ["2.3.12", "1.4.24"]
+  frames:
+    - role: place
+      cases: [2, 4]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya sf, p. 793', dhatu_data karma, kashika 2.3.12, kashika 1.4.24, dcs accusative in 24 of 40 short
+      lines, dcs locative in 4 of 40 short lines]
+
+- id: siv.v4
+  means:
+    hi: सिलना
+    en: to sew
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya siv, p. 781', dhatu_data karma, kaumudi 2.3.2]
+
+- id: stu.v2
+  means:
+    hi: स्तुति करना, गुण गाना
+    en: to praise, to hymn
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya stu, p. 804', dhatu_data karma, dcs accusative in 250 of 417 short lines, kaumudi 2.3.2]
+
+- id: tap.v1#shine
+  means:
+    hi: तपना, तपाना
+    en: to be hot, to heat, to shine (of the sun)
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya tap, p. 303']
+
+- id: tap.v1#torment
+  means:
+    hi: तपाना, सताना
+    en: to torment, to pain
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya tap, p. 303', dhatu_data karma, kaumudi 2.3.2]
+
+- id: taq.v10
+  means:
+    hi: पीटना, मारना
+    en: to beat, to strike
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya taq, p. 299', dhatu_data karma, dcs accusative in 77 of 94 short lines, kaumudi 2.3.2, dcs instrumental
+      in 70 of 94 short lines, kaumudi 2.3.18]
+
+- id: tark.v10
+  means:
+    hi: अनुमान लगाना, तर्क करना
+    en: to conjecture, to reason
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya tark, p. 305', dhatu_data karma, dcs accusative in 8 of 12 short lines, kaumudi 2.3.2]
+
+- id: ud-A-hf.v1
+  means:
+    hi: उदाहरण देना
+    en: to give as an example, to cite
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya hf, p. 835', dcs accusative in 61 of 78 short lines, kaumudi 2.3.2]
+
+- id: ud-BU.v1
+  means:
+    hi: पैदा होना, उत्पन्न होना
+    en: to arise, to spring up
+  rules: ["1.4.31"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  sources: ['vaidya BU, p. 530', dcs ablative in 8 of 22 short lines, kashika 1.4.31]
+
+- id: ud-hf.v1
+  means:
+    hi: ऊपर निकालना, उबारना
+    en: to lift out, to rescue
+  rules: ["2.3.2", "1.4.24"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya hf, p. 835', dcs accusative in 130 of 150 short lines, kaumudi 2.3.2, dcs ablative in 45 of
+      150 short lines, kashika 1.4.24]
+
+- id: ud-i.v2
+  means:
+    hi: उगना, उदय होना
+    en: to rise (of the sun or moon)
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya i, p. 115', dcs ablative in 20 of 57 short lines, kashika 1.4.24]
+
+- id: ud-pad.v4
+  means:
+    hi: पैदा करना, उत्पन्न करना
+    en: to produce, to create
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya pad, p. 408', dcs accusative in 134 of 142 short lines, kaumudi 2.3.2]
+
+- id: ud-plu.v1
+  means:
+    hi: उछलना, कूदना
+    en: to jump up, to leap
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya plu, p. 496']
+
+- id: upa-Ikz.v1
+  means:
+    hi: ध्यान न देना, उपेक्षा करना
+    en: to disregard, to neglect
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ikz, p. 119', dcs accusative in 22 of 23 short lines, kaumudi 2.3.2]
+
+- id: upa-i.v2
+  means:
+    hi: पास जाना, पाना
+    en: to approach, to attain
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya i, p. 115', dcs accusative in 360 of 390 short lines, kaumudi 2.3.2]
+
+- id: upa-yuj.v7
+  means:
+    hi: काम में लेना, इस्तेमाल करना
+    en: to use, to employ
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya yuj, p. 598', dcs accusative in 29 of 32 short lines, kaumudi 2.3.2]
+
+- id: vA.v2
+  means:
+    hi: बहना, चलना (हवा)
+    en: to blow (of the wind)
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya vA, p. 649']
+
+- id: vac.v2
+  means:
+    hi: पढ़ना (बाँचना), बाँचकर सुनाना
+    en: to read, to read aloud
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya vac, p. 634', dcs accusative in 56 of 69 short lines, kaumudi 2.3.2]
+
+- id: vad.v1
+  means:
+    hi: बजाना (बाजा)
+    en: to play (a musical instrument)
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya vad, p. 637', dcs accusative in 20 of 23 short lines, kaumudi 2.3.2]
+
+- id: vap.v1
+  means:
+    hi: बोना
+    en: to sow
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  passive: [0]
+  sources: ['vaidya vap, p. 639', dhatu_data karma, dcs accusative in 43 of 65 short lines, kaumudi 2.3.2]
+
+- id: ve.v1
+  means:
+    hi: बुनना
+    en: to weave
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ve, p. 690', dhatu_data karma, kaumudi 2.3.2]
+
+- id: vi-A-KyA.v2
+  means:
+    hi: व्याख्या करना, समझाना
+    en: to explain
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya KyA, p. 228', dcs accusative in 457 of 464 short lines, kaumudi 2.3.2]
+
+- id: vi-Ap.v5
+  means:
+    hi: फैलना, व्याप्त होना
+    en: to pervade, to fill
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Ap, p. 102', dcs accusative in 26 of 37 short lines, kaumudi 2.3.2]
+
+- id: vi-Baj.v1
+  means:
+    hi: बाँटना
+    en: to divide, to share out
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Baj, p. 518', dcs accusative in 111 of 123 short lines, kaumudi 2.3.2]
+
+- id: vi-cint.v10
+  means:
+    hi: सोच-विचार करना
+    en: to think over, to reflect on
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dcs accusative in 37 of 52 short lines, kaumudi 2.3.2]
+
+- id: vi-hA.v3
+  means:
+    hi: छोड़ देना
+    en: to leave, to abandon, to give up
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya hA, p. 830', dcs accusative in 56 of 61 short lines, kaumudi 2.3.2]
+
+- id: vi-ji.v1
+  means:
+    hi: जीतना, हराना
+    en: to conquer, to defeat
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ji, p. 290', dcs accusative in 131 of 158 short lines, kaumudi 2.3.2]
+
+- id: vi-kas.v1
+  means:
+    hi: खिलना
+    en: to bloom, to open (of a flower)
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya kas, p. 177']
+
+- id: vi-lap.v1
+  means:
+    hi: विलाप करना, रोना-धोना
+    en: to lament, to wail
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya lap, p. 620']
+
+- id: vi-sad.v1
+  means:
+    hi: दुखी होना, हिम्मत हारना
+    en: to despair, to be dejected
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya sad, p. 751']
+
+- id: vi-stF.v9
+  means:
+    hi: फैलाना
+    en: to spread out, to expand
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dcs accusative in 2 of 2 short lines, kaumudi 2.3.2]
+
+- id: vi-vad.v1
+  means:
+    hi: झगड़ना, बहस करना
+    en: to dispute, to quarrel
+  frames:
+    - role: content
+      cases: [7]
+      ask: about_what
+      status: attested
+  sources: ['vaidya vad, p. 637', dcs locative in 8 of 14 short lines]
+
+- id: vid.v6
+  means:
+    hi: पाना, ढूँढ़ लेना
+    en: to find, to obtain
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya vid, p. 663', dhatu_data karma, dcs accusative in 344 of 379 short lines, kaumudi 2.3.2]
+
+- id: vyaT.v1
+  means:
+    hi: दुखी होना, पीड़ा पाना
+    en: to be pained, to be distressed
+  frames:
+    - role: instrument
+      cases: [3, 5]
+      ask: by_what
+      status: attested
+  sources: ['vaidya vyaT, p. 697', dhatu_data karma, dcs ablative in 6 of 28 short lines]
+
+- id: A-rAD.v5
+  means:
+    hi: आराधना करना, प्रसन्न करना
+    en: to worship, to win the favour of
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dcs accusative in 122 of 124 short lines, kaumudi 2.3.2]
+
+- id: A-sad.v1
+  means:
+    hi: पहुँचना, पाना
+    en: to reach, to come upon
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya sad, p. 751', dcs accusative in 251 of 265 short lines, kaumudi 2.3.2]
+
+- id: aBi-as.v4
+  means:
+    hi: अभ्यास करना, बार-बार दोहराना
+    en: to practise, to repeat
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya as, p. 84', dcs accusative in 43 of 47 short lines, kaumudi 2.3.2]
+
+- id: aBi-nI.v1
+  means:
+    hi: अभिनय करना
+    en: to act (a part), to represent on stage
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya nI, p. 395', dcs accusative in 8 of 8 short lines, kaumudi 2.3.2]
+
+- id: aS.v5
+  means:
+    hi: पाना, व्याप्त होना
+    en: to obtain, to reach
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya aS, p. 80', dhatu_data karma, dcs accusative in 251 of 259 short lines, kaumudi 2.3.2]
+
+- id: aS.v9
+  means:
+    hi: खाना
+    en: to eat
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya aS, p. 80', dhatu_data karma, dcs accusative in 150 of 226 short lines, kaumudi 2.3.2]
+
+- id: ad.v2
+  means:
+    hi: खाना
+    en: to eat
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ad, p. 12', dhatu_data karma, dcs accusative in 103 of 115 short lines, kaumudi 2.3.2]
+
+- id: ava-sTA.v1
+  means:
+    hi: टिकना, ठहरना
+    en: to stay, to remain
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya sTA, p. 807', dcs locative in 26 of 62 short lines]
+
+- id: cud.v10
+  means:
+    hi: प्रेरित करना, उकसाना
+    en: to urge, to impel, to prompt
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya cud, p. 276', dhatu_data karma, dcs accusative in 99 of 108 short lines, kaumudi 2.3.2]
+
+- id: guh.v1
+  means:
+    hi: छिपाना
+    en: to hide, to conceal
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya guh, p. 247', dhatu_data karma, dcs accusative in 11 of 13 short lines, kaumudi 2.3.2]
+
+- id: gup.v1
+  means:
+    hi: रक्षा करना, छिपाना
+    en: to protect, to guard, to hide
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya gup, p. 246', dhatu_data karma, dcs accusative in 17 of 18 short lines, kaumudi 2.3.2]
+
+- id: jalp.v1
+  means:
+    hi: बकना, बड़बड़ाना, बातें करना
+    en: to chatter, to prattle
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya jalp, p. 287', dhatu_data karma, dcs accusative in 16 of 20 short lines, kaumudi 2.3.2]
+
+- id: jap.v1
+  means:
+    hi: जपना
+    en: to mutter (a prayer), to repeat softly
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya jap, p. 284', dhatu_data karma, dcs accusative in 259 of 311 short lines, kaumudi 2.3.2]
+
+- id: kft.v6
+  means:
+    hi: काटना
+    en: to cut
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya kft, p. 203', dhatu_data karma, dcs accusative in 41 of 43 short lines, kaumudi 2.3.2, dcs instrumental
+      in 16 of 43 short lines, kaumudi 2.3.18]
+
+- id: kliS.v9
+  means:
+    hi: सताना, दुख देना
+    en: to torment, to trouble
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kliS, p. 217', kaumudi 2.3.2]
+
+- id: mA.v2
+  means:
+    hi: नापना
+    en: to measure
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya mA, p. 565', dhatu_data karma, dcs accusative in 87 of 110 short lines, kaumudi 2.3.2, dcs instrumental
+      in 51 of 110 short lines, kaumudi 2.3.18]
+
+- id: mad.v4
+  means:
+    hi: मस्त होना, मतवाला होना
+    en: to be drunk, to be frantic with joy
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: by_what
+      status: attested
+  sources: ['vaidya mad, p. 546', dhatu_data karma, dcs instrumental in 24 of 78 short lines]
+
+- id: mfg.v10
+  means:
+    hi: ढूँढ़ना, खोजना
+    en: to seek, to search for
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya mfg, p. 581', dhatu_data karma, dcs accusative in 26 of 31 short lines, kaumudi 2.3.2]
+
+- id: ni-mIl.v1
+  means:
+    hi: आँख मूँदना
+    en: to close the eyes, to shut
+  frames: []
+  note:
+    hi: इसका अर्थ ही “आँखें बन्द करना” है, इसलिए आँख का शब्द अलग से ज़रूरी नहीं।
+    en: It means “to close the eyes” by itself, so no separate word for the eyes is needed.
+  sources: ['vaidya mIl, p. 574']
+
+- id: nud.v6
+  means:
+    hi: धकेलना, हाँकना
+    en: to push, to drive
+  rules: ["2.3.2", "1.4.24"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya nud, p. 397', dhatu_data karma, dcs accusative in 68 of 70 short lines, kaumudi 2.3.2, dcs ablative
+      in 24 of 70 short lines, kashika 1.4.24]
+
+- id: pra-lI.v4
+  means:
+    hi: लीन होना, विलीन होना
+    en: to dissolve, to vanish into
+  frames:
+    - role: place
+      cases: [7]
+      ask: in_what
+      status: attested
+  sources: ['vaidya lI, p. 627', dcs locative in 10 of 23 short lines]
+
+- id: pra-vraj.v1
+  means:
+    hi: संन्यास लेना, घर छोड़ना
+    en: to go forth as a renouncer, to leave home
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya vraj, p. 702']
+
+- id: prati-kf.v8
+  means:
+    hi: उपाय करना, बदला चुकाना
+    en: to remedy, to repay, to counteract
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya kf, p. 201', dcs accusative in 19 of 27 short lines, kaumudi 2.3.2]
+
+- id: sAntv.v10
+  means:
+    hi: दिलासा देना, मनाना
+    en: to console, to soothe
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dhatu_data karma, dcs accusative in 20 of 29 short lines, kaumudi 2.3.2]
+
+- id: sPur.v6
+  means:
+    hi: फड़कना, चमकना
+    en: to quiver, to flash
+  frames: []
+  note:
+    hi: इस क्रिया का कर्म नहीं होता। समय, जगह या कारण बताने वाला शब्द फिर भी जुड़ सकता है।
+    en: This verb has no object. A word for time, place or cause can still be added.
+  sources: ['vaidya sPur, p. 815', dhatu_data karma]
+
+- id: sam-pad.v4
+  means:
+    hi: पूरा करना, सिद्ध करना
+    en: to accomplish, to bring about
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya pad, p. 408', dcs accusative in 29 of 46 short lines, kaumudi 2.3.2]
+
+- id: sparD.v1
+  means:
+    hi: होड़ करना, मुक़ाबला करना
+    en: to compete, to rival
+  rules: ["2.3.19"]
+  frames:
+    - role: companion
+      cases: [3]
+      ask: with_whom
+      status: rule
+  note:
+    hi: सह साथ में लग सकता है।
+    en: saha may be added.
+  sources: ['vaidya sparD, p. 813', dhatu_data karma, kaumudi 2.3.19]
+
+- id: sad.v1
+  means:
+    hi: बैठना; थककर, दुखी होकर ढह जाना
+    en: to sit down; to sink down, to lose heart
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  sources: ['vaidya sad, p. 751', kaumudi 2.3.36]
+
+- id: dru.v1
+  means:
+    hi: दौड़ना, भागना; पिघलना
+    en: to run, to flee; to melt
+  frames:
+    - role: place
+      cases: [2]
+      ask: where_to
+      status: attested
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya dru, p. 348', kashika 1.4.24]
+
+- id: cyu.v1
+  means:
+    hi: गिरना, खिसकना; वंचित होना
+    en: to fall from, to slip; to lose
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  sources: ['vaidya cyu, p. 278', kashika 1.4.24]
+
+- id: sru.v1
+  means:
+    hi: बहना, रिसना
+    en: to flow, to ooze
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: attested
+  sources: ['vaidya sru, p. 818', dcs ablative in 32 of 107 short lines]
+
+- id: tan.v8
+  means:
+    hi: फैलाना, तानना
+    en: to stretch, to spread
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: [dhatu_data karma, dcs accusative in 113 of 124 short lines, kaumudi 2.3.2]
+
+- id: tud.v6
+  means:
+    hi: चुभाना, दुखाना
+    en: to prick, to pierce, to hurt
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+  passive: [0]
+  sources: ['vaidya tud, p. 312', dhatu_data karma, dcs accusative in 8 of 10 short lines, kaumudi 2.3.2, dcs instrumental
+      in 7 of 10 short lines, kaumudi 2.3.18]
+
+- id: tul.v10
+  means:
+    hi: तौलना
+    en: to weigh
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya tul, p. 312', dhatu_data karma, dcs accusative in 10 of 13 short lines, kaumudi 2.3.2]
+
+- id: vf.v5
+  means:
+    hi: चुनना, वरण करना
+    en: to choose
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya vf, p. 685', dhatu_data karma, dcs accusative in 52 of 55 short lines, kaumudi 2.3.2]
+
+- id: vi-BA.v2
+  means:
+    hi: चमकना, सुंदर लगना
+    en: to shine, to look beautiful
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: by_what
+      status: attested
+  sources: ['vaidya BA, p. 522', dcs instrumental in 23 of 67 short lines]
+
+- id: yA.v2
+  means:
+    hi: बिताना (समय)
+    en: to spend, to pass (time)
+  derived: causative
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya yA, p. 595', dcs accusative in 12 of 17 short lines, kaumudi 2.3.2]
+
+- id: vi-ruD.v7#oppose
+  means:
+    hi: रोकना, विरोध करना
+    en: to obstruct, to oppose
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya ruD, p. 613', dcs accusative in 2 of 6 short lines, kaumudi 2.3.2]
+
+- id: Sap.v1#curse
+  means:
+    hi: शाप देना, कोसना
+    en: to curse
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: ['vaidya Sap, p. 707', dhatu_data karma, dcs accusative in 55 of 69 short lines, kaumudi 2.3.2]

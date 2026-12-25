@@ -1,0 +1,1572 @@
+about: {hi: 'मन, भाव, इच्छा, याद', en: 'Mind, feelings, wishes, memory'}
+entries:
+
+- id: manas.n
+  lemma: manas
+  pos: n
+  nominal: {stem: manas, genders: [n]}
+  level: 1
+  topics: [thinking, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: manas.n#1
+      hi: मन
+      en: mind
+      usage: classical
+      note: {hi: '-अस् वाला नपुंसक: मनः, मनसा, मनसि।', en: 'A neuter in -as: manaḥ, manasā, manasi.'}
+      examples:
+        - {sa: mama manaH prasannam, hi: मेरा मन प्रसन्न है।, en: My mind is at peace., composed: true}
+      source: {id: vaidya, where: 'manas, p. 551'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: citta.n
+  lemma: citta
+  pos: n
+  nominal: {stem: citta, genders: [n]}
+  level: 3
+  topics: [thinking, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: citta.n#1
+      hi: मन, चित्त
+      en: mind, heart, thought
+      usage: classical
+      source: {id: vaidya, where: 'citta, p. 273'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cetas.n
+  lemma: cetas
+  pos: n
+  nominal: {stem: cetas, genders: [n]}
+  level: 4
+  topics: [thinking, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cetas.n#1
+      hi: मन, चेतना
+      en: mind, consciousness, heart
+      usage: classical
+      source: {id: vaidya, where: 'cetas, p. 277'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cetanA.n
+  lemma: cetanA
+  pos: n
+  nominal: {stem: cetanA, genders: [f]}
+  level: 4
+  topics: [thinking, life]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cetanA.n#1
+      hi: चेतना, होश
+      en: consciousness, understanding
+      usage: classical
+      source: {id: vaidya, where: 'cetanA, p. 277'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: budDi.n
+  lemma: budDi
+  pos: n
+  nominal: {stem: budDi, genders: [f]}
+  level: 2
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: budDi.n#1
+      hi: बुद्धि, समझ
+      en: intellect, intelligence, understanding
+      usage: classical
+      examples:
+        - {sa: tasya budDiH tIkzRA, hi: उसकी बुद्धि तेज़ है।, en: His mind is sharp., composed: true}
+      source: {id: vaidya, where: 'budDi, p. 510'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mati.n
+  lemma: mati
+  pos: n
+  nominal: {stem: mati, genders: [f]}
+  level: 3
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mati.n#1
+      hi: मन, समझ, विचार
+      en: mind, understanding, opinion
+      usage: classical
+      source: {id: vaidya, where: 'mati, p. 545'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prajYA.n
+  lemma: prajYA
+  pos: n
+  nominal: {stem: prajYA, genders: [f]}
+  level: 4
+  topics: [thinking, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prajYA.n#1
+      hi: प्रज्ञा, गहरी समझ
+      en: wisdom, intelligence
+      usage: classical
+      source: {id: vaidya, where: 'prajYA, p. 460'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: meDA.n
+  lemma: meDA
+  pos: n
+  nominal: {stem: meDA, genders: [f]}
+  level: 4
+  topics: [thinking, memory]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: meDA.n#1
+      hi: याद रखने और समझने की शक्ति
+      en: retentive intellect, mental power
+      usage: classical
+      source: {id: vaidya, where: 'meDA, p. 585'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DI.n
+  lemma: DI
+  pos: n
+  nominal: {stem: DI, genders: [f]}
+  level: 5
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DI.n#1
+      hi: बुद्धि, विचार
+      en: intellect, thought
+      usage: classical
+      source: {id: vaidya, where: 'DI, p. 360'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mata.n
+  lemma: mata
+  pos: n
+  nominal: {stem: mata, genders: [n]}
+  level: 3
+  topics: [thinking]
+  false_friend: {hi: 'हिंदी में "मत" वोट भी है और "नहीं" भी; संस्कृत में "राय, माना हुआ"। "नहीं" के लिए मा या न।', en: Hindi mat also means "vote" and "do not". In Sanskrit it is "opinion"; for "do not" use mā.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mata.n#1
+      hi: राय, मत
+      en: opinion, view
+      usage: classical
+      examples:
+        - {sa: mama matena etat sADu, hi: मेरी राय में यह ठीक है।, en: In my opinion this is right., composed: true}
+      source: {id: vaidya, where: 'mata, p. 545'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vicAra.n
+  lemma: vicAra
+  pos: n
+  nominal: {stem: vicAra, genders: [m]}
+  level: 2
+  topics: [thinking]
+  false_friend: {hi: 'हिंदी में "मेरे विचार" = राय, आइडिया। संस्कृत में विचार सोचने की क्रिया है; राय के लिए मत।', en: Hindi vicār is also an "idea" or "opinion". In Sanskrit it is the act of thinking a thing over; for "opinion" use mata.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vicAra.n#1
+      hi: सोच-विचार
+      en: reflection, deliberation, thought
+      usage: classical
+      examples:
+        - {sa: vicAram vinA kAryam na kuru, hi: बिना सोचे काम मत करो।, en: Do not act without thinking., composed: true}
+      source: {id: vaidya, where: 'vicAra, p. 660'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cintA.n
+  lemma: cintA
+  pos: n
+  nominal: {stem: cintA, genders: [f]}
+  level: 2
+  topics: [thinking, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cintA.n#1
+      hi: चिंता, फ़िक्र
+      en: worry, anxiety, care
+      usage: classical
+      examples:
+        - {sa: cintA na kAryA, hi: चिंता मत करो।, en: Do not worry., composed: true}
+      source: {id: vaidya, where: 'cintA, p. 274'}
+      hi_by: sanstok
+      reviewed: false
+    - id: cintA.n#2
+      hi: सोच, विचार
+      en: thought, reflection
+      usage: classical
+      source: {id: vaidya, where: 'cintA, p. 274'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cintana.n
+  lemma: cintana
+  pos: n
+  nominal: {stem: cintana, genders: [n]}
+  level: 4
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cintana.n#1
+      hi: सोचना, चिंतन
+      en: thinking, reflecting
+      usage: classical
+      source: {id: vaidya, where: 'cintana, p. 274'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DyAna.n
+  lemma: DyAna
+  pos: n
+  nominal: {stem: DyAna, genders: [n]}
+  level: 3
+  topics: [thinking, religion]
+  false_friend: {hi: हिंदी "ध्यान देना" (अत्तेन्तोन्) के लिए अवधान शब्द है।, en: For Hindi dhyān "attention" use avadhāna.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DyAna.n#1
+      hi: ध्यान, चिंतन
+      en: meditation, contemplation
+      usage: classical
+      source: {id: vaidya, where: 'DyAna, p. 364'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: avaDAna.n
+  lemma: avaDAna
+  pos: n
+  nominal: {stem: avaDAna, genders: [n]}
+  level: 4
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: avaDAna.n#1
+      hi: ध्यान देना, सावधानी
+      en: attention, attentiveness
+      usage: classical
+      source: {id: vaidya, where: 'avaDAna, p. 73'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kalpanA.n
+  lemma: kalpanA
+  pos: n
+  nominal: {stem: kalpanA, genders: [f]}
+  level: 4
+  topics: [thinking, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kalpanA.n#1
+      hi: रचना, कल्पना
+      en: forming in the mind, invention, idea
+      usage: classical
+      source: {id: vaidya, where: 'kalpanA, p. 175'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anumAna.n
+  lemma: anumAna
+  pos: n
+  nominal: {stem: anumAna, genders: [n]}
+  level: 4
+  topics: [thinking, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: anumAna.n#1
+      hi: अनुमान
+      en: inference, guess
+      usage: classical
+      source: {id: vaidya, where: 'anumAna, p. 25'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tarka.n
+  lemma: tarka
+  pos: n
+  nominal: {stem: tarka, genders: [m]}
+  level: 4
+  topics: [thinking, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tarka.n#1
+      hi: तर्क, अटकल
+      en: reasoning, conjecture, logic
+      usage: classical
+      source: {id: vaidya, where: 'tarka, p. 305'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: niScaya.n
+  lemma: niScaya
+  pos: n
+  nominal: {stem: niScaya, genders: [m]}
+  level: 3
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: niScaya.n#1
+      hi: पक्का इरादा, निश्चय
+      en: decision, resolve
+      usage: classical
+      source: {id: vaidya, where: 'niScaya, p. 391'}
+      hi_by: sanstok
+      reviewed: false
+    - id: niScaya.n#2
+      hi: निश्चित जानकारी
+      en: certainty
+      usage: classical
+      source: {id: vaidya, where: 'niScaya, p. 391'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saNkalpa.n
+  lemma: saNkalpa
+  pos: n
+  nominal: {stem: saNkalpa, genders: [m]}
+  level: 3
+  topics: [thinking, wish]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: saNkalpa.n#1
+      hi: संकल्प, इरादा
+      en: resolve, intention, will
+      usage: classical
+      source: {id: vaidya, where: 'saNkalpa, p. 745'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMSaya.n
+  lemma: saMSaya
+  pos: n
+  nominal: {stem: saMSaya, genders: [m]}
+  level: 3
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saMSaya.n#1
+      hi: शक, संदेह
+      en: doubt
+      usage: classical
+      examples:
+        - {sa: atra saMSayaH nAsti, hi: इसमें शक नहीं है।, en: There is no doubt about this., composed: true}
+      source: {id: vaidya, where: 'saMSaya, p. 741'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sandeha.n
+  lemma: sandeha
+  pos: n
+  nominal: {stem: sandeha, genders: [m]}
+  level: 3
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sandeha.n#1
+      hi: शक, संदेह
+      en: doubt, uncertainty
+      usage: classical
+      source: {id: vaidya, where: 'sandeha, p. 754'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SaNkA.n
+  lemma: SaNkA
+  pos: n
+  nominal: {stem: SaNkA, genders: [f]}
+  level: 4
+  topics: [thinking, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SaNkA.n#1
+      hi: आशंका, शक
+      en: doubt, suspicion, fear
+      usage: classical
+      source: {id: vaidya, where: 'SaNkA, p. 705'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Brama.n
+  lemma: Brama
+  pos: n
+  nominal: {stem: Brama, genders: [m]}
+  level: 4
+  topics: [thinking, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Brama.n#1
+      hi: भ्रम, ग़लत समझ
+      en: error, delusion, mistake
+      usage: classical
+      source: {id: vaidya, where: 'Brama, p. 539'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Brama.n#2
+      hi: घूमना, चक्कर
+      en: roaming, whirling
+      usage: classical
+      source: {id: vaidya, where: 'Brama, p. 539'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAraRa.n
+  lemma: kAraRa
+  pos: n
+  nominal: {stem: kAraRa, genders: [n]}
+  level: 2
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kAraRa.n#1
+      hi: कारण, वजह
+      en: cause, reason
+      usage: classical
+      examples:
+        - {sa: kena kAraRena saH na AgacCati, hi: 'वह किस कारण नहीं आता?', en: 'Why does he not come?', composed: true}
+      source: {id: vaidya, where: 'kAraRa, p. 183'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hetu.n
+  lemma: hetu
+  pos: n
+  nominal: {stem: hetu, genders: [m]}
+  level: 3
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hetu.n#1
+      hi: कारण, हेतु
+      en: cause, reason, motive
+      usage: classical
+      source: {id: vaidya, where: 'hetu, p. 837'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prayojana.n
+  lemma: prayojana
+  pos: n
+  nominal: {stem: prayojana, genders: [n]}
+  level: 3
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prayojana.n#1
+      hi: मक़सद, काम
+      en: purpose, aim, use
+      usage: classical
+      examples:
+        - {sa: anena mama prayojanam nAsti, hi: मुझे इससे कोई काम नहीं।, en: I have no use for this., composed: true}
+      source: {id: vaidya, where: 'prayojana, p. 477'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uddeSa.n
+  lemma: uddeSa
+  pos: n
+  nominal: {stem: uddeSa, genders: [m]}
+  level: 5
+  topics: [thinking, places]
+  false_friend: {hi: हिंदी "उद्देश्य" (मक़सद) के लिए प्रयोजन लिखें।, en: For Hindi uddeśya "aim" write prayojana.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: uddeSa.n#1
+      hi: ज़िक्र, संक्षिप्त कथन
+      en: mention, brief statement
+      usage: classical
+      source: {id: vaidya, where: 'uddeSa, p. 132'}
+      hi_by: sanstok
+      reviewed: false
+    - id: uddeSa.n#2
+      hi: जगह, इलाक़ा
+      en: place, region
+      usage: classical
+      source: {id: vaidya, where: 'uddeSa, p. 132'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upAya.n
+  lemma: upAya
+  pos: n
+  nominal: {stem: upAya, genders: [m]}
+  level: 3
+  topics: [thinking, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: upAya.n#1
+      hi: उपाय, तरीक़ा
+      en: means, way, expedient
+      usage: classical
+      examples:
+        - {sa: atra kaH upAyaH, hi: 'इसका क्या उपाय है?', en: 'What is to be done here?', composed: true}
+      source: {id: vaidya, where: 'upAya, p. 145'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rahasya.n
+  lemma: rahasya
+  pos: n
+  nominal: {stem: rahasya, genders: [n]}
+  level: 4
+  topics: [thinking]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rahasya.n#1
+      hi: राज़, रहस्य
+      en: secret, mystery
+      usage: classical
+      source: {id: vaidya, where: 'rahasya, p. 608'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: smfti.n
+  lemma: smfti
+  pos: n
+  nominal: {stem: smfti, genders: [f]}
+  level: 2
+  topics: [memory]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: smfti.n#1
+      hi: याद, स्मृति
+      en: memory, remembrance
+      usage: classical
+      examples:
+        - {sa: bAlyasya smftayaH maDurAH, hi: बचपन की यादें मीठी हैं।, en: Memories of childhood are sweet., composed: true}
+      source: {id: vaidya, where: 'smfti, p. 817'}
+      hi_by: sanstok
+      reviewed: false
+    - id: smfti.n#2
+      hi: धर्मशास्त्र
+      en: traditional law book
+      usage: classical
+      source: {id: vaidya, where: 'smfti, p. 817'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: smaraRa.n
+  lemma: smaraRa
+  pos: n
+  nominal: {stem: smaraRa, genders: [n]}
+  level: 3
+  topics: [memory]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: smaraRa.n#1
+      hi: याद करना
+      en: remembering, recollection
+      usage: classical
+      source: {id: vaidya, where: 'smaraRa, p. 816'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vismfti.n
+  lemma: vismfti
+  pos: n
+  nominal: {stem: vismfti, genders: [f]}
+  level: 5
+  topics: [memory]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vismfti.n#1
+      hi: भूल जाना
+      en: forgetfulness, forgetting
+      usage: classical
+      source: {id: vaidya, where: 'vismfti, p. 683'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bAlya.n
+  lemma: bAlya
+  pos: n
+  nominal: {stem: bAlya, genders: [n]}
+  level: 2
+  topics: [childhood, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bAlya.n#1
+      hi: बचपन
+      en: childhood
+      usage: classical
+      examples:
+        - {sa: bAlye aham grAme avasam, hi: बचपन में मैं गाँव में रहता था।, en: In my childhood I lived in a village., composed: true}
+      source: {id: dcs_lookup, where: '147968'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SESava.n
+  lemma: SESava
+  pos: n
+  nominal: {stem: SESava, genders: [n]}
+  level: 3
+  topics: [childhood, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SESava.n#1
+      hi: शैशव, बचपन
+      en: infancy, childhood
+      usage: classical
+      examples:
+        - {sa: SESavAt praBfti saH mama mitram, hi: वह बचपन से मेरा मित्र है।, en: He has been my friend since childhood., composed: true}
+      source: {id: vaidya, where: 'SESava, p. 728'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kOmAra.n
+  lemma: kOmAra
+  pos: n
+  nominal: {stem: kOmAra, genders: [n]}
+  level: 5
+  topics: [childhood, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: kOmAra.n#1
+      hi: कुमार अवस्था, बचपन
+      en: childhood, boyhood
+      usage: classical
+      source: {id: vaidya, where: 'kOmAra, p. 212'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yOvana.n
+  lemma: yOvana
+  pos: n
+  nominal: {stem: yOvana, genders: [n]}
+  level: 3
+  topics: [time, life]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yOvana.n#1
+      hi: जवानी
+      en: youth
+      usage: classical
+      examples:
+        - {sa: yOvanam SIGram gacCati, hi: जवानी जल्दी बीत जाती है।, en: Youth passes quickly., composed: true}
+      source: {id: vaidya, where: 'yOvana, p. 601'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vayas.n
+  lemma: vayas
+  pos: n
+  nominal: {stem: vayas, genders: [n]}
+  level: 4
+  topics: [time, life]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vayas.n#1
+      hi: उम्र
+      en: age, time of life
+      usage: classical
+      source: {id: vaidya, where: 'vayas, p. 640'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Ayus.n
+  lemma: Ayus
+  pos: n
+  nominal: {stem: Ayus, genders: [n]}
+  level: 3
+  topics: [time, life]
+  false_friend: {hi: 'नपुंसक: दीर्घम् आयुः। हिंदी में स्त्रीलिंग है।', en: 'Neuter: dīrgham āyuḥ. In Hindi it is feminine.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Ayus.n#1
+      hi: आयु, उम्र
+      en: lifetime, length of life
+      usage: classical
+      source: {id: vaidya, where: 'Ayus, p. 105'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: suKa.n
+  lemma: suKa
+  pos: n
+  nominal: {stem: suKa, genders: [n]}
+  level: 1
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: suKa.n#1
+      hi: सुख
+      en: happiness, comfort, pleasure
+      usage: classical
+      examples:
+        - {sa: suKam duHKam ca jIvane BavataH, hi: जीवन में सुख और दुख होते हैं।, en: There are joy and sorrow in life., composed: true}
+      source: {id: vaidya, where: 'suKa, p. 783'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: duHKa.n
+  lemma: duHKa
+  pos: n
+  nominal: {stem: duHKa, genders: [n]}
+  level: 1
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: duHKa.n#1
+      hi: दुख
+      en: sorrow, pain, misery
+      usage: classical
+      source: {id: vaidya, where: 'duHKa, p. 335'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Ananda.n
+  lemma: Ananda
+  pos: n
+  nominal: {stem: Ananda, genders: [m]}
+  level: 2
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Ananda.n#1
+      hi: आनंद
+      en: joy, bliss
+      usage: classical
+      examples:
+        - {sa: mama hfdaye mahAn AnandaH asti, hi: मेरे दिल में बड़ा आनंद है।, en: There is great joy in my heart., composed: true}
+      source: {id: vaidya, where: 'Ananda, p. 101'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: harza.n
+  lemma: harza
+  pos: n
+  nominal: {stem: harza, genders: [m]}
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: harza.n#1
+      hi: ख़ुशी, हर्ष
+      en: joy, delight
+      usage: classical
+      source: {id: vaidya, where: 'harza, p. 828'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prIti.n
+  lemma: prIti
+  pos: n
+  nominal: {stem: prIti, genders: [f]}
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prIti.n#1
+      hi: ख़ुशी
+      en: pleasure, joy, satisfaction
+      usage: classical
+      source: {id: vaidya, where: 'prIti, p. 493'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prIti.n#2
+      hi: प्रेम
+      en: love, affection
+      usage: classical
+      source: {id: vaidya, where: 'prIti, p. 493'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: santoza.n
+  lemma: santoza
+  pos: n
+  nominal: {stem: santoza, genders: [m]}
+  level: 3
+  topics: [feelings, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: santoza.n#1
+      hi: संतोष
+      en: contentment, satisfaction
+      usage: classical
+      examples:
+        - {sa: santozaH paramam suKam, hi: संतोष सबसे बड़ा सुख है।, en: Contentment is the greatest happiness., composed: true}
+      source: {id: vaidya, where: 'santoza, p. 753'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sneha.n
+  lemma: sneha
+  pos: n
+  nominal: {stem: sneha, genders: [m]}
+  level: 2
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sneha.n#1
+      hi: स्नेह, प्यार
+      en: affection, love
+      usage: classical
+      examples:
+        - {sa: mAtuH snehaH apAraH, hi: माँ का स्नेह अपार है।, en: A mother's love is boundless., composed: true}
+      source: {id: vaidya, where: 'sneha, p. 812'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sneha.n#2
+      hi: तेल, चिकनाई
+      en: oil, grease
+      usage: classical
+      source: {id: vaidya, where: 'sneha, p. 812'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: preman.n
+  lemma: preman
+  pos: n
+  nominal: {stem: preman, genders: [m, n]}
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: preman.n#1
+      hi: प्रेम, प्यार
+      en: love, affection
+      usage: classical
+      note: {hi: 'रूप: प्रेमा (पुं.) या प्रेम (नपुं.), प्रेम्णा।', en: 'Forms: premā (m.) or prema (n.), premṇā.'}
+      source: {id: vaidya, where: 'preman, p. 494'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anurAga.n
+  lemma: anurAga
+  pos: n
+  nominal: {stem: anurAga, genders: [m]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anurAga.n#1
+      hi: प्रेम, लगाव
+      en: attachment, love, devotion
+      usage: classical
+      source: {id: vaidya, where: 'anurAga, p. 25'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAma.n
+  lemma: kAma
+  pos: n
+  nominal: {stem: kAma, genders: [m]}
+  level: 3
+  topics: [feelings, wish]
+  false_friend: {hi: हिंदी "काम" (टोर्क्) के लिए कार्यम् लिखें।, en: 'Not Hindi kām "work": for that use kārya.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kAma.n#1
+      hi: इच्छा, चाह
+      en: desire, wish
+      usage: classical
+      source: {id: vaidya, where: 'kAma, p. 180'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kAma.n#2
+      hi: काम, काम-भाव
+      en: love, sensual desire
+      usage: classical
+      source: {id: vaidya, where: 'kAma, p. 180'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mEtrI.n
+  lemma: mEtrI
+  pos: n
+  nominal: {stem: mEtrI, genders: [f]}
+  level: 3
+  topics: [feelings, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mEtrI.n#1
+      hi: दोस्ती, मित्रता
+      en: friendship
+      usage: classical
+      source: {id: vaidya, where: 'mEtrI, p. 586'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SradDA.n
+  lemma: SradDA
+  pos: n
+  nominal: {stem: SradDA, genders: [f]}
+  level: 3
+  topics: [feelings, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SradDA.n#1
+      hi: श्रद्धा, विश्वास
+      en: faith, trust
+      usage: classical
+      source: {id: vaidya, where: 'SradDA, p. 731'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bakti.n
+  lemma: Bakti
+  pos: n
+  nominal: {stem: Bakti, genders: [f]}
+  level: 3
+  topics: [feelings, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bakti.n#1
+      hi: भक्ति
+      en: devotion
+      usage: classical
+      examples:
+        - {sa: tasya deve BaktiH asti, hi: उसकी देवता में भक्ति है।, en: He has devotion to God., composed: true}
+      source: {id: vaidya, where: 'Bakti, p. 517'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viSvAsa.n
+  lemma: viSvAsa
+  pos: n
+  nominal: {stem: viSvAsa, genders: [m]}
+  level: 3
+  topics: [feelings, trust]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viSvAsa.n#1
+      hi: भरोसा, विश्वास
+      en: trust, confidence
+      usage: classical
+      note: {hi: 'जिस पर भरोसा हो, वह सप्तमी में।', en: The person trusted is in the locative.}
+      examples:
+        - {sa: mama tvayi viSvAsaH asti, hi: मुझे तुम पर भरोसा है।, en: I have confidence in you., composed: true}
+      source: {id: vaidya, where: 'viSvAsa, p. 679'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ASA.n
+  lemma: ASA
+  pos: n
+  nominal: {stem: ASA, genders: [f]}
+  level: 2
+  topics: [feelings, hope]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ASA.n#1
+      hi: आशा, उम्मीद
+      en: hope, expectation
+      usage: classical
+      examples:
+        - {sa: ASA jIvanam, hi: आशा ही जीवन है।, en: Hope is life., composed: true}
+      source: {id: vaidya, where: 'ASA, p. 110'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nirASA.n
+  lemma: nirASA
+  pos: n
+  nominal: {stem: nirASA, genders: [f]}
+  level: 4
+  topics: [feelings, hope]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: nirASA.n#1
+      hi: निराशा
+      en: hopelessness, despair
+      usage: classical
+      source: {id: dcs_lookup, where: '34171'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: icCA.n
+  lemma: icCA
+  pos: n
+  nominal: {stem: icCA, genders: [f]}
+  level: 2
+  topics: [wish]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: icCA.n#1
+      hi: इच्छा, चाह
+      en: wish, desire
+      usage: classical
+      examples:
+        - {sa: mama icCA asti yat aham saMskftam liKeyam, hi: मेरी इच्छा है कि मैं संस्कृत लिखूँ।, en: I wish to write Sanskrit., composed: true}
+      source: {id: vaidya, where: 'icCA, p. 116'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBilAza.n
+  lemma: aBilAza
+  pos: n
+  nominal: {stem: aBilAza, genders: [m]}
+  level: 4
+  topics: [wish]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: aBilAza.n#1
+      hi: चाह, अभिलाषा
+      en: desire, longing
+      usage: classical
+      note: {hi: 'संस्कृत में पुल्लिंग: अभिलाषः।', en: Masculine in Sanskrit.}
+      source: {id: vaidya, where: 'aBilAza, p. 50'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: utkaRWA.n
+  lemma: utkaRWA
+  pos: n
+  nominal: {stem: utkaRWA, genders: [f]}
+  level: 4
+  topics: [feelings, memory]
+  false_friend: {hi: हिंदी में "उत्कंठा" तीव्र इच्छा या जिज्ञासा है; संस्कृत में किसी प्रिय की याद में तड़प।, en: In Sanskrit the longing for someone or something dear that is absent.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: utkaRWA.n#1
+      hi: तड़प, किसी की याद में बेचैनी
+      en: longing, yearning
+      usage: classical
+      source: {id: vaidya, where: 'utkaRWA, p. 124'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kutUhala.n
+  lemma: kutUhala
+  pos: n
+  nominal: {stem: kutUhala, genders: [n]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: kutUhala.n#1
+      hi: कौतूहल, जिज्ञासा
+      en: curiosity, eagerness
+      usage: classical
+      source: {id: vaidya, where: 'kutUhala, p. 194'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jijYAsA.n
+  lemma: jijYAsA
+  pos: n
+  nominal: {stem: jijYAsA, genders: [f]}
+  level: 4
+  topics: [wish, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: jijYAsA.n#1
+      hi: जानने की इच्छा
+      en: desire to know
+      usage: classical
+      source: {id: vaidya, where: 'jijYAsA, p. 290'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: utsAha.n
+  lemma: utsAha
+  pos: n
+  nominal: {stem: utsAha, genders: [m]}
+  level: 3
+  topics: [feelings, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: utsAha.n#1
+      hi: उत्साह, हिम्मत
+      en: energy, enthusiasm, zeal
+      usage: classical
+      examples:
+        - {sa: utsAhena kAryam siDyati, hi: उत्साह से काम बनता है।, en: Work succeeds through energy., composed: true}
+      source: {id: vaidya, where: 'utsAha, p. 128'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vismaya.n
+  lemma: vismaya
+  pos: n
+  nominal: {stem: vismaya, genders: [m]}
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vismaya.n#1
+      hi: अचरज, आश्चर्य
+      en: wonder, surprise, astonishment
+      usage: classical
+      source: {id: vaidya, where: 'vismaya, p. 682'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AScarya.n
+  lemma: AScarya
+  pos: n
+  nominal: {stem: AScarya, genders: [n]}
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AScarya.n#1
+      hi: आश्चर्य, अचरज
+      en: wonder, marvel
+      usage: classical
+      source: {id: vaidya, where: 'AScarya, p. 111'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hAsa.n
+  lemma: hAsa
+  pos: n
+  nominal: {stem: hAsa, genders: [m]}
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hAsa.n#1
+      hi: हँसी
+      en: laughter, laughing
+      usage: classical
+      source: {id: vaidya, where: 'hAsa, p. 832'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: smita.n
+  lemma: smita
+  pos: n
+  nominal: {stem: smita, genders: [n]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: smita.n#1
+      hi: मुस्कान
+      en: smile
+      usage: classical
+      source: {id: vaidya, where: 'smita, p. 817'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Soka.n
+  lemma: Soka
+  pos: n
+  nominal: {stem: Soka, genders: [m]}
+  level: 2
+  topics: [feelings, death]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Soka.n#1
+      hi: शोक, ग़म
+      en: grief, sorrow
+      usage: classical
+      examples:
+        - {sa: kAlaH Sokam harati, hi: समय शोक को दूर कर देता है।, en: Time takes away grief., composed: true}
+      source: {id: vaidya, where: 'Soka, p. 728'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viraha.n
+  lemma: viraha
+  pos: n
+  nominal: {stem: viraha, genders: [m]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: viraha.n#1
+      hi: बिछुड़ना, जुदाई
+      en: separation (from one loved)
+      usage: classical
+      source: {id: vaidya, where: 'viraha, p. 672'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viyoga.n
+  lemma: viyoga
+  pos: n
+  nominal: {stem: viyoga, genders: [m]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: viyoga.n#1
+      hi: बिछोह, अलग होना
+      en: separation, parting
+      usage: classical
+      source: {id: vaidya, where: 'viyoga, p. 672'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMyoga.n
+  lemma: saMyoga
+  pos: n
+  nominal: {stem: saMyoga, genders: [m]}
+  level: 4
+  topics: [feelings]
+  false_friend: {hi: 'हिंदी "संयोग" का अर्थ "इत्तफ़ाक़" भी है; संस्कृत में "मेल, जुड़ना"।', en: 'Hindi sanyog also means "chance"; in Sanskrit it is "joining, union".'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saMyoga.n#1
+      hi: मिलना, मेल
+      en: union, conjunction
+      usage: classical
+      source: {id: vaidya, where: 'saMyoga, p. 739'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vizAda.n
+  lemma: vizAda
+  pos: n
+  nominal: {stem: vizAda, genders: [m]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vizAda.n#1
+      hi: उदासी, हिम्मत टूटना
+      en: dejection, despair
+      usage: classical
+      source: {id: vaidya, where: 'vizAda, p. 680'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Keda.n
+  lemma: Keda
+  pos: n
+  nominal: {stem: Keda, genders: [m]}
+  level: 4
+  topics: [feelings]
+  false_friend: {hi: हिंदी "खेद है" (माफ़ी) के लिए क्षम्यताम् लिखें।, en: 'For Hindi khed "regret, sorry" say kṣamyatām.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Keda.n#1
+      hi: थकान
+      en: weariness, fatigue
+      usage: classical
+      source: {id: dcs_lookup, where: '128880'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Keda.n#2
+      hi: दुख, पीड़ा
+      en: distress, sorrow
+      usage: classical
+      source: {id: vaidya, where: 'Keda, p. 228'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paScAttApa.n
+  lemma: paScAttApa
+  pos: n
+  nominal: {stem: paScAttApa, genders: [m]}
+  level: 3
+  topics: [feelings, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paScAttApa.n#1
+      hi: पछतावा
+      en: remorse, repentance
+      usage: classical
+      source: {id: vaidya, where: 'paScAttApa, p. 426'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Baya.n
+  lemma: Baya
+  pos: n
+  nominal: {stem: Baya, genders: [n]}
+  level: 2
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Baya.n#1
+      hi: डर, भय
+      en: fear
+      usage: classical
+      note: {hi: 'नपुंसक: भयम्। जिससे डर हो, वह पंचमी में।', en: Neuter. What is feared is in the ablative.}
+      examples:
+        - {sa: tasya siMhAt Bayam asti, hi: उसे शेर से डर है।, en: He is afraid of the lion., composed: true}
+      source: {id: vaidya, where: 'Baya, p. 519'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kroDa.n
+  lemma: kroDa
+  pos: n
+  nominal: {stem: kroDa, genders: [m]}
+  level: 2
+  topics: [feelings, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kroDa.n#1
+      hi: ग़ुस्सा, क्रोध
+      en: anger
+      usage: classical
+      examples:
+        - {sa: kroDAt sarvam naSyati, hi: क्रोध से सब नष्ट होता है।, en: Everything is destroyed by anger., composed: true}
+      source: {id: vaidya, where: 'kroDa, p. 217'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kopa.n
+  lemma: kopa
+  pos: n
+  nominal: {stem: kopa, genders: [m]}
+  level: 4
+  topics: [feelings, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kopa.n#1
+      hi: क्रोध, ग़ुस्सा
+      en: anger, wrath
+      usage: classical
+      source: {id: vaidya, where: 'kopa, p. 210'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dveza.n
+  lemma: dveza
+  pos: n
+  nominal: {stem: dveza, genders: [m]}
+  level: 3
+  topics: [feelings, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dveza.n#1
+      hi: द्वेष, नफ़रत
+      en: hatred, enmity, dislike
+      usage: classical
+      source: {id: vaidya, where: 'dveza, p. 352'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: GfRA.n
+  lemma: GfRA
+  pos: n
+  nominal: {stem: GfRA, genders: [f]}
+  level: 4
+  topics: [feelings]
+  false_friend: {hi: हिंदी में "घृणा" केवल नफ़रत है; पुराने संस्कृत में प्रायः दया। नफ़रत के लिए द्वेष या जुगुप्सा लिखें।, en: 'Hindi ghṛṇā is only "hatred"; in old Sanskrit it is mostly "compassion". For hatred use dveṣa, for disgust jugupsā.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: GfRA.n#1
+      hi: दया, करुणा
+      en: compassion, pity
+      usage: classical
+      source: {id: vaidya, where: 'GfRA, p. 260'}
+      hi_by: sanstok
+      reviewed: false
+    - id: GfRA.n#2
+      hi: घृणा, नफ़रत
+      en: disgust, aversion
+      usage: classical
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jugupsA.n
+  lemma: jugupsA
+  pos: n
+  nominal: {stem: jugupsA, genders: [f]}
+  level: 5
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jugupsA.n#1
+      hi: घिन, घृणा
+      en: disgust, abhorrence
+      usage: classical
+      source: {id: vaidya, where: 'jugupsA, p. 292'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lajjA.n
+  lemma: lajjA
+  pos: n
+  nominal: {stem: lajjA, genders: [f]}
+  level: 3
+  topics: [feelings, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: lajjA.n#1
+      hi: लाज, शर्म
+      en: shame, modesty
+      usage: classical
+      source: {id: vaidya, where: 'lajjA, p. 619'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dayA.n
+  lemma: dayA
+  pos: n
+  nominal: {stem: dayA, genders: [f]}
+  level: 2
+  topics: [feelings, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dayA.n#1
+      hi: दया
+      en: compassion, pity
+      usage: classical
+      examples:
+        - {sa: dInezu dayAm kuru, hi: दीनों पर दया करो।, en: Have pity on the poor., composed: true}
+      source: {id: vaidya, where: 'dayA, p. 325'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ruci.n
+  lemma: ruci
+  pos: n
+  nominal: {stem: ruci, genders: [f]}
+  level: 3
+  topics: [feelings, senses]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ruci.n#1
+      hi: पसंद, चाव
+      en: liking, taste
+      usage: classical
+      source: {id: vaidya, where: 'ruci, p. 612'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ruci.n#2
+      hi: चमक, सुंदरता
+      en: light, splendour, beauty
+      usage: classical
+      source: {id: vaidya, where: 'ruci, p. 612'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vedanA.n
+  lemma: vedanA
+  pos: n
+  nominal: {stem: vedanA, genders: [f]}
+  level: 3
+  topics: [feelings, body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vedanA.n#1
+      hi: पीड़ा, दर्द
+      en: pain, agony
+      usage: classical
+      source: {id: vaidya, where: 'vedanA, p. 691'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anuBava.n
+  lemma: anuBava
+  pos: n
+  nominal: {stem: anuBava, genders: [m]}
+  level: 3
+  topics: [feelings, knowing]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anuBava.n#1
+      hi: अनुभव
+      en: experience, perception
+      usage: classical
+      source: {id: vaidya, where: 'anuBava, p. 24'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BAva.n
+  lemma: BAva
+  pos: n
+  nominal: {stem: BAva, genders: [m]}
+  level: 3
+  topics: [feelings, being]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BAva.n#1
+      hi: भाव, मन की दशा
+      en: feeling, emotion, state of mind
+      usage: classical
+      source: {id: vaidya, where: 'BAva, p. 524'}
+      hi_by: sanstok
+      reviewed: false
+    - id: BAva.n#2
+      hi: होना, अस्तित्व
+      en: being, existence
+      usage: classical
+      source: {id: vaidya, where: 'BAva, p. 524'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svaBAva.n
+  lemma: svaBAva
+  pos: n
+  nominal: {stem: svaBAva, genders: [m]}
+  level: 3
+  topics: [virtue, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: svaBAva.n#1
+      hi: स्वभाव
+      en: nature, natural disposition
+      usage: classical
+      examples:
+        - {sa: svaBAvaH duratikramaH, hi: स्वभाव बदलना कठिन है।, en: One's nature is hard to overcome., composed: false, source: {id: dcs, where: 'Rāmāyaṇa, Yuddhakāṇḍa 27.11'}}
+      source: {id: vaidya, where: 'svaBAva, p. 819'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cezwA.n
+  lemma: cezwA
+  pos: n
+  nominal: {stem: cezwA, genders: [f]}
+  level: 4
+  topics: [body, work]
+  false_friend: {hi: हिंदी में "चेष्टा" प्रायः कोशिश है; संस्कृत में पहले शरीर की हरकत।, en: Hindi ceṣṭā is mostly "attempt"; in Sanskrit first of all bodily movement.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cezwA.n#1
+      hi: हिलना-डुलना, हरकत
+      en: movement, gesture
+      usage: classical
+      source: {id: dcs_lookup, where: '52206'}
+      hi_by: sanstok
+      reviewed: false
+    - id: cezwA.n#2
+      hi: कोशिश
+      en: effort, action
+      usage: classical
+      source: {id: vaidya, where: 'cezwA, p. 277'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: daSA.n
+  lemma: daSA
+  pos: n
+  nominal: {stem: daSA, genders: [f]}
+  level: 4
+  topics: [being, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: daSA.n#1
+      hi: हालत, अवस्था
+      en: condition, state, stage of life
+      usage: classical
+      source: {id: vaidya, where: 'daSA, p. 328'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: avasTA.n
+  lemma: avasTA
+  pos: n
+  nominal: {stem: avasTA, genders: [f]}
+  level: 3
+  topics: [being, time]
+  false_friend: {hi: हिंदी में "अवस्था" उम्र भी है; उसके लिए वयस् साफ़ है।, en: Hindi avasthā is also "age"; for that vayas is clearer.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: avasTA.n#1
+      hi: हालत, अवस्था
+      en: state, condition
+      usage: classical
+      source: {id: vaidya, where: 'avasTA, p. 76'}
+      hi_by: sanstok
+      reviewed: false

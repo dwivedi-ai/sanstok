@@ -1,0 +1,202 @@
+id: E05
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **अलङ्कारः** = अलंकार, वाणी का गहना। कुछ अलंकार सुंदर दिखते हैं; कुछ सोचते हैं। निबंध और भाषण में दूसरी तरह के चाहिए।
+
+        | अलंकार | क्या करता है | नमूना |
+        |---|---|---|
+        | **अर्थान्तरन्यासः** | एक घटना को एक आम सत्य से पक्का करता है | **सा एकाकिनी ग्रामम् अरक्षत्। धीराणां किं दुष्करम्?** |
+        | **परिसंख्या** | “यह, वह नहीं” | **तस्याः भूषणं सत्यं, न सुवर्णम्।** |
+        | **कारणमाला** | हर फल अगले का कारण | **श्रद्धया श्रमः, श्रमेण विद्या, विद्यया सुखम्।** |
+        | **विशेषोक्तिः** | कारण है, फिर भी फल नहीं | **सः धनवान् अपि न गर्वितः।** |
+        | **क्व … क्व …** | दो चीज़ों की असंभव दूरी | **क्व आकाशः, क्व मम हस्तः!** |
+
+        **एकाकिनी** = अकेली, **दुष्करम्** = कठिन, **भूषणम्** = गहना, **सुवर्णम्** = सोना, **गर्वितः** = घमंडी, **आकाशः** = आकाश।
+      en: |
+        **अलङ्कारः** = figure of speech, an ornament of language. Some figures look beautiful; some think. An essay or a speech wants the second kind.
+
+        | Figure | What it does | Pattern |
+        |---|---|---|
+        | **अर्थान्तरन्यासः** | makes an event firm with a general truth | **सा एकाकिनी ग्रामम् अरक्षत्। धीराणां किं दुष्करम्?** |
+        | **परिसंख्या** | “this, not that” | **तस्याः भूषणं सत्यं, न सुवर्णम्।** |
+        | **कारणमाला** | each result is the cause of the next | **श्रद्धया श्रमः, श्रमेण विद्या, विद्यया सुखम्।** |
+        | **विशेषोक्तिः** | the cause is there, and yet not the effect | **सः धनवान् अपि न गर्वितः।** |
+        | **क्व … क्व …** | the impossible distance between two things | **क्व आकाशः, क्व मम हस्तः!** |
+
+        **एकाकिनी** = alone (of a woman), **दुष्करम्** = hard to do, **भूषणम्** = ornament, **सुवर्णम्** = gold, **गर्वितः** = proud, **आकाशः** = sky.
+  - kind: explain
+    text:
+      hi: |
+        ### खास से आम, आम से खास
+
+        **विशेषः** = यहाँ, एक खास घटना; **सामान्यम्** = सब पर लागू बात (यहाँ “मामूली” वाला अर्थ नहीं)। **अर्थान्तरन्यासः** इन दोनों को साथ रखता है। क्रम दोनों ओर से चलता है:
+
+        - पहले घटना, फिर सत्य: अंत ऊँचा उठता है।
+        - पहले सत्य, फिर घटना: प्रमाण मिलता है। **हि** = क्योंकि, आखिर; सत्य वाले वाक्य में दूसरे स्थान पर।
+
+        दो घटनाएँ बिना “जैसे” कहे आमने-सामने रख दें, तो वह **दृष्टान्तः** = मिलता-जुलता उदाहरण है।
+
+        ### कड़ी जाँच
+
+        **शृङ्खला** = ज़ंजीर। **कारणमाला** में सबसे कमज़ोर कड़ी तुरंत दिखती है। हर जोड़ पर पूछिए: क्या सचमुच इससे वह होता है? **परिसंख्या** तभी चलती है जब कोई सचमुच दूसरी बात सोच सकता था।
+
+        एक अनुच्छेद में एक अलंकार। आनन्दवर्धन की कसौटी यह है: जो अलंकार ढूँढ़कर लाना पड़े, उसे रहने दीजिए।
+      en: |
+        ### From the particular to the general, and back
+
+        **विशेषः** = here, one particular event; **सामान्यम्** = what holds for all (here not in the sense “ordinary”). **अर्थान्तरन्यासः** sets the two side by side. It runs in either direction:
+
+        - First the event, then the truth: the ending rises.
+        - First the truth, then the event: it supplies the proof. **हि** = for, after all; it takes the second place in the sentence that gives the truth.
+
+        If you set two events face to face without saying “like”, that is a **दृष्टान्तः** = parallel case.
+
+        ### A hard test
+
+        **शृङ्खला** = chain. In a **कारणमाला** the weakest link shows at once. At every joint ask whether the one really brings about the other. A **परिसंख्या** works only if someone might truly have thought of the other thing.
+
+        One figure to a paragraph. Ānandavardhana's test is this: if you have to go and fetch a figure, leave it.
+  - kind: read
+    text:
+      hi: |
+        कुमारसंभव में कालिदास हिमालय के रत्न गिना रहे हैं। पर वहाँ बर्फ़ भी है, जो कमी लग सकती है। वे आधे श्लोक में उत्तर दे देते हैं। (**दोषः** = कमी, **गुणः** = गुण, **संनिपातः** = ढेर, जमाव, **निमज्जति** = डूब जाता है, **इन्दुः** = चाँद, **किरणः** = किरण, **अङ्कः** = दाग)
+
+        घटना: हिमालय और उसकी बर्फ़। **सामान्यम्**: गुणों के ढेर में एक दोष डूब जाता है। और उसी सत्य के भीतर एक छोटी उपमा भी। दूसरे स्थान पर **हि** देखिए।
+      en: |
+        In the Kumārasaṃbhava Kālidāsa is counting the treasures of Himālaya. But there is snow as well, which might seem a flaw. He answers in half a verse. (**दोषः** = fault, **गुणः** = virtue, **संनिपातः** = gathering, mass, **निमज्जति** = sinks, **इन्दुः** = moon, **किरणः** = ray, **अङ्कः** = spot)
+
+        The event: Himālaya and its snow. The **सामान्यम्**: one fault sinks in a mass of virtues. And inside that truth there is a small simile too. See **हि** in the second place.
+    example:
+      text: "एको हि दोषो गुणसंनिपाते निमज्जतीन्दोः किरणेष्विवाङ्कः।"
+      meaning: {hi: "गुणों के ढेर में एक दोष डूब जाता है, जैसे चाँद का दाग उसकी किरणों में।", en: "For one fault sinks among many virtues, as the moon's spot sinks in its rays."}
+      source: {id: dcs, where: "Kumārasaṃbhava 1.3"}
+  - kind: exercise
+    exercise:
+      id: E05-1
+      kind: match
+      prompt: {hi: "वाक्य को अलंकार से जोड़िए।", en: "Match each sentence with its figure."}
+      options: ["**वृद्धः अपि न श्रान्तः।**|**विशेषोक्तिः**", "**मम गृहस्य भूषणं पुस्तकानि, न सुवर्णम्।**|**परिसंख्या**", "**मौनेन श्रवणं, श्रवणेन ज्ञानं, ज्ञानेन शान्तिः।**|**कारणमाला**", "**क्व सागरः, क्व मम नौका!**|**क्व … क्व …**", "**शिशुः पतितः, पुनः उत्थितः। न हि पतनं पराजयः।**|**अर्थान्तरन्यासः**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "छोटे शब्द पकड़िए: **अपि न**, **न**, तृतीया की कड़ी, **हि**।", en: "Catch the small words: **अपि न**, **न**, a chain of instrumentals, **हि**."}]
+      skills: [figure.argument]
+  - kind: exercise
+    exercise:
+      id: E05-2
+      kind: choose
+      prompt: {hi: "घटना: एक छोटी नदी बड़ी नदी से मिलकर समुद्र तक पहुँच गई। कौन-सा **सामान्यम्** इसे पक्का करता है? (**लभते** = पाता है)", en: "The event: a small stream joined a great river and reached the sea. Which **सामान्यम्** makes it firm? (**लभते** = obtains)"}
+      options: ["**नद्यः सर्वदा शीतलाः भवन्ति।**", "**लघुः अपि महतां सङ्गेन महत् फलं लभते।**", "**सागरे बहु जलम् अस्ति।**"]
+      answers: ["1"]
+      hints: [{hi: "कौन-सा सत्य नदी के अलावा मनुष्य पर भी लागू होता है?", en: "Which truth holds for people as well as for rivers?"}]
+      skills: [figure.argument, "word:sAmAnya.adj"]
+  - kind: exercise
+    exercise:
+      id: E05-3
+      kind: type_form
+      prompt: {hi: "ज़ंजीर की अगली कड़ी लिखिए। (**अभ्यासः** = अभ्यास, **कौशलम्** = कुशलता)", en: "Write the next link of the chain. (**अभ्यासः** = practice, **कौशलम्** = skill)"}
+      show: "अभ्यासेन कौशलं, ___ विश्वासः"
+      answers: ["कौशलेन"]
+      hints: [{hi: "पिछला फल अब कारण बनकर तृतीया में आता है।", en: "The last result now returns as a cause, in the instrumental."}]
+      skills: [figure.argument, case.3.s, "word:SfNKalA.n"]
+  - kind: exercise
+    exercise:
+      id: E05-4
+      kind: fill
+      prompt: {hi: "वह राजा का मित्र है, फिर भी सच बोलता है।", en: "He is the king's friend and still tells the truth."}
+      show: "सः नृपस्य मित्रम् ___ सत्यं वदति।"
+      answers: ["अपि"]
+      hints: [{hi: "“होते हुए भी”: एक छोटा शब्द।", en: "“Even while being so”: one small word."}]
+      skills: [figure.argument, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: E05-5
+      kind: fill
+      prompt: {hi: "उसका धन मित्र हैं, सोना नहीं।", en: "His wealth is his friends, and not gold."}
+      show: "तस्य धनं मित्राणि, ___ सुवर्णम्।"
+      answers: ["न"]
+      hints: [{hi: "**परिसंख्या** का दूसरा आधा।", en: "The second half of a **परिसंख्या**."}]
+      skills: [figure.argument, syntax.negation]
+  - kind: exercise
+    exercise:
+      id: E05-6
+      kind: fix
+      prompt: {hi: "ज़ंजीर टूटी है: बीच की कड़ी पराई है। सुधारिए: श्रम से विद्या, विद्या से धैर्य, धैर्य से सुख।", en: "The chain is broken; one link does not belong. Repair: From effort learning, from learning steadiness, from steadiness joy."}
+      show: "श्रमेण विद्या, धनेन धैर्यं, धैर्येण सुखम्।"
+      answers: ["(श्रमेण/श्रमात्)_विद्या (विद्यया/विद्यायाः)_धैर्यं (धैर्येण/धैर्यात्)_सुखम्"]
+      hints: [{hi: "बीच वाली कड़ी पहली कड़ी के फल से शुरू हो।", en: "The middle link should begin with the result of the first."}]
+      skills: [figure.argument, case.3.s]
+  - kind: exercise
+    exercise:
+      id: E05-7
+      kind: fix
+      prompt: {hi: "**हि** वाक्य के सिर पर बैठ गया है। सुधारिए: क्योंकि समय किसी का इंतज़ार नहीं करता। (**प्रतीक्षते** = इंतज़ार करता है)", en: "**हि** has sat down at the head of the sentence. Repair: For time waits for no one. (**प्रतीक्षते** = waits for)"}
+      show: "हि कालः कमपि न प्रतीक्षते।"
+      answers: ["कालः_हि (कमपि/कम्_अपि/कञ्चित्) न प्रतीक्षते", "न_हि कालः (कमपि/कम्_अपि/कञ्चित्) प्रतीक्षते"]
+      hints: [{hi: "वह दूसरे स्थान का शब्द है।", en: "Its place is the second."}]
+      skills: [syntax.particles, figure.argument]
+  - kind: exercise
+    exercise:
+      id: E05-8
+      kind: order
+      prompt: {hi: "एक चरित्र दो **विशेषोक्ति** में: बूढ़ा होकर भी थका नहीं, गरीब होकर भी दीन नहीं। (**दरिद्रः** = गरीब, **दीनः** = दयनीय)", en: "A character in two **विशेषोक्ति**: Old and yet not tired, poor and yet not wretched. (**दरिद्रः** = poor, **दीनः** = wretched)"}
+      options: ["न", "वृद्धः", "दीनः", "अपि", "दरिद्रः", "श्रान्तः", "अपि", "न"]
+      answers: ["वृद्धः_अपि_न_श्रान्तः दरिद्रः_अपि_न_दीनः"]
+      hints: [{hi: "दोनों टुकड़ों का साँचा एक: कौन, **अपि**, **न**, क्या।", en: "Both parts share one frame: who, **अपि**, **न**, what."}]
+      skills: [figure.argument, style.rhythm]
+  - kind: exercise
+    exercise:
+      id: E05-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**बीजम्** = बीज, **भूमिः** = मिट्टी, धरती)", en: "Write the meaning. (**बीजम्** = seed, **भूमिः** = soil, earth)"}
+      show: "सः विंशतिं वर्षाणि कमपि फलं न अपश्यत्। अद्य सर्वे तस्य ग्रन्थं पठन्ति। बीजं हि प्रथमं भूमौ लीयते।"
+      answers: ["hi:बीस साल उसने कोई फल नहीं देखा। आज सब उसकी पुस्तक पढ़ते हैं। बीज पहले मिट्टी में छिप जाता है।", "hi:उसे बीस वर्ष तक कोई फल नहीं दिखा। आज सभी उसका ग्रंथ पढ़ते हैं। क्योंकि बीज पहले धरती में समा जाता है।", "en:For twenty years he saw no fruit. Today everyone reads his book. A seed, after all, first disappears into the soil.", "en:He saw no result for twenty years. Today all read his book. For a seed first vanishes in the earth."]
+      hints: [{hi: "**लीयते** = समा जाता है। अंतिम वाक्य घटना नहीं, सत्य है।", en: "**लीयते** = disappears into. The last sentence is a truth and not an event."}]
+      skills: [figure.argument]
+  - kind: exercise
+    exercise:
+      id: E05-10
+      kind: to_sanskrit
+      prompt: {hi: "कहाँ आकाश के तारे, और कहाँ मेरा छोटा दीया! (**तारकाः** = तारे)", en: "Where are the stars of the sky, and where is my little lamp! (**तारकाः** = stars)"}
+      answers: ["क्व आकाशस्य_(तारकाः/ताराः) क्व [च] मम_(लघुः/अल्पः/क्षुद्रः)_दीपः", "क्व (तारकाः/ताराः) आकाशस्य क्व [च] मम_(लघुः/अल्पः/क्षुद्रः)_दीपः"]
+      hints: [{hi: "एक ही शब्द दो बार, और क्रिया नहीं।", en: "The same word twice, and no verb."}]
+      skills: [figure.argument, case.6.s]
+  - kind: exercise
+    exercise:
+      id: E05-11
+      kind: to_sanskrit
+      prompt: {hi: "विनय से मित्र मिलते हैं, धन से नहीं। (“मित्र होते हैं” लिखिए; **विनयः** = विनम्रता)", en: "Friends come through humility, not through wealth. (write “friends arise”; **विनयः** = humility)"}
+      answers: ["विनयेन मित्राणि (भवन्ति/जायन्ते/लभ्यन्ते/प्राप्यन्ते) न_धनेन", "विनयात् मित्राणि (भवन्ति/जायन्ते/लभ्यन्ते/प्राप्यन्ते) न_धनात्"]
+      hints: [{hi: "दोनों “से” एक ही विभक्ति में रखिए।", en: "Keep both means in the same case."}]
+      skills: [figure.argument, case.3.s, "word:mitra.n"]
+  - kind: write
+    text:
+      hi: |
+        D18 वाला अपना निबंध निकालिए। उसके दो अनुच्छेद फिर से लिखिए:
+
+        1. एक अनुच्छेद का अंत **अर्थान्तरन्यासः** से: घटना, फिर एक आम सत्य, जो आपका अपना हो, किसी और का नहीं।
+        2. दूसरे में या तो **कारणमाला** (तीन कड़ियाँ), या **परिसंख्या**।
+
+        फिर जाँचिए:
+        - सत्य वाला वाक्य अकेला भी खड़ा रह सकता है? किसी दीवार पर लिखने लायक है?
+        - ज़ंजीर की हर कड़ी पर “सचमुच?” पूछा?
+        - दोनों अनुच्छेदों में एक-एक ही अलंकार है?
+
+        वह एक सत्य अलग कॉपी में भी लिख लीजिए, तिथि के साथ।
+      en: |
+        Take out your essay from D18. Write two of its paragraphs again:
+
+        1. Close one paragraph with an **अर्थान्तरन्यासः**: the event, then a general truth that is your own and nobody else's.
+        2. In the other use either a **कारणमाला** (three links) or a **परिसंख्या**.
+
+        Then check:
+        - Can the sentence with the truth stand alone? Would you write it on a wall?
+        - Did you ask “really?” at every link of the chain?
+        - Is there only one figure in each paragraph?
+
+        Copy that one truth into a separate notebook too, with the date.
+    exercise:
+      id: E05-12
+      kind: free_write
+      prompt: {hi: "निबंध के दो अनुच्छेद, हर एक में एक सोचने वाला अलंकार।", en: "Two paragraphs of your essay, each with one figure that thinks."}
+      skills: [figure.argument, write.essay]

@@ -1,0 +1,1444 @@
+# Maxims (nyaya): insert one with -न्यायेन, or quote the line. Notation: see README.md.
+
+- id: andha-gaja
+  text: अन्धगजन्यायः
+  literal:
+    hi: अंधे और हाथी
+    en: the blind and the elephant
+  meaning:
+    hi: कई अंधे हाथी को छूते हैं; कोई पाँव को खंभा समझता है, कोई सूँड़ को साँप। सब अपने टुकड़े को पूरा सच मानते हैं
+    en: Blind men touch an elephant; one takes the leg for a pillar, another the trunk for a snake. Each takes a part for the whole truth
+  use:
+    hi: जब हर पक्ष बात का एक हिस्सा देखकर पूरी बात पर झगड़ रहा हो
+    en: When each side sees one part and quarrels about the whole
+  example:
+    sa: अन्धगजन्यायेन सर्वे विवदन्ते
+    hi: सब अंधों और हाथी की तरह झगड़ रहे हैं
+    en: they all quarrel like the blind men over the elephant
+    composed: true
+  hindi: अंधों का हाथी
+  readers: wide
+  tags: [argument, wisdom, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: andha-parampara
+  text: अन्धपरम्परान्यायः
+  literal:
+    hi: अंधों की क़तार
+    en: a line of the blind
+  meaning:
+    hi: अंधा अंधे को राह दिखाए तो सब भटकते हैं
+    en: When the blind lead the blind, all go astray
+  use:
+    hi: जब कोई भूल इसलिए चलती रहे कि किसी ने जाँचा ही नहीं
+    en: When a mistake is handed on because nobody checks
+  example:
+    sa: अन्धेनैव नीयमाना यथान्धाः
+    hi: जैसे अंधे के पीछे चलते अंधे
+    en: like the blind led by the blind
+    source:
+      id: kathopanisad
+      where: '2.5'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kaṭhopaniṣad/Kaṭhopaniṣad-0001-KaṭhUp, 2-10357.conllu
+  hindi: अंधा अंधे को राह दिखाए
+  readers: wide
+  tags: [argument, tradition, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: arundhati-pradarshana
+  text: अरुन्धतीप्रदर्शनन्यायः
+  literal:
+    hi: अरुंधती तारा दिखाना
+    en: showing the star Arundhatī
+  meaning:
+    hi: अरुंधती बहुत मंद तारा है, इसलिए पहले पास का चमकीला तारा दिखाते हैं, फिर उसे
+    en: Arundhatī is a faint star, so one first points to the bright star beside it and then to her
+  use:
+    hi: जब आसान बात से शुरू करके सूक्ष्म बात तक ले जाना हो
+    en: When teaching goes from the easy to the subtle
+  example:
+    sa: यथारुन्धतीं दिदर्शयिषुस्तत्समीपस्थां स्थूलां ताराम्
+    hi: जैसे अरुंधती दिखाना चाहनेवाला पहले उसके पास का बड़ा तारा दिखाता है
+    en: as one who wants to show Arundhatī first shows the big star beside her
+    source:
+      id: brahmasutrabhasya
+      where: 1.1.8
+      url: https://sa.wikisource.org/wiki/ब्रह्मसूत्रम्/प्रथमः_अध्यायः/प्रथमः_पादः
+  hindi: ''
+  readers: learned
+  tags: [teaching, learning]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: ardha-jaratiya
+  text: अर्धजरतीयन्यायः
+  literal:
+    hi: आधी बूढ़ी, आधी जवान
+    en: half old, half young
+  meaning:
+    hi: कोई स्त्री आधी बूढ़ी और आधी जवान नहीं हो सकती; वैसे ही आधी बात मानना और आधी छोड़ना नहीं चलता
+    en: No one can be half old and half young; just so, one cannot take half of a view and drop the other half
+  use:
+    hi: जब कोई अपने काम की आधी बात माने और बाक़ी से मुकर जाए
+    en: When someone accepts the convenient half of a view
+  example:
+    sa: अर्धजरतीयन्यायेन
+    hi: आधी बूढ़ी, आधी जवान के न्याय से
+    en: by the maxim of the half-old, half-young woman
+    source:
+      id: brahmasutrabhasya
+      where: 1.1.19
+      url: https://sa.wikisource.org/wiki/ब्रह्मसूत्रम्/प्रथमः_अध्यायः/प्रथमः_पादः
+  hindi: मीठा-मीठा गप्प, कड़वा-कड़वा थू
+  readers: learned
+  tags: [argument, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: kaka-taliya
+  text: काकतालीयन्यायः
+  literal:
+    hi: कौआ और ताड़ का फल
+    en: the crow and the palm fruit
+  meaning:
+    hi: कौआ ताड़ पर बैठा और उसी क्षण फल गिरा। दोनों में कारण का संबंध नहीं, केवल संयोग है
+    en: A crow sat on a palm and at that moment a fruit fell. Neither caused the other; it was chance
+  use:
+    hi: जब दो घटनाएँ केवल संयोग से साथ घटें
+    en: When two things happen together only by chance
+  example:
+    sa: काकतालीयवत्प्राप्तं दृष्ट्वापि निधिमग्रतः
+    hi: संयोग से मिला ख़ज़ाना सामने देखकर भी
+    en: even on seeing before one a treasure that came by pure chance
+    source:
+      id: hitopadesa
+      where: '0.35'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  hindi: अंधे के हाथ बटेर
+  readers: wide
+  tags: [chance, story, argument]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: kaka-danta-pariksha
+  text: काकदन्तपरीक्षान्यायः
+  literal:
+    hi: कौए के दाँत जाँचना
+    en: examining a crow's teeth
+  meaning:
+    hi: कौए के दाँत होते ही नहीं, इसलिए उनकी जाँच बेकार है
+    en: A crow has no teeth, so the examination is useless
+  use:
+    hi: जब कोई खोजबीन बिना प्रयोजन की हो
+    en: When an inquiry has no purpose
+  example:
+    sa: अलम् अनया काकदन्तपरीक्षया
+    hi: कौए के दाँत गिनना अब बस कीजिए
+    en: enough of this counting of crow's teeth
+    composed: true
+  hindi: बाल की खाल निकालना
+  readers: wide
+  tags: [argument, essay, satire]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: kakakshi-golaka
+  text: काकाक्षिगोलकन्यायः
+  literal:
+    hi: कौए की आँख की एक पुतली
+    en: the crow's single eyeball
+  meaning:
+    hi: पुरानी मान्यता है कि कौए की एक ही पुतली दोनों आँखों में घूमकर काम देती है
+    en: It was believed that a crow moves one eyeball between two sockets
+  use:
+    hi: 'व्याकरण और टीका में: जब एक शब्द दो शब्दों के साथ जुड़ता हो'
+    en: 'In grammar and commentary: one word goes with two others'
+  example:
+    sa: काकाक्षिगोलकन्यायेन एकं पदम् उभयत्र भवति
+    hi: कौए की आँख की तरह एक ही शब्द दोनों जगह लगता है
+    en: like the crow's eye, one word serves in both places
+    composed: true
+  hindi: ''
+  readers: learned
+  tags: [grammar]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: kasha-kusha
+  text: काशकुशावलम्बनन्यायः
+  literal:
+    hi: काश और कुश घास पकड़ना
+    en: clutching at grass
+  meaning:
+    hi: डूबता हुआ आदमी घास पकड़ता है, जो उसे बचा नहीं सकती
+    en: A drowning man clutches at grass that cannot hold him
+  use:
+    hi: जब कोई कमज़ोर से कमज़ोर तर्क का सहारा ले
+    en: When someone falls back on a desperate argument
+  example:
+    sa: इदं काशकुशावलम्बनम् एव
+    hi: यह तो तिनके का सहारा लेना ही है
+    en: this is only clutching at grass
+    composed: true
+  hindi: डूबते को तिनके का सहारा
+  readers: learned
+  tags: [argument, failure]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: ghunakshara
+  text: घुणाक्षरन्यायः
+  literal:
+    hi: घुन के बनाए अक्षर
+    en: letters made by a woodworm
+  meaning:
+    hi: घुन लकड़ी खाते-खाते कभी अक्षर जैसा निशान बना देता है, पर वह लिखना नहीं जानता
+    en: A woodworm sometimes gnaws a mark that looks like a letter, but it cannot write
+  use:
+    hi: जब सफलता कौशल से नहीं, संयोग से मिले
+    en: When a success came without skill
+  example:
+    sa: कदाचिद्घुणाक्षरन्यायेन बुद्धेः साम्राज्यं भवति
+    hi: कभी-कभी घुन के अक्षर की तरह बुद्धि की भी जीत हो जाती है
+    en: now and then, as a woodworm carves a letter, wit wins the day
+    source:
+      id: pancatantra
+      where: prose after 1.215
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०२घ
+  hindi: अंधे के हाथ बटेर
+  readers: learned
+  tags: [chance, failure, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: dandapupika
+  text: दण्डापूपिकान्यायः
+  literal:
+    hi: डंडा और मालपुए
+    en: the stick and the cakes
+  meaning:
+    hi: चूहा जब डंडा ही खा गया, तो उस पर टँगे मालपुए तो खा ही गया होगा
+    en: If the mouse has eaten the stick, it has surely eaten the cakes that hung on it
+  use:
+    hi: जब कठिन बात सच हो, तो उससे आसान बात तो सच होगी ही
+    en: If the harder thing is true, the easier surely is
+  example:
+    sa: दण्डापूपिकान्यायेन द्वितीयम् अपि सिध्यति
+    hi: डंडे और पुओं की तरह दूसरी बात भी अपने आप सिद्ध हो जाती है
+    en: like the stick and the cakes, the second point follows as well
+    composed: true
+  hindi: ''
+  readers: learned
+  tags: [argument]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: panka-prakshalana
+  text: पङ्कप्रक्षालनन्यायः
+  literal:
+    hi: कीचड़ धोना
+    en: washing off mud
+  meaning:
+    hi: कीचड़ में पड़कर धोने से अच्छा है कि उसे छुआ ही न जाए
+    en: Better not to touch mud than to wash it off
+  use:
+    hi: जब बचाव इलाज से बेहतर हो; न्याय का नाम नहीं, पूरी पंक्ति लिखिए
+    en: When prevention is better than repair; quote the whole line, not the name
+  example:
+    sa: प्रक्षालनाद्धि पङ्कस्य दूरादस्पर्शनं वरम्
+    hi: कीचड़ धोने से तो उसे दूर से ही न छूना अच्छा
+    en: better to keep far from mud than to wash it off
+    source:
+      id: mahabharata
+      where: 3.2.47
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0299-MBh, 3, 2-2455.conllu
+  hindi: इलाज से बचाव अच्छा
+  readers: wide
+  tags: [advice, wisdom, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: pishta-peshana
+  text: पिष्टपेषणन्यायः
+  literal:
+    hi: पिसे हुए को पीसना
+    en: grinding flour
+  meaning:
+    hi: आटे को फिर पीसने से कुछ नया नहीं मिलता
+    en: Grinding what is already flour yields nothing new
+  use:
+    hi: जब वही बात बार-बार कही जा रही हो
+    en: When something is only being repeated
+  example:
+    sa: पिष्टपेषणमेतावत्पर्याप्तं छिद्यतां कथा
+    hi: इतना पिसे को पीसना बहुत हुआ, अब बात ख़त्म कीजिए
+    en: enough of grinding flour; end this talk
+    source:
+      id: dutavakya
+      where: '30'
+      url: https://sa.wikisource.org/wiki/दूतवाक्यम्
+  hindi: पिसे को पीसना
+  readers: wide
+  tags: [argument, speech, satire]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: bijankura
+  text: बीजाङ्कुरन्यायः
+  literal:
+    hi: बीज और अंकुर
+    en: seed and sprout
+  meaning:
+    hi: 'बीज से अंकुर, अंकुर से बीज: पहले कौन था, कहा नहीं जा सकता'
+    en: Seed gives sprout and sprout gives seed; no first one can be found
+  use:
+    hi: जब दो चीज़ें एक-दूसरे को जन्म देती हों
+    en: When each of two things produces the other
+  example:
+    sa: बीजाङ्कुरन्यायेन विद्या अभ्यासं जनयति अभ्यासः च विद्याम्
+    hi: बीज और अंकुर की तरह विद्या से अभ्यास बढ़ता है और अभ्यास से विद्या
+    en: like seed and sprout, learning gives rise to practice, and practice to learning
+    composed: true
+  hindi: पहले मुर्ग़ी या अंडा
+  readers: wide
+  tags: [argument, teaching]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: manduka-pluti
+  text: मण्डूकप्लुतिन्यायः
+  literal:
+    hi: मेंढक की छलाँग
+    en: the frog's leap
+  meaning:
+    hi: मेंढक बीच की ज़मीन छोड़कर कूदता जाता है
+    en: A frog leaps over the ground between
+  use:
+    hi: जब कोई पाठ या नियम बीच की चीज़ें छोड़कर आगे जुड़े
+    en: When a text or a rule skips what lies between
+  example:
+    sa: यथा मण्डूका उत्प्लुत्योत्प्लुत्य गच्छन्ति
+    hi: जैसे मेंढक उछल-उछलकर चलते हैं
+    en: as frogs go by leaping and leaping
+    source:
+      id: mahabhasya
+      where: on 1.1.3
+      url: https://sa.wikisource.org/wiki/महाभाष्यम्/सप्तमोऽध्यायः/द्वितीयः_पादः
+  hindi: ''
+  readers: wide
+  tags: [grammar, teaching]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: aranya-rodana
+  text: अरण्यरोदनन्यायः
+  literal:
+    hi: जंगल में रोना
+    en: crying in the forest
+  meaning:
+    hi: जंगल में रोने से कोई सुननेवाला नहीं मिलता
+    en: In the forest no one hears one's crying
+  use:
+    hi: जब पुकार सुनी ही न जाए
+    en: When a plea is ignored
+  example:
+    sa: अरण्ये मया रुदितमासीत्
+    hi: मैं तो जंगल में रोया
+    en: so I was crying in the wilderness
+    source:
+      id: sakuntala
+      where: 2, prose after 2.3
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/द्वितीयोऽङ्कः
+  hindi: भैंस के आगे बीन बजाना
+  readers: wide
+  tags: [failure, letter, essay]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: matsya-nyaya
+  text: मात्स्यन्यायः
+  literal:
+    hi: मछलियों का नियम
+    en: the law of the fishes
+  meaning:
+    hi: बड़ी मछली छोटी को खा जाती है
+    en: Big fish eat small fish
+  use:
+    hi: जहाँ क़ानून न हो और बलवान निर्बल को दबाए
+    en: Where there is no law and the strong devour the weak
+  example:
+    sa: मात्स्यन्यायाभिभूताः
+    hi: मछलियों के नियम से सताए हुए लोग
+    en: people overcome by the law of the fishes
+    source:
+      id: arthasastra
+      where: 1.13.5
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Arthaśāstra/Arthaśāstra-0012-ArthaŚ, 1, 13-7314.conllu
+  hindi: जिसकी लाठी उसकी भैंस
+  readers: wide
+  tags: [society, essay, speech]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: shakha-candra
+  text: शाखाचन्द्रन्यायः
+  literal:
+    hi: डाल पर का चाँद
+    en: the moon on the branch
+  meaning:
+    hi: चाँद डाल पर नहीं है, पर डाल दिखाने से नज़र चाँद तक पहुँच जाती है
+    en: The moon is not on the branch, but the branch leads the eye to it
+  use:
+    hi: जब पास की चीज़ से दूर की बात की ओर इशारा करना हो
+    en: When something near is used to point at something far
+  example:
+    sa: शाखाचन्द्रन्यायेन गुरुः सूक्ष्मम् अर्थं दर्शयति
+    hi: डाल से चाँद दिखाने की तरह गुरु सूक्ष्म अर्थ दिखाते हैं
+    en: the teacher shows the subtle sense as one shows the moon by a branch
+    composed: true
+  hindi: ''
+  readers: wide
+  tags: [teaching]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: suci-kataha
+  text: सूचीकटाहन्यायः
+  literal:
+    hi: सुई और कड़ाह
+    en: the needle and the cauldron
+  meaning:
+    hi: लोहार के पास सुई और कड़ाह दोनों का काम आए, तो वह पहले छोटी सुई बना देता है
+    en: Asked for a needle and a cauldron, the smith makes the needle first
+  use:
+    hi: जब छोटा काम पहले निपटाना हो
+    en: When the short task is taken first
+  example:
+    sa: सूचीकटाहन्यायेन लघु कार्यं प्रथमं करोमि
+    hi: सुई और कड़ाह की तरह छोटा काम पहले करता हूँ
+    en: as with the needle and the cauldron, I do the small job first
+    composed: true
+  hindi: ''
+  readers: wide
+  tags: [effort, teaching]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: sthali-pulaka
+  text: स्थालीपुलाकन्यायः
+  literal:
+    hi: हाँडी का एक दाना
+    en: one grain from the pot
+  meaning:
+    hi: एक दाना दबाकर पता चल जाता है कि पूरी हाँडी का चावल पका या नहीं
+    en: Pressing one grain shows whether the whole pot is cooked
+  use:
+    hi: जब एक नमूने से पूरे का अंदाज़ा लगे
+    en: When a sample proves the whole
+  example:
+    sa: पर्याप्तो ह्येकः पुलाकः स्थाल्या निदर्शनाय
+    hi: हाँडी की हालत बताने को एक दाना काफ़ी है
+    en: one grain is enough to show the state of the pot
+    source:
+      id: mahabhasya
+      where: on 1.4.23
+      url: https://sa.wikisource.org/wiki/महाभाष्यम्/प्रथमोऽध्यायः/चतुर्थः_पादः
+  hindi: एक चावल से हाँडी का पता चलना
+  readers: wide
+  tags: [argument, teaching, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: sopanarohana
+  text: सोपानारोहणन्यायः
+  literal:
+    hi: सीढ़ी चढ़ना
+    en: climbing stairs
+  meaning:
+    hi: ऊपर पहुँचने के लिए एक-एक सीढ़ी चढ़नी पड़ती है
+    en: To reach the top one climbs step by step
+  use:
+    hi: जब उन्नति क्रम से ही हो सकती हो
+    en: When progress has to be step by step
+  example:
+    sa: सोपानारोहणन्यायेन संस्कृतं पठामि
+    hi: सीढ़ी चढ़ने की तरह मैं क़दम-क़दम संस्कृत पढ़ता हूँ
+    en: I study Sanskrit step by step, as one climbs a stair
+    composed: true
+  hindi: सीढ़ी दर सीढ़ी
+  readers: wide
+  tags: [learning, effort, teaching]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: kupa-manduka
+  text: कूपमण्डूकन्यायः
+  literal:
+    hi: कुएँ का मेंढक
+    en: the frog in the well
+  meaning:
+    hi: कुएँ का मेंढक कुएँ को ही सारी दुनिया समझता है
+    en: The frog in the well thinks the well is the world
+  use:
+    hi: जब कोई अपनी छोटी दुनिया को सब कुछ मान बैठे
+    en: When someone takes a small world for the whole
+  example:
+    sa: त्वं च कूपमण्डूकः
+    hi: और तुम तो कुएँ के मेंढक हो
+    en: and you are a frog in a well
+    source:
+      id: hitopadesa
+      where: '3.10'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  hindi: कुएँ का मेंढक
+  readers: wide
+  tags: [wisdom, essay, satire]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: arke-madhu
+  text: अर्के चेन्मधु विन्देत किमर्थं पर्वतं व्रजेत्
+  literal:
+    hi: आक के पौधे पर ही शहद मिल जाए तो पहाड़ पर क्यों जाएँ
+    en: if there is honey on the arka bush, why go to the hill?
+  meaning:
+    hi: जो काम आसानी से हो जाए, उसके लिए बड़ा झंझट क्यों
+    en: If a thing can be had easily, why take the hard road
+  use:
+    hi: जब सीधा रास्ता छोड़कर कठिन रास्ता चुना जा रहा हो
+    en: When a simple way is being passed over for a hard one
+  hindi: ''
+  readers: wide
+  tags: [wisdom, advice, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: gaddarika-pravaha
+  text: गड्डरिकाप्रवाहन्यायः
+  literal:
+    hi: भेड़ों का रेला
+    en: a stream of sheep
+  meaning:
+    hi: एक भेड़ जिधर जाए, सब उधर ही चल पड़ती हैं
+    en: Where one sheep goes, all follow
+  use:
+    hi: जब लोग बिना सोचे एक-दूसरे के पीछे चलें; शब्द दुर्लभ है, "गतानुगतिको लोकः" ज़्यादा साफ़ है
+    en: When people follow the herd. The word is rare; gatānugatiko lokaḥ is clearer
+  example:
+    sa: गड्डरिकाप्रवाहन्यायेन जनाः गच्छन्ति
+    hi: लोग भेड़चाल चल रहे हैं
+    en: people are moving like a stream of sheep
+    composed: true
+  hindi: भेड़चाल
+  readers: learned
+  tags: [society, satire]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: guda-jihvika
+  text: गुडजिह्विकान्यायः
+  literal:
+    hi: जीभ पर गुड़
+    en: sugar on the tongue
+  meaning:
+    hi: कड़वी दवा से पहले बच्चे की जीभ पर गुड़ रखते हैं
+    en: A child is given sugar before bitter medicine
+  use:
+    hi: जब कठोर सलाह की शुरुआत मीठी बात से की जाए
+    en: When hard advice is given a sweet opening
+  example:
+    sa: गुडजिह्विकान्यायेन गुरुः प्रथमं कथां कथयति
+    hi: जीभ पर गुड़ रखने की तरह गुरु पहले कहानी सुनाते हैं
+    en: like sugar on the tongue, the teacher first tells a story
+    composed: true
+  hindi: मीठी गोली
+  readers: learned
+  tags: [advice, teaching, speech]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: ghatta-kuti
+  text: घट्टकुटीप्रभातन्यायः
+  literal:
+    hi: चुंगी की चौकी पर सवेरा
+    en: dawn at the toll-house
+  meaning:
+    hi: चुंगी से बचने को रात भर भटका, और सवेरा चुंगी-चौकी पर ही हुआ
+    en: A man wandered all night to dodge the toll, and dawn found him at the toll-house
+  use:
+    hi: जब बचने की चाल ठीक वहीं पहुँचा दे जिससे बचना था
+    en: When a dodge leads straight to what was being dodged
+  example:
+    sa: घट्टकुटीप्रभातन्यायेन पुनः तत्र एव आगच्छामि
+    hi: चुंगी-चौकी पर हुए सवेरे की तरह मैं फिर वहीं आ पहुँचता हूँ
+    en: like dawn at the toll-house, I come back to that very place
+    composed: true
+  hindi: आसमान से गिरा, खजूर में अटका
+  readers: learned
+  tags: [failure, argument, satire]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: dehali-dipa
+  text: देहलीदीपन्यायः
+  literal:
+    hi: देहली पर रखा दीया
+    en: the lamp on the threshold
+  meaning:
+    hi: देहली का दीया भीतर और बाहर दोनों ओर उजाला करता है
+    en: A lamp on the threshold lights both the room and the yard
+  use:
+    hi: जब एक काम या एक शब्द दो ओर काम आए
+    en: When one act or word serves two sides
+  example:
+    sa: देहलीदीपन्यायेन अयं ग्रन्थः बालान् वृद्धान् च बोधयति
+    hi: देहली के दीये की तरह यह पुस्तक बच्चों और बूढ़ों दोनों को समझाती है
+    en: like the lamp on the threshold, this book teaches both the young and the old
+    composed: true
+  hindi: एक पंथ दो काज
+  readers: wide
+  tags: [wisdom, essay, grammar]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: nashtashva-dagdharatha
+  text: नष्टाश्वदग्धरथन्यायः
+  literal:
+    hi: जिसके घोड़े खो गए और जिसका रथ जल गया
+    en: one has lost his horses, the other's chariot is burnt
+  meaning:
+    hi: एक के पास रथ बचा है, दूसरे के पास घोड़े; दोनों मिलकर यात्रा पूरी करते हैं
+    en: One still has a chariot, the other horses; together they can travel
+  use:
+    hi: जब दो लोगों की कमी एक-दूसरे से पूरी हो जाए
+    en: When two people's losses make good each other
+  example:
+    sa: नष्टाश्वदग्धरथन्यायेन मित्रे परस्परम् उपकुरुतः
+    hi: खोए घोड़े और जले रथ की तरह दो मित्र एक-दूसरे के काम आते हैं
+    en: like the lost horses and the burnt chariot, two friends help each other
+    composed: true
+  hindi: ''
+  readers: learned
+  tags: [friendship, society, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: panjara-calana
+  text: पञ्जरचालनन्यायः
+  literal:
+    hi: पिंजरे को हिलाना
+    en: moving the cage
+  meaning:
+    hi: पिंजरे के सब पक्षी साथ ज़ोर लगाएँ तो पिंजरा भी सरक जाता है
+    en: When all the birds push together, even the cage moves
+  use:
+    hi: जब बहुत-से छोटे प्रयास मिलकर बड़ी चीज़ को हिला दें
+    en: When many small efforts together move something large
+  example:
+    sa: पञ्जरचालनन्यायेन सर्वे मिलित्वा कार्यं कुर्वन्ति
+    hi: पिंजरा सरकानेवाले पक्षियों की तरह सब मिलकर काम करते हैं
+    en: they all work together, like the birds that move the cage
+    composed: true
+  hindi: एकता में बल है
+  readers: wide
+  tags: [effort, society, speech]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: pradhana-malla
+  text: प्रधानमल्लनिबर्हणन्यायः
+  literal:
+    hi: मुख्य पहलवान को पछाड़ना
+    en: beating the chief wrestler
+  meaning:
+    hi: सबसे बड़ा पहलवान हार गया तो बाक़ी अपने आप हार गए
+    en: When the chief wrestler falls, the rest are beaten
+  use:
+    hi: जब सबसे कड़ी आपत्ति का उत्तर बाक़ी सबको निपटा दे
+    en: When answering the strongest objection settles the rest
+  example:
+    sa: प्रधानमल्लनिबर्हणन्यायेन मुख्यं मतं प्रथमं खण्डयामि
+    hi: बड़े पहलवान को हराने की तरह मैं पहले मुख्य मत का खंडन करता हूँ
+    en: as one beats the chief wrestler, I first refute the main view
+    composed: true
+  hindi: ''
+  readers: learned
+  tags: [argument, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: bhakshite-lashune
+  text: भक्षितेऽपि लशुने न शान्तो व्याधिः
+  literal:
+    hi: लहसुन भी खाया और रोग भी न गया
+    en: he even ate garlic, and the illness did not go
+  meaning:
+    hi: जो नहीं करना था वह भी किया, फिर भी फल न मिला
+    en: One did what one should not, and still gained nothing
+  use:
+    hi: जब क़ीमत भी चुकाई और कुछ हाथ न आया
+    en: When a price was paid and nothing was gained
+  hindi: गुनाह बेलज़्ज़त
+  readers: wide
+  tags: [failure, satire, story]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: visha-vrksha
+  text: विषवृक्षोऽपि संवर्ध्य स्वयं छेत्तुमसाम्प्रतम्
+  literal:
+    hi: विष का पेड़ भी अपने हाथ से पालकर ख़ुद काटना उचित नहीं
+    en: even a poison tree, once one has raised it, should not be cut by one's own hand
+  meaning:
+    hi: जिसे पाला, उसका बुरा करने में मन हिचकता है
+    en: One shrinks from destroying what one has raised
+  use:
+    hi: जब अपने ही बनाए या बढ़ाए हुए के विरुद्ध क़दम उठाने में हिचक हो
+    en: When one hesitates to act against what one has reared
+  hindi: ''
+  readers: wide
+  tags: [duty, feeling, story]
+  source:
+    id: kumarasambhava
+    where: '2.55'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kumārasaṃbhava/Kumārasaṃbhava-0001-KumSaṃ, 2-7312.conllu
+  check: checked
+
+- id: simhavalokana
+  text: सिंहावलोकनन्यायः
+  literal:
+    hi: सिंह का पीछे मुड़कर देखना
+    en: the lion's backward glance
+  meaning:
+    hi: सिंह चलते-चलते मुड़कर पीछे देख लेता है
+    en: A lion, as it walks, turns and looks back
+  use:
+    hi: जब लेख या पुस्तक के अंत में कही हुई बातों को फिर से देखना हो
+    en: At the end of an essay or book, when you look back over the ground covered
+  example:
+    sa: सिंहावलोकनन्यायेन पूर्वं विषयं पुनः पश्यामः
+    hi: सिंह की तरह मुड़कर हम पिछला विषय फिर देखते हैं
+    en: like the lion looking back, we look again at the earlier topic
+    composed: true
+  hindi: सिंहावलोकन
+  readers: learned
+  tags: [writing, essay, teaching]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: sthuna-nikhanana
+  text: स्थूणानिखननन्यायः
+  literal:
+    hi: खंभे को गाड़ना
+    en: driving in the post
+  meaning:
+    hi: खंभे को हिला-हिलाकर ठोंकते हैं, जिससे वह और गहरा जमे
+    en: A post is shaken and driven again, so that it stands firmer
+  use:
+    hi: जब अपनी बात को और मज़बूत करने के लिए उस पर ख़ुद ही शंका उठाई जाए
+    en: When a view is tested in order to make it firmer
+  example:
+    sa: स्थूणानिखननन्यायेन पुनः पुनः वदामि
+    hi: खंभा गाड़ने की तरह मैं बार-बार कहता हूँ
+    en: I say it again and again, as one drives in a post
+    composed: true
+  hindi: ''
+  readers: learned
+  tags: [argument, teaching, essay]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: yacitaka-mandana
+  text: याचितकमण्डनन्यायः
+  literal:
+    hi: माँगे हुए गहनों का सिंगार
+    en: adorned with borrowed ornaments
+  meaning:
+    hi: माँगे के गहने पहनकर कोई धनी नहीं हो जाता
+    en: Borrowed jewels make no one rich
+  use:
+    hi: जब कोई दूसरे के गुण या काम से अपनी शोभा बढ़ाए
+    en: When someone shines with borrowed merit
+  example:
+    sa: याचितकमण्डनन्यायेन परस्य शब्दैः न शोभामहे
+    hi: माँगे के गहनों की तरह दूसरे के शब्दों से हमारी शोभा नहीं होती
+    en: as with borrowed jewels, we do not shine in another's words
+    composed: true
+  hindi: ''
+  readers: wide
+  tags: [character, satire, writing]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: shirshe-sarpah
+  text: शीर्षे सर्पो देशान्तरे वैद्यः
+  literal:
+    hi: सिर पर साँप, वैद्य परदेस में
+    en: the snake is overhead, the doctor abroad
+  meaning:
+    hi: ख़तरा सामने है और सहायता बहुत दूर
+    en: The danger is here and the help is far away
+  use:
+    hi: जब तुरंत मदद चाहिए और वह पहुँच से बाहर हो
+    en: When help is needed now and is out of reach
+  hindi: ''
+  readers: wide
+  tags: [failure, story]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: amran-prshtah
+  text: आम्रान्पृष्टः कोविदारानाचष्टे
+  literal:
+    hi: आम पूछा, कचनार बताया
+    en: asked about mangoes, he talks of kovidāra trees
+  meaning:
+    hi: पूछा कुछ, उत्तर कुछ और
+    en: The answer is about something else
+  use:
+    hi: जब उत्तर प्रश्न से मेल न खाए
+    en: When the answer does not fit the question
+  hindi: पूछी ज़मीन की, कही आसमान की
+  readers: wide
+  tags: [argument, satire, story]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: amraseka-pitrtarpana
+  text: आम्रसेकपितृतर्पणन्यायः
+  literal:
+    hi: आम सींचना और पितरों का तर्पण
+    en: watering the mango and honouring the ancestors
+  meaning:
+    hi: आम की जड़ में दिया जल पेड़ को भी मिला और पितरों का तर्पण भी हो गया
+    en: Water poured at the mango's root feeds the tree and serves as the offering to the ancestors
+  use:
+    hi: जब एक काम के दो फल हों
+    en: When one act gives two results
+  example:
+    sa: आम्रसेकपितृतर्पणन्यायेन एकेन कर्मणा द्वे फले भवतः
+    hi: आम सींचने और पितरों के तर्पण की तरह एक काम से दो फल होते हैं
+    en: as with watering the mango, one act bears two fruits
+    composed: true
+  hindi: एक पंथ दो काज
+  readers: learned
+  tags: [effort, wisdom]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: ekakini-pratijna
+  text: एकाकिनी प्रतिज्ञा हि प्रतिज्ञातं न साधयेत्
+  literal:
+    hi: अकेला दावा अपने को सिद्ध नहीं करता
+    en: a claim standing alone does not prove what it claims
+  meaning:
+    hi: कारण के बिना कही बात प्रमाण नहीं बनती
+    en: Without a reason, a statement is not a proof
+  use:
+    hi: जब कोई बिना कारण बताए केवल दावा करे
+    en: When a claim comes without a reason
+  hindi: ''
+  readers: learned
+  tags: [argument, essay, teaching]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: pindam-utsrjya
+  text: पिण्डमुत्सृज्य करं लेढि
+  literal:
+    hi: कौर छोड़कर हाथ चाटता है
+    en: he leaves the food and licks his hand
+  meaning:
+    hi: मुख्य चीज़ छोड़कर तुच्छ चीज़ के पीछे पड़ना
+    en: To leave the main thing for a trifle
+  use:
+    hi: जब कोई असली बात छोड़कर मामूली बात में लगा रहे
+    en: When the main thing is left for a trifle
+  hindi: मोहरों की लूट, कोयलों पर छाप
+  readers: learned
+  tags: [satire, argument]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: sarvanashe-ardham
+  text: सर्वनाशे समुत्पन्ने अर्धं त्यजति पण्डितः
+  literal:
+    hi: सब कुछ नष्ट होने को हो तो बुद्धिमान आधा छोड़ देता है
+    en: when all is about to be lost, the wise give up half
+  meaning:
+    hi: आधा छोड़कर बाक़ी बचा लेना समझदारी है
+    en: It is wise to give up a part and save the rest
+  use:
+    hi: जब बड़ा बचाने को छोटा छोड़ना पड़े
+    en: When a part must be given up to save the rest
+  hindi: भागते भूत की लँगोटी भली
+  readers: wide
+  tags: [advice, wisdom, deciding]
+  source:
+    id: pancatantra
+    where: '4.28'
+    url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०६
+  check: checked
+
+- id: gatanugatiko-lokah
+  text: गतानुगतिको लोकः
+  literal:
+    hi: दुनिया गए हुओं के पीछे चलती है
+    en: the world goes where others have gone
+  meaning:
+    hi: लोग रिवाज के पीछे चलते हैं, सच नहीं परखते
+    en: People follow followers and do not look for the truth
+  use:
+    hi: जब बिना सोचे रिवाज निभाया जा रहा हो
+    en: When custom is followed without thought
+  example:
+    sa: गतानुगतिको लोको न लोकः पारमार्थिकः
+    hi: लोग एक-दूसरे के पीछे चलते हैं, सच के पीछे नहीं
+    en: people follow the followers; they do not look for the truth
+    source:
+      id: pancatantra
+      where: '1.373'
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_(अभिनवराजलक्ष्मीटीकोपेता)
+  hindi: भेड़चाल
+  readers: wide
+  tags: [society, essay, satire]
+  source:
+    id: pancatantra
+    where: '1.373'
+    url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_(अभिनवराजलक्ष्मीटीकोपेता)
+  check: checked
+
+- id: sandipte-bhavane
+  text: सन्दीप्ते भवने तु कूपखननं प्रत्युद्यमः कीदृशः
+  literal:
+    hi: घर में आग लग जाने पर कुआँ खोदना, यह कैसा उद्यम
+    en: when the house is ablaze, what sort of effort is digging a well?
+  meaning:
+    hi: तैयारी विपत्ति से पहले होनी चाहिए
+    en: Preparation must come before the trouble
+  use:
+    hi: जब तैयारी बहुत देर से हो रही हो
+    en: When preparation comes too late
+  hindi: आग लगने पर कुआँ खोदना
+  readers: wide
+  tags: [advice, speech, time]
+  source:
+    id: satakatraya
+    where: '3.79'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0002-ŚTr, 3-9689.conllu
+  check: checked
+
+- id: madhu-pashyasi
+  text: मधु पश्यसि दुर्बुद्धे प्रपातं नानुपश्यसि
+  literal:
+    hi: अरे नासमझ, शहद देखता है, खाई नहीं देखता
+    en: fool, you see the honey and do not see the cliff
+  meaning:
+    hi: लालच में ख़तरा दिखाई नहीं देता
+    en: Greed hides the danger
+  use:
+    hi: जब सुख के पीछे छिपा ख़तरा कोई न देख रहा हो
+    en: When a pleasure hides a danger
+  hindi: ''
+  readers: wide
+  tags: [advice, speech, wisdom]
+  source:
+    id: mahabharata
+    where: 12.297.7
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1624-MBh, 12, 297-6291.conllu
+  check: checked
+
+- id: hamso-kshiram
+  text: हंसो हि क्षीरमादत्ते तन्मिश्रा वर्जयत्यपः
+  literal:
+    hi: हंस दूध ले लेता है और उसमें मिला पानी छोड़ देता है
+    en: the goose takes the milk and leaves the water mixed with it
+  meaning:
+    hi: समझदार मिली-जुली चीज़ में से अच्छा चुन लेता है
+    en: The wise pick the good out of a mixture
+  use:
+    hi: जब कोई भली बात चुनकर बाक़ी छोड़ दे
+    en: When someone picks out what is good and leaves the rest
+  hindi: नीर-क्षीर विवेक
+  readers: wide
+  tags: [wisdom, learning, praise]
+  source:
+    id: sakuntala
+    where: '6.28'
+    url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/षष्ठोऽङ्कः
+  check: checked
+
+- id: sundopasundau
+  text: सुन्दोपसुन्दावन्योन्यं नष्टौ तुल्यबलौ न किम्
+  literal:
+    hi: क्या बराबर बलवाले सुंद और उपसुंद आपस में लड़कर नष्ट नहीं हुए?
+    en: did not Sunda and Upasunda, equal in strength, destroy each other?
+  meaning:
+    hi: दो बराबर बलवान भाई एक स्त्री के लिए लड़कर दोनों मारे गए
+    en: Two brothers of equal strength fought over a woman and both died
+  use:
+    hi: जब बराबर के विरोधी एक-दूसरे को मिटा रहे हों; कहानी एक पंक्ति में बता दीजिए
+    en: When equal rivals destroy each other; tell the story in a line
+  hindi: ''
+  readers: wide
+  tags: [argument, story, society]
+  source:
+    id: hitopadesa
+    where: '4.26'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0004-Hitop, 4-8311.conllu
+  check: checked
+
+- id: na-hi-bhikshukah
+  text: न हि भिक्षुकाः सन्तीति स्थाल्यो नाधिश्रीयन्ते न च मृगाः सन्तीति यवा नोप्यन्ते
+  literal:
+    hi: भिखारी हैं, इसलिए हाँडी चढ़ाना नहीं छोड़ते; हिरन हैं, इसलिए जौ बोना नहीं छोड़ते
+    en: one does not stop putting pots on the fire because there are beggars, nor stop sowing barley because there are deer
+  meaning:
+    hi: अड़चन के डर से काम बंद नहीं किया जाता
+    en: Fear of trouble is no reason to stop work
+  use:
+    hi: जब कोई विघ्न के डर से शुरू ही न करना चाहे
+    en: When someone will not begin for fear of trouble
+  example:
+    sa: न हि भिक्षुकाः सन्तीति स्थाल्यो नाधिश्रीयन्ते
+    hi: भिखारी हैं, इसलिए हाँडी चढ़ाना नहीं छोड़ते
+    en: one does not stop putting pots on the fire because there are beggars
+    source:
+      id: mahabhasya
+      where: on 1.1.39
+      url: https://sa.wikisource.org/wiki/महाभाष्यम्/षष्ठोऽध्यायः/प्रथमः_पादः
+  hindi: जूँ के डर से गुदड़ी नहीं फेंकी जाती
+  readers: wide
+  tags: [effort, courage, advice]
+  source:
+    id: mahabhasya
+    where: on 1.1.39
+    url: https://sa.wikisource.org/wiki/महाभाष्यम्/षष्ठोऽध्यायः/प्रथमः_पादः
+  check: checked
+
+- id: naisha-sthanoh
+  text: नैष स्थाणोरपराधो यदेनमन्धो न पश्यति
+  literal:
+    hi: अंधा खंभे को न देखे तो यह खंभे का दोष नहीं
+    en: it is not the post's fault that the blind man does not see it
+  meaning:
+    hi: न समझ पाए तो दोष सदा ग्रंथ का नहीं होता
+    en: If a reader fails to see, the book is not always at fault
+  use:
+    hi: जब दोष पाठ का नहीं, पढ़नेवाले का हो। उपमा दृष्टिहीनता की है, सोचकर लिखिए
+    en: When the reader, not the text, is at fault. Blindness is the image, so use it with care
+  hindi: नाच न जाने आँगन टेढ़ा
+  readers: learned
+  tags: [argument, learning]
+  source:
+    id: nirukta
+    where: '1.16'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Nirukta/Nirukta-0015-N, 1, 16-17289.conllu
+  check: checked
+
+- id: ajagala-stana
+  text: अजागलस्तनस्येव तस्य जन्म निरर्थकम्
+  literal:
+    hi: बकरी के गले के थन जैसा उसका जन्म बेकार है
+    en: like the teats on a goat's neck, that birth is useless
+  meaning:
+    hi: जो दिखे तो काम का, पर हो बेकार
+    en: Something looks useful and is not
+  use:
+    hi: बेकार चीज़ के लिए ठीक है; मनुष्य के लिए बहुत कठोर
+    en: For a useless thing; of a person it is harsh
+  hindi: नाम बड़े और दर्शन छोटे
+  readers: wide
+  tags: [satire, failure]
+  source:
+    id: hitopadesa
+    where: '0.26'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  check: checked
+
+- id: carvita-carvana
+  text: पुनः पुनश्चर्वितचर्वणानाम्
+  literal:
+    hi: चबाए हुए को बार-बार चबानेवालों का
+    en: of those who chew again and again what is chewed
+  meaning:
+    hi: वही सुख या वही बातें बार-बार दोहराना
+    en: The same pleasures or the same words, over and over
+  use:
+    hi: जब कोई घिसी-पिटी बात दोहरा रहा हो; वाक्य में चर्वितचर्वणम् लिखिए
+    en: When the same words come round again; in a sentence write carvitacarvaṇam
+  hindi: घिसी-पिटी बात
+  readers: wide
+  tags: [satire, writing, reflection]
+  source:
+    id: bhagavatapurana
+    where: 7.5.30
+    url: ''
+  check: unchecked
+
+- id: kataka-phala
+  text: न नामग्रहणादेव तस्य वारि प्रसीदति
+  literal:
+    hi: केवल उसका नाम लेने से पानी साफ़ नहीं होता
+    en: the water does not grow clear merely by one's saying its name
+  meaning:
+    hi: निर्मली का फल पानी साफ़ करता है, पर डालने से, नाम लेने से नहीं
+    en: The kataka fruit clears water when it is put in, not when it is named
+  use:
+    hi: जब कोई उपाय का नाम ही लेता रहे, उपाय न करे
+    en: When someone names the remedy and does not use it
+  example:
+    sa: फलं कतकवृक्षस्य यद्यप्यम्बुप्रसादकम्
+    hi: यद्यपि निर्मली के पेड़ का फल पानी को साफ़ करनेवाला है
+    en: although the fruit of the kataka tree clears water
+    source:
+      id: manusmrti
+      where: '6.67'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0005-ManuS, 6-545.conllu
+  hindi: बातों से पेट नहीं भरता
+  readers: learned
+  tags: [effort, advice, essay]
+  source:
+    id: manusmrti
+    where: '6.67'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0005-ManuS, 6-545.conllu
+  check: checked
+
+- id: vrddha-kumari
+  text: वृद्धकुमारीवाक्यन्यायः
+  literal:
+    hi: बूढ़ी कुँवारी का वाक्य
+    en: the old maid's sentence
+  meaning:
+    hi: 'इंद्र ने एक वर माँगने को कहा। उसने माँगा: मेरे पुत्र काँसे की थाली में दूध-घी के साथ भात खाएँ। एक वाक्य में पति, पुत्र, गाय और अन्न सब आ गए'
+    en: Indra offered one boon. She asked that her sons eat rice with milk and ghee from bronze plates, and so got husband, sons, cattle and grain in one sentence
+  use:
+    hi: जब एक वाक्य बहुत-से काम कर दे
+    en: When one sentence does the work of many
+  example:
+    sa: वृद्धकुमारीवाक्यन्यायेन एकेन वरेण सर्वम् इच्छति
+    hi: बूढ़ी कुमारी के वचन की तरह एक ही वर में सब कुछ चाहता है
+    en: like the old maid's sentence, he wants everything in one boon
+    composed: true
+  hindi: गागर में सागर
+  readers: learned
+  tags: [writing, teaching, story]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: andha-golangula
+  text: अन्धगोलाङ्गूलन्यायः
+  literal:
+    hi: अंधा और गाय की पूँछ
+    en: the blind man and the cow's tail
+  meaning:
+    hi: धूर्त ने भटके अंधे को जवान गाय की पूँछ पकड़ाकर कहा कि यही घर पहुँचा देगी; वह काँटों में घिसटता रहा
+    en: A cheat gives a lost blind man the tail of a young cow and says it will take him home; he is dragged through thorns
+  use:
+    hi: जब कोई ग़लत राह दिखानेवाले पर भरोसा कर बैठे
+    en: When bad guidance is trusted
+  example:
+    sa: अन्धगोलाङ्गूलन्यायेन मूर्खः धूर्तम् अनुगच्छति
+    hi: गाय की पूँछ पकड़े अंधे की तरह मूर्ख धूर्त के पीछे चलता है
+    en: like the blind man holding the cow's tail, the fool follows the cheat
+    composed: true
+  hindi: ''
+  readers: learned
+  tags: [advice, argument]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: andhasyevandha
+  text: अन्धस्येवान्धलग्नस्य विनिपातः पदे पदे
+  literal:
+    hi: अंधे को पकड़े हुए अंधे की तरह पग-पग पर गिरना
+    en: like a blind man holding on to a blind man, he falls at every step
+  meaning:
+    hi: जिसका सहारा ख़ुद भटका हो, वह हर क़दम पर गिरेगा
+    en: If your support is itself lost, you fall at every step
+  use:
+    hi: जब कोई ऐसे प्रमाण या गुरु पर टिके जो ख़ुद कच्चा हो
+    en: When someone leans on an authority that is itself unsound
+  hindi: अंधा अंधे को राह दिखाए
+  readers: learned
+  tags: [argument, learning]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: dashamas-tvam
+  text: दशमस्त्वमसि
+  literal:
+    hi: दसवाँ तू ही है
+    en: you are the tenth
+  meaning:
+    hi: दस लोग नदी पार करके गिनते हैं; हर कोई अपने को छोड़कर नौ गिनता है और दसवें के लिए रोता है
+    en: Ten people cross a river and count; each leaves himself out, finds nine and weeps for the tenth
+  use:
+    hi: जब कोई वही ढूँढ़ रहा हो जो वह ख़ुद है
+    en: When one looks for what one already is
+  hindi: गोद में छोरा, नगर में ढिंढोरा
+  readers: learned
+  tags: [reflection, teaching]
+  source:
+    id: vacaspatya
+    where: entry दशम, quoting the Vedāntaparibhāṣā
+    url: https://sa.wikisource.org/wiki/वाचस्पत्यम्/दरिद्रा
+  check: checked
+
+- id: kupayantra-ghatika
+  text: कूपयन्त्रघटिकान्यायः
+  literal:
+    hi: रहट की डोलचियाँ
+    en: the pots on a well-wheel
+  meaning:
+    hi: रहट की कुछ डोलचियाँ भरी ऊपर आती हैं, कुछ ख़ाली नीचे जाती हैं
+    en: On a well-wheel some pots rise full and some go down empty
+  use:
+    hi: भाग्य के चढ़ने-उतरने की बात में
+    en: For fortunes that rise and fall
+  example:
+    sa: कूपयन्त्रघटिकान्यायेन धनम् आगच्छति गच्छति च
+    hi: रहट की डोलचियों की तरह धन आता है और जाता है
+    en: like the pots on a well-wheel, wealth comes and goes
+    composed: true
+  hindi: कभी नाव गाड़ी पर, कभी गाड़ी नाव पर
+  readers: wide
+  tags: [time, reflection, consolation]
+  source:
+    id: jacob
+    where: part 1
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: ito-vyaghrah
+  text: इतो व्याघ्र इतस्तटी
+  literal:
+    hi: इधर बाघ, उधर खड़ी चट्टान
+    en: a tiger on this side, a precipice on that
+  meaning:
+    hi: दोनों ओर ख़तरा
+    en: Danger on both sides
+  use:
+    hi: जब दोनों रास्ते बुरे हों
+    en: When both choices are bad
+  hindi: इधर कुआँ, उधर खाई
+  readers: wide
+  tags: [deciding, story]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: kara-kankana
+  text: न हि करकङ्कणदर्शनायादर्शापेक्षा
+  literal:
+    hi: हाथ का कंगन देखने को दर्पण नहीं चाहिए
+    en: no mirror is needed to see the bracelet on one's hand
+  meaning:
+    hi: जो सामने है, उसे सिद्ध नहीं करना पड़ता
+    en: What is plain needs no proof
+  use:
+    hi: जब बात अपने आप साफ़ हो
+    en: When something is plain already
+  hindi: हाथ कंगन को आरसी क्या
+  readers: wide
+  tags: [argument, speech]
+  source:
+    id: jacob
+    where: part 3
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: kshate-ksharam
+  text: क्षते क्षारम्
+  literal:
+    hi: घाव पर नमक
+    en: salt on a wound
+  meaning:
+    hi: दुख पर और दुख देना
+    en: To add a new pain to an old one
+  use:
+    hi: जब दुखी को और चोट पहुँचाई जाए
+    en: When someone already hurt is hurt again
+  example:
+    sa: क्षते क्षारं स हि ददौ पाण्डवस्य महात्मनः
+    hi: उसने महात्मा पांडव के घाव पर नमक छिड़का
+    en: he put salt on the wound of the great Pāṇḍava
+    source:
+      id: mahabharata
+      where: 7.68.14
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1045-MBh, 7, 68-7879.conllu
+  hindi: जले पर नमक
+  readers: wide
+  tags: [feeling, story, consolation]
+  source:
+    id: mahabharata
+    where: 7.68.14
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1045-MBh, 7, 68-7879.conllu
+  check: checked
+
+- id: vrshcika-bhiya
+  text: वृश्चिकभिया पलायमान आशीविषमुखे निपतितः
+  literal:
+    hi: बिच्छू से भागा और साँप के मुँह में जा गिरा
+    en: running from a scorpion, he fell into a snake's mouth
+  meaning:
+    hi: छोटी विपत्ति से बचते हुए बड़ी में जा पड़ना
+    en: To escape a small danger and meet a great one
+  use:
+    hi: जब बचने का उपाय ही बड़ा संकट बन जाए
+    en: When the escape is worse than the danger
+  hindi: आसमान से गिरा, खजूर में अटका
+  readers: wide
+  tags: [failure, story]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked
+
+- id: cintamani-kaca
+  text: चिन्तामणिं परित्यज्य काचमणिग्रहणम्
+  literal:
+    hi: चिंतामणि छोड़कर काँच उठाना
+    en: giving up the wishing jewel and taking a bit of glass
+  meaning:
+    hi: अनमोल छोड़कर मामूली चीज़ लेना
+    en: To trade something great for something small
+  use:
+    hi: जब कोई बड़ी चीज़ छोड़कर छोटी के पीछे जाए
+    en: When something great is given up for something small
+  hindi: ''
+  readers: wide
+  tags: [satire, wisdom, advice]
+  source:
+    id: jacob
+    where: part 2
+    url: https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature
+  check: checked

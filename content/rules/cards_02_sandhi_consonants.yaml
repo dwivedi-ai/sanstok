@@ -1,0 +1,1524 @@
+# Rule cards: visarga, consonants, n and s inside a word (Ashtadhyayi 7.2-7.4 in part, 8.2-8.4).
+# Source: docs/research_notes/How to write correct Sanskrit/02. In examples, "a + b = c" means: a and b are written together as c.
+- id: "7.2.115"
+  level: 5
+  title:
+    hi: 'कृ से कारक: स्वर दो क़दम ऊपर'
+    en: 'kṛ to kāraka: the vowel climbs two steps'
+  sutra: अचो ञ्णिति
+  say:
+    hi: 'कुछ प्रत्ययों के आगे धातु के आख़िरी स्वर की वृद्धि होती है: कृ (करना) से कारक (करने वाला)। बीच का छोटा
+      अ भी लम्बा हो जाता है: पठ् से पाठ।'
+    en: 'Before some endings the last vowel of the root takes vṛddhi: kṛ, do, gives kāraka, doer. A short a in the
+      middle also grows long: paṭh gives pāṭha.'
+  examples:
+    - sa: कृ + अक = कारक
+      hi: करने वाला
+      en: doer
+      source: kaumudi 7.2.115
+  sources: [kaumudi 7.2.115, kaumudi 7.2.116, whitney §235]
+  see: ["1.1.1", "7.2.117"]
+  covers: ["7.2.116"]
+
+- id: "7.2.117"
+  level: 5
+  title:
+    hi: शिव से शैव
+    en: Shiva to Shaiva
+  sutra: तद्धितेष्वचामादेः
+  say:
+    hi: 'किसी नाम से “उसका, उससे जुड़ा” वाला शब्द बने, तो अक्सर पहले स्वर की वृद्धि होती है: शिव से शैव। हिन्दी
+      के धार्मिक, दैनिक भी इसी ढंग के हैं।'
+    en: 'When a noun gives a word meaning “belonging to it”, its first vowel often takes vṛddhi: śiva gives śaiva.
+      Hindi words like dhārmik and dainik follow the same pattern.'
+  examples:
+    - sa: शिव = शैव
+      hi: शिव का भक्त
+      en: follower of Shiva
+      source: kaumudi 7.2.117
+  sources: [kaumudi 7.2.117]
+  see: ["1.1.1"]
+  covers: ["7.2.118"]
+
+- id: "7.3.84"
+  level: 4
+  title:
+    hi: 'नी से नेतुम्: अन्त का स्वर एक क़दम ऊपर'
+    en: 'nī to netum: the last vowel climbs one step'
+  sutra: सार्वधातुकार्धधातुकयोः
+  say:
+    hi: 'धातु के बाद ज़्यादातर प्रत्ययों के आगे आख़िरी इ, उ, ऋ को गुण होता है: नी से नेतुम्, भू से भवति।'
+    en: 'Before most verb endings the final i, u or ṛ of the root takes guṇa: nī gives netum, bhū gives bhavati.'
+  examples:
+    - sa: नी + तुम् = नेतुम्
+      hi: ले जाने के लिए
+      en: to lead
+      source: kaumudi 7.3.84
+  sources: [kaumudi 7.3.84, whitney §235]
+  see: ["1.1.2", "1.1.5", "7.3.86"]
+
+- id: "7.3.86"
+  level: 4
+  title:
+    hi: 'बुध् से बोधति: बीच का स्वर एक क़दम ऊपर'
+    en: 'budh to bodhati: the middle vowel climbs one step'
+  sutra: पुगन्तलघूपधस्य च
+  say:
+    hi: 'धातु के बीच में छोटा इ, उ, ऋ हो और उसके बाद एक ही व्यंजन हो, तो उसे भी गुण होता है: बुध् से बोधति। दो व्यंजन
+      हों तो नहीं: निन्द् से निन्दति।'
+    en: 'A short i, u or ṛ in the middle of a root, before a single consonant, also takes guṇa: budh gives bodhati.
+      Before two consonants it does not: nind gives nindati.'
+  examples:
+    - sa: बुध् = बोधति
+      hi: जानता है
+      en: knows
+      source: kaumudi 7.3.86
+  sources: [kaumudi 7.3.86, whitney §235]
+  see: ["7.3.84"]
+
+- id: "7.4.49"
+  level: 5
+  title:
+    hi: वस् + स्यति = वत्स्यति
+    en: vas + syati = vatsyati
+  sutra: सः स्यार्द्धधातुके
+  say:
+    hi: 'धातु स् पर ख़त्म हो और आगे स् से शुरू होने वाला प्रत्यय आए, तो धातु का स् त् बन जाता है: वस् (रहना) से
+      वत्स्यति (रहेगा)।'
+    en: 'If a root ends in s and the ending starts with s, the root''s s becomes t: vas, dwell, gives vatsyati,
+      will dwell.'
+  examples:
+    - sa: वस् + स्यति = वत्स्यति
+      hi: रहेगा
+      en: will dwell
+      source: kaumudi 7.4.49
+  sources: [kaumudi 7.4.49, whitney §167]
+  see: [tense.lrt]
+
+- id: "8.2.1"
+  level: 5
+  title:
+    hi: जो एक बार बदल गया, उसे फिर मत बदलिए
+    en: What has changed once is not changed again
+  sutra: पूर्वत्रासिद्धम्
+  say:
+    hi: 'सन्धि एक बार, क्रम से लगती है। किसी आवाज़ के गिरने से जो नया रूप बना, उस पर पहले वाले नियम दोबारा नहीं
+      लगते: अस्मै + उद्धर = अस्मा उद्धर, यहीं रुकिए।'
+    en: 'Sandhi is applied once and in order. When a sound has dropped, the earlier rules do not start again on
+      the result: asmai + uddhara = asmā uddhara, and there you stop.'
+  detail:
+    hi: पाणिनि की किताब के आख़िरी तीन हिस्से पहले के हिस्सों को “दिखते” नहीं। इसी एक सूत्र से यह बात निकलती है।
+    en: The last three quarters of Panini's book are “invisible” to everything before them. This one sutra says
+      so.
+  examples:
+    - sa: अस्मै + उद्धर = अस्मा उद्धर
+      hi: इसके लिए उठाओ
+      en: lift up for him
+      source: kashika 8.2.1
+  sources: [kashika 8.2.1, kaumudi 8.2.1]
+  see: [sandhi.gap, "8.3.19"]
+  covers: ["8.2.2"]
+
+- id: "8.2.7"
+  level: 3
+  title:
+    hi: राजन् + पुरुष = राजपुरुष
+    en: rājan + puruṣa = rājapuruṣa
+  sutra: नलोपः प्रातिपदिकान्तस्य
+  say:
+    hi: 'राजन्, आत्मन् जैसे शब्दों का आख़िरी न् समास में और भ्याम्, भिः, सु जैसी विभक्तियों से पहले गिर जाता है:
+      राजपुरुष, राजभिः।'
+    en: 'Words like rājan and ātman lose their final n in a compound and before case endings such as bhyām, bhiḥ
+      and su: rājapuruṣa, rājabhiḥ.'
+  examples:
+    - sa: राजन् + भिः = राजभिः
+      hi: राजाओं के द्वारा
+      en: by the kings
+      source: kaumudi 8.2.7
+    - sa: राजन् + पुरुष = राजपुरुष
+      hi: राजा का आदमी
+      en: the king's man
+      source: kaumudi 8.2.7
+  sources: [kaumudi 8.2.7, whitney §204]
+  see: [sandhi.compound]
+  covers: ["8.2.8"]
+
+- id: "8.2.23"
+  level: 3
+  title:
+    hi: शब्द के अन्त में एक ही व्यंजन
+    en: Only one consonant at the end
+  sutra: संयोगान्तस्य लोपः
+  say:
+    hi: 'शब्द के अन्त में दो व्यंजन आ जाएँ, तो पीछे वाला गिर जाता है: भवन्त् + स् से भवन्। र् के बाद केवल स् गिरता
+      है, इसलिए ऊर्क् (बल) में दोनों रहते हैं।'
+    en: 'If a word would end in two consonants, the last one drops: bhavant + s gives bhavan. After r only s drops,
+      so ūrk, strength, keeps both.'
+  examples:
+    - sa: भवन्त्स् = भवन्
+      hi: होता हुआ
+      en: being
+      source: whitney §150
+  sources: [kaumudi 8.2.23, kaumudi 8.2.24, whitney §150]
+  see: [sandhi.pausa, "6.1.68"]
+  covers: ["8.2.24", "8.2.29"]
+
+- id: "6.1.68"
+  level: 4
+  title:
+    hi: 'वाच् + स् : स् गिर जाता है'
+    en: 'vāc + s: the s drops'
+  sutra: हल्ङ्याब्भ्यो दीर्घात् सुतिस्यपृक्तं हल्
+  say:
+    hi: व्यंजन के बाद लगने वाला अकेला स् या त् शब्द के अन्त में नहीं टिकता। इसलिए वाच् का पहला रूप वाक् है, वाक्ष्
+      नहीं; और नदी के बाद विसर्ग नहीं लगता।
+    en: A bare s or t added after a consonant does not survive at the end of a word. So the first form of vāc is
+      vāk, not vākṣ; and nadī has no visarga.
+  examples:
+    - sa: वाच् + स् = वाक्
+      hi: वाणी
+      en: speech
+      source: whitney §150
+  sources: [kaumudi 6.1.68, whitney §150]
+  see: ["8.2.23", "8.2.30"]
+
+- id: "8.2.26"
+  level: 5
+  title:
+    hi: दो स्पर्शों के बीच का स्
+    en: s between two stops
+  sutra: झलो झलि
+  say:
+    hi: दो स्पर्श व्यंजनों (क से म तक) के बीच फँसा स् गिर जाता है। यह ज़्यादातर बीते समय के कुछ पुराने रूपों में
+      दिखता है।
+    en: An s caught between two stops drops. You see this mostly in some old past-tense forms.
+  examples:
+    - sa: असैद्धाम्
+      hi: उन दोनों ने रोका
+      en: those two warded off
+      source: kaumudi 8.2.26
+  sources: [kaumudi 8.2.26, whitney §233]
+  see: [tense.lun]
+  covers: ["8.2.25"]
+
+- id: "8.2.30"
+  level: 3
+  title:
+    hi: 'वाच् से वाक्: च, ज का क'
+    en: 'vāc to vāk: c and j become k'
+  sutra: चोः कुः
+  say:
+    hi: 'शब्द के अन्त में, और त् या स् से पहले, च् और ज् की जगह क् आता है: वाच् से वाक्, वच् + त से उक्त।'
+    en: 'At the end of a word, and before t or s, c and j turn into k: vāc gives vāk, vac + ta gives ukta.'
+  examples:
+    - sa: वाच् = वाक्
+      hi: वाणी
+      en: speech
+      source: whitney §142
+    - sa: युज् + त = युक्त
+      hi: जुड़ा हुआ
+      en: joined
+      source: whitney §219
+  sources: [kaumudi 8.2.30, whitney §217, whitney §219]
+  see: ["8.2.36", "7.3.52"]
+
+- id: "7.3.52"
+  level: 5
+  title:
+    hi: पच् से पाक
+    en: pac to pāka
+  sutra: चजोः कु घिण्ण्यतोः
+  say:
+    hi: 'कुछ प्रत्ययों से पहले भी च् का क् और ज् का ग् बनता है: पच् (पकाना) से पाक, त्यज् (छोड़ना) से त्याग। हिन्दी
+      में भी ये शब्द ऐसे ही हैं।'
+    en: 'Before some endings too, c becomes k and j becomes g: pac, cook, gives pāka; tyaj, leave, gives tyāga.'
+  examples:
+    - sa: त्यज् = त्याग
+      hi: त्याग
+      en: giving up
+      source: kaumudi 7.3.52
+  sources: [kaumudi 7.3.52, whitney §216]
+  see: ["8.2.30"]
+
+- id: "8.2.31"
+  level: 5
+  title:
+    hi: 'ह् वाली धातुएँ: लिह् से लीढ'
+    en: 'Roots in h: lih to līḍha'
+  sutra: हो ढः
+  say:
+    hi: 'धातु के अन्त का ह् व्यंजन से पहले बदल जाता है। रुह्, वह्, लिह् में ढ्: रूढ। दुह्, दह् में ग्ध्: दुग्ध,
+      दग्ध। नह् में द्: नद्ध।'
+    en: 'A final h of a root changes before a consonant. In ruh, vah, lih it gives ḍh: rūḍha. In duh, dah it gives
+      gdh: dugdha, dagdha. In nah it gives ddh: naddha.'
+  examples:
+    - sa: लिह् + त = लीढ
+      hi: चाटा हुआ
+      en: licked
+      source: kaumudi 8.2.31
+    - sa: दुह् + त = दुग्ध
+      hi: दुहा हुआ (इसी से “दूध”)
+      en: milked
+      source: kaumudi 8.2.32
+    - sa: नह् + त = नद्ध
+      hi: बँधा हुआ
+      en: tied
+      source: kaumudi 8.2.34
+  sources: [kaumudi 8.2.31, kaumudi 8.2.32, kaumudi 8.2.33, kaumudi 8.2.34, whitney §222, whitney §223]
+  see: ["8.2.40", "6.3.111", "6.3.112"]
+  covers: ["8.2.32", "8.2.33", "8.2.34"]
+
+- id: "8.2.36"
+  level: 4
+  title:
+    hi: 'इष्ट, दृष्ट: श्, छ्, ज् का ष्'
+    en: 'iṣṭa, dṛṣṭa: ś, ch, j become ṣ'
+  sutra: व्रश्चभ्रस्जसृजमृजयजराजभ्राजच्छशां षः
+  say:
+    hi: 'दृश् (देखना), प्रच्छ् (पूछना), यज् (यज्ञ करना), सृज् (रचना) जैसी धातुओं का आख़िरी व्यंजन त् से पहले ष्
+      बनता है, और फिर त् का ट्: दृष्ट, पृष्ट, इष्ट।'
+    en: 'In roots like dṛś, see, pracch, ask, yaj, sacrifice, and sṛj, create, the last consonant becomes ṣ before
+      t, and t then becomes ṭ: dṛṣṭa, pṛṣṭa, iṣṭa.'
+  examples:
+    - sa: दृश् + त = दृष्ट
+      hi: देखा हुआ
+      en: seen
+      source: whitney §218
+  sources: [kaumudi 8.2.36, whitney §218, whitney §219, whitney §220]
+  see: ["8.4.41", "8.2.30"]
+
+- id: "8.2.37"
+  level: 5
+  title:
+    hi: 'भोत्स्यते: महाप्राण पीछे खिसकता है'
+    en: 'bhotsyate: the breath moves back'
+  sutra: एकाचो बशो भष् झषन्तस्य स्ध्वोः
+  say:
+    hi: 'बुध् जैसी धातु के अन्त की “ह” वाली साँस छूट जाए, तो वह शब्द के पहले अक्षर में चली जाती है: बुध् + स्यते
+      = भोत्स्यते (जानेगा)।'
+    en: 'When a root like budh loses the breathy h-sound at its end, the first consonant picks it up: budh + syate
+      = bhotsyate, will know.'
+  examples:
+    - sa: बुध् + स्यते = भोत्स्यते
+      hi: जानेगा
+      en: will know
+      source: whitney §155
+  sources: [kashika 8.2.37, whitney §155, kaumudi 8.2.38]
+  see: ["8.2.40"]
+  covers: ["8.2.38"]
+
+- id: "8.2.39"
+  level: 2
+  title:
+    hi: वाक् + ईश = वागीश
+    en: vāk + īśa = vāgīśa
+  sutra: झलां जशोऽन्ते
+  say:
+    hi: 'शब्द के अन्त के क्, ट्, त्, प् के बाद कोई स्वर या गूँजने वाला व्यंजन आए, तो वे ग्, ड्, द्, ब् बन जाते हैं:
+      वाक् + ईश = वागीश।'
+    en: 'Final k, ṭ, t, p turn into g, ḍ, d, b before a vowel or a voiced consonant: vāk + īśa = vāgīśa.'
+  examples:
+    - sa: वाक् + ईश = वागीश
+      hi: वाणी के स्वामी
+      en: lord of speech
+      source: kaumudi 8.2.39
+    - sa: तत् + एव = तद् एव
+      hi: वही
+      en: that very thing
+      composed: true
+    - sa: चित् + रूप = चिद्रूप
+      hi: चेतना रूप
+      en: having the form of consciousness
+      source: whitney §159
+  sources: [kaumudi 8.2.39, whitney §157, whitney §159]
+  see: ["8.4.45", "8.4.55", "8.4.56"]
+
+- id: "8.2.40"
+  level: 4
+  title:
+    hi: लभ् + त = लब्ध
+    en: labh + ta = labdha
+  sutra: झषस्तथोर्धोऽधः
+  say:
+    hi: 'धातु के अन्त में घ्, ध्, भ् हो और आगे त् आए, तो साँस त् पर चली जाती है और त् का ध् बन जाता है: लभ् + त
+      = लब्ध, बुध् + त = बुद्ध।'
+    en: 'If a root ends in gh, dh or bh and t follows, the breath moves to the t, which becomes dh: labh + ta =
+      labdha, budh + ta = buddha.'
+  examples:
+    - sa: लभ् + त = लब्ध
+      hi: पाया हुआ
+      en: obtained
+      source: kashika 8.2.40
+    - sa: बुध् + त = बुद्ध
+      hi: जागा हुआ, बुद्ध
+      en: awakened
+      source: kashika 8.2.40
+  sources: [kashika 8.2.40, whitney §160]
+  see: ["8.2.31", "8.4.53", voice.ta]
+
+- id: "8.2.41"
+  level: 5
+  title:
+    hi: ष्, ढ् + स = क्ष
+    en: ṣ or ḍh + s = kṣ
+  sutra: षढोः कः सि
+  say:
+    hi: 'स् से पहले ष् और ढ् का क् बनता है, और दोनों मिलकर क्ष् दिखते हैं: रुह् + स्यति = रोक्ष्यति (चढ़ेगा)।'
+    en: 'Before s, ṣ and ḍh become k, and together they look like kṣ: ruh + syati = rokṣyati, will climb.'
+  examples:
+    - sa: रुह् + स्यति = रोक्ष्यति
+      hi: चढ़ेगा
+      en: will climb
+      source: whitney §222
+  sources: [kaumudi 8.2.41, whitney §226]
+  see: ["8.2.31", "8.3.59"]
+
+- id: "8.2.42"
+  level: 4
+  title:
+    hi: 'भिन्न, जीर्ण: त की जगह न'
+    en: 'bhinna, jīrṇa: na instead of ta'
+  sutra: रदाभ्यां निष्ठातो नः पूर्वस्य च दः
+  say:
+    hi: 'द् या र् पर ख़त्म होने वाली धातु में “हो चुका” वाला त बदलकर न हो जाता है: भिद् (तोड़ना) से भिन्न, जॄ (पुराना
+      होना) से जीर्ण।'
+    en: 'After a root ending in d or r the ending ta, “done”, becomes na: bhid, break, gives bhinna; jṝ, grow old,
+      gives jīrṇa.'
+  detail:
+    hi: 'ऐसी और भी धातुएँ हैं: ग्ला से ग्लान (थका), लू से लून (कटा), भुज् (मुड़ना) से भुग्न। कुछ में रूप एकदम अलग
+      है: शुष् से शुष्क (सूखा), पच् से पक्व (पका)।'
+    en: 'More roots do this: glā gives glāna, weary; lū gives lūna, cut; bhuj, bend, gives bhugna. Some are quite
+      irregular: śuṣ gives śuṣka, dry; pac gives pakva, cooked.'
+  examples:
+    - sa: भिद् + त = भिन्न
+      hi: टूटा हुआ, अलग
+      en: broken
+      source: kaumudi 8.2.42
+    - sa: जॄ + त = जीर्ण
+      hi: पुराना, घिसा हुआ
+      en: worn out
+      source: kaumudi 8.2.42
+  sources: [kaumudi 8.2.42, kashika 8.2.43, kashika 8.2.44, kaumudi 8.2.51, kaumudi 8.2.52, whitney §957]
+  see: [voice.ta, "8.4.1"]
+  covers: ["8.2.43", "8.2.44", "8.2.45", "8.2.46", "8.2.47", "8.2.48", "8.2.49", "8.2.50", "8.2.51", "8.2.52", "8.2.53",
+    "8.2.54", "8.2.55", "8.2.56", "8.2.57", "8.2.58", "8.2.59", "8.2.60", "8.2.61"]
+
+- id: "8.2.62"
+  level: 4
+  title:
+    hi: दिश् से दिक्, दृश् से दृक्
+    en: diś to dik, dṛś to dṛk
+  sutra: क्विन्प्रत्ययस्य कुः
+  say:
+    hi: 'दिश् (दिशा), दृश् (देखना), स्पृश् (छूना) जैसे शब्द अन्त में ट् नहीं, क् लेते हैं: दिक्।'
+    en: 'Words like diś, direction, dṛś, see, and spṛś, touch, end in k and not ṭ: dik.'
+  examples:
+    - sa: दिश् = दिक्
+      hi: दिशा
+      en: direction
+      source: whitney §218
+  sources: [kaumudi 8.2.62, whitney §218]
+  see: ["8.2.36", sandhi.pausa]
+  covers: ["8.2.63"]
+
+- id: "8.2.64"
+  level: 5
+  title:
+    hi: अन्त का म् कभी न्
+    en: Final m that turns to n
+  sutra: मो नो धातोः
+  say:
+    hi: 'कुछ धातुओं का म् शब्द के अन्त में न् हो जाता है: प्रशाम् से प्रशान् (शान्त)।'
+    en: 'The m of a few roots becomes n at the end of a word: praśām gives praśān, calm.'
+  examples:
+    - sa: प्रशाम् = प्रशान्
+      hi: शान्त
+      en: calm
+      source: whitney §143
+  sources: [kaumudi 8.2.64, whitney §143, whitney §212]
+  see: [sandhi.pausa]
+  covers: ["8.2.65"]
+
+- id: "8.2.66"
+  level: 3
+  title:
+    hi: विसर्ग असल में क्या है
+    en: What a visarga really is
+  sutra: ससजुषो रुः
+  say:
+    hi: 'शब्द के अन्त का स् पहले र् जैसा बनता है, फिर रुकने पर विसर्ग। इसीलिए गूँजने वाली आवाज़ से पहले वह र् दिखता
+      है: अग्निः + अत्र = अग्निर् अत्र।'
+    en: 'A final s first turns into a kind of r, and at a pause into visarga. That is why it shows up as r before
+      a voiced sound: agniḥ + atra = agnir atra.'
+  detail:
+    hi: यह इ, उ, ए आदि के बाद होता है। अः और आः के नियम अलग हैं।
+    en: This happens after i, u, e and so on. aḥ and āḥ have rules of their own.
+  examples:
+    - sa: अग्निः + अत्र = अग्निर् अत्र
+      hi: आग यहाँ है
+      en: the fire is here
+      source: whitney §174
+    - sa: हरिः + गच्छति = हरिर् गच्छति
+      hi: हरि जाता है
+      en: Hari goes
+      composed: true
+  sources: [kaumudi 8.2.66, whitney §174]
+  see: ["6.1.113", "6.1.114", "8.3.17", "8.3.15"]
+
+- id: "8.2.68"
+  level: 5
+  title:
+    hi: अहन् (दिन)
+    en: ahan, day
+  sutra: अहन्
+  say:
+    hi: 'अहन् (दिन) में विभक्ति से पहले अहो बनता है: अहोभ्याम्। समास में अहर् आता है: अहरहः (रोज़-रोज़)। पर रात्रि
+      के साथ अहोरात्र (दिन-रात)।'
+    en: 'ahan, day, gives aho before case endings: ahobhyām. In compounds it is ahar: aharahaḥ, day by day. But
+      with rātri it is ahorātra, day and night.'
+  examples:
+    - sa: अहरहः
+      hi: रोज़-रोज़
+      en: day after day
+      source: kaumudi 8.2.69
+  sources: [kaumudi 8.2.68, kaumudi 8.2.69, whitney §169]
+  see: [sandhi.final-r]
+  covers: ["8.2.69", "8.2.70"]
+
+- id: "8.2.72"
+  level: 5
+  title:
+    hi: विद्वस् + भ्याम् = विद्वद्भ्याम्
+    en: vidvas + bhyām = vidvadbhyām
+  sutra: वसुस्रंसुध्वंस्वनडुहां दः
+  say:
+    hi: 'विद्वस् (विद्वान) जैसे शब्दों का स् कुछ विभक्तियों से पहले द् बन जाता है: विद्वद्भ्याम्, विद्वद्भिः।'
+    en: 'The s of words like vidvas, learned, becomes d before some case endings: vidvadbhyām, vidvadbhiḥ.'
+  examples:
+    - sa: विद्वस् + भ्याम् = विद्वद्भ्याम्
+      hi: दो विद्वानों को/से
+      en: to or by two scholars
+      source: whitney §168
+  sources: [kaumudi 8.2.72, whitney §168]
+  see: ["8.2.39"]
+
+- id: "8.2.76"
+  level: 5
+  title:
+    hi: 'दीव्यति, पूर्ण: र्, व् से पहले लम्बा स्वर'
+    en: 'dīvyati, pūrṇa: a long vowel before r, v'
+  sutra: र्वोरुपधाया दीर्घ इकः
+  say:
+    hi: 'धातु के अन्त में र् या व् हो और उसके बाद व्यंजन आए, तो पहले का इ/उ लम्बा हो जाता है: दिव् से दीव्यति (जुआ
+      खेलता है)।'
+    en: 'If a root ends in r or v and a consonant follows, the i or u before it becomes long: div gives dīvyati,
+      plays dice.'
+  examples:
+    - sa: दिव् = दीव्यति
+      hi: जुआ खेलता है
+      en: plays dice
+      source: kaumudi 8.2.77
+  sources: [kaumudi 8.2.76, kaumudi 8.2.77, kaumudi 8.2.79, whitney §245]
+  see: [verb.class]
+  covers: ["8.2.77", "8.2.79"]
+
+- id: "8.2.82"
+  level: 5
+  title:
+    hi: पुकारते समय खिंचा हुआ स्वर
+    en: The stretched vowel in calling
+  sutra: वाक्यस्य टेः प्लुत उदात्तः
+  say:
+    hi: दूर से पुकारते समय आख़िरी स्वर तीन मात्रा तक खींचा जाता है। लिखने में उसके बाद ३ लगाते हैं। यह स्वर आगे
+      से नहीं जुड़ता। लिखना ज़रूरी नहीं है।
+    en: When you call someone from far away, the last vowel is stretched to three beats, written with a 3 after
+      it. It does not join what follows. Writing it is optional.
+  examples:
+    - sa: एहि कृष्ण३ अत्र
+      hi: कृष्ण, यहाँ आओ
+      en: come here, Krishna
+      source: kaumudi 6.1.125
+  sources: [kaumudi 8.2.82, kaumudi 8.2.84, kaumudi 8.2.86, whitney §138]
+  see: ["6.1.125"]
+  covers: ["8.2.83", "8.2.84", "8.2.85", "8.2.86", "8.2.106", "8.2.107", "8.2.108"]
+
+- id: "8.3.7"
+  level: 3
+  title:
+    hi: भवान् + चिनोति = भवांश्चिनोति
+    en: bhavān + cinoti = bhavāṃś cinoti
+  sutra: नश्छव्यप्रशान्
+  say:
+    hi: 'शब्द के अन्त के न् के बाद च्, ट् या त् आए, तो न् का अनुस्वार (ं) बनता है और बीच में श्, ष् या स् आता है:
+      तान् + तु = तांस् तु।'
+    en: 'When a final n meets c, ṭ or t, the n becomes ṃ and a ś, ṣ or s slips in: tān + tu = tāṃs tu.'
+  detail:
+    hi: प्रशान् इसका अपवाद है। और -आंश् च दिखे, तो समझिए कि मूल में -आन् च था।
+    en: praśān is an exception. And when you read -āṃś ca, it comes from -ān ca.
+  examples:
+    - sa: भवान् + चिनोति = भवांश् चिनोति
+      hi: आप चुनते हैं
+      en: you gather
+      source: kaumudi 8.3.7
+    - sa: भवान् + तरति = भवांस् तरति
+      hi: आप तैरते हैं
+      en: you swim across
+      source: whitney §208
+  sources: [kaumudi 8.3.7, whitney §208]
+  see: ["8.3.23", "8.4.40"]
+  covers: ["8.3.2", "8.3.4", "8.3.6", "8.3.9", "8.3.10", "8.3.12"]
+
+- id: "8.3.14"
+  level: 4
+  title:
+    hi: र् के सामने र् गिरता है
+    en: r before r drops
+  sutra: रो रि
+  say:
+    hi: 'र् के ठीक बाद र् आए, तो पहला गिर जाता है और उससे पहले का स्वर लम्बा होता है: पुनः + रमते = पुना रमते।'
+    en: 'When r meets r, the first drops and the vowel before it grows long: punaḥ + ramate = punā ramate.'
+  examples:
+    - sa: हरिः + रम्यः = हरी रम्यः
+      hi: हरि सुन्दर हैं
+      en: Hari is lovely
+      source: kaumudi 8.3.14
+  sources: [kaumudi 8.3.14, whitney §179]
+  see: ["6.3.111", "8.2.66"]
+
+- id: "8.3.15"
+  level: 1
+  title:
+    hi: रामस् से रामः
+    en: rāmas to rāmaḥ
+  sutra: खरवसानयोर्विसर्जनीयः
+  say:
+    hi: 'शब्द के अन्त का स् या र् वाक्य के अन्त में विसर्ग (ः) बन जाता है: रामः। क् और प् से पहले भी विसर्ग ही लिखते
+      हैं: कः करोति।'
+    en: 'A final s or r becomes visarga (ḥ) at the end of a sentence: rāmaḥ. Before k and p we also write ḥ: kaḥ
+      karoti.'
+  examples:
+    - sa: रामस् = रामः
+      hi: राम
+      en: Rama
+      source: kaumudi 8.3.15
+    - sa: पुनर् = पुनः
+      hi: फिर
+      en: again
+      source: whitney §144
+  sources: [kaumudi 8.3.15, whitney §144, whitney §170]
+  see: ["8.3.34", "8.3.37", script.visarga]
+
+- id: "8.3.16"
+  level: 5
+  title:
+    hi: पयःसु, पर गीर्षु
+    en: payaḥsu, but gīrṣu
+  sutra: रोः सुपि
+  say:
+    hi: 'सु (में) से पहले स् वाला अन्त विसर्ग बनता है: पयःसु। असली र् वाला अन्त र् ही रहता है: गीर्षु, चतुर्षु (चारों
+      में)।'
+    en: 'Before the ending su, in, a final s becomes visarga: payaḥsu. A true r stays r: gīrṣu, caturṣu, in four.'
+  examples:
+    - sa: चतुर् + सु = चतुर्षु
+      hi: चारों में
+      en: in four
+      source: kaumudi 8.3.16
+  sources: [kaumudi 8.3.16, whitney §165]
+  see: [sandhi.final-r, "8.3.59"]
+
+- id: "8.3.17"
+  level: 3
+  title:
+    hi: देवाः + यान्ति = देवा यान्ति
+    en: devāḥ + yānti = devā yānti
+  sutra: भोभगोअघोअपूर्वस्य योऽशि
+  say:
+    hi: 'आः के बाद कोई स्वर या गूँजने वाला व्यंजन आए, तो विसर्ग बस गिर जाता है: देवाः + इह = देवा इह। आगे के स्वर
+      से दोबारा सन्धि मत कीजिए।'
+    en: 'When āḥ meets a vowel or a voiced consonant, the ḥ simply drops: devāḥ + iha = devā iha. Do not join the
+      vowels afterwards.'
+  examples:
+    - sa: देवाः + इह = देवा इह
+      hi: देवता यहाँ हैं
+      en: the gods are here
+      source: kaumudi 8.3.19
+    - sa: देवाः + यान्ति = देवा यान्ति
+      hi: देवता जाते हैं
+      en: the gods go
+      source: kaumudi 8.3.22
+  sources: [kaumudi 8.3.17, kaumudi 8.3.22, whitney §177]
+  see: ["8.3.19", "8.3.22", sandhi.gap]
+
+- id: "8.3.19"
+  level: 3
+  title:
+    hi: 'ते आगताः = त आगताः: य्, व् का गिरना'
+    en: 'te āgatāḥ = ta āgatāḥ: y and v drop'
+  sutra: लोपः शाकल्यस्य
+  say:
+    hi: 'शब्द के अन्त में ए या ऐ के बाद अ को छोड़ कोई स्वर आए, तो बीच में बना य् प्रायः गिर जाता है: ते + आगताः
+      = त आगताः। कः + आस्ते = क आस्ते भी ऐसे ही।'
+    en: 'When a final e or ai meets a vowel other than a, the y that arises usually drops: te + āgatāḥ = ta āgatāḥ.
+      kaḥ + āste = ka āste works the same way.'
+  detail:
+    hi: 'य् रखकर तय् आगताः लिखना भी सही है। औ के बाद का व् प्रायः रखा जाता है: ताव् एव।'
+    en: 'Keeping the y, tay āgatāḥ, is also right. The v from au is usually kept: tāv eva.'
+  examples:
+    - sa: ते + आगताः = त आगताः
+      hi: वे आए
+      en: they came
+      source: kaumudi 8.3.19
+    - sa: तस्मै + अददात् = तस्मा अददात्
+      hi: उसे दिया
+      en: gave to him
+      source: whitney §133
+  sources: [kaumudi 8.3.19, kashika 8.3.18, whitney §133, whitney §134, macdonell §22]
+  see: ["6.1.78", sandhi.gap]
+  covers: ["8.3.18"]
+
+- id: "8.3.20"
+  level: 5
+  title:
+    hi: भोः
+    en: bhoḥ
+  sutra: ओतो गार्ग्यस्य
+  say:
+    hi: 'भोः (अरे!, सुनिए!) का विसर्ग स्वर और गूँजने वाले व्यंजन से पहले गिर जाता है: भो देवाः।'
+    en: 'bhoḥ, “I say!”, loses its ḥ before vowels and voiced consonants: bho devāḥ.'
+  examples:
+    - sa: भोः + अच्युत = भो अच्युत
+      hi: हे अच्युत!
+      en: O Achyuta!
+      source: kaumudi 8.3.20
+  sources: [kaumudi 8.3.20, kaumudi 8.3.22, whitney §174, macdonell §49]
+  see: ["8.3.17"]
+
+- id: "8.3.22"
+  level: 3
+  title:
+    hi: आः के बाद गूँजने वाला व्यंजन
+    en: āḥ before a voiced consonant
+  sutra: हलि सर्वेषाम्
+  say:
+    hi: 'आः के बाद ग्, द्, य्, व्, ह् जैसा गूँजने वाला व्यंजन आए, तो विसर्ग नहीं रहता: बालाः + गच्छन्ति = बाला गच्छन्ति।'
+    en: 'Before a voiced consonant such as g, d, y, v or h, āḥ loses its ḥ: bālāḥ + gacchanti = bālā gacchanti.'
+  examples:
+    - sa: देवाः + यान्ति = देवा यान्ति
+      hi: देवता जाते हैं
+      en: the gods go
+      source: kaumudi 8.3.22
+    - sa: बालाः + गच्छन्ति = बाला गच्छन्ति
+      hi: लड़के जाते हैं
+      en: the boys go
+      composed: true
+  sources: [kaumudi 8.3.22, whitney §177]
+  see: ["8.3.17", "6.1.114"]
+
+- id: "8.3.23"
+  level: 1
+  title:
+    hi: म् का अनुस्वार
+    en: m becomes ṃ
+  sutra: मोऽनुस्वारः
+  say:
+    hi: 'शब्द के अन्त का म् अगले व्यंजन से पहले अनुस्वार (ं) बन जाता है: हरिम् + वन्दे = हरिं वन्दे। स्वर से पहले
+      और वाक्य के अन्त में म् ही रहता है: अहम् अत्र, गृहम्।'
+    en: 'A final m becomes ṃ (a dot above) before a consonant: harim + vande = hariṃ vande. Before a vowel and at
+      the end of a sentence it stays m: aham atra, gṛham.'
+  examples:
+    - sa: हरिम् + वन्दे = हरिं वन्दे
+      hi: हरि को प्रणाम करता हूँ
+      en: I salute Hari
+      source: kaumudi 8.3.23
+    - sa: अहम् अत्र
+      hi: मैं यहाँ हूँ
+      en: I am here
+      composed: true
+  disputed:
+    hi: प्, ब् जैसे ओठों के व्यंजन से पहले व्हिटनी म् को वैसा ही रहने देते हैं; पाणिनि के हिसाब से दोनों ठीक हैं।
+    en: Before p, b and the like Whitney leaves m unchanged; by Panini both ways are right.
+  sources: [kaumudi 8.3.23, kashika 8.3.23, whitney §213, macdonell §42]
+  see: [script.anusvara, "8.4.59"]
+  covers: ["8.3.25", "8.3.26", "8.3.27"]
+
+- id: "8.3.24"
+  level: 4
+  title:
+    hi: शब्द के अन्दर न्, म्
+    en: n and m inside a word
+  sutra: नश्चापदान्तस्य झलि
+  say:
+    hi: 'शब्द के अन्दर न् या म् के बाद श्, ष्, स्, ह् आए, तो अनुस्वार बनता है: यशांसि (यश, बहुवचन)।'
+    en: 'Inside a word, n or m before ś, ṣ, s or h becomes ṃ: yaśāṃsi, glories.'
+  examples:
+    - sa: यशांसि
+      hi: यश (बहुवचन)
+      en: glories
+      source: whitney §204
+  sources: [kaumudi 8.3.24, whitney §204]
+  see: ["8.4.58", "8.3.23"]
+
+- id: "8.3.28"
+  level: 5
+  title:
+    hi: बीच में आने वाला ट्, त्, क्
+    en: An extra k, ṭ or t in between
+  sutra: ङ्णोः कुक्टुक् शरि
+  say:
+    hi: 'न् या ट् के बाद स् आए, तो बीच में एक त् आ सकता है: सन् सः या सन्त् सः। यह ज़रूरी नहीं है, इसलिए न लिखिए।'
+    en: 'Between a final n or ṭ and s a t may slip in: san saḥ or sant saḥ. It is optional, so leave it out.'
+  examples:
+    - sa: षट् + सन्तः = षट् सन्तः
+      hi: छह हैं
+      en: there are six
+      source: kaumudi 8.3.29
+  sources: [kaumudi 8.3.28, kaumudi 8.3.29, kaumudi 8.3.30, whitney §199, whitney §207, whitney §211]
+  see: ["8.3.31"]
+  covers: ["8.3.29", "8.3.30"]
+
+- id: "8.3.31"
+  level: 4
+  title:
+    hi: न् + श् = ञ्छ्
+    en: n + ś = ñch
+  sutra: शि तुक्
+  say:
+    hi: 'शब्द के अन्त के न् के बाद श् आए, तो आम तौर पर ञ्छ् लिखते हैं: सन् + शम्भुः = सञ् छम्भुः। सञ् शम्भुः भी
+      सही है।'
+    en: 'When a final n meets ś, the usual spelling is ñ ch: san + śambhuḥ = sañ chambhuḥ. sañ śambhuḥ is also right.'
+  examples:
+    - sa: सन् + शम्भुः = सञ् छम्भुः
+      hi: अच्छे शम्भु
+      en: the good Shambhu
+      source: kaumudi 8.3.31
+  sources: [kaumudi 8.3.31, whitney §203, macdonell §53]
+  see: ["8.4.40", "8.4.63"]
+
+- id: "8.3.32"
+  level: 3
+  title:
+    hi: छोटे स्वर के बाद ङ्, ण्, न् दुगना
+    en: ṅ, ṇ, n double after a short vowel
+  sutra: ङमो ह्रस्वादचि ङमुण्नित्यम्
+  say:
+    hi: 'शब्द के अन्त में छोटा स्वर और न् हो, और अगला शब्द स्वर से शुरू हो, तो न् दो बार लिखते हैं: सन् + अच्युतः
+      = सन्न् अच्युतः।'
+    en: 'If a word ends in a short vowel plus n and the next starts with a vowel, the n is doubled: san + acyutaḥ
+      = sann acyutaḥ.'
+  detail:
+    hi: 'लम्बे स्वर के बाद ऐसा नहीं होता: तान् अपि।'
+    en: 'After a long vowel it does not happen: tān api.'
+  examples:
+    - sa: प्रत्यङ् + आत्मा = प्रत्यङ्ङ् आत्मा
+      hi: भीतर की आत्मा
+      en: the inner self
+      source: kaumudi 8.3.32
+    - sa: सन् + अच्युतः = सन्न् अच्युतः
+      hi: होते हुए अच्युत
+      en: Achyuta, being so
+      source: kaumudi 8.3.32
+  sources: [kaumudi 8.3.32, whitney §210]
+  see: [script.doubling]
+
+- id: "8.3.33"
+  level: 5
+  title:
+    hi: किमु + उक्तम्
+    en: kim u + uktam
+  sutra: मय उञो वो वा
+  say:
+    hi: 'किम् जैसे शब्द के बाद का छोटा शब्द उ स्वर से पहले व् बन सकता है: किम्वुक्तम् या किमु उक्तम्।'
+    en: 'The little word u after kim may become v before a vowel: kimvuktam or kimu uktam.'
+  examples:
+    - sa: किमु + उक्तम् = किमु उक्तम्
+      hi: क्या कहा गया?
+      en: what was said?
+      source: kaumudi 8.3.33
+  sources: [kaumudi 8.3.33]
+  see: ["6.1.77"]
+
+- id: "8.3.34"
+  level: 2
+  title:
+    hi: विसर्ग + च, ट, त = श्, ष्, स्
+    en: ḥ before c, ṭ, t = ś, ṣ, s
+  sutra: विसर्जनीयस्य सः
+  say:
+    hi: 'विसर्ग के बाद च् आए तो श्, ट् आए तो ष्, त् आए तो स् बनता है: रामः + च = रामश् च, रामः + तत्र = रामस् तत्र।'
+    en: 'Before c the visarga becomes ś, before ṭ it becomes ṣ, before t it becomes s: rāmaḥ + ca = rāmaś ca, rāmaḥ
+      + tatra = rāmas tatra.'
+  examples:
+    - sa: रामः + चिनोति = रामश् चिनोति
+      hi: राम चुनता है
+      en: Rama gathers
+      source: kaumudi 8.3.34
+    - sa: रामः + तत्र = रामस् तत्र
+      hi: राम वहाँ है
+      en: Rama is there
+      composed: true
+  sources: [kaumudi 8.3.34, kaumudi 8.4.40, whitney §170]
+  see: ["8.4.40", "8.4.41", "8.3.15", "8.3.35"]
+
+- id: "8.3.35"
+  level: 5
+  title:
+    hi: विसर्ग + त्स, क्ष
+    en: ḥ before ts, kṣ
+  sutra: शर्परे विसर्जनीयः
+  say:
+    hi: 'अगले शब्द में त्, क्, प् के तुरन्त बाद स् या ष् हो, तो विसर्ग नहीं बदलता: कः त्सरुः।'
+    en: 'If the next word starts with t, k or p followed at once by s or ṣ, the visarga does not change: kaḥ tsaruḥ.'
+  examples:
+    - sa: कः + त्सरुः = कः त्सरुः
+      hi: कौन-सी मूठ?
+      en: which hilt?
+      source: kaumudi 8.3.35
+  sources: [kaumudi 8.3.35, whitney §173]
+  see: ["8.3.34"]
+
+- id: "8.3.36"
+  level: 3
+  title:
+    hi: विसर्ग + श, ष, स
+    en: ḥ before ś, ṣ, s
+  sutra: वा शरि
+  say:
+    hi: विसर्ग के बाद श्, ष्, स् आए, तो विसर्ग वैसा ही रह सकता है (हरिः शेते) या उसी जैसा बन सकता है (हरिश् शेते)।
+      छपी किताबों में ज़्यादातर विसर्ग मिलता है।
+    en: Before ś, ṣ or s the visarga may stay, hariḥ śete, or become the same sound, hariś śete. Printed books mostly
+      keep the visarga.
+  examples:
+    - sa: हरिः + शेते = हरिः शेते
+      hi: हरि सोते हैं
+      en: Hari sleeps
+      source: kaumudi 8.3.36
+  sources: [kaumudi 8.3.36, varttika 8.3.36, whitney §172, macdonell §43]
+  see: ["8.3.34", sandhi.optional]
+
+- id: "8.3.37"
+  level: 2
+  title:
+    hi: विसर्ग + क, ख, प, फ
+    en: ḥ before k, kh, p, ph
+  sutra: कुप्वोः ≍क≍पौ च
+  say:
+    hi: 'क्, ख्, प्, फ् से पहले विसर्ग वैसा ही रहता है: कः करोति, रामः पठति।'
+    en: 'Before k, kh, p and ph the visarga stays as it is: kaḥ karoti, rāmaḥ paṭhati.'
+  detail:
+    hi: बोलने में यहाँ विसर्ग की आवाज़ थोड़ी बदल सकती है और उसके अलग चिह्न भी हैं, पर लिखने में कोई उन्हें नहीं
+      बरतता।
+    en: In speech its sound may shift a little here, and special signs exist for that, but nobody writes them.
+  examples:
+    - sa: कः + करोति = कः करोति
+      hi: कौन करता है?
+      en: who does?
+      source: kaumudi 8.3.37
+  sources: [kaumudi 8.3.37, whitney §170]
+  see: ["8.3.15", "8.3.40", "8.3.41"]
+
+- id: "8.3.40"
+  level: 3
+  title:
+    hi: नमस्कार, पुरस्कार
+    en: namaskāra, puraskāra
+  sutra: नमस्पुरसोर्गत्योः
+  say:
+    hi: 'नमः और पुरः के बाद कृ (करना) आए, तो विसर्ग की जगह स् आता है: नमस्करोति, पुरस्करोति। नमः करोति भी चलता है।'
+    en: 'When namaḥ and puraḥ come before the root kṛ, do, the visarga turns into s: namaskaroti, puraskaroti. namaḥ
+      karoti is also possible.'
+  examples:
+    - sa: नमः + करोति = नमस्करोति
+      hi: नमस्कार करता है
+      en: salutes
+      source: kaumudi 8.3.40
+  sources: [kaumudi 8.3.40, whitney §171]
+  see: ["8.3.37", "8.3.41"]
+
+- id: "8.3.41"
+  level: 4
+  title:
+    hi: 'निष्फल, दुष्कर: निस्, दुस् का ष्'
+    en: niṣphala, duṣkara
+  sutra: इदुदुपधस्य चाप्रत्ययस्य
+  say:
+    hi: 'निस्, दुस्, बहिस्, आविस् के बाद क् या प् आए, तो विसर्ग नहीं, ष् लिखते हैं: निष्फल, दुष्कृत, आविष्कृत।'
+    en: 'When nis, dus, bahis and āvis come before k or p, we write ṣ, not visarga: niṣphala, duṣkṛta, āviṣkṛta.'
+  examples:
+    - sa: निस् + फल = निष्फल
+      hi: बेकार
+      en: fruitless
+      source: kaumudi 8.3.41
+    - sa: दुस् + कृत = दुष्कृत
+      hi: बुरा किया हुआ
+      en: badly done
+      source: kaumudi 8.3.41
+  wrong:
+    - sa: दुःकृत
+      hi: बुरा किया हुआ
+      en: badly done
+      composed: true
+  sources: [kaumudi 8.3.41, whitney §171]
+  see: ["8.3.37", "8.3.45"]
+
+- id: "8.3.42"
+  level: 5
+  title:
+    hi: 'तिरस्कार, चतुष्कोण: जहाँ दोनों चलते हैं'
+    en: 'tiraskāra and others: both ways'
+  sutra: तिरसोऽन्यतरस्याम्
+  say:
+    hi: 'तिरस् में स् या विसर्ग, दोनों ठीक हैं: तिरस्कर्ता, तिरः कर्ता। “दो बार, तीन बार” वाले द्विः, त्रिः में
+      भी: द्विष् करोति, द्विः करोति।'
+    en: 'With tiras both s and visarga are right: tiraskartā, tiraḥ kartā. So also with dviḥ, twice, and triḥ, thrice:
+      dviṣ karoti, dviḥ karoti.'
+  examples:
+    - sa: तिरः + कर्ता = तिरस्कर्ता
+      hi: तिरस्कार करने वाला
+      en: one who slights
+      source: kaumudi 8.3.42
+  sources: [kaumudi 8.3.42, kaumudi 8.3.43, kaumudi 8.3.44]
+  see: ["8.3.41"]
+  covers: ["8.3.43", "8.3.44"]
+
+- id: "8.3.45"
+  level: 4
+  title:
+    hi: समास में बचा हुआ स्
+    en: s kept inside a compound
+  sutra: नित्यं समासेऽनुत्तरपदस्थस्य
+  say:
+    hi: 'समास में क् या प् से पहले अस् वाले कुछ शब्दों का स् बना रहता है: अयस् (लोहा) + कार = अयस्कार (लोहार), यशस्
+      + कर = यशस्कर। इस्, उस् वाले शब्दों में ष् आता है: धनुष् + कपाल = धनुष्कपाल।'
+    en: 'In a compound, some words in as keep their s before k or p: ayas, iron, + kāra = ayaskāra, blacksmith.
+      Words in is and us take ṣ: dhanuṣkapāla.'
+  examples:
+    - sa: अयस् + कार = अयस्कार
+      hi: लोहार
+      en: blacksmith
+      source: kaumudi 8.3.46
+  sources: [kaumudi 8.3.45, kashika 8.3.46, kaumudi 8.3.47, kaumudi 8.3.38]
+  see: ["8.3.37", "8.3.48", sandhi.compound]
+  covers: ["8.3.38", "8.3.39", "8.3.46", "8.3.47"]
+
+- id: "8.3.48"
+  level: 5
+  title:
+    hi: भास्कर और उसके साथी
+    en: bhāskara and its companions
+  sutra: कस्कादिषु च
+  say:
+    hi: भास्कर (सूर्य), कस्कः, अयस्कान्त (चुम्बक) जैसे कुछ शब्द एक सूची में गिनाए गए हैं; इनमें स् या ष् रहता है।
+    en: A list of words, among them bhāskara, sun, kaskaḥ, and ayaskānta, magnet, always keeps s or ṣ.
+  examples:
+    - sa: भास्कर
+      hi: सूर्य
+      en: the sun
+      source: ganapatha kaskAdi
+  sources: [kaumudi 8.3.48, kashika 8.3.46, ganapatha kaskAdi]
+  see: ["8.3.45"]
+  covers: ["8.3.49", "8.3.50", "8.3.51", "8.3.52", "8.3.53", "8.3.54"]
+
+- id: "8.3.59"
+  level: 3
+  title:
+    hi: 'रामेषु: स् का ष्'
+    en: 'rāmeṣu: s becomes ṣ'
+  sutra: आदेशप्रत्यययोः
+  say:
+    hi: 'प्रत्यय के स् से ठीक पहले अ, आ को छोड़ कोई और स्वर हो, या क्, र् हो, तो स् का ष् बनता है: रामे + सु = रामेषु,
+      पर लता + सु = लतासु।'
+    en: 'If the s of an ending comes right after any vowel except a and ā, or after k or r, it becomes ṣ: rāme +
+      su = rāmeṣu, but latā + su = latāsu.'
+  detail:
+    hi: 'शब्द के बिल्कुल अन्त का स् नहीं बदलता, और शब्द के शुरू का स् भी नहीं: दधि सिञ्चति।'
+    en: 'An s at the very end or the very start of a word does not change: dadhi siñcati.'
+  examples:
+    - sa: रामे + सु = रामेषु
+      hi: रामों में
+      en: among the Ramas
+      source: kaumudi 8.3.59
+    - sa: वक् + स्यति = वक्ष्यति
+      hi: बोलेगा
+      en: will speak
+      source: kaumudi 8.3.59
+  wrong:
+    - sa: रामेसु
+      hi: रामों में
+      en: among the Ramas
+      composed: true
+  sources: [kaumudi 8.3.59, kaumudi 8.3.58, kaumudi 8.3.111, whitney §180, whitney §183]
+  see: ["8.4.1", "8.3.65"]
+  covers: ["8.3.55", "8.3.57", "8.3.58", "8.3.60", "8.3.61", "8.3.62", "8.3.110", "8.3.111", "8.3.101", "6.1.64"]
+
+- id: "8.3.65"
+  level: 4
+  title:
+    hi: 'निषेध, अभिषेक: उपसर्ग के बाद ष्'
+    en: 'niṣedha, abhiṣeka: ṣ after a prefix'
+  sutra: उपसर्गात् सुनोतिसुवतिस्यतिस्तौतिस्तोभतिस्थासेनयसेधसिचसञ्जस्वञ्जाम्
+  say:
+    hi: 'नि, वि, परि, अभि जैसे इ या उ वाले उपसर्ग के बाद कुछ धातुओं का स् ष् बन जाता है: नि + सेधति = निषेधति; अभि
+      + सिञ्चति = अभिषिञ्चति। यह गिनी हुई धातुओं में ही होता है।'
+    en: 'After a prefix ending in i or u, such as ni, vi, abhi, some roots change s to ṣ: ni + sedhati = niṣedhati,
+      abhi + siñcati = abhiṣiñcati. Only listed roots do this.'
+  examples:
+    - sa: नि + सेधति = निषेधति
+      hi: मना करता है
+      en: forbids
+      composed: true
+    - sa: अभि + सिञ्चति = अभिषिञ्चति
+      hi: अभिषेक करता है
+      en: anoints
+      composed: true
+  sources: [kaumudi 8.3.65, kaumudi 8.3.63, kaumudi 8.3.66, kaumudi 8.3.70, whitney §185]
+  see: ["8.3.59", "8.4.14"]
+  covers: ["8.3.63", "8.3.64", "8.3.66", "8.3.67", "8.3.70", "8.3.78", "8.3.71", "8.3.72", "8.3.76", "8.3.88", "8.3.114"]
+
+- id: "8.3.80"
+  level: 5
+  title:
+    hi: 'युधिष्ठिर: समास में ष्'
+    en: 'yudhiṣṭhira: ṣ in a compound'
+  sutra: समासेऽङ्गुलेः सङ्गः
+  say:
+    hi: 'कुछ गिने हुए समासों में दूसरे शब्द का स् भी ष् हो जाता है: युधि + स्थिर = युधिष्ठिर।'
+    en: 'In some listed compounds the s of the second word becomes ṣ: yudhi + sthira = yudhiṣṭhira.'
+  examples:
+    - sa: युधि + स्थिर = युधिष्ठिर
+      hi: युद्ध में स्थिर, युधिष्ठिर
+      en: firm in battle, Yudhishthira
+      source: whitney §186
+  sources: [kaumudi 8.3.80, whitney §186]
+  see: ["8.3.59"]
+  covers: ["8.3.82", "8.3.84", "8.3.95", "8.3.97", "8.3.98", "8.3.99"]
+
+- id: "8.4.1"
+  level: 2
+  title:
+    hi: 'रामेण: न् का ण्'
+    en: 'rāmeṇa: n becomes ṇ'
+  sutra: रषाभ्यां नो णः समानपदे
+  say:
+    hi: 'एक ही शब्द में पहले र्, ऋ या ष् आ चुका हो, तो बाद का न् ण् बन जाता है: राम से रामेण, पुष्प से पुष्पाणि।'
+    en: 'If r, ṛ or ṣ comes earlier in the same word, a later n becomes ṇ: rāma gives rāmeṇa, puṣpa gives puṣpāṇi.'
+  detail:
+    hi: 'बीच में च्, ट्, त् वर्ग का कोई व्यंजन, ल्, श् या स् आ जाए, तो बदलाव रुक जाता है: अर्जुनेन।'
+    en: 'If a consonant of the c, ṭ or t row, or l, ś, s stands in between, the change is blocked: arjunena.'
+  examples:
+    - sa: रामेण
+      hi: राम के द्वारा
+      en: by Rama
+      source: kaumudi 8.4.2
+    - sa: अर्जुनेन
+      hi: अर्जुन के द्वारा
+      en: by Arjuna
+      source: whitney §189
+  wrong:
+    - sa: रामेन
+      hi: राम के द्वारा
+      en: by Rama
+      composed: true
+  sources: [kaumudi 8.4.1, varttika 8.4.1, kaumudi 8.4.2, whitney §189]
+  see: ["8.4.2", "8.4.37", "8.3.59"]
+
+- id: "8.4.2"
+  level: 3
+  title:
+    hi: ण् कब रुक जाता है
+    en: What blocks ṇ
+  sutra: अट्कुप्वाङ्नुम्व्यवायेऽपि
+  say:
+    hi: 'र् और न् के बीच स्वर, य्, व्, ह्, और क-वर्ग या प-वर्ग के व्यंजन आ सकते हैं; ण् फिर भी बनता है: करण, ब्रह्मणा।
+      दूसरे व्यंजन रास्ता रोक देते हैं: अर्जुनेन, रसेन नहीं बदलते।'
+    en: 'Between r and n there may be vowels, y, v, h and consonants of the k and p rows; ṇ still appears: karaṇa,
+      brahmaṇā. Other consonants block the way: arjunena and rasena do not change.'
+  examples:
+    - sa: ब्रह्मणा
+      hi: ब्रह्मा के द्वारा
+      en: by Brahma
+      source: kaumudi 8.4.2
+    - sa: अर्जुनेन
+      hi: अर्जुन के द्वारा
+      en: by Arjuna
+      source: whitney §189
+  sources: [kaumudi 8.4.2, kashika 8.4.2, whitney §189]
+  see: ["8.4.1"]
+
+- id: "8.4.3"
+  level: 5
+  title:
+    hi: समास में ण्
+    en: ṇ across a compound
+  sutra: पूर्वपदात् संज्ञायामगः
+  say:
+    hi: 'समास में पहले शब्द का र् आम तौर पर दूसरे शब्द के न् को नहीं बदलता। कुछ नामों और गिने हुए शब्दों में बदलता
+      है: अग्रेवण, पूर्वाह्ण।'
+    en: 'In a compound the r of the first word usually does not change an n in the second. In some names and listed
+      words it does: agrevaṇa, pūrvāhṇa.'
+  detail:
+    hi: 'दूसरे शब्द की विभक्ति का न् हो, तो प्रायः दोनों ठीक हैं: माषवापेण, माषवापेन। दूसरा शब्द एक ही अक्षर का
+      हो या उसमें क-वर्ग हो, तो ण् ज़रूरी है: हरिकामेण।'
+    en: 'If the n belongs to the case ending of the second word, both are usually right: māṣavāpeṇa, māṣavāpena.
+      If the second word has one syllable or contains a k-row sound, ṇ is required: harikāmeṇa.'
+  examples:
+    - sa: पूर्वाह्ण
+      hi: दिन का पहला भाग
+      en: forenoon
+      source: kaumudi 8.4.7
+  sources: [kaumudi 8.4.3, kaumudi 8.4.7, kaumudi 8.4.11, kaumudi 8.4.13]
+  see: ["8.4.1", sandhi.compound]
+  covers: ["8.4.4", "8.4.5", "8.4.6", "8.4.7", "8.4.8", "8.4.9", "8.4.10", "8.4.11", "8.4.12", "8.4.13"]
+
+- id: "8.4.14"
+  level: 3
+  title:
+    hi: 'प्रणाम, परिणाम: उपसर्ग के बाद ण्'
+    en: 'praṇāma, pariṇāma: ṇ after a prefix'
+  sutra: उपसर्गादसमासेऽपि णोपदेशस्य
+  say:
+    hi: 'प्र, परा, परि, निर् के बाद धातु का पहला न् ण् बन जाता है: प्र + नमति = प्रणमति।'
+    en: 'After pra, parā, pari and nir, the first n of a root becomes ṇ: pra + namati = praṇamati.'
+  detail:
+    hi: 'कुछ धातुओं में ऐसा नहीं होता: प्रनृत्यति (नाचता है), प्रनष्ट (खोया हुआ)।'
+    en: 'Some roots do not do this: pranṛtyati, dances, and pranaṣṭa, lost.'
+  examples:
+    - sa: प्र + नमति = प्रणमति
+      hi: प्रणाम करता है
+      en: bows
+      source: kaumudi 8.4.14
+    - sa: परि + नीयते = परिणीयते
+      hi: ब्याही जाती है
+      en: is married
+      source: kaumudi 8.4.14
+  wrong:
+    - sa: प्रनमति
+      hi: प्रणाम करता है
+      en: bows
+      composed: true
+  sources: [kaumudi 8.4.14, kaumudi 6.1.65, whitney §192]
+  see: ["8.4.1", "8.3.65"]
+  covers: ["8.4.15", "8.4.16", "8.4.17", "8.4.18", "8.4.19", "8.4.22", "8.4.29", "8.4.30", "8.4.31", "8.4.32", "8.4.33",
+    "8.4.34", "8.4.36", "8.4.23", "6.1.65"]
+
+- id: "8.4.37"
+  level: 3
+  title:
+    hi: 'रामान्: अन्त का न् नहीं बदलता'
+    en: 'rāmān: a final n does not change'
+  sutra: पदान्तस्य
+  say:
+    hi: 'शब्द के बिल्कुल अन्त का न् कभी ण् नहीं बनता: रामान्, रामाण् नहीं। त्, द् से जुड़ा न् भी नहीं बदलता: कुर्वन्ति।'
+    en: 'An n at the very end of a word never becomes ṇ: rāmān, not rāmāṇ. An n attached to t or d does not change
+      either: kurvanti.'
+  examples:
+    - sa: रामान्
+      hi: रामों को
+      en: the Ramas (object)
+      source: kaumudi 8.4.37
+    - sa: कुर्वन्ति
+      hi: वे करते हैं
+      en: they do
+      source: kashika 8.4.58
+  wrong:
+    - sa: रामाण्
+      hi: रामों को
+      en: the Ramas (object)
+      composed: true
+  sources: [kaumudi 8.4.37, kashika 8.4.58, kaumudi 8.4.38, ganapatha kzuBnAdi]
+  see: ["8.4.1"]
+  covers: ["8.4.38", "8.4.39"]
+
+- id: "8.4.40"
+  level: 2
+  title:
+    hi: सत् + चित् = सच्चित्
+    en: sat + cit = saccit
+  sutra: स्तोः श्चुना श्चुः
+  say:
+    hi: 'त्, द्, न् या स् के पास च-वर्ग या श् आए, तो वे भी च-वर्ग के बन जाते हैं: सत् + चित् = सच्चित्, तत् + च
+      = तच् च।'
+    en: 'When t, d, n or s stands next to a c-row sound or ś, it moves to the c row: sat + cit = saccit, tat + ca
+      = tac ca.'
+  detail:
+    hi: 'शब्द के अन्दर भी: यज् + न = यज्ञ। पर श् के बाद नहीं: प्रश्न।'
+    en: 'Inside a word too: yaj + na = yajña. But not after ś: praśna.'
+  examples:
+    - sa: सत् + चित् = सच्चित्
+      hi: सत् और चित्
+      en: being and consciousness
+      source: kaumudi 8.4.40
+    - sa: रामः + चिनोति = रामश् चिनोति
+      hi: राम चुनता है
+      en: Rama gathers
+      source: kaumudi 8.4.40
+  sources: [kaumudi 8.4.40, kashika 8.4.40, kaumudi 8.4.44, whitney §199, whitney §201, whitney §202]
+  see: ["8.4.41", "8.4.60", "8.3.34"]
+  covers: ["8.4.44"]
+
+- id: "8.4.41"
+  level: 3
+  title:
+    hi: तत् + टीका = तट्टीका; इष् + त = इष्ट
+    en: tat + ṭīkā = taṭṭīkā; iṣ + ta = iṣṭa
+  sutra: ष्टुना ष्टुः
+  say:
+    hi: 'त्, द्, न् या स् के पास ट-वर्ग या ष् आए, तो वे ट-वर्ग के बन जाते हैं: इष् + त = इष्ट (चाहा हुआ)।'
+    en: 'When t, d, n or s stands next to a ṭ-row sound or ṣ, it moves to the ṭ row: iṣ + ta = iṣṭa, wished.'
+  examples:
+    - sa: तत् + टीका = तट्टीका
+      hi: उसकी टीका
+      en: its commentary
+      source: kaumudi 8.4.41
+    - sa: इष् + त = इष्ट
+      hi: चाहा हुआ
+      en: wished
+      source: kaumudi 8.4.41
+  sources: [kaumudi 8.4.41, whitney §197, whitney §199]
+  see: ["8.4.40", "8.4.42", "8.2.36"]
+
+- id: "8.4.42"
+  level: 4
+  title:
+    hi: 'षट् ते: अन्त का ट् असर नहीं डालता'
+    en: 'ṣaṭ te: a final ṭ has no effect'
+  sutra: न पदान्ताट्टोरनाम्
+  say:
+    hi: 'शब्द के अन्त का ट् अगले शब्द के त्, स् को नहीं बदलता: षट् ते, षट् सन्तः। पर षण्णाम् (छह का) और षण्णवति
+      (छियानवे) में बदलता है।'
+    en: 'A ṭ at the end of a word does not change a following t or s: ṣaṭ te, ṣaṭ santaḥ. But ṣaṇṇām, of six, and
+      ṣaṇṇavati, ninety-six, do change.'
+  examples:
+    - sa: षट् + ते = षट् ते
+      hi: वे छह
+      en: those six
+      source: kaumudi 8.4.42
+  sources: [kaumudi 8.4.42, kaumudi 8.4.43, whitney §199]
+  see: ["8.4.41"]
+  covers: ["8.4.43"]
+
+- id: "8.4.45"
+  level: 3
+  title:
+    hi: तत् + मम = तन्मम
+    en: tat + mama = tan mama
+  sutra: यरोऽनुनासिकेऽनुनासिको वा
+  say:
+    hi: 'अन्त के क्, ट्, त्, प् के बाद न् या म् आए, तो वे अपने ही वर्ग के अनुनासिक बन जाते हैं: तत् + मम = तन् मम।
+      तद् मम भी ठीक है, पर कम मिलता है।'
+    en: 'Before n or m, a final k, ṭ, t or p becomes the nasal of its own row: tat + mama = tan mama. tad mama is
+      also right but rarer.'
+  detail:
+    hi: 'मय और मात्र से पहले अनुनासिक ज़रूरी है: चिन्मय, तन्मात्र।'
+    en: 'Before maya and mātra the nasal is required: cinmaya, tanmātra.'
+  examples:
+    - sa: एतद् + मुरारि = एतन् मुरारि
+      hi: यह मुरारि
+      en: this Murari
+      source: kaumudi 8.4.45
+    - sa: चित् + मय = चिन्मय
+      hi: चेतना से भरा
+      en: made of consciousness
+      source: varttika 8.4.45
+  sources: [kaumudi 8.4.45, varttika 8.4.45, whitney §161, macdonell §33]
+  see: ["8.2.39"]
+  covers: ["1.1.8"]
+
+- id: "8.4.46"
+  level: 4
+  title:
+    hi: 'धर्म्म, आर्य्य: दुगना लिखना ज़रूरी नहीं'
+    en: 'dharmma, āryya: no need to double'
+  sutra: अचो रहाभ्यां द्वे
+  say:
+    hi: 'र् के बाद का व्यंजन दो बार लिखा जा सकता है (धर्म्म), पर आजकल की किताबें ऐसा नहीं करतीं। एक ही बार लिखिए:
+      धर्म।'
+    en: 'A consonant after r may be written double, dharmma, but modern books do not do it. Write it once: dharma.'
+  detail:
+    hi: इसी तरह तत्त्व और तत्व, कार्त्तिक और कार्तिक एक ही शब्द की दो वर्तनियाँ हैं।
+    en: In the same way tattva and tatva, kārttika and kārtika are two spellings of one word.
+  examples:
+    - sa: धर्म
+      hi: धर्म
+      en: dharma
+      composed: true
+  sources: [kaumudi 8.4.46, kaumudi 8.4.47, kaumudi 8.4.65, whitney §228, whitney §231, whitney §232]
+  see: [script.doubling]
+  covers: ["8.4.47", "8.4.50", "8.4.51", "8.4.52", "8.4.65"]
+
+- id: "8.4.53"
+  level: 4
+  title:
+    hi: लभ् + त में भ् से ब्
+    en: the bh of labh turns to b
+  sutra: झलां जश् झशि
+  say:
+    hi: 'घ्, ध्, भ् जैसे साँस वाले व्यंजन के ठीक बाद स्पर्श व्यंजन आए, तो पहले की साँस निकल जाती है: लभ् + त = लब्ध।'
+    en: 'A breathy consonant such as gh, dh or bh loses its breath right before another stop: labh + ta = labdha.'
+  examples:
+    - sa: लभ् + त = लब्ध
+      hi: पाया हुआ
+      en: obtained
+      source: kashika 8.2.40
+  sources: [kaumudi 8.4.53, kashika 8.2.40, whitney §153]
+  see: ["8.2.40", "8.4.55"]
+  covers: ["8.4.54"]
+
+- id: "8.4.55"
+  level: 3
+  title:
+    hi: तद् + करोति = तत् करोति
+    en: tad + karoti = tat karoti
+  sutra: खरि च
+  say:
+    hi: 'बिना गूँज वाले व्यंजन (क, च, ट, त, प, श, ष, स) से पहले ग्, द्, ब् का क्, त्, प् बनता है: तद् + करोति =
+      तत् करोति।'
+    en: 'Before an unvoiced consonant (k, c, ṭ, t, p, ś, ṣ, s), g, d and b become k, t and p: tad + karoti = tat
+      karoti.'
+  examples:
+    - sa: तद् + करोति = तत् करोति
+      hi: वह करता है
+      en: he does that
+      source: whitney §159
+  sources: [kaumudi 8.4.55, whitney §159]
+  see: ["8.2.39"]
+
+- id: "8.4.56"
+  level: 3
+  title:
+    hi: वाक् या वाग्
+    en: vāk or vāg
+  sutra: वाऽवसाने
+  say:
+    hi: वाक्य के अन्त में वाक् और वाग् दोनों मान्य हैं। पर लगभग सब जगह वाक्, तत् ही लिखा जाता है, वही लिखिए।
+    en: At the end of a sentence both vāk and vāg are allowed. But nearly everyone writes vāk and tat, so do the
+      same.
+  examples:
+    - sa: वाक्
+      hi: वाणी
+      en: speech
+      source: kashika 8.4.56
+  disputed:
+    hi: पाणिनि दोनों रूप देते हैं; व्हिटनी कहते हैं कि पोथियों में सदा क्, त् ही मिलता है।
+    en: Panini gives both; Whitney says the manuscripts always have the unvoiced form.
+  sources: [kashika 8.4.56, whitney §141]
+  see: [sandhi.pausa, "8.2.39"]
+  covers: ["8.4.57"]
+
+- id: "8.4.58"
+  level: 3
+  title:
+    hi: 'शान्त, अङ्कित: अपने वर्ग का अनुनासिक'
+    en: 'śānta, aṅkita: the nasal of the same row'
+  sutra: अनुस्वारस्य ययि परसवर्णः
+  say:
+    hi: 'शब्द के अन्दर अनुस्वार के बाद क से म तक का कोई व्यंजन आए, तो उसी वर्ग का अनुनासिक लिखते हैं: शान्त, अङ्कित,
+      पञ्च। हिन्दी में “शांत” चलता है, संस्कृत में शान्त लिखिए।'
+    en: 'Inside a word, before any consonant from k to m, write the nasal of the same row, not a dot: śānta, aṅkita,
+      pañca. Hindi allows शांत; in Sanskrit write śānta.'
+  examples:
+    - sa: शां + त = शान्त
+      hi: शान्त
+      en: calm
+      source: kaumudi 8.4.58
+  sources: [kaumudi 8.4.58, kashika 8.4.58, whitney §212]
+  see: [script.anusvara, "8.4.59", "8.3.24"]
+
+- id: "8.4.59"
+  level: 3
+  title:
+    hi: त्वं करोषि या त्वङ्करोषि
+    en: tvaṃ karoṣi or tvaṅ karoṣi
+  sutra: वा पदान्तस्य
+  say:
+    hi: 'दो शब्दों के बीच अनुस्वार वैसा ही रहे या अगले व्यंजन के वर्ग का अनुनासिक बने, दोनों ठीक हैं: त्वं करोषि,
+      त्वङ् करोषि। अनुस्वार वाला रूप सरल है।'
+    en: 'Between two words the dot may stay or become the nasal of the next consonant''s row. Both are right: tvaṃ
+      karoṣi, tvaṅ karoṣi. The dot is simpler.'
+  examples:
+    - sa: त्वम् + करोषि = त्वं करोषि
+      hi: तुम करते हो
+      en: you do
+      source: kaumudi 8.4.59
+  sources: [kaumudi 8.4.59, kashika 8.4.59, whitney §213, macdonell §42]
+  see: ["8.3.23", "8.4.58"]
+
+- id: "8.4.60"
+  level: 4
+  title:
+    hi: तत् + लय = तल्लय
+    en: tat + laya = tallaya
+  sutra: तोर्लि
+  say:
+    hi: 'ल् से पहले त् या द् भी ल् बन जाता है: तद् + लय = तल्लय। न् नाक वाला ल्ँ बनता है: विद्वान् + लिखति = विद्वाल्ँ
+      लिखति।'
+    en: 'Before l, t or d becomes l: tad + laya = tallaya. n becomes a nasal l: vidvān + likhati = vidvālm̐ likhati.'
+  detail:
+    hi: न् वाला बदलाव पोथियों में अक्सर छूट जाता है।
+    en: Manuscripts often skip the change of n.
+  examples:
+    - sa: तद् + लय = तल्लय
+      hi: उसमें लीन होना
+      en: merging in that
+      source: kaumudi 8.4.60
+  sources: [kaumudi 8.4.60, whitney §162, whitney §206]
+  see: ["8.4.40"]
+
+- id: "8.4.61"
+  level: 4
+  title:
+    hi: उत् + स्थान = उत्थान
+    en: ud + sthāna = utthāna
+  sutra: उदः स्थास्तम्भोः पूर्वस्य
+  say:
+    hi: 'उद् के बाद स्था (खड़ा होना) और स्तम्भ् का स् गिर जाता है: उद् + स्थान = उत्थान।'
+    en: 'After ud the roots sthā, stand, and stambh lose their s: ud + sthāna = utthāna.'
+  examples:
+    - sa: उद् + स्थान = उत्थान
+      hi: उठना
+      en: rising
+      source: kaumudi 8.4.61
+  wrong:
+    - sa: उत्स्थान
+      hi: उठना
+      en: rising
+      composed: true
+  sources: [kaumudi 8.4.61, whitney §233]
+  see: [verb.prefix]
+
+- id: "8.4.62"
+  level: 4
+  title:
+    hi: तत् + हि = तद्धि
+    en: tat + hi = taddhi
+  sutra: झयो होऽन्यतरस्याम्
+  say:
+    hi: 'अन्त के क्, ट्, त्, प् के बाद ह् आए, तो ह् की जगह उसी वर्ग का साँस वाला व्यंजन आता है: तत् + हि = तद् धि,
+      वाक् + हरि = वाग्घरि। तद् हि भी ठीक है।'
+    en: 'When a final k, ṭ, t or p meets h, the h turns into the breathy consonant of that row: tat + hi = tad dhi,
+      vāk + hari = vāgghari. tad hi is also right.'
+  examples:
+    - sa: वाक् + हरि = वाग्घरि
+      hi: वाणी के हरि
+      en: Hari of speech
+      source: kaumudi 8.4.62
+  sources: [kaumudi 8.4.62, whitney §163]
+  see: ["8.2.39"]
+
+- id: "8.4.63"
+  level: 3
+  title:
+    hi: तत् + शिव = तच्छिव
+    en: tat + śiva = tacchiva
+  sutra: शश्छोऽटि
+  say:
+    hi: 'त् के बाद श् आए, तो आम तौर पर दोनों मिलकर च्छ् बनते हैं: तत् + शिव = तच्छिव। तच्शिव भी सही है, पर किताबों
+      में च्छ् ज़्यादा है।'
+    en: 'When t meets ś, the two usually give cch: tat + śiva = tacchiva. tacśiva is also right, but books prefer
+      cch.'
+  examples:
+    - sa: तद् + शिव = तच्छिव
+      hi: वह शिव
+      en: that Shiva
+      source: kaumudi 8.4.63
+  sources: [kaumudi 8.4.63, varttika 8.4.63, whitney §203, macdonell §53]
+  see: ["8.4.40", "8.3.31"]

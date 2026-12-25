@@ -1,0 +1,232 @@
+id: C10
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **लभते**, **रोचते**, **सेवते** आप आज के अर्थ में लिखते आए हैं। अब यही क्रियाएँ भूत, भविष्य, आज्ञा और "चाहिए" में।
+
+        इनके अंत अपने अलग हैं। पर हर एक अपने जोड़ीदार से मिलता है:
+
+        | | **पठति** वाली | **लभते** वाली | |
+        |---|---|---|---|
+        | आज | **पठति**, **पठन्ति** | **लभते**, **लभन्ते** | पाता है, पाते हैं |
+        | भूत | **अपठत्**, **अपठन्** | **अलभत**, **अलभन्त** | उसे मिला, उन्हें मिला |
+        | भविष्य | **पठिष्यति**, **पठिष्यन्ति** | **लप्स्यते**, **लप्स्यन्ते** | पाएगा, पाएँगे |
+        | आज्ञा | **पठतु**, **पठन्तु** | **लभताम्**, **लभन्ताम्** | पाए, पाएँ |
+        | चाहिए | **पठेत्**, **पठेयुः** | **लभेत**, **लभेरन्** | उसे पाना चाहिए |
+
+        "मैं" और "हम":
+
+        | | मैं | हम |
+        |---|---|---|
+        | आज | **लभे** | **लभामहे** |
+        | भूत | **अलभे** | **अलभामहि** |
+        | भविष्य | **लप्स्ये** | **लप्स्यामहे** |
+        | आज्ञा | **लभै** | **लभामहै** |
+        | चाहिए | **लभेय** | **लभेमहि** |
+
+        "तुम" की आज्ञा में **-स्व** आता है: **लभस्व** = पाओ। **क्षमस्व** आप जानते ही हैं।
+
+        सबसे आम भूल: भूतकाल में हलंत लगा देना। ~~अलभत्~~ नहीं, **अलभत**। अंत का त पूरा बोला जाता है।
+      en: |
+        You have been using **लभते**, **रोचते** and **सेवते** for the present. Now the same verbs in the past, the future, the command and the "should" form.
+
+        They have endings of their own. Yet each has a partner on the other side:
+
+        | | like **पठति** | like **लभते** | |
+        |---|---|---|---|
+        | now | **पठति**, **पठन्ति** | **लभते**, **लभन्ते** | gets, get |
+        | past | **अपठत्**, **अपठन्** | **अलभत**, **अलभन्त** | got |
+        | future | **पठिष्यति**, **पठिष्यन्ति** | **लप्स्यते**, **लप्स्यन्ते** | will get |
+        | command | **पठतु**, **पठन्तु** | **लभताम्**, **लभन्ताम्** | let him, let them get |
+        | should | **पठेत्**, **पठेयुः** | **लभेत**, **लभेरन्** | should get |
+
+        "I" and "we":
+
+        | | I | we |
+        |---|---|---|
+        | now | **लभे** | **लभामहे** |
+        | past | **अलभे** | **अलभामहि** |
+        | future | **लप्स्ये** | **लप्स्यामहे** |
+        | command | **लभै** | **लभामहै** |
+        | should | **लभेय** | **लभेमहि** |
+
+        The command for "you" has **-स्व**: **लभस्व** = get. You know **क्षमस्व** already.
+
+        The commonest slip is to cut the last vowel off in the past: not ~~अलभत्~~ but **अलभत**. The final ta is spoken in full.
+  - kind: explain
+    text:
+      hi: |
+        ### इस टोली की नई क्रियाएँ
+
+        | | | भविष्य |
+        |---|---|---|
+        | **यतते** | यत्न करता है। जिसके लिए, वह चतुर्थी या सप्तमी में | **यतिष्यते** |
+        | **रमते** | रमता है, आनंद पाता है। जिसमें, वह सप्तमी में | **रंस्यते** |
+        | **वर्तते** | है, रहता है, चल रहा है | **वर्तिष्यते** |
+        | **वर्धते** | बढ़ता है | **वर्धिष्यते** |
+        | **सहते** | सहता है | **सहिष्यते** |
+        | **प्रतीक्षते** | प्रतीक्षा करता है | **प्रतीक्षिष्यते** |
+        | **लज्जते** | लजाता है | **लज्जिष्यते** |
+        | **ईक्षते** | देखता है, ध्यान से देखता है | **ईक्षिष्यते** |
+
+        **ईक्षते** का भूतकाल **ऐक्षत** है, और **प्रतीक्षते** का **प्रत्यैक्षत** = उसने प्रतीक्षा की।
+
+        **संसारः** = संसार, यह दुनिया
+
+        कौन-सी क्रिया किस टोली में है, यह अर्थ से पता नहीं चलता। हर नई क्रिया को उसके "वह" वाले रूप के साथ याद कीजिए।
+      en: |
+        ### New verbs of this family
+
+        | | | future |
+        |---|---|---|
+        | **यतते** | tries, strives. The goal stands in the dative or the locative | **यतिष्यते** |
+        | **रमते** | delights, is happy. What one delights in stands in the locative | **रंस्यते** |
+        | **वर्तते** | is, exists, goes on | **वर्तिष्यते** |
+        | **वर्धते** | grows | **वर्धिष्यते** |
+        | **सहते** | bears, endures | **सहिष्यते** |
+        | **प्रतीक्षते** | waits for | **प्रतीक्षिष्यते** |
+        | **लज्जते** | feels shy, is ashamed | **लज्जिष्यते** |
+        | **ईक्षते** | looks, observes | **ईक्षिष्यते** |
+
+        The past of **ईक्षते** is **ऐक्षत**, and that of **प्रतीक्षते** is **प्रत्यैक्षत** = waited.
+
+        **संसारः** = the world, this life
+
+        You cannot tell from the meaning which family a verb belongs to. Learn each new verb together with its "he" form.
+  - kind: table
+    text: {hi: "भूतकाल की पूरी तालिका। \"मैं\" वाले रूप में त नहीं है।", en: "The whole table of the past. Note that the \"I\" form has no t."}
+    table: {entry: laB.v1, table: lan.A.active}
+  - kind: example
+    text: {hi: "**बाल्ये** = बचपन में", en: "**बाल्ये** = in childhood"}
+    example:
+      text: "बाल्ये अहम् एकं वृक्षम् असेवे। सः प्रतिदिनम् अवर्धत। अहं तस्य फलानि प्रत्यैक्षे। अद्य मम पुत्रः तानि फलानि लभते।"
+      meaning: {hi: "बचपन में मैंने एक पेड़ की देखभाल की। वह हर दिन बढ़ता गया। मैं उसके फलों की प्रतीक्षा करता रहा, करती रही। आज मेरे बेटे को वे फल मिलते हैं।", en: "In my childhood I looked after a tree. It grew every day. I waited for its fruit. Today my son gets that fruit."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        महाभारत की एक पंक्ति। हर शब्द आपका जाना हुआ है। (**नित्यम्** = हमेशा, **सुखम्** = सुख)
+      en: |
+        A line from the Mahābhārata. You know every word of it. (**नित्यम्** = always, **सुखम्** = joy)
+    example:
+      text: "न नित्यं लभते दुःखं न नित्यं लभते सुखम्।"
+      meaning: {hi: "न दुख हमेशा मिलता है, न सुख हमेशा मिलता है।", en: "No one has sorrow for ever, and no one has joy for ever."}
+      source: {id: dcs, where: "Mahābhārata 12.26.23 (DCS: MBh, 12, 26, 23.2)"}
+  - kind: exercise
+    exercise:
+      id: C10-1
+      kind: match
+      prompt: {hi: "रूप को समय से जोड़िए।", en: "Match the form with its time."}
+      options: ["**वर्धते**|बढ़ता है · grows", "**अवर्धत**|बढ़ा · grew", "**वर्धिष्यते**|बढ़ेगा · will grow", "**वर्धताम्**|बढ़े · let it grow", "**वर्धेत**|बढ़ना चाहिए · should grow"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**अ-** आगे हो तो भूत, **-ष्य-** बीच में हो तो भविष्य।", en: "**अ-** in front means past, **-ष्य-** in the middle means future."}]
+      skills: [verb.atmanepada, tense.lan, tense.lrt, tense.lot]
+  - kind: exercise
+    exercise:
+      id: C10-2
+      kind: type_form
+      prompt: {hi: "\"उन्हें मिला, उन्होंने पाया\" एक शब्द में लिखिए।", en: "Write \"they got\" in one word."}
+      show: "लभन्ते"
+      answers: ["अलभन्त"]
+      hints: [{hi: "आगे एक अक्षर बढ़ता है, और अंत का ए अ हो जाता है।", en: "One letter comes in front, and the final e becomes a."}]
+      skills: [verb.atmanepada, tense.lan, "word:laB.v1"]
+  - kind: exercise
+    exercise:
+      id: C10-3
+      kind: type_form
+      prompt: {hi: "\"हम प्रयत्न करेंगे\" एक शब्द में लिखिए।", en: "Write \"we shall try\" in one word."}
+      show: "यतामहे"
+      answers: ["यतिष्यामहे"]
+      hints: [{hi: "धातु और अंत के बीच भविष्य का निशान रखिए। अंत वैसा ही रहता है।", en: "Put the mark of the future between root and ending. The ending stays as it is."}]
+      skills: [verb.atmanepada, tense.lrt, "word:yat.v1"]
+  - kind: exercise
+    exercise:
+      id: C10-4
+      kind: type_form
+      prompt: {hi: "\"सहो\" (एक व्यक्ति से) लिखिए।", en: "Write \"bear it\" (to one person)."}
+      show: "सहते"
+      answers: ["सहस्व"]
+      hints: [{hi: "\"क्षमा करो\" को याद कीजिए।", en: "Think of the word for \"forgive me\"."}]
+      skills: [verb.atmanepada, tense.lot, "word:sah.v1"]
+  - kind: exercise
+    exercise:
+      id: C10-5
+      kind: choose
+      prompt: {hi: "\"बच्चों को पुस्तकें मिलीं।\"", en: "\"The children got books.\""}
+      options: ["**बालकाः पुस्तकानि अलभत**", "**बालकैः पुस्तकानि अलभन्त**", "**बालकाः पुस्तकानि अलभन्त**"]
+      answers: ["2"]
+      hints: [{hi: "हिन्दी कहती है \"बच्चों को मिलीं\", संस्कृत कहती है \"बच्चों ने पाईं\"। पाने वाले कर्ता हैं और बहुत हैं।", en: "The children are the ones who get, so they are the subject, and there are many of them."}]
+      skills: [verb.atmanepada, tense.lan, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: C10-6
+      kind: fill
+      prompt: {hi: "हम कल वहाँ तुम्हारी प्रतीक्षा करेंगे। (केवल क्रिया)", en: "We shall wait for you there tomorrow. (Only the verb.)"}
+      show: "वयं श्वः तत्र त्वां ___।"
+      answers: ["प्रतीक्षिष्यामहे"]
+      hints: [{hi: "**प्रतीक्षते** से चलिए: इ-ष्य जोड़िए, फिर \"हम\" का अंत।", en: "Start from **प्रतीक्षते**: add i and ṣya, then the ending for \"we\"."}]
+      skills: [verb.atmanepada, tense.lrt, "word:prati-Ikz.v1"]
+  - kind: exercise
+    exercise:
+      id: C10-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: जो यत्न करता है, वह फल पाता है।", en: "Build the sentence: Who strives gets the fruit."}
+      options: ["लभते", "यः", "फलम्", "यतते", "सः"]
+      answers: ["यः यतते सः फलं लभते"]
+      hints: [{hi: "\"जो\" वाला भाग पहले, \"वह\" वाला बाद में।", en: "The \"who\" part first, the \"he\" part after it."}]
+      skills: ["word:yat.v1", syntax.relative, verb.atmanepada]
+  - kind: exercise
+    exercise:
+      id: C10-8
+      kind: fix
+      prompt: {hi: "एक छोटा निशान अधिक है। सुधारिए: उसे मित्र का पत्र मिला।", en: "There is one small sign too many. Repair: He got his friend's letter."}
+      show: "सः मित्रस्य पत्रम् अलभत्।"
+      answers: ["सः मित्रस्य पत्रम् अलभत", "तेन मित्रस्य पत्रं लब्धम्"]
+      hints: [{hi: "अंत का त पूरा बोलिए।", en: "Speak the final ta in full."}]
+      skills: [verb.atmanepada, tense.lan]
+  - kind: exercise
+    exercise:
+      id: C10-9
+      kind: fix
+      prompt: {hi: "क्रिया दूसरी टोली में चली गई। सुधारिए: मैं सारा दुख सहता/सहती हूँ।", en: "The verb has strayed into the other family. Repair: I bear all the sorrow."}
+      show: "अहं सर्वं दुःखं सहामि।"
+      answers: ["[अहं] सर्वं दुःखं सहे"]
+      hints: [{hi: "**लभते** के साथ \"मैं\" क्या होता है?", en: "What is the \"I\" form of **लभते**?"}]
+      skills: [verb.atmanepada, "word:sah.v1"]
+  - kind: exercise
+    exercise:
+      id: C10-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "संसारे सर्वे सुखम् इच्छन्ति, किन्तु केचित् एव यतन्ते।"
+      answers: ["hi:संसार में सब सुख चाहते हैं, पर कुछ ही लोग प्रयत्न करते हैं", "hi:दुनिया में सभी सुख चाहते हैं, लेकिन कुछ ही यत्न करते हैं", "en:In this world all want happiness, but only a few strive for it", "en:In the world everyone wishes for joy, but only some people try"]
+      hints: [{hi: "**केचित् एव** = कुछ ही।", en: "**केचित् एव** = only a few."}]
+      skills: ["word:saMsAra.n", "word:yat.v1", pron.indefinite]
+  - kind: exercise
+    exercise:
+      id: C10-11
+      kind: to_sanskrit
+      prompt: {hi: "मेहनत से ज्ञान बढ़ता है।", en: "Knowledge grows through hard work."}
+      answers: ["(परिश्रमेण/उद्यमेन/श्रमेण/प्रयत्नेन/यत्नेन/परिश्रमात्/उद्यमात्/श्रमात्/प्रयत्नात्/यत्नात्) (ज्ञानं/विद्या) वर्धते"]
+      hints: [{hi: "\"मेहनत से\": यह साधन है, अलग होना नहीं।", en: "\"Through hard work\" is the means. Nothing is being left behind."}]
+      skills: ["word:vfD.v1", case.3.s, hindi.se]
+  - kind: exercise
+    exercise:
+      id: C10-12
+      kind: to_sanskrit
+      prompt: {hi: "बच्चे नदी के किनारे खुश थे। (**रमते** का भूतकाल)", en: "The children had a happy time on the river bank. (Use the past of **रमते**.)"}
+      answers: ["बालकाः (नद्याः_तीरे/नदीतीरे) अरमन्त"]
+      hints: [{hi: "बहुत बच्चे हैं। **अलभन्त** जैसा रूप चाहिए।", en: "There are many children. You need a form like **अलभन्त**."}]
+      skills: ["word:ram.v1", verb.atmanepada, tense.lan]
+  - kind: write
+    text:
+      hi: |
+        कोई चीज़ जो धीरे-धीरे बढ़ी: एक पेड़, एक बच्चा, एक मित्रता, या आपकी संस्कृत। पहले वह कैसी थी, अब कैसी है, आगे क्या होगा? जो आपने उसके लिए सहा और जो आपको मिला, वह भी लिखिए।
+      en: |
+        Something that grew slowly: a tree, a child, a friendship, or your Sanskrit. What was it like at first, what is it like now, what will become of it? Write, too, what you bore for its sake and what you received.
+    exercise:
+      id: C10-13
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **-ते** वाली कम से कम चार क्रियाएँ हों, दो भूतकाल में और एक भविष्य में।", en: "Write six sentences. Use at least four verbs of the **-ते** family, two in the past and one in the future."}
+      skills: [verb.atmanepada, tense.lan, tense.lrt]

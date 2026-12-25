@@ -1,0 +1,422 @@
+# Rule cards: verb classes, parasmaipada and atmanepada, prefixes, made verbs.
+# Source: docs/research_notes/How to write correct Sanskrit/04 sections 1, 4, 6, 7 and 8.
+- id: verb.class
+  level: 2
+  title:
+    hi: धातुओं के दस गण
+    en: The ten classes of roots
+  say:
+    hi: 'धातु क्रिया की जड़ है: गम् (जाना), पठ् (पढ़ना)। धातु और अन्त के बीच एक छोटा टुकड़ा आता है, और उसी के हिसाब
+      से दस गण हैं: पठ् + अ + ति = पठति (पहला गण), नृत् + य + ति = नृत्यति (चौथा गण)।'
+    en: 'A root is the core of a verb: gam, go; paṭh, read. Between the root and the ending comes a small piece,
+      and by that piece roots fall into ten classes: paṭh + a + ti = paṭhati (class 1), nṛt + ya + ti = nṛtyati
+      (class 4).'
+  detail:
+    hi: 'पहला, चौथा, छठा और दसवाँ गण सबसे आसान हैं: इनका ढाँचा हर जगह एक-सा रहता है। बाक़ी में कुछ रूप भारी और कुछ
+      हल्के होते हैं: करोति, पर कुरुतः। यह बँटवारा वर्तमान, लङ्, लोट् और विधिलिङ् में ही दिखता है।'
+    en: 'Classes 1, 4, 6 and 10 are the easiest, because the stem never changes. The others switch between a strong
+      and a weak stem: karoti but kurutaḥ. The classes matter only in the present, imperfect, imperative and optative.'
+  examples:
+    - sa: पठति
+      hi: पढ़ता है
+      en: reads
+      composed: true
+    - sa: चोरः चोरयति
+      hi: चोर चुराता है।
+      en: The thief steals.
+      composed: true
+  sources: [sutrapatha 3.1.68, sutrapatha 3.1.69, sutrapatha 3.1.77, sutrapatha 3.1.25, sutrapatha 2.4.72, sutrapatha
+      2.4.75, sutrapatha 3.1.73, sutrapatha 3.1.78, sutrapatha 3.1.79, sutrapatha 3.1.81, whitney §733]
+  see: [tense.lat, "3.4.78", "3.1.68", "3.1.73"]
+  covers: ["2.4.72", "2.4.75", "3.1.25", "3.1.69", "3.1.77"]
+
+- id: "3.1.68"
+  level: 3
+  title:
+    hi: 'पहला गण: बीच में अ'
+    en: 'Class 1: a in the middle'
+  sutra: कर्तरि शप्
+  say:
+    hi: 'पहले गण में धातु और अन्त के बीच अ आता है, और धातु के स्वर को गुण होता है: भू से भवति, जि से जयति। छठे गण
+      में भी अ है, पर गुण नहीं: विश् से विशति।'
+    en: 'In class 1 an a comes between root and ending and the root vowel takes guṇa: bhū gives bhavati, ji gives
+      jayati. Class 6 also has a, but no guṇa: viś gives viśati.'
+  examples:
+    - sa: भवति
+      hi: होता है
+      en: becomes
+      source: whitney §735
+  sources: [sutrapatha 3.1.68, sutrapatha 7.3.84, sutrapatha 3.1.77, whitney §735]
+  see: [verb.class, "7.3.84"]
+
+- id: "3.1.73"
+  level: 4
+  title:
+    hi: 'बदलने वाले गण: सुनोति, सुनुतः'
+    en: 'Classes that change: sunoti, sunutaḥ'
+  sutra: स्वादिभ्यः श्नुः
+  say:
+    hi: 'पाँचवें गण में नो और नु, आठवें में ओ और उ, नवें में ना और नी आते हैं; सातवें में न धातु के भीतर घुसता है:
+      युनक्ति। एकवचन में ज़्यादातर भारी टुकड़ा, बाक़ी में हल्का: सुनोति, सुनुतः।'
+    en: 'Class 5 uses no and nu, class 8 o and u, class 9 nā and nī; class 7 puts na inside the root: yunakti. The
+      singular mostly has the strong piece, the rest the weak one: sunoti, sunutaḥ.'
+  examples:
+    - sa: सुनोति
+      hi: रस निचोड़ता है
+      en: presses out
+      source: whitney §698
+    - sa: युनक्ति
+      hi: जोड़ता है
+      en: joins
+      source: whitney §684
+    - sa: क्रीणाति
+      hi: ख़रीदता है
+      en: buys
+      source: whitney §718
+  sources: [sutrapatha 3.1.73, sutrapatha 3.1.78, sutrapatha 3.1.79, sutrapatha 3.1.81, whitney §698, whitney §684,
+    whitney §718]
+  see: [verb.class]
+  covers: ["3.1.78", "3.1.79", "3.1.81", "3.1.83", "6.4.110", "6.4.111", "6.4.112", "6.4.113"]
+
+- id: verb.pada
+  level: 2
+  title:
+    hi: 'गच्छति, पर लभते: दो ढंग'
+    en: 'gacchati but labhate: two sets of endings'
+  sutra: अनुदात्तङित आत्मनेपदम्
+  say:
+    hi: 'क्रिया के अन्त दो ढंग के हैं। परस्मैपद: -ति, -तः, -अन्ति (गच्छति)। आत्मनेपद: -ते, -एते, -अन्ते (लभते, पाता
+      है)। कौन-सी धातु किस ढंग में चलती है, यह धातु के साथ याद करना पड़ता है।'
+    en: 'Verbs have two sets of endings. Parasmaipada: -ti, -taḥ, -anti (gacchati). Ātmanepada: -te, -ete, -ante
+      (labhate, gets). Which set a root takes is learned with the root.'
+  detail:
+    hi: 'कुछ धातुएँ दोनों में चलती हैं: करोति, कुरुते। नियम कहता है कि काम का फल अपने लिए हो तो आत्मनेपद; पर साहित्य
+      में यह बँटवारा ढीला है। “किया जाता है” वाले सब रूप आत्मनेपद में ही होते हैं।'
+    en: 'Some roots take both: karoti, kurute. The rule says ātmanepada when the result is for oneself, but literature
+      is loose about it. All passive forms are ātmanepada.'
+  examples:
+    - sa: लभते
+      hi: पाता है
+      en: gets
+      composed: true
+  wrong:
+    - sa: लभति
+      hi: पाता है (ग़लत)
+      en: gets (wrong)
+      composed: true
+  sources: [sutrapatha 1.3.12, sutrapatha 1.3.13, sutrapatha 1.3.72, sutrapatha 1.3.78, kaumudi 1.3.72, whitney
+      §529]
+  see: [verb.pada-prefix, "3.4.78", voice.passive, "1.3.72"]
+  covers: ["1.3.12", "1.3.13", "1.3.62", "1.3.78"]
+
+- id: "1.3.72"
+  level: 4
+  title:
+    hi: 'अपने लिए या दूसरे के लिए: यजते, यजति'
+    en: 'For oneself or another: yajate, yajati'
+  sutra: स्वरितञितः कर्त्रभिप्राये क्रियाफले
+  say:
+    hi: 'जो धातु दोनों ढंग में चलती है, उसमें फल करने वाले को मिले तो आत्मनेपद: यजते (यजमान अपने लिए यज्ञ करता है)।
+      दूसरे के लिए करे तो परस्मैपद: यजन्ति (पुरोहित यज्ञ करते हैं)।'
+    en: 'When a root takes both sets, use ātmanepada if the result goes to the doer: yajate, the patron sacrifices
+      for himself. Use parasmaipada if it is for another: yajanti, the priests sacrifice.'
+  examples:
+    - sa: यजते
+      hi: अपने लिए यज्ञ करता है
+      en: sacrifices for himself
+      source: kaumudi 1.3.72
+  disputed:
+    hi: पुस्तकें यह नियम देती हैं, पर व्हिटनी और स्पेयर कहते हैं कि लेखक इसे कम मानते हैं। इसलिए इसे ग़लती नहीं
+      मानना चाहिए।
+    en: The grammars give this rule, but Whitney and Speijer say writers seldom keep to it. So breaking it should
+      not count as an error.
+  sources: [sutrapatha 1.3.72, kaumudi 1.3.72, sutrapatha 1.3.74, sutrapatha 1.3.77, whitney §529, speijer §317]
+  see: [verb.pada]
+  covers: ["1.3.74", "1.3.77", "1.3.76"]
+
+- id: verb.pada-prefix
+  level: 3
+  title:
+    hi: 'उपसर्ग से ढंग बदलता है: जयति, पर विजयते'
+    en: 'A prefix can change the set: jayati but vijayate'
+  say:
+    hi: 'कुछ धातुएँ अकेले परस्मैपद में चलती हैं, पर ख़ास उपसर्ग लगते ही आत्मनेपद में: जयति (जीतता है), विजयते; तिष्ठति
+      (ठहरता है), प्रतिष्ठते (चल पड़ता है); विशति, निविशते।'
+    en: 'Some roots are parasmaipada on their own, but take ātmanepada with a certain prefix: jayati, wins, vijayate;
+      tiṣṭhati, stays, pratiṣṭhate, sets out; viśati, niviśate.'
+  detail:
+    hi: 'उल्टा भी होता है: रमते (आनन्द लेता है), पर विरमति (रुकता है)। ये बातें साहित्य में भी पक्की हैं, इसलिए
+      इन्हें याद कर लेना चाहिए।'
+    en: 'It goes the other way too: ramate, enjoys, but viramati, stops. Literature keeps these firmly, so they
+      are worth learning.'
+  examples:
+    - sa: विजयते
+      hi: जीतता है
+      en: is victorious
+      source: kaumudi 1.3.19
+    - sa: विरमति
+      hi: रुकता है
+      en: stops
+      source: kaumudi 1.3.83
+  wrong:
+    - sa: विजयति
+      hi: जीतता है (ग़लत)
+      en: is victorious (wrong)
+      composed: true
+  sources: [sutrapatha 1.3.17, sutrapatha 1.3.19, sutrapatha 1.3.22, sutrapatha 1.3.29, sutrapatha 1.3.83, kaumudi
+      1.3.17, kashika 1.3.29]
+  see: [verb.pada, verb.prefix, "1.3.17", "1.3.79"]
+
+- id: "1.3.17"
+  level: 4
+  title:
+    hi: इन उपसर्गों के साथ आत्मनेपद
+    en: Ātmanepada with these prefixes
+  sutra: नेर्विशः
+  say:
+    hi: 'नि-विश् (भीतर जाना), वि-जि, परा-जि (जीतना, हारना), आ-दा (लेना), परि-क्री, वि-क्री (मज़दूरी पर रखना, बेचना),
+      सम्-, अव-, प्र-, वि-स्था (ठहरना, चल पड़ना), सम्-गम् (मिलना): इन सबमें -ते वाले रूप आते हैं।'
+    en: 'ni-viś, enter; vi-ji, parā-ji, win, lose; ā-dā, take; pari-krī, vi-krī, hire, sell; sam-, ava-, pra-, vi-sthā,
+      stay, set out; sam-gam, meet: all of these take the -te endings.'
+  detail:
+    hi: 'अर्थ से भी फ़र्क़ पड़ता है: भुङ्क्ते (खाता है), पर भुनक्ति (पालता, राज करता है)।'
+    en: 'Meaning can matter too: bhuṅkte, eats, but bhunakti, protects, rules.'
+  examples:
+    - sa: आदत्ते
+      hi: लेता है
+      en: takes
+      source: kaumudi 1.3.20
+    - sa: विक्रीणीते
+      hi: बेचता है
+      en: sells
+      source: kaumudi 1.3.18
+    - sa: संगच्छते
+      hi: मिलता है
+      en: meets
+      source: kashika 1.3.29
+  sources: [sutrapatha 1.3.17, sutrapatha 1.3.18, sutrapatha 1.3.19, sutrapatha 1.3.20, sutrapatha 1.3.22, sutrapatha
+      1.3.29, sutrapatha 1.3.66, kaumudi 1.3.17]
+  see: [verb.pada-prefix]
+  covers: ["1.3.14", "1.3.15", "1.3.16", "1.3.18", "1.3.19", "1.3.20", "1.3.21", "1.3.22", "1.3.24", "1.3.25", "1.3.26",
+    "1.3.27", "1.3.28", "1.3.29", "1.3.30", "1.3.31", "1.3.32", "1.3.33", "1.3.34", "1.3.35", "1.3.36", "1.3.37",
+    "1.3.38", "1.3.39", "1.3.40", "1.3.41", "1.3.42", "1.3.43", "1.3.44", "1.3.45", "1.3.46", "1.3.47", "1.3.48",
+    "1.3.49", "1.3.50", "1.3.51", "1.3.52", "1.3.53", "1.3.54", "1.3.56", "1.3.57", "1.3.58", "1.3.59", "1.3.61",
+    "1.3.64", "1.3.66", "1.3.73", "1.3.75", "1.3.23", "1.3.60", "1.3.63", "1.3.68"]
+
+- id: "1.3.79"
+  level: 4
+  title:
+    hi: इनमें परस्मैपद
+    en: Parasmaipada with these
+  sutra: अनुपराभ्यां कृञः
+  say:
+    hi: 'अनु-कृ (नक़ल करना), परा-कृ, अभि-क्षिप् (फेंकना), प्र-वह् (बहना), वि-रम्, आ-रम्, परि-रम् (रुकना) में -ति
+      वाले रूप आते हैं: अनुकरोति, विरमति।'
+    en: 'anu-kṛ, imitate, parā-kṛ, abhi-kṣip, throw at, pra-vah, flow, and vi-ram, ā-ram, pari-ram, stop, take the
+      -ti endings: anukaroti, viramati.'
+  detail:
+    hi: '“करवाना” वाली कुछ क्रियाएँ भी परस्मैपद में ही चलती हैं: बोधयति (समझाता है), भोजयति (खिलाता है), जनयति (पैदा
+      करता है)।'
+    en: 'Some causative verbs are always parasmaipada: bodhayati, makes understand; bhojayati, feeds; janayati,
+      produces.'
+  examples:
+    - sa: अनुकरोति
+      hi: नक़ल करता है
+      en: imitates
+      source: kaumudi 1.3.79
+  sources: [sutrapatha 1.3.79, sutrapatha 1.3.80, sutrapatha 1.3.81, sutrapatha 1.3.83, sutrapatha 1.3.86, sutrapatha
+      1.3.87, sutrapatha 1.3.88]
+  see: [verb.pada-prefix, verb.causative]
+  covers: ["1.3.80", "1.3.81", "1.3.82", "1.3.83", "1.3.84", "1.3.85", "1.3.86", "1.3.87", "1.3.88", "1.3.89", "1.3.91",
+    "1.3.92", "1.3.93"]
+
+- id: verb.prefix
+  level: 2
+  title:
+    hi: 'उपसर्ग: छोटा टुकड़ा, नया अर्थ'
+    en: 'Prefixes: a small piece, a new meaning'
+  sutra: ते प्राग्धातोः
+  say:
+    hi: 'धातु के आगे जुड़ने वाले टुकड़े को उपसर्ग कहते हैं। गच्छति (जाता है), आगच्छति (आता है), निर्गच्छति (निकलता
+      है)। अर्थ अन्दाज़े से मत निकालिए, शब्दकोश में देखिए: हरति (ले जाता है), पर विहरति (घूमता, खेलता है)।'
+    en: 'A piece put in front of a root is called a prefix. gacchati, goes; āgacchati, comes; nirgacchati, goes
+      out. Do not guess the meaning; look it up: harati, carries off, but viharati, plays, roams.'
+  detail:
+    hi: 'उपसर्ग क्रिया से चिपकाकर लिखा जाता है, अलग नहीं। गिनती के बाईस हैं: प्र, परा, अप, सम्, अनु, अव, निस्, निर्,
+      दुस्, दुर्, वि, आ, नि, अधि, अपि, अति, सु, उद्, अभि, प्रति, परि, उप। दो हों तो आ हमेशा धातु के पास रहता है:
+      प्रत्यागच्छति (लौटता है)।'
+    en: 'The prefix is written joined to the verb, not apart. There are twenty-two: pra, parā, apa, sam, anu, ava,
+      nis, nir, dus, dur, vi, ā, ni, adhi, api, ati, su, ud, abhi, prati, pari, upa. With two of them, ā always
+      stands next to the root: pratyāgacchati, returns.'
+  examples:
+    - sa: आगच्छति
+      hi: आता है
+      en: comes
+      composed: true
+    - sa: प्रत्यागच्छति
+      hi: लौटता है
+      en: returns
+      source: whitney §1080
+  sources: [sutrapatha 1.4.59, sutrapatha 1.4.80, kashika 1.4.58, whitney §1077, whitney §1080, kale §365]
+  see: [tense.augment, verb.pada-prefix, "1.4.60", voice.absolutive]
+  covers: ["1.4.80", "1.4.58", "1.4.59", "1.4.81", "1.4.82", "1.4.56", "1.4.57", "8.2.19"]
+
+- id: "1.4.60"
+  level: 4
+  title:
+    hi: उपसर्ग जैसे चलने वाले शब्द
+    en: Words that behave like prefixes
+  sutra: गतिश्च
+  say:
+    hi: 'अलम्, नमस्, पुरस्, तिरस्, आविस् जैसे कुछ शब्द कृ या भू के साथ उपसर्ग की तरह जुड़ जाते हैं: अलंकरोति (सजाता
+      है), पुरस्करोति (आगे रखता है), तिरोभवति (छिप जाता है)।'
+    en: 'Some words, such as alam, namas, puras, tiras, āvis, join kṛ or bhū like a prefix: alaṃkaroti, adorns;
+      puraskaroti, puts in front; tirobhavati, vanishes.'
+  detail:
+    hi: 'इनके साथ “करके” के लिए -य लगता है, -त्वा नहीं: अलंकृत्य। “बस करो” वाला अलम् अलग शब्द है: अलं भुक्त्वा।'
+    en: 'With them, “having done” ends in -ya, not -tvā: alaṃkṛtya. But alam, enough of, is a separate word: alaṃ
+      bhuktvā.'
+  examples:
+    - sa: अलंकृत्य
+      hi: सजाकर
+      en: having adorned
+      source: kashika 1.4.64
+  sources: [sutrapatha 1.4.60, kashika 1.4.61, kashika 1.4.64, sutrapatha 1.4.67, sutrapatha 1.4.68, sutrapatha
+      1.4.71, sutrapatha 1.4.72, kashika 1.4.74]
+  see: [verb.prefix, voice.absolutive, be.become]
+  covers: ["1.4.61", "1.4.64", "1.4.67", "1.4.68", "1.4.71", "1.4.72", "1.4.74"]
+
+- id: "5.4.50"
+  level: 4
+  title:
+    hi: 'शुक्लीकरोति: सफ़ेद कर देता है'
+    en: 'śuklīkaroti: makes white'
+  sutra: अभूततद्भावे कृभ्वस्तियोगे सम्पद्यकर्तरि च्विः
+  say:
+    hi: 'जो पहले वैसा नहीं था उसे वैसा कर देना हो, तो शब्द के अन्त के अ की जगह ई आता है और कृ या भू जुड़ता है: शुक्ल
+      से शुक्लीकरोति (सफ़ेद कर देता है), शुक्लीभवति (सफ़ेद हो जाता है)।'
+    en: 'To make something what it was not, change final a to ī and join kṛ or bhū: śukla gives śuklīkaroti, whitens,
+      and śuklībhavati, turns white.'
+  detail:
+    hi: 'पहले से सफ़ेद चीज़ के लिए शुक्लं करोति। पूरी तरह बदल जाए तो -सात्: भस्मसात् करोति (राख कर देता है)।'
+    en: 'For a state that was there already write śuklaṃ karoti. For a complete change use -sāt: bhasmasāt karoti,
+      burns to ashes.'
+  examples:
+    - sa: शुक्लीकरोति
+      hi: सफ़ेद कर देता है
+      en: whitens
+      source: kashika 5.4.50
+  sources: [sutrapatha 5.4.50, kashika 5.4.50, sutrapatha 7.4.32, sutrapatha 7.4.26, sutrapatha 5.4.52, kashika
+      5.4.54]
+  see: [be.become, "1.4.60"]
+  covers: ["7.4.26", "7.4.27", "7.4.32", "5.4.52", "5.4.54"]
+
+- id: verb.causative
+  level: 3
+  title:
+    hi: 'करवाना, भेजना, खिलाना: -अयति'
+    en: 'To have done, to send, to feed: -ayati'
+  sutra: हेतुमति च
+  say:
+    hi: '“करना” से “करवाना” बनाने के लिए धातु में -अय- जोड़ते हैं और बीच का स्वर बढ़ाते हैं: करोति से कारयति (करवाता
+      है), गच्छति से गमयति (भेजता है), तिष्ठति से स्थापयति (खड़ा करता है)।'
+    en: 'To turn “do” into “have done”, add -aya- to the root and strengthen the vowel: karoti gives kārayati, has
+      done; gacchati gives gamayati, makes go; tiṣṭhati gives sthāpayati, makes stand.'
+  detail:
+    hi: 'करने वाले की विभक्ति क्रिया पर निर्भर है: जाना, जानना, खाना जैसी क्रियाओं में द्वितीया, बाक़ी में तृतीया।'
+    en: 'The case of the person made to act depends on the verb: accusative with going, knowing, eating and the
+      like, instrumental with the rest.'
+  examples:
+    - sa: गमयति माणवकं ग्रामम्
+      hi: लड़के को गाँव भेजता है।
+      en: He sends the boy to the village.
+      source: kashika 1.4.52
+  sources: [sutrapatha 3.1.26, whitney §1041, whitney §1042, sutrapatha 7.2.115, sutrapatha 7.3.86, sutrapatha 7.3.36,
+    sutrapatha 6.4.92]
+  see: ["1.4.52", "1.4.53", "1.4.55", "7.2.115", "7.3.86"]
+  covers: ["3.1.26", "6.4.92", "7.3.36"]
+
+- id: verb.desiderative
+  level: 4
+  title:
+    hi: 'करना चाहता है: चिकीर्षति'
+    en: 'Wants to do: cikīrṣati'
+  sutra: धातोः कर्मणः समानकर्तृकादिच्छायां वा
+  say:
+    hi: '“करना चाहता है” को एक ही क्रिया में कह सकते हैं: चिकीर्षति। आसान रास्ता कर्तुम् इच्छति है, और वही ज़्यादा
+      साफ़ है। इससे बने शब्द ख़ूब चलते हैं: जिज्ञासा (जानने की इच्छा), पिपासा (प्यास)।'
+    en: '“Wants to do” can be one verb: cikīrṣati. The easy way is kartum icchati, and it is clearer. Nouns made
+      from it are common: jijñāsā, wish to know; pipāsā, thirst.'
+  detail:
+    hi: 'कुछ में इच्छा का अर्थ नहीं रहा: जुगुप्सते (घृणा करता है), तितिक्षते (सहता है), मीमांसते (विचार करता है)।'
+    en: 'Some have lost the idea of wishing: jugupsate, shrinks from; titikṣate, endures; mīmāṃsate, considers.'
+  examples:
+    - sa: चिकीर्षति
+      hi: करना चाहता है
+      en: wants to do
+      source: kashika 3.1.7
+  sources: [kashika 3.1.7, sutrapatha 3.1.5, sutrapatha 3.1.6, whitney §1026, speijer §304]
+  see: [voice.infinitive]
+  covers: ["3.1.7", "3.1.5", "3.1.6", "7.4.54", "7.4.55", "7.4.57", "7.4.58", "7.4.79"]
+
+- id: verb.intensive
+  level: 5
+  title:
+    hi: बार-बार या बहुत ज़ोर से
+    en: Again and again, or very hard
+  sutra: धातोरेकाचो हलादेः क्रियासमभिहारे यङ्
+  say:
+    hi: पापच्यते (बार-बार पकाता है), देदीप्यते (ख़ूब चमकता है) जैसे रूप बार-बार या ज़ोर से होने की बात कहते हैं।
+      ये बहुत कम मिलते हैं। लिखने में पुनः पुनः पचति बेहतर है।
+    en: Forms like pāpacyate, cooks again and again, and dedīpyate, shines brightly, tell of repeated or intense
+      action. They are rare. In writing prefer punaḥ punaḥ pacati.
+  examples:
+    - sa: देदीप्यते
+      hi: ख़ूब चमकता है
+      en: shines brightly
+      source: kashika 3.1.22
+  sources: [kashika 3.1.22, sutrapatha 3.1.23, whitney §1001, speijer §306]
+  see: [verb.desiderative]
+  covers: ["3.1.22", "3.1.23", "7.4.82", "7.4.83", "2.4.74"]
+
+- id: verb.denominative
+  level: 5
+  title:
+    hi: नाम से बनी क्रिया
+    en: A verb made from a noun
+  sutra: सुप आत्मनः क्यच्
+  say:
+    hi: 'कुछ क्रियाएँ धातु से नहीं, नाम से बनती हैं: नमस् (नमस्कार) से नमस्यति (नमस्कार करता है), पुत्र से पुत्रीयति
+      (पुत्र चाहता है), शब्द से शब्दायते (आवाज़ करता है)।'
+    en: 'Some verbs come from a noun, not a root: namas, bow, gives namasyati, honours; putra, son, gives putrīyati,
+      wishes for a son; śabda, sound, gives śabdāyate, makes a noise.'
+  examples:
+    - sa: नमस्यति
+      hi: नमस्कार करता है
+      en: honours
+      source: kaumudi 3.1.19
+  sources: [sutrapatha 3.1.8, sutrapatha 3.1.10, sutrapatha 3.1.11, sutrapatha 3.1.17, sutrapatha 3.1.19, whitney
+      §1053]
+  see: [verb.causative]
+  covers: ["3.1.8", "3.1.9", "3.1.10", "3.1.11", "3.1.12", "3.1.15", "3.1.17", "3.1.19", "3.1.21"]
+
+- id: verb.polite
+  level: 2
+  title:
+    hi: '“आइए, सुनिए”: आदर से कहना'
+    en: '“Please come, please listen”: asking politely'
+  say:
+    hi: 'सीधी आज्ञा: गच्छ (जा)। आदर से: गच्छतु भवान् (आप जाइए)। और भी विनय से, करने वाले का नाम लिए बिना: गम्यताम्
+      (पधारिए), श्रूयताम् (सुनिए), आस्यताम् (बैठिए)।'
+    en: 'A plain order: gaccha, go. Polite: gacchatu bhavān, please go. More polite, without naming the person:
+      gamyatām, please go; śrūyatām, please listen; āsyatām, please sit.'
+  detail:
+    hi: श्रोतुम् अर्हसि (आप सुनने की कृपा करें) भी आदर का ढंग है।
+    en: śrotum arhasi, you might kindly listen, is another polite pattern.
+  examples:
+    - sa: श्रूयताम्
+      hi: सुनिए।
+      en: Please listen.
+      source: speijer §349
+  sources: [speijer §349, speijer §350, kale §944, kashika 3.3.163]
+  see: [tense.lot, agree.bhavat, voice.passive, voice.impersonal]

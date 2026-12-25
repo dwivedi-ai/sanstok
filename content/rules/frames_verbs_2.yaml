@@ -1,0 +1,1583 @@
+# Case frames of verbs, part 2: giving, trading, speaking, asking, teaching, greeting.
+# Source: docs/research_notes/How to write correct Sanskrit/06, section 4. Active voice; the subject is added by the program.
+- id: dA.v3
+  means:
+    hi: देना
+    en: to give
+  rules: ["1.4.32", "2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+      note:
+        hi: 'हिन्दी में भी “को”: पर यहाँ “को” का अर्थ चतुर्थी है'
+        en: the receiver is always safe in the dative
+    - role: recipient
+      cases: [6, 7]
+      ask: to_whom
+      status: attested
+      note:
+        hi: साहित्य में षष्ठी बहुत मिलती है; आप्टे इसे न अपनाने को कहते हैं
+        en: the genitive is common in literature; Apte advises against copying it
+  passive: [0]
+  examples:
+    - sa: उपाध्यायाय गां ददाति
+      hi: गुरु को गाय देता है
+      en: gives a cow to the teacher
+      source: kashika 1.4.32
+  sources: [kashika 1.4.32, kale §819, speijer §60]
+
+- id: dA.v1
+  means:
+    hi: देना (यच्छति)
+    en: to give (yacchati)
+  rules: ["1.4.32", "2.3.13", "7.3.78"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+      note:
+        hi: 'हिन्दी में भी “को”: पर यहाँ “को” का अर्थ चतुर्थी है'
+        en: the receiver is always safe in the dative
+    - role: recipient
+      cases: [6, 7]
+      ask: to_whom
+      status: attested
+      note:
+        hi: साहित्य में षष्ठी मिलती है; आप्टे इसे न अपनाने को कहते हैं
+        en: the genitive is met in literature; Apte advises against copying it
+  passive: [0]
+  examples:
+    - sa: बालकाय पुस्तकं यच्छति
+      hi: लड़के को पुस्तक देता है
+      en: gives a book to the boy
+      composed: true
+  sources: [kashika 1.4.32, speijer §60]
+
+- id: pra-yam.v1
+  means:
+    hi: देना, सौंपना
+    en: to give, to hand over
+  rules: ["1.4.32", "2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  sources: [speijer §132, kashika 1.4.32]
+
+- id: prati-yam.v1
+  means:
+    hi: बदले में देना
+    en: to give in exchange
+  rules: ["2.3.11"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके बदले में?
+        en: in exchange for what?
+      status: rule
+      note:
+        hi: साथ में प्रति
+        en: with prati
+  passive: [0]
+  examples:
+    - sa: तिलेभ्यः प्रति यच्छति माषान्
+      hi: तिल के बदले उड़द देता है
+      en: gives beans in exchange for sesame
+      source: kaumudi 2.3.11
+  sources: [kashika 2.3.11]
+
+- id: f.v1
+  same: [f.v3]
+  means:
+    hi: सौंपना, अर्पण करना
+    en: to hand over, to offer
+  derived: causative
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  sources: [speijer §132]
+
+- id: A-ruh.v1
+  means:
+    hi: ऊपर रखना, (किसी पर) भार सौंपना
+    en: to place on, to entrust
+  derived: causative
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: on_whom
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: मन्त्रिणि राज्यभारम् आरोप्य
+      hi: मन्त्री पर राज्य का भार रखकर
+      en: having entrusted the burden of the kingdom to the minister
+      source: apte §97
+  sources: [apte §97]
+
+- id: vi-tF.v1
+  means:
+    hi: देना, बाँटना
+    en: to bestow, to impart
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [7, 4]
+      ask: to_whom
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: वितरति गुरुः प्राज्ञे विद्याम्
+      hi: गुरु बुद्धिमान को विद्या देता है
+      en: a teacher imparts knowledge to the clever
+      source: apte §97
+  sources: [apte §97]
+
+- id: ni-as.v4
+  means:
+    hi: रखना, सौंपना
+    en: to put, to entrust
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: on_whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: [apte §97, speijer §134]
+
+- id: ni-DA.v3
+  means:
+    hi: रखना
+    en: to put, to place
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: तत्रैव भिक्षापात्रे निधाय
+      hi: उसी भिक्षापात्र में रखकर
+      en: putting it in that very begging bowl
+      source: speijer §134
+  sources: [speijer §134]
+
+- id: Df.v1#owe
+  same: [Df.v10]
+  means:
+    hi: (किसी का) ऋणी होना, उधार रखना
+    en: to owe
+  derived: causative
+  rules: ["1.4.35"]
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: कितना, क्या?
+        en: how much, what?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसका उधार है?
+        en: to whom does one owe it?
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: देवदत्ताय शतं धारयति
+      hi: देवदत्त के सौ (रुपये) उधार रखता है
+      en: owes Devadatta a hundred
+      source: kashika 1.4.35
+  sources: [kashika 1.4.35, apte §62]
+
+- id: Df.v1#hold
+  means:
+    hi: धारण करना, उठाए रखना
+    en: to hold, to carry
+  derived: causative
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3, 7]
+      ask:
+        hi: किससे, किस पर?
+        en: with what, on what?
+      status: rule
+  passive: [0]
+  sources: [apte §62]
+
+- id: prati-Sru.v1
+  same: [A-Sru.v1]
+  means:
+    hi: वचन देना
+    en: to promise
+  rules: ["1.4.40"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: विप्राय गां प्रतिशृणोति
+      hi: ब्राह्मण को गाय देने का वचन देता है
+      en: promises the brahmin a cow
+      source: kaumudi 1.4.40
+  sources: [kaumudi 1.4.40, apte §64]
+
+- id: prati-jYA.v9
+  means:
+    hi: प्रतिज्ञा करना
+    en: to promise, to vow
+  frames:
+    - role: recipient
+      cases: [4, 7]
+      ask: to_whom
+      status: rule
+    - role: other
+      cases: [4]
+      ask: to_do
+      status: rule
+    - role: object
+      cases: [2]
+      ask: what
+      status: attested
+  examples:
+    - sa: तेभ्यः प्रतिज्ञाय नलः
+      hi: उनसे प्रतिज्ञा करके नल
+      en: Nala, having promised them
+      source: speijer §81
+  sources: [speijer §81, speijer §145, speijer §90, dcs accusative in 46 of 71 short lines]
+
+- id: krI.v9
+  means:
+    hi: ख़रीदना
+    en: to buy
+  rules: ["2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: at_price
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+      note:
+        hi: व्यक्ति के साथ प्रायः षष्ठी + सकाशात्
+        en: with a person, usually the genitive + sakāśāt
+  passive: [0]
+  examples:
+    - sa: कियता मूल्येन क्रीतं पुस्तकम्
+      hi: किताब कितने में ख़रीदी?
+      en: at what price was the book bought?
+      source: apte §51
+  sources: [apte §51, kashika 2.3.18, speijer §189]
+
+- id: vi-krI.v9
+  means:
+    hi: बेचना
+    en: to sell
+  pada: A
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [7]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: शरीरं विक्रीय धनवति
+      hi: धनी के हाथ अपना शरीर बेचकर
+      en: having sold oneself to a rich man
+      source: speijer §145
+  sources: [speijer §82, speijer §145]
+
+- id: pari-krI.v9
+  means:
+    hi: मज़दूरी पर रखना
+    en: to hire for wages
+  pada: A
+  rules: ["1.4.44"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3, 4]
+      ask: at_price
+      status: rule
+  passive: [0]
+  examples:
+    - sa: शतेन परिक्रीतः
+      hi: सौ में मज़दूरी पर रखा हुआ
+      en: hired for a hundred
+      source: kashika 1.4.44
+  sources: [kashika 1.4.44]
+
+- id: paR.v1
+  means:
+    hi: दाँव पर लगाना, सौदा करना
+    en: to stake, to deal in
+  rules: ["2.3.57"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+      note:
+        hi: साहित्य में द्वितीया अधिक मिलती है
+        en: the accusative is commoner in literature
+    - role: object
+      cases: [6]
+      ask: what
+      status: rule
+  passive: [0]
+  examples:
+    - sa: शतस्य पणते
+      hi: सौ दाँव पर लगाता है
+      en: stakes a hundred
+      source: kashika 2.3.57
+  sources: [kashika 2.3.57, apte §119]
+
+- id: vi-ava-hf.v1#stake
+  means:
+    hi: दाँव लगाना, लेन-देन करना
+    en: to stake, to trade in
+  rules: ["2.3.57"]
+  frames:
+    - role: object
+      cases: [6]
+      ask:
+        hi: कितने का?
+        en: how much?
+      required: true
+      status: rule
+  examples:
+    - sa: शतस्य व्यवहरति
+      hi: सौ का लेन-देन करता है
+      en: deals in a hundred
+      source: kashika 2.3.57
+  sources: [kashika 2.3.57]
+
+- id: vi-ava-hf.v1
+  means:
+    hi: (किसी से) बर्ताव करना
+    en: to deal with, to behave towards
+  frames:
+    - role: other
+      cases: [7]
+      ask: toward_whom
+      required: true
+      status: rule
+    - role: other
+      cases: [3]
+      ask: how
+      status: rule
+  sources: [apte §93]
+
+- id: div.v4
+  means:
+    hi: (पासे) खेलना
+    en: to play dice
+  rules: ["1.4.43", "2.3.58"]
+  frames:
+    - role: instrument
+      cases: [3, 2]
+      ask: with_what
+      status: rule
+    - role: object
+      cases: [6]
+      ask:
+        hi: क्या दाँव पर?
+        en: staking what?
+      status: rule
+  examples:
+    - sa: अक्षैर् दीव्यति
+      hi: पासों से खेलता है
+      en: plays with dice
+      source: kashika 1.4.43
+    - sa: अक्षान् दीव्यति
+      hi: पासे खेलता है
+      en: plays dice
+      source: kashika 1.4.43
+    - sa: शतस्य दीव्यति
+      hi: सौ दाँव पर लगाता है
+      en: stakes a hundred
+      source: kashika 2.3.58
+  sources: [kashika 1.4.43, kashika 2.3.58, kashika 2.3.59]
+
+- id: yaj.v1
+  means:
+    hi: (देवता के लिए) यज्ञ करना
+    en: to sacrifice to, to worship
+  rules: ["1.4.32"]
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: किस देवता का?
+        en: which deity?
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किस चीज़ से?
+        en: with what offering?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: पशुना रुद्रं यजते
+      hi: पशु से रुद्र का यज्ञ करता है
+      en: worships Rudra with a sacrificial animal
+      source: kashika 1.4.32
+  sources: [kashika 1.4.32, apte §60]
+
+- id: hu.v3
+  means:
+    hi: हवन करना
+    en: to offer into the fire
+  rules: ["2.3.3", "2.3.36"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask:
+        hi: किसमें (आग में)?
+        en: into what (the fire)?
+      status: rule
+  passive: [0]
+  sources: [kashika 2.3.3, kashika 2.3.36, dcs locative in 360 of 1157 short lines]
+
+- id: grah.v9
+  means:
+    hi: लेना, पकड़ना
+    en: to take, to seize
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+    - role: place
+      cases: [7]
+      ask:
+        hi: कहाँ से पकड़कर?
+        en: by which part?
+      status: rule
+      note:
+        hi: बाल पकड़कर = केशेषु गृहीत्वा
+        en: seizing by the hair is keśeṣu gṛhītvā
+    - role: instrument
+      cases: [3]
+      ask: at_price
+      status: rule
+  passive: [0]
+  examples:
+    - sa: गृह्णीयात् साधुतः
+      hi: सज्जन से ले
+      en: one should accept from a good man
+      source: speijer §95
+    - sa: केशेषु गृहीत्वा
+      hi: बाल पकड़कर
+      en: seizing by the hair
+      source: apte §97
+  sources: [speijer §95, apte §97, speijer §126]
+
+- id: prati-grah.v9
+  means:
+    hi: (दान) लेना, स्वीकार करना
+    en: to accept
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+    - role: source
+      cases: [6]
+      ask: from_whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: राज्ञः प्रतिगृह्णाति
+      hi: राजा से (दान) लेता है
+      en: accepts from the king
+      source: speijer §126
+  sources: [speijer §126]
+
+- id: A-dA.v3
+  means:
+    hi: लेना
+    en: to take
+  pada: A
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  passive: [0]
+  sources: [speijer §95]
+
+- id: ava-Ap.v5
+  means:
+    hi: पाना
+    en: to obtain
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  passive: [0]
+  examples:
+    - sa: मया चैतान्य् अवाप्तानि तातात्
+      hi: और ये मैंने पिता से पाए
+      en: and these I got from my father
+      source: speijer §95
+  sources: [speijer §95]
+
+- id: pari-nI.v1
+  means:
+    hi: विवाह करना
+    en: to marry
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किस कुल से?
+        en: from which family?
+      status: rule
+  passive: [0]
+  sources: [speijer §95]
+
+- id: ni-yuj.v7
+  means:
+    hi: (काम पर) लगाना, नियुक्त करना
+    en: to appoint
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: other
+      cases: [7, 4]
+      ask:
+        hi: किस काम में?
+        en: to what task?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: य इमाम् आश्रमधर्मे नियुङ्क्ते
+      hi: जो इसे आश्रम के काम में लगाता है
+      en: who sets her to the duties of the hermitage
+      source: apte §96
+  sources: [apte §96, speijer §90]
+
+- id: aBi-sic.v6
+  means:
+    hi: अभिषेक करना
+    en: to anoint, to install
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस पद पर?
+        en: in what office?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: तं यौवराज्ये ऽभिषिक्तवान्
+      hi: उसे युवराज-पद पर अभिषिक्त किया
+      en: anointed him heir-apparent
+      source: speijer §146
+  sources: [speijer §146]
+
+- id: pra-hi.v5
+  means:
+    hi: भेजना
+    en: to send
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+      note:
+        hi: काम कहाँ हो रहा है, यह सप्तमी बताती है
+        en: the locative says where it happens
+  passive: [0]
+  sources: [kale §830, apte §69, kashika 2.3.36]
+
+- id: vi-sfj.v6
+  means:
+    hi: भेजना, विदा करना
+    en: to send off, to dispatch
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: rule
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: भोजेन दूतो रघवे विसृष्टः
+      hi: भोज ने रघु के पास दूत भेजा
+      en: a messenger was sent to Raghu by Bhoja
+      source: apte §69
+  sources: [apte §69, apte §101]
+
+- id: pra-iz.v4
+  means:
+    hi: भेजना
+    en: to send
+  derived: causative
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: recipient
+      cases: [7]
+      ask: to_whom
+      status: attested
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: पौरेषु प्रेषयाम् आस दूतान्
+      hi: नगरवासियों के पास दूत भेजे
+      en: sent messengers to the citizens
+      source: speijer §134
+  sources: [speijer §134, speijer §132, dcs dative in 35 of 162 short lines]
+
+- id: kaT.v10
+  means:
+    hi: कहना, बताना
+    en: to tell
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+      note:
+        hi: 'सुनने वाला कभी द्वितीया में नहीं: दो द्वितीयाएँ नहीं आतीं'
+        en: the hearer is never in the accusative with this verb
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+      note:
+        hi: प्रति + द्वितीया भी मिलता है
+        en: prati + accusative is also found
+  passive: [0]
+  examples:
+    - sa: आर्ये कथयामि ते भूतार्थम्
+      hi: आर्ये, तुम्हें सच बताता हूँ
+      en: lady, I tell you the truth
+      source: apte §68
+  sources: [apte §68, speijer §47, kale §830]
+
+- id: ni-vid.v2
+  same: [ni-vid.v10]
+  means:
+    hi: निवेदन करना, बताना
+    en: to report, to make known
+  derived: causative
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+      note:
+        hi: दो द्वितीयाएँ कभी नहीं
+        en: never two accusatives
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: उपस्थितां होमवेलां गुरवे निवेदयामि
+      hi: गुरु को बताता हूँ कि हवन का समय हो गया
+      en: I report to my teacher that it is time for the oblation
+      source: kale §830
+  sources: [kale §830, apte §68, speijer §47]
+
+- id: A-KyA.v2
+  means:
+    hi: बताना
+    en: to tell
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: आख्याहि मे को भवान् उग्ररूपः
+      hi: मुझे बताइए, इस उग्र रूप वाले आप कौन हैं?
+      en: tell me who you are in this fierce form
+      source: kale §830
+  sources: [kale §830, speijer §132]
+
+- id: SaMs.v1
+  means:
+    hi: बताना, सूचना देना
+    en: to tell, to report
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: [apte §68, kale §830]
+
+- id: A-cakz.v2
+  means:
+    hi: बताना
+    en: to tell
+  rules: ["2.3.13"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: [apte §68, kale §830]
+
+- id: brU.v2
+  means:
+    hi: बोलना, कहना
+    en: to say, to tell
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2, 4]
+      ask: to_whom
+      status: rule
+      note:
+        hi: प्रति + द्वितीया भी ठीक है
+        en: prati + accusative is also right
+    - role: object
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [1]
+  examples:
+    - sa: माणवकं धर्मं ब्रूते
+      hi: लड़के को धर्म बताता है
+      en: tells the boy his duty
+      source: kashika 1.4.51
+  sources: [kashika 1.4.51, speijer §46, speijer §47]
+
+- id: vac.v2
+  means:
+    hi: कहना
+    en: to say
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2, 4]
+      ask: to_whom
+      status: rule
+    - role: object
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [1]
+  examples:
+    - sa: माणवकं धर्मं वक्ति
+      hi: लड़के को धर्म बताता है
+      en: tells the boy his duty
+      source: kaumudi 1.4.51
+  sources: [kaumudi 1.4.51, speijer §47]
+
+- id: BAz.v1
+  means:
+    hi: बोलना
+    en: to speak
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask: to_whom
+      status: rule
+  passive: [1]
+  examples:
+    - sa: माणवकं धर्मं भाषते
+      hi: लड़के से धर्म की बात कहता है
+      en: speaks to the boy of his duty
+      source: kaumudi 1.4.51
+  sources: [kaumudi 1.4.51, apte §39]
+
+- id: aBi-DA.v3
+  means:
+    hi: कहना, सम्बोधित करना
+    en: to tell, to address
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask: to_whom
+      status: rule
+  passive: [1]
+  examples:
+    - sa: माणवकं धर्मम् अभिधत्ते
+      hi: लड़के को धर्म बताता है
+      en: tells the boy his duty
+      source: kaumudi 1.4.51
+  sources: [kaumudi 1.4.51]
+
+- id: vad.v1
+  means:
+    hi: बोलना
+    en: to speak
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      status: rule
+    - role: relation
+      cases: [6]
+      ask: about_what
+      status: rule
+  passive: [0]
+  examples:
+    - sa: ममादोषस्याप्य् एवं वदति
+      hi: मैं निर्दोष हूँ, फिर भी मेरे बारे में ऐसा बोलता है
+      en: speaks thus of me, though I am guiltless
+      source: speijer §127
+  sources: [speijer §127, speijer §47]
+
+- id: SAs.v2
+  same: [anu-SAs.v2]
+  means:
+    hi: सिखाना, उपदेश देना
+    en: to teach, to instruct
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2, 7]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [1]
+  examples:
+    - sa: माणवकं धर्मम् अनुशास्ति
+      hi: लड़के को धर्म सिखाता है
+      en: teaches the boy his duty
+      source: kashika 1.4.51
+  sources: [kashika 1.4.51, speijer §46]
+
+- id: A-diS.v6
+  means:
+    hi: आज्ञा देना
+    en: to command, to charge
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+      note:
+        hi: दो द्वितीयाएँ कभी नहीं
+        en: never two accusatives
+    - role: recipient
+      cases: [6]
+      ask: to_whom
+      status: attested
+    - role: other
+      cases: [4, 7]
+      ask:
+        hi: किस काम के लिए?
+        en: for what task?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: दुहितरम् अतिथिसत्कारायादिश्य
+      hi: बेटी को अतिथि-सत्कार का काम सौंपकर
+      en: charging his daughter with receiving guests
+      source: speijer §90
+  sources: [speijer §47, speijer §132, speijer §90]
+
+- id: praC.v6
+  means:
+    hi: पूछना
+    en: to ask
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask: from_whom
+      required: true
+      status: rule
+      note:
+        hi: 'हिन्दी में “उससे पूछता है”, संस्कृत में “उसको”: तं पृच्छति'
+        en: 'the person asked is in the accusative: taṃ pṛcchati'
+    - role: object
+      cases: [5, 6]
+      ask: from_whom
+      status: attested
+  passive: [1]
+  examples:
+    - sa: माणवकं पन्थानं पृच्छति
+      hi: लड़के से रास्ता पूछता है
+      en: asks the boy the way
+      source: kashika 1.4.51
+  sources: [kashika 1.4.51, speijer §47]
+
+- id: yAc.v1
+  means:
+    hi: माँगना
+    en: to beg, to ask for
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2, 5]
+      ask: from_whom
+      required: true
+      status: rule
+    - role: object
+      cases: [6]
+      ask: from_whom
+      status: attested
+  passive: [1]
+  examples:
+    - sa: बलिं याचते वसुधाम्
+      hi: बलि से धरती माँगता है
+      en: begs Bali for the earth
+      source: kaumudi 1.4.51
+  sources: [kaumudi 1.4.51, speijer §95, speijer §126]
+
+- id: Bikz.v1
+  means:
+    hi: भीख माँगना
+    en: to beg
+  rules: ["1.4.51"]
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask: from_whom
+      required: true
+      status: rule
+  passive: [1]
+  examples:
+    - sa: पौरवं गां भिक्षते
+      hi: पौरव से गाय माँगता है
+      en: begs Paurava for a cow
+      source: kashika 1.4.51
+  sources: [kashika 1.4.51]
+
+- id: pra-arT.v10
+  means:
+    hi: प्रार्थना करना, माँगना
+    en: to request
+  frames:
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [2, 5]
+      ask: from_whom
+      status: rule
+    - role: other
+      cases: [4]
+      ask: for_whom
+      status: rule
+  passive: [0]
+  examples:
+    - sa: तां नन्दनाय प्रार्थयते
+      hi: नन्दन के लिए उसे माँगता है
+      en: asks for her on Nandana's behalf
+      source: apte §60
+  sources: [apte §60, speijer §46]
+
+- id: vf.v9
+  means:
+    hi: चुनना, माँगना
+    en: to choose, to request
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: other
+      cases: [2, 7]
+      ask: as_what
+      status: rule
+  passive: [0]
+  examples:
+    - sa: पतित्वे वरयाम् आस तम्
+      hi: उसे पति चुना
+      en: chose him as husband
+      source: speijer §146
+  sources: [speijer §146, speijer §46, apte §39]
+
+- id: Sru.v1
+  means:
+    hi: सुनना
+    en: to hear, to listen
+  rules: ["1.4.29"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5, 6]
+      ask: from_whom
+      status: rule
+      note:
+        hi: नियम से सीखें तो पंचमी; यों ही किसी को सुनें तो षष्ठी
+        en: ablative for a teacher or informant, genitive for a performer or speaker one happens to hear
+  passive: [0]
+  examples:
+    - sa: नटस्य गाथां शृणोति
+      hi: नट का गीत सुनता है
+      en: listens to the actor's song
+      source: kashika 1.4.29
+    - sa: स्वजनेभ्यः सुतविनाशं श्रुत्वा
+      hi: अपने लोगों से पुत्र की मृत्यु सुनकर
+      en: having heard of his son's death from his people
+      source: speijer §95
+  sources: [kashika 1.4.29, speijer §95, speijer §126]
+
+- id: Sru.v1
+  means:
+    hi: सेवा करना, आज्ञा मानना
+    en: to serve, to obey
+  derived: desiderative
+  pada: A
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: object
+      cases: [6]
+      ask: whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: शुश्रूषस्व गुरून्
+      hi: बड़ों की सेवा करो
+      en: serve your elders
+      source: speijer §86
+  sources: [speijer §86, speijer §126]
+
+- id: aDi-i.v2
+  means:
+    hi: पढ़ना, सीखना
+    en: to study
+  pada: A
+  rules: ["1.4.29"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  passive: [0]
+  examples:
+    - sa: उपाध्यायाद् अधीते
+      hi: गुरु से पढ़ता है
+      en: studies under the teacher
+      source: kashika 1.4.29
+  sources: [kashika 1.4.29]
+
+- id: aDi-i.v2#remember
+  means:
+    hi: याद करना
+    en: to think of, to remember
+  pada: P
+  rules: ["2.3.52"]
+  frames:
+    - role: object
+      cases: [6]
+      ask: whomwhat
+      required: true
+      status: rule
+  examples:
+    - sa: अध्येति तव लक्ष्मणः
+      hi: लक्ष्मण तुम्हें याद करता है
+      en: Lakshmana thinks of you
+      source: apte §113
+  sources: [apte §113, kale §850]
+
+- id: aDi-i.v2
+  means:
+    hi: पढ़ाना
+    en: to teach
+  derived: causative
+  rules: ["1.4.52"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: content
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0, 1]
+  examples:
+    - sa: अध्यापयति माणवकं वेदम्
+      hi: लड़के को वेद पढ़ाता है
+      en: teaches the boy the Veda
+      source: kashika 1.4.52
+  sources: [kashika 1.4.52, speijer §46]
+
+- id: Sikz.v1
+  means:
+    hi: सीखना
+    en: to learn
+  frames:
+    - role: object
+      cases: [2, 7]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  passive: [0]
+  examples:
+    - sa: अशिक्षतास्त्रं पितुर् एव
+      hi: पिता से ही अस्त्र सीखा
+      en: learned weapons from his own father
+      source: prayoga Raghuvamsha 3.31
+    - sa: धनुषि शिक्षते
+      hi: धनुर्विद्या सीखता है
+      en: trains in archery
+      source: speijer §142
+  sources: [prayoga Raghuvamsha 3.31, speijer §142]
+
+- id: Sap.v1
+  means:
+    hi: शपथ खाना
+    en: to swear
+  rules: ["1.4.34"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किसकी शपथ?
+        en: by what?
+      status: rule
+  examples:
+    - sa: देवदत्ताय शपते
+      hi: देवदत्त के सामने शपथ खाता है
+      en: swears to Devadatta
+      source: kashika 1.4.34
+    - sa: पुत्रैर् अपि शपामहे
+      hi: हम पुत्रों की भी शपथ खाते हैं
+      en: we swear even by our sons
+      source: speijer §74
+  sources: [kashika 1.4.34, speijer §74, apte §51]
+
+- id: SlAG.v1
+  means:
+    hi: ख़ुशामद करना; प्रशंसा करना; डींग मारना
+    en: to flatter; to praise; to boast
+  rules: ["1.4.34"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसको रिझाने के लिए?
+        en: to impress whom?
+      status: rule
+    - role: object
+      cases: [2]
+      ask:
+        hi: किसकी प्रशंसा?
+        en: praising whom?
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किस बात की डींग?
+        en: boasting of what?
+      status: rule
+  passive: [1]
+  examples:
+    - sa: गोपी कृष्णाय श्लाघते
+      hi: गोपी कृष्ण को रिझाती है
+      en: the cowherd girl flatters Krishna
+      source: kaumudi 1.4.34
+    - sa: राजानं श्लाघते मन्त्री
+      hi: मन्त्री राजा की प्रशंसा करता है
+      en: the minister praises the king
+      source: kale §821
+  sources: [kaumudi 1.4.34, kale §821, speijer §74]
+
+- id: hnu.v2
+  same: [apa-hnu.v2]
+  means:
+    hi: (किसी से) छिपाना
+    en: to hide something from
+  rules: ["1.4.34"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: from_whom
+      required: true
+      status: rule
+  examples:
+    - sa: देवदत्ताय ह्नुते
+      hi: देवदत्त से छिपाता है
+      en: hides it from Devadatta
+      source: kashika 1.4.34
+  sources: [kashika 1.4.34, speijer §83]
+
+- id: anu-gF.v9
+  same: [prati-gF.v9]
+  means:
+    hi: (यज्ञ में) उत्तर में बोलकर उत्साह देना
+    en: to call the ritual response to
+  rules: ["1.4.41"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+  examples:
+    - sa: होत्रे ऽनुगृणाति
+      hi: होता के उत्तर में बोलता है
+      en: calls the response to the Hotr priest
+      source: kashika 1.4.41
+  sources: [kashika 1.4.41, speijer §83]
+
+- id: nam.v1
+  same: [pra-nam.v1]
+  means:
+    hi: प्रणाम करना, झुकना
+    en: to bow to
+  frames:
+    - role: object
+      cases: [2, 4]
+      ask: to_whom
+      required: true
+      status: rule
+    - role: object
+      cases: [6]
+      ask: to_whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: तां प्रणनाम
+      hi: उसे प्रणाम किया
+      en: bowed to her
+      source: apte §67
+  sources: [apte §67, kale §829, speijer §42]
+
+- id: pra-ni-pat.v1
+  means:
+    hi: चरणों में गिरकर प्रणाम करना
+    en: to prostrate oneself before
+  frames:
+    - role: object
+      cases: [2, 4]
+      ask: to_whom
+      required: true
+      status: rule
+  examples:
+    - sa: तस्मै प्रणिपत्य नन्दी
+      hi: नन्दी उसे प्रणाम करके
+      en: Nandi, having bowed before him
+      source: apte §67
+  sources: [apte §67]
+
+- id: namas-kf.v8
+  means:
+    hi: नमस्कार करना
+    en: to salute
+  rules: ["2.3.16"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+      note:
+        hi: अकेले नमः के साथ चतुर्थी, पर नमस्करोति के साथ द्वितीया
+        en: bare namaḥ takes the dative, but namaskaroti takes the accusative
+    - role: object
+      cases: [4]
+      ask: to_whom
+      status: rule
+      note:
+        hi: “प्रसन्न करने के लिए” का भाव हो तो
+        en: when the sense is “in order to please”
+  passive: [0]
+  examples:
+    - sa: नमस्करोति देवान्
+      hi: देवों को नमस्कार करता है
+      en: salutes the gods
+      source: kaumudi 2.3.16
+    - sa: नमस्कुर्मो नृसिंहाय
+      hi: हम नृसिंह को नमस्कार करते हैं
+      en: we salute Nrisimha
+      source: kaumudi 2.3.14
+  sources: [kaumudi 2.3.16, kaumudi 2.3.14, apte §67]

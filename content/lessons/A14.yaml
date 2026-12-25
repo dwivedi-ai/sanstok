@@ -1,0 +1,173 @@
+id: A14
+steps:
+  - kind: explain
+    text:
+      hi: |
+        हिन्दी में "एक" और "अनेक" हैं। संस्कृत इनके बीच "दो" को अलग गिनती है। ठीक दो लोग या दो चीज़ें हों, तो बहुवचन नहीं, द्विवचन आता है। इसे छोड़ा नहीं जा सकता: दो के लिए **बालकाः** लिखना गलत है।
+
+        | एक | दो | कई |
+        |---|---|---|
+        | **बालकः** | **बालकौ** | **बालकाः** |
+        | **बालिका** | **बालिके** | **बालिकाः** |
+        | **फलम्** | **फले** | **फलानि** |
+
+        अच्छी बात: दो में कर्ता और कर्म का रूप एक ही है। **बालकौ पश्यतः** = दो लड़के देखते हैं; **बालकौ पश्यामि** = दो लड़कों को देखता/देखती हूँ।
+
+        सावधान: **फले** "फल में" भी है और "दो फल" भी। वाक्य बता देता है।
+      en: |
+        English has "one" and "many". Sanskrit counts "two" separately in between. For exactly two people or things you do not use the plural but the dual. It is not optional: **बालकाः** for two boys is wrong.
+
+        | One | Two | Several |
+        |---|---|---|
+        | **बालकः** | **बालकौ** | **बालकाः** |
+        | **बालिका** | **बालिके** | **बालिकाः** |
+        | **फलम्** | **फले** | **फलानि** |
+
+        The good news: in the dual, doer and object look the same. **बालकौ पश्यतः** = two boys see; **बालकौ पश्यामि** = I see two boys.
+
+        Take care: **फले** can be "in the fruit" or "two fruits". The sentence will tell.
+  - kind: explain
+    text:
+      hi: |
+        ### क्रिया भी दो की
+
+        | कौन | क्रिया | अर्थ |
+        |---|---|---|
+        | **आवाम्** = हम दोनों | **पठावः** | हम दोनों पढ़ते हैं |
+        | **युवाम्** = तुम दोनों | **पठथः** | तुम दोनों पढ़ते हो |
+        | **तौ** = वे दोनों | **पठतः** | वे दोनों पढ़ते हैं |
+
+        केवल स्त्रियाँ हों तो **ते** = वे दोनों (स्त्रियाँ): **ते पठतः**। क्रिया से पता चल जाता है कि ये "वे सब" नहीं, "वे दोनों" हैं।
+
+        "राम और सीता" भी दो हैं: **रामः सीता च गच्छतः**।
+
+        ### दो की चीज़ें
+
+        - **द्वौ** = दो (पुल्लिंग); **द्वे** = दो (स्त्रीलिंग और नपुंसक)
+        - **हस्तः** = हाथ, **पादः** = पैर, **नेत्रम्** = आँख
+        - **अश्वः** = घोड़ा, **कपोतः** = कबूतर
+
+        हाथ, पैर, आँखें दो ही होती हैं, इसलिए **हस्तौ**, **पादौ**, **नेत्रे**। "दो" अलग से कहना ज़रूरी नहीं।
+      en: |
+        ### The verb has a dual too
+
+        | Who | Verb | Meaning |
+        |---|---|---|
+        | **आवाम्** = we two | **पठावः** | we two read |
+        | **युवाम्** = you two | **पठथः** | you two read |
+        | **तौ** = those two | **पठतः** | the two of them read |
+
+        For two women, **ते** = those two (women): **ते पठतः**. The verb shows that this is "those two" and not "they all".
+
+        "Rāma and Sītā" make two as well: **रामः सीता च गच्छतः**.
+
+        ### Things that come in twos
+
+        - **द्वौ** = two (masculine); **द्वे** = two (feminine and neuter)
+        - **हस्तः** = hand, **पादः** = foot, **नेत्रम्** = eye
+        - **अश्वः** = horse, **कपोतः** = pigeon
+
+        Hands, feet and eyes come in pairs, so **हस्तौ**, **पादौ**, **नेत्रे**. You need not say "two" as well.
+  - {kind: example, example: {text: "द्वौ कपोतौ वृक्षे तिष्ठतः।", meaning: {hi: "दो कबूतर पेड़ पर बैठे हैं।", en: "Two pigeons are perched in the tree."}, composed: true}}
+  - {kind: example, example: {text: "आवां प्रातः उद्यानं गच्छावः।", meaning: {hi: "हम दोनों सुबह बगीचे जाते हैं।", en: "The two of us go to the park in the morning."}, composed: true}}
+  - {kind: example, example: {text: "सैनिकः द्वौ अश्वौ नयति।", meaning: {hi: "सैनिक दो घोड़ों को ले जाता है।", en: "The soldier leads two horses."}, composed: true}}
+  - kind: table
+    text: {hi: "अब क्रिया के नौ खाने पूरे हो गए। पढ़ जाइए; रटना ज़रूरी नहीं, अभ्यास से बैठ जाएँगे।", en: "All nine boxes of the verb are now filled. Read through them; no need to cram, use will settle them."}
+    table: {entry: paW.v1, table: lat.P.active}
+  - kind: exercise
+    exercise:
+      id: A14-1
+      kind: match
+      prompt: {hi: "कर्ता को उसकी क्रिया से जोड़िए।", en: "Match the subject with its verb."}
+      options: ["**आवाम्**|**चलावः**", "**युवाम्**|**चलथः**", "**तौ**|**चलतः**", "**ते सर्वे**|**चलन्ति**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "\"व\" हम दोनों का, \"थ\" तुम दोनों का, \"त\" उन दोनों का।", en: "v for the two of us, th for you two, t for the other two."}]
+      skills: [tense.lat.1.d, tense.lat.2.d, tense.lat.3.d]
+  - kind: exercise
+    exercise:
+      id: A14-2
+      kind: type_form
+      prompt: {hi: "\"दो घोड़े\" के लिए रूप लिखिए।", en: "Write the form for two horses."}
+      show: "अश्वः"
+      answers: ["अश्वौ"]
+      hints: [{hi: "**बालकः** और **बालकौ** को देखिए।", en: "Look at **बालकः** and **बालकौ**."}]
+      skills: [case.1.d, "word:aSva.n"]
+  - kind: exercise
+    exercise:
+      id: A14-3
+      kind: type_form
+      prompt: {hi: "\"दो मालाएँ\" के लिए रूप लिखिए।", en: "Write the form for two garlands."}
+      show: "माला"
+      answers: ["माले"]
+      hints: [{hi: "स्त्रीलिंग का द्विवचन **बालिके** जैसा।", en: "The feminine dual goes like **बालिके**."}]
+      skills: [case.1.d, "word:mAlA.n"]
+  - kind: exercise
+    exercise:
+      id: A14-4
+      kind: choose
+      prompt: {hi: "\"राधा और गीता नाचती हैं\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"Rādhā and Gītā dance\"."}
+      options: ["**राधा गीता च नृत्यन्ति**", "**राधा गीता च नृत्यतः**", "**राधा गीता च नृत्यति**"]
+      answers: ["1"]
+      hints: [{hi: "कुल कितने लोग नाच रहे हैं?", en: "How many people are dancing in all?"}]
+      skills: [agree.verb, tense.lat.3.d]
+  - kind: exercise
+    exercise:
+      id: A14-5
+      kind: fill
+      prompt: {hi: "तुम दोनों कहाँ रहते हो?", en: "Where do you two live?"}
+      show: "___ कुत्र वसथः?"
+      answers: ["युवां"]
+      hints: [{hi: "यह शब्द **यूयम्** का रिश्तेदार है और उसी अक्षर से शुरू होता है।", en: "It is a relative of **यूयम्** and starts with the same sound."}]
+      skills: ["word:yuzmad.pron", tense.lat.2.d]
+  - kind: exercise
+    exercise:
+      id: A14-6
+      kind: fix
+      prompt: {hi: "कर्ता दो हैं। सुधारिए: वे दोनों (पुरुष) पढ़ते हैं।", en: "There are two of them. Repair: The two of them read."}
+      show: "तौ पठति।"
+      answers: ["तौ पठतः"]
+      hints: [{hi: "क्रिया को भी \"दो\" गिनना है।", en: "The verb has to count two as well."}]
+      skills: [agree.verb, tense.lat.3.d]
+  - kind: exercise
+    exercise:
+      id: A14-7
+      kind: fix
+      prompt: {hi: "हिन्दी का बहुवचन चला आया। सुधारिए: दो सैनिक चलते हैं।", en: "The plural has crept in. Repair: Two soldiers are walking."}
+      show: "द्वौ सैनिकाः चलन्ति।"
+      answers: ["द्वौ सैनिकौ चलतः"]
+      hints: [{hi: "दो शब्द बदलने हैं: सैनिक और क्रिया।", en: "Two words must change: the soldiers and the verb."}]
+      skills: [case.1.d, tense.lat.3.d]
+  - kind: exercise
+    exercise:
+      id: A14-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अहं द्वे चित्रे पश्यामि। ते अतीव सुन्दरे।"
+      answers: ["hi:मैं दो चित्र देखता हूँ। वे बहुत सुंदर हैं।", "hi:मैं दो चित्र देखती हूँ। वे बहुत सुंदर हैं।", "en:I see two pictures. They are very beautiful.", "en:I am looking at two pictures. They are very beautiful."]
+      hints: [{hi: "**ते** यहाँ उन्हीं दो चित्रों के लिए है। नपुंसक का द्विवचन भी **ते** है।", en: "**ते** here stands for the two pictures. The neuter dual is **ते** as well."}]
+      skills: [case.2.d, agree.adj]
+  - kind: exercise
+    exercise:
+      id: A14-9
+      kind: to_sanskrit
+      prompt: {hi: "हम दोनों फल खाते हैं। (फल कई हैं)", en: "The two of us eat fruits."}
+      answers: ["[आवां] फलानि खादावः"]
+      hints: [{hi: "खाने वाले दो हैं, फल कई। दोनों का वचन अलग होगा।", en: "Two people eat, but the fruits are many. The two numbers differ."}]
+      skills: [tense.lat.1.d, case.2.p]
+  - kind: exercise
+    exercise:
+      id: A14-10
+      kind: to_sanskrit
+      prompt: {hi: "मोहन और राम शिक्षक से पूछते हैं।", en: "Mohana and Rāma ask the teacher."}
+      answers: ["(मोहनः_रामः_च/मोहनः_च_रामः/मोहनः_च_रामः_च/रामः_मोहनः_च/रामः_च_मोहनः_च) शिक्षकं पृच्छतः"]
+      hints: [{hi: "\"से\" पर मत जाइए: पूछने में क्या होता है? और कर्ता कितने हैं?", en: "Remember how asking works. And how many are asking?"}]
+      skills: [tense.lat.3.d, govern.pracC, syntax.particles]
+  - kind: write
+    text:
+      hi: "कोई ऐसा काम सोचिए जो आप किसी एक व्यक्ति के साथ मिलकर करते हैं।"
+      en: "Think of something you do together with one other person."
+    exercise:
+      id: A14-11
+      kind: free_write
+      prompt: {hi: "\"हम दोनों\" के बारे में चार वाक्य लिखिए: कहाँ जाते हैं, क्या देखते हैं, क्या खाते या पढ़ते हैं।", en: "Write four sentences about \"the two of us\": where you go, what you see, what you eat or read."}
+      skills: [tense.lat.1.d, case.1.d, write.day]

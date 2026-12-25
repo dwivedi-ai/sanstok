@@ -1,0 +1,177 @@
+id: A20
+steps:
+  - kind: explain
+    text:
+      hi: |
+        यह पहले चरण का अंतिम पाठ है। नई बात कम है, लिखना अधिक। चार क्रियाएँ चाहिए जो हर दिन में आती हैं:
+
+        | मैं | वह | अर्थ |
+        |---|---|---|
+        | **उत्तिष्ठामि** | **उत्तिष्ठति** | उठना |
+        | **स्नामि** | **स्नाति** | नहाना |
+        | **करोमि** | **करोति** | करना |
+        | **स्वपिमि** | **स्वपिति** | सोना |
+
+        **पठामि** में धातु और अंत के बीच आ था। इनमें हर एक का अपना ढंग है। अभी केवल ये आठ रूप याद कीजिए।
+
+        - **कार्यम्** = काम
+        - **जीवनम्** = जीवन
+        - **प्रथमम्** = पहले, सबसे पहले
+        - **अनन्तरम्** = उसके बाद
+      en: |
+        This is the last lesson of the first stage. There is little that is new and much to write. You need four verbs that belong to every day:
+
+        | I | he, she | Meaning |
+        |---|---|---|
+        | **उत्तिष्ठामि** | **उत्तिष्ठति** | to get up |
+        | **स्नामि** | **स्नाति** | to bathe |
+        | **करोमि** | **करोति** | to do |
+        | **स्वपिमि** | **स्वपिति** | to sleep |
+
+        In **पठामि** a long ā stands between root and ending. Each of these goes its own way. For now learn just these eight forms.
+
+        - **कार्यम्** = work, task
+        - **जीवनम्** = life
+        - **प्रथमम्** = first, at first
+        - **अनन्तरम्** = after that
+  - kind: explain
+    text:
+      hi: |
+        ### विभक्तियों का नक्शा
+        पूरे चरण में आपने हिन्दी के को, से, का, में को संस्कृत के अंत में बदला है। एक जगह देखिए:
+
+        | काम | "ग्राम" | "माला" |
+        |---|---|---|
+        | कौन, क्या (कर्ता) | **ग्रामः** | **माला** |
+        | किसे, क्या, कहाँ को | **ग्रामम्** | **मालाम्** |
+        | किससे, किसके साथ | **ग्रामेण** | **मालया** |
+        | किसके लिए, किसे दिया | **ग्रामाय** | **मालायै** |
+        | कहाँ से | **ग्रामात्** | **मालायाः** |
+        | किसका | **ग्रामस्य** | **मालायाः** |
+        | कहाँ, कब | **ग्रामे** | **मालायाम्** |
+      en: |
+        ### A map of the cases
+        Throughout this stage you have turned small words such as "to", "with", "of" and "in" into Sanskrit endings. Here they are in one place:
+
+        | Job | "village" | "garland" |
+        |---|---|---|
+        | who, what (the doer) | **ग्रामः** | **माला** |
+        | whom, what, to where | **ग्रामम्** | **मालाम्** |
+        | with what, with whom | **ग्रामेण** | **मालया** |
+        | for whom, given to whom | **ग्रामाय** | **मालायै** |
+        | from where | **ग्रामात्** | **मालायाः** |
+        | whose | **ग्रामस्य** | **मालायाः** |
+        | where, when | **ग्रामे** | **मालायाम्** |
+  - kind: example
+    text:
+      hi: "एक नमूना पढ़िए। हर वाक्य छोटा है, और क्रम समय का है।"
+      en: "Read this model. Each sentence is short, and the order follows the clock."
+    example:
+      text: "अहं प्रातः उत्तिष्ठामि। प्रथमं स्नामि, अनन्तरं दुग्धं पिबामि। ततः लोकयानेन कार्यालयं गच्छामि। तत्र दिने कार्यं करोमि। सायं गृहम् आगच्छामि। पुत्रेण सह उद्यानं गच्छामि। रात्रौ पुस्तकं पठामि, ततः स्वपिमि। एतत् मम जीवनम्।"
+      meaning:
+        hi: "मैं सुबह उठता/उठती हूँ। पहले नहाता/नहाती हूँ, उसके बाद दूध पीता/पीती हूँ। फिर बस से दफ़्तर जाता/जाती हूँ। वहाँ दिन में काम करता/करती हूँ। शाम को घर आता/आती हूँ। बेटे के साथ बगीचे जाता/जाती हूँ। रात को पुस्तक पढ़ता/पढ़ती हूँ, फिर सोता/सोती हूँ। यह मेरा जीवन है।"
+        en: "I get up in the morning. First I bathe, then I drink milk. After that I go to the office by bus. There I work during the day. In the evening I come home. I go to the park with my son. At night I read a book, and then I sleep. This is my life."
+      composed: true
+  - kind: exercise
+    exercise:
+      id: A20-1
+      kind: match
+      prompt: {hi: "क्रिया को अर्थ से जोड़िए।", en: "Match the verb with its meaning."}
+      options: ["**उत्तिष्ठामि**|उठता/उठती हूँ · I get up", "**स्नामि**|नहाता/नहाती हूँ · I bathe", "**करोमि**|करता/करती हूँ · I do", "**स्वपिमि**|सोता/सोती हूँ · I sleep"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "\"स्नान\" और \"स्वप्न\" याद कीजिए।", en: "Think of the Hindi words “स्नान” (bath) and “स्वप्न” (dream)."}]
+      skills: ["word:ud-sTA.v1", "word:snA.v2", "word:svap.v2"]
+  - kind: exercise
+    exercise:
+      id: A20-2
+      kind: choose
+      prompt: {hi: "\"राम के लिए फल\" कौन-सा है?", en: "Which one means \"a fruit for Rāma\"?"}
+      options: ["**रामस्य फलम्**", "**रामाय फलम्**", "**रामात् फलम्**"]
+      answers: ["1"]
+      hints: [{hi: "नक्शे में \"किसके लिए\" वाली पंक्ति देखिए।", en: "Look at the row \"for whom\" in the map."}]
+      skills: [hindi.postpositions, case.4.s]
+  - kind: exercise
+    exercise:
+      id: A20-3
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: पहले मैं नहाता/नहाती हूँ, फिर खाता/खाती हूँ।", en: "Build the sentence: First I bathe, then I eat."}
+      options: ["खादामि", "ततः", "स्नामि", "प्रथमम्"]
+      answers: ["प्रथमं स्नामि। ततः खादामि"]
+      hints: [{hi: "समय के शब्द अपने-अपने वाक्य के आगे।", en: "Each time word opens its own part."}]
+      skills: ["word:praTamam.ind", "word:tatas.ind"]
+  - kind: exercise
+    exercise:
+      id: A20-4
+      kind: fill
+      prompt: {hi: "वह (पुरुष) दिन में दफ़्तर में काम करता है।", en: "By day he works at the office."}
+      show: "सः दिने ___ कार्यं करोति।"
+      answers: ["कार्यालये"]
+      hints: [{hi: "\"दफ़्तर में\": नक्शे की अंतिम पंक्ति।", en: "\"At the office\": the last row of the map."}]
+      skills: [case.7.s, "word:kAryAlaya.n"]
+  - kind: exercise
+    exercise:
+      id: A20-5
+      kind: fill
+      prompt: {hi: "मैं शिव को फूल देता/देती हूँ।", en: "I give a flower to Śiva."}
+      show: "अहं ___ पुष्पं यच्छामि।"
+      answers: ["शिवाय"]
+      hints: [{hi: "शिव यहाँ पाने वाले हैं।", en: "Śiva is the one who receives."}]
+      skills: [govern.dA, case.4.s]
+  - kind: exercise
+    exercise:
+      id: A20-6
+      kind: fix
+      prompt: {hi: "एक विभक्ति हिन्दी के पीछे चली गई। सुधारिए: रात को मैं सोता/सोती हूँ।", en: "One ending is wrong. Repair: At night I sleep."}
+      show: "अहं रात्रिं स्वपिमि।"
+      answers: ["[अहं] (रात्रौ/निशायाम्) स्वपिमि"]
+      hints: [{hi: "समय \"में\" वाला रूप लेता है।", en: "Time takes the \"in\" form."}]
+      skills: [case.7.s, "word:rAtri.n"]
+  - kind: exercise
+    exercise:
+      id: A20-7
+      kind: fix
+      prompt: {hi: "दो भूलें हैं: एक साथी की, एक लक्ष्य की। सुधारिए: वह (स्त्री) बेटी के साथ बगीचे जाती है।", en: "There are two slips, one in the company and one in the goal. Repair: She goes to the park with her daughter."}
+      show: "सा कन्यायाः सह उद्याने गच्छति।"
+      answers: ["सा (कन्यया_सह/पुत्र्या_सह) (उद्यानं/उद्यानाय) गच्छति"]
+      hints: [{hi: "**सह** से पहले \"का\" नहीं। \"में\" भी नहीं, क्योंकि अभी पहुँचना है।", en: "Before **सह** there is no \"of\". And there is no \"in\", since she is still on her way."}]
+      skills: [govern.saha, govern.gam]
+  - kind: exercise
+    exercise:
+      id: A20-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मम मित्रं रात्रौ कार्यं करोति, दिने च स्वपिति।"
+      answers: ["hi:मेरा मित्र रात को काम करता है और दिन में सोता है", "hi:मेरी मित्र रात को काम करती है और दिन में सोती है", "en:My friend works at night and sleeps during the day", "en:My friend works at night and sleeps by day"]
+      hints: [{hi: "दो समय, दो क्रियाएँ, एक कर्ता।", en: "Two times, two verbs, one doer."}]
+      skills: [case.7.s, "word:kf.v8", "word:svap.v2"]
+  - kind: exercise
+    exercise:
+      id: A20-9
+      kind: to_sanskrit
+      prompt: {hi: "मैं सुबह जल्दी उठता/उठती हूँ।", en: "In the morning I get up quickly."}
+      answers: ["[अहं] प्रातः शीघ्रम् उत्तिष्ठामि"]
+      hints: [{hi: "समय, ढंग, क्रिया।", en: "Time, manner, verb."}]
+      skills: ["word:ud-sTA.v1", "word:prAtar.ind"]
+  - kind: exercise
+    exercise:
+      id: A20-10
+      kind: to_sanskrit
+      prompt: {hi: "शाम को हम दोनों दफ़्तर से घर आते हैं।", en: "In the evening the two of us come home from the office."}
+      answers: ["सायम् [आवां] कार्यालयात् गृहम् आगच्छावः"]
+      hints: [{hi: "\"दफ़्तर से\": वहाँ से अलग हो रहे हैं। \"हम दोनों\": क्रिया में भी दो।", en: "You are leaving the office behind. And the verb must count two."}]
+      skills: [case.5.s, tense.lat.1.d, hindi.se]
+  - kind: write
+    text:
+      hi: |
+        अब अपना दिन लिखिए। पहले मन में सच्ची बातें जुटाइए, फिर वाक्य बनाइए। छोटे वाक्य ही अच्छे हैं।
+
+        सहायता के लिए क्रम: सुबह, रास्ता, काम, दोपहर, शाम, साथ के लोग, रात। अंत में एक वाक्य ऐसा लिखिए जो केवल आप लिख सकते हैं।
+      en: |
+        Now write your own day. First gather the true things in your mind, then build the sentences. Short ones are good.
+
+        An order that helps: morning, the road, work, noon, evening, the people with you, night. End with one sentence that only you could write.
+    exercise:
+      id: A20-11
+      kind: free_write
+      prompt: {hi: "\"मेरा दिन\" (**मम दिनम्**) पर आठ से दस वाक्य लिखिए।", en: "Write eight to ten sentences on \"My day\" (**मम दिनम्**)."}
+      skills: [write.day, hindi.postpositions]

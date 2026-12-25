@@ -1,0 +1,221 @@
+id: C06
+steps:
+  - kind: explain
+    text:
+      hi: |
+        पिछले पाठ में विसर्ग बदला था। अब दो स्वर मिलते हैं और एक हो जाते हैं। "परमात्मा", "गणेश", "सूर्योदय", "सदैव" में आप यही रोज़ बोलते हैं।
+
+        पढ़ते समय काम उलटा है: बीच के स्वर को देखकर दो शब्द निकालना।
+
+        | जो दिखे | जो छिपा है | जुड़ा | अलग |
+        |---|---|---|---|
+        | आ | अ या आ, दो बार | **नास्ति** | **न अस्ति** |
+        | ए | अ/आ + इ/ई | **चेति** | **च इति** |
+        | ओ | अ/आ + उ/ऊ | **चोक्तम्** | **च उक्तम्** |
+        | ऐ | अ/आ + ए/ऐ | **अद्यैव** | **अद्य एव** |
+        | ई | इ/ई, दो बार | **अस्तीति** | **अस्ति इति** |
+        | य् | इ/ई, फिर दूसरा स्वर | **इत्यपि** | **इति अपि** |
+        | व् | उ/ऊ, फिर दूसरा स्वर | **सर्वेष्वपि** | **सर्वेषु अपि** |
+        | ऽ | ए के बाद अ | **गृहेऽपि** | **गृहे अपि** |
+        | **-अ**, जगह, स्वर | **-ए** | **गृह आगतः** | **गृहे आगतः** |
+
+        अंतिम **-म्** बदलता नहीं, पर अगले स्वर से सटकर लिखा जाता है: **सत्यमेव** यानी **सत्यम् एव**।
+      en: |
+        In the last lesson the visarga changed. Now two vowels meet and become one. Hindi does this daily in “गणेश”, “सूर्योदय” and “सदैव”.
+
+        When you read, the work runs backwards: look at the vowel in the middle and pull out two words.
+
+        | What you see | What is hidden | Joined | Apart |
+        |---|---|---|---|
+        | ā | a or ā, twice | **नास्ति** | **न अस्ति** |
+        | e | a/ā + i/ī | **चेति** | **च इति** |
+        | o | a/ā + u/ū | **चोक्तम्** | **च उक्तम्** |
+        | ai | a/ā + e/ai | **अद्यैव** | **अद्य एव** |
+        | ī | i/ī, twice | **अस्तीति** | **अस्ति इति** |
+        | y | i/ī, then a different vowel | **इत्यपि** | **इति अपि** |
+        | v | u/ū, then a different vowel | **सर्वेष्वपि** | **सर्वेषु अपि** |
+        | ऽ | a after e | **गृहेऽपि** | **गृहे अपि** |
+        | **-अ**, a gap, a vowel | **-ए** | **गृह आगतः** | **गृहे आगतः** |
+
+        A final **-म्** does not change, but it is written close against the next vowel: **सत्यमेव** is **सत्यम् एव**.
+  - kind: explain
+    text:
+      hi: |
+        ### एक जोड़, दो अर्थ
+        जोड़ना सीधा है, खोलना कभी-कभी नहीं। **नागच्छत्** को देखिए:
+
+        - **न अगच्छत्** = नहीं गया
+        - **न आगच्छत्** = नहीं आया
+
+        दोनों ठीक हैं। कौन-सा है, यह आसपास का वाक्य बताएगा। पुराने पाठक भी ऐसे ही पढ़ते थे: पहले वह शब्द खोजिए जो आप जानते हैं, फिर देखिए कि बचा हुआ टुकड़ा भी शब्द बनता है या नहीं।
+
+        **गृह आगतः** भी दो ओर जा सकता है, क्योंकि पिछले पाठ का विसर्ग भी ऐसी ही जगह छोड़ता है। पर घर नपुंसक है, **गृहम्**; उसमें विसर्ग आता नहीं। इसलिए यह **गृहे** है।
+
+        ### शब्द
+        - **हितम्** = भला, हित; विशेषण भी: **हितः**, **हिता** = भला करने वाला
+        - **उपदेशः** = उपदेश, सीख
+        - **अभावः** = न होना, कमी
+        - **अन्तरम्** = बीच की जगह; अंतर, फ़र्क
+        - **एकान्ते** = एकांत में, अकेले में
+        - **अभिप्रायः** = आशय, मन की बात
+      en: |
+        ### One join, two meanings
+        Joining is straightforward; taking apart sometimes is not. Look at **नागच्छत्**:
+
+        - **न अगच्छत्** = did not go
+        - **न आगच्छत्** = did not come
+
+        Both are right. Only the sentence around it can tell. Readers have always worked like this: first find the word you know, then see whether the piece left over is a word too.
+
+        **गृह आगतः** could also go two ways, since the visarga of the last lesson leaves the same kind of gap. But house is neuter, **गृहम्**, and has no visarga here. So it is **गृहे**.
+
+        ### Words
+        - **हितम्** = good, welfare; also an adjective: **हितः**, **हिता** = beneficial
+        - **उपदेशः** = advice, teaching
+        - **अभावः** = absence, lack
+        - **अन्तरम्** = the space between; difference
+        - **एकान्ते** = in private, when alone
+        - **अभिप्रायः** = intention, what one has in mind
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश की एक पंक्ति। जोड़ केवल एक है; उसे खोलिए। (**स्वभावात्** = स्वभाव से, **त्रितयम्** = तीन का समूह)
+      en: |
+        A line from the Hitopadeśa. There is only one join; open it. (**स्वभावात्** = by nature, **त्रितयम्** = a group of three)
+    example:
+      text: "माता मित्रं पिता चेति स्वभावात् त्रितयं हितम्।"
+      meaning: {hi: "माता, मित्र और पिता, ये तीनों स्वभाव से ही हित करने वाले हैं।", en: "Mother, friend and father: these three wish us well by their very nature."}
+      source: {id: dcs, where: "Hitopadeśa 1.38 (DCS: Hitop, 1, 38.4)"}
+  - kind: exercise
+    exercise:
+      id: C06-1
+      kind: match
+      prompt: {hi: "जुड़े रूप को अलग रूप से मिलाइए।", en: "Match the joined form with the words apart."}
+      options: ["**सीतापि**|**सीता अपि**", "**नेति**|**न इति**", "**तस्योपदेशः**|**तस्य उपदेशः**", "**तथैव**|**तथा एव**", "**यद्यपि**|**यदि अपि**", "**वनेऽस्ति**|**वने अस्ति**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "बीच का स्वर बोलकर देखिए: वह किन दो स्वरों से बना?", en: "Say the vowel in the middle: which two is it made of?"}]
+      skills: [sandhi.read.vowel]
+  - kind: exercise
+    exercise:
+      id: C06-2
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "तत्रापि"
+      answers: ["तत्र अपि"]
+      hints: [{hi: "लंबा आ दो स्वरों का जोड़ है। पहला शब्द \"वहाँ\" है।", en: "The long ā is two vowels in one. The first word means \"there\"."}]
+      skills: [sandhi.read.vowel]
+  - kind: exercise
+    exercise:
+      id: C06-3
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "अत्रैव"
+      answers: ["अत्र एव"]
+      hints: [{hi: "ऐ में एक अ छिपा है और एक ए।", en: "In ai there hides an a and an e."}]
+      skills: [sandhi.read.vowel]
+  - kind: exercise
+    exercise:
+      id: C06-4
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "सर्वेष्वपि"
+      answers: ["सर्वेषु अपि"]
+      hints: [{hi: "व् यहाँ किसी शब्द का पहला अक्षर नहीं है। वह पहले शब्द के अंत का स्वर था।", en: "The v is not the first letter of a word. It used to be the vowel at the end of the first word."}]
+      skills: [sandhi.read.vowel, case.7.p]
+  - kind: exercise
+    exercise:
+      id: C06-5
+      kind: type_form
+      prompt: {hi: "तीन शब्द हैं। अलग-अलग लिखिए।", en: "There are three words. Write them apart."}
+      show: "नास्तीति"
+      answers: ["न अस्ति इति"]
+      hints: [{hi: "पहले आ को खोलिए, फिर ई को।", en: "Open the ā first, then the ī."}]
+      skills: [sandhi.read.vowel]
+  - kind: exercise
+    exercise:
+      id: C06-6
+      kind: choose
+      prompt: {hi: "**नागतः** का एक ठीक विच्छेद चुनिए।", en: "Choose one right way to take **नागतः** apart."}
+      options: ["**न आगतः**", "**न आगताः**", "**न गतः**"]
+      answers: ["0"]
+      hints: [{hi: "आ को दो स्वर चाहिए, दोनों ओर एक-एक।", en: "The ā needs two vowels, one on each side."}]
+      explain: {hi: "**न गतः** में जोड़ बनता ही नहीं; वह वैसा ही रहता है।", en: "**न गतः** never joins at all; it stays as it is."}
+      skills: [sandhi.read.vowel]
+  - kind: exercise
+    exercise:
+      id: C06-7
+      kind: choose
+      prompt: {hi: "**वन एकः सिंहः अस्ति** में पहला शब्द असल में क्या है?", en: "In **वन एकः सिंहः अस्ति**, what is the first word really?"}
+      options: ["**वनम्**", "**वने**", "**वनात्**"]
+      answers: ["1"]
+      hints: [{hi: "जगह की बात है। और अ के बाद खाली जगह क्या बताती है?", en: "It tells where. And what does a gap after a point to?"}]
+      skills: [sandhi.read.vowel, case.7.s]
+  - kind: exercise
+    exercise:
+      id: C06-8
+      kind: fill
+      prompt: {hi: "**अद्यापि तवैवास्ति** को अलग कीजिए।", en: "Take **अद्यापि तवैवास्ति** apart."}
+      show: "अद्य अपि ___ एव अस्ति।"
+      answers: ["तव"]
+      hints: [{hi: "\"तुम्हारा\" वाला शब्द।", en: "The word for \"yours\"."}]
+      skills: [sandhi.read.vowel, pron.yuzmad]
+  - kind: exercise
+    exercise:
+      id: C06-9
+      kind: order
+      prompt: {hi: "अलग शब्दों में वाक्य बनाइए: धन की कमी में भी वह दूसरों का भला करता है।", en: "Build the sentence with the words apart: Even when money is short he does good to others."}
+      options: ["सः", "अभावे", "करोति", "अपि", "हितम्", "धनस्य", "अन्येषाम्"]
+      answers: ["धनस्य_अभावे_अपि सः अन्येषां_हितं करोति"]
+      hints: [{hi: "\"धन की कमी में भी\" एक साथ, आगे।", en: "\"Even in the lack of money\" stays together and goes first."}]
+      skills: ["word:aBAva.n", "word:hita.adj", syntax.particles]
+  - kind: exercise
+    exercise:
+      id: C06-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "एकान्तेऽपि सज्जनः सत्यमेव वदति।"
+      answers: ["hi:अकेले में भी सज्जन सच ही बोलता है", "hi:एकांत में भी भला आदमी सत्य ही बोलता है", "en:Even when alone a good person speaks only the truth", "en:Even in private a good man tells nothing but the truth"]
+      hints: [{hi: "ऽ के पीछे अ है। **एव** यहाँ \"ही\" है।", en: "There is an a behind ऽ. Here **एव** means \"only\"."}]
+      skills: [sandhi.read.vowel, "word:ekAnta.n"]
+  - kind: exercise
+    exercise:
+      id: C06-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "गुरोरुपदेशो हितोऽस्ति। नृपोऽद्यैव तं शृणोति।"
+      answers: ["hi:गुरु का उपदेश हितकारी है। राजा आज ही उसे सुनता है।", "hi:गुरु की सीख भली है। राजा उसे आज ही सुन रहा है।", "en:The teacher's advice is good. The king is listening to it this very day.", "en:The guru's teaching is beneficial. The king hears it today itself."]
+      hints: [{hi: "विसर्ग और स्वर, दोनों पाठ एक साथ। हर जोड़ पर रुकिए। (**शृणोति** = सुनता है)", en: "Visarga and vowels, two lessons at once. Pause at each join. (**शृणोति** = hears)"}]
+      skills: [sandhi.read.vowel, sandhi.read.visarga, "word:upadeSa.n"]
+  - kind: exercise
+    exercise:
+      id: C06-12
+      kind: to_sanskrit
+      prompt: {hi: "माँ की सीख आज भी भली है। (शब्द अलग-अलग लिखिए)", en: "Mother's advice is good even today. (Keep the words apart.)"}
+      answers: ["(मातुः/जनन्याः) उपदेशः अद्य_अपि (हितः/हितकरः/शोभनः) [अस्ति]"]
+      hints: [{hi: "सीख यहाँ पुल्लिंग शब्द है, इसलिए \"भली\" भी पुल्लिंग।", en: "The word for advice is masculine, so \"good\" is masculine too."}]
+      skills: ["word:upadeSa.n", "word:hita.adj", case.6.s]
+  - kind: read
+    text:
+      hi: |
+        इसका दूसरा भाग आपने कई बार सुना होगा। अब पूरा श्लोक पढ़िए, और तीन जोड़ खोलिए: **परः वा इति**, **वसुधा एव**।
+
+        **गणना** = गिनती, **लघुचेतसाम्** = छोटे मन वालों की, **उदारचरितानाम्** = उदार लोगों के लिए, **तु** = पर, **वसुधा** = धरती, **कुटुम्बकम्** = परिवार
+      en: |
+        You may have heard the second half many times. Now read the whole verse and open its three joins: **परः वा इति**, **वसुधा एव**.
+
+        **गणना** = counting, **लघुचेतसाम्** = of the small-minded, **उदारचरितानाम्** = for the large-hearted, **तु** = but, **वसुधा** = the earth, **कुटुम्बकम्** = family
+    example:
+      text: "अयं निजः परो वेति गणना लघुचेतसाम्। उदारचरितानां तु वसुधैव कुटुम्बकम्॥"
+      meaning: {hi: "\"यह अपना है या पराया\", ऐसी गिनती छोटे मन वालों की है। उदार लोगों के लिए तो सारी धरती ही परिवार है।", en: "\"Is he one of us, or a stranger?\" Small minds count like this. For the large-hearted the whole earth is a family."}
+      source: {id: dcs, where: "Hitopadeśa 1.71 (DCS: Hitop, 1, 71.2-3)"}
+  - kind: write
+    text:
+      hi: |
+        कौन आपका अपना है और कौन पराया? क्या कोई पराया कभी अपना बना? शब्द अलग-अलग ही लिखिए। लिखने के बाद अपने वाक्य ज़ोर से पढ़िए और सुनिए कि स्वर कहाँ मिलना चाहते हैं।
+      en: |
+        Who is yours, and who is a stranger? Did a stranger ever become one of your own? Keep the words apart. When you have written, read your sentences aloud and hear where the vowels want to meet.
+    exercise:
+      id: C06-13
+      kind: free_write
+      prompt: {hi: "चार-पाँच वाक्य लिखिए। **निजः** या **स्व**, और **परः** या **अन्यः** आएँ।", en: "Write four or five sentences. Use **निजः** or **स्व**, and **परः** or **अन्यः**."}
+      skills: ["word:nija.adj", "word:para.pron", pron.sarva]

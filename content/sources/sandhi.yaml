@@ -1,0 +1,41 @@
+# Sources used by sanstok.text and sanstok.sandhi: rules, word lists, tables and test examples.
+sutras:
+  label: "Aṣṭādhyāyī, sūtra texts and numbers (ashtadhyayi.com data)"
+  url: "https://github.com/ashtadhyayi-com/data"
+  licence: "Old work, out of copyright; see the repository for the e-text"
+kashika:
+  label: "Kāśikāvṛtti on 6.1, 8.2-8.4 (ashtadhyayi.com data)"
+  url: "https://raw.githubusercontent.com/ashtadhyayi-com/data/master/sutraani/kashika.txt"
+  licence: "Old work, out of copyright; used for facts and single examples"
+kaumudi:
+  label: "Siddhāntakaumudī (ashtadhyayi.com data)"
+  url: "https://ashtadhyayi.com/"
+  licence: "Old work, out of copyright; used for facts and single examples"
+whitney:
+  label: "W. D. Whitney, Sanskrit Grammar, chapters I-III (English Wikisource)"
+  url: "https://en.wikisource.org/wiki/Sanskrit_Grammar_%28Whitney%29"
+  licence: "Public domain; page text CC BY-SA 4.0"
+macdonell:
+  label: "A. A. Macdonell, A Sanskrit Grammar for Students"
+  url: "https://archive.org/details/in.ernet.dli.2015.68144"
+  licence: "Used for facts only"
+kale:
+  label: "M. R. Kale, A Higher Sanskrit Grammar, 7th edition: sandhi, numerals (section 159)"
+  url: "https://archive.org/details/HigherSanskritGrammarKale7thEdition"
+  licence: "Used for facts only"
+csu_simple:
+  label: "Central Sanskrit University, Simple Standard Sanskrit guide, p. 53"
+  url: "https://sanskrit.nic.in/uploads/2025_12_16_SSS.pdf"
+  licence: "Used for facts only"
+unicode_deva:
+  label: "Unicode Standard: Devanagari chart and chapter 12"
+  url: "https://www.unicode.org/versions/latest/core-spec/chapter-12/"
+  licence: "Used for facts only"
+scharf_hyman:
+  label: "P. Scharf and M. Hyman, Linguistic Issues in Encoding Sanskrit (SLP1)"
+  url: "https://sanskritlibrary.org/Sanskrit/pub/lies_sl.pdf"
+  licence: "Used for facts only"
+dcs:
+  label: "Digital Corpus of Sanskrit (Oliver Hellwig), word list: letter statistics in text/triples.json"
+  url: "https://github.com/OliverHellwig/sanskrit"
+  licence: "CC BY 4.0"

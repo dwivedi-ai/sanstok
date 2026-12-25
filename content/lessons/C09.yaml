@@ -1,0 +1,230 @@
+id: C09
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "जाओ" और "जाइए" आप कह सकते हैं: **गच्छ**, **गच्छतु**। अब "चलो, चलें" और "मैं करूँ?"
+
+        | | एक | बहुत |
+        |---|---|---|
+        | तुम | **पठ** | **पठत** |
+        | वह, आप | **पठतु** | **पठन्तु** |
+        | मैं, हम | **पठानि** | **पठाम** |
+
+        **पठाम** = हम पढ़ें, चलो पढ़ें। यह **पठामः** से केवल विसर्ग में अलग है। **पठानि** = मैं पढ़ूँ, मैं पढ़ता, पढ़ती हूँ (अभी, आपके कहने पर)। **भवान्** के साथ हमेशा "वह" वाला रूप: **भवान् पठतु**।
+
+        तीन ज़रूरी क्रियाएँ अपने ढंग से चलती हैं:
+
+        | | तुम | तुम सब | वह, आप | वे | मैं | हम |
+        |---|---|---|---|---|---|---|
+        | करना | **कुरु** | **कुरुत** | **करोतु** | **कुर्वन्तु** | **करवाणि** | **करवाम** |
+        | सुनना | **शृणु** | **शृणुत** | **शृणोतु** | **शृण्वन्तु** | **शृणवानि** | **शृणवाम** |
+        | होना | **एधि** | **स्त** | **अस्तु** | **सन्तु** | **असानि** | **असाम** |
+
+        "हो जा, बन" के लिए **भव** अधिक चलता है, **एधि** कम।
+
+        - **अवधेहि** = ध्यान दो
+        - **क्षमस्व** = क्षमा करो
+      en: |
+        You can already say "go" and "please go": **गच्छ**, **गच्छतु**. Now for "let us go" and "shall I do it?"
+
+        | | one | many |
+        |---|---|---|
+        | you | **पठ** | **पठत** |
+        | he, she; polite you | **पठतु** | **पठन्तु** |
+        | I, we | **पठानि** | **पठाम** |
+
+        **पठाम** = let us read. Only the visarga sets it apart from **पठामः**. **पठानि** = let me read, shall I read. With **भवान्** always use the "he" form: **भवान् पठतु**.
+
+        Three verbs you cannot do without go their own way:
+
+        | | you | you all | he, she; polite you | they | I | we |
+        |---|---|---|---|---|---|---|
+        | to do | **कुरु** | **कुरुत** | **करोतु** | **कुर्वन्तु** | **करवाणि** | **करवाम** |
+        | to hear | **शृणु** | **शृणुत** | **शृणोतु** | **शृण्वन्तु** | **शृणवानि** | **शृणवाम** |
+        | to be | **एधि** | **स्त** | **अस्तु** | **सन्तु** | **असानि** | **असाम** |
+
+        For "be, become" people mostly say **भव**, seldom **एधि**.
+
+        - **अवधेहि** = pay attention
+        - **क्षमस्व** = forgive
+  - kind: explain
+    text:
+      hi: |
+        ### "मत" के तीन रास्ते
+
+        1. **मा** और एक छोटा भूतकाल। व्याकरण का नियम यही है। भूतकाल का यह दूसरा रूप आगे सीखेंगे; अभी ये चार पूरे वाक्य जैसे के तैसे याद कीजिए:
+
+        - **मा भैषीः** = मत डरो
+        - **मा गमः** = मत जाओ
+        - **मा कार्षीः** = मत करो
+        - **मा भूत्** = न हो, ऐसा न हो
+
+        **अ-** यहाँ नहीं लगता: ~~मा अगमः~~ नहीं, **मा गमः**।
+
+        2. **मा** और आज्ञा वाला रूप: **मा गच्छ**, **मा कुरु**। बहुत से वैयाकरण इसे ठीक नहीं मानते, पर सरल गद्य और बोलचाल में यह खूब चलता है। यहाँ दोनों स्वीकार हैं। औपचारिक लेख में पहला रास्ता चुनिए।
+
+        3. **अलम्** या **कृतम्**, साथ में तृतीया। अर्थ है "बस करो": **अलं कोपेन**, **कृतं कोपेन** = क्रोध रहने दो।
+
+        **न गच्छ** मत लिखिए। आज्ञा के साथ "मत" **मा** है। **मास्तु** (**मा अस्तु**) = न हो, नहीं चाहिए।
+
+        ### शब्द
+        - **कोपः** = क्रोध
+        - **त्वरा** = जल्दी, उतावली; **त्वरया** = जल्दी से
+        - **विस्मयः** = आश्चर्य
+      en: |
+        ### Three ways to say "don't"
+
+        1. **मा** and a short past. This is what the grammar asks for. You will learn this other past tense later; for now learn these four as they stand:
+
+        - **मा भैषीः** = do not be afraid
+        - **मा गमः** = do not go
+        - **मा कार्षीः** = do not do it
+        - **मा भूत्** = let it not be
+
+        There is no **अ-** here: not ~~मा अगमः~~ but **मा गमः**.
+
+        2. **मा** and the command form: **मा गच्छ**, **मा कुरु**. Many grammarians object to it, yet in simple prose and in speech it is very common. Here both are accepted. In formal writing choose the first way.
+
+        3. **अलम्** or **कृतम्** with the instrumental. The sense is "enough of it": **अलं कोपेन**, **कृतं कोपेन** = enough of anger.
+
+        Do not write **न गच्छ**. With a command, "not" is **मा**. **मास्तु** (**मा अस्तु**) = let it not be, no thank you.
+
+        ### Words
+        - **कोपः** = anger
+        - **त्वरा** = hurry; **त्वरया** = in a hurry
+        - **विस्मयः** = wonder, surprise
+  - {kind: rule, rule: neg.ma}
+  - kind: example
+    text: {hi: "**वत्स** = बेटा, प्यार से बच्चे को।", en: "**वत्स** = dear child."}
+    example:
+      text: "वत्स, अलं भयेन। अत्र उपविश। प्रथमं जलं पिब, अनन्तरं सर्वं वृत्तान्तं वद। अहं शृणोमि।"
+      meaning: {hi: "बेटा, डरना बंद करो। यहाँ बैठो। पहले पानी पियो, फिर पूरा हाल बताओ। मैं सुन रहा हूँ, सुन रही हूँ।", en: "Child, enough of fear. Sit here. First drink some water, then tell me everything. I am listening."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        उपनिषद की एक पुकार, सबके लिए, इसलिए तीनों क्रियाएँ "तुम सब" वाले रूप में हैं। (**जाग्रत** = जागो, **वरान्** = श्रेष्ठ लोगों को, **निबोधत** = जानो)
+      en: |
+        A call from an Upaniṣad, meant for all, so its three verbs have the form for "you all". (**जाग्रत** = wake up, **वरान्** = the best ones, **निबोधत** = learn, understand)
+    example:
+      text: "उत्तिष्ठत जाग्रत प्राप्य वरान् निबोधत।"
+      meaning: {hi: "उठो, जागो, श्रेष्ठ लोगों के पास पहुँचकर ज्ञान पाओ।", en: "Arise, awake, go to the best of teachers and learn."}
+      source: {id: dcs, where: "Kaṭhopaniṣad 1.3.14 (DCS: KaṭhUp, 3, 14.1)"}
+  - kind: exercise
+    exercise:
+      id: C09-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**कुरु**|तुम करो · do (one person)", "**करोतु**|आप कीजिए, वह करे · please do, let him do", "**कुर्वन्तु**|वे करें · let them do", "**करवाणि**|मैं करूँ · let me do", "**करवाम**|हम करें · let us do"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "अंत वही हैं जो **पठ**, **पठतु**, **पठन्तु**, **पठानि**, **पठाम** के हैं।", en: "The endings are those of **पठ**, **पठतु**, **पठन्तु**, **पठानि**, **पठाम**."}]
+      skills: [tense.lot, "word:kf.v8"]
+  - kind: exercise
+    exercise:
+      id: C09-2
+      kind: type_form
+      prompt: {hi: "\"चलो, हम चलें\" एक शब्द में लिखिए।", en: "Write \"let us go\" in one word."}
+      show: "गच्छामः"
+      answers: ["गच्छाम"]
+      hints: [{hi: "एक ही निशान हटाना है।", en: "You only have to take one sign away."}]
+      skills: [tense.lot]
+  - kind: exercise
+    exercise:
+      id: C09-3
+      kind: type_form
+      prompt: {hi: "\"सुनो\" (एक व्यक्ति से) लिखिए।", en: "Write \"listen\" (to one person)."}
+      show: "शृणोति"
+      answers: ["शृणु"]
+      hints: [{hi: "अंत में उ है, जैसे **कुरु** में।", en: "It ends in u, like **कुरु**."}]
+      skills: [tense.lot, "word:Sru.v1"]
+  - kind: exercise
+    exercise:
+      id: C09-4
+      kind: type_form
+      prompt: {hi: "\"मैं लाऊँ?\" के लिए एक शब्द लिखिए।", en: "Write \"shall I bring?\" in one word."}
+      show: "आनयामि"
+      answers: ["आनयानि"]
+      hints: [{hi: "\"मैं\" का यह अंत **-आनि** है।", en: "The \"I\" ending here is **-आनि**."}]
+      skills: [tense.lot, "word:A-nI.v1"]
+  - kind: exercise
+    exercise:
+      id: C09-5
+      kind: choose
+      prompt: {hi: "\"क्रोध रहने दो।\"", en: "\"Enough of anger.\""}
+      options: ["**अलं कोपः**", "**अलं कोपात्**", "**अलं कोपेन**"]
+      answers: ["2"]
+      hints: [{hi: "**अलम्** के साथ वही विभक्ति जो **सह** के साथ आती है।", en: "**अलम्** wants the same case as **सह**."}]
+      skills: [syntax.prohibition, "word:kopa.n", govern.words]
+  - kind: exercise
+    exercise:
+      id: C09-6
+      kind: fill
+      prompt: {hi: "मत डरो, मैं यहाँ हूँ।", en: "Do not be afraid, I am here."}
+      show: "मा ___, अहम् अत्र अस्मि।"
+      answers: ["(भैषीः/बिभीहि/बिभिहि)"]
+      hints: [{hi: "चार पूरे वाक्यों में से पहला याद कीजिए।", en: "Recall the first of the four ready-made sentences."}]
+      skills: [syntax.prohibition]
+  - kind: exercise
+    exercise:
+      id: C09-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मित्र, क्रोध मत करो। मेरी बात सुनो।", en: "Build the sentences: Friend, do not be angry. Listen to me."}
+      options: ["वचनम्", "मा", "मित्र", "शृणु", "कुरु", "मम", "कोपम्"]
+      answers: ["मित्र कोपं मा कुरु। मम_वचनं शृणु"]
+      hints: [{hi: "पहले वाक्य में मना करना है, दूसरे में आग्रह।", en: "The first sentence forbids, the second one asks."}]
+      skills: [syntax.prohibition, tense.lot, "word:vacana.n"]
+  - kind: exercise
+    exercise:
+      id: C09-8
+      kind: fix
+      prompt: {hi: "मना करने का शब्द ठीक नहीं है। सुधारिए: तुम वहाँ मत जाओ।", en: "The word for \"not\" does not suit a command. Repair: Do not go there."}
+      show: "त्वं तत्र न गच्छ।"
+      answers: ["[त्वं] तत्र मा (गच्छ/गमः)"]
+      hints: [{hi: "हिन्दी में भी \"नहीं जाओ\" नहीं, \"मत जाओ\" कहते हैं। संस्कृत का \"मत\" क्या है?", en: "Commands have a \"not\" of their own in Sanskrit. Which word is it?"}]
+      skills: [syntax.prohibition]
+  - kind: exercise
+    exercise:
+      id: C09-9
+      kind: fix
+      prompt: {hi: "एक अक्षर अधिक है। सुधारिए: ऐसा मत करो।", en: "There is one letter too many. Repair: Do not do that."}
+      show: "एवं मा अकार्षीः।"
+      answers: ["एवं मा (कार्षीः/कुरु)"]
+      hints: [{hi: "**मा** के बाद भूतकाल का एक निशान नहीं रहता। (**एवम्** = ऐसा, इस तरह)", en: "After **मा** one mark of the past does not stay. (**एवम्** = so, in this way)"}]
+      skills: [syntax.prohibition]
+  - kind: exercise
+    exercise:
+      id: C09-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अलं त्वरया। प्रथमं शृणु, अनन्तरं वद।"
+      answers: ["hi:जल्दी मत करो। पहले सुनो, फिर बोलो।", "hi:जल्दबाज़ी रहने दो। पहले सुनो, उसके बाद बोलो।", "en:Do not hurry. First listen, then speak.", "en:Enough of haste. Listen first, speak afterwards."]
+      hints: [{hi: "पहला वाक्य रोकता है, आगे के दो बताते हैं कि क्या करना है।", en: "The first sentence holds back; the next two say what to do."}]
+      skills: [syntax.prohibition, "word:tvarA.n", tense.lot]
+  - kind: exercise
+    exercise:
+      id: C09-11
+      kind: to_sanskrit
+      prompt: {hi: "आप यहाँ बैठिए। मैं पानी लाऊँ?", en: "Please sit here. Shall I bring water?"}
+      answers: ["(भवान्/भवती) अत्र उपविशतु। [अहं] जलम् आनयानि [किम्]", "(भवन्तः/भवत्यः) अत्र उपविशन्तु। [अहं] जलम् आनयानि [किम्]"]
+      hints: [{hi: "\"आप\" के साथ \"वह\" वाला रूप। दूसरे वाक्य में \"मैं\" वाला अंत लंबा है।", en: "\"You\" (polite) takes the \"he\" form. In the second sentence the ending for \"I\" is a long one."}]
+      skills: [tense.lot, use.bhavat, "word:upa-viS.v6"]
+  - kind: exercise
+    exercise:
+      id: C09-12
+      kind: to_sanskrit
+      prompt: {hi: "सब लोग सुखी हों।", en: "May all people be happy."}
+      answers: ["सर्वे [जनाः] सुखिनः (सन्तु/भवन्तु)", "सर्वः_जनः सुखी (अस्तु/भवतु)"]
+      hints: [{hi: "शुभकामना भी इसी रूप में दी जाती है। \"सुखी\" **-इन्** वाला शब्द है।", en: "Good wishes use the same form. The word for happy is one of those in **-इन्**."}]
+      skills: [tense.lot, "word:suKin.adj", pron.sarva]
+  - kind: write
+    text:
+      hi: |
+        कल आपके घर एक बच्चा आने वाला है, या कोई पुराना मित्र। उससे क्या-क्या कहेंगे? बुलाइए, बैठाइए, कुछ खिलाइए, एक बात से मना कीजिए, और अंत में साथ कहीं चलने को कहिए।
+      en: |
+        Tomorrow a child is coming to your house, or an old friend. What will you say? Welcome them, seat them, offer them something, forbid one thing, and at the end propose going somewhere together.
+    exercise:
+      id: C09-13
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। एक में **मा** या **अलम्** आए, और एक \"चलो, चलें\" वाला हो।", en: "Write six sentences. Use **मा** or **अलम्** in one, and a \"let us\" in another."}
+      skills: [tense.lot, syntax.prohibition]

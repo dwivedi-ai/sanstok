@@ -1,0 +1,393 @@
+# Rule cards: the tenses and moods.
+# Source: docs/research_notes/How to write correct Sanskrit/04 sections 1, 2, 3, 8 and 9.
+- id: tense.choice
+  level: 1
+  title:
+    hi: कौन-सा काल पहले सीखें
+    en: Which tenses to learn first
+  say:
+    hi: 'संस्कृत में क्रिया के दस ढंग हैं और सबका नाम ल् से शुरू होता है। शुरू में चार काफ़ी हैं: लट् (जाता है),
+      लृट् (जाएगा), लोट् (जाओ), और बीती बात के लिए -तवत् वाला शब्द (गतवान्, गया)।'
+    en: 'Sanskrit has ten tenses and moods, all named with an l. Four things are enough to begin: laṭ (goes), lṛṭ
+      (will go), loṭ (go!), and for the past the word in -tavat (gatavān, went).'
+  detail:
+    hi: आगे चलकर विधिलिङ् (जाना चाहिए) और लङ् (गया) जोड़िए। लिट्, लुङ्, लुट्, लृङ् और आशीर्लिङ् पढ़ने के लिए पहचानिए;
+      लिखने में इनकी ज़रूरत कम पड़ती है।
+    en: Next add the optative (should go) and the imperfect (went). Learn to recognise the perfect, aorist, second
+      future, conditional and blessing form when you read; you will rarely need to write them.
+  examples:
+    - sa: सः गच्छति
+      hi: वह जाता है।
+      en: He goes.
+      composed: true
+    - sa: सः गतवान्
+      hi: वह गया।
+      en: He went.
+      composed: true
+  sources: [sss_report §2.3, sss_report §2.3.1.7, dcs]
+  see: [tense.lat, tense.lrt, tense.lot, tense.past-choice]
+  covers: ["3.4.7"]
+
+- id: tense.lat
+  level: 1
+  title:
+    hi: 'लट्: जाता है, जा रहा है'
+    en: 'laṭ, the present: goes, is going'
+  sutra: वर्तमाने लट्
+  say:
+    hi: 'अभी चल रही, रोज़ होने वाली या हमेशा सच बात के लिए लट्: गच्छति। हिन्दी के “जाता है” और “जा रहा है” दोनों
+      के लिए यही एक रूप है।'
+    en: 'For what is happening now, happens daily or is always true, use laṭ: gacchati. English “goes” and “is going”
+      are both this one form.'
+  detail:
+    hi: 'अभी-अभी होने वाली बात के लिए भी लट् चलता है: एष गच्छामि (बस जा ही रहा हूँ)।'
+    en: 'It also covers something just about to happen: eṣa gacchāmi, I am just going.'
+  examples:
+    - sa: बालकः गृहं गच्छति
+      hi: लड़का घर जाता है।
+      en: The boy goes home.
+      composed: true
+  sources: [kashika 3.2.123, kashika 3.3.131, kale §918]
+  see: [hindi.raha-hai, tense.sma, "3.4.78"]
+  covers: ["3.2.123", "3.3.131", "3.3.4"]
+
+- id: tense.sma
+  level: 2
+  title:
+    hi: 'स्म: जाता था'
+    en: 'sma: used to go'
+  sutra: लट् स्मे
+  say:
+    hi: 'वर्तमान की क्रिया के बाद स्म लगा दें तो बात बीते समय की हो जाती है: गच्छति स्म, जाता था। कहानी सुनाने में
+      यह बहुत आसान रास्ता है।'
+    en: 'Put sma after a present verb and it speaks of the past: gacchati sma, used to go, went. It is an easy way
+      to tell a story.'
+  examples:
+    - sa: यजति स्म युधिष्ठिरः
+      hi: युधिष्ठिर यज्ञ करते थे।
+      en: Yudhiṣṭhira used to sacrifice.
+      source: kashika 3.2.118
+  wrong:
+    - sa: अगच्छत् स्म
+      hi: जाता था (ग़लत)
+      en: used to go (wrong)
+      composed: true
+  sources: [sutrapatha 3.2.118, sutrapatha 3.2.119, speijer §326]
+  see: [tense.lat, tense.past-choice]
+  covers: ["3.2.118", "3.2.119"]
+
+- id: tense.past-choice
+  level: 2
+  title:
+    hi: 'बीती बात: कौन-सा रूप'
+    en: 'The past: which form'
+  say:
+    hi: 'सबसे आसान तीन रास्ते: सः गतवान् या सः गतः (वह गया), सः अगच्छत् (वह गया), सः गच्छति स्म (वह जाता था)। तीनों
+      ठीक हैं। लिट् और लुङ् ज़्यादातर पुरानी पुस्तकों में मिलते हैं।'
+    en: 'Three easy ways: saḥ gatavān or saḥ gataḥ, he went; saḥ agacchat, he went; saḥ gacchati sma, he used to
+      go. All are right. The perfect and the aorist belong mostly to older books.'
+  examples:
+    - sa: सः गृहं गतवान्
+      hi: वह घर गया।
+      en: He went home.
+      composed: true
+  disputed:
+    hi: 'पाणिनि बाँटते हैं: लुङ् हर बीती बात के लिए, लङ् कल या उससे पहले की, लिट् जो बोलने वाले ने ख़ुद न देखी हो।
+      व्हिटनी और काले कहते हैं कि बाद के लेखक यह बँटवारा नहीं मानते। स्पेयर कहते हैं कि लिट् अब भी ज़्यादातर अनदेखी
+      बात के लिए आता है।'
+    en: 'Pāṇini divides the past: aorist for any past, imperfect for before today, perfect for what the speaker
+      did not see. Whitney and Kale say later writers ignore this. Speijer says the perfect still leans towards
+      unseen events.'
+  sources: [kashika 3.2.110, kashika 3.2.111, kashika 3.2.115, whitney §821, kale §925, speijer §328, speijer §330]
+  see: [tense.lan, tense.lit, tense.lun, voice.tavat, voice.ta]
+  covers: ["3.2.112"]
+
+- id: tense.lan
+  level: 2
+  title:
+    hi: 'लङ्: गया, आगे अ-'
+    en: 'laṅ, the past: went, with a- in front'
+  sutra: अनद्यतने लङ्
+  say:
+    hi: 'लङ् वर्तमान वाले ढाँचे से बनता है: आगे अ- जुड़ता है और अन्त बदलता है: गच्छति से अगच्छत् (वह गया), अगच्छम्
+      (मैं गया)।'
+    en: 'laṅ is built on the present: a- goes in front and the ending changes: gacchati gives agacchat, he went;
+      agaccham, I went.'
+  detail:
+    hi: नियम के हिसाब से यह कल या उससे पहले की बात के लिए है; साहित्य में हर बीती बात में मिलता है।
+    en: By the rule it is for before today; literature uses it for any past.
+  examples:
+    - sa: बालकः गृहम् अगच्छत्
+      hi: लड़का घर गया।
+      en: The boy went home.
+      composed: true
+  wrong:
+    - sa: बालकः गृहम् गच्छत्
+      hi: लड़का घर गया (ग़लत)
+      en: The boy went home (wrong)
+      composed: true
+  sources: [kashika 3.2.111, whitney §585, whitney §742]
+  see: [tense.augment, tense.past-choice]
+  covers: ["3.2.111"]
+
+- id: tense.augment
+  level: 2
+  title:
+    hi: भूतकाल का अ- कहाँ लगता है
+    en: Where the a- of the past goes
+  sutra: लुङ्लङ्लृङ्क्ष्वडुदात्तः
+  say:
+    hi: 'लङ्, लुङ् और लृङ् में धातु के ठीक आगे अ- लगता है: अगच्छत्। उपसर्ग (आगे जुड़ने वाला टुकड़ा) हो, तो अ- उसके
+      बाद आता है: अनु + अगच्छत् = अन्वगच्छत्।'
+    en: 'The imperfect, aorist and conditional put a- right before the root: agacchat. If there is a prefix, a-
+      comes after it: anu + agacchat = anvagacchat, followed.'
+  detail:
+    hi: 'धातु स्वर से शुरू हो तो आ- लगता है और स्वर बढ़ जाता है: इच्छति से ऐच्छत् (चाहा)। मा (मत) के साथ अ- नहीं
+      लगता।'
+    en: 'If the root begins with a vowel, ā- is used and the vowel grows: icchati gives aicchat, wished. After mā,
+      do not, there is no a-.'
+  examples:
+    - sa: अनु + अगच्छत् = अन्वगच्छत्
+      hi: पीछे गया
+      en: followed
+      source: whitney §1087
+    - sa: इच्छति = ऐच्छत्
+      hi: चाहता है, चाहा
+      en: wishes, wished
+      source: whitney §585
+  sources: [sutrapatha 6.4.71, sutrapatha 6.4.72, sutrapatha 6.1.90, whitney §585, whitney §1087]
+  see: [tense.lan, tense.lun, tense.lrn, "6.4.74", verb.prefix]
+  covers: ["6.4.71", "6.4.72"]
+
+- id: tense.lrt
+  level: 1
+  title:
+    hi: 'लृट्: जाएगा'
+    en: 'lṛṭ, the future: will go'
+  sutra: लृट् शेषे च
+  say:
+    hi: 'आगे होने वाली बात के लिए धातु में -स्य- या -इष्य- जुड़ता है, फिर वही अन्त: गमिष्यति (जाएगा), दास्यति (देगा)।'
+    en: 'For what will happen, add -sya- or -iṣya- to the root, then the usual endings: gamiṣyati, will go; dāsyati,
+      will give.'
+  detail:
+    hi: '“घर पर होगा” जैसे अन्दाज़ में भी: गृहे भविष्यति। कौन-सी धातु -स्य- लेती है और कौन -इष्य-, यह रूप-तालिका
+      से देखिए।'
+    en: 'It also serves for a guess: gṛhe bhaviṣyati, he must be at home. Check the form table to see whether a
+      root takes -sya- or -iṣya-.'
+  examples:
+    - sa: रामः गृहं गमिष्यति
+      hi: राम घर जाएगा।
+      en: Rama will go home.
+      composed: true
+  wrong:
+    - sa: रामः गृहं गच्छिष्यति
+      hi: राम घर जाएगा (ग़लत)
+      en: Rama will go home (wrong)
+      composed: true
+  sources: [sutrapatha 3.3.13, speijer §341, whitney §932, sutrapatha 7.2.35]
+  see: [tense.lut, "7.2.35", tense.choice]
+  covers: ["3.3.13"]
+
+- id: tense.lut
+  level: 4
+  title:
+    hi: 'लुट्: कल जाएगा'
+    en: 'luṭ, the dated future: will go tomorrow'
+  sutra: अनद्यतने लुट्
+  say:
+    hi: 'लुट् दूर के या तय दिन के भविष्य के लिए है: श्वो गन्ता (कल जाएगा)। लृट् हर भविष्य में ठीक रहता है, इसलिए
+      लिखने में लृट् ही काफ़ी है।'
+    en: 'luṭ is for a distant or dated future: śvo gantā, he will go tomorrow. lṛṭ is right for every future, so
+      lṛṭ is enough for writing.'
+  examples:
+    - sa: श्वो गन्ता
+      hi: कल जाएगा।
+      en: He will go tomorrow.
+      source: speijer §341
+  sources: [sutrapatha 3.3.15, kashika 3.3.15, speijer §341, whitney §949]
+  see: [tense.lrt]
+  covers: ["3.3.15"]
+
+- id: tense.lot
+  level: 1
+  title:
+    hi: 'लोट्: जाओ, जाइए'
+    en: 'loṭ, the command: go!'
+  sutra: लोट् च
+  say:
+    hi: 'आज्ञा, निवेदन और आशीर्वाद के लिए लोट्: गच्छ (जा, जाओ), गच्छतु (वह जाए; आप जाइए), गच्छाम (चलो चलें)।'
+    en: 'For a command, a request or a blessing use loṭ: gaccha, go; gacchatu, let him go, or politely please go;
+      gacchāma, let us go.'
+  examples:
+    - sa: त्वं गृहं गच्छ
+      hi: तुम घर जाओ।
+      en: Go home.
+      composed: true
+    - sa: भवान् गच्छतु
+      hi: आप जाइए।
+      en: Please go.
+      composed: true
+  sources: [sutrapatha 3.3.162, kashika 3.3.163, kale §943]
+  see: [verb.polite, neg.ma, tense.vidhilin]
+  covers: ["3.3.162", "3.3.163"]
+
+- id: tense.vidhilin
+  level: 2
+  title:
+    hi: 'विधिलिङ्: जाना चाहिए, जाए'
+    en: vidhiliṅ, should or may go
+  sutra: विधिनिमन्त्रणामन्त्रणाधीष्टसंप्रश्नप्रार्थनेषु लिङ्
+  say:
+    hi: 'नियम, सलाह, सम्भावना और “अगर … तो” के लिए विधिलिङ्: गच्छेत् (जाना चाहिए, शायद जाए)। हिन्दी के “चाहिए” वाले
+      बहुत से वाक्य इससे बनते हैं।'
+    en: 'For rules, advice, possibility and “if … then”, use the optative: gacchet, should go, may go.'
+  detail:
+    hi: 'करने वाला न लिखें तो यह सबके लिए नियम बन जाता है: आपदर्ते धनं रक्षेत् (मुसीबत के लिए धन बचाना चाहिए)।'
+    en: 'Without a doer it becomes a rule for all: āpadarte dhanaṃ rakṣet, one should save money against hard times.'
+  examples:
+    - sa: आपदर्ते धनं रक्षेत्
+      hi: मुसीबत के लिए धन बचाना चाहिए।
+      en: One should save wealth against hard times.
+      source: kale §959
+  sources: [sutrapatha 3.3.161, sutrapatha 3.3.156, sutrapatha 3.3.172, kale §953, kale §957, kale §959]
+  see: [hindi.chahiye, voice.gerundive, clause.condition, "3.3.157"]
+  covers: ["3.3.161", "3.3.156", "3.3.168", "3.3.169", "3.3.171", "3.3.172", "3.3.144", "3.3.153", "6.1.66"]
+
+- id: "3.3.157"
+  level: 4
+  title:
+    hi: “मैं चाहता हूँ कि वह जाए”
+    en: “I want him to go”
+  sutra: इच्छार्थेषु लिङ्लोटौ
+  say:
+    hi: 'चाहने वाला और करने वाला अलग हों, तो -तुम् नहीं चलता। लोट् या विधिलिङ् लिखिए: इच्छामि भवान् गच्छतु। दोनों
+      एक ही हों, तो गन्तुम् इच्छामि।'
+    en: 'If the one who wishes and the one who acts are different, -tum will not do. Use the imperative or optative:
+      icchāmi bhavān gacchatu. If they are the same, write gantum icchāmi, I want to go.'
+  examples:
+    - sa: इच्छामि भुञ्जीत भवान्
+      hi: मैं चाहता हूँ कि आप खाएँ।
+      en: I want you to eat.
+      source: kashika 3.3.157
+  wrong:
+    - sa: त्वां गन्तुम् इच्छामि
+      hi: मैं चाहता हूँ कि तुम जाओ (ग़लत)
+      en: I want you to go (wrong)
+      composed: true
+  sources: [kashika 3.3.157, kashika 3.3.158, kashika 3.3.159, apte §175]
+  see: [voice.infinitive, tense.lot]
+  covers: ["3.3.158", "3.3.159"]
+
+- id: tense.lit
+  level: 4
+  title:
+    hi: 'लिट्: बहुत पुरानी बात'
+    en: 'liṭ, the perfect: long ago'
+  sutra: परोक्षे लिट्
+  say:
+    hi: 'लिट् में धातु का पहला अक्षर दोहराया जाता है: गम् से जगाम (गया), भू से बभूव (हुआ)। यह पुरानी कहानियों में
+      ज़्यादातर “वह” के साथ आता है।'
+    en: 'The perfect repeats the first sound of the root: gam gives jagāma, went; bhū gives babhūva, was. In old
+      stories it is used mostly with “he, she, they”.'
+  detail:
+    hi: 'कुछ धातुएँ दोहराने की जगह -आम् और आस या चकार लेती हैं: कथयाम् आस (कहा)। आह (कहता है) और वेद (जानता है)
+      देखने में लिट् हैं, पर अर्थ वर्तमान का है।'
+    en: 'Some verbs instead take -ām with āsa or cakāra: kathayām āsa, told. āha, says, and veda, knows, look like
+      perfects but mean the present.'
+  examples:
+    - sa: रामः वनं जगाम
+      hi: राम वन को गए।
+      en: Rama went to the forest.
+      composed: true
+  disputed:
+    hi: पाणिनि लिट् को अनदेखी बात के लिए रखते हैं। व्हिटनी कहते हैं कि यह बन्धन माना नहीं जाता।
+    en: Pāṇini keeps the perfect for what the speaker did not see. Whitney says this limit is not observed.
+  sources: [kashika 3.2.115, whitney §821, whitney §801, speijer §332, sutrapatha 3.1.35, sutrapatha 3.1.40]
+  see: [tense.past-choice]
+  covers: ["3.2.115", "3.1.35", "3.1.36", "3.1.37", "3.1.38", "3.1.39", "3.1.40"]
+
+- id: tense.lun
+  level: 4
+  title:
+    hi: 'लुङ्: हुआ, अभी हुआ'
+    en: 'luṅ, the aorist: has happened'
+  sutra: लुङ्
+  say:
+    hi: 'लुङ् बीती बात का एक और रूप है: अभूत् (हुआ), अकार्षीत् (किया), अगमत् (गया)। इसके सात ढंग हैं, इसलिए रूप-तालिका
+      से देखकर लिखिए। मा (मत) के साथ इसी का बिना अ- वाला रूप आता है।'
+    en: 'The aorist is another past form: abhūt, became; akārṣīt, did; agamat, went. It is built in seven ways,
+      so take it from the form table. After mā, do not, the same form is used without a-.'
+  examples:
+    - sa: अभूत्
+      hi: हुआ
+      en: became
+      source: whitney §829
+  sources: [kashika 3.2.110, whitney §824, sutrapatha 3.1.43, sutrapatha 3.1.44]
+  see: [neg.ma, tense.past-choice, tense.augment]
+  covers: ["3.2.110", "3.1.43", "3.1.44", "3.1.45", "3.1.48", "3.1.52", "3.1.53", "3.1.55", "3.1.56", "3.1.57",
+    "2.4.77"]
+
+- id: tense.lrn
+  level: 4
+  title:
+    hi: 'लृङ्: गया होता'
+    en: 'lṛṅ, the conditional: would have gone'
+  say:
+    hi: 'लृङ् में आगे अ-, बीच में भविष्य का -स्य- और भूत का अन्त आता है: अगमिष्यत् (गया होता)। यह तभी आता है जब
+      शर्त पूरी न हुई हो।'
+    en: 'The conditional has a- in front, the future -sya- inside and a past ending: agamiṣyat, would have gone.
+      Use it only when the condition was not met.'
+  examples:
+    - sa: यदि सः अगमिष्यत् तर्हि अहम् अपि अगमिष्यम्
+      hi: वह गया होता, तो मैं भी गया होता।
+      en: If he had gone, I would have gone too.
+      composed: true
+  sources: [sutrapatha 3.3.139, whitney §940, kale §961]
+  see: [clause.unreal, "3.3.139"]
+
+- id: tense.ashirlin
+  level: 4
+  title:
+    hi: 'आशीर्लिङ्: जीते रहो'
+    en: 'āśīrliṅ, the blessing: may you live'
+  sutra: आशिषि लिङ्लोटौ
+  say:
+    hi: 'आशीर्लिङ् सिर्फ़ आशीर्वाद के लिए है: जीव्यात् (जीता रहे), भूयात् (हो)। इसकी जगह लोट् भी ठीक है: चिरं जीवतु।'
+    en: 'This form is only for blessings: jīvyāt, may he live; bhūyāt, may it be. The imperative is just as right:
+      ciraṃ jīvatu, long live.'
+  examples:
+    - sa: चिरं जीव्याद् भवान्
+      hi: आप बहुत दिन जिएँ।
+      en: May you live long.
+      source: kashika 3.3.173
+  sources: [kashika 3.3.173, sutrapatha 3.4.104, speijer §346, whitney §922]
+  see: [tense.lot, tense.vidhilin, "2.3.73"]
+  covers: ["3.3.173", "3.4.104", "2.4.42"]
+
+- id: "7.2.35"
+  level: 4
+  title:
+    hi: 'बीच का इ: पठिष्यति, पर दास्यति'
+    en: 'The linking i: paṭhiṣyati but dāsyati'
+  sutra: आर्धधातुकस्येड् वलादेः
+  say:
+    hi: 'व्यंजन से शुरू होने वाले बहुत से टुकड़ों के आगे धातु एक इ लेती है: पठ् से पठिष्यति, पठितुम्। कुछ धातुएँ
+      यह इ नहीं लेतीं: दा से दास्यति, दातुम्। हर धातु के लिए याद करना या तालिका देखना पड़ता है।'
+    en: 'Before many endings that start with a consonant the root takes a linking i: paṭh gives paṭhiṣyati, paṭhitum.
+      Some roots do not: dā gives dāsyati, dātum. You have to learn this root by root or use the table.'
+  detail:
+    hi: बिना इ वाली धातुओं को अनिट्, इ वाली को सेट्, और दोनों तरह चलने वाली को वेट् कहते हैं।
+    en: Roots without i are called aniṭ, roots with it seṭ, and roots that go both ways veṭ.
+  examples:
+    - sa: पठिष्यति
+      hi: पढ़ेगा
+      en: will read
+      composed: true
+    - sa: दास्यति
+      hi: देगा
+      en: will give
+      source: whitney §933
+  sources: [sutrapatha 7.2.35, kashika 7.2.10, sutrapatha 7.2.44, sutrapatha 7.2.45, whitney §933]
+  see: [tense.lrt, voice.infinitive, voice.ta]
+  covers: ["7.2.10", "7.2.11", "7.2.13", "7.2.14", "7.2.15", "7.2.16", "7.2.37", "7.2.38", "7.2.44", "7.2.45", "7.2.48",
+    "7.2.52", "7.2.58", "7.2.59", "7.2.61", "7.2.62", "7.2.63", "7.2.70"]

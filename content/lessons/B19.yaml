@@ -1,0 +1,204 @@
+id: B19
+steps:
+  - kind: explain
+    text:
+      hi: |
+        एक से चार तक की गिनती विशेषण जैसी है: वह लिंग के साथ बदलती है। पाँच से आगे यह झंझट नहीं।
+
+        | | पुल्लिंग | स्त्रीलिंग | नपुंसक |
+        |---|---|---|---|
+        | १ | **एकः** | **एका** | **एकम्** |
+        | २ | **द्वौ** | **द्वे** | **द्वे** |
+        | ३ | **त्रयः** | **तिस्रः** | **त्रीणि** |
+        | ४ | **चत्वारः** | **चतस्रः** | **चत्वारि** |
+
+        **त्रयः बालकाः**, **तिस्रः बालिकाः**, **त्रीणि फलानि**।
+
+        | ५ | ६ | ७ | ८ | ९ | १० |
+        |---|---|---|---|---|---|
+        | **पञ्च** | **षट्** | **सप्त** | **अष्ट** | **नव** | **दश** |
+
+        **पञ्च बालकाः**, **पञ्च बालिकाः**, **पञ्च फलानि**: सबके साथ एक ही रूप।
+
+        **कति** = कितने: **कति बालकाः?**
+
+        "एक राजा था" वाला "एक" भी यही है: **एकः राजा आसीत्**।
+      en: |
+        One to four behave like adjectives: they change with the gender. From five on, that trouble is over.
+
+        | | Masculine | Feminine | Neuter |
+        |---|---|---|---|
+        | 1 | **एकः** | **एका** | **एकम्** |
+        | 2 | **द्वौ** | **द्वे** | **द्वे** |
+        | 3 | **त्रयः** | **तिस्रः** | **त्रीणि** |
+        | 4 | **चत्वारः** | **चतस्रः** | **चत्वारि** |
+
+        **त्रयः बालकाः**, **तिस्रः बालिकाः**, **त्रीणि फलानि**.
+
+        | 5 | 6 | 7 | 8 | 9 | 10 |
+        |---|---|---|---|---|---|
+        | **पञ्च** | **षट्** | **सप्त** | **अष्ट** | **नव** | **दश** |
+
+        **पञ्च बालकाः**, **पञ्च बालिकाः**, **पञ्च फलानि**: one form for all.
+
+        **कति** = how many: **कति बालकाः?**
+
+        "Once there was a king" uses the same word for "a": **एकः राजा आसीत्**.
+  - kind: explain
+    text:
+      hi: |
+        ### विभक्तियों में
+        संख्या भी अपने शब्द की विभक्ति लेती है। सबसे काम के रूप ये हैं:
+
+        | | को (कर्म), पुल्लिंग | से, के साथ | में |
+        |---|---|---|---|
+        | १ | **एकम्** | **एकेन** | **एकस्मिन्** |
+        | २ | **द्वौ** | **द्वाभ्याम्** | **द्वयोः** |
+        | ३ | **त्रीन्** | **त्रिभिः** | **त्रिषु** |
+        | ४ | **चतुरः** | **चतुर्भिः** | **चतुर्षु** |
+        | ५ | **पञ्च** | **पञ्चभिः** | **पञ्चसु** |
+
+        ### घड़ी
+        **वादनम्** = बजना, घंटा। संख्या उससे जुड़ जाती है, और "बजे" के लिए "में" वाला रूप आता है:
+
+        | | |
+        |---|---|
+        | **सप्तवादने** | सात बजे |
+        | **सपादसप्तवादने** | सवा सात बजे |
+        | **सार्धसप्तवादने** | साढ़े सात बजे |
+        | **पादोनाष्टवादने** | पौने आठ बजे |
+
+        हिन्दी से मेल देखिए: सवा, साढ़े, पौने। "पौने आठ" में आने वाला घंटा बोलते हैं, यहाँ भी।
+
+        **कति वादने** = कितने बजे।
+
+        ### वार
+        **सोमवासरः** = सोमवार, **मङ्गलवासरः** = मंगलवार, **बुधवासरः** = बुधवार, **गुरुवासरः** = गुरुवार, **शुक्रवासरः** = शुक्रवार, **शनिवासरः** = शनिवार, **रविवासरः** = रविवार। **सोमवासरे** = सोमवार को।
+      en: |
+        ### In the other cases
+        A number takes the case of its noun. These are the most useful forms:
+
+        | | object, masculine | by, with | in |
+        |---|---|---|---|
+        | 1 | **एकम्** | **एकेन** | **एकस्मिन्** |
+        | 2 | **द्वौ** | **द्वाभ्याम्** | **द्वयोः** |
+        | 3 | **त्रीन्** | **त्रिभिः** | **त्रिषु** |
+        | 4 | **चतुरः** | **चतुर्भिः** | **चतुर्षु** |
+        | 5 | **पञ्च** | **पञ्चभिः** | **पञ्चसु** |
+
+        ### The clock
+        **वादनम्** = striking, o'clock. The number is joined to it, and "at" takes the "in, on, at" form:
+
+        | | |
+        |---|---|
+        | **सप्तवादने** | at seven |
+        | **सपादसप्तवादने** | at a quarter past seven |
+        | **सार्धसप्तवादने** | at half past seven |
+        | **पादोनाष्टवादने** | at a quarter to eight |
+
+        For "a quarter to", name the hour that is coming, as in English.
+
+        **कति वादने** = at what time.
+
+        ### The days
+        **सोमवासरः** = Monday, **मङ्गलवासरः** = Tuesday, **बुधवासरः** = Wednesday, **गुरुवासरः** = Thursday, **शुक्रवासरः** = Friday, **शनिवासरः** = Saturday, **रविवासरः** = Sunday. **सोमवासरे** = on Monday.
+  - {kind: example, example: {text: "मम गृहे चत्वारः जनाः सन्ति।", meaning: {hi: "मेरे घर में चार लोग हैं।", en: "There are four people in my home."}, composed: true}}
+  - {kind: example, example: {text: "त्वं कति वादने उत्तिष्ठसि? अहं षड्वादने उत्तिष्ठामि।", meaning: {hi: "तुम कितने बजे उठते हो? मैं छह बजे उठता/उठती हूँ। (**षड्वादने** = छह बजे)", en: "At what time do you get up? I get up at six. (**षड्वादने** = at six)"}, composed: true}}
+  - {kind: example, example: {text: "सोमवासरे सार्धनववादने कार्यालयं गच्छामि।", meaning: {hi: "सोमवार को साढ़े नौ बजे दफ़्तर जाता/जाती हूँ। (**सार्धनववादने** = साढ़े नौ बजे)", en: "On Monday I go to the office at half past nine. (**सार्धनववादने** = at half past nine)"}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B19-1
+      kind: match
+      prompt: {hi: "\"तीन\" और \"चार\" का सही रूप चुनकर जोड़े बनाइए।", en: "Pair each noun with the right form of \"three\" or \"four\"."}
+      options: ["**त्रयः**|**गजाः**", "**तिस्रः**|**नद्यः**", "**त्रीणि**|**चित्राणि**"]
+      answers: ["0", "1", "2"]
+      hints: [{hi: "पहले शब्द का लिंग पहचानिए।", en: "First find the gender of the noun."}]
+      skills: [num.1-10, agree.adj]
+  - kind: exercise
+    exercise:
+      id: B19-2
+      kind: type_form
+      prompt: {hi: "\"चार पुस्तकें\" में \"चार\" का रूप लिखिए। (**पुस्तकानि** के साथ)", en: "Write the form of \"four\" that goes with **पुस्तकानि**."}
+      show: "चत्वारः"
+      answers: ["चत्वारि"]
+      hints: [{hi: "नपुंसक का रूप छोटी इ पर समाप्त होता है।", en: "The neuter ends in a short i."}]
+      skills: [num.1-10, stem.a-n]
+  - kind: exercise
+    exercise:
+      id: B19-3
+      kind: choose
+      prompt: {hi: "**पादोनपञ्चवादने** का अर्थ क्या है?", en: "What does **पादोनपञ्चवादने** mean?"}
+      options: ["सवा पाँच बजे · at a quarter past five", "पौने पाँच बजे · at a quarter to five", "साढ़े पाँच बजे · at half past five"]
+      answers: ["1"]
+      hints: [{hi: "\"पाद\" चौथाई है और \"ऊन\" कम।", en: "pāda is a quarter, ūna means \"less\"."}]
+      skills: [time.clock]
+  - kind: exercise
+    exercise:
+      id: B19-4
+      kind: fill
+      prompt: {hi: "तुम्हारे कितने भाई हैं?", en: "How many brothers do you have?"}
+      show: "तव ___ भ्रातरः सन्ति?"
+      answers: ["कति"]
+      hints: [{hi: "गिनती पूछने का शब्द। यह लिंग से नहीं बदलता।", en: "The word that asks for a number. It does not change with gender."}]
+      skills: ["word:kati.pron", syntax.question]
+  - kind: exercise
+    exercise:
+      id: B19-5
+      kind: fix
+      prompt: {hi: "संख्या का लिंग गलत है। सुधारिए: तीन लड़कियाँ गाती हैं।", en: "The number has the wrong gender. Repair: Three girls are singing."}
+      show: "त्रयः बालिकाः गायन्ति।"
+      answers: ["तिस्रः (बालिकाः/कन्याः) गायन्ति"]
+      hints: [{hi: "तालिका में ३ वाली पंक्ति का बीच वाला खाना।", en: "The middle box of row 3 in the table."}]
+      skills: [num.1-10]
+  - kind: exercise
+    exercise:
+      id: B19-6
+      kind: fix
+      prompt: {hi: "संख्या को विभक्ति नहीं मिली। सुधारिए: वह चार मित्रों के साथ आया।", en: "The number has not been given its case. Repair: He came with four friends."}
+      show: "सः चत्वारि मित्रैः सह आगतः।"
+      answers: ["सः चतुर्भिः_मित्रैः_सह (आगतः/आगतवान्)"]
+      hints: [{hi: "\"मित्रों के साथ\" की विभक्ति संख्या पर भी चढ़ेगी।", en: "The number takes the case of \"with friends\"."}]
+      skills: [num.1-10, govern.saha, case.3.p]
+  - kind: exercise
+    exercise:
+      id: B19-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मैं रविवार को दस बजे उठता/उठती हूँ।", en: "Build the sentence: On Sunday I get up at ten."}
+      options: ["उत्तिष्ठामि", "दशवादने", "रविवासरे", "अहम्"]
+      answers: ["अहं रविवासरे दशवादने उत्तिष्ठामि"]
+      hints: [{hi: "दिन पहले, फिर घड़ी।", en: "First the day, then the hour."}]
+      skills: [time.clock, "word:vAdana.n"]
+  - kind: exercise
+    exercise:
+      id: B19-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "एकस्मिन् वने पञ्च मुनयः वसन्ति। तेषां त्रयः वृद्धाः।"
+      answers: ["hi:एक वन में पाँच मुनि रहते हैं। उनमें से तीन बूढ़े हैं।", "hi:किसी वन में पाँच मुनि रहते हैं। उनमें तीन वृद्ध हैं।", "en:In a forest there live five sages. Three of them are old.", "en:Five sages live in a forest. Three of them are old."]
+      hints: [{hi: "**तेषाम्** \"उनका\" है, यहाँ \"उनमें से\"।", en: "**तेषाम्** is \"of them\"."}]
+      skills: [num.1-10, stem.i-m]
+  - kind: exercise
+    exercise:
+      id: B19-9
+      kind: to_sanskrit
+      prompt: {hi: "मेरे दो भाई और एक बहन हैं।", en: "I have two brothers and one sister."}
+      answers: ["मम द्वौ_भ्रातरौ (एका_भगिनी/एका_स्वसा)_च (सन्ति/स्तः)", "मम द्वौ_भ्रातरौ एका_च_भगिनी सन्ति", "मम द्वौ_भ्रातरौ स्तः एका_च_भगिनी", "मम द्वौ_भ्रातरौ एका_भगिनी_च"]
+      hints: [{hi: "भाई दो हैं, इसलिए द्विवचन। \"एक\" बहन के लिंग में।", en: "Two brothers means the dual. \"One\" takes the gender of the sister."}]
+      skills: [num.1-10, use.have, stem.f]
+  - kind: exercise
+    exercise:
+      id: B19-10
+      kind: to_sanskrit
+      prompt: {hi: "हम सोमवार को सात बजे गाँव जाएँगे।", en: "On Monday we shall go to the village at seven."}
+      answers: ["[वयं] सोमवासरे सप्तवादने ग्रामं गमिष्यामः"]
+      hints: [{hi: "दो बार समय, एक बार लक्ष्य, और भविष्य की क्रिया।", en: "Two words of time, one goal, and a verb in the future."}]
+      skills: [time.clock, tense.lrt, govern.gam]
+  - kind: write
+    text:
+      hi: "आपका सप्ताह: कौन-सा काम किस दिन, कितने बजे?"
+      en: "Your week: what happens on which day, and at what time?"
+    exercise:
+      id: B19-11
+      kind: free_write
+      prompt: {hi: "सात वाक्य लिखिए, हर दिन के लिए एक। कम से कम तीन में घड़ी का समय हो।", en: "Write seven sentences, one for each day. Give the hour in at least three."}
+      skills: [time.clock, num.1-10, write.day]

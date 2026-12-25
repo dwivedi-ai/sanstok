@@ -1,0 +1,87 @@
+# Answers to real exercises, sorted by hand while the course was tried out by someone who had not written it.
+#   accepted   right, though most of them stand in no list: never "not yet", never "nearly"; `sure` ones count as right
+#   refused    a mistake: never counted as right
+# Reasons that need a source: docs/research_notes/How to write correct Sanskrit/06_karaka_case_usage.md.
+
+- id: A01-8
+  sure: [अहं सदा पठामि, Aham sadA paThAmi, पठामि सदा]
+  accepted: [अहं सदैव पठामि]                                   # one of our words joined to one that is not ours
+- id: A01-9
+  sure: [Adya aham atra likhAmi, Adyāham atra likhāmi]
+- id: A05-10
+  accepted: ["कोऽसौ? स मम शिक्षकः।"]
+- id: A08-8
+  sure: [अहं प्रातः विद्यालयं गच्छामि सायं गृहम् आगच्छामि च]
+  refused: ["च अहं प्रातः विद्यालयं गच्छामि। सायं गृहम् आगच्छामि"]
+- id: A10-10
+  refused: [अगायत् उत्तमां कथां पठति]                          # gItA is a name here, not "sung"
+- id: A16-10
+  sure: [अपि त्वं मया सह गृहम् आगच्छसि]
+- id: A17-10
+  accepted: [वयं ज्ञानार्थं विद्यालयं गच्छामः]
+- id: A19-10
+  accepted: [कृपया मह्यं जलं दीयताम्]
+- id: B01-10
+  sure: [अपि भवान् ह्यः नगरे आसीत्]
+- id: B04-10
+  accepted: [त्वं स्वयमेव तस्यै उपहारं देहि, त्वमेव तस्यै उपहारं यच्छ]
+- id: B08-9
+  sure: [यूयं श्वः किं करिष्यथ]                               # "What will you do?" may be said to many
+  refused: [त्वं श्वः किं करिष्यथ, यूयं श्वः किं करिष्यसि]
+- id: A04-8
+  refused: [यूयं कदा पठथ]                                      # "to a close friend"
+- id: B12-10
+  accepted: [स्त्रियः नद्याः जलम् आनयन्]
+- id: B18-10
+  sure: [अपि भवतः पुत्रः अपि बुद्धिमान्]
+- id: B19-9
+  sure: [मम द्वौ भ्रातरौ एका भगिनी च स्तः]
+- id: B20-8
+  sure: [मम गृहं नद्याः समीपम् अस्ति, मम गृहं नद्याः निकटे अस्ति]         # 2.3.35
+  accepted: [नदीसमीपे मम गृहम् अस्ति]
+- id: B20-9
+  sure: [मित्राणि विना नाहं गमिष्यामि]
+- id: B20-10
+  accepted: [नगरमध्ये विशालम् उद्यानम् अस्ति]
+  refused: [नगर मध्ये विशालम् उद्यानम् अस्ति]
+- id: B23-10
+  sure: [अहं मन्ये यत् एतत् पुस्तकम् उत्तमम् अस्ति]
+- id: C03-11
+  sure: [अस्याः नद्याः जलं शीतलं वर्तते]
+- id: C03-12
+  accepted: [रामः स्वमात्रा सह मन्दिरम् अगच्छत्]
+- id: C04-12
+  accepted: [गृहे कश्चिदपि नास्ति]
+- id: C08-11
+  accepted: [वृष्टिः स्यात् चेत् बालकाः गृहे तिष्ठेयुः]
+- id: C10-11
+  sure: [श्रमात् ज्ञानं वर्धते]                                 # 2.3.25
+- id: C13-7
+  accepted: [अतिथिः सर्वेषां पूज्यः अस्ति]                         # 2.3.71; or "everybody's guest", so the learner compares
+- id: C13-12
+  sure: [अधुना मम किं कर्तव्यम्]                               # 2.3.71
+- id: C13-11
+  accepted: [भवतः इदं पत्रं श्वः लेखितव्यम्]
+  refused: [भवान् इदं पत्रं श्वः लेखितव्यम्]
+- id: C22-12
+  accepted: [सत्यसमं मित्रं नास्ति]
+- id: D06-12
+  sure: [अभयेन विना सत्यं दुर्लभं भवति]
+- id: C09-7
+  accepted: ["मित्र, कोपं मा कुरु। शृणु मे वचनम्।"]
+  refused: ["मित्र, कोपं मा कुरु। मे वचनं शृणु।"]                 # me opens no sentence
+- id: C16-12
+  refused: [सीते त्वयि अगच्छत् गृहे कोलाहलः न भवति]              # a finite past in a participle's place
+- id: C25-5
+  refused: [गुरौ आगतवते सति छात्राः तूष्णीम् अभवन्]                 # another case
+- id: D09-11
+  refused: [यदि त्वं तत्र न अभविष्यः तर्हि अहं भीतवता अभविष्यम्]
+- id: E02-5
+  refused: [वृद्धवतः कथाम् अकथयत्]
+- id: B01-3
+  refused: [श्रुतयोः]
+- id: E12-4
+  sure: [सुखम्, सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं सुखम्]
+  refused: [सुखेषु, सुखात्]
+- id: B23-9
+  sure: [अहं कार्यालयं न अगच्छम् यतः अहं श्रान्तः आसम्]

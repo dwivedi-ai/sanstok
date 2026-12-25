@@ -1,0 +1,1506 @@
+# Sayings: lines worth quoting. Notation: see README.md. Often misquoted ones are in misquoted.yaml.
+
+- id: adyaiva-kuru
+  text: अद्यैव कुरु यच्छ्रेयो मा त्वा कालोऽत्यगादयम्
+  literal:
+    hi: जो भला है, उसे आज ही कर; यह समय तुझे छोड़कर न निकल जाए
+    en: Do today what is best; do not let this hour pass you by
+  meaning:
+    hi: शुभ काम टालो मत
+    en: Do not put off what is good
+  use:
+    hi: किसी को काम शुरू करने को कहना हो
+    en: To urge someone to begin
+  speaker:
+    hi: पुत्र अपने पिता से
+    en: a son to his father
+  hindi: काल करे सो आज कर
+  readers: wide
+  tags: [time, effort, advice]
+  source:
+    id: mahabharata
+    where: 12.169.13
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1496-MBh, 12, 169-6164.conllu
+  check: checked
+
+- id: na-hi-pratikshate
+  text: न हि प्रतीक्षते मृत्युः कृतं वास्य न वा कृतम्
+  literal:
+    hi: मृत्यु यह नहीं देखती कि इसने काम पूरा किया या नहीं
+    en: Death does not wait to see what one has done or left undone
+  meaning:
+    hi: मृत्यु अधूरे काम का इंतज़ार नहीं करती
+    en: Death does not wait for unfinished work
+  use:
+    hi: टालने की बात के बाद, गंभीर लेख में
+    en: In a serious piece, after a line about delay
+  speaker:
+    hi: पुत्र अपने पिता से
+    en: a son to his father
+  hindi: ''
+  readers: wide
+  tags: [time, mortality]
+  source:
+    id: mahabharata
+    where: 12.169.14
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1496-MBh, 12, 169-6164.conllu
+  check: checked
+
+- id: phenapatropame
+  text: फेनपात्रोपमे देहे जीवे शकुनिवत्स्थिते । अनित्ये प्रियसंवासे कथं स्वपिषि पुत्रक
+  literal:
+    hi: देह झाग के प्याले जैसी है, उसमें प्राण पंछी की तरह बैठा है, अपनों का साथ सदा का नहीं; बेटा, तू सोता कैसे है?
+    en: 'The body is like a cup of foam, life sits in it like a bird, and living with those we love does not last: how can you sleep, my child?'
+  meaning:
+    hi: जीवन थोड़ा है, जागकर जियो
+    en: Life is brief; live awake
+  use:
+    hi: संतान को पत्र या संस्मरण में
+    en: In a letter to one's child, or a memoir
+  speaker:
+    hi: व्यास अपने पुत्र शुक से
+    en: Vyāsa to his son Śuka
+  hindi: ''
+  readers: learned
+  tags: [time, mortality, posterity, letter]
+  source:
+    id: mahabharata
+    where: 12.309.6
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1636-MBh, 12, 309-6303.conllu
+  check: checked
+
+- id: jatasya-hi
+  text: जातस्य हि ध्रुवो मृत्युः
+  literal:
+    hi: जो जन्मा है, उसकी मृत्यु निश्चित है
+    en: For one who is born, death is certain
+  meaning:
+    hi: मृत्यु से कोई नहीं बचता
+    en: No one escapes death
+  use:
+    hi: शोक-पत्र में, सोच-समझकर; ताज़े दुख में यह ठंडा लग सकता है
+    en: In condolence, with care; to fresh grief it can sound cold
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: आया है सो जाएगा
+  readers: wide
+  tags: [mortality, consolation]
+  source:
+    id: gita
+    where: '2.27'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  check: checked
+
+- id: na-nityam
+  text: न नित्यं लभते दुःखं न नित्यं लभते सुखम्
+  literal:
+    hi: न दुख सदा मिलता है, न सुख सदा मिलता है
+    en: One does not have sorrow for ever, nor joy for ever
+  meaning:
+    hi: दोनों बीत जाते हैं
+    en: Both pass
+  use:
+    hi: दुखी को ढाढ़स देने या सफल को सँभालने के लिए
+    en: To console the sad or steady the successful
+  hindi: सब दिन जात न एक समान
+  readers: wide
+  tags: [time, consolation]
+  source:
+    id: mahabharata
+    where: 12.26.23
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1353-MBh, 12, 26-6021.conllu
+  check: checked
+
+- id: kasyatyantam
+  text: कस्यात्यन्तं सुखमुपनतं दुःखमेकान्ततो वा
+  literal:
+    hi: किसे सदा सुख ही मिला, या दुख ही दुख?
+    en: To whom has unbroken joy come, or sorrow without end?
+  meaning:
+    hi: सुख-दुख सबके हिस्से में मिले-जुले आते हैं
+    en: Everyone gets a mixture of joy and sorrow
+  use:
+    hi: वही सांत्वना प्रश्न के रूप में; इसके बाद "नीचैर्गच्छत्युपरि च" वाली पंक्ति आती है
+    en: The same comfort as a question; the "wheel" line follows it
+  speaker:
+    hi: यक्ष अपनी पत्नी को संदेश में
+    en: the yakṣa, in the message to his wife
+  hindi: ''
+  readers: wide
+  tags: [time, consolation]
+  source:
+    id: meghaduta
+    where: '2.50'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Meghadūta/Meghadūta-0001-Megh, Uttarameghaḥ-7334.conllu
+  check: checked
+
+- id: shariram-kshana
+  text: शरीरं क्षणविध्वंसि कल्पान्तस्थायिनो गुणाः
+  literal:
+    hi: शरीर क्षण में नष्ट हो जाता है, गुण कल्प के अंत तक रहते हैं
+    en: The body perishes in a moment; virtues last to the end of the age
+  meaning:
+    hi: मनुष्य नहीं रहता, उसकी भलाई रहती है
+    en: The person goes; the goodness stays
+  use:
+    hi: श्रद्धांजलि या समर्पण में
+    en: In an obituary or a dedication
+  hindi: ''
+  readers: wide
+  tags: [mortality, character, posterity]
+  source:
+    id: hitopadesa
+    where: '1.49'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  check: checked
+
+- id: kshipram-akriyamanasya
+  text: क्षिप्रमक्रियमाणस्य कालः पिबति तद्रसम्
+  literal:
+    hi: जो काम तुरंत न किया जाए, उसका रस समय पी जाता है
+    en: When a thing is not done quickly, time drinks up its juice
+  meaning:
+    hi: देर करने से काम का स्वाद और फल दोनों जाते रहते हैं
+    en: Delay takes both the savour and the fruit
+  use:
+    hi: टालमटोल के विरुद्ध
+    en: Against putting things off
+  hindi: शुभस्य शीघ्रम्
+  readers: wide
+  tags: [time, effort]
+  source:
+    id: hitopadesa
+    where: '2.146'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0002-Hitop, 2-2251.conllu
+  check: checked
+
+- id: yavat-svastham
+  text: यावत्स्वस्थमिदं शरीरमरुजं यावच्च दूरे जरा
+  literal:
+    hi: जब तक यह शरीर स्वस्थ और नीरोग है, जब तक बुढ़ापा दूर है…
+    en: While this body is sound and free of illness, while old age is far away …
+  meaning:
+    hi: अभी शक्ति है, अभी कर लो
+    en: You have the strength now; act now
+  use:
+    hi: अभी काम में लगने की पुकार शुरू करने के लिए; पूरा श्लोक "आग लगने पर कुआँ खोदने" पर समाप्त होता है
+    en: To open a call to act now; the verse ends with digging a well when the house is on fire
+  hindi: ''
+  readers: wide
+  tags: [time, effort, speech]
+  source:
+    id: satakatraya
+    where: '3.79'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0002-ŚTr, 3-9689.conllu
+  check: checked
+
+- id: ajaramaravat
+  text: अजरामरवत्प्राज्ञो विद्यामर्थं च चिन्तयेत् । गृहीत इव केशेषु मृत्युना धर्ममाचरेत्
+  literal:
+    hi: समझदार विद्या और धन की चिंता ऐसे करे मानो कभी बूढ़ा न होगा, न मरेगा; और धर्म ऐसे करे मानो मृत्यु ने बाल पकड़ रखे हों
+    en: The wise should think of learning and wealth as if never to age or die, and do right as if death had them by the hair
+  meaning:
+    hi: सीखने में धीरज, भलाई में जल्दी
+    en: Be patient in learning and quick in doing right
+  use:
+    hi: विद्यार्थियों को सलाह में; पूरा श्लोक ही लिखिए
+    en: In advice to students; quote the whole verse
+  hindi: ''
+  readers: wide
+  tags: [learning, duty, time]
+  source:
+    id: hitopadesa
+    where: '0.3'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  check: checked
+
+- id: yasya-nasti
+  text: यस्य नास्ति स्वयं प्रज्ञा शास्त्रं तस्य करोति किम्
+  literal:
+    hi: जिसकी अपनी समझ नहीं, शास्त्र उसका क्या करेगा?
+    en: What can a book do for one who has no understanding of their own?
+  meaning:
+    hi: रटने से समझ नहीं आती
+    en: Learning by rote is not understanding
+  use:
+    hi: रटंत पढ़ाई के विरुद्ध। श्लोक आगे अंधे और दर्पण की बात करता है; यहीं रुक जाइए
+    en: Against rote learning. The verse goes on with a blind person and a mirror; stop before it
+  hindi: ''
+  readers: wide
+  tags: [learning]
+  source:
+    id: hitopadesa
+    where: '3.121'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  check: checked
+
+- id: jalabindu
+  text: जलबिन्दुनिपातेन क्रमशः पूर्यते घटः
+  literal:
+    hi: पानी की बूँद-बूँद गिरने से घड़ा धीरे-धीरे भर जाता है
+    en: By falling drops of water the pot is slowly filled
+  meaning:
+    hi: थोड़ा-थोड़ा करके बड़ा काम हो जाता है
+    en: Little by little a great thing is done
+  use:
+    hi: रोज़ के अभ्यास या बचत की बात में
+    en: For daily practice or saving
+  hindi: बूँद-बूँद से घड़ा भरता है
+  readers: wide
+  tags: [learning, effort]
+  source:
+    id: hitopadesa
+    where: '2.10'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0002-Hitop, 2-2251.conllu
+  check: checked
+
+- id: tad-viddhi
+  text: तद्विद्धि प्रणिपातेन परिप्रश्नेन सेवया
+  literal:
+    hi: उसे प्रणाम करके, प्रश्न पूछकर और सेवा करके जानो
+    en: Learn it by reverence, by questioning, by service
+  meaning:
+    hi: सीखने के लिए आदर भी चाहिए और प्रश्न भी
+    en: Learning needs respect, and it needs questions
+  use:
+    hi: सीखने के ढंग पर; बीच का शब्द प्रश्न पूछने का पक्ष लेता है
+    en: On how to learn; the middle word defends asking questions
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: ''
+  readers: wide
+  tags: [learning, teaching]
+  source:
+    id: gita
+    where: '4.34'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0886-MBh, 6, BhaGī 4-7245.conllu
+  check: checked
+
+- id: shraddhavan
+  text: श्रद्धावाँल्लभते ज्ञानम्
+  literal:
+    hi: श्रद्धावान ज्ञान पाता है
+    en: One who has faith gains knowledge
+  meaning:
+    hi: मन से लगो तो ज्ञान मिलता है
+    en: Trust and devotion open the way to knowledge
+  use:
+    hi: नए सीखनेवाले का मन बढ़ाने को
+    en: To encourage a beginner
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: ''
+  readers: wide
+  tags: [learning]
+  source:
+    id: gita
+    where: '4.39'
+    url: https://sa.wikisource.org/wiki/भगवद्गीता/ज्ञानकर्मसंन्यासयोगः
+  check: checked
+
+- id: balavadapi
+  text: बलवदपि शिक्षितानामात्मन्यप्रत्ययं चेतः
+  literal:
+    hi: बहुत अच्छी तरह सीखे हुओं का मन भी अपने पर भरोसा नहीं करता
+    en: Even in the well trained, the mind does not trust itself
+  meaning:
+    hi: जानकार को भी अपने काम पर शंका रहती है
+    en: Even experts doubt their own work
+  use:
+    hi: विनम्र भूमिका में
+    en: In a modest preface
+  speaker:
+    hi: नाटक का सूत्रधार
+    en: the stage manager of the play
+  hindi: ''
+  readers: learned
+  tags: [writing, preface, learning]
+  source:
+    id: sakuntala
+    where: '1.2'
+    url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/प्रथमोऽङ्कः
+  check: checked
+
+- id: sa-vidya
+  text: तत्कर्म यन्न बन्धाय सा विद्या या विमुक्तये
+  literal:
+    hi: कर्म वही जो बाँधे नहीं, विद्या वही जो मुक्त करे
+    en: That is action which does not bind; that is knowledge which sets free
+  meaning:
+    hi: शिक्षा का लक्ष्य मुक्ति है
+    en: The aim of learning is freedom
+  use:
+    hi: शिक्षा के उद्देश्य पर लेख में
+    en: On the aim of education
+  speaker:
+    hi: प्रह्लाद
+    en: Prahlāda
+  hindi: ''
+  readers: wide
+  tags: [learning, teaching]
+  source:
+    id: visnupurana
+    where: 1.19.41
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Viṣṇupurāṇa/Viṣṇupurāṇa-0018-ViPur, 1, 19-8458.conllu
+  check: checked
+
+- id: kavya-shastra
+  text: काव्यशास्त्रविनोदेन कालो गच्छति धीमताम्
+  literal:
+    hi: समझदारों का समय काव्य और शास्त्र के आनंद में बीतता है
+    en: The time of the wise goes by in the pleasure of poetry and learning
+  meaning:
+    hi: अच्छी किताबों में बीता समय अच्छा बीता
+    en: Time spent with good books is well spent
+  use:
+    hi: साहित्य-सभा या पुस्तकालय के अवसर पर
+    en: To open a literary meeting or a library
+  hindi: ''
+  readers: wide
+  tags: [learning, writing, speech]
+  source:
+    id: hitopadesa
+    where: '1.1'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  check: checked
+
+- id: uttishthata
+  text: उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत
+  literal:
+    hi: उठो, जागो, श्रेष्ठ जनों के पास जाकर समझो
+    en: Arise, awake; go to the best teachers and learn
+  meaning:
+    hi: सोए मत रहो, सीखो
+    en: Do not sleep; learn
+  use:
+    hi: समूह को पुकारने के लिए। वरान् का अर्थ "वरदान" भी लिया गया है
+    en: A call to a group. varān has also been taken as "boons"
+  speaker:
+    hi: यम नचिकेता से
+    en: Yama to Naciketas
+  hindi: उठो, जागो
+  readers: wide
+  tags: [courage, learning, speech]
+  source:
+    id: kathopanisad
+    where: '3.14'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kaṭhopaniṣad/Kaṭhopaniṣad-0002-KaṭhUp, 3-10358.conllu
+  check: checked
+
+- id: prarabhyate
+  text: प्रारभ्यते न खलु विघ्नभयेन नीचैः
+  literal:
+    hi: छोटे मन के लोग विघ्न के डर से काम शुरू ही नहीं करते
+    en: Small-minded people do not even begin, for fear of obstacles
+  meaning:
+    hi: डर से शुरू न करना कमज़ोरी है
+    en: Not to begin out of fear is weakness
+  use:
+    hi: कठिन काम के आरंभ में। श्लोक आगे कहता है कि उत्तम जन बार-बार चोट खाकर भी शुरू किया काम नहीं छोड़ते
+    en: 'At the start of something hard. The verse goes on: the best do not give up what they began, though struck again and again'
+  hindi: ''
+  readers: wide
+  tags: [courage, effort, speech]
+  source:
+    id: satakatraya
+    where: '1.27'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0000-ŚTr, 1-9676.conllu
+  check: checked
+
+- id: nyayyat-pathah
+  text: न्याय्यात्पथः प्रविचलन्ति पदं न धीराः
+  literal:
+    hi: धीर लोग न्याय की राह से एक क़दम भी नहीं डिगते
+    en: The steadfast do not stir one step from the just path
+  meaning:
+    hi: न्याय पर टिके रहना ही धीरज है
+    en: Steadfastness is to stay on the side of justice
+  use:
+    hi: किसी की ईमानदारी की प्रशंसा में
+    en: In praise of integrity
+  hindi: ''
+  readers: wide
+  tags: [courage, character, praise]
+  source:
+    id: satakatraya
+    where: '1.84'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0000-ŚTr, 1-9676.conllu
+  check: checked
+
+- id: yatne-krte
+  text: यत्ने कृते यदि न सिध्यति कोऽत्र दोषः
+  literal:
+    hi: यत्न करने पर भी काम न बने तो इसमें क्या दोष?
+    en: If effort is made and it still does not succeed, where is the fault?
+  meaning:
+    hi: पूरी कोशिश के बाद हार दोष नहीं
+    en: After a full effort, failure is no fault
+  use:
+    hi: असफल व्यक्ति को ढाढ़स देने के लिए
+    en: To comfort someone who has failed
+  hindi: ''
+  readers: wide
+  tags: [effort, consolation]
+  source:
+    id: hitopadesa
+    where: '0.33'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  check: checked
+
+- id: kleshah-phalena
+  text: क्लेशः फलेन हि पुनर्नवतां विधत्ते
+  literal:
+    hi: कष्ट फल पाकर फिर नया उत्साह भर देता है
+    en: Hardship, once it bears fruit, makes one new again
+  meaning:
+    hi: फल मिलते ही थकान मिट जाती है
+    en: When the fruit comes, the weariness goes
+  use:
+    hi: लंबे काम के पूरे होने पर
+    en: At the end of long work
+  hindi: ''
+  readers: learned
+  tags: [effort, joy]
+  source:
+    id: kumarasambhava
+    where: '5.86'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kumārasaṃbhava/Kumārasaṃbhava-0004-KumSaṃ, 5-7332.conllu
+  check: checked
+
+- id: caran-vai
+  text: चरन्वै मधु विन्दति
+  literal:
+    hi: चलनेवाला ही शहद पाता है
+    en: By moving on, one finds honey
+  meaning:
+    hi: चलते रहो, फल मिलेगा
+    en: Keep moving and you will find what is sweet
+  use:
+    hi: यात्रा, लगन और नई शुरुआत पर; इसी जगह "चरैवेति" की टेक है
+    en: On travel and perseverance; the refrain caraiveti, "keep moving", is from the same passage
+  speaker:
+    hi: इंद्र रोहित से
+    en: Indra to Rohita
+  hindi: ''
+  readers: wide
+  tags: [effort, courage]
+  source:
+    id: aitareyabrahmana
+    where: '7.15'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Aitareyabrāhmaṇa/Aitareyabrāhmaṇa-0237-AB, 7, 15-12128.conllu
+  check: checked
+
+- id: krtam-upakaram
+  text: न हि कृतमुपकारं साधवो विस्मरन्ति
+  literal:
+    hi: सज्जन किए हुए उपकार को नहीं भूलते
+    en: Good people do not forget a kindness done to them
+  meaning:
+    hi: भलाई याद रखना सज्जनता है
+    en: To remember a kindness is goodness
+  use:
+    hi: धन्यवाद के अंत में। श्लोक नारियल के पेड़ की बात करता है, जो बचपन में मिले थोड़े पानी के बदले जीवन भर मीठा पानी देता है
+    en: To close a letter of thanks. The verse is about the coconut palm, which repays a little water given in youth with sweet water all its life
+  hindi: ''
+  readers: wide
+  tags: [thanks, relations, letter]
+  source:
+    id: dvatrimsatputtalika
+    where: story 4
+    url: https://sa.wikisource.org/wiki/द्वात्रिंशत्पुत्तलिकासिंहासनम्/०४
+  check: checked
+
+- id: na-kshudropi
+  text: न क्षुद्रोऽपि प्रथमसुकृतापेक्षया संश्रयाय । प्राप्ते मित्रे भवति विमुखः
+  literal:
+    hi: छोटा व्यक्ति भी, पहले किए उपकार को याद करके, शरण में आए मित्र से मुँह नहीं मोड़ता
+    en: Even a small person, remembering earlier kindness, does not turn away a friend who comes for shelter
+  meaning:
+    hi: उपकार याद हो तो मित्र को लौटाया नहीं जाता
+    en: One who remembers a kindness does not turn a friend away
+  use:
+    hi: मेज़बान को धन्यवाद देते समय
+    en: In thanks to a host
+  speaker:
+    hi: यक्ष मेघ से
+    en: the yakṣa to the cloud
+  hindi: ''
+  readers: learned
+  tags: [thanks, friendship, letter]
+  source:
+    id: meghaduta
+    where: '1.17'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Meghadūta/Meghadūta-0000-Megh, Pūrvameghaḥ-2848.conllu
+  check: checked
+
+- id: krtaghne
+  text: कृतघ्ने नास्ति निष्कृतिः
+  literal:
+    hi: कृतघ्न के लिए कोई प्रायश्चित्त नहीं
+    en: For the ungrateful there is no atonement
+  meaning:
+    hi: और पाप धुल सकते हैं, कृतघ्नता नहीं
+    en: Other wrongs can be made good; ingratitude cannot
+  use:
+    hi: चेतावनी में; निजी पत्र में नहीं
+    en: As a warning, not in a private letter
+  speaker:
+    hi: लक्ष्मण सुग्रीव से
+    en: Lakṣmaṇa to Sugrīva
+  hindi: ''
+  readers: wide
+  tags: [thanks, character]
+  source:
+    id: ramayana
+    where: 4.33.12
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0290-Rām, Ki, 33-1879.conllu
+  check: checked
+
+- id: upakarena-virah
+  text: उपकारेण वीरो हि प्रतिकारेण युज्यते
+  literal:
+    hi: उपकार पाकर वीर बदले में उपकार करने को बँध जाता है
+    en: A brave person, once helped, is bound to help in return
+  meaning:
+    hi: वीर उपकार का ऋण चुकाता है
+    en: The brave repay a kindness
+  use:
+    hi: सार्वजनिक धन्यवाद में
+    en: In public thanks
+  hindi: ''
+  readers: wide
+  tags: [thanks, courage, speech]
+  source:
+    id: ramayana
+    where: 4.27.44
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0284-Rām, Ki, 27-1866.conllu
+  check: checked
+
+- id: mayyeva-jirnatam
+  text: मय्येव जीर्णतां यातु यत्त्वयोपकृतं हरे
+  literal:
+    hi: हे कपि, तुमने जो उपकार किया, वह मुझमें ही पच जाए
+    en: May the help you gave me, O monkey, grow old within me
+  meaning:
+    hi: भगवान करे तुम्हें कभी मेरी मदद की ज़रूरत ही न पड़े
+    en: May you never need the same help from me
+  use:
+    hi: 'गहरे धन्यवाद में। अगली पंक्ति या अर्थ ज़रूर दीजिए: उपकार का बदला विपत्ति में ही चुकता है, इसलिए वह दिन न आए'
+    en: 'In deep thanks. Add the next line or a gloss: a kindness is repaid only in trouble, and one wishes that day never comes'
+  speaker:
+    hi: राम हनुमान से
+    en: Rāma to Hanumān
+  hindi: ''
+  readers: learned
+  tags: [thanks, relations, letter]
+  source:
+    id: kuvalayananda
+    where: example under verse 137
+    url: https://sa.wikisource.org/wiki/कुवलयानन्दः_सोदाहरणम्
+  check: checked
+
+- id: papan-nivarayati
+  text: पापान्निवारयति योजयते हिताय
+  literal:
+    hi: बुराई से रोकता है और भलाई में लगाता है
+    en: Keeps one from wrong and sets one to what is good
+  meaning:
+    hi: सच्चे मित्र की पहचान
+    en: This is how to know a true friend
+  use:
+    hi: मित्र का परिचय देते समय; श्लोक "सन्मित्रलक्षणमिदम्" पर समाप्त होता है
+    en: To describe a true friend; the verse ends "this is the mark of a true friend"
+  hindi: ''
+  readers: wide
+  tags: [friendship, character, praise]
+  source:
+    id: satakatraya
+    where: '1.73'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0000-ŚTr, 1-9676.conllu
+  check: checked
+
+- id: rajadvare
+  text: राजद्वारे श्मशाने च यस्तिष्ठति स बान्धवः
+  literal:
+    hi: राजा के द्वार पर और श्मशान में जो साथ खड़ा रहे, वही बंधु है
+    en: Whoever stands by you at the king's door and at the burning ground is your kin
+  meaning:
+    hi: जो विपत्ति में साथ दे, वही अपना है
+    en: The one who stays in trouble is your own
+  use:
+    hi: मुश्किल में साथ देनेवाले को धन्यवाद
+    en: To thank someone who stood by you in trouble
+  hindi: ''
+  readers: wide
+  tags: [friendship, thanks, letter]
+  source:
+    id: hitopadesa
+    where: '1.74'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  check: checked
+
+- id: kena-ratnam
+  text: केन रत्नमिदं सृष्टं मित्रमित्यक्षरद्वयम्
+  literal:
+    hi: '"मित्र", यह दो अक्षरों का रत्न किसने रचा?'
+    en: Who made this jewel, the two syllables "mi-tra"?
+  meaning:
+    hi: मित्र शब्द ही अनमोल है
+    en: The very word "friend" is precious
+  use:
+    hi: मित्र को स्नेह-भरे पत्र में
+    en: In a warm letter to a friend
+  hindi: ''
+  readers: wide
+  tags: [friendship, letter]
+  source:
+    id: hitopadesa
+    where: '1.198'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  check: checked
+
+- id: manasyekam
+  text: मनस्येकं वचस्येकं कर्मण्येकं महात्मनाम्
+  literal:
+    hi: महात्माओं के मन में, वचन में और कर्म में एक ही बात होती है
+    en: In the great, mind, word and deed are one
+  meaning:
+    hi: जो सोचो वही कहो, जो कहो वही करो
+    en: Think, speak and act as one
+  use:
+    hi: किसी की प्रशंसा में, या अपने लिए कसौटी
+    en: In praise, or as a standard for oneself
+  hindi: ''
+  readers: wide
+  tags: [character, praise, truth]
+  source:
+    id: hitopadesa
+    where: '1.102'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  check: checked
+
+- id: dharmo-rakshati
+  text: धर्मो रक्षति रक्षितः
+  literal:
+    hi: रक्षा किया हुआ धर्म रक्षा करता है
+    en: Dharma, protected, protects
+  meaning:
+    hi: धर्म को बचाओ, वह तुम्हें बचाएगा
+    en: Guard what is right and it will guard you
+  use:
+    hi: सार्वजनिक कर्तव्य पर; नारे के रूप में बहुत चलता है
+    en: On public duty; often used as a slogan
+  hindi: ''
+  readers: wide
+  tags: [duty, speech, society]
+  source:
+    id: manusmrti
+    where: '8.15'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0007-ManuS, 8-554.conllu
+  check: checked
+
+- id: na-jatu-kaman
+  text: न जातु कामान्न भयान्न लोभाद्धर्मं त्यजेज्जीवितस्यापि हेतोः
+  literal:
+    hi: न चाह से, न डर से, न लोभ से, प्राण बचाने को भी धर्म न छोड़े
+    en: Never give up what is right, from desire, fear or greed, not even to save your life
+  meaning:
+    hi: कुछ भी हो, धर्म न छोड़ो
+    en: Whatever happens, do not give up what is right
+  use:
+    hi: दृढ़ समापन के लिए; महाभारत के अंतिम श्लोकों में है
+    en: For a firm close; it stands among the last verses of the epic
+  speaker:
+    hi: व्यास
+    en: Vyāsa
+  hindi: प्राण जाए पर वचन न जाए
+  readers: wide
+  tags: [duty, courage, speech]
+  source:
+    id: mahabharata
+    where: 18.5.50
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1994-MBh, 18, 5-9686.conllu
+  check: checked
+
+- id: sarvam-paravasham
+  text: सर्वं परवशं दुःखं सर्वमात्मवशं सुखम्
+  literal:
+    hi: जो दूसरे के वश में है, सब दुख है; जो अपने वश में है, सब सुख है
+    en: All that depends on others is pain; all that depends on oneself is happiness
+  meaning:
+    hi: अपने पर निर्भर रहने में सुख है
+    en: Happiness lies in self-reliance
+  use:
+    hi: आत्मनिर्भरता पर लेख में
+    en: On self-reliance
+  hindi: पराधीन सपनेहुँ सुख नाहीं
+  readers: wide
+  tags: [character, wisdom, essay]
+  source:
+    id: manusmrti
+    where: '4.160'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0003-ManuS, 4-536.conllu
+  check: checked
+
+- id: na-jatu-kamah
+  text: न जातु कामः कामानामुपभोगेन शाम्यति
+  literal:
+    hi: भोगने से इच्छा कभी शांत नहीं होती
+    en: Desire is never stilled by enjoying what is desired
+  meaning:
+    hi: जितना पाओ, चाह उतनी बढ़ती है
+    en: The more one gets, the more one wants
+  use:
+    hi: संयम या उपभोग पर लेख में; आगे कहा है कि घी से आग और भड़कती है
+    en: On wanting more; the verse adds that ghee only makes a fire grow
+  hindi: ''
+  readers: wide
+  tags: [wisdom, reflection, essay]
+  source:
+    id: manusmrti
+    where: '2.94'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0001-ManuS, 2-508.conllu
+  check: checked
+
+- id: dharma-nihshreni
+  text: धर्मनिःश्रेणिमास्थाय किंचित्किंचित्समारुह
+  literal:
+    hi: धर्म की सीढ़ी पर पैर रखकर थोड़ा-थोड़ा चढ़ता चल
+    en: Step onto the ladder of dharma and climb little by little
+  meaning:
+    hi: भलाई भी धीरे-धीरे सीखी जाती है
+    en: Goodness too is learnt step by step
+  use:
+    hi: छोटों को कोमल सलाह
+    en: As gentle advice to the young
+  speaker:
+    hi: व्यास अपने पुत्र शुक से
+    en: Vyāsa to his son Śuka
+  hindi: ''
+  readers: wide
+  tags: [posterity, advice, letter]
+  source:
+    id: mahabharata
+    where: 12.309.14
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1636-MBh, 12, 309-6303.conllu
+  check: checked
+
+- id: yany-anavadyani
+  text: यान्यनवद्यानि कर्माणि तानि सेवितव्यानि नो इतराणि
+  literal:
+    hi: जो काम निर्दोष हैं, वही करने चाहिए, दूसरे नहीं
+    en: Do the deeds that are beyond reproach, not the others
+  meaning:
+    hi: हमारी अच्छाई लेना, बुराई नहीं
+    en: Follow our good, not our faults
+  use:
+    hi: बड़े जब छोटों से कहें कि हमारी अच्छी बातें ही अपनाना
+    en: When elders ask the young to follow only their good example
+  speaker:
+    hi: आचार्य शिष्य से
+    en: a teacher to his pupil
+  hindi: ''
+  readers: wide
+  tags: [posterity, advice, duty]
+  source:
+    id: taittiriyopanisad
+    where: 1.11.2
+    url: https://sa.wikisource.org/wiki/तैत्तिरीयोपनिषदत्/शिक्षावल्ली
+  check: checked
+
+- id: yenasya-pitaro
+  text: येनास्य पितरो याता येन याताः पितामहाः । तेन यायात्सतां मार्गम्
+  literal:
+    hi: जिस राह से पिता और दादा गए, सज्जनों की उसी राह से चले
+    en: By the way your fathers went and your grandfathers went, by that way of the good one should go
+  meaning:
+    hi: पुरखों की अच्छी राह पर चलो
+    en: Walk the good road of those before you
+  use:
+    hi: परंपरा पर लेख या भाषण में
+    en: On tradition
+  hindi: ''
+  readers: wide
+  tags: [posterity, tradition, duty]
+  source:
+    id: manusmrti
+    where: '4.178'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0003-ManuS, 4-536.conllu
+  check: checked
+
+- id: atmanah-pratikulani
+  text: आत्मनः प्रतिकूलानि परेषां न समाचरेत्
+  literal:
+    hi: जो अपने को बुरा लगे, वह दूसरों के साथ न करे
+    en: Do not do to others what you would not like for yourself
+  meaning:
+    hi: जैसा अपने लिए चाहो, वैसा दूसरों से करो
+    en: Treat others as you wish to be treated
+  use:
+    hi: सदाचार की पूरी बात एक पंक्ति में
+    en: The whole of good conduct in one line
+  hindi: ''
+  readers: wide
+  tags: [wisdom, duty, advice]
+  source:
+    id: pancatantra
+    where: '3.104'
+    url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०४ख
+  check: checked
+
+- id: na-hi-jnanena
+  text: न हि ज्ञानेन सदृशं पवित्रमिह विद्यते
+  literal:
+    hi: इस संसार में ज्ञान जैसा पवित्र कुछ नहीं
+    en: Nothing here purifies like knowledge
+  meaning:
+    hi: ज्ञान सबसे पवित्र है
+    en: Knowledge is the purest of things
+  use:
+    hi: विद्यालय, पुस्तकालय या पुस्तक के आरंभ में
+    en: To open a school, a library or a book
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: ''
+  readers: wide
+  tags: [learning, speech]
+  source:
+    id: gita
+    where: '4.38'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0886-MBh, 6, BhaGī 4-7245.conllu
+  check: checked
+
+- id: vidya-dadati
+  text: विद्या ददाति विनयं विनयाद्याति पात्रताम्
+  literal:
+    hi: विद्या विनय देती है; विनय से मनुष्य योग्य बनता है
+    en: Learning gives humility; from humility one becomes worthy
+  meaning:
+    hi: सच्ची विद्या विनम्र बनाती है
+    en: True learning makes one humble
+  use:
+    hi: विद्यार्थियों से; बहुत सुनी हुई पंक्ति है, इसलिए अपनी बात भी जोड़िए
+    en: To students; it is very well known, so add something of your own
+  hindi: फलदार पेड़ झुकता है
+  readers: wide
+  tags: [learning, character]
+  source:
+    id: hitopadesa
+    where: '0.6'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  check: checked
+
+- id: nasti-vidyasamam
+  text: नास्ति विद्यासमं चक्षुः
+  literal:
+    hi: विद्या जैसी आँख नहीं
+    en: There is no eye like learning
+  meaning:
+    hi: विद्या से दिखाई देता है
+    en: Learning lets one see
+  use:
+    hi: छोटे आदर्श-वाक्य के रूप में
+    en: As a short motto
+  hindi: ''
+  readers: wide
+  tags: [learning]
+  source:
+    id: mahabharata
+    where: 12.169.33
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1496-MBh, 12, 169-6164.conllu
+  check: checked
+
+- id: sukharthinah
+  text: सुखार्थिनः कुतो विद्या नास्ति विद्यार्थिनः सुखम्
+  literal:
+    hi: आराम चाहनेवाले को विद्या कहाँ, और विद्यार्थी को आराम कहाँ
+    en: Where is learning for one who wants ease? There is no ease for one who wants learning
+  meaning:
+    hi: सीखना हो तो आराम छोड़ो
+    en: To learn, give up comfort
+  use:
+    hi: विद्यार्थी से कड़ी बात कहनी हो तो
+    en: For a stern word to a student
+  speaker:
+    hi: विदुर धृतराष्ट्र से
+    en: Vidura to Dhṛtarāṣṭra
+  hindi: ''
+  readers: wide
+  tags: [learning, effort]
+  source:
+    id: mahabharata
+    where: 5.40.5
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0703-MBh, 5, 40-7488.conllu
+  check: checked
+
+- id: vishad-apyamrtam
+  text: विषादप्यमृतं ग्राह्यं बालादपि सुभाषितम्
+  literal:
+    hi: विष से भी अमृत ले लेना चाहिए, बच्चे से भी अच्छी बात
+    en: Take nectar even from poison, a good saying even from a child
+  meaning:
+    hi: अच्छी बात जहाँ मिले, ले लो
+    en: Take what is good wherever you find it
+  use:
+    hi: किसी से भी सीखने की बात में, विरोधी से भी
+    en: On learning from anyone, even an opponent
+  hindi: ''
+  readers: wide
+  tags: [learning, wisdom]
+  source:
+    id: manusmrti
+    where: '2.239'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0001-ManuS, 2-508.conllu
+  check: checked
+
+- id: puranam-ityeva
+  text: पुराणमित्येव न साधु सर्वं न चापि काव्यं नवमित्यवद्यम्
+  literal:
+    hi: कोई चीज़ पुरानी होने से ही अच्छी नहीं हो जाती, और कोई काव्य नया होने से ही बुरा नहीं हो जाता
+    en: Not everything is good because it is old, nor is a poem bad because it is new
+  meaning:
+    hi: पुराने-नए से नहीं, गुण से परखो
+    en: Judge by merit, not by age
+  use:
+    hi: नई संस्कृत रचना की भूमिका में
+    en: In the preface to a new work in Sanskrit
+  speaker:
+    hi: नाटक का सूत्रधार
+    en: the stage manager of the play
+  hindi: ''
+  readers: wide
+  tags: [writing, preface, wisdom]
+  source:
+    id: malavikagnimitra
+    where: '1.2'
+    url: https://sa.wikisource.org/wiki/मालविकाग्निमित्रम्/प्रथमोऽङ्कः
+  check: checked
+
+- id: satyam-eva
+  text: सत्यमेव जयते नानृतम्
+  literal:
+    hi: सत्य ही जीतता है, झूठ नहीं
+    en: Truth alone wins, not falsehood
+  meaning:
+    hi: अंत में सच की जीत होती है
+    en: In the end truth wins
+  use:
+    hi: भाषण में; भारत का आदर्श-वाक्य है, इसलिए सरकारी-सा लगता है
+    en: In a speech; it is India's motto, so it sounds official
+  hindi: साँच को आँच नहीं
+  readers: wide
+  tags: [truth, speech]
+  source:
+    id: mundakopanisad
+    where: 3.1.6
+    url: https://sa.wikisource.org/wiki/मुण्डकोपनिषद्
+  check: checked
+
+- id: satyam-bruyat
+  text: सत्यं ब्रूयात्प्रियं ब्रूयान्न ब्रूयात्सत्यमप्रियम्
+  literal:
+    hi: सच बोले, प्रिय बोले; अप्रिय सच न बोले
+    en: Say what is true, say what is kind; do not say an unkind truth
+  meaning:
+    hi: सच को मीठे ढंग से कहो
+    en: Tell the truth kindly
+  use:
+    hi: शिष्टाचार पर। अगली पंक्ति भी दीजिए कि प्रिय झूठ भी न बोले, वरना यह चुप्पी का बहाना लगेगा
+    en: On tact. Add the next line, "nor a pleasant untruth", or it seems to excuse silence
+  hindi: ''
+  readers: wide
+  tags: [truth, speech, character]
+  source:
+    id: manusmrti
+    where: '4.138'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Manusmṛti/Manusmṛti-0003-ManuS, 4-536.conllu
+  check: checked
+
+- id: hitam-manohari
+  text: हितं मनोहारि च दुर्लभं वचः
+  literal:
+    hi: जो हितकर भी हो और मन को भाए भी, ऐसी बात दुर्लभ है
+    en: Words both useful and pleasing are rare
+  meaning:
+    hi: काम की बात अक्सर कड़वी होती है
+    en: Useful words are often bitter
+  use:
+    hi: कड़वी सलाह देने से पहले
+    en: Before unwelcome advice
+  speaker:
+    hi: युधिष्ठिर का गुप्तचर
+    en: Yudhiṣṭhira's spy
+  hindi: ''
+  readers: wide
+  tags: [truth, advice, speech]
+  source:
+    id: kiratarjuniya
+    where: '1.4'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kirātārjunīya/Kirātārjunīya-0000-Kir, 1-2265.conllu
+  check: checked
+
+- id: apriyasya-tu
+  text: अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः
+  literal:
+    hi: कड़वी पर हितकर बात कहनेवाला भी दुर्लभ है और सुननेवाला भी
+    en: One who speaks, or hears, a harsh but wholesome word is hard to find
+  meaning:
+    hi: सच्ची सलाह देने और सुनने, दोनों में साहस चाहिए
+    en: Honest advice takes courage to give and to hear
+  use:
+    hi: ऊपर वाली बात को और गंभीरता से कहने के लिए
+    en: The same thought, more weighty
+  speaker:
+    hi: विदुर धृतराष्ट्र से
+    en: Vidura to Dhṛtarāṣṭra
+  hindi: ''
+  readers: wide
+  tags: [truth, advice, courage]
+  source:
+    id: mahabharata
+    where: 5.37.14
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0700-MBh, 5, 37-5713.conllu
+  check: checked
+
+- id: na-sa-sabha
+  text: न सा सभा यत्र न सन्ति वृद्धा न ते वृद्धा ये न वदन्ति धर्मम्
+  literal:
+    hi: वह सभा नहीं जहाँ वृद्ध न हों, और वे वृद्ध नहीं जो धर्म की बात न कहें
+    en: It is no assembly without elders; they are no elders who do not speak for what is right
+  meaning:
+    hi: बड़ों का काम है न्याय के लिए बोलना
+    en: Elders are there to speak up for what is right
+  use:
+    hi: सभा में बोलते समय
+    en: When speaking up in an assembly
+  speaker:
+    hi: विदुर धृतराष्ट्र से
+    en: Vidura to Dhṛtarāṣṭra
+  hindi: ''
+  readers: wide
+  tags: [truth, speech, duty, society]
+  source:
+    id: mahabharata
+    where: 5.35.48
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0698-MBh, 5, 35-5711.conllu
+  check: checked
+
+- id: anudvegakaram
+  text: अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत्
+  literal:
+    hi: ऐसी बात जो किसी को न चुभे, सच्ची हो, प्रिय और हितकर हो
+    en: 'Speech that does not wound: true, kind and useful'
+  meaning:
+    hi: बोलने के चार नियम एक पंक्ति में
+    en: Four rules of speech in one line
+  use:
+    hi: अपने लिखने-बोलने की कसौटी के रूप में
+    en: As a test for one's own speech or writing
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: ''
+  readers: wide
+  tags: [truth, writing, character]
+  source:
+    id: gita
+    where: '17.15'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0899-MBh, 6, BhaGī 17-7706.conllu
+  check: checked
+
+- id: karmanyeva
+  text: कर्मण्येवाधिकारस्ते मा फलेषु कदाचन
+  literal:
+    hi: तुम्हारा अधिकार केवल कर्म पर है, फल पर कभी नहीं
+    en: Your claim is to the work alone, never to its fruits
+  meaning:
+    hi: काम करो, फल की चिंता छोड़ो
+    en: Do the work and leave the result
+  use:
+    hi: फल की चिंता से मुक्त होकर काम करने की बात में; बहुत प्रसिद्ध है
+    en: On working without anxiety over results; it is very well known
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: कर्म कर, फल की चिंता मत कर
+  readers: wide
+  tags: [duty, effort]
+  source:
+    id: gita
+    where: '2.47'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  check: checked
+
+- id: udyamena-hi
+  text: उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः
+  literal:
+    hi: काम उद्यम से पूरे होते हैं, इच्छाओं से नहीं
+    en: Work is done by effort, not by wishes
+  meaning:
+    hi: सोचते रहने से कुछ नहीं होता
+    en: Wishing gets nothing done
+  use:
+    hi: मेहनत के लिए कहना हो
+    en: To urge effort
+  hindi: ''
+  readers: wide
+  tags: [effort, learning]
+  source:
+    id: hitopadesa
+    where: '0.36'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  check: checked
+
+- id: uddhared-atmana
+  text: उद्धरेदात्मनात्मानं नात्मानमवसादयेत्
+  literal:
+    hi: अपने को अपने आप उठाए, अपने को गिरने न दे
+    en: Raise yourself by yourself; do not let yourself sink
+  meaning:
+    hi: अपना सहारा ख़ुद बनो
+    en: Be your own support
+  use:
+    hi: गिरकर सँभलने की बात में
+    en: On getting up after a fall
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: अपनी मदद आप
+  readers: wide
+  tags: [courage, effort, character]
+  source:
+    id: gita
+    where: '6.5'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0888-MBh, 6, BhaGī 6-7624.conllu
+  check: checked
+
+- id: sahasa-vidadhita
+  text: सहसा विदधीत न क्रियामविवेकः परमापदां पदम्
+  literal:
+    hi: कोई काम जल्दबाज़ी में न करे; नासमझी सबसे बड़ी विपत्तियों का घर है
+    en: Do not act in haste; lack of judgement is the chief seat of misfortune
+  meaning:
+    hi: सोचकर करो
+    en: Think before you act
+  use:
+    hi: बड़े निर्णय से पहले
+    en: Before a large decision
+  speaker:
+    hi: युधिष्ठिर भीम से
+    en: Yudhiṣṭhira to Bhīma
+  hindi: बिना बिचारे जो करे, सो पाछे पछताय
+  readers: wide
+  tags: [wisdom, deciding, advice]
+  source:
+    id: kiratarjuniya
+    where: '2.30'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kirātārjunīya/Kirātārjunīya-0001-Kir, 2-9080.conllu
+  check: checked
+
+- id: shvah-karyam
+  text: श्वःकार्यमद्य कुर्वीत पूर्वाह्णे चापराह्णिकम्
+  literal:
+    hi: कल का काम आज करे, और दोपहर बाद का काम सुबह
+    en: Do tomorrow's work today, and the afternoon's in the morning
+  meaning:
+    hi: काम को आगे मत टालो
+    en: Never leave work for later
+  use:
+    hi: टालने के विरुद्ध
+    en: Against delay
+  speaker:
+    hi: पुत्र अपने पिता से
+    en: a son to his father
+  hindi: काल करे सो आज कर, आज करे सो अब
+  readers: wide
+  tags: [time, effort]
+  source:
+    id: mahabharata
+    where: 12.169.14
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1496-MBh, 12, 169-6164.conllu
+  check: checked
+
+- id: na-hi-kalyanakrt
+  text: न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति
+  literal:
+    hi: हे तात, भला करनेवाला कोई भी दुर्गति को नहीं पाता
+    en: No one who does good, my dear, comes to a bad end
+  meaning:
+    hi: भलाई बेकार नहीं जाती
+    en: Good work is never wasted
+  use:
+    hi: जब किसी को लगे कि उसकी भलाई व्यर्थ गई
+    en: To comfort someone whose good work seems wasted
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: कर भला तो हो भला
+  readers: wide
+  tags: [consolation, character]
+  source:
+    id: gita
+    where: '6.40'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0888-MBh, 6, BhaGī 6-7624.conllu
+  check: checked
+
+- id: vikarahetau
+  text: विकारहेतौ सति विक्रियन्ते येषां न चेतांसि त एव धीराः
+  literal:
+    hi: डिगने का कारण होने पर भी जिनके मन नहीं डिगते, वे ही धीर हैं
+    en: The steady are those whose minds do not change when there is cause to change
+  meaning:
+    hi: परीक्षा में ही धीरज दिखता है
+    en: Steadiness shows only under trial
+  use:
+    hi: किसी की दृढ़ता की प्रशंसा में
+    en: In praise of steadiness
+  hindi: ''
+  readers: learned
+  tags: [courage, character, praise]
+  source:
+    id: kumarasambhava
+    where: '1.59'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kumārasaṃbhava/Kumārasaṃbhava-0000-KumSaṃ, 1-7305.conllu
+  check: checked
+
+- id: vajradapi
+  text: वज्रादपि कठोराणि मृदूनि कुसुमादपि
+  literal:
+    hi: वज्र से भी कठोर, फूल से भी कोमल
+    en: Harder than a diamond, softer than a flower
+  meaning:
+    hi: बड़े लोगों का मन दोनों होता है
+    en: Great hearts are both
+  use:
+    hi: दृढ़ और कोमल, दोनों गुणोंवाले व्यक्ति के चित्र में
+    en: For the portrait of someone both strong and tender
+  hindi: ''
+  readers: wide
+  tags: [character, praise, memoir]
+  source:
+    id: uttararamacarita
+    where: '2.7'
+    url: https://sa.wikisource.org/wiki/उत्तररामचरितम्_/द्वितीयोऽङ्कः
+  check: checked
+
+- id: gunah-pujasthanam
+  text: गुणाः पूजास्थानं गुणिषु न च लिङ्गं न च वयः
+  literal:
+    hi: गुणियों में पूजा गुणों की होती है, न स्त्री-पुरुष होने की, न उम्र की
+    en: In the virtuous it is virtue that earns honour, not sex or age
+  meaning:
+    hi: आदर गुण का हो
+    en: Honour goes to merit
+  use:
+    hi: गुण को उम्र और लिंग से ऊपर रखने के लिए
+    en: To set merit above age or sex
+  hindi: ''
+  readers: wide
+  tags: [character, praise, society]
+  source:
+    id: uttararamacarita
+    where: '4.11'
+    url: https://sa.wikisource.org/wiki/उत्तररामचरितम्_/चतुर्थोऽङ्कः
+  check: checked
+
+- id: akrodhena
+  text: अक्रोधेन जयेत्क्रोधमसाधुं साधुना जयेत्
+  literal:
+    hi: क्रोध को शांति से जीते, बुरे को भलाई से जीते
+    en: Conquer anger with calm and the wicked with goodness
+  meaning:
+    hi: बुराई का उत्तर भलाई से दो
+    en: Answer evil with good
+  use:
+    hi: झगड़े या विरोध पर
+    en: On conflict
+  speaker:
+    hi: विदुर धृतराष्ट्र से
+    en: Vidura to Dhṛtarāṣṭra
+  hindi: ''
+  readers: wide
+  tags: [wisdom, character]
+  source:
+    id: mahabharata
+    where: 5.39.58
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0702-MBh, 5, 39-7487.conllu
+  check: checked
+
+- id: yadyad-acarati
+  text: यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः
+  literal:
+    hi: श्रेष्ठ मनुष्य जो-जो करता है, दूसरे लोग भी वही करते हैं
+    en: Whatever the best do, other people do
+  meaning:
+    hi: बड़ों का आचरण ही शिक्षा है
+    en: People learn from what their leaders do
+  use:
+    hi: नेता और बड़ों के कर्तव्य पर
+    en: On the duty of leaders and elders
+  speaker:
+    hi: कृष्ण अर्जुन से
+    en: Kṛṣṇa to Arjuna
+  hindi: ''
+  readers: wide
+  tags: [duty, society, speech]
+  source:
+    id: gita
+    where: '3.21'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0885-MBh, 6, BhaGī 3-7244.conllu
+  check: checked
+
+- id: kalo-duratikramah
+  text: कालो हि दुरतिक्रमः
+  literal:
+    hi: काल को लाँघा नहीं जा सकता
+    en: Time cannot be overstepped
+  meaning:
+    hi: समय के आगे किसी की नहीं चलती
+    en: No one can get past time
+  use:
+    hi: हानि या भाग्य के पलटने पर
+    en: On loss or a change of fortune
+  hindi: समय बलवान है
+  readers: wide
+  tags: [time, mortality]
+  source:
+    id: ramayana
+    where: 3.64.21
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0250-Rām, Ār, 64-1776.conllu
+  check: checked
+
+- id: maranam-prakrtih
+  text: मरणं प्रकृतिः शरीरिणां विकृतिर्जीवितमुच्यते बुधैः
+  literal:
+    hi: ज्ञानी कहते हैं कि देहधारियों का स्वभाव मरना है, जीना तो एक बदलाव भर है
+    en: The wise say death is the natural state of the embodied, and life the exception
+  meaning:
+    hi: जितना जिए, उतना लाभ
+    en: Every day lived is a gain
+  use:
+    hi: विचारशील पाठक को सांत्वना में; ताज़े शोक में बहुत ठंडा लगेगा
+    en: In condolence to a thoughtful reader; too cold for fresh grief
+  speaker:
+    hi: वसिष्ठ का संदेश राजा अज को
+    en: Vasiṣṭha's message to King Aja
+  hindi: ''
+  readers: learned
+  tags: [mortality, consolation, reflection]
+  source:
+    id: raghuvamsa
+    where: '8.87'
+    url: https://sa.wikisource.org/wiki/रघुवंशम्/अष्टमः_सर्गः
+  check: checked
+
+- id: nicair-gacchati
+  text: नीचैर्गच्छत्युपरि च दशा चक्रनेमिक्रमेण
+  literal:
+    hi: दशा पहिए के घेरे की तरह नीचे जाती है और ऊपर आती है
+    en: Fortune goes down and up like the rim of a wheel
+  meaning:
+    hi: बुरे दिन भी घूमकर बीत जाते हैं
+    en: Bad days too will turn
+  use:
+    hi: बुरे दिनों में आशा बँधाने को
+    en: To give hope in bad times
+  speaker:
+    hi: यक्ष अपनी पत्नी को संदेश में
+    en: the yakṣa, in the message to his wife
+  hindi: ''
+  readers: wide
+  tags: [time, consolation]
+  source:
+    id: meghaduta
+    where: '2.50'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Meghadūta/Meghadūta-0001-Megh, Uttarameghaḥ-7334.conllu
+  check: checked
+
+- id: snigdhajana
+  text: स्निग्धजनसंविभक्तं हि दुःखं सह्यवेदनं भवति
+  literal:
+    hi: स्नेही जनों में बाँटा हुआ दुख सहने योग्य हो जाता है
+    en: Grief shared with loving friends becomes bearable
+  meaning:
+    hi: दुख कह देने से हल्का होता है
+    en: Sorrow told is sorrow lightened
+  use:
+    hi: मित्र से मन की बात कहने को कहना हो
+    en: To invite a friend to share a grief
+  speaker:
+    hi: सखियाँ शकुंतला से
+    en: Śakuntalā's friends to her
+  hindi: दुख बाँटने से घटता है
+  readers: wide
+  tags: [friendship, consolation, letter]
+  source:
+    id: sakuntala
+    where: 3, prose
+    url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/तृतीयोऽङ्कः
+  check: checked
+
+- id: bhinnaruchir
+  text: भिन्नरुचिर्हि लोकः
+  literal:
+    hi: लोगों की रुचि अलग-अलग होती है
+    en: People's tastes differ
+  meaning:
+    hi: पसंद अपनी-अपनी
+    en: To each their own
+  use:
+    hi: रुचि के झगड़े को प्यार से समाप्त करने को
+    en: A friendly end to a dispute about taste
+  hindi: पसंद अपनी-अपनी, ख़याल अपना-अपना
+  readers: wide
+  tags: [wisdom, society]
+  source:
+    id: raghuvamsa
+    where: '6.30'
+    url: https://sa.wikisource.org/wiki/रघुवंशम्/षष्ठः_सर्गः
+  check: checked
+
+- id: sarvah-kantam
+  text: सर्वः कान्तमात्मीयं पश्यति
+  literal:
+    hi: हर कोई अपने को सुंदर देखता है
+    en: Everyone finds their own beautiful
+  meaning:
+    hi: अपनी चीज़ सबको प्यारी
+    en: What is ours is dear to us
+  use:
+    hi: अपनी रचना या संतान पर गर्व को हँसी में कहने के लिए
+    en: To smile at one's own pride in a work or a child
+  speaker:
+    hi: राजा दुष्यंत का साथी
+    en: spoken in the talk between the king and his companion
+  hindi: अपना पूत सबको प्यारा
+  readers: learned
+  tags: [writing, satire]
+  source:
+    id: sakuntala
+    where: 2, prose
+    url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/द्वितीयोऽङ्कः
+  check: checked
+
+- id: kshane-kshane
+  text: क्षणे क्षणे यन्नवतामुपैति तदेव रूपं रमणीयतायाः
+  literal:
+    hi: जो हर क्षण नया होता जाए, वही सुंदरता का रूप है
+    en: What becomes new at every moment is the very form of beauty
+  meaning:
+    hi: सुंदर वह, जो हर बार नया लगे
+    en: Beauty is what is new each time
+  use:
+    hi: प्रकृति या कला की सुंदरता पर
+    en: On beauty in nature or art
+  hindi: ''
+  readers: learned
+  tags: [reflection, praise, nature]
+  source:
+    id: sisupalavadha
+    where: '4.17'
+    url: https://sa.wikisource.org/wiki/शिशुपालवधम्/चतुर्थः_सर्गः
+  check: checked

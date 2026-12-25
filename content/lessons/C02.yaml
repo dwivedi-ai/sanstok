@@ -1,0 +1,234 @@
+id: C02
+steps:
+  - kind: explain
+    text:
+      hi: |
+        ### उपसर्ग वाली क्रिया
+        भूतकाल का **अ-** धातु से चिपकता है, उपसर्ग से नहीं। इसलिए पहले क्रिया को भूतकाल में लाइए, फिर उपसर्ग जोड़िए:
+
+        | वर्तमान | जोड़ | भूतकाल |
+        |---|---|---|
+        | **आगच्छति** | आ + अगच्छत् | **आगच्छत्** |
+        | **आनयति** | आ + अनयत् | **आनयत्** |
+        | **निर्गच्छति** | निर् + अगच्छत् | **निरगच्छत्** |
+        | **उपविशति** | उप + अविशत् | **उपाविशत्** |
+        | **प्रविशति** | प्र + अविशत् | **प्राविशत्** |
+        | **उत्तिष्ठति** | उद् + अतिष्ठत् | **उदतिष्ठत्** |
+        | **विस्मरति** | वि + अस्मरत् | **व्यस्मरत्** |
+        | **अनुभवति** | अनु + अभवत् | **अन्वभवत्** |
+
+        अंतिम दो देखिए: अ से पहले इ का य् हुआ, उ का व्।
+
+        ~~अआगच्छत्~~ या ~~अप्रविशत्~~ कभी नहीं। **आगच्छत्** में **अ-** दिखता नहीं, पर है: वर्तमान **आगच्छति**, भूत **आगच्छत्**।
+
+        ### जिनके बिना कहानी नहीं चलती
+
+        | | वह | वे | मैं |
+        |---|---|---|---|
+        | होना | **आसीत्** | **आसन्** | **आसम्** |
+        | करना | **अकरोत्** | **अकुर्वन्** | **अकरवम्** |
+        | बोलना | **अब्रवीत्** | **अब्रुवन्** | **अब्रवम्** |
+        | सुनना | **अशृणोत्** | **अशृण्वन्** | **अशृणवम्** |
+
+        **आसीत्** = था, थी। **आसन्** = थे, थीं।
+      en: |
+        ### Verbs with a prefix
+        The **अ-** of the past clings to the root, not to the prefix. So put the verb into the past first, then add the prefix:
+
+        | Now | Joining | Past |
+        |---|---|---|
+        | **आगच्छति** | ā + agacchat | **आगच्छत्** |
+        | **आनयति** | ā + anayat | **आनयत्** |
+        | **निर्गच्छति** | nir + agacchat | **निरगच्छत्** |
+        | **उपविशति** | upa + aviśat | **उपाविशत्** |
+        | **प्रविशति** | pra + aviśat | **प्राविशत्** |
+        | **उत्तिष्ठति** | ud + atiṣṭhat | **उदतिष्ठत्** |
+        | **विस्मरति** | vi + asmarat | **व्यस्मरत्** |
+        | **अनुभवति** | anu + abhavat | **अन्वभवत्** |
+
+        Look at the last two: before a, the i became y and the u became v.
+
+        Never ~~अआगच्छत्~~ or ~~अप्रविशत्~~. In **आगच्छत्** you cannot see the **अ-**, but it is there: now **आगच्छति**, past **आगच्छत्**.
+
+        ### The ones no story can do without
+
+        | | he, she | they | I |
+        |---|---|---|---|
+        | to be | **आसीत्** | **आसन्** | **आसम्** |
+        | to do | **अकरोत्** | **अकुर्वन्** | **अकरवम्** |
+        | to say | **अब्रवीत्** | **अब्रुवन्** | **अब्रवम्** |
+        | to hear | **अशृणोत्** | **अशृण्वन्** | **अशृणवम्** |
+
+        **आसीत्** = was. **आसन्** = were.
+  - kind: explain
+    text:
+      hi: |
+        ### "रहता था", "जाती थी"
+        जो बात पहले बार-बार या लंबे समय तक होती थी, उसके लिए वर्तमान की क्रिया के बाद **स्म** रख दीजिए। **स्म** अकेला अर्थ नहीं रखता; वह वर्तमान को बीता हुआ बना देता है।
+
+        - **अहं प्रतिदिनं विद्यालयं गच्छामि स्म** = मैं रोज़ विद्यालय जाता था, जाती थी
+        - **जनाः मार्गे चलन्ति स्म** = लोग रास्ते पर चलते थे
+
+        (**प्रतिदिनम्** = रोज़, हर दिन)
+
+        **स्म** के साथ **अ-** नहीं लगता। **अगच्छत्** या **गच्छति स्म**, दोनों में से एक: ~~अगच्छत् स्म~~ नहीं, **गच्छति स्म**।
+
+        पुरानी कथाएँ इससे खुलती भी हैं और एक बार की घटना भी सुनाती हैं, इसलिए केवल "करता था" तक बँधा मत मानिए।
+
+        ### राजाओं की कहानी
+
+        - **पुरा** = पुराने समय में, बहुत पहले
+        - **प्रतिवसति** = रहता है, बसता है
+        - **राज्यम्** = राज्य
+        - **सैन्यम्** = सेना (शब्द नपुंसक है)
+        - **युद्धम्** = युद्ध, **विजयः** = जीत
+        - **पराजयते** = हराता है, **पराजितः** = हारा हुआ, हराया हुआ
+      en: |
+        ### "Used to live", "used to go"
+        For what happened again and again, or went on for a long time, put **स्म** after a verb in the present. **स्म** has no meaning of its own; it turns the present into past.
+
+        - **अहं प्रतिदिनं विद्यालयं गच्छामि स्म** = I used to go to school every day
+        - **जनाः मार्गे चलन्ति स्म** = people used to walk on the road
+
+        (**प्रतिदिनम्** = every day)
+
+        With **स्म** there is no **अ-**. Use **अगच्छत्** or **गच्छति स्म**, one of the two: not ~~अगच्छत् स्म~~ but **गच्छति स्म**.
+
+        Old tales open with it, and they also use it for things that happened once, so do not tie it to "used to" alone.
+
+        ### Words for a tale of kings
+
+        - **पुरा** = long ago, in old times
+        - **प्रतिवसति** = lives, dwells
+        - **राज्यम्** = kingdom
+        - **सैन्यम्** = army (the word is neuter)
+        - **युद्धम्** = war, battle, **विजयः** = victory
+        - **पराजयते** = defeats, **पराजितः** = defeated
+  - {kind: rule, rule: tense.sma}
+  - kind: example
+    text: {hi: "पहले वाक्य में **स्म**, आगे **अ-**। कहानी का दृश्य और घटना इसी तरह अलग होते हैं।", en: "**स्म** in the first sentence, **अ-** after it. This is how the scene and the events are kept apart."}
+    example:
+      text: "पुरा एकस्मिन् राज्ये एकः वृद्धः राजा प्रतिवसति स्म। तस्य सैन्यं महत् न आसीत्। एकदा अन्यः राजा युद्धाय आगच्छत्। सैनिकाः धैर्यं न अत्यजन्। वृद्धस्य राज्ञः विजयः अभवत्। जनाः उत्सवम् अकुर्वन्।"
+      meaning: {hi: "बहुत पहले एक राज्य में एक बूढ़ा राजा रहता था। उसकी सेना बड़ी नहीं थी। एक बार दूसरा राजा युद्ध के लिए आया। सैनिकों ने धीरज नहीं छोड़ा। बूढ़े राजा की जीत हुई। लोगों ने उत्सव मनाया।", en: "Long ago there lived an old king in a certain kingdom. His army was not large. Once another king came to make war. The soldiers did not lose courage. Victory went to the old king. The people held a festival."}
+      composed: true
+  - kind: exercise
+    exercise:
+      id: C02-1
+      kind: match
+      prompt: {hi: "वर्तमान को उसके भूतकाल से जोड़िए।", en: "Match the present with its past."}
+      options: ["**आगच्छति**|**आगच्छत्**", "**प्रविशति**|**प्राविशत्**", "**करोति**|**अकरोत्**", "**अस्ति**|**आसीत्**", "**विस्मरति**|**व्यस्मरत्**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "उपसर्ग आगे रहता है, **अ-** उसके ठीक पीछे छिपा है।", en: "The prefix stays in front; the **अ-** hides just behind it."}]
+      skills: [verb.prefix, tense.lan]
+  - kind: exercise
+    exercise:
+      id: C02-2
+      kind: type_form
+      prompt: {hi: "\"वह उतरा/उतरी\" लिखिए।", en: "Write \"he, she got down\"."}
+      show: "अवतरति"
+      answers: ["अवातरत्"]
+      hints: [{hi: "पहले **तरति** का भूतकाल सोचिए, फिर आगे \"अव\" रखिए। अ और अ मिलकर बड़े हो जाते हैं।", en: "First find the past of **तरति**, then put ava in front. a and a melt into a long one."}]
+      skills: [verb.prefix, "word:ava-tF.v1"]
+  - kind: exercise
+    exercise:
+      id: C02-3
+      kind: type_form
+      prompt: {hi: "\"मैंने प्रणाम किया\" एक शब्द में लिखिए।", en: "Write \"I bowed\" in one word."}
+      show: "प्रणमामि"
+      answers: ["प्राणमम्"]
+      hints: [{hi: "प्र + **अनमम्**। न् का ण् बना रहता है।", en: "pra + **अनमम्**. The n still turns into ṇ."}]
+      skills: [verb.prefix, "word:pra-nam.v1"]
+  - kind: exercise
+    exercise:
+      id: C02-4
+      kind: choose
+      prompt: {hi: "\"बच्चे घर से निकले।\" कौन-सी क्रिया?", en: "\"The children went out of the house.\" Which verb?"}
+      options: ["**निरगच्छत्**", "**निर्गच्छन्ति**", "**निरगच्छन्**"]
+      answers: ["2"]
+      hints: [{hi: "बात बीती हुई है, और निकलने वाले बहुत हैं। भूतकाल का **अ-** उपसर्ग के पीछे ढूँढ़िए।", en: "It is over, and those who went out are many. Look for the **अ-** of the past behind the prefix."}]
+      skills: [verb.prefix, tense.lan]
+  - kind: exercise
+    exercise:
+      id: C02-5
+      kind: fill
+      prompt: {hi: "दादाजी पहले रोज़ बगीचे जाते थे।", en: "Grandfather used to go to the park every day."}
+      show: "पितामहः प्रतिदिनम् उद्यानं गच्छति ___।"
+      answers: ["स्म"]
+      hints: [{hi: "वर्तमान की क्रिया वहीं है। उसे बीते समय में ले जाने वाला छोटा शब्द चाहिए।", en: "The present verb is already there. You need the small word that carries it into the past."}]
+      skills: [syntax.sma]
+  - kind: exercise
+    exercise:
+      id: C02-6
+      kind: fill
+      prompt: {hi: "उस राज्य में बहुत विद्वान् लोग थे।", en: "There were many learned men in that kingdom."}
+      show: "तस्मिन् राज्ये बहवः पण्डिताः ___।"
+      answers: ["(आसन्/अभवन्/अवसन्/सन्ति_स्म)"]
+      hints: [{hi: "\"था\" नहीं, \"थे\"।", en: "Not \"was\" but \"were\"."}]
+      skills: [tense.lan, "word:rAjya.n"]
+  - kind: exercise
+    exercise:
+      id: C02-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: पुराने समय में यहाँ एक मुनि रहते थे।", en: "Build the sentence: Long ago a sage lived here."}
+      options: ["स्म", "मुनिः", "अत्र", "प्रतिवसति", "एकः", "पुरा"]
+      answers: ["पुरा अत्र एकः मुनिः प्रतिवसति_स्म"]
+      hints: [{hi: "समय, स्थान, व्यक्ति, क्रिया। **स्म** अपनी क्रिया का हाथ नहीं छोड़ता।", en: "Time, place, person, verb. **स्म** does not let go of its verb."}]
+      skills: [syntax.sma, "word:purA.ind", "word:prati-vas.v1"]
+  - kind: exercise
+    exercise:
+      id: C02-8
+      kind: fix
+      prompt: {hi: "दो भूतकाल एक साथ आ गए। सुधारिए: वह (स्त्री) रोज़ गाना गाती थी।", en: "Two pasts have met in one verb. Repair: She used to sing a song every day."}
+      show: "सा प्रतिदिनं गीतम् अगायत् स्म।"
+      answers: ["सा प्रतिदिनं गीतं गायति_स्म", "सा प्रतिदिनं गीतम् अगायत्"]
+      hints: [{hi: "**अ-** और **स्म** में से एक को जाना होगा।", en: "One of the two has to go: **अ-** or **स्म**."}]
+      skills: [syntax.sma, tense.lan]
+  - kind: exercise
+    exercise:
+      id: C02-9
+      kind: fix
+      prompt: {hi: "**अ-** गलत जगह बैठा है। सुधारिए: सैनिक नगर में घुसे।", en: "The **अ-** sits in the wrong place. Repair: The soldiers entered the town."}
+      show: "सैनिकाः नगरम् अप्रविशन्।"
+      answers: ["सैनिकाः नगरं (प्राविशन्/प्रविष्टाः/प्रविष्टवन्तः)"]
+      hints: [{hi: "\"प्र\" को हटाकर भूतकाल बनाइए, फिर उसे वापस लगाइए।", en: "Take pra away, make the past, then put it back."}]
+      skills: [verb.prefix]
+  - kind: exercise
+    exercise:
+      id: C02-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "युद्धे राजा पराजितः। तस्य सैनिकाः वनं प्राविशन्।"
+      answers: ["hi:युद्ध में राजा हार गया। उसके सैनिक वन में घुस गए।", "hi:युद्ध में राजा हारा। उसके सैनिक जंगल में चले गए।", "hi:युद्ध में राजा हराया गया। उसके सैनिकों ने वन में प्रवेश किया।", "en:The king was defeated in battle. His soldiers entered the forest.", "en:The king was defeated in the war. His soldiers went into the forest."]
+      hints: [{hi: "**प्राविशन्** में \"प्र\" के बाद **अ-** छिपा है।", en: "In **प्राविशन्** the **अ-** is hidden after pra."}]
+      skills: [verb.prefix, "word:yudDa.n", "word:parA-ji.v1"]
+  - kind: exercise
+    exercise:
+      id: C02-11
+      kind: to_sanskrit
+      prompt: {hi: "मेरे दादाजी उस गाँव में रहते थे।", en: "My grandfather used to live in that village."}
+      answers: ["मम पितामहः तस्मिन्_ग्रामे (वसति_स्म/प्रतिवसति_स्म/निवसति_स्म/अवसत्/प्रत्यवसत्/न्यवसत्)"]
+      hints: [{hi: "लंबे समय की बात है। वर्तमान की क्रिया से चलिए और अंत में एक छोटा शब्द जोड़िए।", en: "This went on for years. Start from the present verb and add one small word at the end."}]
+      skills: [syntax.sma, "word:prati-vas.v1"]
+  - kind: exercise
+    exercise:
+      id: C02-12
+      kind: to_sanskrit
+      prompt: {hi: "सैनिक गाँव में आए और उन्होंने पानी पिया।", en: "The soldiers came to the village and drank water."}
+      answers: ["सैनिकाः ग्रामम् (आगच्छन्/आगताः/आगतवन्तः) जलं_च (अपिबन्/पीतवन्तः)", "सैनिकाः ग्रामम् (आगच्छन्/आगताः/आगतवन्तः) जलम् (अपिबन्_च/पीतवन्तः_च)", "सैनिकाः ग्रामम् (आगच्छन्/आगताः/आगतवन्तः) ते_च जलम् (अपिबन्/पीतवन्तः)", "सैनिकाः ग्रामम् आगत्य जलम् (अपिबन्/पीतवन्तः)"]
+      hints: [{hi: "दो क्रियाएँ, कर्ता एक। \"उन्होंने\" को अलग से कहने की ज़रूरत नहीं।", en: "Two verbs, one subject. You need not say \"they\" again."}]
+      skills: [verb.prefix, tense.lan]
+  - kind: write
+    text:
+      hi: |
+        आपका बचपन "था" और "करता था" से भरा है। सोचिए: आप कहाँ रहते थे, रोज़ क्या करते थे, घर में कौन था। फिर एक दिन की एक घटना।
+
+        रोज़ की बातों के लिए **स्म**, एक दिन की घटना के लिए **अ-**।
+      en: |
+        Your childhood is full of "was" and "used to". Think: where did you live, what did you do each day, who was at home? Then one thing that happened on one day.
+
+        For the daily things use **स्म**, for the event of one day use **अ-**.
+    exercise:
+      id: C02-13
+      kind: free_write
+      prompt: {hi: "बचपन पर छह वाक्य लिखिए: चार **स्म** वाले, दो **अ-** वाले।", en: "Write six sentences about your childhood: four with **स्म**, two with **अ-**."}
+      skills: [syntax.sma, tense.lan, verb.prefix]

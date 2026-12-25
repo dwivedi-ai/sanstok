@@ -1,0 +1,176 @@
+id: B18
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "भगवान", "बलवान", "बुद्धिमान", "श्रीमान": हिन्दी में यहाँ भी केवल कर्ता-रूप है। मूल **-वत्** या **-मत्** पर समाप्त होता है। **भवान्** और **गतवान्** इसी परिवार के हैं।
+
+        | हिन्दी | **बलवान्** | कई |
+        |---|---|---|
+        | कर्ता | **बलवान्** | **बलवन्तः** |
+        | को (कर्म) | **बलवन्तम्** | **बलवतः** |
+        | ने, के साथ | **बलवता** | **बलवद्भिः** |
+        | को (देना), के लिए | **बलवते** | **बलवद्भ्यः** |
+        | से (अलग), का | **बलवतः** | **बलवद्भ्यः**; "का": **बलवताम्** |
+        | में, पर | **बलवति** | **बलवत्सु** |
+
+        स्त्रीलिंग: **बलवती**, **नदी** की तरह। नपुंसक: **बलवत्**।
+
+        ~~धनवानस्य~~ नहीं: **धनवतः** = धनवान का। कर्ता-रूप में अंत जोड़ देना हिन्दी वालों की आम भूल है। पहले **-वत्** पर लौटिए, फिर अंत जोड़िए।
+
+        इसी से **भवतः** = आपका, **भवता** = आपने, आपके साथ, **भवते** = आपको (देना), **भवन्तम्** = आपको (कर्म), **भवन्तः** = आप लोग।
+      en: |
+        “भगवान” (lord), “बलवान” (strong), “बुद्धिमान” (intelligent), “श्रीमान” (sir): here again Hindi has only the subject form. The stem ends in **-वत्** or **-मत्**. **भवान्** and **गतवान्** belong to this family.
+
+        | Meaning | **बलवान्** | Several |
+        |---|---|---|
+        | subject | **बलवान्** | **बलवन्तः** |
+        | object | **बलवन्तम्** | **बलवतः** |
+        | by, with | **बलवता** | **बलवद्भिः** |
+        | to, for | **बलवते** | **बलवद्भ्यः** |
+        | from, of | **बलवतः** | **बलवद्भ्यः**; "of": **बलवताम्** |
+        | in, on | **बलवति** | **बलवत्सु** |
+
+        Feminine: **बलवती**, like **नदी**. Neuter: **बलवत्**.
+
+        Not ~~धनवानस्य~~ but **धनवतः** = of the wealthy man. Adding an ending to the subject form is a common mistake. Go back to **-वत्** first, then add the ending.
+
+        From the same table: **भवतः** = your, **भवता** = by you, with you, **भवते** = to you, **भवन्तम्** = you (object), **भवन्तः** = you (several).
+  - kind: explain
+    text:
+      hi: |
+        ### महान्: एक छोटा अपवाद
+        **महत्** = बड़ा, महान। इसमें आ लंबा है:
+
+        | | पुल्लिंग | स्त्रीलिंग | नपुंसक |
+        |---|---|---|---|
+        | कर्ता | **महान्** | **महती** | **महत्** |
+        | कर्म | **महान्तम्** | **महतीम्** | **महत्** |
+        | कई | **महान्तः** | **महत्यः** | **महान्ति** |
+        | का | **महतः** | **महत्याः** | **महतः** |
+
+        "बड़ा" हिन्दी में सब पर चलता है; यहाँ लिंग देखिए: **महान् पुरुषः**, **महती नदी**, **महत् वस्तु**, **महत् कार्यम्**।
+
+        ### शब्द
+
+        - **भगवान्** = भगवान, पूज्य व्यक्ति; **भगवन्** = हे भगवान
+        - **बुद्धिमान्** = बुद्धिमान, **धनवान्** = धनवान, **श्रीमान्** = श्रीमान
+        - **पुरुषः** = पुरुष, मनुष्य
+      en: |
+        ### **महान्**: a small exception
+        **महत्** = great, large. It has a long ā:
+
+        | | Masculine | Feminine | Neuter |
+        |---|---|---|---|
+        | subject | **महान्** | **महती** | **महत्** |
+        | object | **महान्तम्** | **महतीम्** | **महत्** |
+        | several | **महान्तः** | **महत्यः** | **महान्ति** |
+        | of | **महतः** | **महत्याः** | **महतः** |
+
+        Watch the gender: **महान् पुरुषः**, **महती नदी**, **महत् वस्तु**, **महत् कार्यम्**.
+
+        ### Words
+
+        - **भगवान्** = lord, revered one; **भगवन्** = O lord
+        - **बुद्धिमान्** = intelligent, **धनवान्** = wealthy, **श्रीमान्** = sir, honourable
+        - **पुरुषः** = man, person
+  - {kind: example, example: {text: "बुद्धिमन्तः जनाः अल्पं वदन्ति।", meaning: {hi: "बुद्धिमान लोग कम बोलते हैं। (**अल्पम्** = थोड़ा, कम)", en: "Intelligent people speak little. (**अल्पम्** = little)"}, composed: true}}
+  - {kind: example, example: {text: "भवता महत् कार्यं कृतम्।", meaning: {hi: "आपने बड़ा काम किया।", en: "You have done a great deed."}, composed: true}}
+  - {kind: example, example: {text: "धनवतः पुत्रः अपि परिश्रमेण एव विद्यां लभते।", meaning: {hi: "धनवान का बेटा भी मेहनत से ही विद्या पाता है।", en: "Even a rich man's son gains learning only by hard work."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B18-1
+      kind: choose
+      prompt: {hi: "\"धनवान का घर\" के लिए सही रूप चुनिए।", en: "Choose the right form for \"the rich man's house\"."}
+      options: ["**धनवान् गृहम्**", "**धनवतः गृहम्**", "**धनवन्तम् गृहम्**"]
+      answers: ["1"]
+      hints: [{hi: "पहले **-वत्** पर लौटिए, फिर \"का\" का अंत जोड़िए।", en: "Go back to **-वत्**, then add the ending for \"of\"."}]
+      skills: [stem.vat, case.6.s]
+  - kind: exercise
+    exercise:
+      id: B18-2
+      kind: match
+      prompt: {hi: "सही \"महान\" चुनकर जोड़े बनाइए।", en: "Pair each word with the right form of \"great\"."}
+      options: ["**महान्**|**पुरुषः**", "**महती**|**नदी**", "**महत्**|**वस्तु**", "**महान्तः**|**राजानः**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "पहले शब्द का लिंग और वचन तय कीजिए।", en: "First settle the gender and number of the noun."}]
+      skills: [stem.vat, agree.adj, "word:mahat.adj"]
+  - kind: exercise
+    exercise:
+      id: B18-3
+      kind: type_form
+      prompt: {hi: "\"बुद्धिमान ने\" लिखिए।", en: "Write \"by the intelligent man\"."}
+      show: "बुद्धिमान्"
+      answers: ["बुद्धिमता"]
+      hints: [{hi: "मूल **-मत्**, फिर **-आ**।", en: "The stem ends in **-मत्**; then add **-आ**."}]
+      skills: [stem.vat, case.3.s, "word:budDimat.adj"]
+  - kind: exercise
+    exercise:
+      id: B18-4
+      kind: type_form
+      prompt: {hi: "\"बलवान\" का बहुवचन (कर्ता) लिखिए।", en: "Write \"strong men\" as the subject."}
+      show: "बलवान्"
+      answers: ["बलवन्तः"]
+      hints: [{hi: "**गतवन्तः** याद है?", en: "Remember **गतवन्तः**?"}]
+      skills: [stem.vat, "word:balavat.adj"]
+  - kind: exercise
+    exercise:
+      id: B18-5
+      kind: fill
+      prompt: {hi: "मैं यह पुस्तक आपको (पुरुष को) देता/देती हूँ।", en: "I give this book to you, sir."}
+      show: "अहम् एतत् पुस्तकं ___ यच्छामि।"
+      answers: ["भवते"]
+      hints: [{hi: "**भवान्** का मूल **भवत्** है। पाने वाले का अंत जोड़िए।", en: "The stem of **भवान्** is **भवत्**. Add the ending of the receiver."}]
+      skills: [stem.vat, use.bhavat, govern.dA]
+  - kind: exercise
+    exercise:
+      id: B18-6
+      kind: fix
+      prompt: {hi: "लिंग गलत है। सुधारिए: यह बड़ा काम है।", en: "The gender is wrong. Repair: This is a great task."}
+      show: "एतत् महान् कार्यम्।"
+      answers: ["एतत् महत्_कार्यम् [अस्ति]"]
+      hints: [{hi: "**कार्यम्** नपुंसक है।", en: "**कार्यम्** is neuter."}]
+      skills: [stem.vat, agree.adj]
+  - kind: exercise
+    exercise:
+      id: B18-7
+      kind: fix
+      prompt: {hi: "कर्ता-रूप में ही अंत जोड़ दिया गया है। सुधारिए: लोग भगवान को प्रणाम करते हैं।", en: "The ending was added to the subject form. Repair: People bow to the lord."}
+      show: "जनाः भगवानं नमन्ति।"
+      answers: ["जनाः (भगवन्तं/भगवते) (नमन्ति/प्रणमन्ति)"]
+      hints: [{hi: "**बलवान्** की दूसरी पंक्ति देखिए।", en: "Look at the second row of **बलवान्**."}]
+      skills: [stem.vat, "word:Bagavat.n"]
+  - kind: exercise
+    exercise:
+      id: B18-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "बलवति अपि राज्ञि प्रजाः न स्निह्यन्ति, किन्तु गुणवति स्निह्यन्ति।"
+      answers: ["hi:बलवान राजा से भी प्रजा स्नेह नहीं करती, लेकिन गुणवान से करती है", "hi:राजा बलवान हो तो भी प्रजा उससे स्नेह नहीं करती, गुणवान से करती है", "en:The people do not love even a strong king, but they love a virtuous one", "en:Even a powerful king is not loved by his people, but a good one is"]
+      hints: [{hi: "जिससे स्नेह हो वह सप्तमी में। **गुणवति** = गुणवान पर।", en: "The one who is loved is in the locative. **गुणवति** = on a virtuous man."}]
+      skills: [stem.vat, stem.an, "word:snih.v4"]
+  - kind: exercise
+    exercise:
+      id: B18-9
+      kind: to_sanskrit
+      prompt: {hi: "मैंने एक बड़ी नदी देखी।", en: "I saw a great river."}
+      answers: ["मया (महती/विशाला)_नदी दृष्टा", "अहं (महतीं/विशालां)_नदीं (दृष्टवान्/दृष्टवती)"]
+      hints: [{hi: "नदी स्त्रीलिंग है, और **मया** के साथ वही कर्ता के रूप में आएगी।", en: "The river is feminine, and with **मया** it stands in the subject form."}]
+      skills: [stem.vat, krt.ta, agree.adj]
+  - kind: exercise
+    exercise:
+      id: B18-10
+      kind: to_sanskrit
+      prompt: {hi: "क्या आपका (पुरुष) बेटा भी बुद्धिमान है?", en: "Is your son intelligent too, sir?"}
+      answers: ["किं भवतः_पुत्रः_अपि बुद्धिमान् [अस्ति]", "अपि_भवतः_पुत्रः_अपि_बुद्धिमान्_[अस्ति]"]
+      hints: [{hi: "\"आपका\" भी इसी तालिका से बनता है।", en: "\"Your\" comes out of the same table."}]
+      skills: [stem.vat, use.bhavat, syntax.question]
+  - kind: write
+    text:
+      hi: "किसी ऐसे व्यक्ति के बारे में लिखिए जिसे आप महान मानते हैं: घर का, गाँव का या इतिहास का।"
+      en: "Write about someone you consider great: from your home, your village or history."
+    exercise:
+      id: B18-11
+      kind: free_write
+      prompt: {hi: "आठ वाक्य लिखिए। **महत्** तीन अलग रूपों में आए, और एक शब्द **-वत्** या **-मत्** वाला।", en: "Write eight sentences. Use **महत्** in three forms, and one other word in **-वत्** or **-मत्**."}
+      skills: [stem.vat, agree.adj, krt.ta]

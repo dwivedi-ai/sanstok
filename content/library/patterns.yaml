@@ -1,0 +1,778 @@
+# Sentence frames from great writers. `frame` holds the fixed words, … stands for yours; `passage` names a passage that shows it.
+
+- id: object-command
+  level: 1
+  title:
+    hi: दो शब्द का आदेश
+    en: The two-word command
+  frame: … वद
+  how:
+    hi: 'जिसके बारे में कहना है उसे द्वितीया (को) में रखिए, फिर आज्ञा की क्रिया (लोट्): सत्यम् + वद'
+    en: 'Put the thing in the accusative, then the command form of the verb: satyam + vada'
+  use:
+    hi: सलाह, विदाई, पत्र का अंतिम भाग
+    en: Advice, farewell, the end of a letter
+  example:
+    sa: सत्यं वद । धर्मं चर
+    hi: सच बोलो। धर्म पर चलो
+    en: Speak the truth. Do what is right
+    source:
+      id: taittiriyopanisad
+      where: '1.11'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Taittirīyopaniṣad/Taittirīyopaniṣad-0010-TU, 1, 11-12691.conllu
+  try_it:
+    hi: अपने लिए दो शब्द के तीन आदेश लिखिए
+    en: Write three two-word commands to yourself
+  passage: satyam-vada
+  tags: [teaching, letter]
+  check: checked
+
+- id: asti-nama
+  level: 1
+  title:
+    hi: कहानी का दरवाज़ा
+    en: The door into a story
+  frame: अस्ति … नाम …
+  how:
+    hi: 'अस्ति (है), फिर जगह सप्तमी (में) में, फिर नाम, "नाम", और वह क्या है: अस्ति … पर्वते … नाम सिंहः। नाम और संज्ञा दोनों प्रथमा में रहते हैं'
+    en: asti, "there is"; the place in the locative; the name; nāma; and what it is. The name and the noun both stand in the nominative
+  use:
+    hi: कहानी, किसी जगह या व्यक्ति का परिचय
+    en: Stories; introducing a place or a person
+  example:
+    sa: अस्ति हस्तिनापुरे विलासो नाम रजकः
+    hi: हस्तिनापुर में विलास नाम का एक धोबी था
+    en: In Hastināpura there was a washerman named Vilāsa
+    source:
+      id: hitopadesa
+      where: '3.10'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  try_it:
+    hi: अपने गाँव या शहर के किसी एक व्यक्ति को इसी तरह दरवाज़े से भीतर लाइए
+    en: Bring one person of your village or town in through this door
+  passage: gardabhah
+  tags: [story]
+  check: checked
+
+- id: hi-general-truth
+  level: 1
+  title:
+    hi: एक सच सबके लिए
+    en: One truth for everyone
+  frame: … हि …
+  how:
+    hi: छोटा वाक्य, जिसमें दूसरे स्थान पर हि (क्योंकि, सचमुच) हो। अपनी घटना के ठीक बाद रखिए
+    en: A short sentence with hi, "for", in second place. Put it straight after your own particular case
+  use:
+    hi: निबंध या पत्र में अपनी बात को सहारा देना
+    en: Backing a point in an essay or letter
+  example:
+    sa: भिन्नरुचिर्हि लोकः
+    hi: लोगों की पसंद अलग-अलग होती ही है
+    en: for people's tastes differ
+    source:
+      id: raghuvamsa
+      where: '6.30'
+      url: https://sa.wikisource.org/wiki/रघुवंशम्/षष्ठः_सर्गः
+  try_it:
+    hi: अपने दिन की एक घटना लिखिए, फिर हि के साथ वह सच जो सब पर लागू हो
+    en: Write one event of your day, then with hi the truth that holds for all
+  tags: [essay, wisdom]
+  check: checked
+
+- id: yatha-tatha
+  level: 2
+  title:
+    hi: जैसे … वैसे
+    en: As … so
+  frame: यथा … एवं …
+  how:
+    hi: पहले वह चीज़ जो सबने देखी है, फिर वह बात जो समझानी है। दोनों हिस्सों में शब्दों का क्रम एक जैसा रखिए। एवम् की जगह तथा भी आता है
+    en: First a thing everyone has seen, then what you want to explain. Keep the word order the same in both halves. tathā can stand for evam
+  use:
+    hi: समझाना, सांत्वना, निबंध
+    en: Teaching, comfort, essay
+  example:
+    sa: यथा फलानां पक्वानां नान्यत्र पतनाद्भयम् । एवं नरस्य जातस्य नान्यत्र मरणाद्भयम्
+    hi: जैसे पके फलों को गिरने के सिवा कोई डर नहीं, वैसे ही जन्मे हुए मनुष्य को मरने के सिवा कोई डर नहीं
+    en: As ripe fruit has nothing to fear but falling, so one who is born has nothing to fear but death
+    source:
+      id: ramayana
+      where: 2.98.17
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0173-Rām, Ay, 98-1466.conllu
+  try_it:
+    hi: रसोई या खेत की किसी चीज़ से शुरू कीजिए और अपने मन की किसी बात पर पहुँचिए
+    en: Begin with something from kitchen or field and arrive at something in your mind
+  passage: vasamsi-jirnani
+  tags: [teaching, consolation, essay]
+  check: checked
+
+- id: shreyo-na-tu
+  level: 2
+  title:
+    hi: यह अच्छा, वह नहीं
+    en: Better this than that
+  frame: … श्रेयः न तु …
+  how:
+    hi: 'दोनों चीज़ें प्रथमा में, नपुंसक "-तम्" वाले रूप सबसे सरल हैं: ज्वलितम्, धूमायितम्। बीच में श्रेयः (ज़्यादा अच्छा) और न तु (पर … नहीं)'
+    en: 'Both things in the nominative; the neuter -tam forms are easiest: jvalitam, dhūmāyitam. Between them śreyaḥ, "better", and na tu, "but not"'
+  use:
+    hi: भाषण, हिम्मत बँधाना, निबंध का अंत
+    en: Speeches, giving heart, the close of an essay
+  example:
+    sa: मुहूर्तं ज्वलितं श्रेयो न तु धूमायितं चिरम्
+    hi: पल भर जल उठना अच्छा, देर तक धुआँ देते रहना नहीं
+    en: Better to blaze for a moment than to smoke for long
+    source:
+      id: mahabharata
+      where: 5.131.13
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0794-MBh, 5, 131-8086.conllu
+  try_it:
+    hi: '"… लिखितं श्रेयः, न तु …" पूरा कीजिए'
+    en: Complete "… likhitaṃ śreyaḥ, na tu …", better written … than …
+  passage: muhurtam-jvalitam
+  tags: [speech, courage]
+  check: checked
+
+- id: varam-na
+  level: 2
+  title:
+    hi: एक भला, सौ नहीं
+    en: Rather one than a hundred
+  frame: वरम् … न च …
+  how:
+    hi: 'वरम् (इससे भला) वाक्य के आरंभ में, और जो चुना वह प्रथमा में: एकः पुत्रः। जो नहीं चुना, वह भी प्रथमा में आ सकता है, या यहाँ की तरह तृतीया (से) में: सौ मूर्खों से भी (काम) नहीं'
+    en: 'varam, "rather", opens the sentence, and what is chosen stands in the nominative: ekaḥ putraḥ. What is not chosen may be nominative too, or, as here, instrumental: not with even a hundred fools'
+  use:
+    hi: चुनाव को साफ़ करना
+    en: Making a choice clear
+  example:
+    sa: वरमेको गुणी पुत्रो न च मूर्खशतैरपि
+    hi: एक गुणी पुत्र भला, सौ मूर्ख भी नहीं
+    en: Rather one son of worth than even a hundred fools
+    source:
+      id: hitopadesa
+      where: '0.18'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  try_it:
+    hi: '"वरम् एकं … , न च …" से बताइए कि आपको कम क्या चाहिए, पर अच्छा'
+    en: With "varam ekaṃ …, na ca …" say of what you want little, but good
+  tags: [wisdom, essay]
+  check: checked
+
+- id: a-not-b
+  level: 1
+  title:
+    hi: इससे, उससे नहीं
+    en: By this, not by that
+  frame: …एन … न …ऐः
+  how:
+    hi: 'साधन तृतीया (से) में: उद्यमेन। जिससे काम नहीं होता, वह भी तृतीया में, उसके आगे न: न मनोरथैः'
+    en: 'The means stands in the instrumental: udyamena. What does not work is also instrumental, with na before it: na manorathaiḥ'
+  use:
+    hi: सलाह, सूक्ति
+    en: Advice, maxims
+  example:
+    sa: उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः
+    hi: काम मेहनत से पूरे होते हैं, इच्छाओं से नहीं
+    en: Work is done by effort, not by wishes
+    source:
+      id: hitopadesa
+      where: '0.36'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  try_it:
+    hi: '"पठनेन …, न …" पूरा कीजिए'
+    en: Complete "paṭhanena …, na …", by reading …, not by …
+  passage: udyamena-hi
+  tags: [effort, teaching]
+  check: checked
+
+- id: yada-tada
+  level: 2
+  title:
+    hi: जब ऐसा था, तब मैं ऐसा था
+    en: When … then
+  frame: यदा … तदा …
+  how:
+    hi: यदा वाला हिस्सा पहले, तदा वाला बाद में। वही साँचा दोबारा लाइए और केवल सोच बदल दीजिए
+    en: The yadā part first, then the tadā part. Bring the same mould back a second time and change only the thought
+  use:
+    hi: 'आत्मकथा: पहले और अब'
+    en: 'Memoir: then and now'
+  example:
+    sa: यदा किञ्चिज्ज्ञोऽहं द्विप इव मदान्धः समभवं तदा सर्वज्ञोऽस्मीत्यभवदवलिप्तं मम मनः
+    hi: जब मैं थोड़ा जानता था, तब हाथी की तरह मद में अंधा था, और मन "मैं सब जानता हूँ" के घमंड से भरा था
+    en: When I knew a little I was blind with pride like an elephant, and my mind was smeared with "I know everything"
+    source:
+      id: satakatraya
+      where: '1.8'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0000-ŚTr, 1-9676.conllu
+  try_it:
+    hi: '"यदा अहं बालः आसम्, तदा …" और फिर "यदा … , तदा …"'
+    en: '"yadā ahaṃ bālaḥ āsam, tadā …", when I was a child …, and then a second pair'
+  passage: yada-kimcijjnah
+  tags: [memoir]
+  check: checked
+
+- id: vayam-eva
+  level: 2
+  title:
+    hi: वह नहीं, हम ही
+    en: Not that, but we
+  frame: … न …, वयम् एव …
+  how:
+    hi: '"-त" वाला शब्द दो बार: पहले चीज़ के साथ मेल खाकर (कालः … यातः), फिर हमारे साथ (वयं … याताः)। दूसरी बार एव लगता है'
+    en: 'The -ta word twice: first agreeing with the thing (kālaḥ … yātaḥ), then with us (vayam … yātāḥ). The second time eva is added'
+  use:
+    hi: निबंध या आत्मकथा का अंतिम पन्ना
+    en: The last page of an essay or memoir
+  example:
+    sa: कालो न यातो वयमेव याताः
+    hi: समय नहीं बीता, हम ही बीत गए
+    en: Time did not pass; it was we who passed
+    source:
+      id: satakatraya
+      where: '3.7'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0002-ŚTr, 3-9689.conllu
+  try_it:
+    hi: '"गृहं न …, वयम् एव …": घर बदला या आप?'
+    en: '"gṛhaṃ na …, vayam eva …": did the house change, or you?'
+  passage: bhoga-na-bhuktah
+  tags: [memoir, time]
+  check: checked
+
+- id: yena-tena
+  level: 3
+  title:
+    hi: जिससे यह न हो, उसका क्या करूँ?
+    en: What use is a thing that does not …?
+  frame: येन अहं न … स्याम् किम् अहं तेन कुर्याम्
+  how:
+    hi: येन (जिससे) और तेन (उससे) एक ही चीज़ की ओर हैं। क्रियाएँ विधिलिङ् (हो सकूँ, करूँ) में
+    en: 'yena, "by which", and tena, "with that", point to the same thing. The verbs are in the optative: syām, kuryām'
+  use:
+    hi: किसी लोभ को मना करना, निबंध का मोड़
+    en: Refusing a temptation; the turn of an essay
+  example:
+    sa: येनाहं नामृता स्यां किमहं तेन कुर्याम्
+    hi: जिससे मैं अमर न हो सकूँ, उसका मैं क्या करूँ?
+    en: What should I do with a thing that would not make me immortal?
+    source:
+      id: brhadaranyakopanisad
+      where: 2.4.3
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Bṛhadāraṇyakopaniṣad/Bṛhadāraṇyakopaniṣad-0009-BĀU, 2, 4-9112.conllu
+  try_it:
+    hi: '"येन अहं सुखी न स्याम् …" को पूरा कीजिए (स्त्री लिखे तो सुखिनी)'
+    en: Complete "yena ahaṃ sukhī na syām …" (a woman writes sukhinī)
+  passage: yenaham-namrta
+  tags: [dialogue, essay]
+  check: checked
+
+- id: yad-eva-tad-eva
+  level: 3
+  title:
+    hi: बस वही
+    en: That and nothing else
+  frame: यद् एव … तद् एव …
+  how:
+    hi: 'दोनों "एव" (ही) ज़रूरी हैं: जो-ही, वही। दोनों का वचन और लिंग एक जैसा'
+    en: 'Both evas matter: just what …, just that. The two pronouns agree in gender and number'
+  use:
+    hi: ठीक-ठीक माँगना या बताना
+    en: Asking or saying exactly
+  example:
+    sa: यदेव भगवान्वेद तदेव मे ब्रूहि
+    hi: आप जो जानते हैं, बस वही मुझे बताइए
+    en: Tell me only what you yourself know, sir
+    source:
+      id: brhadaranyakopanisad
+      where: 2.4.3
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Bṛhadāraṇyakopaniṣad/Bṛhadāraṇyakopaniṣad-0009-BĀU, 2, 4-9112.conllu
+  try_it:
+    hi: '"यद् एव दृष्टवान्, तद् एव लिखामि" जैसा अपना एक वचन लिखिए'
+    en: 'Write a promise about your own writing in this shape: only what I …, that I …'
+  passage: yenaham-namrta
+  tags: [dialogue, truth]
+  check: checked
+
+- id: not-for-this
+  level: 3
+  title:
+    hi: इसके लिए नहीं, उसके लिए
+    en: Not for the sake of this
+  frame: न … कामाय …, आत्मनः तु कामाय …
+  how:
+    hi: जिसके लिए, वह षष्ठी (का) में, फिर कामाय। तु (पर) से दूसरा हिस्सा। इसी साँचे को दो-तीन चीज़ों पर चलाइए
+    en: The person in the genitive, then kāmāya, "for the love of". The second part turns on tu. Run the same mould over two or three things
+  use:
+    hi: विचारवाला निबंध
+    en: The reflective essay
+  example:
+    sa: न वा अरे पत्युः कामाय पतिः प्रियो भवत्यात्मनस्तु कामाय पतिः प्रियो भवति
+    hi: अरे, पति के लिए पति प्यारा नहीं होता, अपने लिए पति प्यारा होता है
+    en: Not for love of the husband is a husband dear, but for love of the self
+    source:
+      id: brhadaranyakopanisad
+      where: 2.4.5
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Bṛhadāraṇyakopaniṣad/Bṛhadāraṇyakopaniṣad-0009-BĀU, 2, 4-9112.conllu
+  try_it:
+    hi: 'पुस्तक, घर, यात्रा: इनमें से दो पर यही साँचा चलाइए'
+    en: 'Run the mould over two of these: a book, a house, a journey'
+  passage: yenaham-namrta
+  tags: [essay, love]
+  check: checked
+
+- id: nety-aha
+  level: 3
+  title:
+    hi: पूछो, लौटाओ, बताओ
+    en: Ask, refuse, answer
+  frame: किं … स … । न इति आह । …
+  how:
+    hi: ग़लत उत्तर को प्रश्न बनाइए, "नेत्याह" (नहीं, वे कहते हैं) से लौटाइए, और एक छोटे वाक्य में बताइए कि वह असल में क्या है
+    en: Make the wrong answer a question, send it back with nety āha, "no, he says", and in one short sentence say what the thing really is
+  use:
+    hi: समझाना, पाठ
+    en: Explaining, lessons
+  example:
+    sa: नेत्याह । द्रव्यं नाम तत्
+    hi: '"नहीं", वे कहते हैं, "वह तो द्रव्य है"'
+    en: '"No", he says, "that is a substance"'
+    source:
+      id: mahabhasya
+      where: Paspaśā
+      url: https://sa.wikisource.org/wiki/महाभाष्यम्/सप्तमोऽध्यायः/द्वितीयः_पादः
+  try_it:
+    hi: '"विद्या" के बारे में एक ग़लत उत्तर पूछिए और लौटाइए'
+    en: Ask and refuse one wrong answer about what vidyā, learning, is
+  passage: gaur-ity-atra
+  tags: [teaching, argument]
+  check: checked
+
+- id: ya-sa-definition
+  level: 4
+  title:
+    hi: जो … वह … है
+    en: The defining sentence
+  frame: या … सा …
+  how:
+    hi: 'यद् वाला हिस्सा लक्षण बताता है, तद् वाला नाम देता है। लिंग और वचन एक जैसे: या … सा, यः … सः, यत् … तत्'
+    en: 'The yad part gives the mark, the tad part the name. Gender and number agree: yā … sā, yaḥ … saḥ, yat … tat'
+  use:
+    hi: परिभाषा देना
+    en: Defining
+  example:
+    sa: या भोगेष्विन्द्रियाणां तृप्तेरुपशान्तिस्तत्सुखम्
+    hi: भोगों से इंद्रियों के तृप्त होने पर जो शांति होती है, वह सुख है
+    en: 'The quiet that comes when the senses are content with their enjoyments: that is happiness'
+    source:
+      id: yogabhasya
+      where: on Yogasūtra 2.15
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Yogasūtrabhāṣya/Yogasūtrabhāṣya-0058-YSBhā zu YS, 2, 15.1-7137.conllu
+  try_it:
+    hi: '"यः …, सः मित्रम्" से मित्र की परिभाषा दीजिए'
+    en: 'Define a friend: "yaḥ …, saḥ mitram"'
+  tags: [teaching, essay]
+  check: checked
+
+- id: clay-chain
+  level: 3
+  title:
+    hi: कड़ी से कड़ी
+    en: Link by link
+  frame: … उपमृद्य … क्रियन्ते
+  how:
+    hi: हर वाक्य उस चीज़ से शुरू हो जिस पर पिछला ख़त्म हुआ। जोड़नेवाले शब्द मत लगाइए
+    en: Begin each sentence with the thing the last one ended on. Use no joining word
+  use:
+    hi: किसी प्रक्रिया या बदलाव को समझाना
+    en: Explaining a process or a change
+  example:
+    sa: पिण्डाकृतिमुपमृद्य घटिकाः क्रियन्ते । घटिकाकृतिमुपमृद्य कुण्डिकाः क्रियन्ते
+    hi: लोंदे का आकार मिटाकर छोटे घड़े बनाए जाते हैं। घड़ों का आकार मिटाकर कूँड़ियाँ बनाई जाती हैं
+    en: The lump's shape is crushed and small pots are made. The pots' shape is crushed and jars are made
+    source:
+      id: mahabhasya
+      where: Paspaśā
+      url: https://sa.wikisource.org/wiki/महाभाष्यम्/पस्पशाह्निकम्
+  try_it:
+    hi: बीज से रोटी तक तीन वाक्य लिखिए, हर एक पिछले की अंतिम चीज़ से शुरू
+    en: From seed to bread in three sentences, each beginning where the last one ended
+  passage: mrt-pindah
+  tags: [teaching]
+  check: checked
+
+- id: na-khalu-tu
+  level: 4
+  title:
+    hi: नहीं, पर बात यह है
+    en: Not that; the point is this
+  frame: न खलु … । … तु …
+  how:
+    hi: 'ताने या ग़लतफ़हमी को छोटे वाक्य में मना कीजिए: न खलु कश्चित् …। फिर तु से असली बात'
+    en: 'Deny the taunt or mistake in a short sentence: na khalu kaścit …. Then turn to the real point with tu'
+  use:
+    hi: बहस, आलोचना का उत्तर
+    en: Debate, answering critics
+  example:
+    sa: न खलु कश्चिन्मत्सरः । प्रयत्नानर्थक्यं तु भवति
+    hi: जलन तो कोई नहीं। पर मेहनत बेकार हो जाती है
+    en: There is no envy at all. But effort becomes useless
+    source:
+      id: mahabhasya
+      where: Paspaśā
+      url: https://sa.wikisource.org/wiki/महाभाष्यम्/पस्पशाह्निकम्
+  try_it:
+    hi: '"न खलु भयम्। … तु …" पूरा कीजिए'
+    en: Complete "na khalu bhayam. … tu …", it is not fear; but …
+  passage: ko-matsarah
+  tags: [argument]
+  check: checked
+
+- id: kim-tarhi
+  level: 5
+  title:
+    hi: वह नहीं; तो फिर? यह
+    en: Not that. What then? This
+  frame: न … । किं तर्हि … ।
+  how:
+    hi: जो नहीं है उसे कहिए, अपने आप से "किं तर्हि" (तो फिर क्या?) पूछिए, और उत्तर दीजिए। पाठक का प्रश्न आपने पहले ही पूछ लिया
+    en: Say what it is not, ask yourself kiṃ tarhi, "what then?", and answer. You have asked the reader's question first
+  use:
+    hi: समझाना, निबंध
+    en: Explaining, essay
+  example:
+    sa: नापि ज्ञान एव धर्मो नापि प्रयोग एव । किं तर्हि । शास्त्रपूर्वके प्रयोगेऽभ्युदयः
+    hi: धर्म न केवल जानने में है, न केवल बोलने में। तो फिर किसमें? शास्त्र जानकर बोलने में भलाई है
+    en: Merit lies neither in knowing alone nor in speaking alone. In what then? Good comes from speech that rests on the science
+    source:
+      id: mahabhasya
+      where: Paspaśā
+      url: https://sa.wikisource.org/wiki/महाभाष्यम्/पस्पशाह्निकम्
+  try_it:
+    hi: '"काव्यं न केवलं शब्दाः। किं तर्हि …" पूरा कीजिए'
+    en: Complete "kāvyaṃ na kevalaṃ śabdāḥ. kiṃ tarhi …", a poem is not words alone; what then?
+  tags: [teaching, essay]
+  check: checked
+
+- id: kva-kva
+  level: 3
+  title:
+    hi: कहाँ वह, कहाँ यह
+    en: Where that, and where this
+  frame: क्व … क्व च …
+  how:
+    hi: क्व (कहाँ) दो बार, और दोनों चीज़ें प्रथमा में। क्रिया नहीं आती। दोनों के बीच की दूरी ही अर्थ है
+    en: kva, "where", twice, both things in the nominative, and no verb. The distance between them is the meaning
+  use:
+    hi: नम्र भूमिका, अचरज, हँसी
+    en: A modest preface, wonder, humour
+  example:
+    sa: क्व सूर्यप्रभवो वंशः क्व चाल्पविषया मतिः
+    hi: कहाँ सूर्य से निकला वंश, और कहाँ मेरी छोटी-सी बुद्धि!
+    en: Where is the line sprung from the Sun, and where my mind of small scope!
+    source:
+      id: raghuvamsa
+      where: '1.2'
+      url: https://sa.wikisource.org/wiki/रघुवंशम्/प्रथमः_सर्गः
+  try_it:
+    hi: '"क्व महासागरः, क्व च …" पूरा कीजिए'
+    en: Complete "kva mahāsāgaraḥ, kva ca …", where the great ocean, and where …
+  passage: mandah-kaviyashah
+  tags: [preface, writing]
+  check: checked
+
+- id: kim-uta
+  level: 3
+  title:
+    hi: एक ही काफ़ी है; चार हों तो?
+    en: How much more
+  frame: … अपि … किमु …
+  how:
+    hi: छोटी चीज़ के साथ अपि (भी), फिर किमु (तो फिर क्या कहना) और बड़ी चीज़
+    en: The small case with api, "even"; then kimu, "how much more", and the large case
+  use:
+    hi: चेतावनी, तर्क, भाषण
+    en: Warning, argument, speech
+  example:
+    sa: एकैकमप्यनर्थाय किमु यत्र चतुष्टयम्
+    hi: एक-एक भी अनर्थ के लिए काफ़ी है; जहाँ चारों हों, वहाँ क्या कहना!
+    en: Each one alone brings ruin; how much more where all four meet
+    source:
+      id: hitopadesa
+      where: '0.11'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  try_it:
+    hi: '"एकः अपि दीपः …, किमु …" पूरा कीजिए'
+    en: Complete "ekaḥ api dīpaḥ …, kimu …", even one lamp …, how much more …
+  tags: [argument, speech]
+  check: checked
+
+- id: kuto
+  level: 2
+  title:
+    hi: उसे कहाँ से मिलेगा?
+    en: Whence could …?
+  frame: … कुतः …
+  how:
+    hi: व्यक्ति षष्ठी (का) में, कुतः (कहाँ से), फिर चीज़ प्रथमा में। प्रश्न का उत्तर "कहीं से नहीं" है
+    en: The person in the genitive, kutaḥ, "whence", then the thing in the nominative. The answer expected is "from nowhere"
+  use:
+    hi: सलाह, थोड़ा व्यंग्य
+    en: Advice with a little edge
+  example:
+    sa: निर्बुद्धेस्तु कुतो बलम्
+    hi: जिसमें बुद्धि नहीं, उसमें बल कहाँ से?
+    en: But whence should strength come to one without wit?
+    source:
+      id: hitopadesa
+      where: '2.122'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0002-Hitop, 2-2251.conllu
+  try_it:
+    hi: '"निद्रालोः कुतः …" पूरा कीजिए (निद्रालु = बहुत सोनेवाला)'
+    en: Complete "nidrāloḥ kutaḥ …", whence … to one who is always asleep?
+  passage: simha-shashakau
+  tags: [wisdom, argument]
+  check: checked
+
+- id: nasti-samam
+  level: 2
+  title:
+    hi: इसके बराबर कुछ नहीं
+    en: Nothing equals …
+  frame: न अस्ति … समम् …
+  how:
+    hi: 'समम् (बराबर) से ठीक पहले वह चीज़, समास में या तृतीया में: विद्यासमम् / विद्यया समम्'
+    en: 'The thing goes just before samam, "equal", in a compound or in the instrumental: vidyāsamam or vidyayā samam'
+  use:
+    hi: प्रशंसा, भाषण
+    en: Praise, speeches
+  example:
+    sa: नास्ति विद्यासमं चक्षुर्नास्ति विद्यासमं तपः
+    hi: विद्या के बराबर कोई आँख नहीं, विद्या के बराबर कोई तप नहीं
+    en: There is no eye like learning, no penance like learning
+    source:
+      id: mahabharata
+      where: 12.316.6
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1643-MBh, 12, 316-6310.conllu
+  try_it:
+    hi: अपने किसी प्रिय गुण पर यही दो बार लिखिए
+    en: Write it twice over about a quality you love
+  tags: [praise, learning]
+  check: checked
+
+- id: promise-with-stake
+  level: 4
+  title:
+    hi: वचन और दाँव
+    en: A promise with a stake
+  frame: यदि … न करोमि ततः … करोमि
+  how:
+    hi: यदि वाले हिस्से में न करोमि, फिर ततः और जो खोने को तैयार हैं। दाँव अंत में
+    en: na karomi in the yadi part; then tataḥ and what you are ready to lose. The stake comes last
+  use:
+    hi: भाषण, कहानी
+    en: Speeches, stories
+  example:
+    sa: यदि नीतिशास्त्रज्ञान् न करोमि ततः स्वनामत्यागं करोमि
+    hi: यदि इन्हें नीति का जानकार न बना दूँ, तो अपना नाम छोड़ दूँगा
+    en: If I do not make them masters of statecraft, I give up my name
+    source:
+      id: pancatantra
+      where: '1'
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०१
+  try_it:
+    hi: एक साल में क्या करेंगे, और न किया तो क्या छोड़ेंगे?
+    en: What will you do within a year, and what will you give up if you fail?
+  passage: svanama-tyagah
+  tags: [speech, courage, story]
+  check: checked
+
+- id: paired-commands
+  level: 4
+  title:
+    hi: झुकाओ, उठाओ
+    en: Bow down, raise up
+  frame: अवनमय … । उन्नमय … ।
+  how:
+    hi: एक ही धातु, दो उलटे उपसर्ग (अव- नीचे, उद्- ऊपर), और दोनों के कर्म द्वितीया में
+    en: One root with two opposite prefixes, ava- down and ud- up, each with its object in the accusative
+  use:
+    hi: लंबी सलाह का छोटा अंत
+    en: A short close to long advice
+  example:
+    sa: उन्नमय स्वबन्धुवर्गम्
+    hi: अपनों को ऊपर उठाओ
+    en: Raise up your own people
+    source:
+      id: kadambari
+      where: Śukanāsa's advice to Candrāpīḍa
+      url: https://sa.wikisource.org/wiki/कादम्बरी-काशिनाथपाण्डुरङ्गः
+  try_it:
+    hi: '"… उद्घाटय। … पिधेहि" (खोलो, बंद करो) से दो छोटे आदेश लिखिए'
+    en: Write two short commands with udghāṭaya, "open", and pidhehi, "shut"
+  passage: shukanasah
+  tags: [letter, speech]
+  check: checked
+
+- id: address-list
+  level: 4
+  title:
+    hi: नाम लेकर पुकारना
+    en: Calling them by name
+  frame: मातः …, सखे …, भ्रातः …
+  how:
+    hi: 'रिश्ते का शब्द और चीज़ का नाम, दोनों संबोधन (हे …) में: मातः मेदिनि। अंत में एक छोटा वाक्य'
+    en: 'A word of kinship and the thing''s name, both in the vocative: mātaḥ medini. Then one short sentence'
+  use:
+    hi: विदाई, प्रार्थना, जगहों के नाम पत्र
+    en: Farewell, prayer, a letter to a place
+  example:
+    sa: मातर्मेदिनि तात मारुति सखे तेजः सुबन्धो जल
+    hi: माँ धरती, पिता पवन, मित्र अग्नि, प्यारे बंधु जल
+    en: Mother Earth, Father Wind, friend Fire, dear kinsman Water
+    source:
+      id: satakatraya
+      where: '3.108'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0002-ŚTr, 3-9689.conllu
+  try_it:
+    hi: अपने पुराने घर की तीन चीज़ों को रिश्ते से पुकारिए
+    en: Call three things in your old home by names of kinship
+  passage: matar-medini
+  tags: [farewell, letter, nature]
+  check: checked
+
+- id: quoted-thought
+  level: 2
+  title:
+    hi: मन की बात ज्यों की त्यों
+    en: The thought in its own words
+  frame: … इति निश्चित्य …
+  how:
+    hi: मन में आया वाक्य पूरा लिखिए, फिर इति, फिर निश्चित्य (ऐसा पक्का करके) या मत्वा (मानकर), फिर मुख्य क्रिया
+    en: Write the thought as a whole sentence, then iti, then niścitya, "having decided", or matvā, "thinking", then the main verb
+  use:
+    hi: कहानी, आत्मकथा
+    en: Stories, memoir
+  example:
+    sa: गर्दभोऽयमिति निश्चित्य लीलयैव व्यापादितः
+    hi: '"यह तो गधा है", ऐसा पक्का करके उसने उसे खेल-खेल में मार डाला'
+    en: Sure that "this is a donkey", he killed it with ease
+    source:
+      id: hitopadesa
+      where: '3.10'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  try_it:
+    hi: '"… इति मत्वा अहं …" से एक भूल लिखिए जो आपने की'
+    en: Write a mistake you made, with "… iti matvā ahaṃ …", thinking that …, I …
+  passage: gardabhah
+  tags: [story, memoir]
+  check: checked
+
+- id: list-iti
+  level: 3
+  title:
+    hi: गिनकर बंद कीजिए
+    en: Count, then close
+  frame: …, … च इति …
+  how:
+    hi: सब नाम प्रथमा में, अंतिम के बाद च (और), फिर इति से सूची बंद, और फिर उन सबका एक नाम
+    en: All the items in the nominative, ca after the last, iti to close the list, and then the one name for them all
+  use:
+    hi: समझाना, बाँटना
+    en: Teaching, dividing a subject
+  example:
+    sa: आन्वीक्षिकी त्रयी वार्त्ता दण्डनीतिश्चेति विद्याः
+    hi: 'तर्कविद्या, तीन वेद, खेती-व्यापार और दंडनीति: ये विद्याएँ हैं'
+    en: 'Reasoning, the three Vedas, the economy and the science of rule: these are the branches of learning'
+    source:
+      id: arthasastra
+      where: 1.2.1
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Arthaśāstra/Arthaśāstra-0001-ArthaŚ, 1, 2-5772.conllu
+  try_it:
+    hi: '"… , … , … च इति मम मित्राणि" पूरा कीजिए'
+    en: Complete "…, …, … ca iti mama mitrāṇi", these are my friends
+  passage: lekhasampat
+  tags: [teaching]
+  check: checked
+
+- id: accusing-question
+  level: 4
+  title:
+    hi: प्रश्न ही आरोप है
+    en: The question that accuses
+  frame: किं नु …
+  how:
+    hi: किं नु (भला क्या) से शुरू कीजिए, और दो चीज़ें साथ-साथ रखिए जिनमें से एक चुननी ही पड़े
+    en: Open with kiṃ nu, and set side by side two things between which one must choose
+  use:
+    hi: भाषण, विरोध
+    en: Speeches, protest
+  example:
+    sa: किं नु पूर्वं पराजैषीरात्मानं मां नु भारत
+    hi: हे भारत, पहले किसे हारे थे, अपने को या मुझे?
+    en: Which did you lose first, O Bhārata, yourself or me?
+    source:
+      id: mahabharata
+      where: 2.60.7
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0285-MBh, 2, 60-9320.conllu
+  try_it:
+    hi: किसी अन्याय पर एक ऐसा ही प्रश्न लिखिए
+    en: Write one such question about an injustice
+  passage: kim-nu-purvam
+  tags: [speech, courage]
+  check: checked
+
+- id: shrinking-sentences
+  level: 4
+  title:
+    hi: सिकुड़ते वाक्य
+    en: Shrinking sentences
+  frame: … । … च । तत्र एव …
+  how:
+    hi: तीन वाक्य, हर एक में नई छोटी क्रिया। सबसे चुभनेवाली बात आख़िरी में
+    en: Three sentences, each with one new small verb. Keep the sharpest thing for the last
+  use:
+    hi: व्यंग्य, जीवन का सार
+    en: Satire, a life in brief
+  example:
+    sa: शृणोति च । तत्रैव जरां गच्छति
+    hi: और सुनता है। और वहीं बूढ़ा हो जाता है
+    en: And listens. And in that very place grows old
+    source:
+      id: dasakumaracarita
+      where: 2.8.35
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Daśakumāracarita/Daśakumāracarita-0012-DKCar, 2, 8-9105.conllu
+  try_it:
+    hi: '"पठति। लिखति च। …" को चुभती हुई तीसरी पंक्ति दीजिए'
+    en: Give "paṭhati. likhati ca. …" a third line that bites
+  passage: andha-eva
+  tags: [satire, memoir]
+  check: checked
+
+- id: not-for-fame
+  level: 4
+  title:
+    hi: इसलिए नहीं, इसलिए
+    en: Not from this wish, but that
+  frame: …लोभाय मम न एव अयम् उद्यमः किंतु …सिद्धये
+  how:
+    hi: 'जो कारण नहीं है और जो है, दोनों चतुर्थी (के लिए) में: लोभाय, सिद्धये'
+    en: 'The reason it is not and the reason it is, both in the dative: lobhāya, siddhaye'
+  use:
+    hi: भूमिका
+    en: A preface
+  example:
+    sa: वैदग्ध्यख्यातिलोभाय मम नैवायमुद्यमः
+    hi: मेरी यह मेहनत विद्वान कहलाने के लोभ से नहीं है
+    en: I do not make this effort from desire of a name for cleverness
+    source:
+      id: kathasaritsagara
+      where: 1.1.12
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kathāsaritsāgara/Kathāsaritsāgara-0000-KSS, 1, 1-9907.conllu
+  try_it:
+    hi: अपनी पुस्तक के लिए दोनों ख़ाली जगहें भरिए
+    en: Fill both blanks for your own book
+  passage: yatha-mulam
+  tags: [preface, writing]
+  check: checked

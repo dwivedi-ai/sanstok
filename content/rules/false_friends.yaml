@@ -1,0 +1,1262 @@
+# False friends: words a Hindi speaker knows that mean something else, or have another gender, in Sanskrit.
+# warn: always = the Hindi sense is not in the older dictionaries; ask = both senses exist; gender = same word, other gender.
+# also: the Hindi sense (or gender) is found in Sanskrit too. forms: other spellings that must find the entry.
+- word: निर्भर
+  kind: meaning
+  hindi:
+    hi: किसी के भरोसे रहने वाला
+    en: dependent
+  sanskrit:
+    hi: बहुत अधिक, गहरा, भरपूर
+    en: excessive, deep, full of
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “निर्भर” = किसी के भरोसे रहने वाला। संस्कृत में इसका अर्थ है: बहुत अधिक, गहरा, भरपूर। हिन्दी
+      वाली बात कहनी हो तो अधीनः या आयत्तः लिखिए।'
+    en: In Hindi nirbhara means “dependent”. In Sanskrit it means “excessive, deep, full of”. For the Hindi sense
+      write adhīnaḥ or āyattaḥ.
+  instead: [अधीन, आयत्त]
+  sources: [mw p. 541, hindi_dicts निर्भर, vaidya aDIna, vaidya Ayatta]
+
+- word: उपन्यास
+  kind: meaning
+  hindi:
+    hi: लम्बी कहानी की किताब
+    en: novel
+  sanskrit:
+    hi: कथन, सुझाव, बहाना
+    en: statement, suggestion, pretext
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “उपन्यास” = लम्बी कहानी की किताब। संस्कृत में इसका अर्थ है: कथन, सुझाव, बहाना। हिन्दी वाली बात
+      कहनी हो तो कथा लिखिए।'
+    en: In Hindi upanyāsa means “novel”. In Sanskrit it means “statement, suggestion, pretext”. For the Hindi sense
+      write kathā.
+  instead: [कथा]
+  sources: [mw p. 201, hindi_dicts उपन्यास, vaidya kaTA]
+
+- word: साहस
+  kind: meaning
+  hindi:
+    hi: हिम्मत
+    en: courage
+  sanskrit:
+    hi: उतावलापन, ज़बरदस्ती
+    en: rashness, violence
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “साहस” = हिम्मत। संस्कृत में इसका पहला अर्थ है: उतावलापन, ज़बरदस्ती। हिन्दी वाला अर्थ भी मिलता
+      है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो धैर्यम् या शौर्यम्
+      लिखिए।'
+    en: In Hindi sāhasa means “courage”. In Sanskrit it first of all means “rashness, violence”. The Hindi sense
+      also occurs, so a reader may take it either way. To say the Hindi sense clearly, write dhairyam or śauryam.
+  instead: [धैर्य, शौर्य]
+  sources: [mw p. 1212, hindi_dicts साहस, vaidya DErya, vaidya SOrya]
+
+- word: घृणा
+  kind: meaning
+  hindi:
+    hi: नफ़रत
+    en: hatred
+  sanskrit:
+    hi: दया, करुणा
+    en: compassion
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “घृणा” = नफ़रत। संस्कृत में इसका पहला अर्थ है: दया, करुणा। हिन्दी वाला अर्थ भी मिलता है, इसलिए
+      पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो जुगुप्सा या द्वेषः लिखिए।'
+    en: In Hindi ghṛṇā means “hatred”. In Sanskrit it first of all means “compassion”. The Hindi sense also occurs,
+      so a reader may take it either way. To say the Hindi sense clearly, write jugupsā or dveṣaḥ.
+  instead: [जुगुप्सा, द्वेष]
+  sources: [mw p. 379, hindi_dicts घृणा, vaidya jugupsA, vaidya dveza]
+
+- word: समाचार
+  kind: meaning
+  hindi:
+    hi: ख़बर
+    en: news
+  sanskrit:
+    hi: आचरण, रीति
+    en: conduct, custom
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “समाचार” = ख़बर। संस्कृत में इसका पहला अर्थ है: आचरण, रीति। हिन्दी वाला अर्थ भी मिलता है, इसलिए
+      पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो वार्त्ता या वृत्तान्तः लिखिए।'
+    en: In Hindi samācāra means “news”. In Sanskrit it first of all means “conduct, custom”. The Hindi sense also
+      occurs, so a reader may take it either way. To say the Hindi sense clearly, write vārttā or vṛttāntaḥ.
+  instead: [वार्त्ता, वृत्तान्त]
+  sources: [mw p. 1159, apte_dict समाचार, hindi_dicts समाचार, vaidya vArttA, vaidya vfttAMta]
+
+- word: शोध
+  kind: meaning
+  hindi:
+    hi: खोज, अनुसन्धान
+    en: research
+  sanskrit:
+    hi: सफ़ाई, सुधार, ऋण चुकाना
+    en: purification, correction, payment
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “शोध” = खोज, अनुसन्धान। संस्कृत में इसका अर्थ है: सफ़ाई, सुधार, ऋण चुकाना। हिन्दी वाली बात कहनी
+      हो तो अनुसन्धानम् या अन्वेषणम् लिखिए।'
+    en: In Hindi śodha means “research”. In Sanskrit it means “purification, correction, payment”. For the Hindi
+      sense write anusandhānam or anveṣaṇam.
+  instead: [अनुसंधान, अन्वेषण]
+  sources: [mw p. 1091, hindi_dicts शोध, vaidya anusaMDAna, vaidya anvezaRa]
+
+- word: आवेदन
+  kind: meaning
+  hindi:
+    hi: अर्ज़ी
+    en: application
+  sanskrit:
+    hi: सूचना देना; न्यायालय में शिकायत रखना
+    en: announcing; stating a complaint in law
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “आवेदन” = अर्ज़ी। संस्कृत में इसका अर्थ है: सूचना देना; न्यायालय में शिकायत रखना। हिन्दी वाली
+      बात कहनी हो तो प्रार्थना लिखिए।'
+    en: In Hindi āvedana means “application”. In Sanskrit it means “announcing; stating a complaint in law”. For
+      the Hindi sense write prārthanā.
+  instead: [प्रार्थना]
+  sources: [mw p. 155, apte_dict आवेदन, hindi_dicts आवेदन, vaidya prArTanA]
+
+- word: विज्ञापन
+  kind: meaning
+  hindi:
+    hi: इश्तिहार
+    en: advertisement
+  sanskrit:
+    hi: आदर से कही गई बात, निवेदन
+    en: respectful information, request
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “विज्ञापन” = इश्तिहार। संस्कृत में इसका अर्थ है: आदर से कही गई बात, निवेदन। हिन्दी वाली बात
+      कहनी हो तो घोषणा लिखिए।'
+    en: In Hindi vijñāpana means “advertisement”. In Sanskrit it means “respectful information, request”. For the
+      Hindi sense write ghoṣaṇā.
+  instead: [घोषणा]
+  sources: [mw p. 961, hindi_dicts विज्ञापन, vaidya GozaRA]
+
+- word: प्रकाशन
+  kind: meaning
+  hindi:
+    hi: किताब छापकर निकालना
+    en: publishing
+  sanskrit:
+    hi: उजाला करना, प्रकट करना
+    en: illuminating, making known
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “प्रकाशन” = किताब छापकर निकालना। संस्कृत में इसका अर्थ है: उजाला करना, प्रकट करना। आजकल के लेखक
+      इसे हिन्दी वाले अर्थ में भी लिख सकते हैं, पर पुराने कोशों में वह अर्थ नहीं है।'
+    en: In Hindi prakāśana means “publishing”. In Sanskrit it means “illuminating, making known”. Modern writers
+      may use it in the Hindi sense, but the older dictionaries do not have that sense.
+  sources: [mw p. 653, hindi_dicts प्रकाशन]
+
+- word: प्रबन्ध
+  forms: [प्रबंध]
+  kind: meaning
+  hindi:
+    hi: इन्तज़ाम
+    en: management
+  sanskrit:
+    hi: लगातार क्रम, रचना
+    en: continuous series, composition
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “प्रबन्ध” = इन्तज़ाम। संस्कृत में इसका पहला अर्थ है: लगातार क्रम, रचना। हिन्दी वाला अर्थ भी
+      मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो व्यवस्था लिखिए।'
+    en: In Hindi prabandha means “management”. In Sanskrit it first of all means “continuous series, composition”.
+      The Hindi sense also occurs, so a reader may take it either way. To say the Hindi sense clearly, write vyavasthā.
+  instead: [व्यवस्था]
+  sources: [mw p. 683, apte_dict प्रबन्ध, hindi_dicts प्रबन्ध, vaidya vyavasTA]
+
+- word: निबन्ध
+  forms: [निबंध]
+  kind: meaning
+  hindi:
+    hi: लेख
+    en: essay
+  sanskrit:
+    hi: बन्धन, बेड़ी
+    en: binding, fetter
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “निबन्ध” = लेख। संस्कृत में इसका पहला अर्थ है: बन्धन, बेड़ी। हिन्दी वाला अर्थ भी मिलता है, इसलिए
+      पढ़ने वाला दोनों में से कुछ भी समझ सकता है।'
+    en: In Hindi nibandha means “essay”. In Sanskrit it first of all means “binding, fetter”. The Hindi sense also
+      occurs, so a reader may take it either way.
+  sources: [mw p. 550, hindi_dicts निबन्ध]
+
+- word: परिवार
+  kind: meaning
+  hindi:
+    hi: घर के लोग
+    en: family
+  sanskrit:
+    hi: सेवकों और साथियों का दल
+    en: retinue, dependants
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “परिवार” = घर के लोग। संस्कृत में इसका अर्थ है: सेवकों और साथियों का दल। हिन्दी वाली बात कहनी
+      हो तो कुटुम्बम् या कुलम् लिखिए।'
+    en: In Hindi parivāra means “family”. In Sanskrit it means “retinue, dependants”. For the Hindi sense write
+      kuṭumbam or kulam.
+  instead: [कुटुम्ब, कुल]
+  sources: [mw p. 601, hindi_dicts परिवार, vaidya kuwuMba, vaidya kula]
+
+- word: विमान
+  kind: meaning
+  hindi:
+    hi: हवाई जहाज़
+    en: aircraft
+  sanskrit:
+    hi: देवताओं का आकाश में चलने वाला रथ; महल
+    en: divine flying chariot; palace
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “विमान” = हवाई जहाज़। संस्कृत में इसका अर्थ है: देवताओं का आकाश में चलने वाला रथ; महल। हिन्दी
+      वाली बात कहनी हो तो आकाशयानम् लिखिए।'
+    en: In Hindi vimāna means “aircraft”. In Sanskrit it means “divine flying chariot; palace”. For the Hindi sense
+      write ākāśayānam.
+  instead: [आकाशयान]
+  sources: [mw p. 980, hindi_dicts विमान, vaidya AkASayAna]
+
+- word: अवकाश
+  kind: meaning
+  hindi:
+    hi: छुट्टी
+    en: leave, holiday
+  sanskrit:
+    hi: जगह, मौक़ा
+    en: space, opportunity
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “अवकाश” = छुट्टी। संस्कृत में इसका अर्थ है: जगह, मौक़ा। हिन्दी वाली बात कहनी हो तो अनध्यायः
+      या विरामः लिखिए।'
+    en: In Hindi avakāśa means “leave, holiday”. In Sanskrit it means “space, opportunity”. For the Hindi sense
+      write anadhyāyaḥ or virāmaḥ.
+  instead: [अनध्याय, विराम]
+  sources: [mw p. 96, hindi_dicts अवकाश, vaidya anaDyAya, vaidya virAma]
+
+- word: प्रसन्न
+  kind: meaning
+  hindi:
+    hi: ख़ुश
+    en: happy
+  sanskrit:
+    hi: साफ़, उजला, कृपालु
+    en: clear, bright, gracious
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “प्रसन्न” = ख़ुश। संस्कृत में इसका पहला अर्थ है: साफ़, उजला, कृपालु। हिन्दी वाला अर्थ भी मिलता
+      है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो मुदितः या प्रीतः लिखिए।'
+    en: In Hindi prasanna means “happy”. In Sanskrit it first of all means “clear, bright, gracious”. The Hindi
+      sense also occurs, so a reader may take it either way. To say the Hindi sense clearly, write muditaḥ or prītaḥ.
+  instead: [मुदित, प्रीत]
+  sources: [mw p. 696, apte_dict प्रसन्न, hindi_dicts प्रसन्न, vaidya mudita, vaidya prIta]
+
+- word: सरल
+  kind: meaning
+  hindi:
+    hi: आसान
+    en: easy
+  sanskrit:
+    hi: सीधा, ईमानदार
+    en: straight, honest
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “सरल” = आसान। संस्कृत में इसका अर्थ है: सीधा, ईमानदार। हिन्दी वाली बात कहनी हो तो सुकरः या सुबोधः
+      लिखिए।'
+    en: In Hindi sarala means “easy”. In Sanskrit it means “straight, honest”. For the Hindi sense write sukaraḥ
+      or subodhaḥ.
+  instead: [सुकर, सुबोध]
+  sources: [mw p. 1182, hindi_dicts सरल, vaidya sukara, vaidya suboDa]
+
+- word: सहज
+  kind: meaning
+  hindi:
+    hi: आसान
+    en: easy
+  sanskrit:
+    hi: जन्म से साथ आया हुआ, स्वाभाविक
+    en: innate
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “सहज” = आसान। संस्कृत में इसका अर्थ है: जन्म से साथ आया हुआ, स्वाभाविक। हिन्दी वाली बात कहनी
+      हो तो सुकरः लिखिए।'
+    en: In Hindi sahaja means “easy”. In Sanskrit it means “innate”. For the Hindi sense write sukaraḥ.
+  instead: [सुकर]
+  sources: [mw p. 1193, hindi_dicts सहज, vaidya sukara]
+
+- word: विचित्र
+  kind: meaning
+  hindi:
+    hi: अजीब
+    en: strange
+  sanskrit:
+    hi: रंग-बिरंगा, तरह-तरह का
+    en: many-coloured, varied
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “विचित्र” = अजीब। संस्कृत में इसका पहला अर्थ है: रंग-बिरंगा, तरह-तरह का। हिन्दी वाला अर्थ भी
+      मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो अद्भुतः या आश्चर्यः
+      लिखिए।'
+    en: In Hindi vicitra means “strange”. In Sanskrit it first of all means “many-coloured, varied”. The Hindi sense
+      also occurs, so a reader may take it either way. To say the Hindi sense clearly, write adbhutaḥ or āścaryaḥ.
+  instead: [अद्भुत, आश्चर्य]
+  sources: [mw p. 959, hindi_dicts विचित्र, vaidya adButa, vaidya AScarya]
+
+- word: उद्योग
+  kind: meaning
+  hindi:
+    hi: कल-कारख़ाना
+    en: industry
+  sanskrit:
+    hi: मेहनत, कोशिश
+    en: exertion, effort
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “उद्योग” = कल-कारख़ाना। संस्कृत में इसका अर्थ है: मेहनत, कोशिश। आजकल के लेखक इसे हिन्दी वाले
+      अर्थ में भी लिख सकते हैं, पर पुराने कोशों में वह अर्थ नहीं है।'
+    en: In Hindi udyoga means “industry”. In Sanskrit it means “exertion, effort”. Modern writers may use it in
+      the Hindi sense, but the older dictionaries do not have that sense.
+  sources: [mw p. 191, hindi_dicts उद्योग]
+
+- word: व्यवसाय
+  kind: meaning
+  hindi:
+    hi: धन्धा
+    en: business
+  sanskrit:
+    hi: पक्का निश्चय, मेहनत
+    en: resolve, effort
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “व्यवसाय” = धन्धा। संस्कृत में इसका पहला अर्थ है: पक्का निश्चय, मेहनत। हिन्दी वाला अर्थ भी मिलता
+      है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो वाणिज्यम् या वृत्तिः
+      लिखिए।'
+    en: In Hindi vyavasāya means “business”. In Sanskrit it first of all means “resolve, effort”. The Hindi sense
+      also occurs, so a reader may take it either way. To say the Hindi sense clearly, write vāṇijyam or vṛttiḥ.
+  instead: [वाणिज्य, वृत्ति]
+  sources: [mw p. 1033, hindi_dicts व्यवसाय, vaidya vARijya, vaidya vftti]
+
+- word: चेष्टा
+  kind: meaning
+  hindi:
+    hi: कोशिश
+    en: effort
+  sanskrit:
+    hi: शरीर की हरकत, इशारा
+    en: bodily movement, gesture
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “चेष्टा” = कोशिश। संस्कृत में इसका पहला अर्थ है: शरीर की हरकत, इशारा। हिन्दी वाला अर्थ भी मिलता
+      है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो यत्नः या प्रयत्नः लिखिए।'
+    en: In Hindi ceṣṭā means “effort”. In Sanskrit it first of all means “bodily movement, gesture”. The Hindi sense
+      also occurs, so a reader may take it either way. To say the Hindi sense clearly, write yatnaḥ or prayatnaḥ.
+  instead: [यत्न, प्रयत्न]
+  sources: [mw p. 402, hindi_dicts चेष्टा, vaidya yatna, vaidya prayatna]
+
+- word: मृग
+  kind: meaning
+  hindi:
+    hi: हिरन
+    en: deer
+  sanskrit:
+    hi: जंगली जानवर; ख़ासकर हिरन
+    en: wild animal, especially deer
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “मृग” = हिरन। संस्कृत में इसका पहला अर्थ है: जंगली जानवर; ख़ासकर हिरन। हिन्दी वाला अर्थ भी मिलता
+      है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो हरिणः लिखिए।'
+    en: In Hindi mṛga means “deer”. In Sanskrit it first of all means “wild animal, especially deer”. The Hindi
+      sense also occurs, so a reader may take it either way. To say the Hindi sense clearly, write hariṇaḥ.
+  instead: [हरिण]
+  sources: [mw p. 828, hindi_dicts मृग, vaidya hariRa]
+
+- word: व्यक्ति
+  kind: meaning
+  hindi:
+    hi: आदमी
+    en: person
+  sanskrit:
+    hi: प्रकट होना, साफ़ दिखना
+    en: manifestation
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “व्यक्ति” = आदमी। संस्कृत में इसका पहला अर्थ है: प्रकट होना, साफ़ दिखना। हिन्दी वाला अर्थ भी
+      मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो जनः या मनुष्यः
+      लिखिए।'
+    en: In Hindi vyakti means “person”. In Sanskrit it first of all means “manifestation”. The Hindi sense also
+      occurs, so a reader may take it either way. To say the Hindi sense clearly, write janaḥ or manuṣyaḥ.
+  instead: [जन, मनुष्य]
+  sources: [mw p. 1029, hindi_dicts व्यक्ति, vaidya jana, vaidya manuzya]
+
+- word: कक्षा
+  kind: meaning
+  hindi:
+    hi: पढ़ाई का दर्जा
+    en: class
+  sanskrit:
+    hi: घेरे की दीवार, ग्रह का रास्ता
+    en: enclosing wall, orbit
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “कक्षा” = पढ़ाई का दर्जा। संस्कृत में इसका अर्थ है: घेरे की दीवार, ग्रह का रास्ता। हिन्दी वाली
+      बात कहनी हो तो वर्गः लिखिए।'
+    en: In Hindi kakṣā means “class”. In Sanskrit it means “enclosing wall, orbit”. For the Hindi sense write vargaḥ.
+  instead: [वर्ग]
+  sources: [mw p. 241, hindi_dicts कक्षा, vaidya varga]
+
+- word: उपाधि
+  kind: meaning
+  hindi:
+    hi: डिग्री, पदवी
+    en: degree, title
+  sanskrit:
+    hi: भेस, बहाना, ऊपर से लगा गुण
+    en: substitute, disguise, attribute
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “उपाधि” = डिग्री, पदवी। संस्कृत में इसका पहला अर्थ है: भेस, बहाना, ऊपर से लगा गुण। हिन्दी वाला
+      अर्थ भी मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है।'
+    en: In Hindi upādhi means “degree, title”. In Sanskrit it first of all means “substitute, disguise, attribute”.
+      The Hindi sense also occurs, so a reader may take it either way.
+  sources: [mw p. 213, hindi_dicts उपाधि]
+
+- word: अनुरोध
+  kind: meaning
+  hindi:
+    hi: विनती
+    en: request
+  sanskrit:
+    hi: मन रखना, लिहाज़
+    en: compliance, regard
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “अनुरोध” = विनती। संस्कृत में इसका पहला अर्थ है: मन रखना, लिहाज़। हिन्दी वाला अर्थ भी मिलता
+      है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो प्रार्थना लिखिए।'
+    en: In Hindi anurodha means “request”. In Sanskrit it first of all means “compliance, regard”. The Hindi sense
+      also occurs, so a reader may take it either way. To say the Hindi sense clearly, write prārthanā.
+  instead: [प्रार्थना]
+  sources: [mw p. 37, apte_dict अनुरोध, hindi_dicts अनुरोध, vaidya prArTanA]
+
+- word: सम्पादक
+  forms: [संपादक]
+  kind: meaning
+  hindi:
+    hi: लेख सुधारकर छापने वाला
+    en: editor
+  sanskrit:
+    hi: पूरा करने वाला, उत्पन्न करने वाला
+    en: effecting, producing
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “सम्पादक” = लेख सुधारकर छापने वाला। संस्कृत में इसका अर्थ है: पूरा करने वाला, उत्पन्न करने वाला।
+      आजकल के लेखक इसे हिन्दी वाले अर्थ में भी लिख सकते हैं, पर पुराने कोशों में वह अर्थ नहीं है।'
+    en: In Hindi sampādaka means “editor”. In Sanskrit it means “effecting, producing”. Modern writers may use it
+      in the Hindi sense, but the older dictionaries do not have that sense.
+  sources: [mw p. 1172, hindi_dicts सम्पादक]
+
+- word: खेद
+  kind: meaning
+  hindi:
+    hi: अफ़सोस
+    en: regret
+  sanskrit:
+    hi: थकान, दुःख
+    en: weariness, distress
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “खेद” = अफ़सोस। संस्कृत में इसका अर्थ है: थकान, दुःख। हिन्दी वाली बात कहनी हो तो पश्चात्तापः
+      या अनुतापः लिखिए।'
+    en: In Hindi kheda means “regret”. In Sanskrit it means “weariness, distress”. For the Hindi sense write paścāttāpaḥ
+      or anutāpaḥ.
+  instead: [पश्चात्ताप, अनुताप]
+  sources: [mw p. 340, hindi_dicts खेद, vaidya paScAttApa, vaidya anutApa]
+
+- word: सम्भावना
+  forms: [संभावना]
+  kind: meaning
+  hindi:
+    hi: हो सकने की बात
+    en: possibility
+  sanskrit:
+    hi: आदर, अनुमान
+    en: esteem, supposition
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “सम्भावना” = हो सकने की बात। संस्कृत में इसका पहला अर्थ है: आदर, अनुमान। हिन्दी वाला अर्थ भी
+      मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो सम्भवः लिखिए।'
+    en: In Hindi sambhāvanā means “possibility”. In Sanskrit it first of all means “esteem, supposition”. The Hindi
+      sense also occurs, so a reader may take it either way. To say the Hindi sense clearly, write sambhavaḥ.
+  instead: [सम्भव]
+  sources: [mw p. 1179, apte_dict सम्भावना, hindi_dicts सम्भावना, vaidya saMBava]
+
+- word: प्रस्ताव
+  kind: meaning
+  hindi:
+    hi: रखा गया सुझाव
+    en: proposal
+  sanskrit:
+    hi: आरम्भ, अवसर
+    en: introduction, occasion
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “प्रस्ताव” = रखा गया सुझाव। संस्कृत में इसका अर्थ है: आरम्भ, अवसर। हिन्दी वाली बात कहनी हो तो
+      उपन्यासः लिखिए।'
+    en: In Hindi prastāva means “proposal”. In Sanskrit it means “introduction, occasion”. For the Hindi sense write
+      upanyāsaḥ.
+  instead: [उपन्यास]
+  sources: [mw p. 699, hindi_dicts प्रस्ताव, vaidya upanyAsa]
+
+- word: आक्रोश
+  kind: meaning
+  hindi:
+    hi: मन का ग़ुस्सा
+    en: indignation
+  sanskrit:
+    hi: डाँट, गाली
+    en: scolding, abuse
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “आक्रोश” = मन का ग़ुस्सा। संस्कृत में इसका अर्थ है: डाँट, गाली। हिन्दी वाली बात कहनी हो तो क्रोधः
+      या रोषः लिखिए।'
+    en: In Hindi ākrośa means “indignation”. In Sanskrit it means “scolding, abuse”. For the Hindi sense write krodhaḥ
+      or roṣaḥ.
+  instead: [क्रोध, रोष]
+  sources: [mw p. 128, hindi_dicts आक्रोश, vaidya kroDa, vaidya roza]
+
+- word: आपत्ति
+  kind: meaning
+  hindi:
+    hi: एतराज़
+    en: objection
+  sanskrit:
+    hi: मुसीबत, दोष
+    en: misfortune, fault
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “आपत्ति” = एतराज़। संस्कृत में इसका पहला अर्थ है: मुसीबत, दोष। हिन्दी वाला अर्थ भी मिलता है,
+      इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो आक्षेपः या विरोधः लिखिए।'
+    en: In Hindi āpatti means “objection”. In Sanskrit it first of all means “misfortune, fault”. The Hindi sense
+      also occurs, so a reader may take it either way. To say the Hindi sense clearly, write ākṣepaḥ or virodhaḥ.
+  instead: [आक्षेप, विरोध]
+  sources: [mw p. 142, apte_dict आपत्ति, hindi_dicts आपत्ति, vaidya Akzepa, vaidya viroDa]
+
+- word: नागरिक
+  kind: meaning
+  hindi:
+    hi: देश का वासी, जिसे अधिकार मिले हों
+    en: citizen
+  sanskrit:
+    hi: शहरी, शिष्ट, चतुर
+    en: town-bred, polite, clever
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “नागरिक” = देश का वासी, जिसे अधिकार मिले हों। संस्कृत में इसका पहला अर्थ है: शहरी, शिष्ट, चतुर।
+      हिन्दी वाला अर्थ भी मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना
+      हो तो पौरः लिखिए।'
+    en: In Hindi nāgarika means “citizen”. In Sanskrit it first of all means “town-bred, polite, clever”. The Hindi
+      sense also occurs, so a reader may take it either way. To say the Hindi sense clearly, write pauraḥ.
+  instead: [पौर]
+  sources: [mw p. 534, apte_dict नागरिक, hindi_dicts नागरिक, vaidya pOra]
+
+- word: वञ्चित
+  forms: [वंचित]
+  kind: meaning
+  hindi:
+    hi: जिसे कोई चीज़ न मिली हो
+    en: deprived
+  sanskrit:
+    hi: ठगा हुआ
+    en: deceived
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “वञ्चित” = जिसे कोई चीज़ न मिली हो। संस्कृत में इसका पहला अर्थ है: ठगा हुआ। हिन्दी वाला अर्थ
+      भी मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो हीनः या रहितः
+      लिखिए।'
+    en: In Hindi vañcita means “deprived”. In Sanskrit it first of all means “deceived”. The Hindi sense also occurs,
+      so a reader may take it either way. To say the Hindi sense clearly, write hīnaḥ or rahitaḥ.
+  instead: [हीन, रहित]
+  sources: [mw p. 914, apte_dict वञ्चित, hindi_dicts वञ्चित, vaidya hIna, vaidya rahita]
+
+- word: आन्दोलन
+  forms: [आंदोलन]
+  kind: meaning
+  hindi:
+    hi: जनता का अभियान
+    en: movement, campaign
+  sanskrit:
+    hi: झूलना, हिलना
+    en: swinging
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “आन्दोलन” = जनता का अभियान। संस्कृत में इसका अर्थ है: झूलना, हिलना। आजकल के लेखक इसे हिन्दी
+      वाले अर्थ में भी लिख सकते हैं, पर पुराने कोशों में वह अर्थ नहीं है।'
+    en: In Hindi āndolana means “movement, campaign”. In Sanskrit it means “swinging”. Modern writers may use it
+      in the Hindi sense, but the older dictionaries do not have that sense.
+  sources: [mw p. 142, hindi_dicts आन्दोलन]
+
+- word: अनुवाद
+  kind: meaning
+  hindi:
+    hi: एक भाषा से दूसरी में बदलना
+    en: translation
+  sanskrit:
+    hi: समझाने के लिए दोहराना
+    en: repeating by way of explanation
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “अनुवाद” = एक भाषा से दूसरी में बदलना। संस्कृत में इसका पहला अर्थ है: समझाने के लिए दोहराना।
+      हिन्दी वाला अर्थ भी मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है।'
+    en: In Hindi anuvāda means “translation”. In Sanskrit it first of all means “repeating by way of explanation”.
+      The Hindi sense also occurs, so a reader may take it either way.
+  sources: [mw p. 38, hindi_dicts अनुवाद]
+
+- word: प्रसङ्ग
+  forms: [प्रसंग]
+  kind: meaning
+  hindi:
+    hi: बात का सन्दर्भ
+    en: context
+  sanskrit:
+    hi: लगाव, आसक्ति
+    en: attachment
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “प्रसङ्ग” = बात का सन्दर्भ। संस्कृत में इसका पहला अर्थ है: लगाव, आसक्ति। हिन्दी वाला अर्थ भी
+      मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो प्रकरणम् लिखिए।'
+    en: In Hindi prasaṅga means “context”. In Sanskrit it first of all means “attachment”. The Hindi sense also
+      occurs, so a reader may take it either way. To say the Hindi sense clearly, write prakaraṇam.
+  instead: [प्रकरण]
+  sources: [mw p. 696, apte_dict प्रसङ्ग, hindi_dicts प्रसङ्ग, vaidya prakaraRa]
+
+- word: कला
+  kind: meaning
+  hindi:
+    hi: हुनर, चित्र-संगीत आदि
+    en: art
+  sanskrit:
+    hi: छोटा हिस्सा, सोलहवाँ भाग
+    en: small part, a sixteenth
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “कला” = हुनर, चित्र-संगीत आदि। संस्कृत में इसका पहला अर्थ है: छोटा हिस्सा, सोलहवाँ भाग। हिन्दी
+      वाला अर्थ भी मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो
+      शिल्पम् लिखिए।'
+    en: In Hindi kalā means “art”. In Sanskrit it first of all means “small part, a sixteenth”. The Hindi sense
+      also occurs, so a reader may take it either way. To say the Hindi sense clearly, write śilpam.
+  instead: [शिल्प]
+  sources: [mw p. 261, hindi_dicts कला, vaidya Silpa]
+
+- word: प्रभाव
+  kind: meaning
+  hindi:
+    hi: असर
+    en: influence
+  sanskrit:
+    hi: शक्ति, तेज
+    en: might, power
+  also: false
+  warn: always
+  say:
+    hi: 'हिन्दी में “प्रभाव” = असर। संस्कृत में इसका अर्थ है: शक्ति, तेज। आजकल के लेखक इसे हिन्दी वाले अर्थ में
+      भी लिख सकते हैं, पर पुराने कोशों में वह अर्थ नहीं है।'
+    en: In Hindi prabhāva means “influence”. In Sanskrit it means “might, power”. Modern writers may use it in the
+      Hindi sense, but the older dictionaries do not have that sense.
+  sources: [mw p. 684, hindi_dicts प्रभाव]
+
+- word: परिणाम
+  kind: meaning
+  hindi:
+    hi: नतीजा
+    en: result
+  sanskrit:
+    hi: बदलकर दूसरा रूप लेना
+    en: transformation
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “परिणाम” = नतीजा। संस्कृत में इसका पहला अर्थ है: बदलकर दूसरा रूप लेना। हिन्दी वाला अर्थ भी मिलता
+      है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो फलम् लिखिए।'
+    en: In Hindi pariṇāma means “result”. In Sanskrit it first of all means “transformation”. The Hindi sense also
+      occurs, so a reader may take it either way. To say the Hindi sense clearly, write phalam.
+  instead: [फल]
+  sources: [mw p. 594, hindi_dicts परिणाम, vaidya Pala]
+
+- word: समाधि
+  kind: meaning
+  hindi:
+    hi: क़ब्र, स्मारक
+    en: tomb, memorial
+  sanskrit:
+    hi: मन का एक जगह टिकना, ध्यान
+    en: absorption in thought
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “समाधि” = क़ब्र, स्मारक। संस्कृत में इसका पहला अर्थ है: मन का एक जगह टिकना, ध्यान। हिन्दी वाला
+      अर्थ भी मिलता है, इसलिए पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो चैत्यम्
+      लिखिए।'
+    en: In Hindi samādhi means “tomb, memorial”. In Sanskrit it first of all means “absorption in thought”. The
+      Hindi sense also occurs, so a reader may take it either way. To say the Hindi sense clearly, write caityam.
+  instead: [चैत्य]
+  sources: [mw p. 1159, apte_dict समाधि, hindi_dicts समाधि, vaidya cEtya]
+
+- word: संकोच
+  forms: [सङ्कोच]
+  kind: meaning
+  hindi:
+    hi: झिझक
+    en: hesitation, shyness
+  sanskrit:
+    hi: सिकुड़ना
+    en: contraction
+  also: true
+  warn: ask
+  say:
+    hi: 'हिन्दी में “संकोच” = झिझक। संस्कृत में इसका पहला अर्थ है: सिकुड़ना। हिन्दी वाला अर्थ भी मिलता है, इसलिए
+      पढ़ने वाला दोनों में से कुछ भी समझ सकता है। हिन्दी वाला अर्थ साफ़ कहना हो तो लज्जा लिखिए।'
+    en: In Hindi saṃkoca means “hesitation, shyness”. In Sanskrit it first of all means “contraction”. The Hindi
+      sense also occurs, so a reader may take it either way. To say the Hindi sense clearly, write lajjā.
+  instead: [लज्जा]
+  sources: [mw p. 1126, hindi_dicts संकोच, vaidya lajjA]
+
+- word: आत्मन्
+  forms: [आत्मा]
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “आत्मा” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयम् आत्मा। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi ātmā is feminine, but in Sanskrit it is masculine: ayam ātmā. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 135, hindi_dicts आत्मन्]
+
+- word: अग्नि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “अग्नि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयम् अग्निः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi agni is feminine, but in Sanskrit it is masculine: ayam agniḥ. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 5, hindi_dicts अग्नि]
+
+- word: वायु
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “वायु” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं वायुः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi vāyu is feminine, but in Sanskrit it is masculine: ayaṃ vāyuḥ. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 942, hindi_dicts वायु]
+
+- word: मृत्यु
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “मृत्यु” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं मृत्युः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi mṛtyu is feminine, but in Sanskrit it is masculine: ayaṃ mṛtyuḥ. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 827, hindi_dicts मृत्यु]
+
+- word: विधि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “विधि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं विधिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi vidhi is feminine, but in Sanskrit it is masculine: ayaṃ vidhiḥ. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 968, hindi_dicts विधि]
+
+- word: ऋतु
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “ऋतु” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयम् ऋतुः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi ṛtu is feminine, but in Sanskrit it is masculine: ayam ṛtuḥ. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 224, hindi_dicts ऋतु]
+
+- word: राशि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: true
+  warn: gender
+  say:
+    hi: 'हिन्दी में “राशि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं राशिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए। संस्कृत में यह स्त्रीलिंग में भी मिलता है।'
+    en: 'In Hindi rāśi is feminine, but in Sanskrit it is masculine: ayaṃ rāśiḥ. Adjectives with it must be masculine
+      too. It is also found as a feminine word.'
+  sources: [mw p. 879, hindi_dicts राशि]
+
+- word: निधि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “निधि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं निधिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi nidhi is feminine, but in Sanskrit it is masculine: ayaṃ nidhiḥ. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 548, hindi_dicts निधि]
+
+- word: ध्वनि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “ध्वनि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं ध्वनिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi dhvani is feminine, but in Sanskrit it is masculine: ayaṃ dhvaniḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 522, hindi_dicts ध्वनि]
+
+- word: महिमन्
+  forms: [महिमा]
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “महिमा” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं महिमा। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi mahimā is feminine, but in Sanskrit it is masculine: ayaṃ mahimā. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 803, hindi_dicts महिमन्]
+
+- word: विजय
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “विजय” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं विजयः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi vijaya is feminine, but in Sanskrit it is masculine: ayaṃ vijayaḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 960, hindi_dicts विजय]
+
+- word: जय
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “जय” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं जयः। इसके साथ आने वाले विशेषण भी पुंलिंग में
+      रखिए।'
+    en: 'In Hindi jaya is feminine, but in Sanskrit it is masculine: ayaṃ jayaḥ. Adjectives with it must be masculine
+      too.'
+  sources: [mw p. 412, hindi_dicts जय]
+
+- word: शपथ
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “शपथ” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं शपथः। इसके साथ आने वाले विशेषण भी पुंलिंग में
+      रखिए।'
+    en: 'In Hindi śapatha is feminine, but in Sanskrit it is masculine: ayaṃ śapathaḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 1052, hindi_dicts शपथ]
+
+- word: समाधि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “समाधि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं समाधिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi samādhi is feminine, but in Sanskrit it is masculine: ayaṃ samādhiḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 1159, hindi_dicts समाधि]
+
+- word: अञ्जलि
+  forms: [अंजलि]
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “अञ्जलि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयम् अञ्जलिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi añjali is feminine, but in Sanskrit it is masculine: ayam añjaliḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 11, hindi_dicts अञ्जलि]
+
+- word: परिधि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “परिधि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं परिधिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi paridhi is feminine, but in Sanskrit it is masculine: ayaṃ paridhiḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 596, hindi_dicts परिधि]
+
+- word: उपाधि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “उपाधि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयम् उपाधिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi upādhi is feminine, but in Sanskrit it is masculine: ayam upādhiḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 213, hindi_dicts उपाधि]
+
+- word: मणि
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: true
+  warn: gender
+  say:
+    hi: 'हिन्दी में “मणि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं मणिः। इसके साथ आने वाले विशेषण भी पुंलिंग में
+      रखिए। संस्कृत में यह स्त्रीलिंग में भी मिलता है।'
+    en: 'In Hindi maṇi is feminine, but in Sanskrit it is masculine: ayaṃ maṇiḥ. Adjectives with it must be masculine
+      too. It is also found as a feminine word.'
+  sources: [mw p. 774, hindi_dicts मणि]
+
+- word: सन्धि
+  forms: [संधि]
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “सन्धि” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं सन्धिः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए।'
+    en: 'In Hindi sandhi is feminine, but in Sanskrit it is masculine: ayaṃ sandhiḥ. Adjectives with it must be
+      masculine too.'
+  sources: [mw p. 1144, hindi_dicts सन्धि]
+
+- word: सन्तान
+  forms: [संतान]
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: पुंलिंग
+    en: masculine
+  also: true
+  warn: gender
+  say:
+    hi: 'हिन्दी में “सन्तान” स्त्रीलिंग है, पर संस्कृत में पुंलिंग: अयं सन्तानः। इसके साथ आने वाले विशेषण भी पुंलिंग
+      में रखिए। संस्कृत में यह नपुंसकलिंग में भी मिलता है।'
+    en: 'In Hindi santāna is feminine, but in Sanskrit it is masculine: ayaṃ santānaḥ. Adjectives with it must be
+      masculine too. It is also found as a neuter word.'
+  sources: [mw p. 1142, hindi_dicts सन्तान]
+
+- word: वस्तु
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: नपुंसकलिंग
+    en: neuter
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “वस्तु” स्त्रीलिंग है, पर संस्कृत में नपुंसकलिंग: इदं वस्तु। इसके साथ आने वाले विशेषण भी नपुंसकलिंग
+      में रखिए।'
+    en: 'In Hindi vastu is feminine, but in Sanskrit it is neuter: idaṃ vastu. Adjectives with it must be neuter
+      too.'
+  sources: [mw p. 932, hindi_dicts वस्तु]
+
+- word: आयुस्
+  forms: [आयु, आयुः]
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: नपुंसकलिंग
+    en: neuter
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “आयु” स्त्रीलिंग है, पर संस्कृत में नपुंसकलिंग: इदम् आयुः। इसके साथ आने वाले विशेषण भी नपुंसकलिंग
+      में रखिए।'
+    en: 'In Hindi āyu is feminine, but in Sanskrit it is neuter: idam āyuḥ. Adjectives with it must be neuter too.'
+  sources: [mw p. 149, hindi_dicts आयुस्]
+
+- word: पुस्तक
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: नपुंसकलिंग
+    en: neuter
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “पुस्तक” स्त्रीलिंग है, पर संस्कृत में नपुंसकलिंग: इदं पुस्तकम्। इसके साथ आने वाले विशेषण भी
+      नपुंसकलिंग में रखिए।'
+    en: 'In Hindi pustaka is feminine, but in Sanskrit it is neuter: idaṃ pustakam. Adjectives with it must be neuter
+      too.'
+  sources: [mw p. 640, hindi_dicts पुस्तक]
+
+- word: सामर्थ्य
+  kind: gender
+  hindi:
+    hi: स्त्रीलिंग
+    en: feminine
+  sanskrit:
+    hi: नपुंसकलिंग
+    en: neuter
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में प्रायः “सामर्थ्य” स्त्रीलिंग है, पर संस्कृत में नपुंसकलिंग: इदं सामर्थ्यम्। इसके साथ आने वाले
+      विशेषण भी नपुंसकलिंग में रखिए।'
+    en: 'In Hindi (usually) sāmarthya is feminine, but in Sanskrit it is neuter: idaṃ sāmarthyam. Adjectives with
+      it must be neuter too.'
+  sources: [mw p. 1205, hindi_dicts सामर्थ्य]
+
+- word: देवता
+  kind: gender
+  hindi:
+    hi: पुंलिंग
+    en: masculine
+  sanskrit:
+    hi: स्त्रीलिंग
+    en: feminine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “देवता” पुंलिंग है, पर संस्कृत में स्त्रीलिंग: इयं देवता। इसके साथ आने वाले विशेषण भी स्त्रीलिंग
+      में रखिए।'
+    en: 'In Hindi devatā is masculine, but in Sanskrit it is feminine: iyaṃ devatā. Adjectives with it must be feminine
+      too.'
+  sources: [mw p. 495, hindi_dicts देवता]
+
+- word: व्यक्ति
+  kind: gender
+  hindi:
+    hi: पुंलिंग
+    en: masculine
+  sanskrit:
+    hi: स्त्रीलिंग
+    en: feminine
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में प्रायः “व्यक्ति” पुंलिंग है, पर संस्कृत में स्त्रीलिंग: इयं व्यक्तिः। इसके साथ आने वाले विशेषण
+      भी स्त्रीलिंग में रखिए।'
+    en: 'In Hindi (usually) vyakti is masculine, but in Sanskrit it is feminine: iyaṃ vyaktiḥ. Adjectives with it
+      must be feminine too.'
+  sources: [mw p. 1029, hindi_dicts व्यक्ति]
+
+- word: मित्र
+  kind: gender
+  hindi:
+    hi: पुंलिंग
+    en: masculine
+  sanskrit:
+    hi: नपुंसकलिंग
+    en: neuter
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “मित्र” पुंलिंग है, पर संस्कृत में नपुंसकलिंग: इदं मित्रम्। इसके साथ आने वाले विशेषण भी नपुंसकलिंग
+      में रखिए। (सूर्य-देव के अर्थ में यह पुंलिंग है।)'
+    en: 'In Hindi mitra is masculine, but in Sanskrit it is neuter: idaṃ mitram. Adjectives with it must be neuter
+      too. (As the name of the sun god it is masculine.)'
+  sources: [mw p. 816, hindi_dicts मित्र]
+
+- word: फल
+  kind: gender
+  hindi:
+    hi: पुंलिंग
+    en: masculine
+  sanskrit:
+    hi: नपुंसकलिंग
+    en: neuter
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “फल” पुंलिंग है, पर संस्कृत में नपुंसकलिंग: इदं फलम्। इसके साथ आने वाले विशेषण भी नपुंसकलिंग
+      में रखिए।'
+    en: 'In Hindi phala is masculine, but in Sanskrit it is neuter: idaṃ phalam. Adjectives with it must be neuter
+      too.'
+  sources: [mw p. 716, hindi_dicts फल]
+
+- word: विज्ञान
+  kind: gender
+  hindi:
+    hi: पुंलिंग
+    en: masculine
+  sanskrit:
+    hi: नपुंसकलिंग
+    en: neuter
+  also: false
+  warn: gender
+  say:
+    hi: 'हिन्दी में “विज्ञान” पुंलिंग है, पर संस्कृत में नपुंसकलिंग: इदं विज्ञानम्। इसके साथ आने वाले विशेषण भी
+      नपुंसकलिंग में रखिए।'
+    en: 'In Hindi vijñāna is masculine, but in Sanskrit it is neuter: idaṃ vijñānam. Adjectives with it must be
+      neuter too.'
+  sources: [mw p. 961, hindi_dicts विज्ञान]

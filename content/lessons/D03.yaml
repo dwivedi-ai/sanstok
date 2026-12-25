@@ -1,0 +1,222 @@
+id: D03
+steps:
+  - kind: explain
+    text:
+      hi: |
+        आप पाठ B10 से उपसर्ग जानते हैं: **गच्छति** में आ जुड़ा और “आता है” बन गया। अब उसी से शब्द-भंडार बढ़ाइए। एक धातु, और हर उपसर्ग के साथ एक नई, सटीक क्रिया।
+
+        **हरति** = ले जाता है, हर लेता है।
+
+        | उपसर्ग | क्रिया | अर्थ | किस विभक्ति के साथ |
+        |---|---|---|---|
+        | आ | **आहरति** | लाता है | जो लाया जाए: द्वितीया |
+        | वि | **विहरति** | घूमता-टहलता है, मन बहलाता है | जहाँ: सप्तमी |
+        | प्र | **प्रहरति** | वार करता है | जिस पर: सप्तमी |
+        | सम् | **संहरति** | समेटता है, वापस खींचता है | जो समेटा जाए: द्वितीया |
+
+        हिन्दी के प्रहार, विहार, संहार, आहार इन्हीं से बने हैं। पर **आहरति** का अर्थ “लाना” है, खाना नहीं।
+      en: |
+        You have known prefixes since lesson B10: put ā before **गच्छति** and “goes” becomes “comes”. Now use them to grow your vocabulary. One root, and with each prefix a new, exact verb.
+
+        **हरति** = carries off, takes away.
+
+        | Prefix | Verb | Meaning | Case |
+        |---|---|---|---|
+        | ā | **आहरति** | brings | what is brought: accusative |
+        | vi | **विहरति** | strolls, spends time pleasantly | where: locative |
+        | pra | **प्रहरति** | strikes | the one struck: locative |
+        | sam | **संहरति** | draws together, withdraws | what is drawn in: accusative |
+
+        The Hindi nouns “प्रहार”, “विहार”, “संहार”, “आहार” come from these. But **आहरति** means to bring, not to eat.
+  - kind: explain
+    text:
+      hi: |
+        ### और छह काम की क्रियाएँ
+
+        | क्रिया | अर्थ | याद रखिए |
+        |---|---|---|
+        | **अवगच्छति** | समझता है | जो समझा जाए: द्वितीया |
+        | **उपकरोति** | भला करता है, मदद करता है | जिसका भला हो: षष्ठी या सप्तमी |
+        | **परिभवति** | तिरस्कार करता है | जिसका: द्वितीया |
+        | **सङ्गच्छते** | मिलता है (किसी से) | जिससे: तृतीया, **सह** के साथ भी |
+        | **विजयते** | जीतता है | जिसे: द्वितीया |
+        | **प्रतिष्ठते** | चल पड़ता है | जिस ओर: द्वितीया + **प्रति** |
+
+        आखिरी तीन को देखिए। **गच्छति**, **जयति**, **तिष्ठति** का अंत **-ति** है, पर सम्, वि, प्र के साथ वही धातु **-ते** लेती है। यह छूट नहीं, नियम है: ~~विजयति~~ और ~~प्रतिष्ठति~~ मत लिखिए।
+
+        - **जयति** = जीतता है
+        - **शत्रुः** = शत्रु, दुश्मन
+      en: |
+        ### Six more useful verbs
+
+        | Verb | Meaning | Remember |
+        |---|---|---|
+        | **अवगच्छति** | understands | what is understood: accusative |
+        | **उपकरोति** | does good to, helps | the one helped: genitive or locative |
+        | **परिभवति** | treats with contempt | whom: accusative |
+        | **सङ्गच्छते** | meets | whom: instrumental, also with **सह** |
+        | **विजयते** | conquers, wins | whom: accusative |
+        | **प्रतिष्ठते** | sets out | toward: accusative + **प्रति** |
+
+        Look at the last three. **गच्छति**, **जयति** and **तिष्ठति** end in **-ति**, but with sam, vi and pra the same roots take **-ते**. This is a rule and not a choice: do not write ~~विजयति~~ or ~~प्रतिष्ठति~~.
+
+        - **जयति** = wins, conquers
+        - **शत्रुः** = enemy
+  - kind: explain
+    text:
+      hi: |
+        ### भूतकाल और “करके”
+
+        भूतकाल का अ उपसर्ग और धातु के बीच आता है, और वहाँ संधि अनिवार्य है:
+
+        | अभी | तब | करके |
+        |---|---|---|
+        | **प्रहरति** | **प्राहरत्** (प्र + अहरत्) | **प्रहृत्य** |
+        | **विहरति** | **व्यहरत्** (वि + अहरत्) | **विहृत्य** |
+        | **उपकरोति** | **उपाकरोत्** | **उपकृत्य** |
+        | **विजयते** | **व्यजयत** | **विजित्य** |
+        | **प्रतिष्ठते** | **प्रातिष्ठत** | **प्रस्थाय** |
+
+        **प्रस्थितः** = चल पड़ा, **विजितः** = जीता हुआ।
+
+        उपसर्ग का अर्थ हमेशा जोड़कर नहीं निकलता। इसलिए हर नई क्रिया को उसके वाक्य और उसकी विभक्ति के साथ याद कीजिए।
+      en: |
+        ### The past, and “having done”
+
+        The a of the past tense stands between prefix and root, and there joining is obligatory:
+
+        | Now | Then | Having done |
+        |---|---|---|
+        | **प्रहरति** | **प्राहरत्** (pra + aharat) | **प्रहृत्य** |
+        | **विहरति** | **व्यहरत्** (vi + aharat) | **विहृत्य** |
+        | **उपकरोति** | **उपाकरोत्** | **उपकृत्य** |
+        | **विजयते** | **व्यजयत** | **विजित्य** |
+        | **प्रतिष्ठते** | **प्रातिष्ठत** | **प्रस्थाय** |
+
+        **प्रस्थितः** = has set out, **विजितः** = conquered.
+
+        You cannot always add up a meaning from its parts. So learn each new verb with a sentence and with its case.
+  - {kind: example, example: {text: "पथिकः प्रातः ग्रामं प्रति प्रातिष्ठत।", meaning: {hi: "यात्री सुबह गाँव की ओर चल पड़ा।", en: "In the morning the traveller set out for the village."}, composed: true}}
+  - {kind: example, example: {text: "राजा शत्रून् विजित्य अपि तान् न पर्यभवत्।", meaning: {hi: "राजा ने शत्रुओं को जीतकर भी उनका तिरस्कार नहीं किया। (परि + अभवत्)", en: "Even after conquering his enemies the king did not treat them with contempt. (pari + abhavat)"}, composed: true}}
+  - {kind: rule, rule: verb.pada-prefix}
+  - kind: exercise
+    exercise:
+      id: D03-1
+      kind: match
+      prompt: {hi: "क्रिया को अर्थ से जोड़िए।", en: "Match each verb with its meaning."}
+      options: ["**आहरति**|लाता है · brings", "**विहरति**|घूमता-टहलता है · strolls", "**प्रहरति**|वार करता है · strikes", "**संहरति**|समेटता है · draws in", "**अवगच्छति**|समझता है · understands"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "प्रहार और विहार आप हिन्दी में बोलते हैं। आ दिशा पलटता है, सम् इकट्ठा करता है।", en: "ā turns the direction round, sam gathers together, vi spreads about."}]
+      skills: [verb.prefix, "word:A-hf.v1", "word:ava-gam.v1"]
+  - kind: exercise
+    exercise:
+      id: D03-2
+      kind: choose
+      prompt: {hi: "“यात्री सुबह चल पड़ता है” के लिए क्रिया चुनिए: **पथिकः प्रातः …**", en: "Choose the verb for “the traveller sets out in the morning”: **पथिकः प्रातः …**"}
+      options: ["**उत्तिष्ठति**", "**तिष्ठति**", "**प्रतिष्ठते**"]
+      answers: ["2"]
+      hints: [{hi: "तीनों एक ही धातु से हैं। किसका उपसर्ग आगे की ओर ले जाता है?", en: "All three come from one root. Which prefix points forward?"}]
+      skills: [verb.prefix, "word:pra-sTA.v1"]
+  - kind: exercise
+    exercise:
+      id: D03-3
+      kind: type_form
+      prompt: {hi: "सम् जोड़कर “मिलता है” बनाइए। अंत पर ध्यान दीजिए।", en: "Add sam to make “meets”. Mind the ending."}
+      show: "गच्छति"
+      answers: ["(सङ्गच्छते/संगच्छते)"]
+      hints: [{hi: "इस उपसर्ग के साथ क्रिया **-ति** वाली नहीं रहती।", en: "With this prefix the verb no longer ends in **-ति**."}]
+      skills: [verb.pada-shift, "word:sam-gam.v1"]
+  - kind: exercise
+    exercise:
+      id: D03-4
+      kind: type_form
+      prompt: {hi: "कहानी के भूतकाल में लिखिए: “लाया”।", en: "Put it in the storytelling past: “brought”."}
+      show: "आहरति"
+      answers: ["आहरत्"]
+      hints: [{hi: "आ + अहरत्। दो समान स्वर मिलकर क्या बनते हैं?", en: "ā + aharat. What do two like vowels give?"}]
+      explain: {hi: "भूतकाल का अ उपसर्ग के आ में मिल गया। अंतर केवल अंत में दिखता है।", en: "The a of the past has melted into the prefix ā. Only the ending shows the difference."}
+      skills: [verb.prefix, tense.lan]
+  - kind: exercise
+    exercise:
+      id: D03-5
+      kind: fill
+      prompt: {hi: "मैं आपकी बात नहीं समझता/समझती।", en: "I do not understand what you say."}
+      show: "अहं भवतः वचनं न ___।"
+      answers: ["अवगच्छामि"]
+      hints: [{hi: "“जाना” वाली धातु, अव के साथ। करने वाला “मैं” है।", en: "The root of going, with ava. The doer is “I”."}]
+      skills: ["word:ava-gam.v1", verb.prefix]
+  - kind: exercise
+    exercise:
+      id: D03-6
+      kind: fix
+      prompt: {hi: "क्रिया का अंत गलत है। सुधारिए: राजा शत्रुओं को जीतता है।", en: "The verb has the wrong ending. Repair: The king conquers his enemies."}
+      show: "राजा शत्रून् विजयति।"
+      answers: ["(राजा/नृपः) शत्रून् (विजयते/जयति)"]
+      hints: [{hi: "वि और परा के साथ यह धातु किस अंत को चुनती है?", en: "Which ending does this root choose after vi and parā?"}]
+      skills: [verb.pada-shift, "word:vi-ji.v1"]
+  - kind: exercise
+    exercise:
+      id: D03-7
+      kind: fix
+      prompt: {hi: "विभक्ति गलत है। सुधारिए: सज्जन सबका भला करता है।", en: "The case is wrong. Repair: A good person does good to everyone."}
+      show: "सज्जनः सर्वान् उपकरोति।"
+      answers: ["सज्जनः (सर्वेषाम्/सर्वेषु) उपकरोति"]
+      hints: [{hi: "हिन्दी की ओर देखिए: किसका भला?", en: "Think of it as doing good “of” someone."}]
+      explain: {hi: "**उपकरोति** के साथ षष्ठी या सप्तमी, दोनों ठीक हैं।", en: "With **उपकरोति** both the genitive and the locative are right."}
+      skills: ["word:upa-kf.v8", case.6.p]
+  - kind: exercise
+    exercise:
+      id: D03-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: विद्वान् किसी का भी तिरस्कार नहीं करता।", en: "Build the sentence: A learned person treats no one with contempt."}
+      options: ["परिभवति", "अपि", "न", "विद्वान्", "कम्"]
+      answers: ["विद्वान् कम्_अपि न_परिभवति"]
+      hints: [{hi: "“किसी को भी” के दो शब्द साथ रहते हैं।", en: "The two words for “anyone at all” stay together."}]
+      skills: [verb.prefix, pron.indefinite, stem.vas]
+  - kind: exercise
+    exercise:
+      id: D03-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "वने विहरन् राजा मृगेषु न प्राहरत्।"
+      answers: ["hi:वन में घूमते हुए राजा ने हिरनों पर वार नहीं किया", "hi:वन में टहलते राजा ने मृगों पर प्रहार नहीं किया", "en:While roaming in the forest the king did not strike the deer", "en:Strolling in the forest, the king did not strike at the deer"]
+      hints: [{hi: "एक ही धातु दो बार है, दो उपसर्गों के साथ।", en: "One root appears twice, with two prefixes."}]
+      skills: [verb.prefix, krt.at]
+  - kind: exercise
+    exercise:
+      id: D03-10
+      kind: to_sanskrit
+      prompt: {hi: "यात्री शहर की ओर चल पड़ा।", en: "The traveller set out for the city."}
+      answers: ["पथिकः नगरं_प्रति (प्रातिष्ठत/प्रस्थितः/प्रस्थितवान्)", "पथिकः (नगरं/नगराय) (प्रातिष्ठत/प्रस्थितः/प्रस्थितवान्)"]
+      hints: [{hi: "“खड़ा होना” वाली धातु, प्र के साथ। भूतकाल में **-ते** का साथी अंत चाहिए, या **-त** वाला रूप।", en: "The root of standing, with pra. For the past use the partner of **-ते**, or the form in **-त**."}]
+      skills: ["word:pra-sTA.v1", tense.lan, govern.words]
+  - kind: exercise
+    exercise:
+      id: D03-11
+      kind: to_sanskrit
+      prompt: {hi: "कल मैं एक पुराने मित्र से मिला/मिली। (**चिरन्तनम्** = पुराना)", en: "Yesterday I met an old friend. (**चिरन्तनम्** = of long standing)"}
+      answers: ["ह्यः [अहम्] [एकेन] (चिरन्तनेन/पुराणेन) मित्रेण [सह] (समगच्छे/सङ्गतः/सङ्गता/सङ्गतवान्/सङ्गतवती)"]
+      hints: [{hi: "जिससे मिले, वह तृतीया में। क्रिया सम् के साथ।", en: "The person met stands in the instrumental. The verb has sam."}]
+      explain: {hi: "“से मिलना” के लिए ~~मित्रम् अमिलम्~~ नहीं। **सङ्गच्छते** के साथ तृतीया।", en: "Not ~~मित्रम् अमिलम्~~. **सङ्गच्छते** goes with the instrumental."}
+      skills: ["word:sam-gam.v1", case.3.s, verb.pada-shift]
+  - kind: write
+    text:
+      hi: |
+        एक धातु चुनिए: **गच्छति**, **हरति** या **करोति**। उसके कम-से-कम चार उपसर्ग वाले रूप लेकर एक ही घटना लिखिए, जो आपके साथ सचमुच हुई हो: कोई यात्रा, कोई मुलाकात।
+
+        फिर जाँचिए:
+        - कहीं संज्ञा + **करोति** रह गया? उसकी जगह उपसर्ग वाली क्रिया आ सकती है?
+        - हर क्रिया के साथ सही विभक्ति है?
+        - **सङ्गच्छते**, **विजयते**, **प्रतिष्ठते** का अंत **-ते** वाला है?
+      en: |
+        Choose one root: **गच्छति**, **हरति** or **करोति**. With at least four of its prefixed forms tell one thing that really happened to you: a journey, a meeting.
+
+        Then check:
+        - Is there still a noun + **करोति**? Could a verb with a prefix take its place?
+        - Has every verb its right case?
+        - Do **सङ्गच्छते**, **विजयते** and **प्रतिष्ठते** keep their **-ते** kind of ending?
+    exercise:
+      id: D03-12
+      kind: free_write
+      prompt: {hi: "एक सच्ची घटना, छह से आठ वाक्यों में, एक धातु के चार या अधिक रूपों के साथ।", en: "One true event in six to eight sentences, with four or more forms of a single root."}
+      skills: [verb.prefix, verb.pada-shift, tense.lan]

@@ -1,0 +1,24 @@
+# built or downloaded; recreate with: uv run sanstok setup
+/data/
+# a person's own writing and progress never belong in the repository
+/user/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/dist/
+
+# the first prototype, replaced long ago; kept on this computer only
+/attic/
+
+# secrets, and the settings of one person's tools
+.env
+.env.*
+.claude/
+.vscode/
+.idea/
+.DS_Store
+
+# the frontend: packages, and the built site that `sanstok serve` hands out
+node_modules/
+/src/sanstok/site/

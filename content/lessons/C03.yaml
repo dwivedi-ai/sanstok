@@ -1,0 +1,214 @@
+id: C03
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **तस्मै**, **तस्मात्**, **तस्मिन्**, **तेषाम्** आप लिख चुके हैं। संस्कृत के लगभग सभी सर्वनाम यही चार निशान रखते हैं। इसलिए नया शब्द सीखना नहीं पड़ता, पुराना ढाँचा काम आता है:
+
+        | | वह | सब | दूसरा |
+        |---|---|---|---|
+        | वे, सब, दूसरे | **ते** | **सर्वे** | **अन्ये** |
+        | के लिए | **तस्मै** | **सर्वस्मै** | **अन्यस्मै** |
+        | से (अलग) | **तस्मात्** | **सर्वस्मात्** | **अन्यस्मात्** |
+        | का, बहुत | **तेषाम्** | **सर्वेषाम्** | **अन्येषाम्** |
+        | में | **तस्मिन्** | **सर्वस्मिन्** | **अन्यस्मिन्** |
+
+        स्त्रीलिंग भी वैसे ही: **तस्यै** और **सर्वस्यै**, **तस्याम्** और **सर्वस्याम्**, **तासाम्** और **सर्वासाम्**।
+
+        भूल यहीं होती है कि **सर्व** को **बालक** की तरह चला दिया जाए: ~~सर्वाणाम्~~ नहीं, **सर्वेषाम्**।
+
+        नपुंसक में दो टोलियाँ हैं: **सर्वम्**, पर **अन्यत्** (जैसे **तत्**)।
+
+        - **इतरः** = दूसरा, बाकी वाला; नपुंसक **इतरत्**
+        - **परः** = दूसरा, पराया; **परस्य** = दूसरे का
+        - **उभयम्** = दोनों (बातें, चीज़ें); **उभये** = दोनों ओर के लोग
+      en: |
+        You have already written **तस्मै**, **तस्मात्**, **तस्मिन्** and **तेषाम्**. Nearly every pronoun of Sanskrit carries these same four marks. So a new pronoun is hardly new; the old pattern does the work:
+
+        | | that | all | other |
+        |---|---|---|---|
+        | they, all, others | **ते** | **सर्वे** | **अन्ये** |
+        | for, to | **तस्मै** | **सर्वस्मै** | **अन्यस्मै** |
+        | from | **तस्मात्** | **सर्वस्मात्** | **अन्यस्मात्** |
+        | of (many) | **तेषाम्** | **सर्वेषाम्** | **अन्येषाम्** |
+        | in | **तस्मिन्** | **सर्वस्मिन्** | **अन्यस्मिन्** |
+
+        The feminine follows along: **तस्यै** and **सर्वस्यै**, **तस्याम्** and **सर्वस्याम्**, **तासाम्** and **सर्वासाम्**.
+
+        The usual slip is to treat **सर्व** like **बालक**: not ~~सर्वाणाम्~~ but **सर्वेषाम्**.
+
+        In the neuter there are two camps: **सर्वम्**, but **अन्यत्** (like **तत्**).
+
+        - **इतरः** = the other, the rest; neuter **इतरत्**
+        - **परः** = other, belonging to someone else; **परस्य** = another's
+        - **उभयम्** = both (things); **उभये** = people of both sides
+  - kind: explain
+    text:
+      hi: |
+        ### यह: **अयम्**, **इयम्**, **इदम्**
+        "यह" के लिए आपके पास **एषः**, **एषा**, **एतत्** हैं। दूसरा "यह" और भी अधिक मिलता है:
+
+        | | पुल्लिंग | स्त्रीलिंग | नपुंसक |
+        |---|---|---|---|
+        | यह | **अयम्** | **इयम्** | **इदम्** |
+        | ये | **इमे** | **इमाः** | **इमानि** |
+        | इसका | **अस्य** | **अस्याः** | **अस्य** |
+        | इसमें | **अस्मिन्** | **अस्याम्** | **अस्मिन्** |
+
+        पूरी तालिका नीचे है। अधिकांश रूप **तस्य**, **तस्मिन्** जैसे ही हैं, बस त् हटा हुआ है।
+
+        दूर की चीज़ के लिए, जिसकी ओर उँगली उठे, **असौ** = वह (दूर वाला, पुरुष या स्त्री), **अदः** = वह (दूर की वस्तु), **अमी** = वे (दूर वाले)। इन्हें अभी पहचानना काफ़ी है।
+
+        ### अपना
+        - **स्व** = अपना: जिस चीज़ के साथ हो, उसी का रूप: **स्वं गृहम्**, **स्वां भाषाम्**, **स्वे गृहे**
+        - **निजः** = अपना, निजी: साधारण विशेषण की तरह
+        - **आत्मनः** = अपना: एक ही रूप, चाहे कर्ता स्त्री हो या बहुत लोग हों: **सा आत्मनः पुत्रं पश्यति**
+
+        **तस्याः पुत्रम्** लिखें तो पढ़ने वाला पूछेगा, किसका? अपना या किसी और का? इसलिए "अपना" को **तस्य**, **तस्याः** से मत लिखिए।
+      en: |
+        ### "This": **अयम्**, **इयम्**, **इदम्**
+        For "this" you have **एषः**, **एषा**, **एतत्**. There is a second "this", even more common:
+
+        | | Masculine | Feminine | Neuter |
+        |---|---|---|---|
+        | this | **अयम्** | **इयम्** | **इदम्** |
+        | these | **इमे** | **इमाः** | **इमानि** |
+        | of this | **अस्य** | **अस्याः** | **अस्य** |
+        | in this | **अस्मिन्** | **अस्याम्** | **अस्मिन्** |
+
+        The full table is below. Most of its forms are just **तस्य**, **तस्मिन्** and so on with the t taken off.
+
+        For something far off, at which you would point a finger: **असौ** = that one over there (man or woman), **अदः** = that thing over there, **अमी** = those over there. For now it is enough to recognise them.
+
+        ### One's own
+        - **स्व** = own: takes the form of the thing it goes with: **स्वं गृहम्**, **स्वां भाषाम्**, **स्वे गृहे**
+        - **निजः** = own, personal: an ordinary adjective
+        - **आत्मनः** = one's own: a single form, even if the owner is a woman or there are many: **सा आत्मनः पुत्रं पश्यति**
+
+        If you write **तस्याः पुत्रम्**, the reader will ask whose: her own, or another woman's? So for "one's own" do not use **तस्य** or **तस्याः**.
+  - kind: table
+    text: {hi: "\"यह\", पुल्लिंग। नपुंसक में केवल पहली दो पंक्तियाँ अलग हैं।", en: "\"This\" in the masculine. The neuter differs only in the first two rows."}
+    table: {entry: idam.pron, table: m, only: {case: [1, 2, 3, 4, 5, 6, 7], number: [1, 3]}}
+  - kind: table
+    text: {hi: "\"यह\", स्त्रीलिंग।", en: "\"This\" in the feminine."}
+    table: {entry: idam.pron, table: f, only: {case: [1, 2, 3, 4, 5, 6, 7], number: [1, 3]}}
+  - {kind: example, text: {hi: "**दुःखम्** = दुख। तीन सर्वनाम एक ही वाक्य में ढूँढ़िए।", en: "**दुःखम्** = sorrow. Find three pronouns in one sentence."}, example: {text: "अस्मिन् ग्रामे सर्वे जनाः परस्य दुःखम् अनुभवन्ति।", meaning: {hi: "इस गाँव में सब लोग दूसरे का दुख महसूस करते हैं।", en: "In this village everyone feels the sorrow of others."}, composed: true}}
+  - {kind: example, example: {text: "इयं मम भगिनी, अयं च तस्याः पुत्रः। इदं चित्रम् अनेन बालकेन रचितम्।", meaning: {hi: "यह मेरी बहन है और यह उसका बेटा। यह चित्र इसी लड़के ने बनाया है।", en: "This is my sister, and this is her son. This picture was made by this boy."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: C03-1
+      kind: match
+      prompt: {hi: "\"यह, ये\" को सही संज्ञा से जोड़िए।", en: "Join each word for \"this\" or \"these\" to its noun."}
+      options: ["**अयम्**|**वृक्षः**", "**इयम्**|**नदी**", "**इदम्**|**पुष्पम्**", "**इमे**|**वृक्षाः**", "**इमाः**|**नद्यः**", "**इमानि**|**पुष्पाणि**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "पहले लिंग देखिए, फिर एक या बहुत।", en: "First the gender, then one or many."}]
+      skills: [pron.idam, agree.adj]
+  - kind: exercise
+    exercise:
+      id: C03-2
+      kind: type_form
+      prompt: {hi: "\"इस (वन) में\" लिखिए।", en: "Write \"in this (forest)\"."}
+      show: "इदम्"
+      answers: ["(अस्मिन्/एतस्मिन्)"]
+      hints: [{hi: "**तस्मिन्** का पहला अक्षर हटाकर देखिए।", en: "Take the first consonant off **तस्मिन्**."}]
+      skills: [pron.idam]
+  - kind: exercise
+    exercise:
+      id: C03-3
+      kind: type_form
+      prompt: {hi: "\"सब को\" (देने में, बहुत लोग) लिखिए।", en: "Write \"to all\" (giving, many people)."}
+      show: "सर्वे"
+      answers: ["सर्वेभ्यः"]
+      hints: [{hi: "**तेभ्यः** जैसा।", en: "Like **तेभ्यः**."}]
+      skills: [pron.sarva, case.4.p]
+  - kind: exercise
+    exercise:
+      id: C03-4
+      kind: choose
+      prompt: {hi: "\"इस लड़की का नाम\" कौन-सा है?", en: "Which one means \"this girl's name\"?"}
+      options: ["**अस्य बालिकायाः नाम**", "**इयं बालिकायाः नाम**", "**अस्याः बालिकायाः नाम**"]
+      answers: ["2"]
+      hints: [{hi: "\"इस\" को लड़की का लिंग और उसी की विभक्ति दोनों चाहिए।", en: "\"This\" needs the gender of the girl and her case as well."}]
+      skills: [pron.idam, agree.adj, case.6.s]
+  - kind: exercise
+    exercise:
+      id: C03-5
+      kind: fill
+      prompt: {hi: "सब बच्चों में गुण होते हैं।", en: "There are good qualities in all children."}
+      show: "___ बालकेषु गुणाः सन्ति।"
+      answers: ["सर्वेषु"]
+      hints: [{hi: "अंत **तेषु** जैसा।", en: "The ending is that of **तेषु**."}]
+      skills: [pron.sarva, case.7.p]
+  - kind: exercise
+    exercise:
+      id: C03-6
+      kind: fill
+      prompt: {hi: "वह (स्त्री) अपने घर में है।", en: "She is in her own house."}
+      show: "सा ___ गृहे अस्ति।"
+      answers: ["(स्वे/स्वस्मिन्/निजे/आत्मनः/स्वस्य)"]
+      hints: [{hi: "**तस्याः** से बात अस्पष्ट रहेगी। \"अपना\" वाले शब्दों में से एक चुनिए।", en: "**तस्याः** would leave it unclear. Choose one of the words for \"own\"."}]
+      explain: {hi: "**स्वे गृहे**, **निजे गृहे** और **आत्मनः गृहे**, तीनों ठीक हैं। **स्वे** की जगह **स्वस्मिन्** भी चलता है।", en: "**स्वे गृहे**, **निजे गृहे** and **आत्मनः गृहे** are all right. **स्वस्मिन्** is allowed in place of **स्वे**."}
+      skills: ["word:sva.pron", "word:nija.adj"]
+  - kind: exercise
+    exercise:
+      id: C03-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह दूसरों का धन नहीं चाहता।", en: "Build the sentence: He does not want the wealth of others."}
+      options: ["न", "धनम्", "इच्छति", "अन्येषाम्", "सः"]
+      answers: ["सः अन्येषां धनं न इच्छति"]
+      hints: [{hi: "किसका धन, यह धन से पहले।", en: "Whose wealth: that comes before the wealth."}]
+      skills: [pron.sarva, syntax.negation]
+  - kind: exercise
+    exercise:
+      id: C03-8
+      kind: fix
+      prompt: {hi: "एक सर्वनाम संज्ञा की तरह चला दिया गया है। सुधारिए: सब छात्रों के नाम यहाँ हैं।", en: "One pronoun has been given a noun's ending. Repair: The names of all the students are here."}
+      show: "सर्वाणां छात्राणां नामानि अत्र सन्ति।"
+      answers: ["सर्वेषां छात्राणां नामानि अत्र सन्ति"]
+      hints: [{hi: "**तेषाम्** याद कीजिए।", en: "Remember **तेषाम्**."}]
+      skills: [pron.sarva, case.6.p]
+  - kind: exercise
+    exercise:
+      id: C03-9
+      kind: fix
+      prompt: {hi: "\"दूसरा\" का रूप घर के लिंग से नहीं मिलता। सुधारिए: उसने दूसरा घर देखा।", en: "The form of \"other\" does not fit the gender of the house. Repair: He saw another house."}
+      show: "सः अन्यं गृहम् अपश्यत्।"
+      answers: ["सः (अन्यत्/इतरत्) गृहम् अपश्यत्"]
+      hints: [{hi: "**गृहम्** नपुंसक है, और यह सर्वनाम **तत्** की टोली का है।", en: "**गृहम्** is neuter, and this pronoun belongs to the camp of **तत्**."}]
+      skills: [pron.sarva, hindi.gender]
+  - kind: exercise
+    exercise:
+      id: C03-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अस्मिन् नगरे सर्वे जनाः अन्येषां साहाय्यं कुर्वन्ति।"
+      answers: ["hi:इस शहर में सब लोग दूसरों की मदद करते हैं", "hi:इस नगर में सभी लोग औरों की सहायता करते हैं", "en:In this city all people help others", "en:In this town everybody helps the others"]
+      hints: [{hi: "**अन्येषाम्** बताता है कि मदद किसकी।", en: "**अन्येषाम्** tells whose help it is, that is, who receives it."}]
+      skills: [pron.sarva, pron.idam]
+  - kind: exercise
+    exercise:
+      id: C03-11
+      kind: to_sanskrit
+      prompt: {hi: "इस नदी का पानी ठंडा है।", en: "The water of this river is cold."}
+      answers: ["(अस्याः/एतस्याः) नद्याः जलं (शीतलम्/शीतम्) [अस्ति]"]
+      hints: [{hi: "नदी स्त्रीलिंग है, \"का\" के साथ। \"इस\" को भी वही चाहिए।", en: "River is feminine and stands in the \"of\" form. \"This\" needs the same."}]
+      skills: [pron.idam, case.6.s, "word:nadI.n"]
+  - kind: exercise
+    exercise:
+      id: C03-12
+      kind: to_sanskrit
+      prompt: {hi: "राम अपनी माँ के साथ मंदिर गया।", en: "Rāma went to the temple with his mother."}
+      answers: ["रामः (स्वया_मात्रा_सह/निजया_मात्रा_सह/आत्मनः_मात्रा_सह/स्वस्य_मात्रा_सह/मात्रा_सह) (देवालयम्/मन्दिरम्) (अगच्छत्/गतवान्/गतः)", "रामः (स्वया_जनन्या_सह/निजया_जनन्या_सह/आत्मनः_जनन्या_सह/जनन्या_सह) (देवालयम्/मन्दिरम्) (अगच्छत्/गतवान्/गतः)"]
+      hints: [{hi: "**सह** के साथ तृतीया। \"अपनी\" या तो माँ के रूप में ढले, या **आत्मनः** रहे।", en: "**सह** wants the instrumental. \"His own\" either takes the form of the mother, or stays **आत्मनः**."}]
+      skills: ["word:sva.pron", govern.saha]
+  - kind: write
+    text:
+      hi: |
+        आप जहाँ बैठे हैं, वहाँ चारों ओर देखिए। पास की चीज़ें **इदम्**, **इयम्**, **अयम्** हैं; दूर की **तत्**, **सा**, **सः**। कौन-सी आपकी अपनी है, कौन-सी किसी और की?
+      en: |
+        Look around the place where you are sitting. The near things are **इदम्**, **इयम्**, **अयम्**; the far ones **तत्**, **सा**, **सः**. Which are your own, and which belong to someone else?
+    exercise:
+      id: C03-13
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। कम से कम एक में **अस्मिन्** या **अस्याम्**, और एक में \"अपना\" आए।", en: "Write six sentences. Use **अस्मिन्** or **अस्याम्** in at least one, and a word for \"own\" in another."}
+      skills: [pron.idam, pron.sarva, "word:sva.pron"]

@@ -1,0 +1,527 @@
+# Rule cards: word order, small words, "is" and "have", saying no, asking.
+# Source: docs/research_notes/How to write correct Sanskrit/07 sections 2, 3, 4, 8, 9, 10; 03 section 7.2.
+- id: order.basic
+  level: 1
+  title:
+    hi: 'कौन, किसे, करता है: क्रिया अन्त में'
+    en: 'Who, what, does: the verb goes last'
+  say:
+    hi: 'सीधा क्रम हिन्दी जैसा है: पहले करने वाला, फिर जिस पर काम हो, अन्त में क्रिया: देवदत्तः कटं करोति। शब्दों
+      के रूप ही भूमिका बता देते हैं, इसलिए क्रम बदलने से वाक्य ग़लत नहीं होता; बस ज़ोर बदलता है।'
+    en: 'The plain order is doer, object, verb: devadattaḥ kaṭaṃ karoti, Devadatta makes a mat. The word forms already
+      show the roles, so changing the order does not make a sentence wrong; it only shifts the stress.'
+  detail:
+    hi: 'पूरा क्रम: जोड़ने वाला शब्द, पुकार, समय और जगह, करने वाला, साधन या पाने वाला, कर्म, ढंग या “नहीं”, क्रिया।'
+    en: 'The full order: linking word, person called, time and place, doer, recipient or tool, object, manner or
+      “not”, verb.'
+  examples:
+    - sa: देवदत्तः कटं करोति
+      hi: देवदत्त चटाई बनाता है।
+      en: Devadatta makes a mat.
+      source: speijer §16
+  sources: [speijer §15, speijer §16, apte §400]
+  see: [order.modifier, order.clitic, order.emphasis]
+
+- id: order.emphasis
+  level: 3
+  title:
+    hi: जिस पर ज़ोर, वह पहले
+    en: What you stress goes first
+  say:
+    hi: 'किसी शब्द पर ज़ोर देना हो तो उसे वाक्य के आगे रखिए। “है, था” से शुरू होने वाली कहानियाँ भी इसी तरह चलती
+      हैं: अस्ति गोदावरीतीरे विशालः शाल्मलीतरुः।'
+    en: 'To stress a word, put it first. Stories that begin with “there was” do this too: asti godāvarītīre viśālaḥ
+      śālmalītaruḥ, there is a great silk-cotton tree on the bank of the Godāvarī.'
+  detail:
+    hi: वाक्य के अन्त में भी ज़ोर पड़ सकता है। पर एक वाक्य के शब्द दूसरे वाक्य में मत मिलाइए।
+    en: The end of the sentence can carry stress too. But never mix the words of one clause into another.
+  examples:
+    - sa: अस्ति गोदावरीतीरे विशालः शाल्मलीतरुः
+      hi: गोदावरी के किनारे एक बड़ा सेमल का पेड़ है।
+      en: There is a great silk-cotton tree on the bank of the Godāvarī.
+      source: apte §407
+  sources: [speijer §17, apte §407, kulkarni_order 269]
+  see: [order.basic]
+  covers: ["8.1.4"]
+
+- id: order.modifier
+  level: 1
+  title:
+    hi: विशेषण और “किसका” पहले
+    en: Describing words and “whose” come first
+  say:
+    hi: 'विशेषण अपने नाम के ठीक पहले और “किसका” वाला शब्द उस चीज़ के पहले आता है: रामस्य पुत्रः, सुन्दरं पुष्पम्।
+      बीच में दूसरे शब्द मत डालिए।'
+    en: 'An adjective stands right before its noun, and the word for “whose” stands before the thing: rāmasya putraḥ,
+      sundaraṃ puṣpam. Do not put other words between them.'
+  detail:
+    hi: 'दोनों हों तो क्रम यह है: विशेषण, किसका, नाम: अयम् अस्या देव्याः सन्तापः।'
+    en: 'With both, the order is adjective, whose, noun: ayam asyā devyāḥ santāpaḥ, this is the queen''s grief.'
+  examples:
+    - sa: जगतः पितरौ वन्दे
+      hi: जगत के माता-पिता को प्रणाम करता हूँ।
+      en: I salute the parents of the world.
+      source: apte §405
+  sources: [apte §403, apte §405, speijer §16]
+  see: [agree.adj-noun, case.6, order.basic]
+
+- id: order.postposition
+  level: 1
+  title:
+    hi: सह, विना नाम के बाद
+    en: saha and vinā come after the noun
+  say:
+    hi: 'सह (साथ), विना (बिना), प्रति (की ओर) जैसे शब्द आम तौर पर उस नाम के बाद आते हैं: रामेण सह। हिन्दी का “राम
+      के साथ” भी यही क्रम है।'
+    en: 'Words like saha, with, vinā, without, and prati, towards, normally come after the noun: rāmeṇa saha, with
+      Rama. The order is the reverse of English.'
+  examples:
+    - sa: रामेण सह
+      hi: राम के साथ
+      en: with Rama
+      source: speijer §16
+  sources: [speijer §16, apte §408]
+  see: [case.word-frame, hindi.postposition]
+
+- id: order.clitic
+  level: 2
+  title:
+    hi: च, वा, तु, हि, चेत् वाक्य के आगे नहीं
+    en: ca, vā, tu, hi and cet never come first
+  say:
+    hi: 'च (और), वा (या), तु (लेकिन), हि (क्योंकि) और चेत् (अगर) से वाक्य शुरू नहीं होता। ये अपने शब्द के बाद या
+      वाक्य के पहले शब्द के बाद आते हैं: रामः च, रामः तु।'
+    en: 'Never begin a sentence with ca, and, vā, or, tu, but, hi, for, or cet, if. Put them after their word, or
+      after the first word of the sentence: rāmaḥ ca, rāmaḥ tu.'
+  detail:
+    hi: 'वाक्य के आगे रखना हो तो दूसरे शब्द हैं: किं तु (लेकिन), अत्ह (अब), यदि (अगर), अथ वा (या फिर)।'
+    en: 'To begin a sentence use other words: kiṃ tu, but; atha, now; yadi, if; atha vā, or else.'
+  examples:
+    - sa: रामश् च गोविन्दश् च
+      hi: राम और गोविन्द
+      en: Rama and Govinda
+      source: apte §272
+  wrong:
+    - sa: च रामः गच्छति
+      hi: और राम जाता है (ग़लत)
+      en: and Rama goes (wrong)
+      composed: true
+  sources: [apte §272, apte §279, apte §412, speijer §422, speijer §441]
+  see: [order.pronoun-clitic, order.ca]
+
+- id: order.pronoun-clitic
+  level: 3
+  title:
+    hi: मे, ते, नः, वः वाक्य के आगे नहीं
+    en: me, te, naḥ and vaḥ never open a sentence
+  say:
+    hi: माम्, मम, मह्यम् के छोटे रूप मा, मे हैं; त्वाम्, तव, तुभ्यम् के त्वा, ते; बहुवचन में नः, वः, द्विवचन में
+      नौ, वाम्। ये वाक्य या श्लोक की पंक्ति के आगे नहीं आते।
+    en: mām, mama and mahyam have the short forms mā and me; tvām, tava, tubhyam have tvā and te; the plural has
+      naḥ, vaḥ, the dual nau, vām. These never open a sentence or a line of verse.
+  detail:
+    hi: 'च, वा, एव से सीधे जुड़े हों, तब भी पूरा रूप लिखिए: हरिस् त्वां मां च रक्षतु। वाक्य के आगे किसी को पुकारा
+      हो, तो उसके ठीक बाद भी नहीं।'
+    en: 'Right next to ca, vā or eva write the full form: haris tvāṃ māṃ ca rakṣatu, may Hari protect you and me.
+      Nor right after a name that you call at the head of the sentence.'
+  examples:
+    - sa: हरिस् त्वां मां च रक्षतु
+      hi: हरि तुम्हारी और मेरी रक्षा करें।
+      en: May Hari protect you and me.
+      source: kaumudi 8.1.24
+  wrong:
+    - sa: मे पुस्तकम् अस्ति
+      hi: मेरी पुस्तक है (ग़लत)
+      en: I have a book (wrong)
+      composed: true
+  sources: [sutrapatha 8.1.20, sutrapatha 8.1.22, sutrapatha 8.1.23, sutrapatha 8.1.18, kaumudi 8.1.24, kale §134,
+    macdonell §195]
+  see: [order.clitic, "8.1.17", "8.1.20", "8.1.24", "8.1.72"]
+
+- id: order.question
+  level: 2
+  title:
+    hi: पूछने वाला शब्द पहले
+    en: The question word comes first
+  say:
+    hi: 'कौन, क्या, कहाँ जैसे शब्द (कः, किम्, कुत्र) वाक्य के आगे रखिए: क्व यासि। “हाँ या ना” वाले प्रश्न के लिए
+      आगे अपि या किम् लगाइए, या क्रिया को आगे रख दीजिए।'
+    en: 'Put question words like who, what, where (kaḥ, kim, kutra) at the head: kva yāsi, where are you going?
+      For a yes-or-no question, begin with api or kim, or put the verb first.'
+  detail:
+    hi: किम् से पूछने में कभी-कभी शक झलकता है; अपि सीधा प्रश्न है। कच्चित् का मतलब है “आशा है कि”।
+    en: A question with kim sometimes sounds doubtful; api is neutral. kaccit means “I hope that”.
+  examples:
+    - sa: अपि भवतः शिवम्
+      hi: आप कुशल हैं?
+      en: Are you well?
+      source: speijer §412
+    - sa: कासि वासु क्व यासि
+      hi: तुम कौन हो, बहन, कहाँ जाती हो?
+      en: Who are you, girl, and where are you going?
+      source: speijer §408
+  sources: [speijer §408, speijer §412, apte §413, apte §263]
+  see: [order.basic, order.clitic]
+
+- id: order.ca
+  level: 1
+  title:
+    hi: 'और: च बाद में'
+    en: 'And: ca comes after'
+  say:
+    hi: '“राम और गोविन्द” में च दूसरे नाम के बाद आता है: रामो गोविन्दश् च। तीन या ज़्यादा नाम हों तो एक ही च सबके
+      अन्त में लगाइए। “या” वाला वा भी इसी तरह चलता है।'
+    en: 'In “Rama and Govinda”, ca goes after the second name: rāmo govindaś ca. With three or more names use one
+      ca at the end. vā, or, works the same way.'
+  detail:
+    hi: वाक्यों को जोड़ें तो च दूसरे वाक्य के पहले शब्द के बाद आता है।
+    en: When you join sentences, ca goes after the first word of the second one.
+  examples:
+    - sa: रामो गोविन्दश् च
+      hi: राम और गोविन्द
+      en: Rama and Govinda
+      source: apte §272
+  wrong:
+    - sa: रामः च गोविन्दः
+      hi: राम और गोविन्द (ग़लत क्रम)
+      en: Rama and Govinda (wrong order)
+      composed: true
+  sources: [apte §272, apte §302, speijer §422]
+  see: [order.clitic, agree.and]
+
+- id: "8.1.17"
+  level: 4
+  title:
+    hi: छोटे रूप कब नहीं
+    en: When the short forms are not allowed
+  sutra: पदात्
+  say:
+    hi: 'मे, ते, नः, वः जैसे छोटे रूप किसी शब्द के पीछे ही आते हैं। वाक्य और श्लोक की पंक्ति के आगे इनकी जगह पूरा
+      रूप आता है: मम, तव।'
+    en: 'Short forms such as me, te, naḥ and vaḥ may only follow another word. At the head of a sentence or a line
+      of verse use the full form: mama, tava.'
+  examples:
+    - sa: मम पुस्तकम्
+      hi: मेरी पुस्तक
+      en: my book
+      composed: true
+  wrong:
+    - sa: मे पुस्तकम्
+      hi: मेरी पुस्तक (वाक्य के शुरू में ग़लत)
+      en: my book (wrong at the start of a sentence)
+      composed: true
+  sources: [sutrapatha 8.1.17, sutrapatha 8.1.18, kale §134, macdonell §195]
+  see: [order.pronoun-clitic]
+  covers: ["8.1.16", "8.1.18", "8.1.19"]
+
+- id: "8.1.20"
+  level: 3
+  title:
+    hi: छोटे रूप कौन-से
+    en: Which are the short forms
+  sutra: युष्मदस्मदोः षष्ठीचतुर्थीद्वितीयास्थयोर्वान्नावौ
+  say:
+    hi: द्विवचन में नौ (हम दो) और वाम् (तुम दो), बहुवचन में नः और वः, एकवचन में चतुर्थी-षष्ठी के लिए मे, ते और द्वितीया
+      के लिए मा, त्वा।
+    en: Dual nau, us two, and vām, you two; plural naḥ and vaḥ; singular me, te for the dative and genitive, mā,
+      tvā for the accusative.
+  examples:
+    - sa: हरो हरिश् च मे स्वामी
+      hi: हर और हरि मेरे स्वामी हैं।
+      en: Hara and Hari are my lords.
+      source: kaumudi 8.1.24
+  sources: [sutrapatha 8.1.20, sutrapatha 8.1.21, sutrapatha 8.1.22, sutrapatha 8.1.23]
+  see: [order.pronoun-clitic]
+  covers: ["8.1.21", "8.1.22", "8.1.23"]
+
+- id: "8.1.24"
+  level: 4
+  title:
+    hi: च और वा से सटा पूरा रूप
+    en: Next to ca or vā, the full form
+  sutra: न चवाहाहैवयुक्ते
+  say:
+    hi: 'च, वा, ह, अह, एव जब मैं या तुम को ही जोड़ें, तो छोटा रूप नहीं आता: त्वां मां च। ये दूसरे शब्दों को जोड़ें
+      तो छोटा रूप ठीक है।'
+    en: 'When ca, vā, ha, aha or eva links “me” or “you” itself, the short form is not used: tvāṃ māṃ ca. If it
+      links other words, the short form is fine.'
+  detail:
+    hi: '“मन में देखना” जैसे अर्थ वाली क्रिया के साथ भी पूरा रूप: चेतसा त्वां समीक्षते।'
+    en: 'The full form is also used with verbs of seeing in the mind: cetasā tvāṃ samīkṣate.'
+  examples:
+    - sa: हरिस् त्वां मां च रक्षतु
+      hi: हरि तुम्हारी और मेरी रक्षा करें।
+      en: May Hari protect you and me.
+      source: kaumudi 8.1.24
+  sources: [kaumudi 8.1.24, sutrapatha 8.1.25, sutrapatha 8.1.26]
+  see: [order.pronoun-clitic]
+  covers: ["8.1.25", "8.1.26"]
+
+- id: "8.1.72"
+  level: 5
+  title:
+    hi: पुकार के ठीक बाद छोटा रूप नहीं
+    en: No short form right after a call
+  sutra: आमन्त्रितं पूर्वमविद्यमानवत्
+  say:
+    hi: वाक्य पुकार से शुरू हो, तो पुकार को शब्दों में गिना नहीं जाता; इसलिए उसके ठीक बाद मे, ते नहीं आते। पुकार
+      के बाद पुकार वाला विशेषण भी हो, तो आ सकते हैं।
+    en: If a sentence opens by calling someone, that name does not count as a word before you; so me and te cannot
+      follow it directly. If a describing word in the calling form comes after the name, they can.
+  examples:
+    - sa: हरे दयालो नः पाहि
+      hi: हे दयालु हरि, हमारी रक्षा करो।
+      en: Kind Hari, protect us.
+      source: kaumudi 8.1.73
+  sources: [sutrapatha 8.1.72, kaumudi 8.1.73, kale §134]
+  see: [order.pronoun-clitic, case.8]
+  covers: ["8.1.73"]
+
+- id: be.copula
+  level: 1
+  title:
+    hi: “है” अक्सर नहीं लिखते
+    en: “Is” is usually left out
+  say:
+    hi: '“राम वीर है” में संस्कृत अक्सर “है” छोड़ देती है: रामः वीरः। दोनों शब्द प्रथमा में रहते हैं। “है” लिखना
+      भी ग़लत नहीं: रामः वीरः अस्ति।'
+    en: 'In “Rama is brave” Sanskrit usually drops “is”: rāmaḥ vīraḥ. Both words are in the nominative. Writing
+      asti is not wrong either.'
+  detail:
+    hi: “है” लिखना ज़रूरी है जब बात होने की ही हो (“नदी है”), या समय बदले (“था”, “होगा”)। “मैं” और “तुम” के साथ
+      क्रिया छोड़ें, तो अहम्, त्वम् ज़रूर लिखिए।
+    en: The verb is needed when “is” means “exists” (“there is a river”), or when time or mood must be shown (“was”,
+      “will be”). If you drop it with I or you, you must write aham or tvam.
+  examples:
+    - sa: समर्थो ऽहम्
+      hi: मैं समर्थ हूँ।
+      en: I am able.
+      source: speijer §16
+  sources: [speijer §1, speijer §2, speijer §11, kale §785]
+  see: [be.exist, agree.pred-noun]
+
+- id: be.exist
+  level: 2
+  title:
+    hi: अस्ति, भवति, वर्तते, तिष्ठति
+    en: asti, bhavati, vartate, tiṣṭhati
+  say:
+    hi: 'अस्ति और विद्यते: मौजूद है। भवति: बनता है, हो जाता है, किसी रूप में काम आता है। वर्तते: कहीं या किसी हाल
+      में है। तिष्ठति: ठहरा हुआ है।'
+    en: 'asti and vidyate: there is. bhavati: becomes, turns out, serves as. vartate: is in a place or state. tiṣṭhati:
+      stays, stands.'
+  examples:
+    - sa: वायसराजो द्वारि वर्तते
+      hi: कौओं का राजा दरवाज़े पर है।
+      en: The king of crows is at the door.
+      source: speijer §3
+  sources: [speijer §3]
+  see: [be.copula, be.become]
+
+- id: be.become
+  level: 4
+  title:
+    hi: काला हो जाना, सफ़ेद कर देना
+    en: Turning black, making white
+  say:
+    hi: '“जो पहले वैसा नहीं था, वह वैसा हो गया” कहने के लिए नाम के अन्त में -ई लगाकर भू (होना) या कृ (करना) जोड़ते
+      हैं: अन्धीकरोमि, अँधा कर देता हूँ।'
+    en: 'To say that something becomes what it was not, change the end of the word to -ī and join bhū, be, or kṛ,
+      make: andhīkaromi, I make blind.'
+  detail:
+    hi: 'पूरी तरह बदल जाए तो -सात् लगता है: भस्मसात् करोति, राख कर देता है।'
+    en: 'For a complete change use -sāt: bhasmasāt karoti, reduces to ashes.'
+  examples:
+    - sa: अन्धीकरोमि भुवनम्
+      hi: दुनिया को अँधा कर देता हूँ।
+      en: I make the world blind.
+      source: speijer §308
+  sources: [speijer §308, speijer §309]
+  see: [be.exist, verb.prefix]
+
+- id: be.have
+  level: 1
+  title:
+    hi: '“मेरे पास है”: किसका + है'
+    en: '“I have”: whose + is'
+  say:
+    hi: 'संस्कृत में “मेरे पास पुस्तक है” के लिए कहते हैं “मेरी पुस्तक है”: मम पुस्तकम् अस्ति। जिसके पास है वह षष्ठी
+      में, जो चीज़ है वह प्रथमा में। मम को शुरू में मे मत लिखिए।'
+    en: 'Sanskrit has no verb “have”. Say “of me there is a book”: mama pustakam asti. The owner takes the genitive
+      and the thing the nominative. Do not begin the sentence with the short form me.'
+  examples:
+    - sa: कति भवतः पुत्राः
+      hi: आपके कितने बेटे हैं?
+      en: How many sons have you?
+      source: speijer §130
+    - sa: मम पुस्तकम् अस्ति
+      hi: मेरे पास पुस्तक है।
+      en: I have a book.
+      composed: true
+  sources: [speijer §130]
+  see: [case.6, hindi.ke-paas, order.pronoun-clitic]
+
+- id: neg.na
+  level: 1
+  title:
+    hi: 'न: जिसका इनकार, उसके ठीक पहले'
+    en: 'na: right before what it denies'
+  say:
+    hi: 'न (नहीं) क्रिया के ठीक पहले आता है: बालकः न गच्छति। एक ही शब्द को नकारना हो, तो उस शब्द के ठीक पहले। पूरी
+      बात पर ज़ोर देकर मना करें, तो वाक्य के शुरू में भी आता है।'
+    en: 'na, not, goes right before the verb: bālakaḥ na gacchati, the boy does not go. To deny one word, put it
+      right before that word. For a strong denial of the whole statement it may open the sentence.'
+  examples:
+    - sa: नापितो वक्तुं न शशाक
+      hi: नाई बोल न सका।
+      en: The barber could not speak.
+      source: speijer §401
+  sources: [speijer §401, speijer §402]
+  see: [neg.ma, neg.double, neg.nobody]
+
+- id: neg.ma
+  level: 2
+  title:
+    hi: 'मत करो: मा + बिना अ- वाला लुङ्'
+    en: '“Do not”: mā + the aorist without a-'
+  say:
+    hi: 'किसी को रोकने के लिए न नहीं, मा (मत) लिखते हैं। उसके साथ भूतकाल का एक रूप (लुङ्) आता है, पर उसका आगे का
+      अ- हट जाता है: मा भैषीः, मत डरो।'
+    en: 'To forbid someone, write mā, not na. With it comes a past form called the aorist, without its a-: mā bhaiṣīḥ,
+      do not fear.'
+  detail:
+    hi: 'मा स्म के साथ लङ् भी आता है। आसान रास्ता: अलम् और तृतीया, अलं भयेन (डर बस करो)।'
+    en: 'mā sma also allows the imperfect. An easier way is alam with the instrumental: alaṃ bhayena, enough of
+      fear.'
+  examples:
+    - sa: मा भैषीः
+      hi: मत डरो।
+      en: Do not fear.
+      source: speijer §353
+  wrong:
+    - sa: न भैषीः
+      hi: मत डरो (ग़लत)
+      en: do not fear (wrong)
+      composed: true
+  disputed:
+    hi: मा के साथ लोट् (मा गच्छ) भी मिलता है, पर स्पेयर कहते हैं कि कम। नियम लुङ् का है।
+    en: mā with the imperative (mā gaccha) is also found, but Speijer calls it little used. The rule gives the aorist.
+  sources: [sutrapatha 3.3.175, sutrapatha 6.4.74, speijer §353, apte §271]
+  see: ["3.3.175", "6.4.74", tense.lun]
+
+- id: neg.double
+  level: 3
+  title:
+    hi: 'दो बार न: पक्का “हाँ”'
+    en: Two na's make a strong yes
+  say:
+    hi: 'एक वाक्य में दो न हों, तो मतलब पक्का “हाँ” हो जाता है: “ऐसा कोई नहीं था जो तृप्त न हुआ” यानी सब तृप्त हुए।
+      हिन्दी में ज़ोर के लिए दो बार “नहीं” मत जोड़िए।'
+    en: 'Two na''s in one sentence mean a strong yes: “there was no one there not satisfied” means all were. Do
+      not double na just for stress.'
+  examples:
+    - sa: न तत्र कश्चिन् न बभूव तर्पितः
+      hi: वहाँ ऐसा कोई नहीं था जो तृप्त न हुआ।
+      en: Everyone there was satisfied.
+      source: speijer §406
+  sources: [speijer §406, apte §281]
+  see: [neg.na, neg.nobody]
+
+- id: neg.nobody
+  level: 2
+  title:
+    hi: कोई नहीं, कुछ नहीं, कभी नहीं
+    en: Nobody, nothing, never
+  say:
+    hi: '“कोई नहीं” के लिए न और कश्चित् (या को ऽपि) साथ आते हैं: न कश्चित् गच्छति। कुछ नहीं: न किंचित्। कभी नहीं:
+      न कदाचित्। कहीं नहीं: न क्वचित्।'
+    en: 'For “nobody” use na with kaścit or ko ''pi: na kaścit gacchati, nobody goes. Nothing: na kiṃcit. Never:
+      na kadācit. Nowhere: na kvacit.'
+  examples:
+    - sa: न मां कश्चित् पश्यति
+      hi: मुझे कोई नहीं देखता।
+      en: Nobody sees me.
+      source: speijer §492
+  sources: [speijer §282, apte §281]
+  see: [neg.na, neg.double]
+
+- id: neg.neither
+  level: 3
+  title:
+    hi: न यह, न वह
+    en: Neither this nor that
+  say:
+    hi: 'न दो बार आता है: न … न, या न … नापि। एक ही न के साथ वा या च भी दोनों को नकार सकता है।'
+    en: 'Repeat na: na … na, or na … nāpi. A single na with vā or ca can also deny both.'
+  examples:
+    - sa: न हृष्यति ग्लायति वा
+      hi: न खुश होता है, न थकता है।
+      en: He is neither glad nor weary.
+      source: speijer §407
+  sources: [speijer §407, speijer §448, apte §272]
+  see: [neg.na, order.ca]
+
+- id: neg.a-an
+  level: 2
+  title:
+    hi: 'अ-, अन्-: शब्द के आगे “नहीं”'
+    en: 'a-, an-: “not” in front of a word'
+  say:
+    hi: 'नाम या विशेषण के आगे अ- लगाने से उल्टा अर्थ बनता है: ज्ञान (ज्ञान), अज्ञान (अज्ञान)। स्वर से शुरू होने
+      वाले शब्द में अन्-: अनश्व।'
+    en: 'a- in front of a noun or adjective gives the opposite: jñāna, knowledge, ajñāna, ignorance. Before a vowel
+      it is an-: anaśva, not a horse.'
+  detail:
+    hi: क्रिया के रूपों के आगे अ- नहीं लगता; वहाँ न लिखिए। पर क्रिया से बने शब्दों (अकृत्वा, न करके) में लगता है।
+    en: 'a- does not go on a finite verb; use na there. It does go on words made from a verb: akṛtvā, without doing.'
+  examples:
+    - sa: अनश्वः
+      hi: जो घोड़ा नहीं
+      en: not a horse
+      source: tubb_boose
+  sources: [sutrapatha 2.2.6, sutrapatha 6.3.73, speijer §403, speijer §404]
+  see: [neg.na, compound.tatpurusha]
+  covers: ["2.2.6", "6.3.73", "6.3.74"]
+
+- id: "3.3.175"
+  level: 4
+  title:
+    hi: मा के साथ लुङ्
+    en: mā takes the aorist
+  sutra: माङि लुङ्
+  say:
+    hi: किसी को मना करने के लिए मा के साथ लुङ् (एक भूतकाल का रूप) लिखते हैं।
+    en: To forbid, write mā with the aorist, a past form.
+  detail:
+    hi: 'मा स्म के साथ लङ् या लुङ्: मा स्म भवत्यौ भैषुः।'
+    en: 'With mā sma use the imperfect or the aorist: mā sma bhavatyau bhaiṣuḥ, do not be afraid, ladies.'
+  examples:
+    - sa: मा भैषीः
+      hi: मत डरो।
+      en: Do not fear.
+      source: speijer §353
+  sources: [sutrapatha 3.3.175, sutrapatha 3.3.176, speijer §353]
+  see: [neg.ma]
+  covers: ["3.3.176"]
+
+- id: "6.4.74"
+  level: 4
+  title:
+    hi: मा के साथ अ- हट जाता है
+    en: With mā the a- drops out
+  sutra: न माङ्योगे
+  say:
+    hi: 'भूतकाल के रूपों के आगे जो अ- लगता है (अभैषीः), वह मा के बाद नहीं लगता: मा भैषीः।'
+    en: 'The a- put in front of past forms (abhaiṣīḥ) is left out after mā: mā bhaiṣīḥ.'
+  examples:
+    - sa: मा भैषीः
+      hi: मत डरो।
+      en: Do not fear.
+      source: speijer §353
+  wrong:
+    - sa: मा अभैषीः
+      hi: मत डरो (ग़लत)
+      en: do not fear (wrong)
+      composed: true
+  sources: [sutrapatha 6.4.74, speijer §353]
+  see: [neg.ma, tense.augment]

@@ -1,0 +1,63 @@
+# Plain questions that ask for a participant. Frames refer to them by key.
+who: {hi: "कौन?", en: "who?"}
+who_what: {hi: "कौन या क्या?", en: "who or what?"}
+what_is: {hi: "क्या?", en: "what?"}
+by_whom: {hi: "किसके द्वारा?", en: "by whom?"}
+what: {hi: "क्या?", en: "what?"}
+whom: {hi: "किसको?", en: "whom?"}
+whomwhat: {hi: "किसको या क्या?", en: "whom or what?"}
+whose: {hi: "किसका?", en: "whose?"}
+to_whom: {hi: "किसको?", en: "to whom?"}
+to_what: {hi: "किसको?", en: "to whom or what?"}
+for_whom: {hi: "किसके लिए?", en: "for whom?"}
+for_what: {hi: "किसलिए?", en: "for what?"}
+into_what: {hi: "क्या बनकर, किस फल तक?", en: "into what, to what result?"}
+where: {hi: "कहाँ?", en: "where?"}
+where_to: {hi: "कहाँ?", en: "where to?"}
+where_from: {hi: "कहाँ से?", en: "from where?"}
+which_way: {hi: "किस रास्ते?", en: "by which way?"}
+from_whom: {hi: "किससे?", en: "from whom?"}
+from_what: {hi: "किससे?", en: "from what?"}
+of_what: {hi: "किससे?", en: "of whom or what?"}
+with_whom: {hi: "किसके साथ?", en: "with whom?"}
+with_what: {hi: "किससे?", en: "with what?"}
+by_what: {hi: "किस कारण, किस बात से?", en: "because of what?"}
+how: {hi: "कैसे?", en: "how?"}
+how_long: {hi: "कितनी देर, कितनी दूर?", en: "how long, how far?"}
+at_price: {hi: "कितने में?", en: "for how much?"}
+at_whom: {hi: "किस पर?", en: "at whom?"}
+at_what: {hi: "किस पर?", en: "at what?"}
+on_whom: {hi: "किस पर?", en: "on whom?"}
+on_what: {hi: "किस पर?", en: "on what?"}
+in_whom: {hi: "किस पर, किसमें?", en: "in whom?"}
+in_what: {hi: "किसमें?", en: "in what?"}
+over_whom: {hi: "किस पर?", en: "over whom or what?"}
+toward_whom: {hi: "किसके प्रति?", en: "towards whom?"}
+about_what: {hi: "किसके बारे में?", en: "about whom or what?"}
+as_what: {hi: "किस रूप में, क्या मानकर?", en: "as what?"}
+to_do: {hi: "क्या करने के लिए?", en: "to do what?"}
+than_whom: {hi: "किससे (बढ़कर)?", en: "than whom or what?"}
+made_to: {hi: "किससे करवाता है?", en: "whom does one get to do it?"}
+of_which: {hi: "किनमें?", en: "among which?"}
+to_which: {hi: "किसका, किसके?", en: "of or to whom, what?"}
+note_transitive:
+  hi: "सामान्य नियम: इस धातु का कर्म होता है, और कर्म द्वितीया में आता है। इस क्रिया की अलग से जाँच नहीं हुई।"
+  en: "General rule: this root has an object, and the object takes the accusative. This verb was not studied on its own."
+note_intransitive:
+  hi: "सामान्य नियम: इस धातु का कर्म नहीं होता। इस क्रिया की अलग से जाँच नहीं हुई।"
+  en: "General rule: this root has no object. This verb was not studied on its own."
+note_both:
+  hi: "यह धातु कभी कर्म के साथ आती है, कभी बिना कर्म के।"
+  en: "This root is used sometimes with an object and sometimes without."
+note_causee:
+  hi: "जिससे काम करवाया जाए, वह प्रायः तृतीया में आता है; जाना, जानना, खाना और बोलना-पढ़ना अर्थ की धातुओं में द्वितीया में।"
+  en: "The one made to act is usually in the instrumental; with roots of going, knowing, eating and reciting, in the accusative."
+note_as_root:
+  hi: "उपसर्ग से अर्थ नहीं बदला, इसलिए विभक्तियाँ मूल धातु जैसी हैं।"
+  en: "The prefix leaves the meaning as it is, so the cases are those of the bare root."
+note_unknown:
+  hi: "इस क्रिया के साथ कौन-सी विभक्ति आती है, यह हमने अभी जाँचा नहीं। केवल कर्ता निश्चित है।"
+  en: "We have not checked which cases this verb takes. Only the subject is certain."
+note_counter:
+  hi: "इस id की आख़िरी संख्या से पता नहीं चलता कि यह कौन-सी क्रिया है (जैसे “देखना” या “दिखाना”)। इसलिए विभक्ति नहीं बताई।"
+  en: "The last number of this id does not tell which verb is meant (to see, or to show). So no cases are given."

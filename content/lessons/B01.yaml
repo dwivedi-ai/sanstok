@@ -1,0 +1,190 @@
+id: B01
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब तक सब कुछ वर्तमान में था। भूतकाल का सबसे सरल रास्ता एक ऐसा शब्द है जो क्रिया का काम करता है पर विशेषण की तरह चलता है।
+
+        | कौन | गया, गई | |
+        |---|---|---|
+        | पुरुष | **गतवान्** | **सः गतवान्** = वह गया |
+        | स्त्री | **गतवती** | **सा गतवती** = वह गई |
+        | कई (पुरुष या मिले-जुले) | **गतवन्तः** | **ते गतवन्तः** = वे गए |
+        | कई स्त्रियाँ | **गतवत्यः** | **ताः गतवत्यः** = वे गईं |
+
+        हिन्दी के "गया, गई, गए" की तरह यह कर्ता के लिंग और वचन के साथ बदलता है। "मैं, तुम, वह" से इसमें कोई फ़र्क नहीं पड़ता: **अहं गतवान्**, **त्वं गतवान्**, **सः गतवान्**।
+
+        इसी कारण कर्ता लिखना ज़रूरी है। या फिर **अस्मि** लगाइए: **गतवान् अस्मि** = मैं गया, मैं गया हूँ।
+      en: |
+        So far everything has been in the present. The easiest way into the past is a word that does the work of a verb but behaves like an adjective.
+
+        | Who | went | |
+        |---|---|---|
+        | a man | **गतवान्** | **सः गतवान्** = he went |
+        | a woman | **गतवती** | **सा गतवती** = she went |
+        | several (men or mixed) | **गतवन्तः** | **ते गतवन्तः** = they went |
+        | several women | **गतवत्यः** | **ताः गतवत्यः** = they (women) went |
+
+        Like the Hindi past, it changes with the gender and number of the doer. "I", "you" and "he" make no difference: **अहं गतवान्**, **त्वं गतवान्**, **सः गतवान्**.
+
+        That is why you must write the subject. Or add **अस्मि**: **गतवान् अस्मि** = I went, I have gone.
+  - kind: explain
+    text:
+      hi: |
+        ### क्रियाओं के भूतकाल
+        आरंभ का हिस्सा हर धातु का अपना है। इन्हें पूरे शब्द की तरह याद कीजिए।
+
+        | वर्तमान | पुरुष | स्त्री |
+        |---|---|---|
+        | **पठति** | **पठितवान्** | **पठितवती** |
+        | **लिखति** | **लिखितवान्** | **लिखितवती** |
+        | **खादति** | **खादितवान्** | **खादितवती** |
+        | **आगच्छति** | **आगतवान्** | **आगतवती** |
+        | **पश्यति** | **दृष्टवान्** | **दृष्टवती** |
+        | **पिबति** | **पीतवान्** | **पीतवती** |
+        | **पृच्छति** | **पृष्टवान्** | **पृष्टवती** |
+        | **यच्छति** | **दत्तवान्** | **दत्तवती** |
+        | **करोति** | **कृतवान्** | **कृतवती** |
+
+        चार नई क्रियाएँ, जो भूतकाल में ही बहुत आती हैं:
+
+        - **क्रीतवान्** = ख़रीदा
+        - **प्राप्तवान्** = पाया
+        - **विस्मृतवान्** = भूल गया
+        - **श्रुतवान्** = सुना
+
+        ### कल
+        हिन्दी का "कल" दोनों ओर जाता है। संस्कृत में **ह्यः** = बीता हुआ कल। आने वाले कल का शब्द अलग है; वह पाठ B08 में आएगा।
+
+        "था, थी" के लिए **आसीत्** = था, थी।
+
+        - **उत्सवः** = उत्सव, **यात्रा** = यात्रा, **चलच्चित्रम्** = फ़िल्म
+      en: |
+        ### The past of your verbs
+        The first part is particular to each root. Learn these as whole words.
+
+        | Present | A man | A woman |
+        |---|---|---|
+        | **पठति** | **पठितवान्** | **पठितवती** |
+        | **लिखति** | **लिखितवान्** | **लिखितवती** |
+        | **खादति** | **खादितवान्** | **खादितवती** |
+        | **आगच्छति** | **आगतवान्** | **आगतवती** |
+        | **पश्यति** | **दृष्टवान्** | **दृष्टवती** |
+        | **पिबति** | **पीतवान्** | **पीतवती** |
+        | **पृच्छति** | **पृष्टवान्** | **पृष्टवती** |
+        | **यच्छति** | **दत्तवान्** | **दत्तवती** |
+        | **करोति** | **कृतवान्** | **कृतवती** |
+
+        Four new verbs that turn up mostly in the past:
+
+        - **क्रीतवान्** = bought
+        - **प्राप्तवान्** = got, received
+        - **विस्मृतवान्** = forgot
+        - **श्रुतवान्** = heard
+
+        ### Yesterday
+        Hindi has one word, “कल”, for both yesterday and tomorrow. Sanskrit has two. **ह्यः** = yesterday. The word for tomorrow comes in lesson B08.
+
+        For "was" use **आसीत्** = was.
+
+        - **उत्सवः** = festival, **यात्रा** = journey, **चलच्चित्रम्** = film
+  - {kind: example, example: {text: "ह्यः अहं नूतनं पुस्तकं क्रीतवान्।", meaning: {hi: "कल मैंने नई पुस्तक ख़रीदी। (बोलने वाला पुरुष)", en: "Yesterday I bought a new book. (a man speaking)"}, composed: true}}
+  - {kind: example, example: {text: "गीता मित्रेण सह चलच्चित्रं दृष्टवती।", meaning: {hi: "गीता ने मित्र के साथ फ़िल्म देखी।", en: "Gītā watched a film with a friend."}, composed: true}}
+  - {kind: example, example: {text: "ह्यः ग्रामे उत्सवः आसीत्। सर्वे जनाः तत्र गतवन्तः।", meaning: {hi: "कल गाँव में उत्सव था। सब लोग वहाँ गए।", en: "Yesterday there was a festival in the village. Everyone went there."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B01-1
+      kind: choose
+      prompt: {hi: "\"राधा ने पत्र लिखा\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"Rādhā wrote a letter\"."}
+      options: ["**राधा पत्रं लिखितवान्**", "**राधा पत्रं लिखितवती**", "**राधा पत्रं लिखितवन्तः**"]
+      answers: ["1"]
+      hints: [{hi: "यह शब्द किसके साथ चलता है: लिखने वाले के या पत्र के?", en: "Whom does this word agree with: the writer or the letter?"}]
+      skills: [krt.tavat, agree.ta]
+  - kind: exercise
+    exercise:
+      id: B01-2
+      kind: match
+      prompt: {hi: "वर्तमान को भूतकाल से जोड़िए।", en: "Match the present with the past."}
+      options: ["**पश्यति**|**दृष्टवान्**", "**पिबति**|**पीतवान्**", "**यच्छति**|**दत्तवान्**", "**करोति**|**कृतवान्**", "**पृच्छति**|**पृष्टवान्**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"दृष्टि\", \"कृति\" और \"दत्त\" हिन्दी में भी सुनते हैं।", en: "Think of the Hindi words “दृष्टि” (sight), “कृति” (work) and “दत्त” (given)."}]
+      skills: [krt.tavat]
+  - kind: exercise
+    exercise:
+      id: B01-3
+      kind: type_form
+      prompt: {hi: "स्त्री के लिए बदलिए।", en: "Change it for a woman."}
+      show: "श्रुतवान्"
+      answers: ["श्रुतवती"]
+      hints: [{hi: "**गतवान्** और **गतवती** को देखिए।", en: "Look at **गतवान्** and **गतवती**."}]
+      skills: [krt.tavat, "word:Sru.v1"]
+  - kind: exercise
+    exercise:
+      id: B01-4
+      kind: type_form
+      prompt: {hi: "कई लोगों के लिए बदलिए।", en: "Change it for several people."}
+      show: "पठितवान्"
+      answers: ["पठितवन्तः"]
+      hints: [{hi: "**ते** के साथ जाने का कौन-सा रूप आया था?", en: "Which form of \"went\" stood with **ते**?"}]
+      skills: [krt.tavat, agree.ta]
+  - kind: exercise
+    exercise:
+      id: B01-5
+      kind: fill
+      prompt: {hi: "कल मैं दफ़्तर गया। (पुरुष)", en: "Yesterday I went to the office. (a man speaking)"}
+      show: "___ अहं कार्यालयं गतवान्।"
+      answers: ["ह्यः"]
+      hints: [{hi: "बीते हुए कल का शब्द, जो ह से शुरू होता है।", en: "The word for the day that has gone; it begins with h."}]
+      skills: ["word:hyas.ind"]
+  - kind: exercise
+    exercise:
+      id: B01-6
+      kind: fix
+      prompt: {hi: "\"मैं\" के लिए क्रिया ठीक है, पर पता नहीं चलता कि बोल कौन रहा है। \"मैंने\" जोड़कर सुधारिए: मैंने फल खाया। (पुरुष)", en: "The sentence does not show who is speaking. Repair: I ate a fruit. (a man)"}
+      show: "फलं खादितवान्।"
+      answers: ["अहं फलं खादितवान् [अस्मि]", "फलं खादितवान् अस्मि"]
+      hints: [{hi: "**पठामि** में \"मैं\" छिपा रहता है, इस रूप में नहीं।", en: "**पठामि** contains the \"I\"; this form does not."}]
+      skills: [krt.tavat, "word:asmad.pron"]
+  - kind: exercise
+    exercise:
+      id: B01-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: लड़कियों ने शिक्षक से प्रश्न पूछा।", en: "Build the sentence: The girls asked the teacher a question."}
+      options: ["पृष्टवत्यः", "प्रश्नम्", "शिक्षकम्", "बालिकाः"]
+      answers: ["बालिकाः शिक्षकं प्रश्नं पृष्टवत्यः"]
+      hints: [{hi: "जिससे पूछा और जो पूछा, दोनों बीच में।", en: "The one asked and the thing asked both go in the middle."}]
+      skills: [govern.pracC, krt.tavat]
+  - kind: exercise
+    exercise:
+      id: B01-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "सः मम नाम विस्मृतवान्, किन्तु मम गृहं न विस्मृतवान्।"
+      answers: ["hi:वह मेरा नाम भूल गया, लेकिन मेरा घर नहीं भूला", "en:He forgot my name, but he did not forget my house", "en:He forgot my name but not my home"]
+      hints: [{hi: "\"स्मरण\" का उलटा।", en: "It is the opposite of remembering."}]
+      skills: ["word:vi-smf.v1", krt.tavat, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: B01-9
+      kind: to_sanskrit
+      prompt: {hi: "सीता ने बाज़ार से फूल ख़रीदे।", en: "Sītā bought flowers from the market."}
+      answers: ["सीता आपणात् (पुष्पाणि/कुसुमानि) क्रीतवती"]
+      hints: [{hi: "\"बाज़ार से\": कौन-सा \"से\"? और क्रिया सीता के साथ चलेगी।", en: "\"From the market\" is a point of departure. The verb goes with Sītā."}]
+      skills: [krt.tavat, case.5.s, "word:krI.v9"]
+  - kind: exercise
+    exercise:
+      id: B01-10
+      kind: to_sanskrit
+      prompt: {hi: "क्या आप (पुरुष) कल शहर में थे? (\"थे\" के लिए वही शब्द जो \"था\" के लिए)", en: "Were you (sir) in the city yesterday?"}
+      answers: ["किं भवान् ह्यः नगरे आसीत्", "अपि_भवान्_(ह्यः_नगरे/नगरे_ह्यः)_आसीत्"]
+      hints: [{hi: "**भवान्** के साथ हमेशा \"वह\" वाली क्रिया।", en: "**भवान्** always takes the \"he\" form."}]
+      skills: [use.bhavat, "word:hyas.ind", syntax.question]
+  - kind: write
+    text:
+      hi: "बीते कल को याद कीजिए: कहाँ गए, क्या देखा, क्या सुना, क्या ख़रीदा, क्या भूल गए।"
+      en: "Recall yesterday: where you went, what you saw, heard, bought or forgot."
+    exercise:
+      id: B01-11
+      kind: free_write
+      prompt: {hi: "**ह्यः** से शुरू करके पाँच या छह सच्चे वाक्य लिखिए।", en: "Beginning with **ह्यः**, write five or six true sentences."}
+      skills: [krt.tavat, write.day]

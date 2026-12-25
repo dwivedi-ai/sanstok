@@ -1,0 +1,207 @@
+id: C07
+steps:
+  - kind: explain
+    text:
+      hi: |
+        जुड़े पाठ का तीसरा और अंतिम भाग: व्यंजन। हिन्दी में "जगदीश" (जगत् + ईश), "सज्जन" (सत् + जन), "उच्चारण" (उत् + चारण) इसी तरह बने हैं। अंत का त् अपने पड़ोसी जैसा होना चाहता है।
+
+        | जो दिखे | जो छिपा है | जुड़ा | अलग |
+        |---|---|---|---|
+        | द्, फिर स्वर या द, ग, ब, व... | त् | **तदपि** | **तत् अपि** |
+        | न्न, न्म | त् | **तन्न**, **तन्मम** | **तत् न**, **तत् मम** |
+        | च्च | त्, आगे च | **तच्च** | **तत् च** |
+        | ज्ज | त्, आगे ज | **तज्जलम्** | **तत् जलम्** |
+        | च्छ | त्, आगे श | **तच्छ्रुत्वा** | **तत् श्रुत्वा** |
+        | द्ध | त्, आगे ह | **तद्धि** | **तत् हि** |
+        | ंश्च | न्, आगे च | **नृपांश्च** | **नृपान् च** |
+        | ंस्त | न्, आगे त | **तांस्तत्र** | **तान् तत्र** |
+        | न्न, फिर स्वर | न्, जिसके पहले छोटा स्वर हो | **तस्मिन्नेव** | **तस्मिन् एव** |
+
+        सबसे अधिक **तत्** ही मिलेगा। इन रूपों को उसके अलग-अलग कपड़े समझिए।
+      en: |
+        The third and last part of reading joined text: consonants. Hindi words such as “जगदीश”, “सज्जन” and “उच्चारण” are made this way. A final t wants to be like its neighbour.
+
+        | What you see | What is hidden | Joined | Apart |
+        |---|---|---|---|
+        | d, then a vowel or d, g, b, v... | t | **तदपि** | **तत् अपि** |
+        | nn, nm | t | **तन्न**, **तन्मम** | **तत् न**, **तत् मम** |
+        | cc | t, then c | **तच्च** | **तत् च** |
+        | jj | t, then j | **तज्जलम्** | **तत् जलम्** |
+        | cch | t, then ś | **तच्छ्रुत्वा** | **तत् श्रुत्वा** |
+        | ddh | t, then h | **तद्धि** | **तत् हि** |
+        | ṃśc | n, then c | **नृपांश्च** | **नृपान् च** |
+        | ṃst | n, then t | **तांस्तत्र** | **तान् तत्र** |
+        | nn, then a vowel | n after a short vowel | **तस्मिन्नेव** | **तस्मिन् एव** |
+
+        Most often it will be **तत्**. Think of these forms as its different clothes.
+  - kind: explain
+    text:
+      hi: |
+        ### पढ़ने का क्रम
+        जुड़ी पंक्ति मिले तो घबराइए मत। तीन कदम:
+
+        1. क्रिया ढूँढ़िए। वह बता देगी कि कर्ता एक है या बहुत।
+        2. छोटे शब्द अलग कीजिए: **च**, **अपि**, **एव**, **इति**, **न**। अधिकांश जोड़ इन्हीं पर होते हैं।
+        3. जो बचे, उसमें वह शब्द खोजिए जो आप जानते हैं।
+
+        ### शब्द
+        - **अथ** = अब, इसके बाद। बात या कहानी का नया मोड़ खोलता है।
+        - **वचनम्** = वचन, कही हुई बात
+        - **हृदयम्** = हृदय, मन
+        - **वृत्तान्तः** = समाचार, पूरी घटना का हाल
+        - **जगत्** = संसार। नपुंसक है; **जगति** = संसार में।
+      en: |
+        ### How to go about it
+        A joined line is no cause for alarm. Take three steps:
+
+        1. Find the verb. It will tell you whether the subject is one or many.
+        2. Take off the small words: **च**, **अपि**, **एव**, **इति**, **न**. Most joins happen at these.
+        3. In what is left, look for a word you know.
+
+        ### Words
+        - **अथ** = now, then. It opens a new turn in a talk or a story.
+        - **वचनम्** = speech, words, what was said
+        - **हृदयम्** = heart
+        - **वृत्तान्तः** = news, the whole account of what happened
+        - **जगत्** = the world. It is neuter; **जगति** = in the world.
+  - kind: read
+    text:
+      hi: |
+        पाठ C05 की कहानी याद है? वह सरल की हुई थी। अब मूल पुस्तक पढ़िए। यहाँ मुनि चूहे को पहले बिल्ली, फिर कुत्ता और अंत में बाघ बनाते हैं।
+
+        अलग शब्दों में: **सः च कुक्कुरः व्याघ्रात् बिभेति। ततः तेन मुनिना कुक्कुरः व्याघ्रः कृतः। अथ तं व्याघ्रं मुनिः मूषिकः अयम् इति पश्यति। अथ तं मुनिं व्याघ्रं च दृष्ट्वा सर्वे वदन्ति, अनेन मुनिना मूषिकः व्याघ्रतां नीतः।**
+
+        (**कुक्कुरः** = कुत्ता, **बिभेति** = डरता है, **व्याघ्रताम्** = बाघ की अवस्था को, **नीतः** = पहुँचाया हुआ। विराम चिह्न हमारे हैं।)
+      en: |
+        Do you remember the story from lesson C05? That was a simplified telling. Now read the old book itself. Here the sage turns the mouse first into a cat, then into a dog, and last into a tiger.
+
+        With the words apart: **सः च कुक्कुरः व्याघ्रात् बिभेति। ततः तेन मुनिना कुक्कुरः व्याघ्रः कृतः। अथ तं व्याघ्रं मुनिः मूषिकः अयम् इति पश्यति। अथ तं मुनिं व्याघ्रं च दृष्ट्वा सर्वे वदन्ति, अनेन मुनिना मूषिकः व्याघ्रतां नीतः।**
+
+        (**कुक्कुरः** = dog, **बिभेति** = is afraid, **व्याघ्रताम्** = to the state of a tiger, **नीतः** = brought. The punctuation is ours.)
+    example:
+      text: "स च कुक्कुरो व्याघ्राद् बिभेति। ततस्तेन मुनिना कुक्कुरो व्याघ्रः कृतः। अथ तं व्याघ्रं मुनिर्मूषिकोऽयम् इति पश्यति। अथ तं मुनिं व्याघ्रं च दृष्ट्वा सर्वे वदन्ति, अनेन मुनिना मूषिको व्याघ्रतां नीतः।"
+      meaning: {hi: "और वह कुत्ता बाघ से डरता है। तब उस मुनि ने कुत्ते को बाघ बना दिया। अब मुनि उस बाघ को \"यह चूहा है\" ऐसे ही देखते हैं। फिर उस मुनि और बाघ को देखकर सब कहते हैं, \"इस मुनि ने चूहे को बाघ बना दिया।\"", en: "And that dog is afraid of the tiger. So the sage made the dog a tiger. Now the sage still looks at that tiger as \"this mouse\". And everyone who sees the sage and the tiger says, \"This sage has turned a mouse into a tiger.\""}
+      source: {id: dcs, where: "Hitopadeśa 4 (DCS: Hitop, 4, 16.11-13)"}
+  - kind: read
+    text:
+      hi: |
+        बीच में बाघ मुनि को मारने की सोचता है। कहानी का अंत यह है। पहले स्वयं खोलिए, फिर मिलाइए।
+
+        **ततः मुनिना तत् ज्ञात्वा, पुनः मूषिकः भव, इति उक्त्वा मूषिकः एव कृतः।** (**ज्ञात्वा** = जानकर, **उक्त्वा** = कहकर)
+      en: |
+        In between, the tiger plans to kill the sage. This is how the story ends. Take it apart yourself first, then compare.
+
+        **ततः मुनिना तत् ज्ञात्वा, पुनः मूषिकः भव, इति उक्त्वा मूषिकः एव कृतः।** (**ज्ञात्वा** = having known, **उक्त्वा** = having said)
+    example:
+      text: "ततो मुनिना तज्ज्ञात्वा, पुनर्मूषिको भव, इत्युक्त्वा मूषिक एव कृतः।"
+      meaning: {hi: "तब मुनि ने यह जानकर, \"फिर चूहा हो जा\", ऐसा कहकर उसे चूहा ही बना दिया।", en: "Then the sage, knowing this, said, \"Be a mouse again,\" and made him just a mouse."}
+      source: {id: dcs, where: "Hitopadeśa 4 (DCS: Hitop, 4, 16.15)"}
+  - kind: exercise
+    exercise:
+      id: C07-1
+      kind: match
+      prompt: {hi: "जुड़े रूप को अलग रूप से मिलाइए।", en: "Match the joined form with the words apart."}
+      options: ["**तदेव**|**तत् एव**", "**तच्च**|**तत् च**", "**तन्न**|**तत् न**", "**तज्जलम्**|**तत् जलम्**", "**तद्धि**|**तत् हि**", "**ग्रामांश्च**|**ग्रामान् च**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "पहले दूसरे शब्द को पहचानिए। त् ने उसी की नकल की है।", en: "Recognise the second word first. The t has copied it."}]
+      skills: [sandhi.read.consonant]
+  - kind: exercise
+    exercise:
+      id: C07-2
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "जगदेतत्"
+      answers: ["जगत् एतत्"]
+      hints: [{hi: "बीच का द् स्वर के कारण बना है। अकेले में शब्द इस अक्षर पर समाप्त नहीं होता।", en: "The d in the middle is there because of the vowel. Standing alone, the word does not end in it."}]
+      skills: [sandhi.read.consonant, "word:jagat.n"]
+  - kind: exercise
+    exercise:
+      id: C07-3
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "अवदच्च"
+      answers: ["अवदत् च"]
+      hints: [{hi: "पहला शब्द एक भूतकाल की क्रिया है।", en: "The first word is a verb in the past."}]
+      skills: [sandhi.read.consonant, tense.lan]
+  - kind: exercise
+    exercise:
+      id: C07-4
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "तस्मिन्नपि"
+      answers: ["तस्मिन् अपि"]
+      hints: [{hi: "न् दो बार लिखा है, पर शब्द का अपना न् एक ही है।", en: "The n is written twice, but only one belongs to the word."}]
+      skills: [sandhi.read.consonant]
+  - kind: exercise
+    exercise:
+      id: C07-5
+      kind: choose
+      prompt: {hi: "**तन्न पश्यामि** असल में क्या है?", en: "What is **तन्न पश्यामि** really?"}
+      options: ["**तान् न पश्यामि**", "**तानि न पश्यामि**", "**तत् न पश्यामि**"]
+      answers: ["2"]
+      hints: [{hi: "**तान्** का लंबा आ जुड़ने पर भी लंबा रहता। **तम्** का म् बिंदु बनता है।", en: "The ā of **तान्** would have stayed long. The m of **तम्** becomes a dot."}]
+      skills: [sandhi.read.consonant]
+  - kind: exercise
+    exercise:
+      id: C07-6
+      kind: choose
+      prompt: {hi: "**बालकस्तच्छ्रुत्वा गृहमगच्छत्** का अर्थ क्या है?", en: "What does **बालकस्तच्छ्रुत्वा गृहमगच्छत्** mean?"}
+      options: ["लड़का वह सुनकर घर गया · hearing that, the boy went home", "लड़का घर जाकर वह सुनने लगा · the boy went home and heard that", "लड़के वह सुनकर घर गए · hearing that, the boys went home"]
+      answers: ["0"]
+      hints: [{hi: "च्छ को खोलिए। और अंत की क्रिया एक की है या बहुतों की?", en: "Open the cch. And is the verb at the end about one or many?"}]
+      skills: [sandhi.read.consonant, sandhi.read.visarga, krt.tva]
+  - kind: exercise
+    exercise:
+      id: C07-7
+      kind: fill
+      prompt: {hi: "**नृपांस्तत्रापश्यत्** को अलग कीजिए।", en: "Take **नृपांस्तत्रापश्यत्** apart."}
+      show: "___ तत्र अपश्यत्।"
+      answers: ["नृपान्"]
+      hints: [{hi: "\"राजाओं को\"। बिंदु और स् के पीछे एक ही अक्षर छिपा है।", en: "\"The kings\", as the object. Behind the dot and the s there hides a single letter."}]
+      skills: [sandhi.read.consonant, case.2.p, "word:nfpa.n"]
+  - kind: exercise
+    exercise:
+      id: C07-8
+      kind: order
+      prompt: {hi: "अलग शब्दों में वाक्य बनाइए: राजा ने पूरा हाल सुनकर पूछा।", en: "Build the sentence with the words apart: Having heard the whole account, the king asked."}
+      options: ["श्रुत्वा", "अपृच्छत्", "सर्वम्", "नृपः", "वृत्तान्तम्"]
+      answers: ["नृपः सर्वं_वृत्तान्तं श्रुत्वा अपृच्छत्"]
+      hints: [{hi: "पहले का काम पहले, मुख्य क्रिया अंत में।", en: "What came first goes first; the main verb goes last."}]
+      skills: ["word:vfttAnta.n", krt.tva, tense.lan]
+  - kind: exercise
+    exercise:
+      id: C07-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "नृपस्तदपश्यत्, किन्तु किञ्चिन्नावदत्।"
+      answers: ["hi:राजा ने वह देखा, लेकिन कुछ नहीं कहा", "hi:राजा ने उसे देखा, पर वह कुछ नहीं बोला", "en:The king saw that, but he said nothing", "en:The king saw it but did not say anything"]
+      hints: [{hi: "तीनों पाठ एक साथ हैं: एक विसर्ग, दो त्, और एक लंबा आ जिसमें **न** और **अ-** मिले हैं।", en: "All three lessons at once: one visarga, two t's, and a long ā in which **न** and **अ-** have met."}]
+      skills: [sandhi.read.consonant, sandhi.read.vowel, sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C07-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मम हृदयं तद्वचनं कदापि न विस्मरति।"
+      answers: ["hi:मेरा मन वह बात कभी नहीं भूलता", "hi:मेरा हृदय वह वचन कभी नहीं भूलता है", "en:My heart never forgets those words", "en:My heart never forgets that saying"]
+      hints: [{hi: "**तद्वचनम्** दो शब्द हैं।", en: "**तद्वचनम्** is two words."}]
+      skills: [sandhi.read.consonant, "word:hfdaya.n", "word:vacana.n"]
+  - kind: exercise
+    exercise:
+      id: C07-11
+      kind: to_sanskrit
+      prompt: {hi: "माँ के वचन मेरे हृदय में हैं। (शब्द अलग-अलग लिखिए)", en: "Mother's words are in my heart. (Keep the words apart.)"}
+      answers: ["(मातुः/जनन्याः) वचनानि मम_हृदये सन्ति", "(मातुः/जनन्याः) वचनं मम_हृदये अस्ति"]
+      hints: [{hi: "\"के\" संबंध बताता है, \"में\" जगह। दोनों शब्द नपुंसक हैं।", en: "\"Mother's\" shows belonging, \"in\" shows place. Words and heart are both neuter."}]
+      skills: ["word:vacana.n", "word:hfdaya.n", case.7.s]
+  - kind: write
+    text:
+      hi: |
+        **वृत्तान्तः** का अर्थ है पूरा हाल। मान लीजिए कोई पुराना मित्र पूछता है, **कः वृत्तान्तः?** यानी क्या समाचार है। आज या इस सप्ताह का अपना हाल उसे लिखिए। शब्द अलग-अलग रखिए।
+      en: |
+        **वृत्तान्तः** means the whole story of what has been happening. Suppose an old friend asks, **कः वृत्तान्तः?**, what is the news? Tell that friend about your day or your week. Keep the words apart.
+    exercise:
+      id: C07-12
+      kind: free_write
+      prompt: {hi: "पाँच वाक्यों में अपना हाल लिखिए। एक वाक्य **अथ** से शुरू हो।", en: "Give your news in five sentences. Begin one of them with **अथ**."}
+      skills: ["word:vfttAnta.n", "word:aTa.ind", tense.lan]

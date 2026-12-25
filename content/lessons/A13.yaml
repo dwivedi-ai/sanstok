@@ -1,0 +1,161 @@
+id: A13
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "शिक्षक शिष्यों को देखते हैं।" कर्म जब एक से अधिक हों, तो पुल्लिंग शब्द का अंत **-आन्** होता है।
+
+        | कर्ता (कई) | कर्म (कई) | |
+        |---|---|---|
+        | **शिष्याः** | **शिष्यान्** | पुल्लिंग: **-आन्** |
+        | **मालाः** | **मालाः** | स्त्रीलिंग: कोई बदलाव नहीं |
+        | **फलानि** | **फलानि** | नपुंसक: कोई बदलाव नहीं |
+
+        यानी नया रूप केवल पुल्लिंग में सीखना है। **तान्** = उनको (पुरुष); **ताः** = उनको (स्त्रियाँ); **तानि** = उनको (नपुंसक)।
+
+        - **शिष्यः** = शिष्य, विद्यार्थी
+        - **प्रश्नः** = प्रश्न
+        - **श्लोकः** = श्लोक
+        - **माला** = माला
+      en: |
+        "The teacher sees the pupils." When there are several objects, a masculine word ends in **-आन्**.
+
+        | Doers (several) | Objects (several) | |
+        |---|---|---|
+        | **शिष्याः** | **शिष्यान्** | masculine: **-आन्** |
+        | **मालाः** | **मालाः** | feminine: no change |
+        | **फलानि** | **फलानि** | neuter: no change |
+
+        So only the masculine has something new to learn. **तान्** = them (masculine); **ताः** = them (feminine); **तानि** = them (neuter).
+
+        - **शिष्यः** = pupil
+        - **प्रश्नः** = question
+        - **श्लोकः** = verse
+        - **माला** = garland
+  - kind: explain
+    text:
+      hi: |
+        ### पूछना: "से" नहीं
+        हिन्दी में कहते हैं "शिक्षक से पूछता है"। संस्कृत में जिससे पूछते हैं, वह भी कर्म है:
+
+        **शिष्यः शिक्षकं प्रश्नं पृच्छति** = शिष्य शिक्षक से प्रश्न पूछता है।
+
+        दो कर्म: जिससे पूछा और जो पूछा। दोनों द्वितीया में।
+
+        - **पृच्छति** = पूछता है
+        - **रक्षति** = रक्षा करता है, बचाता है
+        - **त्यजति** = छोड़ता है
+      en: |
+        ### Asking someone
+        Hindi asks "from" a person. In Sanskrit the person asked is simply an object, as in English:
+
+        **शिष्यः शिक्षकं प्रश्नं पृच्छति** = the pupil asks the teacher a question.
+
+        There are two objects: the one who is asked and what is asked. Both are in the accusative.
+
+        - **पृच्छति** = asks
+        - **रक्षति** = protects, guards
+        - **त्यजति** = leaves, gives up
+  - {kind: example, example: {text: "सैनिकाः जनान् रक्षन्ति।", meaning: {hi: "सैनिक लोगों की रक्षा करते हैं।", en: "Soldiers protect the people."}, composed: true}}
+  - {kind: example, example: {text: "अहं प्रतिदिनं श्लोकान् पठामि।", meaning: {hi: "मैं रोज़ श्लोक पढ़ता/पढ़ती हूँ।", en: "I read verses every day."}, composed: true}}
+  - {kind: example, example: {text: "मम मित्रं मां किम् अपि न पृच्छति।", meaning: {hi: "मेरा मित्र मुझसे कुछ भी नहीं पूछता। (**माम्** = मुझे, **किम् अपि** = कुछ भी)", en: "My friend does not ask me anything. (**माम्** = me, **किम् अपि** = anything)"}, composed: true}}
+  - kind: table
+    text: {hi: "पुल्लिंग शब्द के चार रूप।", en: "Four forms of a masculine word."}
+    table: {entry: Sizya.n, table: m, only: {case: [1, 2], number: [1, 3]}}
+  - kind: exercise
+    exercise:
+      id: A13-1
+      kind: type_form
+      prompt: {hi: "\"प्रश्नों को\" लिखिए।", en: "Write \"questions\" as the object."}
+      show: "प्रश्नाः"
+      answers: ["प्रश्नान्"]
+      hints: [{hi: "**ः** हटता है, आ बना रहता है।", en: "**ः** goes away, the long ā stays."}]
+      skills: [case.2.p]
+  - kind: exercise
+    exercise:
+      id: A13-2
+      kind: match
+      prompt: {hi: "\"उनको\" का सही रूप चुनिए।", en: "Pair each word with the right \"them\"."}
+      options: ["**तान्**|**बालकान्**", "**तानि**|**चित्राणि**", "**ताः**|**मालाः**"]
+      answers: ["0", "1", "2"]
+      hints: [{hi: "अंत एक-से सुनाई देते हैं।", en: "The endings sound alike."}]
+      skills: [case.2.p, "word:tad.pron"]
+  - kind: exercise
+    exercise:
+      id: A13-3
+      kind: choose
+      prompt: {hi: "\"मोहन सीता से पूछता है\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"Mohana asks Sītā\"."}
+      options: ["**मोहनः सीतां पृच्छति**", "**मोहनं सीता पृच्छति**", "**मोहनः सीता पृच्छति**"]
+      answers: ["0"]
+      hints: [{hi: "पूछने वाले पर कर्ता का चिह्न, जिससे पूछा उस पर कर्म का।", en: "The one who asks has the mark of the doer, the one who is asked that of the object."}]
+      skills: [govern.pracC, case.2.s]
+  - kind: exercise
+    exercise:
+      id: A13-4
+      kind: fill
+      prompt: {hi: "किसान हाथियों को देखते हैं।", en: "The farmers look at the elephants."}
+      show: "कृषकाः ___ पश्यन्ति।"
+      answers: ["गजान्"]
+      hints: [{hi: "\"हाथी\" पुल्लिंग है, कई हैं, और कर्म हैं।", en: "The elephants are masculine, several, and the object."}]
+      skills: [case.2.p, "word:gaja.n"]
+  - kind: exercise
+    exercise:
+      id: A13-5
+      kind: fix
+      prompt: {hi: "सुधारिए: शिक्षक शिष्यों को देखते हैं। (एक शिक्षक)", en: "Repair: The teacher sees the pupils."}
+      show: "शिक्षकः शिष्याः पश्यति।"
+      answers: ["शिक्षकः शिष्यान् पश्यति"]
+      hints: [{hi: "\"शिष्य\" यहाँ देखने वाले हैं या देखे जाने वाले?", en: "Are the pupils seeing, or being seen?"}]
+      skills: [case.2.p]
+  - kind: exercise
+    exercise:
+      id: A13-6
+      kind: fix
+      prompt: {hi: "एक शब्द बिना अंत के रह गया: छात्रा शिक्षक से प्रश्न पूछती है।", en: "One word was left without an ending: The student asks the teacher a question."}
+      show: "छात्रा शिक्षक प्रश्नं पृच्छति।"
+      answers: ["छात्रा (शिक्षकं/शिक्षिकां) प्रश्नं पृच्छति"]
+      hints: [{hi: "पूछने में दो कर्म होते हैं।", en: "Asking takes two objects."}]
+      skills: [govern.pracC]
+  - kind: exercise
+    exercise:
+      id: A13-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वे (पुरुष) गाँव नहीं छोड़ते।", en: "Build the sentence: They do not leave the village."}
+      options: ["त्यजन्ति", "न", "ग्रामम्", "ते"]
+      answers: ["ते ग्रामं न_त्यजन्ति"]
+      hints: [{hi: "**न** कहाँ बैठता है, याद है?", en: "Do you remember where **न** stands?"}]
+      skills: ["word:tyaj.v1", syntax.negation]
+  - kind: exercise
+    exercise:
+      id: A13-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "बालिकाः पुष्पाणि मालाः च आपणं नयन्ति।"
+      answers: ["hi:लड़कियाँ फूल और मालाएँ बाज़ार ले जाती हैं", "hi:लड़कियाँ फूल और मालाएँ दुकान ले जाती हैं", "en:The girls take flowers and garlands to the market", "en:The girls take flowers and garlands to the shop"]
+      hints: [{hi: "**मालाः** कर्ता भी हो सकता है और कर्म भी। अर्थ से तय कीजिए।", en: "**मालाः** could be doer or object. Let the sense decide."}]
+      skills: [case.2.p, "word:nI.v1"]
+  - kind: exercise
+    exercise:
+      id: A13-9
+      kind: to_sanskrit
+      prompt: {hi: "मैं शब्दों को याद करता/करती हूँ।", en: "I remember the words."}
+      answers: ["[अहं] शब्दान् स्मरामि"]
+      hints: [{hi: "**शब्दः** पुल्लिंग है।", en: "**शब्दः** is masculine."}]
+      skills: [case.2.p, "word:Sabda.n", "word:smf.v1"]
+  - kind: exercise
+    exercise:
+      id: A13-10
+      kind: to_sanskrit
+      prompt: {hi: "तुम उन लड़कों से क्या पूछते हो?", en: "What do you ask those boys?"}
+      answers: ["[त्वं] तान् (बालकान्/बालान्) किं पृच्छसि"]
+      hints: [{hi: "\"उन लड़कों से\" भी कर्म है और \"क्या\" भी। \"उन\" लड़कों के अंत से मेल खाएगा।", en: "Both \"those boys\" and \"what\" are objects. \"Those\" matches the ending of the boys."}]
+      skills: [govern.pracC, case.2.p, tense.lat.2.s]
+  - kind: write
+    text:
+      hi: "कल्पना कीजिए: एक शिक्षक, कई शिष्य, और बहुत-से प्रश्न। या फिर अपने काम की कोई जगह।"
+      en: "Imagine a teacher, several pupils and many questions. Or think of your own place of work."
+    exercise:
+      id: A13-11
+      kind: free_write
+      prompt: {hi: "चार या पाँच वाक्य लिखिए: कौन किसे देखता है, कौन किससे क्या पूछता है।", en: "Write four or five sentences: who sees whom, and who asks whom what."}
+      skills: [case.2.p, govern.pracC]

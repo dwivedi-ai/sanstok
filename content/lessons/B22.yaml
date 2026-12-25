@@ -1,0 +1,169 @@
+id: B22
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "जो पढ़ता है, वह जानता है।" संस्कृत में: **यः पठति सः जानाति** (**जानाति** = जानता है)।
+
+        **यः** = जो (पुरुष), **या** = जो (स्त्री), **यत्** = जो (नपुंसक)। इसके सारे रूप **सः, सा, तत्** जैसे हैं, बस आगे "य" है:
+
+        | | पुल्लिंग | स्त्रीलिंग | नपुंसक |
+        |---|---|---|---|
+        | कर्ता | **यः** | **या** | **यत्** |
+        | को (कर्म) | **यम्** | **याम्** | **यत्** |
+        | ने, के साथ | **येन** | **यया** | **येन** |
+        | को (देना) | **यस्मै** | **यस्यै** | **यस्मै** |
+        | से (अलग) | **यस्मात्** | **यस्याः** | **यस्मात्** |
+        | का | **यस्य** | **यस्याः** | **यस्य** |
+        | में | **यस्मिन्** | **यस्याम्** | **यस्मिन्** |
+        | कई | **ये** | **याः** | **यानि** |
+
+        हिन्दी के "जिसने, जिसको, जिसका" भी इसी तरह बदलते हैं।
+      en: |
+        "Whoever studies, knows." In Sanskrit: **यः पठति सः जानाति** (**जानाति** = knows). Word for word: "who studies, he knows".
+
+        **यः** = who (a man), **या** = who (a woman), **यत्** = which (neuter). All its forms are like those of **सः, सा, तत्**, with y- in front:
+
+        | | Masculine | Feminine | Neuter |
+        |---|---|---|---|
+        | subject | **यः** | **या** | **यत्** |
+        | object | **यम्** | **याम्** | **यत्** |
+        | by, with | **येन** | **यया** | **येन** |
+        | to | **यस्मै** | **यस्यै** | **यस्मै** |
+        | from | **यस्मात्** | **यस्याः** | **यस्मात्** |
+        | of, whose | **यस्य** | **यस्याः** | **यस्य** |
+        | in | **यस्मिन्** | **यस्याम्** | **यस्मिन्** |
+        | several | **ये** | **याः** | **यानि** |
+  - kind: explain
+    text:
+      hi: |
+        ### दो नियम
+        1. लिंग और वचन उस शब्द से आते हैं जिसकी बात है। विभक्ति अपने वाक्य के काम से आती है।
+        2. "य" वाला वाक्य पहले, **सः** वाला बाद में।
+
+        **येन एषा कथा लिखिता सः मम मित्रम्** = जिसने यह कहानी लिखी, वह मेरा मित्र है।
+        "जिसने" के लिए **येन**, "वह" के लिए **सः**: एक ही आदमी, दो काम, दो विभक्तियाँ।
+
+        शब्द स्वयं "य" वाले के साथ रखिए: **यः बालकः तत्र क्रीडति सः मम भ्राता** = जो लड़का वहाँ खेल रहा है, वह मेरा भाई है।
+
+        ### नए शब्द
+
+        - **अन्यः** = दूसरा, कोई और; **अन्या** = दूसरी; **अन्यत्** = दूसरा (नपुंसक); **अन्यस्मात्** = दूसरे से
+        - **पण्डितः** = विद्वान, **सज्जनः** = भला व्यक्ति, **मूर्खः** = मूर्ख
+        - **उपकारः** = उपकार, भलाई, **विश्वासः** = विश्वास
+      en: |
+        ### Two rules
+        1. Gender and number come from the noun you are talking about. The case comes from the job inside its own clause.
+        2. The y- clause goes first, the clause with **सः** after it.
+
+        **येन एषा कथा लिखिता सः मम मित्रम्** = the one who wrote this story is my friend.
+        "By whom" is **येन**, "he" is **सः**: one person, two jobs, two cases.
+
+        Keep the noun beside the y- word: **यः बालकः तत्र क्रीडति सः मम भ्राता** = the boy who is playing there is my brother.
+
+        ### New words
+
+        - **अन्यः** = another, the other; **अन्या** = another (feminine); **अन्यत्** = another (neuter); **अन्यस्मात्** = from another, than another
+        - **पण्डितः** = learned person, **सज्जनः** = good person, **मूर्खः** = fool
+        - **उपकारः** = a good turn, **विश्वासः** = trust
+  - {kind: example, example: {text: "यः उपकारं स्मरति सः सज्जनः।", meaning: {hi: "जो उपकार याद रखता है, वह सज्जन है।", en: "One who remembers a good turn is a good person."}, composed: true}}
+  - {kind: example, example: {text: "यस्य गृहे पुस्तकानि सन्ति तस्य अनेकानि मित्राणि सन्ति।", meaning: {hi: "जिसके घर में पुस्तकें हैं, उसके अनेक मित्र हैं। (**अनेकानि** = अनेक)", en: "One who has books at home has many friends. (**अनेकानि** = many)"}, composed: true}}
+  - {kind: example, example: {text: "या बालिका गायति सा मम भगिनी, अन्या तस्याः मित्रम्।", meaning: {hi: "जो लड़की गा रही है, वह मेरी बहन है; दूसरी उसकी मित्र है।", en: "The girl who is singing is my sister; the other is her friend."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B22-1
+      kind: match
+      prompt: {hi: "\"जो\" के रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**येन**|जिसने, जिसके साथ · by whom, with whom", "**यस्य**|जिसका · whose", "**यम्**|जिसे (देखता है) · whom", "**यस्मै**|जिसे (देता है) · to whom", "**यस्मिन्**|जिसमें · in which"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"य\" हटाकर \"त\" रखिए: आप इन रूपों को जानते हैं।", en: "Put t- in place of y-: you know these forms."}]
+      skills: [pron.yad]
+  - kind: exercise
+    exercise:
+      id: B22-2
+      kind: type_form
+      prompt: {hi: "\"उसका\" से \"जिसका\" (पुरुष) बनाइए।", en: "Turn \"his\" into \"whose\"."}
+      show: "तस्य"
+      answers: ["यस्य"]
+      hints: [{hi: "एक अक्षर बदलता है।", en: "One letter changes."}]
+      skills: [pron.yad]
+  - kind: exercise
+    exercise:
+      id: B22-3
+      kind: choose
+      prompt: {hi: "\"जिस नगर में मैं रहता हूँ\" के लिए सही रूप चुनिए।", en: "Choose the right form for \"the city in which I live\"."}
+      options: ["**यत् नगरम् अहं वसामि**", "**यस्मिन् नगरे अहं वसामि**", "**यः नगरे अहं वसामि**"]
+      answers: ["1"]
+      hints: [{hi: "\"जिस\" और \"नगर\" दोनों पर \"में\" चाहिए।", en: "Both \"which\" and \"city\" need the \"in\" ending."}]
+      skills: [syntax.relative, case.7.s]
+  - kind: exercise
+    exercise:
+      id: B22-4
+      kind: fill
+      prompt: {hi: "जिस स्त्री ने गीत गाया, वह मेरी माता है।", en: "The woman who sang the song is my mother."}
+      show: "___ महिला गीतं गीतवती सा मम माता।"
+      answers: ["या"]
+      hints: [{hi: "**गीतवती** = गाया (स्त्री ने)। यह रूप कर्ता के साथ चलता है, तो \"जो\" भी कर्ता में।", en: "**गीतवती** = sang. This form goes with a subject, so the y- word is a subject too."}]
+      skills: [syntax.relative, pron.yad]
+  - kind: exercise
+    exercise:
+      id: B22-5
+      kind: fix
+      prompt: {hi: "लिंग नहीं मिल रहा। सुधारिए: जो फल मीठा है, उसे खाओ।", en: "The gender does not match. Repair: Eat the fruit that is sweet."}
+      show: "यः फलं मधुरं तत् खाद।"
+      answers: ["यत्_फलं_मधुरं_[अस्ति] तत्_खाद"]
+      hints: [{hi: "\"जो\" का लिंग फल से आएगा।", en: "The y- word takes its gender from the fruit."}]
+      skills: [syntax.relative, agree.adj]
+  - kind: exercise
+    exercise:
+      id: B22-6
+      kind: fix
+      prompt: {hi: "\"जिसने\" की विभक्ति गलत है। सुधारिए: जिसने यह पुस्तक लिखी, वह पंडित है।", en: "The case of the y- word is wrong. Repair: The one who wrote this book is learned."}
+      show: "यः एतत् पुस्तकं लिखितं सः पण्डितः।"
+      answers: ["येन_एतत्_पुस्तकं_लिखितं सः_पण्डितः_[अस्ति]", "यः_एतत्_पुस्तकं_(लिखितवान्/अलिखत्) सः_पण्डितः_[अस्ति]"]
+      hints: [{hi: "**लिखितम्** के साथ \"मैंने\" क्या होता है? वैसा ही \"जिसने\"।", en: "What does \"I\" become beside **लिखितम्**? Do the same with \"who\"."}]
+      skills: [syntax.relative, hindi.ne, krt.ta]
+  - kind: exercise
+    exercise:
+      id: B22-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: जो सत्य बोलता है, उस पर सब विश्वास करते हैं। दूसरा भाग: **तस्मिन् सर्वेषां विश्वासः**।", en: "Build the sentence: Everyone trusts the one who speaks the truth. The second part is **तस्मिन् सर्वेषां विश्वासः**."}
+      options: ["विश्वासः", "सर्वेषाम्", "तस्मिन्", "वदति", "सत्यम्", "यः"]
+      answers: ["यः_सत्यं_वदति तस्मिन्_सर्वेषां_विश्वासः"]
+      hints: [{hi: "\"जो\" वाला भाग पहले।", en: "The y- clause first."}]
+      explain: {hi: "**सर्वेषाम्** = सबका। जिस पर विश्वास हो, वह सप्तमी में।", en: "**सर्वेषाम्** = of all. The one who is trusted stands in the locative."}
+      skills: [syntax.relative, "word:viSvAsa.n"]
+  - kind: exercise
+    exercise:
+      id: B22-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "यं त्वं मूर्खं वदसि सः अन्यस्मात् पण्डितात् अधिकं जानाति।"
+      answers: ["hi:जिसे तुम मूर्ख कहते हो, वह दूसरे पंडित से अधिक जानता है", "hi:जिसे तुम मूर्ख कहती हो, वह किसी और विद्वान से ज़्यादा जानता है", "en:The one you call a fool knows more than another scholar", "en:He whom you call a fool knows more than that other learned man"]
+      hints: [{hi: "**अधिकम्** = अधिक। तुलना में \"से\" पंचमी है।", en: "**अधिकम्** = more. \"Than\" is the ablative."}]
+      skills: [syntax.relative, "word:mUrKa.n", case.5.s]
+  - kind: exercise
+    exercise:
+      id: B22-9
+      kind: to_sanskrit
+      prompt: {hi: "जो मेहनत करता है, वह सुखी होता है।", en: "One who works hard is happy."}
+      answers: ["यः_परिश्रमं_करोति सः_सुखी_[भवति/अस्ति]"]
+      hints: [{hi: "दोनों कर्ता हैं: \"जो\" भी, \"वह\" भी।", en: "Both \"who\" and \"he\" are subjects."}]
+      skills: [syntax.relative, stem.in]
+  - kind: exercise
+    exercise:
+      id: B22-10
+      kind: to_sanskrit
+      prompt: {hi: "जिसका घर नदी के पास है, वह मेरा मित्र है।", en: "The one whose house is near the river is my friend."}
+      answers: ["यस्य_गृहं_नद्याः_समीपे_[अस्ति] सः_मम_मित्रम्_[अस्ति]", "यस्याः_गृहं_नद्याः_समीपे_[अस्ति] सा_मम_मित्रम्_[अस्ति]"]
+      hints: [{hi: "\"जिसका\" तालिका की \"का\" वाली पंक्ति में है।", en: "\"Whose\" is in the row \"of\" in the table."}]
+      skills: [syntax.relative, govern.words, stem.ii-f]
+  - kind: write
+    text:
+      hi: "तीन लोगों के बारे में बताइए, पर नाम से नहीं, \"जो\" से।"
+      en: "Describe three people without names, only by \"the one who\"."
+    exercise:
+      id: B22-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। \"जो, जिसने, जिसका, जिसे\" में से तीन रूप आएँ।", en: "Write six sentences. Use three of \"who\", \"by whom\", \"whose\", \"whom\"."}
+      skills: [syntax.relative, pron.yad]

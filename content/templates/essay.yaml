@@ -1,0 +1,57 @@
+title: {hi: "निबंध", en: "Essay"}
+what:
+  hi: "किसी एक विचार को सोचकर, कारण और उदाहरण के साथ रखने के लिए।"
+  en: "For setting out one idea with thought, reasons and examples."
+parts:
+  - id: opening
+    name: "उपक्रमः"
+    title: {hi: "शुरुआत", en: "Opening"}
+    what:
+      hi: "थोड़े में बताइए कि विषय क्या है, उससे आपका मतलब क्या है और आगे क्या आएगा।"
+      en: "Say briefly what the subject is, what you mean by it, and what will follow."
+    questions:
+      - {hi: "आपका मुख्य विचार एक वाक्य में क्या है?", en: "What is your main idea in one sentence?"}
+      - {hi: "यह विषय अभी क्यों ज़रूरी है?", en: "Why does this subject matter?"}
+      - {hi: "कौन-सा शब्द पहले समझाना होगा?", en: "Which word must be explained first?"}
+  - id: reasoning
+    name: "उपपत्तिः"
+    title: {hi: "विचार और कारण", en: "Reasons"}
+    what:
+      hi: "यही मुख्य भाग है: पक्ष के कारण, विपक्ष की बात, और उससे क्या निकलता है।"
+      en: "This is the main part: reasons for, what can be said against, and what follows."
+    questions:
+      - {hi: "आप ऐसा क्यों मानते हैं? दो कारण दीजिए।", en: "Why do you think so? Give two reasons."}
+      - {hi: "जो सहमत नहीं है, वह क्या कहेगा? आप क्या उत्तर देंगे?", en: "What would someone who disagrees say? What would you answer?"}
+  - id: example
+    name: "दृष्टान्तः"
+    title: {hi: "उदाहरण", en: "Example"}
+    what:
+      hi: "एक देखी हुई बात सौ कारणों से अधिक समझाती है।"
+      en: "One thing seen explains more than a hundred reasons."
+    questions:
+      - {hi: "अपने जीवन की कौन-सी घटना इसे दिखाती है?", en: "Which event in your life shows this?"}
+      - {hi: "क्या कोई जानी-पहचानी कहानी या कहावत है?", en: "Is there a well-known story or saying?"}
+  - id: close
+    name: "उपसंहारः"
+    title: {hi: "समापन", en: "Close"}
+    what:
+      hi: "थोड़े में समेटिए और शुरुआत की बात पर लौटिए। नई बात मत जोड़िए।"
+      en: "Sum up briefly and return to the opening. Add nothing new."
+    questions:
+      - {hi: "पाठक को कौन-सा एक वाक्य याद रहे?", en: "Which one sentence should the reader remember?"}
+tips:
+  - {hi: "शुरुआत और अंत एक ही बात कहें; बीच का हर अनुच्छेद उसी की ओर ले जाए।", en: "Let the opening and close say the same thing, with every paragraph leading to it."}
+  - {hi: "जाने-पहचाने शब्द, छोटे समास, और एक ही शैली अंत तक।", en: "Well-known words, short compounds, one style to the end."}
+formulas:
+  - part: opening
+    text: "तत्र अनुबन्धो नाम अधिकारिविषयसम्बन्धप्रयोजनानि ॥"
+    meaning:
+      hi: "अनुबन्ध का अर्थ है: किसके लिए, किस विषय पर, विषय से ग्रंथ का संबंध, और किस प्रयोजन से।"
+      en: "The preliminaries are: the fit reader, the subject, the connection and the purpose."
+    note:
+      hi: "लिखने से पहले ये चार बातें अपने लिए तय कर लीजिए।"
+      en: "Settle these four for yourself before you write."
+    source: {id: vedantasara, where: "5"}
+sources:
+  - {id: nibandha-navanitam, where: "introduction"}
+  - {id: vedantasara, where: "5 and 184"}

@@ -1,0 +1,1541 @@
+# Case frames of indeclinables: words that fix the case of the noun beside them.
+# Source: docs/research_notes/How to write correct Sanskrit/06, section 5.
+- id: prati.ind
+  means:
+    hi: की ओर; के बारे में; हर
+    en: towards; about; per
+  position: after
+  rules: ["1.4.90", "2.3.8", "2.3.11"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसकी ओर, किसके बारे में?
+        en: towards or about what?
+      required: true
+      status: rule
+    - role: other
+      cases: [5]
+      ask:
+        hi: किसके बदले, किसकी बराबरी का?
+        en: in exchange for, a match for what?
+      status: rule
+      note:
+        hi: केवल “बदले में” या “बराबरी का” अर्थ में
+        en: only in the sense “in exchange for” or “a match for”
+  examples:
+    - sa: गृहं प्रति प्रतस्थे
+      hi: घर की ओर चल पड़ा
+      en: set out for home
+      source: speijer §179
+    - sa: वर्षं प्रति
+      hi: हर साल
+      en: every year
+      source: speijer §179
+  sources: [speijer §179, kashika 1.4.90]
+
+- id: anu.ind
+  means:
+    hi: के बाद; के साथ-साथ; के अनुसार
+    en: after; along; according to
+  position: after
+  rules: ["2.3.8"]
+  frames:
+    - role: other
+      cases: [2]
+      ask:
+        hi: किसके बाद, किसके अनुसार?
+        en: after or according to what?
+      required: true
+      status: rule
+    - role: other
+      cases: [5]
+      ask:
+        hi: किसके बाद?
+        en: after what?
+      status: attested
+  examples:
+    - sa: जपम् अनु प्रावर्षत्
+      hi: जप के बाद वर्षा हुई
+      en: it rained upon the prayer
+      source: kaumudi 2.3.8
+  sources: [kaumudi 2.3.8, speijer §164, apte §37]
+
+- id: aBi.ind
+  means:
+    hi: की ओर
+    en: towards
+  rules: ["1.4.91", "2.3.8"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसकी ओर?
+        en: towards what?
+      required: true
+      status: rule
+  examples:
+    - sa: हरिम् अभि वर्तते
+      hi: हरि की ओर मुड़ता है
+      en: turns towards Hari
+      source: kaumudi 1.4.91
+  sources: [kaumudi 1.4.91]
+
+- id: pari.ind
+  means:
+    hi: की ओर, चारों ओर; को छोड़कर
+    en: towards, around; except
+  rules: ["1.4.90", "2.3.10"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसकी ओर?
+        en: towards what?
+      status: rule
+    - role: other
+      cases: [5]
+      ask:
+        hi: किसको छोड़कर?
+        en: except what?
+      status: rule
+  sources: [kashika 1.4.90, kashika 2.3.10]
+
+- id: upa.ind
+  means:
+    hi: से नीचे, से घटकर; से अधिक
+    en: inferior to; more than
+  rules: ["1.4.87", "2.3.9"]
+  frames:
+    - role: other
+      cases: [2]
+      ask:
+        hi: किससे घटकर?
+        en: inferior to whom?
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किससे अधिक?
+        en: more than what?
+      status: rule
+  examples:
+    - sa: उप हरिं सुराः
+      hi: देवता हरि से नीचे हैं
+      en: the gods are below Hari
+      source: kaumudi 1.4.87
+  sources: [kaumudi 1.4.87, kashika 2.3.9]
+
+- id: ati.ind
+  means:
+    hi: से बढ़कर
+    en: beyond, superior to
+  position: before
+  rules: ["1.4.95", "2.3.8"]
+  frames:
+    - role: other
+      cases: [2]
+      ask: than_whom
+      required: true
+      status: rule
+  examples:
+    - sa: अति देवान् कृष्णः
+      hi: कृष्ण देवों से बढ़कर हैं
+      en: Krishna surpasses the gods
+      source: kaumudi 1.4.95
+  sources: [kaumudi 1.4.95]
+
+- id: antarA.ind
+  means:
+    hi: के बीच
+    en: between
+  position: any
+  rules: ["2.3.4"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किनके बीच?
+        en: between whom?
+      required: true
+      status: rule
+      note:
+        hi: दोनों शब्द द्वितीया में, और दोनों के साथ च
+        en: both nouns in the accusative, each followed by ca
+    - role: place
+      cases: [6]
+      ask:
+        hi: किनके बीच?
+        en: between whom?
+      status: attested
+  examples:
+    - sa: अन्तरा त्वां च मां च कमण्डलुः
+      hi: कमण्डलु तुम्हारे और मेरे बीच है
+      en: the water-pot is between you and me
+      source: kashika 2.3.4
+  sources: [kashika 2.3.4, speijer §166]
+
+- id: antareRa.ind
+  means:
+    hi: के बिना; के बीच; के बारे में
+    en: without; between; about
+  position: any
+  rules: ["2.3.4"]
+  frames:
+    - role: other
+      cases: [2]
+      ask:
+        hi: किसके बिना, किसके बारे में?
+        en: without or about whom?
+      required: true
+      status: rule
+    - role: other
+      cases: [6]
+      ask:
+        hi: किसके बिना?
+        en: without whom?
+      status: attested
+  examples:
+    - sa: अन्तरेण पुरुषकारं न किंचिल् लभ्यते
+      hi: पुरुषार्थ के बिना कुछ नहीं मिलता
+      en: without effort nothing is gained
+      source: apte §35
+  sources: [kashika 2.3.4, apte §35, speijer §166]
+
+- id: aBitas.ind
+  same: [paritas.ind]
+  means:
+    hi: के चारों ओर
+    en: around
+  position: any
+  rules: ["2.3.2"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसके चारों ओर?
+        en: around what?
+      required: true
+      status: rule
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके चारों ओर?
+        en: around what?
+      status: attested
+  examples:
+    - sa: परिजनो राजानम् अभितः स्थितः
+      hi: सेवक राजा के चारों ओर खड़े थे
+      en: the attendants stood round the king
+      source: apte §34
+  sources: [apte §34, kashika 2.3.2]
+
+- id: samayA.ind
+  same: [nikazA.ind]
+  means:
+    hi: के पास
+    en: near
+  position: any
+  rules: ["2.3.2"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसके पास?
+        en: near what?
+      required: true
+      status: rule
+  examples:
+    - sa: ग्रामं निकषा
+      hi: गाँव के पास
+      en: near the village
+      source: kashika 2.3.2
+  sources: [kashika 2.3.2, apte §34]
+
+- id: uBayatas.ind
+  means:
+    hi: के दोनों ओर
+    en: on both sides of
+  position: any
+  rules: ["2.3.2"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसके दोनों ओर?
+        en: on both sides of what?
+      required: true
+      status: rule
+  examples:
+    - sa: उभयतः कृष्णं गोपाः
+      hi: कृष्ण के दोनों ओर ग्वाले हैं
+      en: the cowherds are on both sides of Krishna
+      source: apte §33
+  sources: [apte §33, kashika 2.3.2]
+
+- id: sarvatas.ind
+  same: [samantatas.ind]
+  means:
+    hi: के सब ओर
+    en: on all sides of
+  position: any
+  rules: ["2.3.2"]
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसके सब ओर?
+        en: on all sides of what?
+      required: true
+      status: rule
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके सब ओर?
+        en: on all sides of what?
+      status: attested
+  examples:
+    - sa: सर्वतः कृष्णम्
+      hi: कृष्ण के सब ओर
+      en: on all sides of Krishna
+      source: apte §33
+  sources: [apte §33, speijer §186]
+
+- id: samantAt.ind
+  means:
+    hi: के चारों ओर
+    en: all around
+  position: after
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके चारों ओर?
+        en: around what?
+      required: true
+      status: rule
+  sources: [speijer §186]
+
+- id: Dik.ind
+  means:
+    hi: धिक्कार है
+    en: shame on
+  position: before
+  rules: ["2.3.2"]
+  frames:
+    - role: other
+      cases: [2]
+      ask:
+        hi: किसको?
+        en: on whom?
+      required: true
+      status: rule
+    - role: other
+      cases: [1]
+      ask:
+        hi: किसको?
+        en: on whom?
+      status: attested
+      note:
+        hi: कम चलता है; सम्बोधन भी मिलता है
+        en: less usual; the vocative is also found
+  examples:
+    - sa: धिग् देवदत्तम्
+      hi: देवदत्त को धिक्कार है
+      en: shame on Devadatta
+      source: kashika 2.3.2
+  sources: [kashika 2.3.2, apte §33]
+
+- id: hA.ind
+  means:
+    hi: हाय
+    en: alas for
+  position: before
+  rules: ["2.3.2"]
+  frames:
+    - role: other
+      cases: [2]
+      ask:
+        hi: किसके लिए?
+        en: for whom?
+      status: rule
+    - role: other
+      cases: [8]
+      ask:
+        hi: किसको पुकारकर?
+        en: calling whom?
+      status: rule
+  examples:
+    - sa: हा देवदत्तम्
+      hi: हाय, देवदत्त!
+      en: alas for Devadatta
+      source: kashika 2.3.2
+  sources: [kashika 2.3.2, apte §34]
+
+- id: yAvat.ind
+  means:
+    hi: तक; भर
+    en: as far as, until; during
+  position: after
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: कहाँ तक, कब तक?
+        en: as far as, until what?
+      status: rule
+    - role: place
+      cases: [5]
+      ask:
+        hi: कब तक?
+        en: until what?
+      status: attested
+  examples:
+    - sa: स्वगृहं यावत्
+      hi: अपने घर तक
+      en: as far as his own house
+      source: speijer §169
+  sources: [speijer §169]
+
+- id: dakziRena.ind
+  same: [dakziReRa.ind, uttareRa.ind]
+  means:
+    hi: के दक्षिण में; के उत्तर में
+    en: to the south of; to the north of
+  position: any
+  rules: ["2.3.31"]
+  frames:
+    - role: place
+      cases: [2, 6]
+      ask:
+        hi: किसके?
+        en: of what?
+      required: true
+      status: rule
+  examples:
+    - sa: दक्षिणेन वृक्षवाटिकाम्
+      hi: बग़ीचे के दक्षिण में
+      en: south of the grove
+      source: apte §112
+  sources: [kaumudi 2.3.31, apte §112]
+
+- id: maDyena.ind
+  means:
+    hi: के बीच से होकर
+    en: through the middle of
+  position: after
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसके बीच से?
+        en: through what?
+      required: true
+      status: rule
+  sources: [speijer §167]
+
+- id: pareRa.ind
+  means:
+    hi: के पार; के बाद
+    en: beyond; after
+  position: any
+  frames:
+    - role: place
+      cases: [2]
+      ask:
+        hi: किसके पार?
+        en: beyond what?
+      status: rule
+    - role: other
+      cases: [5]
+      ask:
+        hi: किसके बाद?
+        en: after what?
+      status: rule
+  examples:
+    - sa: परेण हिमवन्तम्
+      hi: हिमालय के पार
+      en: beyond the Himalaya
+      source: speijer §173
+  sources: [speijer §173]
+
+- id: aBimuKam.ind
+  same: [saMmuKam.ind]
+  means:
+    hi: की ओर मुँह किए
+    en: facing, towards
+  position: after
+  frames:
+    - role: place
+      cases: [2, 6]
+      ask:
+        hi: किसकी ओर?
+        en: towards what?
+      required: true
+      status: rule
+  sources: [speijer §199]
+
+- id: uddiSya.ind
+  means:
+    hi: को लक्ष्य करके, के लिए
+    en: aiming at, for
+  position: after
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: किसको लक्ष्य करके?
+        en: aiming at what?
+      required: true
+      status: rule
+  examples:
+    - sa: स्वगृहम् उद्दिश्य प्रपलायितः
+      hi: अपने घर की ओर भाग गया
+      en: fled towards home
+      source: speijer §200
+  sources: [speijer §200]
+
+- id: aDikftya.ind
+  same: [puraskftya.ind]
+  means:
+    hi: के बारे में
+    en: about
+  position: after
+  frames:
+    - role: object
+      cases: [2]
+      ask: about_what
+      required: true
+      status: rule
+  examples:
+    - sa: शकुन्तलाम् अधिकृत्य ब्रवीमि
+      hi: शकुन्तला के बारे में कह रहा हूँ
+      en: I am speaking of Shakuntala
+      source: speijer §201
+  sources: [speijer §201]
+
+- id: muktvA.ind
+  same: [varjayitvA.ind, parityajya.ind]
+  means:
+    hi: को छोड़कर, के सिवा
+    en: except
+  position: after
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: किसको छोड़कर?
+        en: except what?
+      required: true
+      status: rule
+  examples:
+    - sa: धर्मं मुक्त्वा नान्या गतिर् अस्ति
+      hi: धर्म के सिवा और कोई रास्ता नहीं
+      en: there is no way but dharma
+      source: speijer §202
+  sources: [speijer §202]
+
+- id: AdAya.ind
+  same: [gfhItvA.ind]
+  means:
+    hi: लेकर
+    en: with (carrying)
+  position: after
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: क्या लेकर?
+        en: with what?
+      required: true
+      status: rule
+  examples:
+    - sa: कुशान् आदाय
+      hi: कुश लेकर
+      en: with kusha grass
+      source: speijer §202
+  sources: [speijer §202]
+
+- id: saha.ind
+  same: [sAkam.ind, sArDam.ind, samam.ind]
+  means:
+    hi: के साथ
+    en: together with
+  position: after
+  rules: ["2.3.19"]
+  frames:
+    - role: companion
+      cases: [3]
+      ask: with_whom
+      required: true
+      status: rule
+      note:
+        hi: हिन्दी में “के”, पर संस्कृत में षष्ठी नहीं, तृतीया
+        en: Hindi says “of”, but Sanskrit needs the instrumental, not the genitive
+  examples:
+    - sa: पुत्रेण सहागतः पिता
+      hi: पिता पुत्र के साथ आया
+      en: the father came with his son
+      source: kaumudi 2.3.19
+  sources: [kaumudi 2.3.19, apte §58, speijer §184]
+
+- id: alam.ind
+  means:
+    hi: बस, मत करो
+    en: enough of, no more
+  position: before
+  rules: ["3.4.18"]
+  frames:
+    - role: other
+      cases: [3]
+      ask:
+        hi: किस बात से बस?
+        en: enough of what?
+      required: true
+      status: rule
+      note:
+        hi: 'अलं + क्त्वा-रूप भी ठीक है: अलं रुदित्वा'
+        en: 'alaṃ + absolutive is also right: alaṃ ruditvā'
+  examples:
+    - sa: अलम् अतिविस्तरेण
+      hi: बहुत विस्तार मत कीजिए
+      en: enough of long-windedness
+      source: apte §57
+  sources: [apte §57]
+
+- id: alam.ind#match
+  means:
+    hi: (किसी के लिए) काफ़ी, टक्कर का
+    en: a match for, enough for
+  rules: ["2.3.16"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: for_whom
+      required: true
+      status: rule
+  examples:
+    - sa: दैत्येभ्यो हरिर् अलम्
+      hi: दैत्यों के लिए हरि काफ़ी हैं
+      en: Hari is a match for the demons
+      source: kaumudi 2.3.16
+  sources: [kaumudi 2.3.16]
+
+- id: kftam.ind
+  means:
+    hi: बस, रहने दो
+    en: away with, enough of
+  position: before
+  frames:
+    - role: other
+      cases: [3]
+      ask:
+        hi: किससे बस?
+        en: enough of what?
+      required: true
+      status: rule
+  examples:
+    - sa: कृतम् अश्वेन
+      hi: घोड़ा रहने दो
+      en: away with the horse
+      source: apte §57
+  sources: [apte §57]
+
+- id: kim.ind
+  means:
+    hi: क्या लाभ, क्या काम
+    en: what is the use of
+  position: before
+  frames:
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किस चीज़ से?
+        en: of what?
+      status: rule
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसको?
+        en: to whom?
+      status: rule
+  sources: [apte §59, kaumudi 2.3.23]
+
+- id: vinA.ind
+  means:
+    hi: के बिना
+    en: without
+  position: after
+  rules: ["2.3.32"]
+  frames:
+    - role: other
+      cases: [3, 2, 5]
+      ask:
+        hi: किसके बिना?
+        en: without whom or what?
+      required: true
+      status: rule
+      note:
+        hi: तीनों ठीक हैं; तृतीया सबसे प्रचलित
+        en: all three are right; the instrumental is commonest
+  examples:
+    - sa: अहं त्वया विना नात्र वस्तुं शक्नोमि
+      hi: मैं तुम्हारे बिना यहाँ नहीं रह सकता
+      en: I cannot live here without you
+      source: speijer §182
+  sources: [speijer §182, kaumudi 2.3.32]
+
+- id: pfTak.ind
+  means:
+    hi: से अलग
+    en: apart from
+  position: any
+  rules: ["2.3.32"]
+  frames:
+    - role: other
+      cases: [5, 3, 2]
+      ask: from_whom
+      required: true
+      status: rule
+      note:
+        hi: साहित्य में पंचमी ही मिली
+        en: literature shows only the ablative
+  examples:
+    - sa: पृथग् देवदत्तेन
+      hi: देवदत्त से अलग
+      en: apart from Devadatta
+      source: kashika 2.3.32
+  sources: [kashika 2.3.32, speijer §182]
+
+- id: nAnA.ind
+  means:
+    hi: के बिना, से अलग
+    en: apart from, without
+  position: any
+  rules: ["2.3.32"]
+  frames:
+    - role: other
+      cases: [3, 2, 5]
+      ask:
+        hi: किसके बिना?
+        en: without whom?
+      required: true
+      status: rule
+      note:
+        hi: केवल व्याकरण में; नए लेखन में विना लिखें
+        en: known from grammar only; in new writing use vinā
+  sources: [kashika 2.3.32, speijer §182]
+
+- id: namas.ind
+  means:
+    hi: नमस्कार
+    en: homage to, salutations to
+  position: any
+  rules: ["2.3.16"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      required: true
+      status: rule
+  examples:
+    - sa: हरये नमः
+      hi: हरि को नमस्कार
+      en: homage to Hari
+      source: kaumudi 2.3.16
+  sources: [kaumudi 2.3.16]
+
+- id: svasti.ind
+  means:
+    hi: कल्याण हो
+    en: may it be well with
+  position: any
+  rules: ["2.3.16"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसका?
+        en: with whom?
+      required: true
+      status: rule
+  examples:
+    - sa: स्वस्ति प्रजाभ्यः
+      hi: प्रजा का कल्याण हो
+      en: may it be well with the people
+      source: kashika 2.3.16
+  sources: [kashika 2.3.16]
+
+- id: svAhA.ind
+  same: [svaDA.ind, vazaw.ind]
+  means:
+    hi: (आहुति के समय बोला जाने वाला शब्द)
+    en: ritual calls at an offering
+  position: after
+  rules: ["2.3.16"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किस देवता या पितर को?
+        en: to which deity or ancestor?
+      required: true
+      status: rule
+  examples:
+    - sa: अग्नये स्वाहा
+      hi: अग्नि को यह आहुति
+      en: an offering to Agni
+      source: kaumudi 2.3.16
+    - sa: पितृभ्यः स्वधा
+      hi: पितरों को यह अर्पण
+      en: an offering to the ancestors
+      source: kaumudi 2.3.16
+  sources: [kaumudi 2.3.16]
+
+- id: svAgatam.ind
+  same: [svAgata.n]
+  means:
+    hi: स्वागत
+    en: welcome to
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसका?
+        en: whom?
+      required: true
+      status: rule
+  examples:
+    - sa: स्वागतं देव्यै
+      hi: देवी का स्वागत है
+      en: welcome to the queen
+      source: apte §67
+  sources: [apte §67]
+
+- id: A.ind
+  means:
+    hi: तक; से लेकर
+    en: up to, until; from
+  position: before
+  rules: ["2.3.10"]
+  frames:
+    - role: place
+      cases: [5]
+      ask:
+        hi: कहाँ तक, कब से?
+        en: up to or from what?
+      required: true
+      status: rule
+  examples:
+    - sa: आ कैलासात्
+      hi: कैलास तक
+      en: as far as Kailasa
+      source: speijer §168
+    - sa: आ मूलात्
+      hi: शुरू से
+      en: from the beginning
+      source: apte §84
+  sources: [speijer §168, apte §84]
+
+- id: praBfti.ind
+  same: [AraBya.ind]
+  means:
+    hi: से लेकर, से
+    en: since, starting from
+  position: after
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: कब से?
+        en: since when?
+      required: true
+      status: rule
+  examples:
+    - sa: शैशवात् प्रभृति
+      hi: बचपन से
+      en: since childhood
+      source: apte §82
+  sources: [apte §82, speijer §170, kaumudi 2.3.29]
+
+- id: bahis.ind
+  means:
+    hi: के बाहर
+    en: outside
+  position: after
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: कहाँ से बाहर?
+        en: outside what?
+      required: true
+      status: rule
+    - role: source
+      cases: [6]
+      ask:
+        hi: किसके बाहर?
+        en: outside what?
+      status: attested
+  examples:
+    - sa: पुराद् बहिः
+      hi: नगर के बाहर
+      en: outside the town
+      source: apte §82
+  sources: [apte §82, speijer §181]
+
+- id: UrDvam.ind
+  means:
+    hi: के बाद
+    en: after
+  position: any
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके बाद?
+        en: after what?
+      required: true
+      status: rule
+  examples:
+    - sa: ऊर्ध्वं म्रिये मुहूर्तात्
+      hi: मैं क्षण भर बाद मर जाऊँगा
+      en: I shall die in a moment
+      source: apte §82
+  sources: [apte §82, speijer §174]
+
+- id: anantaram.ind
+  means:
+    hi: के ठीक बाद
+    en: immediately after
+  position: after
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके बाद?
+        en: after what?
+      required: true
+      status: rule
+  examples:
+    - sa: पाणिपीडनविधेर् अनन्तरम्
+      hi: विवाह के ठीक बाद
+      en: right after the wedding
+      source: apte §82
+  sources: [apte §82, speijer §174]
+
+- id: param.ind
+  same: [paratas.ind]
+  means:
+    hi: के बाद
+    en: after
+  position: after
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके बाद?
+        en: after what?
+      required: true
+      status: rule
+    - role: source
+      cases: [6]
+      ask:
+        hi: किसके बाद?
+        en: after what?
+      status: attested
+  examples:
+    - sa: अस्मात् परम्
+      hi: इसके बाद
+      en: after this
+      source: apte §82
+  sources: [apte §82, speijer §173]
+
+- id: prAk.ind
+  same: [pUrvam.ind]
+  means:
+    hi: से पहले
+    en: before
+  position: any
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किससे पहले?
+        en: before what?
+      required: true
+      status: rule
+  examples:
+    - sa: अभिगमनात् पूर्वम्
+      hi: पास जाने से पहले
+      en: before approaching
+      source: speijer §178
+  sources: [speijer §178, apte §81]
+
+- id: arvAk.ind
+  means:
+    hi: से पहले, इधर
+    en: before, on this side of
+  position: any
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किससे पहले?
+        en: before what?
+      required: true
+      status: rule
+  sources: [speijer §173]
+
+- id: pratyak.ind
+  same: [udak.ind]
+  means:
+    hi: के पश्चिम में; के उत्तर में
+    en: to the west of; to the north of
+  position: any
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके?
+        en: of what?
+      required: true
+      status: rule
+  examples:
+    - sa: प्राक् प्रत्यग् वा ग्रामात्
+      hi: गाँव के पूर्व या पश्चिम में
+      en: east or west of the village
+      source: kaumudi 2.3.29
+  sources: [kaumudi 2.3.29, apte §81]
+
+- id: dakziRA.ind
+  same: [uttarA.ind, dakziRAhi.ind, uttarAhi.ind]
+  means:
+    hi: के दक्षिण में; के उत्तर में
+    en: in the south of; in the north of
+  position: any
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके?
+        en: of what?
+      required: true
+      status: rule
+  examples:
+    - sa: दक्षिणा ग्रामात्
+      hi: गाँव के दक्षिण में
+      en: south of the village
+      source: kashika 2.3.29
+  sources: [kashika 2.3.29]
+
+- id: fte.ind
+  means:
+    hi: के बिना, के सिवा
+    en: without, except
+  position: after
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके बिना?
+        en: without whom?
+      required: true
+      status: rule
+    - role: source
+      cases: [2]
+      ask:
+        hi: किसके बिना?
+        en: without whom?
+      status: attested
+  examples:
+    - sa: कालिदासाद् ऋते
+      hi: कालिदास के सिवा
+      en: except Kalidasa
+      source: speijer §183
+  sources: [speijer §183, kashika 2.3.29]
+
+- id: anyatra.ind
+  means:
+    hi: के सिवा
+    en: except
+  position: before
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके सिवा?
+        en: except what?
+      required: true
+      status: rule
+  examples:
+    - sa: अन्यत्रान्नात्
+      hi: अन्न के सिवा
+      en: except in food
+      source: speijer §183
+  sources: [speijer §183]
+
+- id: ArAt.ind
+  means:
+    hi: के पास; से दूर
+    en: near; far from
+  position: any
+  rules: ["2.3.29"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसके, किससे?
+        en: near or far from what?
+      required: true
+      status: rule
+  examples:
+    - sa: आराद् देवदत्तात्
+      hi: देवदत्त के पास (या दूर)
+      en: near (or far from) Devadatta
+      source: kashika 2.3.29
+  sources: [kashika 2.3.29]
+
+- id: apa.ind
+  means:
+    hi: को छोड़कर
+    en: except, outside of
+  position: before
+  rules: ["2.3.10"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किसको छोड़कर?
+        en: except what?
+      required: true
+      status: rule
+  examples:
+    - sa: अप त्रिगर्तेभ्यो वृष्टो देवः
+      hi: त्रिगर्त को छोड़कर वर्षा हुई
+      en: it rained except in Trigarta
+      source: kashika 2.3.10
+  sources: [kashika 2.3.10]
+
+- id: upari.ind
+  same: [uparizwAt.ind]
+  means:
+    hi: के ऊपर; के बाद; के बारे में
+    en: above, on; after; about
+  position: after
+  rules: ["2.3.30"]
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके ऊपर?
+        en: above what?
+      required: true
+      status: rule
+    - role: place
+      cases: [7, 5, 2]
+      ask:
+        hi: किसके ऊपर?
+        en: above what?
+      status: attested
+  examples:
+    - sa: गतम् उपरि घनानाम्
+      hi: बादलों के ऊपर जाना
+      en: going above the clouds
+      source: apte §112
+  sources: [apte §112, speijer §171, speijer §172]
+
+- id: aDas.ind
+  same: [aDastAt.ind]
+  means:
+    hi: के नीचे
+    en: under
+  position: after
+  rules: ["2.3.30"]
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके नीचे?
+        en: under what?
+      required: true
+      status: rule
+    - role: place
+      cases: [5]
+      ask:
+        hi: किसके नीचे?
+        en: under what?
+      status: attested
+  examples:
+    - sa: तरूणाम् अधः
+      hi: पेड़ों के नीचे
+      en: under the trees
+      source: apte §112
+  sources: [apte §112, speijer §163]
+
+- id: puras.ind
+  same: [puratas.ind, purastAt.ind, agre.ind, agratas.ind]
+  means:
+    hi: के सामने, के आगे
+    en: in front of, in the presence of
+  position: after
+  rules: ["2.3.30"]
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके सामने?
+        en: in front of whom?
+      required: true
+      status: rule
+  examples:
+    - sa: पितुः पुरः
+      hi: पिता के सामने
+      en: before his father
+      source: apte §112
+  sources: [apte §112, speijer §176]
+
+- id: paScAt.ind
+  means:
+    hi: के पीछे, के बाद
+    en: behind, after
+  position: after
+  rules: ["2.3.30"]
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके पीछे?
+        en: behind whom?
+      required: true
+      status: rule
+  examples:
+    - sa: मम पश्चात्
+      hi: मेरे पीछे
+      en: after me
+      source: speijer §175
+  sources: [speijer §175, apte §112]
+
+- id: pfzWatas.ind
+  same: [parokzam.ind]
+  means:
+    hi: की पीठ पीछे
+    en: behind the back of
+  position: after
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसकी?
+        en: whose?
+      required: true
+      status: rule
+  examples:
+    - sa: पुत्रस्य परोक्षम्
+      hi: पुत्र की पीठ पीछे
+      en: without her son's knowledge
+      source: speijer §177
+  sources: [speijer §177]
+
+- id: samakzam.ind
+  same: [pratyakzam.ind]
+  means:
+    hi: के सामने
+    en: in the sight of
+  position: after
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके सामने?
+        en: in whose sight?
+      required: true
+      status: rule
+  examples:
+    - sa: राज्ञः समक्षम्
+      hi: राजा के सामने
+      en: in the king's presence
+      source: apte §116
+  sources: [apte §116, speijer §177]
+
+- id: dakziRatas.ind
+  same: [uttaratas.ind]
+  means:
+    hi: के दक्षिण में; के उत्तर में
+    en: to the south of; to the north of
+  position: after
+  rules: ["2.3.30"]
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके?
+        en: of what?
+      required: true
+      status: rule
+  examples:
+    - sa: ग्रामस्य दक्षिणतः
+      hi: गाँव के दक्षिण में
+      en: to the south of the village
+      source: kashika 2.3.30
+  sources: [kashika 2.3.30]
+
+- id: samIpe.ind
+  same: [samIpam.ind, antike.ind, antikam.ind, sakASe.ind, sakASam.ind, saMniDO.ind, pArSve.ind, nikawe.ind, samIpa.n,
+    nikawa.n]
+  means:
+    hi: के पास
+    en: near, to (a person)
+  position: after
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके पास?
+        en: near whom, to whom?
+      required: true
+      status: rule
+      note:
+        hi: समीपम् = पास तक, समीपे = पास में
+        en: samīpam is “to the side of”, samīpe is “at the side of”
+  sources: [speijer §188, apte §112]
+
+- id: sakASAt.ind
+  same: [antikAt.ind]
+  means:
+    hi: (किसी व्यक्ति) से, के पास से
+    en: from (a person)
+  position: after
+  frames:
+    - role: source
+      cases: [6]
+      ask: from_whom
+      required: true
+      status: rule
+  sources: [speijer §189]
+
+- id: dUram.ind
+  same: [dUrAt.ind, dUre.ind, dUreRa.ind]
+  means:
+    hi: से दूर
+    en: far from
+  position: any
+  rules: ["2.3.34", "2.3.35"]
+  frames:
+    - role: source
+      cases: [6, 5]
+      ask: from_what
+      required: true
+      status: rule
+  examples:
+    - sa: वनस्य दूरे
+      hi: वन से दूर
+      en: far from the forest
+      source: kaumudi 2.3.36
+  sources: [kaumudi 2.3.36, kashika 2.3.34]
+
+- id: maDye.ind
+  same: [antare.ind, maDyAt.ind]
+  means:
+    hi: के बीच में, में से
+    en: in the middle of, among
+  position: after
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किनके बीच?
+        en: among whom?
+      required: true
+      status: rule
+  examples:
+    - sa: एतेषां मध्ये केचित्
+      hi: इनमें से कुछ
+      en: some of these
+      source: apte §104
+  sources: [apte §104, speijer §190, speijer §191]
+
+- id: pAre.ind
+  means:
+    hi: के पार
+    en: on the far side of
+  position: any
+  frames:
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके पार?
+        en: beyond what?
+      required: true
+      status: rule
+  examples:
+    - sa: गङ्गायाः पारे
+      hi: गंगा के पार
+      en: on the far side of the Ganga
+      source: kale §862
+  sources: [kale §862]
+
+- id: kfte.ind
+  means:
+    hi: के लिए, की ख़ातिर
+    en: for the sake of
+  position: after
+  frames:
+    - role: other
+      cases: [6]
+      ask: for_whom
+      required: true
+      status: rule
+  examples:
+    - sa: अमीषां प्राणानां कृते
+      hi: इन प्राणों के लिए
+      en: for the sake of this life
+      source: apte §116
+  sources: [apte §116, speijer §193]
+
+- id: hetos.ind
+  means:
+    hi: के कारण
+    en: because of
+  position: after
+  rules: ["2.3.26", "2.3.27"]
+  frames:
+    - role: other
+      cases: [6]
+      ask:
+        hi: किसके कारण?
+        en: because of what?
+      required: true
+      status: rule
+  examples:
+    - sa: अल्पस्य हेतोः
+      hi: थोड़े के लिए
+      en: for a trifle
+      source: speijer §193
+  sources: [speijer §193, kaumudi 2.3.27]
+
+- id: arTam.ind
+  same: [arTAya.ind, arTe.ind]
+  means:
+    hi: के लिए
+    en: for
+  position: after
+  frames:
+    - role: other
+      cases: [6]
+      ask: for_what
+      status: rule
+      note:
+        hi: 'प्रायः समास में: जलार्थम् = जल के लिए'
+        en: 'almost always compounded: jalārtham, for water'
+  sources: [speijer §193]
+
+- id: nimittam.ind
+  same: [nimittena.ind, kAraRAt.ind]
+  means:
+    hi: के कारण
+    en: because of
+  position: after
+  frames:
+    - role: other
+      cases: [6]
+      ask:
+        hi: किसके कारण?
+        en: because of whom?
+      required: true
+      status: rule
+  examples:
+    - sa: तव कारणात्
+      hi: तुम्हारे कारण
+      en: for your sake
+      source: speijer §193
+  sources: [speijer §193]
+
+- id: vaSAt.ind
+  same: [balAt.ind, dvAreRa.ind, muKena.ind, anusAreRa.ind]
+  means:
+    hi: के वश से; के द्वारा; के अनुसार
+    en: by force of; by means of; according to
+  position: after
+  frames:
+    - role: other
+      cases: [6]
+      ask:
+        hi: किसके?
+        en: of what?
+      status: rule
+      note:
+        hi: 'प्रायः समास में: स्वमत्यनुसारेण = अपनी समझ के अनुसार'
+        en: 'mostly compounded: svamatyanusāreṇa, in my opinion'
+  sources: [speijer §195, speijer §196]
+
+- id: dvis.ind
+  same: [tris.ind]
+  means:
+    hi: (दिन आदि में) दो बार, तीन बार
+    en: twice, thrice (in a time)
+  position: any
+  rules: ["2.3.64"]
+  frames:
+    - role: other
+      cases: [6]
+      ask:
+        hi: कितने समय में?
+        en: in what time?
+      status: rule
+  examples:
+    - sa: द्विर् अह्नः
+      hi: दिन में दो बार
+      en: twice a day
+      source: apte §114
+  sources: [apte §114, kashika 2.3.64]
+
+- id: antar.ind
+  means:
+    hi: के भीतर
+    en: inside
+  position: before
+  frames:
+    - role: place
+      cases: [7]
+      ask:
+        hi: किसके भीतर?
+        en: inside what?
+      required: true
+      status: rule
+    - role: place
+      cases: [6]
+      ask:
+        hi: किसके भीतर?
+        en: inside what?
+      status: attested
+  sources: [speijer §165]
+
+- id: aDi.ind
+  means:
+    hi: के अधीन; का स्वामी
+    en: under the rule of; ruling
+  position: any
+  rules: ["1.4.97", "2.3.9"]
+  frames:
+    - role: place
+      cases: [7]
+      ask:
+        hi: किसके, किन पर?
+        en: under whom, over whom?
+      required: true
+      status: rule
+      note:
+        hi: स्वामी या शासित, दोनों में से कोई एक सप्तमी में
+        en: either the ruler or the ruled takes the locative
+  examples:
+    - sa: अधि ब्रह्मदत्ते पञ्चालाः
+      hi: पाञ्चाल ब्रह्मदत्त के अधीन हैं
+      en: the Panchalas are under Brahmadatta
+      source: kashika 2.3.9
+  sources: [kashika 1.4.97, kashika 2.3.9]

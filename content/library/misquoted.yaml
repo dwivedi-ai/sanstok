@@ -1,0 +1,644 @@
+# Sayings that are often misquoted or credited to the wrong book. `use` says how to quote them safely.
+# `check: checked` = the wording was found at `source`; unchecked = no old text with this wording was found.
+
+- id: janani-janmabhumih
+  text: जननी जन्मभूमिश्च स्वर्गादपि गरीयसी
+  literal:
+    hi: माता और जन्मभूमि स्वर्ग से भी बढ़कर हैं
+    en: Mother and native land are greater than heaven
+  meaning:
+    hi: अपनी माँ और अपनी मिट्टी से बढ़कर कुछ नहीं
+    en: Nothing is dearer than one's mother and one's native soil
+  use:
+    hi: '"एक प्रसिद्ध उक्ति है" लिखिए; "वाल्मीकि" या "राम ने कहा" मत लिखिए'
+    en: Write "a well-known saying", not "Vālmīki" or "Rāma said"
+  readers: wide
+  tags: [misquoted, homeland, speech]
+  source:
+    id: vacaspatya
+    where: entry जन्मभूमि, as a floating verse
+    url: https://sa.wikisource.org/wiki/वाचस्पत्यम्/ज
+  check: checked
+  correction:
+    verdict: untraced
+    belief:
+      hi: यह वाल्मीकि रामायण में राम का वचन है
+      en: Rāma says it in Vālmīki's Rāmāyaṇa
+    facts:
+      hi: रामायण के समीक्षित पाठ में यह पंक्ति नहीं है। कहा जाता है कि 1930 के मद्रास के एक संस्करण में है, पर वहाँ भी वक्ता भरद्वाज हैं, राम नहीं; वह संस्करण हमने नहीं देखा। उन्नीसवीं सदी का वाचस्पत्य कोश इसे बिना किसी ग्रंथ के नाम के उद्धृत करता है
+      en: The line is not in the critical text of the Rāmāyaṇa. A Madras edition of 1930 is reported to have it, spoken by Bharadvāja and not by Rāma; we have not seen that edition. The nineteenth-century dictionary Vācaspatya quotes it without naming a text
+
+- id: sarve-bhavantu
+  text: सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः । सर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत्
+  literal:
+    hi: सब सुखी हों, सब नीरोग हों, सब भला देखें, किसी के हिस्से दुख न आए
+    en: May all be happy, may all be free of illness, may all see good, may no one have a share of sorrow
+  meaning:
+    hi: सबके कल्याण की प्रार्थना
+    en: A prayer for the good of all
+  use:
+    hi: '"एक पारंपरिक प्रार्थना" लिखिए; "उपनिषद" मत लिखिए'
+    en: Write "a traditional prayer"; do not write "Upaniṣad"
+  readers: wide
+  tags: [misquoted, blessing, speech, letter]
+  check: unchecked
+  correction:
+    verdict: untraced
+    belief:
+      hi: यह उपनिषद का मंत्र है
+      en: It is a mantra from an Upaniṣad
+    facts:
+      hi: 'जिन उपनिषदों और पुराणों में खोजा गया, उनमें नहीं मिली। इससे बहुत मिलती-जुलती पंक्ति बौद्ध ग्रंथ महामन्त्रानुसारिणी में है: "सर्वे वै सुखिनः सन्तु सर्वे सन्तु निरामयाः"'
+      en: 'It was not found in the Upaniṣads and Purāṇas searched. A very close wording stands in a Buddhist text, the Mahāmantrānusāriṇī: sarve vai sukhinaḥ santu sarve santu nirāmayāḥ'
+
+- id: vasudhaiva-kutumbakam
+  text: वसुधैव कुटुम्बकम्
+  literal:
+    hi: पृथ्वी ही परिवार है
+    en: The earth itself is a family
+  meaning:
+    hi: सारी दुनिया अपनी है
+    en: The whole world is one's own kin
+  use:
+    hi: जिस ग्रंथ का पाठ लिखें, उसी का नाम दें; दोनों की पहली पंक्तियाँ मिलाइए मत
+    en: Name the text whose wording you use, and do not mix the two first lines
+  readers: wide
+  tags: [misquoted, society, speech]
+  source:
+    id: mahopanisad
+    where: '6.71'
+    url: https://sa.wikisource.org/wiki/महोपनिषत्
+  check: checked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह वेद का वचन है
+      en: It comes from the Veda
+    facts:
+      hi: 'ऋग्वेद में यह नहीं है। पंक्ति महोपनिषद् 6.71 में है, जो बहुत बाद का ग्रंथ है: "अयं बन्धुरयं नेति गणना लघुचेतसाम्"। लघुयोगवासिष्ठ और पंचतंत्र 5.37 में भी है। हितोपदेश 1.71 में आरंभ दूसरा है, "अयं निजः परो वेति", और वहाँ इसे एक धूर्त सियार भरोसा जीतने के लिए कहता है'
+      en: It is not in the Ṛgveda. The line is in Mahopaniṣad 6.71, a much later text, which begins ayaṃ bandhur ayaṃ neti; it is also in the Laghuyogavāsiṣṭha and in Pañcatantra 5.37. Hitopadeśa 1.71 begins differently, ayaṃ nijaḥ paro veti, and there a cunning jackal says it to win trust
+    instead:
+      sa: उदारचरितानां तु वसुधैव कुटुम्बकम्
+      hi: उदार मनवालों के लिए तो पृथ्वी ही परिवार है
+      en: for the great-hearted the earth itself is a family
+      source:
+        id: hitopadesa
+        where: '1.71'
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+
+- id: ahimsa-paramo-dharmah
+  text: अहिंसा परमो धर्मः धर्महिंसा तथैव च
+  literal:
+    hi: अहिंसा परम धर्म है, और धर्म के लिए हिंसा भी वैसी ही
+    en: Non-violence is the highest dharma, and so is violence for dharma
+  meaning:
+    hi: पहला आधा भाग पुराना है, दूसरा जोड़ा हुआ
+    en: The first half is old; the second has been added
+  use:
+    hi: केवल पहला आधा लिखिए, या महाभारत 13.117.37 की असली पंक्ति
+    en: Quote only the first half, or the real line of Mahābhārata 13.117.37
+  readers: wide
+  tags: [misquoted, duty, speech]
+  check: unchecked
+  correction:
+    verdict: altered
+    belief:
+      hi: यह महाभारत या गीता का एक पूरा श्लोकार्ध है
+      en: It is one half-verse of the Mahābhārata or the Gītā
+    facts:
+      hi: '"अहिंसा परमो धर्मः" महाभारत में कई जगह है, जैसे 1.11.12, 3.198.69 और 13.117.37। "धर्महिंसा तथैव च" समीक्षित पाठ में कहीं नहीं मिली, और यह पहले आधे का अर्थ ही उलट देती है'
+      en: ahiṃsā paramo dharmaḥ stands in several places of the Mahābhārata, such as 1.11.12, 3.198.69 and 13.117.37. dharmahiṃsā tathaiva ca is nowhere in the critical text, and it reverses the sense of the first half
+    instead:
+      sa: अहिंसा परमो धर्मस्तथाहिंसा परो दमः
+      hi: अहिंसा परम धर्म है, और अहिंसा ही परम संयम है
+      en: Non-violence is the highest dharma, and non-violence is the highest self-control
+      source:
+        id: mahabharata
+        where: 13.117.37
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1797-MBh, 13, 117-9387.conllu
+
+- id: kshama-virasya
+  text: क्षमा वीरस्य भूषणम्
+  literal:
+    hi: क्षमा वीर का गहना है
+    en: Forgiveness is the ornament of the brave
+  meaning:
+    hi: क्षमा करना कमज़ोरी नहीं, वीरता है
+    en: To forgive is strength and not weakness
+  use:
+    hi: महाभारत की पंक्ति "क्षमा गुणवतां बलम्" लिखिए
+    en: Use the Mahābhārata's kṣamā guṇavatāṃ balam
+  readers: wide
+  tags: [misquoted, character, courage]
+  check: unchecked
+  correction:
+    verdict: untraced
+    belief:
+      hi: यह प्राचीन सूक्ति है
+      en: It is an old maxim
+    facts:
+      hi: 'खोजे गए ग्रंथों में इस रूप में नहीं मिली। हितोपदेश 2.171 तो इससे अलग कहता है: शत्रु और मित्र दोनों को क्षमा करना संन्यासियों का ही गहना है, राजा का दोष है'
+      en: 'It was not found in this form in the texts searched. Hitopadeśa 2.171 says something different: to forgive foe and friend alike is the ornament of ascetics only, and in kings a fault'
+    instead:
+      sa: क्षमा गुणवतां बलम्
+      hi: क्षमा गुणवानों का बल है
+      en: Forgiveness is the strength of the virtuous
+      source:
+        id: mahabharata
+        where: 5.34.72
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0697-MBh, 5, 34-5710.conllu
+
+- id: paropakarah-punyaya
+  text: अष्टादशपुराणेषु व्यासस्य वचनद्वयम् । परोपकारः पुण्याय पापाय परपीडनम्
+  literal:
+    hi: 'अठारह पुराणों में व्यास के दो ही वचन हैं: परोपकार से पुण्य होता है, दूसरे को सताने से पाप'
+    en: 'In the eighteen Purāṇas Vyāsa says two things: helping others is merit, hurting others is sin'
+  meaning:
+    hi: भलाई करना ही पुण्य है
+    en: Doing good to others is what merit means
+  use:
+    hi: केवल दूसरी पंक्ति लिखिए और पंचतंत्र का नाम दीजिए
+    en: Quote only the second line, and name the Pañcatantra
+  readers: wide
+  tags: [misquoted, duty, society]
+  check: unchecked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह व्यास का अपना वचन है
+      en: These are Vyāsa's own words
+    facts:
+      hi: दूसरी पंक्ति पंचतंत्र 3.103 में है, और स्कन्दपुराण (ब्रह्मखण्ड, धर्मारण्य 36.72) में भी। "अठारह पुराणों में" वाली भूमिका बाद के सुभाषित-संग्रहों में मिलती है; पूरा श्लोक किसी पुराण में नहीं मिला
+      en: The second line is in Pañcatantra 3.103, and also in the Skandapurāṇa (Brahmakhaṇḍa, Dharmāraṇya 36.72). The opening about the eighteen Purāṇas is found in later anthologies; the whole verse was not found in any Purāṇa
+    instead:
+      sa: परोपकारः पुण्याय पापाय परपीडनम्
+      hi: परोपकार से पुण्य होता है, दूसरे को सताने से पाप
+      en: Helping others is merit, hurting others is sin
+      source:
+        id: pancatantra
+        where: '3.103'
+        url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०४ख
+
+- id: tvameva-mata
+  text: त्वमेव माता च पिता त्वमेव
+  literal:
+    hi: तुम ही माता हो और पिता भी तुम ही
+    en: You alone are mother, and father too are you
+  meaning:
+    hi: भगवान ही सब कुछ हैं
+    en: God is everything to the one who prays
+  use:
+    hi: '"एक पारंपरिक स्तुति" या "पाण्डवगीता" लिखिए; "गीता" मत लिखिए'
+    en: Write "a traditional hymn" or "Pāṇḍavagītā", not "Gītā"
+  readers: wide
+  tags: [misquoted, prayer]
+  source:
+    id: pandavagita
+    where: verse of Gāndhārī
+    url: https://sa.wikisource.org/wiki/पाण्डवगीता
+  check: checked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह गीता या वेद में है
+      en: It is in the Gītā or the Veda
+    facts:
+      hi: भगवद्गीता में नहीं है। पाण्डवगीता नाम के स्तुति-संग्रह में गांधारी यह कहती हैं। यही पहली पंक्ति रामानुज के शरणागतिगद्य में और स्कन्दपुराण और गर्गसंहिता की स्तुतियों में भी मिलती है, इसलिए इसका कोई एक रचयिता नहीं बताया जा सकता
+      en: It is not in the Bhagavadgītā. In the collection of hymns called Pāṇḍavagītā Gāndhārī says it. The same first line is also in Rāmānuja's Śaraṇāgatigadya and in hymns of the Skandapurāṇa and the Gargasaṃhitā, so no single author can be named
+
+- id: sa-vidya-ya
+  text: सा विद्या या विमुक्तये
+  literal:
+    hi: विद्या वही जो मुक्त करे
+    en: That is knowledge which sets free
+  meaning:
+    hi: शिक्षा का लक्ष्य मुक्ति है
+    en: The aim of learning is freedom
+  use:
+    hi: विष्णुपुराण का नाम दीजिए
+    en: Name the Viṣṇupurāṇa
+  readers: wide
+  tags: [misquoted, learning, teaching]
+  source:
+    id: visnupurana
+    where: 1.19.41
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Viṣṇupurāṇa/Viṣṇupurāṇa-0018-ViPur, 1, 19-8458.conllu
+  check: checked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह उपनिषद का वाक्य है
+      en: It is from an Upaniṣad
+    facts:
+      hi: यह विष्णुपुराण 1.19.41 है, जहाँ प्रह्लाद यह कहते हैं
+      en: It is Viṣṇupurāṇa 1.19.41, where Prahlāda says it
+    instead:
+      sa: तत्कर्म यन्न बन्धाय सा विद्या या विमुक्तये
+      hi: कर्म वही जो बाँधे नहीं, विद्या वही जो मुक्त करे
+      en: That is action which does not bind; that is knowledge which sets free
+      source:
+        id: visnupurana
+        where: 1.19.41
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Viṣṇupurāṇa/Viṣṇupurāṇa-0018-ViPur, 1, 19-8458.conllu
+
+- id: ati-sarvatra
+  text: अति सर्वत्र वर्जयेत्
+  literal:
+    hi: अति को हर जगह छोड़ दे
+    en: Avoid excess everywhere
+  meaning:
+    hi: किसी भी चीज़ की अति बुरी है
+    en: Too much of anything is bad
+  use:
+    hi: '"चाणक्यनीति" लिखना ठीक है'
+    en: '"Cāṇakyanīti" is fair'
+  readers: wide
+  tags: [misquoted, wisdom, advice]
+  source:
+    id: canakyaniti
+    where: '3.12'
+    url: https://sa.wikisource.org/wiki/चाणक्यनीतिशाखासम्प्रदायः/वृद्धचाणक्यः_(Textus_Ornatior)
+  check: checked
+  correction:
+    verdict: real
+    belief:
+      hi: किसी अनजान की उक्ति है
+      en: A saying of no known source
+    facts:
+      hi: 'चाणक्यनीति 3.12 के श्लोक का अंत है: अति दान से बलि बँधे, इसलिए अति हर जगह छोड़ दे। पाठ अलग-अलग संस्करणों में बदलता है'
+      en: 'It closes Cāṇakyanīti 3.12: Bali was bound because he gave too much, so avoid excess everywhere. The wording varies between editions'
+
+- id: virabhogya-vasundhara
+  text: वीरभोग्या वसुन्धरा
+  literal:
+    hi: पृथ्वी वीरों के भोगने की है
+    en: The earth is for the brave to enjoy
+  meaning:
+    hi: साहसी को ही संसार मिलता है
+    en: The world belongs to the bold
+  use:
+    hi: '"एक पारंपरिक उक्ति" लिखिए; याद रहे कि यह विजय की प्रशंसा है'
+    en: Write "a traditional saying", and remember that it praises conquest
+  readers: wide
+  tags: [misquoted, courage]
+  check: unchecked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह गीता में है
+      en: It is in the Gītā
+    facts:
+      hi: गीता में नहीं है। सुभाषित-संग्रहों के एक श्लोक का अंतिम चरण है, जो कहता है कि राज्य विरासत से नहीं मिलता
+      en: It is not in the Gītā. It is the last quarter of a verse in the anthologies which says that kingship is not inherited
+
+- id: vinashakale
+  text: विनाशकाले विपरीतबुद्धिः
+  literal:
+    hi: विनाश के समय उलटी बुद्धि
+    en: At the time of ruin, a perverse mind
+  meaning:
+    hi: बुरे दिन आते हैं तो समझ उलट जाती है
+    en: When ruin is near, judgement turns the wrong way
+  use:
+    hi: '"लोकोक्ति" लिखिए, या हितोपदेश की पंक्ति'
+    en: Write "a proverb", or use the Hitopadeśa line
+  readers: wide
+  tags: [misquoted, wisdom, failure]
+  source:
+    id: dvatrimsatputtalika
+    where: story 3, verse 57
+    url: https://sa.wikisource.org/wiki/द्वात्रिंशत्पुत्तलिकासिंहासनम्/०३
+  check: checked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह चाणक्य का मूल वचन है
+      en: It is Cāṇakya's own line
+    facts:
+      hi: यह सोने के हिरन वाले श्लोक का अंतिम भाग है। श्लोक द्वात्रिंशत्पुत्तलिका (सिंहासन बत्तीसी) की तीसरी कथा और बाद की चाणक्यनीति में है, और टीकाकार इसे लोकोक्ति की तरह उद्धृत करते हैं। वही बात हितोपदेश 1.28 में भी है
+      en: It ends a verse about the golden deer. The verse is in the third story of the Dvātriṃśatputtalikā and in late versions of the Cāṇakyanīti, and commentators quote the line as a proverb. Hitopadeśa 1.28 says the same
+    instead:
+      sa: प्रायः समापन्नविपत्तिकाले धियोऽपि पुंसां मलिना भवन्ति
+      hi: विपत्ति का समय आने पर प्रायः मनुष्यों की बुद्धि भी मैली हो जाती है
+      en: when disaster is near, even people's minds mostly grow clouded
+      source:
+        id: hitopadesa
+        where: '1.28'
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+
+- id: shathe-shathyam
+  text: शठे शाठ्यं समाचरेत्
+  literal:
+    hi: धूर्त के साथ धूर्तता करे
+    en: With a rogue, act like a rogue
+  meaning:
+    hi: जैसे को तैसा
+    en: Tit for tat
+  use:
+    hi: विदुर की पंक्ति लिखिए, जो सज्जन के साथ सज्जनता भी कहती है
+    en: Quote Vidura, who also says to meet the good with goodness
+  readers: wide
+  tags: [misquoted, wisdom, character]
+  source:
+    id: sabdakalpadruma
+    where: entry शाठ्य, no text named
+    url: https://sa.wikisource.org/wiki/शब्दकल्पद्रुमः/शव
+  check: checked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह चाणक्य या विदुर का वचन है
+      en: It is by Cāṇakya or Vidura
+    facts:
+      hi: शब्दकल्पद्रुम कोश इसे बिना स्पष्ट स्रोत के उद्धृत करता है। महाभारत में विदुर की असली पंक्ति दोनों ओर की बात कहती है
+      en: The dictionary Śabdakalpadruma quotes it without a clear source. Vidura's real line in the Mahābhārata speaks of both sides
+    instead:
+      sa: मायाचारो मायया वर्तितव्यः साध्वाचारः साधुना प्रत्युदेयः
+      hi: छल करनेवाले से छल से निपटे, सज्जन से सज्जनता से मिले
+      en: meet the deceiver with deceit, the good with good
+      source:
+        id: mahabharata
+        where: 5.37.7
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0700-MBh, 5, 37-5713.conllu
+
+- id: shubhasya-shighram
+  text: शुभस्य शीघ्रमशुभस्य कालहरणम्
+  literal:
+    hi: शुभ काम जल्दी, अशुभ को टालना
+    en: Good quickly, bad by delay
+  meaning:
+    hi: भला तुरंत करो, बुरा टालते रहो
+    en: Do good at once and keep putting off the bad
+  use:
+    hi: '"लोकोक्ति" लिखिए, या कथासरित्सागर की पंक्ति'
+    en: Write "a popular saying", or use the Kathāsaritsāgara line
+  readers: wide
+  tags: [misquoted, time, advice]
+  check: unchecked
+  correction:
+    verdict: untraced
+    belief:
+      hi: यह प्राचीन सूक्ति है
+      en: It is an old maxim
+    facts:
+      hi: इस रूप में किसी पुराने ग्रंथ में नहीं मिली। दूसरे आधे भाग का पुराना रूप कथासरित्सागर 6.5.75 में है
+      en: It was not found in this form in an old text. An old parallel to its second half is Kathāsaritsāgara 6.5.75
+    instead:
+      sa: प्रायोऽशुभस्य कार्यस्य कालहारः प्रतिक्रिया
+      hi: अशुभ काम का उपाय प्रायः देर कर देना है
+      en: for a bad business, delay is mostly the remedy
+      source:
+        id: kathasaritsagara
+        where: 6.5.75
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kathāsaritsāgara/Kathāsaritsāgara-0030-KSS, 6, 5-17499.conllu
+
+- id: sanghe-shaktih
+  text: संघे शक्तिः कलौ युगे
+  literal:
+    hi: कलियुग में शक्ति संघ में है
+    en: In the Kali age strength is in union
+  meaning:
+    hi: एकता में बल है
+    en: Unity is strength
+  use:
+    hi: हितोपदेश की पंक्ति लिखिए
+    en: Use the Hitopadeśa line
+  readers: wide
+  tags: [misquoted, society, speech]
+  check: unchecked
+  correction:
+    verdict: untraced
+    belief:
+      hi: यह किसी पुराण का वचन है
+      en: It comes from a Purāṇa
+    facts:
+      hi: केवल एक बाद के ग्रंथ में, बिना स्रोत के उद्धरण के रूप में मिली
+      en: It was found only as a quotation without a source in a late treatise
+    instead:
+      sa: संहतिः श्रेयसी पुंसाम्
+      hi: मनुष्यों के लिए एकता ही भली है
+      en: union is best for people
+      source:
+        id: hitopadesa
+        where: '1.36'
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+
+- id: lokah-samastah
+  text: लोकाः समस्ताः सुखिनो भवन्तु
+  literal:
+    hi: सारे लोक सुखी हों
+    en: May all the worlds be happy
+  meaning:
+    hi: सबका भला हो
+    en: May everyone be well
+  use:
+    hi: '"एक पारंपरिक आशीर्वाद" लिखिए'
+    en: Write "a traditional blessing"
+  readers: wide
+  tags: [misquoted, blessing, speech]
+  check: unchecked
+  correction:
+    verdict: untraced
+    belief:
+      hi: यह ऋग्वेद का मंत्र है
+      en: It is a mantra of the Ṛgveda
+    facts:
+      hi: ऋग्वेद में नहीं है। बाद के पूजा-ग्रंथों में आशीर्वाद के रूप में मिलती है
+      en: It is not in the Ṛgveda. Late ritual texts have it as a blessing
+
+- id: bahujanahitaya
+  text: बहुजनहिताय बहुजनसुखाय
+  literal:
+    hi: बहुत लोगों के हित के लिए, बहुत लोगों के सुख के लिए
+    en: For the good of many people, for the happiness of many people
+  meaning:
+    hi: काम ऐसा हो जो बहुतों का भला करे
+    en: Work for the good of the many
+  use:
+    hi: इसे बौद्ध ग्रंथों का वचन बताइए
+    en: Credit it to the Buddhist texts
+  readers: wide
+  tags: [misquoted, society, speech]
+  source:
+    id: lalitavistara
+    where: chapter 1
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Lalitavistara/Lalitavistara-0000-LalVis, 1-11662.conllu
+  check: checked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह एक सामान्य हिंदू आदर्श-वाक्य है
+      en: It is a general Hindu motto
+    facts:
+      hi: यह बौद्ध सूत्रों का बार-बार आनेवाला वाक्यांश है
+      en: It is a set phrase of the Buddhist sūtras
+
+- id: krnvanto-vishvam
+  text: कृण्वन्तो विश्वमार्यम्
+  literal:
+    hi: सबको आर्य बनाते हुए
+    en: making everything noble
+  meaning:
+    hi: आज इसे "सारे संसार को श्रेष्ठ बनाओ" के अर्थ में लिखते हैं
+    en: Today it is used to mean "make the whole world noble"
+  use:
+    hi: ऋग्वेद का नाम दें तो यह भी बताएँ कि नारे का अर्थ आधुनिक है
+    en: If you name the Ṛgveda, say that the slogan's sense is modern
+  readers: wide
+  tags: [misquoted, society]
+  source:
+    id: rgveda
+    where: 9.63.5
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0785-ṚV, 9, 63-11033.conllu
+  check: checked
+  correction:
+    verdict: altered
+    belief:
+      hi: वेद मनुष्यों से कहता है कि संसार को श्रेष्ठ बनाओ
+      en: The Veda tells people to make the world noble
+    facts:
+      hi: शब्द ऋग्वेद 9.63.5 के हैं, पर वहाँ कर्ता सोम की बूँदें हैं जो इंद्र को बढ़ाती हैं, मनुष्य नहीं; और यह आदेश नहीं है
+      en: The words are in Ṛgveda 9.63.5, but there the subject is the drops of Soma that strengthen Indra, not people, and it is not a command
+
+- id: gate-shokah
+  text: गते शोको न कर्तव्यो भविष्यं नैव चिन्तयेत्
+  literal:
+    hi: बीते का शोक न करे, आनेवाले की चिंता न करे
+    en: Do not grieve for what is gone; do not worry about what is to come
+  meaning:
+    hi: आज में जियो
+    en: Live in the present
+  use:
+    hi: '"चाणक्यनीति" लिखिए'
+    en: Write "Cāṇakyanīti"
+  readers: wide
+  tags: [misquoted, time, consolation]
+  source:
+    id: canakyaniti
+    where: '13.2'
+    url: https://sa.wikisource.org/wiki/चाणक्यनीतिदर्पणः
+  check: checked
+  correction:
+    verdict: real
+    belief:
+      hi: किसी अनजान की उक्ति है
+      en: A saying of no known source
+    facts:
+      hi: चाणक्यनीति 13.2 में है
+      en: It is in Cāṇakyanīti 13.2
+
+- id: kshanashah-kanashah
+  text: क्षणशः कणशश्चैव विद्यामर्थं च साधयेत्
+  literal:
+    hi: क्षण-क्षण करके विद्या और कण-कण करके धन जुटाए
+    en: Gather learning moment by moment and wealth grain by grain
+  meaning:
+    hi: थोड़ा-थोड़ा ही बड़ा बनता है
+    en: Small amounts add up
+  use:
+    hi: '"शुक्रनीति" लिखिए'
+    en: Write "Śukranīti"
+  readers: wide
+  tags: [misquoted, learning, effort]
+  source:
+    id: sukraniti
+    where: 3 (verse 119 of the page Śukranītisāra)
+    url: https://sa.wikisource.org/wiki/शुक्रनीतिसारः
+  check: checked
+  correction:
+    verdict: real
+    belief:
+      hi: किसी अनजान की उक्ति है
+      en: A saying of no known source
+    facts:
+      hi: शुक्रनीति के तीसरे अध्याय में है
+      en: It is in chapter 3 of the Śukranīti
+
+- id: na-bhuto-na
+  text: न भूतो न भविष्यति
+  literal:
+    hi: न हुआ है न होगा
+    en: There has not been and will not be
+  meaning:
+    hi: अनोखा, जैसा कभी न हुआ
+    en: Without equal, past or future
+  use:
+    hi: बेझिझक लिखिए; स्त्रीलिंग के लिए "न भूता", नपुंसक के लिए "न भूतम्"
+    en: Use it freely; feminine na bhūtā, neuter na bhūtam
+  readers: wide
+  tags: [misquoted, praise]
+  source:
+    id: mahabharata
+    where: 1.150.16
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0149-MBh, 1, 150-3124.conllu
+  check: checked
+  correction:
+    verdict: real
+    belief:
+      hi: यह आधुनिक प्रशंसा-वाक्य है
+      en: It is a modern formula of praise
+    facts:
+      hi: पुराना और बहुत चलनेवाला वाक्यांश है, जैसे महाभारत 1.150.16 और हितोपदेश 3.103 में
+      en: It is old and common, for example in Mahābhārata 1.150.16 and Hitopadeśa 3.103
+
+- id: mahajano-yena
+  text: महाजनो येन गतः स पन्थाः
+  literal:
+    hi: जिस राह से महाजन गया वही राह है
+    en: The path is the one by which the great have gone
+  meaning:
+    hi: बड़ों की राह पर चलो
+    en: Follow the great
+  use:
+    hi: '"गरुडपुराण 1.109.51" या "महाभारत के प्रचलित पाठ में" लिखिए'
+    en: Write "Garuḍapurāṇa 1.109.51" or "in the common text of the Mahābhārata"
+  readers: wide
+  tags: [misquoted, tradition, wisdom]
+  source:
+    id: garudapurana
+    where: 1.109.51
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Garuḍapurāṇa/Garuḍapurāṇa-0106-GarPur, 1, 109-8369.conllu
+  check: checked
+  correction:
+    verdict: misattributed
+    belief:
+      hi: यह महाभारत का निर्विवाद वचन है
+      en: It is beyond doubt a line of the Mahābhārata
+    facts:
+      hi: युधिष्ठिर और यक्ष के संवाद में बहुत-से संस्करण इसे देते हैं, पर समीक्षित संस्करण ने इसे मूल पाठ में नहीं, परिशिष्ट में रखा है। पूरा श्लोक गरुडपुराण 1.109.51 में पक्का मिलता है। पंचतंत्र की पाँचवीं कथा-शृंखला इसे शब्दशः माननेवालों पर हँसती है
+      en: Many editions give it in the dialogue of Yudhiṣṭhira and the yakṣa, but the critical edition puts it in an appendix and not in the text. The full verse does stand in Garuḍapurāṇa 1.109.51. Book 5 of the Pañcatantra laughs at people who take it literally
+
+- id: yogah-karmasu
+  text: योगः कर्मसु कौशलम्
+  literal:
+    hi: योग कर्मों में कुशलता है
+    en: Yoga is skill in actions
+  meaning:
+    hi: मन को सम रखकर काम करना ही सच्ची कुशलता है
+    en: To act with an even mind is the real skill
+  use:
+    hi: गीता 2.50 का नाम दीजिए, और अर्थ 2.48 के साथ बताइए
+    en: Cite Gītā 2.50, and explain it together with 2.48
+  readers: wide
+  tags: [misquoted, duty, effort]
+  source:
+    id: gita
+    where: '2.50'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  check: checked
+  correction:
+    verdict: altered
+    belief:
+      hi: गीता कहती है कि काम को निपुणता से करना ही योग है
+      en: The Gītā says that doing one's job efficiently is yoga
+    facts:
+      hi: पंक्ति असली है, गीता 2.50। पर इससे ठीक पहले 2.48 में योग का अर्थ "समता" बताया गया है, इसलिए यहाँ बात दफ़्तर की निपुणता की नहीं, फल से मुक्त मन की है
+      en: The line is real, Gītā 2.50. But just before it, 2.48 defines yoga as evenness of mind, so the skill meant is that of a mind free from the fruit, not efficiency at work
+    instead:
+      sa: समत्वं योग उच्यते
+      hi: समता को ही योग कहते हैं
+      en: evenness of mind is called yoga
+      source:
+        id: gita
+        where: '2.48'
+        url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu

@@ -1,0 +1,1354 @@
+# Rule cards: what each case is used for (Ashtadhyayi 2.3), with the named cards case.*.
+# Source: docs/research_notes/How to write correct Sanskrit/06, sections 2, 3, 5, 8 and 9.
+- id: case.1
+  level: 1
+  title:
+    hi: 'प्रथमा: नाम भर बताना'
+    en: 'Nominative: simply naming'
+  say:
+    hi: 'प्रथमा शब्द का सीधा रूप है: बालकः, लड़का। साधारण वाक्य में करने वाला इसी में आता है। शब्दकोश के शब्द बालक
+      को सीधे वाक्य में मत रखिए; पहले उसका रूप बनाइए।'
+    en: 'The nominative is the plain naming form: bālakaḥ, the boy. In an ordinary sentence the doer stands in it.
+      Never put the bare dictionary word bālaka in a sentence; give it an ending first.'
+  detail:
+    hi: प्रथमा शब्द के अर्थ, लिंग, नाप और गिनती से ज़्यादा कुछ नहीं कहती। क्रिया जिस भूमिका को ख़ुद बता दे, वह भी
+      प्रथमा में आ जाती है।
+    en: The nominative adds only the word's own meaning, gender, measure and number. Any role that the verb itself
+      already expresses also takes it.
+  examples:
+    - sa: कृष्णः
+      hi: कृष्ण
+      en: Krishna
+      source: kaumudi 2.3.46
+    - sa: बालकः पठति
+      hi: लड़का पढ़ता है।
+      en: The boy reads.
+      composed: true
+  wrong:
+    - sa: बालक पठति
+      hi: लड़का पढ़ता है (ग़लत)
+      en: the boy reads (wrong)
+      composed: true
+  sources: [kaumudi 2.3.46, kashika 2.3.1]
+  see: ["2.3.46", "1.4.54", case.8]
+
+- id: case.2
+  level: 1
+  title:
+    hi: 'द्वितीया: किसे, क्या, कहाँ को'
+    en: 'Accusative: whom, what, to where'
+  say:
+    hi: 'द्वितीया के तीन बड़े काम हैं। जिस पर काम हो: फलं खादति (फल खाता है)। जहाँ जाना हो: ग्रामं गच्छति (गाँव
+      जाता है)। जितनी देर लगातार चले: मासम् अधीते (महीने भर पढ़ता है)।'
+    en: 'The accusative has three main jobs. What the action is done to: phalaṃ khādati, eats a fruit. Where someone
+      goes: grāmaṃ gacchati, goes to the village. How long something goes on: māsam adhīte, studies for a month.'
+  examples:
+    - sa: मासम् अधीते
+      hi: महीने भर पढ़ता है।
+      en: He studies for a month.
+      source: kashika 2.3.5
+  sources: [kashika 2.3.2, kashika 2.3.12, kashika 2.3.5, apte §30]
+  see: ["2.3.2", "2.3.5", "2.3.12", "1.4.49", case.prati]
+
+- id: case.3
+  level: 1
+  title:
+    hi: 'तृतीया: किससे, किसके साथ'
+    en: 'Instrumental: with what, with whom'
+  say:
+    hi: तृतीया से साधन बताते हैं (दात्रेण, हँसिये से), साथ बताते हैं (पुत्रेण सह, बेटे के साथ), और “के द्वारा” भी
+      (देवदत्तेन कृतम्, देवदत्त ने किया)।
+    en: The instrumental gives the tool (dātreṇa, with a sickle), the company (putreṇa saha, with the son), and
+      the “by” of a passive sentence (devadattena kṛtam, done by Devadatta).
+  detail:
+    hi: इससे कारण (विद्यया यशः, विद्या से यश), दाम (शतेन क्रीतः, सौ में ख़रीदा) और ढंग (सुखेन याति, आराम से जाता
+      है) भी कहते हैं।
+    en: It also gives the cause (vidyayā yaśaḥ, fame through learning), the price (śatena krītaḥ, bought for a hundred)
+      and the manner (sukhena yāti, goes in comfort).
+  examples:
+    - sa: परशुना छिनत्ति
+      hi: कुल्हाड़ी से काटता है।
+      en: He cuts with an axe.
+      source: kashika 2.3.18
+  sources: [kashika 2.3.18, kaumudi 2.3.18, kaumudi 2.3.19, kashika 2.3.23, kale §817]
+  see: ["2.3.18", "2.3.19", "2.3.23", hindi.se, hindi.ne]
+
+- id: case.4
+  level: 1
+  title:
+    hi: 'चतुर्थी: किसको दें, किसके लिए'
+    en: 'Dative: to whom, what for'
+  say:
+    hi: 'चतुर्थी से पाने वाला बताते हैं (विप्राय ददाति, ब्राह्मण को देता है) और उद्देश्य बताते हैं (यशसे, यश के
+      लिए)। नमः के साथ भी यही आती है: हरये नमः।'
+    en: 'The dative names the receiver (viprāya dadāti, gives to a brahmin) and the purpose (yaśase, for fame).
+      It also goes with namaḥ, bow: haraye namaḥ.'
+  examples:
+    - sa: विप्राय गां ददाति
+      hi: ब्राह्मण को गाय देता है।
+      en: He gives a cow to a brahmin.
+      source: kaumudi 2.3.13
+  sources: [kaumudi 2.3.13, kashika 2.3.13, kashika 2.3.16]
+  see: ["2.3.13", "2.3.16", "1.4.33", hindi.ko, hindi.ke-liye]
+
+- id: case.5
+  level: 1
+  title:
+    hi: 'पञ्चमी: कहाँ से, किससे दूर'
+    en: 'Ablative: from where, away from what'
+  say:
+    hi: 'पञ्चमी से वह जगह या चीज़ बताते हैं जहाँ से कुछ अलग होता है: पर्वतात्, पहाड़ से। डर (चोरात्, चोर से), तुलना
+      (“उससे बड़ा”) और कारण भी इसमें आते हैं।'
+    en: 'The ablative gives the place or thing something parts from: parvatāt, from the mountain. It is also used
+      for what you fear (corāt, of a thief), for “than” in a comparison, and for a reason.'
+  examples:
+    - sa: पर्वताद् अवरोहति
+      hi: पहाड़ से उतरता है।
+      en: He comes down from the mountain.
+      source: kashika 1.4.24
+  sources: [kashika 1.4.24, kaumudi 2.3.28, kashika 1.4.25, kashika 2.3.42, kaumudi 2.3.25]
+  see: ["2.3.28", "1.4.24", "1.4.25", "2.3.42", hindi.se]
+
+- id: case.6
+  level: 1
+  title:
+    hi: 'षष्ठी: किसका'
+    en: 'Genitive: whose'
+  say:
+    hi: 'षष्ठी से रिश्ता बताते हैं: किसका, किसकी, किसके। राज्ञः पुरुषः, राजा का आदमी। हिन्दी में “का, की, के” अगले
+      शब्द के हिसाब से बदलता है; संस्कृत की षष्ठी नहीं बदलती: रामस्य पुत्रः, रामस्य माता।'
+    en: 'The genitive shows belonging: whose, of. rājñaḥ puruṣaḥ, the king''s man. It keeps the same form whatever
+      follows: rāmasya putraḥ, Rama''s son; rāmasya mātā, Rama''s mother.'
+  examples:
+    - sa: राज्ञः पुरुषः
+      hi: राजा का आदमी
+      en: the king's man
+      source: kaumudi 2.3.50
+  sources: [kaumudi 2.3.50, kashika 2.3.50, speijer §130]
+  see: ["2.3.50", be.have, hindi.ka]
+
+- id: case.7
+  level: 1
+  title:
+    hi: 'सप्तमी: कहाँ, कब'
+    en: 'Locative: where, when'
+  say:
+    hi: 'सप्तमी से जगह और समय बताते हैं: गृहे, घर में; रात्रौ, रात में। हिन्दी के “में” और “पर” दोनों के लिए यही
+      एक रूप है।'
+    en: 'The locative gives the place and the time: gṛhe, in the house; rātrau, at night. One form covers English
+      in, on and at.'
+  examples:
+    - sa: रात्रौ शेते
+      hi: रात में सोता है।
+      en: He sleeps at night.
+      source: kashika 2.3.64
+  sources: [kashika 2.3.36, kashika 2.3.64, whitney §302]
+  see: ["2.3.36", "1.4.45", hindi.mein-par]
+
+- id: case.8
+  level: 1
+  title:
+    hi: 'सम्बोधन: पुकारना'
+    en: 'Vocative: calling someone'
+  say:
+    hi: 'किसी को पुकारते समय शब्द का पुकार वाला रूप लिखते हैं: राम, हे राम! एकवचन में यह प्रथमा से अलग होता है (रामः
+      नहीं); द्विवचन और बहुवचन में प्रथमा जैसा ही। पुकारा हुआ शब्द वाक्य में कोई कारक नहीं होता।'
+    en: 'When you call someone, use the calling form: rāma, O Rama! In the singular it often differs from the nominative
+      (not rāmaḥ); in the dual and plural it is the same. The person called has no role in the action.'
+  examples:
+    - sa: हे राम
+      hi: हे राम!
+      en: O Rama!
+      composed: true
+  wrong:
+    - sa: हे रामः
+      hi: हे राम! (ग़लत)
+      en: O Rama! (wrong)
+      composed: true
+  sources: [kashika 2.3.47, kashika 2.3.48, kashika 2.3.49, scl_guidelines saṃbodhyaḥ]
+  see: ["2.3.47", case.1]
+
+- id: case.default
+  level: 2
+  title:
+    hi: साधारण क्रिया की विभक्तियाँ
+    en: The cases of an ordinary verb
+  say:
+    hi: 'किसी क्रिया के लिए ख़ास नियम न हो, तो करने वाला प्रथमा में और जिस पर काम हो वह द्वितीया में आता है: बालकः
+      फलं खादति। जिन क्रियाओं का कर्म नहीं होता (सोना, हँसना), उनमें बस करने वाला आता है।'
+    en: 'When a verb has no special rule, the doer takes the nominative and the thing acted on takes the accusative:
+      bālakaḥ phalaṃ khādati, the boy eats a fruit. Verbs with no object, like sleep and laugh, need only the doer.'
+  examples:
+    - sa: बालकः फलं खादति
+      hi: लड़का फल खाता है।
+      en: The boy eats a fruit.
+      composed: true
+  sources: [kashika 2.3.2, kashika 3.4.69, kaumudi 2.3.46]
+  see: [case.verb-frame, "1.4.49", "1.4.54"]
+
+- id: case.verb-frame
+  level: 1
+  title:
+    hi: हर क्रिया की अपनी माँग
+    en: Every verb makes its own demands
+  say:
+    hi: 'कुछ क्रियाएँ अपने साथ एक ख़ास विभक्ति माँगती हैं: रोचते (अच्छा लगना) चतुर्थी, बिभेति (डरना) पञ्चमी। क्रिया
+      सीखते समय उसकी माँग भी साथ में याद कीजिए। हिन्दी का “को” या “से” देखकर विभक्ति मत चुनिए।'
+    en: 'Some verbs ask for a particular case: rocate, please, takes the dative; bibheti, fear, takes the ablative.
+      Learn that demand together with the verb. Do not choose the case from the English preposition.'
+  examples:
+    - sa: देवदत्ताय रोचते मोदकः
+      hi: देवदत्त को लड्डू अच्छा लगता है।
+      en: Devadatta likes the sweet.
+      source: kashika 1.4.33
+  sources: [kashika 1.4.33, kashika 1.4.25, apte §27]
+  see: [case.default, case.word-frame, "1.4.33", "1.4.25"]
+
+- id: case.word-frame
+  level: 1
+  title:
+    hi: कुछ छोटे शब्द भी विभक्ति माँगते हैं
+    en: Some small words also demand a case
+  say:
+    hi: सह (साथ) के पहले तृतीया, नमः के पहले चतुर्थी, विना (बिना) के साथ द्वितीया, तृतीया या पञ्चमी, उपरि (ऊपर)
+      के साथ षष्ठी आती है। शब्द के साथ उसकी विभक्ति भी याद कीजिए।
+    en: saha, with, takes the instrumental; namaḥ, bow, the dative; vinā, without, the accusative, instrumental
+      or ablative; upari, above, the genitive. Learn each word together with its case.
+  detail:
+    hi: 'क्रिया की माँग और ऐसे शब्द की माँग टकराए, तो क्रिया की चलती है: हरये नमः, पर देवान् नमस्करोति (देवों को
+      नमस्कार करता है)।'
+    en: 'If the verb and such a word disagree, the verb wins: haraye namaḥ, but devān namaskaroti, bows to the gods.'
+  examples:
+    - sa: पुत्रेण सह
+      hi: बेटे के साथ
+      en: with the son
+      source: kaumudi 2.3.19
+  sources: [kaumudi 2.3.16, kaumudi 2.3.19, kashika 2.3.32, kashika 2.3.30, apte §27, kale §829]
+  see: ["2.3.16", "2.3.19", "2.3.32", "2.3.30", hindi.postposition]
+
+- id: case.goal
+  level: 1
+  title:
+    hi: '“गाँव जाता है”: कौन-सी विभक्ति?'
+    en: '“Goes to the village”: which case?'
+  say:
+    hi: 'जहाँ जाना हो, उसमें द्वितीया लिखिए: ग्रामं गच्छति, विद्यालयं गच्छति। चतुर्थी भी ठीक है: ग्रामाय गच्छति।
+      नया लिखने वाले के लिए द्वितीया सबसे सुरक्षित है।'
+    en: 'For the place you go to, write the accusative: grāmaṃ gacchati, goes to the village. The dative is also
+      right: grāmāya gacchati. The accusative is the safest choice for a beginner.'
+  examples:
+    - sa: ग्रामं गच्छति देवदत्तः
+      hi: देवदत्त गाँव जाता है।
+      en: Devadatta goes to the village.
+      source: kashika 3.4.69
+  disputed:
+    hi: पुराने साहित्य में जाने-पहुँचने की क्रियाओं के साथ सप्तमी (विद्यालये) भी मिलती है, ख़ासकर रखने, गिरने और
+      घुसने में। पाणिनि का नियम सिर्फ़ द्वितीया और चतुर्थी देता है, इसलिए आज के शिक्षक सप्तमी को सुधारते हैं।
+    en: Older literature also shows the locative (vidyālaye) for a goal, above all with putting, falling and entering.
+      Pāṇini's rule gives only the accusative and dative, so teachers today correct the locative.
+  sources: [kashika 2.3.12, speijer §134, dwivedi]
+  see: ["2.3.12", hindi.mein-par]
+
+- id: case.prati
+  level: 3
+  title:
+    hi: प्रति, अनु जैसे शब्दों के साथ द्वितीया
+    en: prati, anu and the like take the accusative
+  say:
+    hi: 'प्रति (की ओर), अनु (के पीछे, के साथ) और अभि जैसे छोटे शब्द जब किसी नाम के साथ अलग से आते हैं, तो नाम द्वितीया
+      में रहता है: वृक्षं प्रति, पेड़ की ओर।'
+    en: 'When small words such as prati, towards, anu, along or after, and abhi stand on their own beside a noun,
+      the noun takes the accusative: vṛkṣaṃ prati, towards the tree.'
+  detail:
+    hi: ये उपसर्ग वाले टुकड़े ही हैं, पर यहाँ क्रिया से जुड़ते नहीं। पाणिनि इन्हें कर्मप्रवचनीय कहते हैं और सूत्र
+      1.4.83 से 1.4.98 तक गिनाते हैं।
+    en: These are the same pieces that serve as prefixes, but here they are not joined to the verb. Pāṇini calls
+      them karmapravacanīya and lists them in 1.4.83 to 1.4.98.
+  examples:
+    - sa: वृक्षं प्रति विद्योतते विद्युत्
+      hi: पेड़ की ओर बिजली चमकती है।
+      en: Lightning flashes towards the tree.
+      source: kashika 1.4.90
+  sources: [kashika 2.3.8, kashika 1.4.90, kashika 1.4.83]
+  see: ["2.3.8", "2.3.9", "2.3.10"]
+  covers: ["1.4.83", "1.4.93", "1.4.94", "1.4.96", "1.4.98"]
+
+- id: case.time
+  level: 2
+  title:
+    hi: कब, कितनी देर, कितने में
+    en: When, for how long, within what time
+  say:
+    hi: 'कब हुआ: सप्तमी, रात्रौ (रात में)। कितनी देर चला: द्वितीया, मासम् (महीने भर)। कितने समय में पूरा हो गया:
+      तृतीया, मासेन (महीने में)।'
+    en: 'When it happened: locative, rātrau, at night. How long it went on: accusative, māsam, for a month. In what
+      time it was finished: instrumental, māsena, in a month.'
+  detail:
+    hi: 'कितने समय से या कितने समय बाद: पञ्चमी या षष्ठी भी मिलती है।'
+    en: For “since” and “after so long” the ablative and the genitive are found.
+  examples:
+    - sa: मासम् अधीते
+      hi: महीने भर पढ़ता है।
+      en: He studies for a month.
+      source: kashika 2.3.5
+    - sa: मासेनानुवाको ऽधीतः
+      hi: महीने भर में पाठ पूरा सीख लिया।
+      en: The section was learned in a month.
+      source: kashika 2.3.6
+  sources: [kashika 2.3.5, kashika 2.3.6, kashika 2.3.64, apte §105, speijer §128]
+  see: ["2.3.5", "2.3.6", "2.3.7", "2.3.36"]
+
+- id: case.material
+  level: 3
+  title:
+    hi: किस चीज़ का बना
+    en: Made of what
+  say:
+    hi: '“सोने का कंगन” में हिन्दी “का” कहती है। संस्कृत में या तो पञ्चमी के साथ बनना कहते हैं (गोमयाद् जायते),
+      या -मय वाला विशेषण लगाते हैं: सुवर्णमय, सोने का।'
+    en: 'English says “of gold”. Sanskrit either says that something comes from its material, with the ablative
+      (gomayād jāyate, comes from dung), or uses an adjective in -maya: suvarṇamaya, golden.'
+  examples:
+    - sa: गोमयाद् वृश्चिको जायते
+      hi: गोबर से बिच्छू पैदा होता है।
+      en: A scorpion comes from cow dung.
+      source: kashika 1.4.30
+  sources: [kashika 1.4.30, whitney §1225]
+  see: ["1.4.30", hindi.ka]
+
+- id: case.gen-for-dat
+  level: 3
+  title:
+    hi: चतुर्थी की जगह षष्ठी
+    en: The genitive in place of the dative
+  say:
+    hi: पुराने साहित्य में देने और बताने वाली क्रियाओं के साथ पाने वाला अक्सर षष्ठी में भी मिलता है। आप पढ़ते समय
+      इसे पहचानिए, पर लिखते समय चतुर्थी लिखिए।
+    en: In older literature the person given to or told something often stands in the genitive. Recognise it when
+      you read, but write the dative yourself.
+  examples:
+    - sa: वरान् प्रदायास्य
+      hi: इसे वर देकर
+      en: having given him boons
+      source: speijer §132
+  disputed:
+    hi: पाणिनि देने में चतुर्थी का नियम देते हैं। स्पेयर और व्हिटनी दिखाते हैं कि साहित्य में षष्ठी बहुत चलती है।
+      आप्टे कहते हैं कि इसकी नक़ल नहीं करनी चाहिए।
+    en: Pāṇini's rule for giving is the dative. Speijer and Whitney show that the genitive is very common in literature.
+      Apte says it should not be imitated.
+  sources: [kaumudi 2.3.13, speijer §131, speijer §132, whitney §297, apte §101]
+  see: ["1.4.32", "2.3.13", "2.3.50"]
+
+- id: "2.3.1"
+  level: 2
+  title:
+    hi: जो क्रिया ने कह दिया, वह दोबारा नहीं
+    en: What the verb has already said is not said again
+  sutra: अनभिहिते
+  say:
+    hi: क्रिया का अन्त एक भूमिका ख़ुद बता देता है। गच्छति बताता है कि जाने वाला कौन है, इसलिए जाने वाला प्रथमा में
+      रहता है। गम्यते (जाया जाता है) बताता है कि कहाँ जाया जाता है, इसलिए अब गाँव प्रथमा में और जाने वाला तृतीया
+      में आता है।
+    en: The ending of the verb already names one role. gacchati, goes, names the goer, so the goer takes the nominative.
+      gamyate, is gone to, names the place, so now the village takes the nominative and the goer takes the instrumental.
+  examples:
+    - sa: गच्छति ग्रामं देवदत्तः
+      hi: देवदत्त गाँव जाता है।
+      en: Devadatta goes to the village.
+      source: kashika 3.4.69
+    - sa: गम्यते ग्रामो देवदत्तेन
+      hi: देवदत्त से गाँव जाया जाता है।
+      en: The village is gone to by Devadatta.
+      source: kashika 3.4.69
+  sources: [kashika 2.3.1, kashika 3.4.69, kaumudi 2.3.2]
+  see: [voice.passive, "2.3.46", "2.3.2", "2.3.18"]
+
+- id: "2.3.2"
+  level: 1
+  title:
+    hi: कर्म में द्वितीया
+    en: The object takes the accusative
+  sutra: कर्मणि द्वितीया
+  say:
+    hi: 'जिस पर काम हो रहा है, वह शब्द द्वितीया में आता है: बालकः से बालकम्, फलं से फलम्। क्रिया पहले से उसे न बता
+      रही हो, तभी।'
+    en: 'The word for what the action is done to takes the accusative: kaṭaḥ, a mat, becomes kaṭam. This holds as
+      long as the verb has not already named it, as a passive verb does.'
+  examples:
+    - sa: कटं करोति
+      hi: चटाई बनाता है।
+      en: He makes a mat.
+      source: kashika 2.3.2
+  wrong:
+    - sa: कटः करोति
+      hi: चटाई बनाता है (ग़लत)
+      en: makes a mat (wrong)
+      composed: true
+  sources: [kashika 2.3.2]
+  see: ["1.4.49", "2.3.1", hindi.ko]
+
+- id: "2.3.4"
+  level: 3
+  title:
+    hi: अन्तरा, अन्तरेण के साथ द्वितीया
+    en: antarā and antareṇa take the accusative
+  sutra: अन्तराऽन्तरेण युक्ते
+  say:
+    hi: अन्तरा (के बीच) और अन्तरेण (के बिना) के साथ आने वाला नाम द्वितीया में रहता है।
+    en: The noun that goes with antarā, between, or antareṇa, without, takes the accusative.
+  examples:
+    - sa: अन्तरा त्वां च मां च कमण्डलुः
+      hi: तुम्हारे और मेरे बीच कमण्डलु है।
+      en: The water jar is between you and me.
+      source: kashika 2.3.4
+  sources: [kashika 2.3.4]
+  see: [case.word-frame]
+
+- id: "2.3.5"
+  level: 2
+  title:
+    hi: 'कितनी देर, कितनी दूर: द्वितीया'
+    en: 'How long, how far: accusative'
+  sutra: कालाध्वनोरत्यन्तसंयोगे
+  say:
+    hi: 'काम जितने समय या जितनी दूरी तक लगातार चलता रहे, वह शब्द द्वितीया में आता है: मासम्, महीने भर; क्रोशम्,
+      कोस भर।'
+    en: 'The length of time or distance that something fills without a break takes the accusative: māsam, for a
+      month; krośam, for a krośa.'
+  examples:
+    - sa: मासम् अधीते
+      hi: महीने भर पढ़ता है।
+      en: He studies for a month.
+      source: kashika 2.3.5
+    - sa: क्रोशं कुटिला नदी
+      hi: नदी कोस भर टेढ़ी है।
+      en: The river winds for a krośa.
+      source: kashika 2.3.5
+  wrong:
+    - sa: मासे अधीते
+      hi: महीने भर पढ़ता है (ग़लत अर्थ)
+      en: studies for a month (wrong sense)
+      composed: true
+  sources: [kashika 2.3.5]
+  see: [case.time, "2.3.6"]
+
+- id: "2.3.6"
+  level: 3
+  title:
+    hi: 'इतने समय में पूरा: तृतीया'
+    en: 'Finished within a time: instrumental'
+  sutra: अपवर्गे तृतीया
+  say:
+    hi: 'काम जितने समय में पूरा हो जाए और फल मिल जाए, वह समय तृतीया में आता है: मासेन, महीने भर में।'
+    en: 'The time within which something is finished, with its result reached, takes the instrumental: māsena, in
+      a month.'
+  examples:
+    - sa: मासेनानुवाको ऽधीतः
+      hi: महीने भर में पाठ पूरा सीख लिया।
+      en: The section was learned in a month.
+      source: kashika 2.3.6
+  sources: [kashika 2.3.6]
+  see: ["2.3.5", case.time]
+
+- id: "2.3.7"
+  level: 5
+  title:
+    hi: दो कामों के बीच का समय
+    en: The gap between two actions
+  sutra: सप्तमीपञ्चम्यौ कारकमध्ये
+  say:
+    hi: “आज खाकर दो दिन बाद खाएगा” जैसे वाक्य में बीच का समय सप्तमी या पञ्चमी में आता है।
+    en: In a sentence like “having eaten today, he will eat again in two days”, the time in between takes the locative
+      or the ablative.
+  examples:
+    - sa: अद्य भुक्त्वा द्व्यहाद् भोक्ता
+      hi: आज खाकर दो दिन बाद खाएगा।
+      en: Having eaten today he will eat in two days.
+      source: kaumudi 2.3.7
+  sources: [kaumudi 2.3.7]
+  see: [case.time]
+
+- id: "2.3.8"
+  level: 4
+  title:
+    hi: अलग खड़े उपसर्ग के साथ द्वितीया
+    en: A free-standing prefix word takes the accusative
+  sutra: कर्मप्रवचनीययुक्ते द्वितीया
+  say:
+    hi: अनु, प्रति, अभि, परि जैसे शब्द जब क्रिया से न जुड़कर किसी नाम के साथ रहते हैं, तो नाम द्वितीया में आता है।
+    en: When words like anu, prati, abhi and pari are not joined to a verb but stand with a noun, that noun takes
+      the accusative.
+  examples:
+    - sa: वृक्षं प्रति विद्योतते विद्युत्
+      hi: पेड़ की ओर बिजली चमकती है।
+      en: Lightning flashes towards the tree.
+      source: kashika 1.4.90
+  sources: [kashika 2.3.8, kashika 1.4.90]
+  see: [case.prati, "2.3.9", "2.3.10"]
+  covers: ["1.4.84", "1.4.85", "1.4.86", "1.4.90", "1.4.91", "1.4.95"]
+
+- id: "2.3.9"
+  level: 5
+  title:
+    hi: 'अधि, उप: किसके अधीन, किससे ज़्यादा'
+    en: 'adhi, upa: under whom, more than what'
+  sutra: यस्मादधिकं यस्य चेश्वरवचनं तत्र सप्तमी
+  say:
+    hi: अधि (किसी के अधीन) और उप (किसी से ज़्यादा) जब अलग शब्द की तरह आएँ, तो नाम सप्तमी में रहता है।
+    en: When adhi, under someone's rule, and upa, over and above, stand as separate words, the noun takes the locative.
+  examples:
+    - sa: अधि ब्रह्मदत्ते पञ्चालाः
+      hi: पञ्चाल ब्रह्मदत्त के अधीन हैं।
+      en: The Pañcālas are under Brahmadatta.
+      source: kashika 2.3.9
+  sources: [kashika 2.3.9]
+  see: [case.prati]
+  covers: ["1.4.87", "1.4.97"]
+
+- id: "2.3.10"
+  level: 5
+  title:
+    hi: अप, परि, आ के साथ पञ्चमी
+    en: apa, pari and ā take the ablative
+  sutra: पञ्चम्यपाङ्परिभिः
+  say:
+    hi: 'आ (तक, से लेकर) अलग शब्द की तरह आए तो नाम पञ्चमी में रहता है: आ पाटलिपुत्रात्, पाटलिपुत्र तक। अप और परि
+      (को छोड़कर) में भी यही।'
+    en: 'When ā, as far as or since, stands as a separate word, the noun takes the ablative: ā pāṭaliputrāt, as
+      far as Pāṭaliputra. The same goes for apa and pari, except.'
+  examples:
+    - sa: अप त्रिगर्तेभ्यो वृष्टो देवः
+      hi: त्रिगर्त को छोड़कर सब जगह वर्षा हुई
+      en: it rained everywhere except in Trigarta
+      source: kashika 2.3.10
+  sources: [kashika 2.3.10, kashika 1.4.88, kashika 1.4.89]
+  see: [case.prati]
+  covers: ["1.4.88", "1.4.89", "1.4.92", "2.3.11"]
+
+- id: "2.3.12"
+  level: 2
+  title:
+    hi: 'जहाँ जाएँ: द्वितीया या चतुर्थी'
+    en: 'Where you go: accusative or dative'
+  sutra: गत्यर्थकर्मणि द्वितीयाचतुर्थ्यौ चेष्टायामनध्वनि
+  say:
+    hi: 'सचमुच चलकर कहीं जाएँ, तो जगह द्वितीया या चतुर्थी में आ सकती है। रास्ता ख़ुद हमेशा द्वितीया में: पन्थानं
+      गच्छति। मन से जाना हो तो भी सिर्फ़ द्वितीया।'
+    en: 'When someone really travels, the place reached may take the accusative or the dative. The road itself always
+      takes the accusative: panthānaṃ gacchati. Going in thought also takes only the accusative.'
+  examples:
+    - sa: ग्रामाय गच्छति
+      hi: गाँव जाता है।
+      en: He goes to the village.
+      source: kashika 2.3.12
+    - sa: ग्रामं गच्छति
+      hi: गाँव जाता है।
+      en: He goes to the village.
+      source: kashika 2.3.12
+  sources: [kashika 2.3.12, kaumudi 2.3.12]
+  see: [case.goal]
+
+- id: "2.3.13"
+  level: 1
+  title:
+    hi: पाने वाले में चतुर्थी
+    en: The receiver takes the dative
+  sutra: चतुर्थी सम्प्रदाने
+  say:
+    hi: 'जिसे कुछ दिया जाए, वह चतुर्थी में आता है: बालकाय। “किसके लिए” भी इसी से कहते हैं: यूपाय दारु, खम्भे के
+      लिए लकड़ी।'
+    en: 'The person something is given to takes the dative: bālakāya. So does the thing something is meant for:
+      yūpāya dāru, wood for a post.'
+  detail:
+    hi: '“भलाई करने वाला” के अर्थ में हित के साथ भी चतुर्थी आती है: ब्राह्मणाय हितम्। “किसी फल तक पहुँचना” में भी:
+      भक्तिर् ज्ञानाय कल्पते (भक्ति से ज्ञान होता है)।'
+    en: 'hita, good for, also takes the dative: brāhmaṇāya hitam. So does the result something leads to: bhaktir
+      jñānāya kalpate, devotion leads to knowledge.'
+  examples:
+    - sa: विप्राय गां ददाति
+      hi: ब्राह्मण को गाय देता है।
+      en: He gives a cow to a brahmin.
+      source: kaumudi 2.3.13
+  wrong:
+    - sa: विप्रम् गां ददाति
+      hi: ब्राह्मण को गाय देता है (ग़लत)
+      en: gives a cow to a brahmin (wrong)
+      composed: true
+  sources: [kaumudi 2.3.13, kashika 2.3.13, varttika 2.3.13, kaumudi 1.4.44]
+  see: ["1.4.32", hindi.ko, hindi.ke-liye]
+
+- id: "2.3.14"
+  level: 4
+  title:
+    hi: “फल लाने” के लिए सिर्फ़ “फल” + चतुर्थी
+    en: Fruit in the dative for “to fetch fruit”
+  sutra: क्रियार्थोपपदस्य च कर्मणि स्थानिनः
+  say:
+    hi: '“फल लाने जाता है” में “लाने” को छोड़ सकते हैं; तब फल चतुर्थी में आता है: फलेभ्यो याति। क्रिया से बना नाम
+      भी इसी तरह चलता है: यागाय याति, यज्ञ करने जाता है।'
+    en: 'In “goes to fetch fruit” you may leave out “to fetch”; then the fruit takes the dative: phalebhyo yāti.
+      An action noun works the same way: yāgāya yāti, goes to sacrifice.'
+  examples:
+    - sa: फलेभ्यो याति
+      hi: फल लाने जाता है।
+      en: He goes to fetch fruit.
+      source: kaumudi 2.3.14
+  sources: [kaumudi 2.3.14, kaumudi 2.3.15, apte §65]
+  see: [clause.purpose, voice.infinitive]
+  covers: ["2.3.15"]
+
+- id: "2.3.16"
+  level: 1
+  title:
+    hi: नमः के साथ चतुर्थी
+    en: namaḥ takes the dative
+  sutra: नमःस्वस्तिस्वाहास्वधालम्वषड्योगाच्च
+  say:
+    hi: 'नमः (नमस्कार), स्वस्ति (भला हो), स्वाहा, स्वधा और “बराबर का जोड़ है” वाले अलम् के साथ नाम चतुर्थी में आता
+      है: शिवाय नमः।'
+    en: 'With namaḥ, bow, svasti, may it be well, svāhā, svadhā, and alam meaning “is a match for”, the noun takes
+      the dative: śivāya namaḥ.'
+  detail:
+    hi: 'क्रिया नमस्करोति के साथ द्वितीया आती है: देवान् नमस्करोति। “बस करो” वाला अलम् तृतीया लेता है: अलं श्रमेण
+      (मेहनत बहुत हुई)।'
+    en: 'The verb namaskaroti takes the accusative: devān namaskaroti. When alam means “enough”, it takes the instrumental:
+      alaṃ śrameṇa, enough of toil.'
+  examples:
+    - sa: हरये नमः
+      hi: हरि को नमस्कार
+      en: a bow to Hari
+      source: kashika 2.3.16
+  wrong:
+    - sa: हरिं नमः
+      hi: हरि को नमस्कार (ग़लत)
+      en: a bow to Hari (wrong)
+      composed: true
+  sources: [kashika 2.3.16, kaumudi 2.3.16, apte §27, apte §59]
+  see: [case.word-frame, "2.3.13"]
+
+- id: "2.3.17"
+  level: 5
+  title:
+    hi: “तिनका भी नहीं समझता”
+    en: “I don't think you worth a straw”
+  sutra: मन्यकर्मण्यनादरे विभाषाऽप्राणिषु
+  say:
+    hi: मन् (समझना) से किसी को बहुत छोटा बताना हो, तो जिस तुच्छ चीज़ से तुलना करें वह चतुर्थी में आ सकती है; द्वितीया
+      भी ठीक है।
+    en: When man, think, is used to look down on someone, the worthless thing you compare them to may take the dative;
+      the accusative is also right.
+  examples:
+    - sa: न त्वा तृणाय मन्ये
+      hi: मैं तुम्हें तिनके बराबर भी नहीं समझता।
+      en: I don't think you worth a straw.
+      source: kashika 2.3.17
+  sources: [kashika 2.3.17]
+  see: ["2.3.13"]
+
+- id: "2.3.18"
+  level: 1
+  title:
+    hi: साधन और “के द्वारा” में तृतीया
+    en: The tool and the “by” take the instrumental
+  sutra: कर्तृकरणयोस्तृतीया
+  say:
+    hi: 'काम का साधन तृतीया में आता है। क्रिया कर्म के साथ मिले (जैसे कृतम्, किया गया), तो करने वाला भी तृतीया में
+      आता है: देवदत्तेन कृतम्।'
+    en: 'The tool takes the instrumental. When the verb agrees with the object, as kṛtam, done, does, the doer also
+      takes the instrumental: devadattena kṛtam.'
+  detail:
+    hi: 'स्वभाव, ढंग और जाति बताने में भी तृतीया आती है: प्रकृत्या चारुः, स्वभाव से सुन्दर; सुखेन याति, आराम से
+      जाता है।'
+    en: 'The instrumental also tells nature, manner and class: prakṛtyā cāruḥ, lovely by nature; sukhena yāti, goes
+      in comfort.'
+  examples:
+    - sa: रामेण बाणेन हतो वाली
+      hi: राम ने बाण से वाली को मारा।
+      en: Vālin was killed by Rama with an arrow.
+      source: kaumudi 2.3.18
+  sources: [kashika 2.3.18, kaumudi 2.3.18, varttika 2.3.18]
+  see: ["1.4.42", "1.4.54", hindi.se, hindi.ne, voice.passive]
+
+- id: "2.3.19"
+  level: 1
+  title:
+    hi: साथ वाले में तृतीया
+    en: The companion takes the instrumental
+  sutra: सहयुक्तेऽप्रधाने
+  say:
+    hi: 'जो मुख्य आदमी के साथ हो, वह तृतीया में आता है और पीछे सह लगता है: पुत्रेण सह। सह की जगह साकम्, सार्धम्,
+      समम् भी चलते हैं; इन्हें छोड़ भी सकते हैं।'
+    en: 'The person who comes along takes the instrumental, followed by saha: putreṇa saha, with the son. sākam,
+      sārdham and samam work the same way, and you may also leave the word out.'
+  examples:
+    - sa: पुत्रेण सहागतः पिता
+      hi: पिता बेटे के साथ आए।
+      en: The father came with his son.
+      source: kaumudi 2.3.19
+  wrong:
+    - sa: पुत्रस्य सह
+      hi: बेटे के साथ (ग़लत)
+      en: with the son (wrong)
+      composed: true
+  sources: [kaumudi 2.3.19]
+  see: [hindi.ke-saath, case.word-frame]
+
+- id: "2.3.20"
+  level: 4
+  title:
+    hi: 'अंग का दोष, पहचान का निशान: तृतीया'
+    en: 'A bodily defect, a telling mark: instrumental'
+  sutra: येनाङ्गविकारः
+  say:
+    hi: 'जिस अंग में कमी हो वह तृतीया में आता है: अक्ष्णा काणः, आँख से काना। जिस निशान से कोई पहचाना जाए, वह भी:
+      जटाभिस् तापसः, जटाओं से तपस्वी।'
+    en: 'The limb with the defect takes the instrumental: akṣṇā kāṇaḥ, blind in one eye. So does the mark by which
+      someone is known: jaṭābhis tāpasaḥ, an ascetic, to judge by his matted hair.'
+  examples:
+    - sa: पादेन खञ्जः
+      hi: पैर से लंगड़ा
+      en: lame in the foot
+      source: kashika 2.3.20
+  sources: [kashika 2.3.20, kaumudi 2.3.21]
+  see: ["2.3.18"]
+  covers: ["2.3.21"]
+
+- id: "2.3.22"
+  level: 5
+  title:
+    hi: 'सम् + ज्ञा: तृतीया या द्वितीया'
+    en: 'sam-jñā: instrumental or accusative'
+  sutra: संज्ञोऽन्यतरस्यां कर्मणि
+  say:
+    hi: संजानीते (मेल रखना, पहचानना) के साथ नाम तृतीया या द्वितीया में आता है।
+    en: With saṃjānīte, agree with or recognise, the noun takes the instrumental or the accusative.
+  examples:
+    - sa: पित्रा संजानीते
+      hi: पिता से मेल रखता है।
+      en: He gets on with his father.
+      source: kashika 2.3.22
+  sources: [kashika 2.3.22]
+  see: [case.verb-frame]
+
+- id: "2.3.23"
+  level: 2
+  title:
+    hi: 'किस कारण: तृतीया'
+    en: 'Because of what: instrumental'
+  sutra: हेतौ
+  say:
+    hi: 'कारण या प्रेरणा तृतीया में आती है: विद्यया यशः, विद्या से यश मिलता है। “किस काम का” भी इसी से कहते हैं:
+      अलं श्रमेण।'
+    en: 'A cause or motive takes the instrumental: vidyayā yaśaḥ, fame comes through learning. “What use is …” works
+      the same way.'
+  detail:
+    hi: 'कारण अगर कोई गुण हो (जैसे मूर्खता), तो पञ्चमी भी ठीक है: जाड्याद् बद्धः या जाड्येन बद्धः, मूर्खता से बँधा।
+      गुण का नाम स्त्रीलिंग हो तो आम तौर पर तृतीया: बुद्ध्या मुक्तः।'
+    en: 'If the cause is a quality, such as stupidity, the ablative is right too: jāḍyād baddhaḥ or jāḍyena baddhaḥ,
+      bound through stupidity. Feminine nouns normally keep the instrumental: buddhyā muktaḥ.'
+  examples:
+    - sa: विद्यया यशः
+      hi: विद्या से यश
+      en: fame through learning
+      source: kashika 2.3.23
+  sources: [kashika 2.3.23, kaumudi 2.3.23, kaumudi 2.3.25]
+  see: [clause.cause, "2.3.25"]
+
+- id: "2.3.25"
+  level: 3
+  title:
+    hi: कारण में पञ्चमी
+    en: The reason in the ablative
+  sutra: विभाषा गुणेऽस्त्रियाम्
+  say:
+    hi: 'कारण कोई गुण हो और उसका नाम स्त्रीलिंग न हो, तो पञ्चमी भी लिख सकते हैं। तर्क देते समय भी पञ्चमी आती है:
+      धूमाद् अग्निमान्, धुआँ है इसलिए आग है।'
+    en: 'If the reason is a quality and its noun is not feminine, you may also use the ablative. Arguments use it
+      too: dhūmād agnimān, it has fire, because there is smoke.'
+  detail:
+    hi: 'क़र्ज़ कारण हो तो पञ्चमी: शताद् बद्धः, सौ के क़र्ज़ से बँधा।'
+    en: 'A debt as the reason takes the ablative: śatād baddhaḥ, bound for a hundred.'
+  examples:
+    - sa: जाड्याद् बद्धः
+      hi: मूर्खता से बँधा
+      en: bound through stupidity
+      source: kaumudi 2.3.25
+  sources: [kaumudi 2.3.25, kaumudi 2.3.24, apte §73]
+  see: ["2.3.23", clause.cause]
+  covers: ["2.3.24"]
+
+- id: "2.3.26"
+  level: 4
+  title:
+    hi: हेतु शब्द के साथ षष्ठी
+    en: 'With the word hetu: genitive'
+  sutra: षष्ठी हेतुप्रयोगे
+  say:
+    hi: '“किसके हेतु” कहना हो और हेतु शब्द लिखें, तो कारण भी और हेतु भी षष्ठी में आते हैं: अन्नस्य हेतोः। सर्वनाम
+      के साथ तृतीया भी: केन हेतुना, किस कारण।'
+    en: 'If you write the word hetu, reason, both the cause and hetu take the genitive: annasya hetoḥ, for the sake
+      of food. With a pronoun the instrumental is also right: kena hetunā, for what reason.'
+  examples:
+    - sa: अन्नस्य हेतोर् वसति
+      hi: अन्न के लिए रहता है।
+      en: He stays for the sake of food.
+      source: kashika 2.3.26
+  sources: [kashika 2.3.26, kashika 2.3.27]
+  see: ["2.3.23", clause.cause]
+  covers: ["2.3.27"]
+
+- id: "2.3.28"
+  level: 1
+  title:
+    hi: अलग होने में पञ्चमी
+    en: Parting takes the ablative
+  sutra: अपादाने पञ्चमी
+  say:
+    hi: 'जहाँ से कोई चीज़ अलग हो, वह पञ्चमी में आती है: वृक्षात् पत्रम् पतति, पेड़ से पत्ता गिरता है। “कहाँ से?”
+      का उत्तर भी पञ्चमी में।'
+    en: 'What something parts from takes the ablative: vṛkṣāt patram patati, a leaf falls from the tree. The answer
+      to “where from?” is also in the ablative.'
+  detail:
+    hi: '“महल से देखता है” जैसे वाक्य में “चढ़कर” छिपा रहता है; तब भी पञ्चमी: प्रासादात् प्रेक्षते।'
+    en: '“He looks from the palace” hides a “having gone up on”; the ablative covers it: prāsādāt prekṣate.'
+  examples:
+    - sa: धावतो ऽश्वात् पतति
+      hi: दौड़ते घोड़े से गिरता है।
+      en: He falls from a running horse.
+      source: kaumudi 2.3.28
+  sources: [kaumudi 2.3.28, kashika 2.3.28, kaumudi 1.4.31]
+  see: ["1.4.24", hindi.se]
+
+- id: "2.3.29"
+  level: 3
+  title:
+    hi: अन्य, ऋते और दिशा के शब्दों के साथ पञ्चमी
+    en: anya, ṛte and direction words take the ablative
+  sutra: अन्यारादितरर्तेदिक्छब्दाञ्चूत्तरपदाजाहियुक्ते
+  say:
+    hi: 'अन्य, इतर (दूसरा), ऋते (बिना), आरात् (पास या दूर) और दिशा या समय बताने वाले शब्द (पूर्व, पहले) पञ्चमी माँगते
+      हैं: ग्रामात् पूर्वः, गाँव से पूरब।'
+    en: 'anya and itara, other than, ṛte, without, ārāt, near or far, and words for direction or time such as pūrva,
+      before, take the ablative: grāmāt pūrvaḥ, east of the village.'
+  examples:
+    - sa: ऋते देवदत्तात्
+      hi: देवदत्त के बिना
+      en: without Devadatta
+      source: kashika 2.3.29
+  sources: [kashika 2.3.29]
+  see: ["2.3.30", "2.3.32", case.word-frame]
+
+- id: "2.3.30"
+  level: 2
+  title:
+    hi: ऊपर, सामने, पीछे के साथ षष्ठी
+    en: 'Above, in front, behind: genitive'
+  sutra: षष्ठ्यतसर्थप्रत्ययेन
+  say:
+    hi: उपरि (ऊपर), अधः (नीचे), पुरः (सामने), दक्षिणतः (दक्षिण में) जैसे शब्दों के साथ नाम षष्ठी में आता है। हिन्दी
+      का “के ऊपर” भी यही करता है।
+    en: With words such as upari, above, adhaḥ, below, puraḥ, in front, and dakṣiṇataḥ, to the south, the noun takes
+      the genitive, like English “on top of”.
+  detail:
+    hi: दक्षिणेन (ठीक दक्षिण में) जैसे -एन वाले शब्द द्वितीया भी लेते हैं।
+    en: Words in -ena, such as dakṣiṇena, just south of, also take the accusative.
+  examples:
+    - sa: ग्रामस्य उपरि
+      hi: गाँव के ऊपर
+      en: above the village
+      source: kashika 2.3.30
+  sources: [kashika 2.3.30, kashika 2.3.31]
+  see: [hindi.postposition, "2.3.29"]
+  covers: ["2.3.31"]
+
+- id: "2.3.32"
+  level: 2
+  title:
+    hi: विना के साथ तीन विभक्तियाँ ठीक
+    en: 'vinā: three cases are right'
+  sutra: पृथग्विनानानाभिस्तृतीयाऽन्यतरस्याम्
+  say:
+    hi: 'विना (बिना), पृथक् (अलग) और नाना के साथ नाम तृतीया, पञ्चमी या द्वितीया में आ सकता है: रामेण विना, रामात्
+      विना, रामं विना। षष्ठी नहीं।'
+    en: 'With vinā, without, pṛthak, apart from, and nānā, the noun may take the instrumental, ablative or accusative:
+      rāmeṇa vinā, rāmāt vinā, rāmaṃ vinā. Not the genitive.'
+  examples:
+    - sa: त्वया विना
+      hi: तुम्हारे बिना
+      en: without you
+      source: speijer §182
+  wrong:
+    - sa: तव विना
+      hi: तुम्हारे बिना (ग़लत)
+      en: without you (wrong)
+      composed: true
+  sources: [kaumudi 2.3.32, speijer §182]
+  see: [case.word-frame, hindi.postposition]
+
+- id: "2.3.33"
+  level: 5
+  title:
+    hi: 'थोड़े में छूटा: पञ्चमी या तृतीया'
+    en: 'Let off lightly: ablative or instrumental'
+  sutra: करणे च स्तोकाल्पकृच्छ्रकतिपयस्यासत्त्ववचनस्य
+  say:
+    hi: स्तोक, अल्प (थोड़ा), कृच्छ्र (कठिनाई) और कतिपय (कुछ) जब ढंग बताएँ, चीज़ नहीं, तो तृतीया या पञ्चमी में आते
+      हैं।
+    en: When stoka and alpa, a little, kṛcchra, difficulty, and katipaya, a few, tell the manner and not a thing,
+      they take the instrumental or the ablative.
+  examples:
+    - sa: स्तोकेन मुक्तः
+      hi: थोड़े में छूटा
+      en: released with little trouble
+      source: kashika 2.3.33
+  sources: [kashika 2.3.33]
+  see: ["2.3.23"]
+
+- id: "2.3.34"
+  level: 3
+  title:
+    hi: पास और दूर
+    en: Near and far
+  sutra: दूरान्तिकार्थैः षष्ठ्यन्यतरस्याम्
+  say:
+    hi: 'दूर (दूर) और अन्तिक (पास) के साथ, जिससे दूरी नापी जाए वह षष्ठी या पञ्चमी में आता है: ग्रामस्य दूरम् या
+      ग्रामाद् दूरम्। दूर और पास शब्द ख़ुद द्वितीया, तृतीया, पञ्चमी या सप्तमी में आ सकते हैं।'
+    en: 'With dūra, far, and antika, near, the place measured from takes the genitive or the ablative: grāmasya
+      dūram or grāmād dūram, far from the village. The words far and near themselves may stand in the accusative,
+      instrumental, ablative or locative.'
+  examples:
+    - sa: दूरं ग्रामात्
+      hi: गाँव से दूर
+      en: far from the village
+      source: kashika 2.3.34
+  sources: [kashika 2.3.34, kashika 2.3.35, kashika 2.3.36]
+  see: [case.word-frame]
+  covers: ["2.3.35"]
+
+- id: "2.3.36"
+  level: 1
+  title:
+    hi: जगह और समय में सप्तमी
+    en: Place and time take the locative
+  sutra: सप्तम्यधिकरणे च
+  say:
+    hi: 'काम जहाँ या जब हो, वह शब्द सप्तमी में आता है: स्थाल्यां पचति, हाँडी में पकाता है।'
+    en: 'The word for where or when something happens takes the locative: sthālyāṃ pacati, cooks in a pot.'
+  detail:
+    hi: 'कुछ शब्द भी सप्तमी माँगते हैं: मातरि साधुः (माता के साथ भला), अधीती व्याकरणे (व्याकरण पढ़ा हुआ)।'
+    en: 'Some words also ask for the locative: mātari sādhuḥ, good to his mother; adhītī vyākaraṇe, well read in
+      grammar.'
+  examples:
+    - sa: स्थाल्यां पचति
+      hi: हाँडी में पकाता है।
+      en: He cooks in a pot.
+      source: kashika 2.3.36
+  sources: [kashika 2.3.36, varttika 2.3.36, whitney §302]
+  see: ["1.4.45", case.7]
+
+- id: "2.3.37"
+  level: 3
+  title:
+    hi: 'एक काम से दूसरे का समय: सप्तमी'
+    en: 'One event dates another: locative'
+  sutra: यस्य च भावेन भावलक्षणम्
+  say:
+    hi: '“सूरज निकलने पर वह उठा” में पहला काम दूसरे का समय बताता है। संस्कृत में नाम और उसकी क्रिया वाला शब्द दोनों
+      सप्तमी में रखते हैं: सूर्ये उदिते। दोनों के करने वाले अलग होने चाहिए।'
+    en: 'In “when the sun had risen, he got up”, the first event dates the second. Sanskrit puts the noun and its
+      verb-word both in the locative: sūrye udite. The two events must have different doers.'
+  examples:
+    - sa: गोषु दुह्यमानासु गतः
+      hi: गायें दुही जा रही थीं, तब वह गया।
+      en: He left while the cows were being milked.
+      source: kashika 2.3.37
+  sources: [kashika 2.3.37, apte §120, speijer §365]
+  see: [voice.absolute, "2.3.38"]
+
+- id: "2.3.38"
+  level: 4
+  title:
+    hi: 'किसी की परवाह न करके: षष्ठी'
+    en: 'In spite of someone: genitive'
+  sutra: षष्ठी चानादरे
+  say:
+    hi: '“वह रोता रहा, फिर भी चला गया” जैसे वाक्य में, जिसकी परवाह नहीं की गई वह और उसकी क्रिया वाला शब्द षष्ठी
+      में आते हैं: रुदतः, रोते हुए को छोड़कर। सप्तमी भी ठीक है।'
+    en: 'When someone acts without caring about another, the person ignored and the verb-word take the genitive:
+      rudataḥ, in spite of his weeping. The locative is also right.'
+  examples:
+    - sa: रुदतः प्राव्राजीत्
+      hi: घर वाले रोते रहे, फिर भी वह संन्यास लेकर चला गया।
+      en: Though his family wept, he left home as a monk.
+      source: kashika 2.3.38
+  disputed:
+    hi: काशिका इसे बेपरवाही तक सीमित रखती है। व्हिटनी, स्पेयर, आप्टे और काले साहित्य से दिखाते हैं कि यह सिर्फ़
+      “उस समय” के अर्थ में भी आती है।
+    en: The Kāśikā limits it to disregard. Whitney, Speijer, Apte and Kale show that literature also uses it for
+      a plain “while”.
+  sources: [kashika 2.3.38, kale §880, apte §123, whitney §300, speijer §369]
+  see: [voice.absolute, "2.3.37", clause.concession]
+
+- id: "2.3.39"
+  level: 4
+  title:
+    hi: स्वामी, अधिपति के साथ षष्ठी या सप्तमी
+    en: 'svāmin, adhipati: genitive or locative'
+  sutra: स्वामीश्वराधिपतिदायादसाक्षिप्रतिभूप्रसूतैश्च
+  say:
+    hi: स्वामिन् (मालिक), ईश्वर, अधिपति (स्वामी), दायाद (वारिस), साक्षिन् (गवाह), प्रतिभू (ज़मानती) और प्रसूत के
+      साथ नाम षष्ठी या सप्तमी में आता है।
+    en: With svāmin, owner, īśvara and adhipati, lord, dāyāda, heir, sākṣin, witness, pratibhū, surety, and prasūta,
+      born, the noun takes the genitive or the locative.
+  examples:
+    - sa: गवां स्वामी
+      hi: गायों का मालिक
+      en: owner of cows
+      source: kashika 2.3.39
+  sources: [kashika 2.3.39]
+  see: ["2.3.50", "2.3.40"]
+
+- id: "2.3.40"
+  level: 4
+  title:
+    hi: कुशल और लगे हुए
+    en: Skilled and devoted
+  sutra: आयुक्तकुशलाभ्यां चासेवायाम्
+  say:
+    hi: कुशल (निपुण) और आयुक्त (लगा हुआ) जब किसी काम में लगन बताएँ, तो वह काम षष्ठी या सप्तमी में आता है। प्रसित
+      और उत्सुक (उत्सुक) के साथ तृतीया या सप्तमी।
+    en: When kuśala, skilled, and āyukta, devoted, tell of zeal for some work, the work takes the genitive or locative.
+      prasita and utsuka, eager, take the instrumental or locative.
+  detail:
+    hi: 'साधु और निपुण जब किसी के प्रति भलाई बताएँ, तो सप्तमी आती है: मातरि साधुः।'
+    en: 'sādhu and nipuṇa, when they mean good towards someone, take the locative: mātari sādhuḥ.'
+  examples:
+    - sa: निद्रायाम् उत्सुकः
+      hi: नींद के लिए उत्सुक
+      en: eager for sleep
+      source: apte §100
+  sources: [kashika 2.3.40, kashika 2.3.43, kashika 2.3.44, apte §100]
+  see: ["2.3.39", case.word-frame]
+  covers: ["2.3.43", "2.3.44"]
+
+- id: "2.3.41"
+  level: 2
+  title:
+    hi: 'सबमें से एक: षष्ठी या सप्तमी'
+    en: 'One out of many: genitive or locative'
+  sutra: यतश्च निर्धारणम्
+  say:
+    hi: 'किसी समूह में से एक को अलग बताना हो (सबसे अच्छा, सबसे काला), तो समूह षष्ठी या सप्तमी में बहुवचन में आता
+      है: नृणाम् या नृषु, मनुष्यों में।'
+    en: 'To pick one out of a group (the best, the blackest), put the group in the genitive or locative plural:
+      nṛṇām or nṛṣu, among men.'
+  examples:
+    - sa: गोषु कृष्णा बहुक्षीरा
+      hi: गायों में काली बहुत दूध देती है।
+      en: Among cows the black one gives most milk.
+      source: kaumudi 2.3.41
+  sources: [kaumudi 2.3.41]
+  see: [compare.many]
+
+- id: "2.3.42"
+  level: 2
+  title:
+    hi: 'उससे बड़ा: पञ्चमी'
+    en: 'Bigger than that: ablative'
+  sutra: पञ्चमी विभक्ते
+  say:
+    hi: 'दो में तुलना हो, तो जिससे तुलना करें वह पञ्चमी में आता है: रामात्, राम से (बड़ा)। हिन्दी का “से” यहाँ सही
+      पञ्चमी बनता है।'
+    en: 'When you compare two, the one you compare with takes the ablative: rāmāt, than Rama.'
+  examples:
+    - sa: माथुराः पाटलिपुत्रकेभ्य आढ्यतराः
+      hi: मथुरा वाले पाटलिपुत्र वालों से ज़्यादा धनी हैं।
+      en: The people of Mathurā are richer than those of Pāṭaliputra.
+      source: kashika 2.3.42
+  sources: [kashika 2.3.42]
+  see: [compare.two, hindi.se]
+
+- id: "2.3.45"
+  level: 5
+  title:
+    hi: नक्षत्र से तिथि बताना
+    en: Dating by a star
+  sutra: नक्षत्रे च लुपि
+  say:
+    hi: नक्षत्र के नाम से समय बताएँ, तो नाम तृतीया या सप्तमी में आता है।
+    en: When a star's name gives the date, the name takes the instrumental or the locative.
+  examples:
+    - sa: मूलेन
+      hi: मूल नक्षत्र में
+      en: under the star Mūla
+      source: kaumudi 2.3.45
+  sources: [kaumudi 2.3.45]
+  see: [case.time]
+
+- id: "2.3.46"
+  level: 1
+  title:
+    hi: और कुछ न कहना हो तो प्रथमा
+    en: 'When there is nothing more to say: nominative'
+  sutra: प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा
+  say:
+    hi: शब्द का सिर्फ़ अर्थ, लिंग, नाप या गिनती बतानी हो, तो प्रथमा आती है। शब्द को बिना विभक्ति के कभी मत छोड़िए।
+    en: When a word gives only its own meaning, gender, measure or number, it takes the nominative. Never leave
+      a word without a case ending.
+  examples:
+    - sa: ज्ञानम्
+      hi: ज्ञान
+      en: knowledge
+      source: kaumudi 2.3.46
+  sources: [kaumudi 2.3.46]
+  see: [case.1]
+
+- id: "2.3.47"
+  level: 2
+  title:
+    hi: पुकार में प्रथमा के रूप
+    en: Calling uses the nominative endings
+  sutra: सम्बोधने च
+  say:
+    hi: 'पुकारने में भी प्रथमा के ही प्रत्यय लगते हैं; बस एकवचन में रूप थोड़ा बदल जाता है: रामः से राम।'
+    en: 'Calling someone uses the nominative endings; only the singular changes a little: rāmaḥ becomes rāma.'
+  examples:
+    - sa: हे राम
+      hi: हे राम!
+      en: O Rama!
+      composed: true
+  sources: [kashika 2.3.47, kashika 2.3.48, kashika 2.3.49]
+  see: [case.8]
+  covers: ["2.3.48", "2.3.49"]
+
+- id: "2.3.50"
+  level: 1
+  title:
+    hi: रिश्ते में षष्ठी
+    en: Belonging takes the genitive
+  sutra: षष्ठी शेषे
+  say:
+    hi: 'जब शब्द काम में कोई भूमिका न निभाए, बस किसी से रिश्ता बताए, तो षष्ठी आती है: राज्ञः पुरुषः। भूमिका को भी
+      सिर्फ़ रिश्ते की तरह दिखाएँ तो षष्ठी आ सकती है।'
+    en: 'When a word has no role in the action and only shows belonging, it takes the genitive: rājñaḥ puruṣaḥ.
+      Even a role can be shown as mere belonging and take the genitive.'
+  examples:
+    - sa: राज्ञः पुरुषः
+      hi: राजा का आदमी
+      en: the king's man
+      source: kaumudi 2.3.50
+    - sa: सतां गतम्
+      hi: सज्जनों का चलन
+      en: the way of the good
+      source: kaumudi 2.3.50
+  sources: [kaumudi 2.3.50, kashika 2.3.50]
+  see: [case.6, hindi.ka]
+
+- id: "2.3.52"
+  level: 3
+  title:
+    hi: 'याद करना: द्वितीया या षष्ठी'
+    en: 'Remembering: accusative or genitive'
+  sutra: अधीगर्थदयेशां कर्मणि
+  say:
+    hi: 'स्मरति (याद करता है), दयते (दया करता है) और ईष्टे (अधिकार रखता है) के साथ षष्ठी आ सकती है: मातुः स्मरति।
+      साधारण ढंग से याद करने में द्वितीया भी ठीक है: मातरं स्मरति।'
+    en: 'smarati, remembers, dayate, pities, and īṣṭe, rules, may take the genitive: mātuḥ smarati. For plain remembering
+      the accusative is right too: mātaraṃ smarati.'
+  examples:
+    - sa: मातुः स्मरति
+      hi: माता को याद करता है।
+      en: He remembers his mother.
+      source: kashika 2.3.52
+  sources: [kashika 2.3.52, apte §113]
+  see: ["2.3.50", "2.3.54"]
+
+- id: "2.3.54"
+  level: 5
+  title:
+    hi: षष्ठी लेने वाली कुछ और क्रियाएँ
+    en: A few more verbs with the genitive
+  sutra: रुजार्थानां भाववचनानामज्वरेः
+  say:
+    hi: रोग का सताना (रुज्), मारना, दाँव पर लगाना (दिव्, पण्) और “किसी चीज़ से काम लेना” (ज्ञा का ख़ास अर्थ) जैसी
+      क्रियाओं के साथ षष्ठी आती है। आज ये कम मिलती हैं; पढ़ते समय पहचान लीजिए।
+    en: Verbs of disease afflicting (ruj), killing, staking in a game (div, paṇ) and a special sense of jñā take
+      the genitive. They are rare today; recognise them when you read.
+  examples:
+    - sa: चौरस्य रुजति रोगः
+      hi: रोग चोर को सताता है।
+      en: Disease afflicts the thief.
+      source: kashika 2.3.54
+    - sa: शतस्य दीव्यति
+      hi: सौ का दाँव लगाता है।
+      en: He stakes a hundred.
+      source: kashika 2.3.58
+  sources: [kashika 2.3.51, kashika 2.3.53, kashika 2.3.54, kashika 2.3.55, kashika 2.3.56, kashika 2.3.57, kashika
+      2.3.58, kashika 2.3.59]
+  see: ["2.3.52"]
+  covers: ["2.3.51", "2.3.53", "2.3.55", "2.3.56", "2.3.57", "2.3.58", "2.3.59"]
+
+- id: "2.3.60"
+  level: 5
+  title:
+    hi: सिर्फ़ वेद में मिलने वाली विभक्तियाँ
+    en: Case uses found only in the Veda
+  sutra: द्वितीया ब्राह्मणे
+  say:
+    hi: वेद में कुछ क्रियाओं के साथ ऐसी विभक्तियाँ मिलती हैं जो बाद की संस्कृत में नहीं चलतीं, जैसे चतुर्थी की जगह
+      षष्ठी। अपने लिखने में इन्हें मत लीजिए।
+    en: In the Veda some verbs take cases that later Sanskrit does not use, such as the genitive for the dative.
+      Do not use them in your own writing.
+  sources: [kashika 2.3.3, kashika 2.3.60, kashika 2.3.61, kashika 2.3.62, kashika 2.3.63]
+  see: [case.gen-for-dat]
+  covers: ["2.3.3", "2.3.61", "2.3.62", "2.3.63"]
+
+- id: "2.3.64"
+  level: 4
+  title:
+    hi: दिन में पाँच बार
+    en: Five times a day
+  sutra: कृत्वोऽर्थप्रयोगे कालेऽधिकरणे
+  say:
+    hi: '“दिन में पाँच बार” में दिन षष्ठी में आता है: पञ्चकृत्वो ऽह्नः।'
+    en: 'In “five times a day”, the day takes the genitive: pañcakṛtvo ''hnaḥ.'
+  examples:
+    - sa: पञ्चकृत्वो ऽह्नो भुङ्क्ते
+      hi: दिन में पाँच बार खाता है।
+      en: He eats five times a day.
+      source: kashika 2.3.64
+  sources: [kashika 2.3.64]
+  see: [case.time]
+
+- id: "2.3.65"
+  level: 3
+  title:
+    hi: क्रिया से बने नाम के साथ षष्ठी
+    en: 'With a noun made from a verb: genitive'
+  sutra: कर्तृकर्मणोः कृति
+  say:
+    hi: 'कर्ता (करने वाला), कृतिः (रचना) जैसे शब्द क्रिया से बनते हैं। इनके साथ करने वाला या जिस पर काम हो, वह षष्ठी
+      में आता है: कृष्णस्य कृतिः, कृष्ण की रचना; जगतः कर्ता, जगत का बनाने वाला।'
+    en: 'kartā, maker, and kṛtiḥ, work, are nouns made from a verb. With them the doer or the object takes the genitive:
+      kṛṣṇasya kṛtiḥ, Krishna''s work; jagataḥ kartā, maker of the world.'
+  detail:
+    hi: 'दोनों साथ आएँ तो षष्ठी जिस पर काम हुआ उसमें लगती है और करने वाला तृतीया में रहता है: आश्चर्यो गवां दोहो
+      ऽगोपेन (ग्वाला न होकर भी उसने गायें दुह लीं, यह अचरज है)।'
+    en: 'If both are present, the genitive goes to the object and the doer takes the instrumental: āścaryo gavāṃ
+      doho ''gopena, it is a wonder that a non-cowherd milked the cows.'
+  examples:
+    - sa: जगतः कर्ता
+      hi: जगत का बनाने वाला
+      en: maker of the world
+      source: kaumudi 2.3.65
+  sources: [kaumudi 2.3.65, kaumudi 2.3.66]
+  see: ["2.3.69", "2.3.50"]
+  covers: ["2.3.66"]
+
+- id: "2.3.67"
+  level: 4
+  title:
+    hi: 'राजाओं को मान्य: षष्ठी'
+    en: 'Approved by kings: genitive'
+  sutra: क्तस्य च वर्तमाने
+  say:
+    hi: 'मत (माना हुआ), बुद्ध (जाना हुआ), पूजित (पूजा हुआ) जैसे शब्द जब आज की बात बताएँ, तो मानने वाला षष्ठी में
+      आता है: राज्ञां मतः।'
+    en: 'When words like mata, approved, buddha, known, and pūjita, honoured, speak of the present, the person who
+      approves takes the genitive: rājñāṃ mataḥ.'
+  detail:
+    hi: -त वाला शब्द काम का नाम बन जाए (छात्रस्य हसितम्, छात्र की हँसी) या जगह बताए (इदम् एषाम् आसितम्, यहीं वे
+      बैठे थे), तब भी षष्ठी आती है।
+    en: The genitive is also used when a word in -ta names the action (chātrasya hasitam, the student's laughing)
+      or the place (idam eṣām āsitam, this is where they sat).
+  examples:
+    - sa: राज्ञां मतः
+      hi: राजाओं को मान्य
+      en: approved by kings
+      source: kashika 2.3.67
+  sources: [kashika 2.3.67, kashika 2.3.68]
+  see: [voice.ta, "2.3.69"]
+  covers: ["2.3.68", "3.2.188"]
+
+- id: "2.3.69"
+  level: 3
+  title:
+    hi: कृत्वा, कर्तुम्, कुर्वन् के साथ द्वितीया ही
+    en: With kṛtvā, kartum and kurvan keep the accusative
+  sutra: न लोकाव्ययनिष्ठाखलर्थतृनाम्
+  say:
+    hi: 'क्रिया से बने कुछ शब्द षष्ठी नहीं लेते; उनमें कर्म द्वितीया में ही रहता है: कटं कुर्वन् (चटाई बनाते हुए),
+      कटं कर्तुम् (चटाई बनाने को)।'
+    en: 'Some words made from a verb do not take the genitive; the object stays in the accusative: kaṭaṃ kurvan,
+      making a mat; kaṭaṃ kartum, to make a mat.'
+  detail:
+    hi: 'ये हैं: -अत् और -आन वाले (करते हुए), -त्वा और -तुम् वाले, -त और -तवत् वाले, इच्छा बताने वाले -उ वाले, और
+      सु-, दुष्-, ईषत्- वाले “सहज, कठिन” शब्द।'
+    en: They are the forms in -at and -āna (doing), -tvā and -tum, -ta and -tavat, words of desire in -u, and “easy,
+      hard to do” words with su-, duṣ- and īṣat-.
+  examples:
+    - sa: कटं कुर्वन्
+      hi: चटाई बनाता हुआ
+      en: making a mat
+      source: kaumudi 2.3.69
+  sources: [kaumudi 2.3.69, kashika 2.3.69, kashika 2.3.70]
+  see: ["2.3.65", voice.absolutive, voice.infinitive, voice.present-participle]
+  covers: ["2.3.70"]
+
+- id: "2.3.71"
+  level: 3
+  title:
+    hi: 'करना चाहिए: करने वाला तृतीया या षष्ठी में'
+    en: '“Must be done”: the doer in the instrumental or genitive'
+  sutra: कृत्यानां कर्तरि वा
+  say:
+    hi: 'कर्तव्य (करने योग्य) जैसे शब्द के साथ, जिसे काम करना है वह तृतीया या षष्ठी में आता है: भवता या भवतः।'
+    en: 'With words like kartavya, to be done, the person who must do it takes the instrumental or the genitive:
+      bhavatā or bhavataḥ, by you.'
+  examples:
+    - sa: भवता कटः कर्तव्यः
+      hi: आपको चटाई बनानी है।
+      en: You must make a mat.
+      source: kashika 2.3.71
+    - sa: भवतः कटः कर्तव्यः
+      hi: आपको चटाई बनानी है।
+      en: You must make a mat.
+      source: kashika 2.3.71
+  sources: [kashika 2.3.71]
+  see: [voice.gerundive, hindi.chahiye]
+
+- id: "2.3.72"
+  level: 3
+  title:
+    hi: 'बराबर, जैसा: तृतीया या षष्ठी'
+    en: 'Equal, like: instrumental or genitive'
+  sutra: तुल्यार्थैरतुलोपमाभ्यां तृतीयाऽन्यतरस्याम्
+  say:
+    hi: तुल्य, सदृश, सम (बराबर, जैसा) के साथ, जिससे बराबरी करें वह तृतीया या षष्ठी में आता है।
+    en: With tulya, sadṛśa and sama, equal or like, the one you compare with takes the instrumental or the genitive.
+  examples:
+    - sa: तुल्यो देवदत्तेन
+      hi: देवदत्त के बराबर
+      en: equal to Devadatta
+      source: kashika 2.3.72
+  sources: [kashika 2.3.72]
+  see: [compare.like]
+
+- id: "2.3.73"
+  level: 4
+  title:
+    hi: 'भला हो: चतुर्थी या षष्ठी'
+    en: 'Good wishes: dative or genitive'
+  sutra: चतुर्थी चाशिष्यायुष्यमद्रभद्रकुशलसुखार्थहितैः
+  say:
+    hi: आशीर्वाद में कुशल, सुख, हित, भद्र, आयुष्य जैसे शब्दों के साथ, जिसका भला चाहें वह चतुर्थी या षष्ठी में आता
+      है।
+    en: In a blessing with kuśala, sukha, hita, bhadra or āyuṣya, the person you wish well takes the dative or the
+      genitive.
+  examples:
+    - sa: कुशलं देवदत्ताय भूयात्
+      hi: देवदत्त का कुशल हो।
+      en: May Devadatta be well.
+      source: kashika 2.3.73
+  sources: [kashika 2.3.73]
+  see: ["2.3.13", tense.ashirlin]

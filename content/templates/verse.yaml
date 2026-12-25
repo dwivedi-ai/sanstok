@@ -1,0 +1,64 @@
+title: {hi: "पद्य", en: "Verse"}
+what:
+  hi: "एक भाव को थोड़े शब्दों में, ऐसे रूप में रखने के लिए जो याद रह जाए।"
+  en: "For holding one feeling in a few words, in a form that stays in the memory."
+parts:
+  - id: seed
+    title: {hi: "एक भाव", en: "One feeling"}
+    what:
+      hi: "पहले सीधी भाषा में एक वाक्य लिखिए कि श्लोक क्या कहेगा।"
+      en: "First write one plain sentence saying what the verse will say."
+    questions:
+      - {hi: "पढ़ने वाले के मन में क्या जागे?", en: "What should wake in the reader?"}
+      - {hi: "क्या यह एक ही बात है, या दो?", en: "Is it one thing, or two?"}
+  - id: image
+    title: {hi: "एक चित्र", en: "One image"}
+    what:
+      hi: "भाव का नाम लेने के बजाय कोई ऐसी चीज़ दिखाइए जिसमें वह दिखे।"
+      en: "Do not name the feeling; show something in which it can be seen."
+    questions:
+      - {hi: "यह भाव किस चीज़ जैसा है?", en: "What is this feeling like?"}
+      - {hi: "वह चीज़ क्या कर रही है?", en: "What is that thing doing?"}
+  - id: line
+    title: {hi: "छंद में", en: "Into metre"}
+    what:
+      hi: "अब शब्दों को छंद में बैठाइए। अनुष्टुप् से शुरू कीजिए: चार चरण, हर चरण में आठ अक्षर।"
+      en: "Now fit the words to a metre. Start with the śloka: four quarters of eight syllables."
+    questions:
+      - {hi: "हर चरण में कितने अक्षर हैं?", en: "How many syllables are in each quarter?"}
+      - {hi: "क्या कोई शब्द केवल गिनती पूरी करने के लिए है? उसे बदलिए।", en: "Is any word there only to fill the count? Change it."}
+  - id: prose
+    title: {hi: "गद्य में अर्थ", en: "The meaning in prose"}
+    what:
+      hi: "नीचे सीधे गद्य में वही बात लिखिए, ताकि दूर का पाठक भी समझे।"
+      en: "Below it, say the same in plain prose, so that a distant reader can understand."
+    questions:
+      - {hi: "सामान्य क्रम में इन शब्दों का वाक्य क्या बनेगा?", en: "What sentence do these words make in ordinary order?"}
+tips:
+  - hi: "अकेला श्लोक अपने आप में पूरा होना चाहिए; उसे आगे-पीछे की कथा की ज़रूरत न पड़े।"
+    en: "A single verse must be complete in itself and need no story around it."
+  - hi: "कई श्लोक हों तो उन्हें विषय के अनुसार समूहों में रखिए।"
+    en: "If you have many verses, group them by subject."
+  - {hi: "पद्य याद रहता है, गद्य समझ आता है। दोनों साथ रखिए।", en: "Verse is remembered, prose is understood. Keep both."}
+formulas:
+  - part: seed
+    text: "जयन्ति ते सुकृतिनो रससिद्धाः कवीश्वराः । नास्ति येषां यशःकाये जरामरणजं भयम् ॥"
+    meaning:
+      hi: "रस में सिद्ध उन पुण्यवान महाकवियों की जय हो जिनके यशरूपी शरीर को बुढ़ापे और मृत्यु का भय नहीं।"
+      en: "Victory to those fortunate master poets, accomplished in rasa, whose body of fame has no fear born of age and death."
+    note:
+      hi: "अनुष्टुप् का नमूना: ज़ोर से पढ़िए और अक्षर गिनिए।"
+      en: "A model śloka: read it aloud and count the syllables."
+    source: {id: bhartrhari, where: "नीतिशतक 24"}
+  - part: image
+    text: "ये नाम केचिदिह नः प्रथयन्त्यवज्ञां जानन्ति ते किमपि तान् प्रति नैष यत्नः । उत्पत्स्यतेऽस्ति मम कोऽपि समानधर्मा कालो ह्ययं निरवधिर्विपुला च पृथ्वी ॥"
+    meaning:
+      hi: "जो यहाँ हमारी अवज्ञा करते हैं, वे कुछ जानते होंगे; यह प्रयत्न उनके लिए नहीं। मेरे जैसा कोई जन्म लेगा, या कहीं है ही; क्योंकि समय का अंत नहीं और धरती बहुत बड़ी है।"
+      en: "Those who here spread contempt for me know something or other; this effort is not for them. Someone of the same nature as mine will be born, or exists; for time is endless and the earth is wide."
+    note:
+      hi: "भवभूति ने यह भविष्य के पाठक के लिए लिखा था।"
+      en: "Bhavabhūti wrote this for a reader of the future."
+    source: {id: kavyaprakasha, where: "भवभूति, मालतीमाधव"}
+sources:
+  - {id: agnipurana, where: "336.36"}
+  - {id: sahityadarpana, where: "6.314–330"}

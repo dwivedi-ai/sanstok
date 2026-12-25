@@ -1,0 +1,89 @@
+# Sources used by sanstok.writing and content/templates.
+taittiriya:
+  label: "तैत्तिरीयोपनिषत्, शिक्षावल्ली, अनुवाक 11 (Sanskrit Wikisource)"
+  url: "https://sa.wikisource.org/wiki/तैत्तिरीयोपनिषदत्/शिक्षावल्ली"
+  licence: "Old work, out of copyright; page text CC BY-SA 4.0"
+hitopadesha:
+  label: "हितोपदेशः, मित्रलाभ, कथामुख (Sanskrit Wikisource)"
+  url: "https://sa.wikisource.org/wiki/हितोपदेशः०१"
+  licence: "Old work, out of copyright; page text CC BY-SA 4.0"
+tarkasamgraha:
+  label: "अन्नम्भट्ट, तर्कसंग्रहः (Sanskrit Wikisource)"
+  url: "https://sa.wikisource.org/wiki/तर्कसंग्रहः"
+  licence: "Old work, out of copyright; page text CC BY-SA 4.0"
+vedantasara:
+  label: "सदानन्द, वेदान्तसारः (Sanskrit Wikisource)"
+  url: "https://sa.wikisource.org/wiki/वेदान्तसारः"
+  licence: "Old work, out of copyright; page text CC BY-SA 4.0"
+rajatarangini:
+  label: "कल्हण, राजतरङ्गिणी, Bombay edition 1892 (Sanskrit Wikisource)"
+  url: "https://sa.wikisource.org/wiki/पृष्ठम्:राजतरङ्गिणी_प्रथमो_भागः.djvu/१०"
+  licence: "Old work, out of copyright; page text CC BY-SA 4.0"
+bhartrhari:
+  label: "भर्तृहरि, नीतिशतकम् (Sanskrit Wikisource)"
+  url: "https://sa.wikisource.org/wiki/भर्तृहरिशतकत्रयी"
+  licence: "Old work, out of copyright; page text CC BY-SA 4.0"
+kavyaprakasha:
+  label: "मम्मट, काव्यप्रकाशः, उल्लास 7, quoting भवभूति, मालतीमाधवम् (Sanskrit Wikisource)"
+  url: "https://sa.wikisource.org/wiki/काव्यप्रकाशः/सप्तमः_उल्लासः"
+  licence: "Old work, out of copyright; page text CC BY-SA 4.0"
+apte-guide:
+  label: "V. S. Apte, The Student's Guide to Sanskrit Composition, §§427–437"
+  url: "https://archive.org/details/kri-292-a-students-guide-to-sanskrit-composition-12th-edition-1937-v.-s.-apte_202205"
+  licence: "Out of copyright (Apte died in 1892)"
+pathak-7:
+  label: "Pathak (ed.), Saṃskṛta Vāṅmaya kā Bṛhad Itihāsa VII, p. 530: a letter printed in the journal Saṃskṛtacandrikā"
+  url: "https://archive.org/details/uyqw-sanskrit-vangmaya-ka-brihat-ithas-vii-adhunik-sans"
+  licence: "Modern book; only short set phrases from the old letter are quoted"
+kota-address:
+  label: "Vidyādhara Śāstrī, presidential address, Rajasthan Sanskrit Sahitya Sammelan, Kota, 26 December 1954"
+  url: "https://archive.org/details/rdwy-rajasthan-sanskrit-sahitya-sammelan-adhyakshiyam-a"
+  licence: "Modern text; only one-word and two-word set phrases are quoted"
+nibandha-navanitam:
+  label: "P. Dwivedi and V. Chaturvedi, Saṃskṛta-Nibandha-Navanītam, 1973, introduction"
+  url: "https://archive.org/details/wsNZ_sanskrita-nibandha-navanitam-by-dr-paras-natha-dvivedi-and-vamshidhara-chaturved"
+  licence: "Modern book; only the names of the four parts are used, explained in our own words"
+arthashastra:
+  label: "Kauṭilya, Arthaśāstra 2.10, on written documents"
+  url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kauTilya-arthazAstra.txt"
+  licence: "Old work; only its advice is described, no text is copied from this file"
+kavyadarsha:
+  label: "Daṇḍin, Kāvyādarśa 1.24 and 1.28"
+  url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_daNDin-kAvyAdarza-1-2.txt"
+  licence: "Old work; only its advice is described, no text is copied from this file"
+agnipurana:
+  label: "Agnipurāṇa 336.20 and 336.36"
+  url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_agnipurANa.txt"
+  licence: "Old work; only its advice is described, no text is copied from this file"
+sahityadarpana:
+  label: "Viśvanātha, Sāhityadarpaṇa 6.314–336"
+  url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vizvanAthakavirAja-sAhityadarpaNa.txt"
+  licence: "Old work; only its advice is described, no text is copied from this file"
+samagra-itihas-4:
+  label: "R. Tripathi, Saṃskṛta Sāhitya kā Samagra Itihāsa IV, p. 2200: on Satya Vrat Shastri's published diary"
+  url: "https://archive.org/details/hvlo-sanskrit-sahitya-ka-samagra-itihas-chaturth-khanda"
+  licence: "Modern book; one fact is used"
+peri-1999:
+  label: "Sarveśvara Śarmā Peri, Madvṛttāntaḥ, Marburg 1999"
+  url: "https://archive.org/details/tocn_mad-vrittantah-kathamatha-cha-me-germany-desha-vasah-sanskrit-autobiography"
+  licence: "Modern book; one fact is used"
+national-calendar:
+  label: "Indian national calendar: month lengths and leap years (Wikipedia)"
+  url: "https://en.wikipedia.org/wiki/Indian_national_calendar"
+  licence: "Facts; page text CC BY-SA 4.0"
+sa-wiki-dates:
+  label: "Date phrases in use: भारतम्, स्वातन्त्र्यदिनोत्सवः (Sanskrit Wikipedia); weekday in the locative: All India Radio bulletins"
+  url: "https://sa.wikipedia.org/wiki/भारतम्"
+  licence: "Set phrases; page text CC BY-SA 4.0"
+creative-commons:
+  label: "Creative Commons, Frequently Asked Questions"
+  url: "https://creativecommons.org/faq/"
+  licence: "CC BY 4.0"
+shobhika:
+  label: "Shobhika font 1.05, IIT Bombay"
+  url: "https://github.com/Sandhi-IITBombay/Shobhika"
+  licence: "SIL Open Font License 1.1"
+tiro:
+  label: "Tiro Devanagari Sanskrit font, The Indigo Project Authors"
+  url: "https://github.com/google/fonts/tree/main/ofl/tirodevanagarisanskrit"
+  licence: "SIL Open Font License 1.1"

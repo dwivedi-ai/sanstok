@@ -1,0 +1,2539 @@
+# Glossed passages. One entry of `words` for every word of the text, in order; see ../README.md for the short form codes.
+
+- id: muni-mushikah
+  level: 3
+  kind: reader
+  title:
+    hi: मुनि और चूहा
+    en: The sage and the mouse
+  text: अस्ति गौतमस्य महर्षेस् तपोवने महातपा नाम मुनिः । तत्र तेन आश्रमसंनिधाने मूषिकशावकः काकमुखाद् भ्रष्टो दृष्टः । … ततो बिडालस् तं मूषिकं खादितुम् उपधावति । तम् अवलोक्य मूषिकस् तस्य मुनेः क्रोडे प्रविवेश । ततो मुनिनोक्तं मूषिक त्वं मार्जारो भव । ततः स बिडालः कुक्कुरं दृष्ट्वा पलायते । ततो मुनिनोक्तं कुक्कुराद् बिभेषि त्वम् एव कुक्कुरो भव । स च कुक्कुरो व्याघ्राद् बिभेति ततस् तेन मुनिना कुक्कुरो व्याघ्रः कृतः । … ततो मुनिना तज् ज्ञात्वा पुनर् मूषिको भव इत्य् उक्त्वा मूषिक एव कृतः ।
+  words:
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है, था
+      en: there is, there was
+    - word: गौतमस्य
+      lemma: गौतम
+      form: name.m.6.1
+      hi: गौतम के
+      en: of Gautama
+    - at: महर्षेस्
+      word: महर्षेः
+      lemma: महर्षि
+      form: n.m.6.1
+      parts:
+        - महत्
+        - ऋषि
+      hi: महर्षि के
+      en: of the great seer
+    - word: तपोवने
+      lemma: तपोवन
+      form: n.n.7.1
+      parts:
+        - तपस्
+        - वन
+      hi: तपोवन में
+      en: in the forest retreat
+    - at: महातपा
+      word: महातपाः
+      lemma: महातपस्
+      form: name.m.1.1
+      hi: महातपा (नाम)
+      en: Mahātapas, a name
+    - word: नाम
+      lemma: नाम
+      form: ind
+      hi: नाम से
+      en: by name
+    - word: मुनिः
+      lemma: मुनि
+      form: n.m.1.1
+      hi: मुनि
+      en: a sage
+    - word: तत्र
+      lemma: तत्र
+      form: ind
+      hi: वहाँ
+      en: there
+    - word: तेन
+      lemma: तद्
+      form: pron.m.3.1
+      hi: उसके द्वारा
+      en: by him
+    - word: आश्रमसंनिधाने
+      lemma: आश्रमसंनिधान
+      form: n.n.7.1
+      parts:
+        - आश्रम
+        - संनिधान
+      hi: आश्रम के पास
+      en: near the hermitage
+    - word: मूषिकशावकः
+      lemma: मूषिकशावक
+      form: n.m.1.1
+      parts:
+        - मूषिक
+        - शावक
+      hi: चूहे का बच्चा
+      en: a baby mouse
+    - at: काकमुखाद्
+      word: काकमुखात्
+      lemma: काकमुख
+      form: n.n.5.1
+      parts:
+        - काक
+        - मुख
+      hi: कौए की चोंच से
+      en: from a crow's beak
+    - at: भ्रष्टो
+      word: भ्रष्टः
+      lemma: भ्रंश्
+      form: v.ta.m.1.1
+      hi: गिरा हुआ
+      en: fallen
+    - word: दृष्टः
+      lemma: दृश्
+      form: v.ta.m.1.1
+      hi: देखा गया
+      en: was seen
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: बिडालस्
+      word: बिडालः
+      lemma: बिडाल
+      form: n.m.1.1
+      hi: बिलाव
+      en: a cat
+    - at: तं
+      word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उसको
+      en: that
+    - at: मूषिकं
+      word: मूषिकम्
+      lemma: मूषिक
+      form: n.m.2.1
+      hi: चूहे को
+      en: mouse
+    - word: खादितुम्
+      lemma: खाद्
+      form: v.tum
+      hi: खाने के लिए
+      en: to eat
+    - word: उपधावति
+      lemma: उप-धाव्
+      form: v.lat.3.1
+      hi: दौड़ता आता है
+      en: runs up
+    - word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उसको
+      en: that
+    - word: अवलोक्य
+      lemma: अव-लोक्
+      form: v.ya_absolutive
+      hi: देखकर
+      en: having seen
+    - at: मूषिकस्
+      word: मूषिकः
+      lemma: मूषिक
+      form: n.m.1.1
+      hi: चूहा
+      en: the mouse
+    - word: तस्य
+      lemma: तद्
+      form: pron.m.6.1
+      hi: उस
+      en: of that
+    - word: मुनेः
+      lemma: मुनि
+      form: n.m.6.1
+      hi: मुनि की
+      en: of the sage
+    - word: क्रोडे
+      lemma: क्रोड
+      form: n.m.7.1
+      hi: गोद में
+      en: into the lap
+    - word: प्रविवेश
+      lemma: प्र-विश्
+      form: v.lit.3.1
+      hi: घुस गया
+      en: entered
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: मुनिनोक्तं
+      word: मुनिना
+      lemma: मुनि
+      form: n.m.3.1
+      hi: मुनि के द्वारा
+      en: by the sage
+    - at: मुनिनोक्तं
+      word: उक्तम्
+      lemma: वच्
+      form: v.ta.n.1.1
+      hi: कहा गया
+      en: it was said
+    - word: मूषिक
+      lemma: मूषिक
+      form: n.m.8.1
+      hi: हे चूहे
+      en: mouse!
+    - at: त्वं
+      word: त्वम्
+      lemma: युष्मद्
+      form: pron.-.1.1
+      hi: तू
+      en: you
+    - at: मार्जारो
+      word: मार्जारः
+      lemma: मार्जार
+      form: n.m.1.1
+      hi: बिलाव
+      en: a cat
+    - word: भव
+      lemma: भू
+      form: v.lot.2.1
+      hi: बन जा
+      en: become
+    - word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: that
+    - word: बिडालः
+      lemma: बिडाल
+      form: n.m.1.1
+      hi: बिलाव
+      en: a cat
+    - at: कुक्कुरं
+      word: कुक्कुरम्
+      lemma: कुक्कुर
+      form: n.m.2.1
+      hi: कुत्ते को
+      en: a dog
+    - word: दृष्ट्वा
+      lemma: दृश्
+      form: v.tva
+      hi: देखकर
+      en: having seen
+    - word: पलायते
+      lemma: परा-अय्
+      form: v.lat.3.1.A
+      hi: भागता है
+      en: runs away
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: मुनिनोक्तं
+      word: मुनिना
+      lemma: मुनि
+      form: n.m.3.1
+      hi: मुनि के द्वारा
+      en: by the sage
+    - at: मुनिनोक्तं
+      word: उक्तम्
+      lemma: वच्
+      form: v.ta.n.1.1
+      hi: कहा गया
+      en: it was said
+    - at: कुक्कुराद्
+      word: कुक्कुरात्
+      lemma: कुक्कुर
+      form: n.m.5.1
+      hi: कुत्ते से
+      en: of a dog
+    - word: बिभेषि
+      lemma: भी
+      form: v.lat.2.1
+      hi: डरता है
+      en: you fear
+    - word: त्वम्
+      lemma: युष्मद्
+      form: pron.-.1.1
+      hi: तू
+      en: you
+    - word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: yourself
+    - at: कुक्कुरो
+      word: कुक्कुरः
+      lemma: कुक्कुर
+      form: n.m.1.1
+      hi: कुत्ता
+      en: a dog
+    - word: भव
+      lemma: भू
+      form: v.lot.2.1
+      hi: बन जा
+      en: become
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: that
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - at: कुक्कुरो
+      word: कुक्कुरः
+      lemma: कुक्कुर
+      form: n.m.1.1
+      hi: कुत्ता
+      en: a dog
+    - at: व्याघ्राद्
+      word: व्याघ्रात्
+      lemma: व्याघ्र
+      form: n.m.5.1
+      hi: बाघ से
+      en: of a tiger
+    - word: बिभेति
+      lemma: भी
+      form: v.lat.3.1
+      hi: डरता है
+      en: fears
+    - at: ततस्
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - word: तेन
+      lemma: तद्
+      form: pron.m.3.1
+      hi: उसके द्वारा
+      en: by him
+    - word: मुनिना
+      lemma: मुनि
+      form: n.m.3.1
+      hi: मुनि के द्वारा
+      en: by the sage
+    - at: कुक्कुरो
+      word: कुक्कुरः
+      lemma: कुक्कुर
+      form: n.m.1.1
+      hi: कुत्ता
+      en: a dog
+    - word: व्याघ्रः
+      lemma: व्याघ्र
+      form: n.m.1.1
+      hi: बाघ
+      en: a tiger
+    - word: कृतः
+      lemma: कृ
+      form: v.ta.m.1.1
+      hi: बनाया गया
+      en: was made
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - word: मुनिना
+      lemma: मुनि
+      form: n.m.3.1
+      hi: मुनि के द्वारा
+      en: by the sage
+    - at: तज्
+      word: तत्
+      lemma: तद्
+      form: pron.n.2.1
+      hi: वह बात
+      en: that
+    - word: ज्ञात्वा
+      lemma: ज्ञा
+      form: v.tva
+      hi: जानकर
+      en: having known
+    - word: पुनर्
+      lemma: पुनर्
+      form: ind
+      hi: फिर
+      en: again
+    - at: मूषिको
+      word: मूषिकः
+      lemma: मूषिक
+      form: n.m.1.1
+      hi: चूहा
+      en: the mouse
+    - word: भव
+      lemma: भू
+      form: v.lot.2.1
+      hi: बन जा
+      en: become
+    - at: इत्य्
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: (ends the words spoken)
+    - word: उक्त्वा
+      lemma: वच्
+      form: v.tva
+      hi: कहकर
+      en: having said
+    - at: मूषिक
+      word: मूषिकः
+      lemma: मूषिक
+      form: n.m.1.1
+      hi: चूहा
+      en: the mouse
+    - word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: yourself
+    - word: कृतः
+      lemma: कृ
+      form: v.ta.m.1.1
+      hi: बनाया गया
+      en: was made
+  translation:
+    hi: महर्षि गौतम के तपोवन में महातपा नाम के एक मुनि थे। उन्होंने आश्रम के पास कौए की चोंच से गिरा हुआ चूहे का एक बच्चा देखा। … फिर एक बिलाव उस चूहे को खाने दौड़ा। उसे देखकर चूहा मुनि की गोद में जा घुसा। मुनि बोले, "चूहे, तू बिलाव बन जा।" अब वह बिलाव कुत्ते को देखकर भागने लगा। मुनि बोले, "कुत्ते से डरता है? तू भी कुत्ता बन जा।" वह कुत्ता बाघ से डरता था, तो मुनि ने कुत्ते को बाघ बना दिया। … (बाघ बनकर वह मुनि को ही मारने चला।) यह जानकर मुनि ने कहा, "फिर चूहा हो जा", और उसे चूहा ही बना दिया।
+    en: In the forest retreat of the great seer Gautama there was a sage named Mahātapas. Near his hermitage he saw a baby mouse that had fallen from a crow's beak. … Then a cat ran up to eat the mouse. Seeing it, the mouse slipped into the sage's lap. The sage said, "Mouse, become a cat." Now the cat ran away at the sight of a dog. The sage said, "You fear the dog? Become a dog yourself." The dog feared the tiger, and so the sage made the dog a tiger. … (As a tiger it set out to kill the sage himself.) Knowing this, the sage said "Be a mouse again", and a mouse it was.
+  works:
+    - hi: 'एक ही घटना तीन बार, हर बार जानवर बड़ा: चूहा, बिलाव, कुत्ता, बाघ। बच्चे भी आगे की बात बता देते हैं'
+      en: 'The same event three times, with a bigger animal each time: mouse, cat, dog, tiger. A child can tell what comes next'
+    - hi: 'अंत एक झटके में है: सारी चढ़ाई एक वाक्य में उतर जाती है'
+      en: 'The end comes at a stroke: the whole climb is undone in one sentence'
+    - hi: 'कथा का भूतकाल "-त" से बनता है: दृष्टः, उक्तम्, कृतः (देखा गया, कहा गया, बनाया गया)'
+      en: 'The past is told with -ta: dṛṣṭaḥ, uktam, kṛtaḥ, "was seen, was said, was made"'
+  exercise:
+    hi: '"ततः … उक्तम् … भव" के साँचे में एक और जानवर जोड़िए: बाघ किससे डरेगा?'
+    en: 'Add one more animal in the mould "tataḥ … uktam … bhava": whom might the tiger fear?'
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: '4.16'
+  source:
+    id: hitopadesa
+    where: '4.16'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0004-Hitop, 4-8311.conllu
+  tags: [story, animals, character]
+  check: checked
+  note:
+    hi: बीच के कुछ वाक्य छोड़े गए हैं; "…" वहाँ लगा है
+    en: Some sentences are left out where "…" stands
+
+- id: simha-shashakau
+  level: 3
+  kind: reader
+  title:
+    hi: सिंह और बूढ़ा ख़रगोश
+    en: The lion and the old hare
+  text: अस्ति मन्दरनाम्नि पर्वते दुर्दान्तो नाम सिंहः । स च सर्वदा पशूनां वधं कुर्वन्न् आस्ते । … अथ कदाचिद् वृद्धशशकस्य वारः समायातः । … ततः सिंहो ऽपि क्षुधापीडितः कोपात् तम् उवाच कुतस् त्वं विलम्ब्य समागतो ऽसि । शशको ऽब्रवीत् देव नाहम् अपराधी । आगच्छन् पथि सिंहान्तरेण बलाद् धृतः । … ततः शशकस् तं गृहीत्वा गभीरकूपं दर्शयितुं गतः । … तस्मिन् कूपजले तस्य सिंहस्यैव प्रतिबिम्बं दर्शितवान् । ततो ऽसौ क्रोधाध्मातो दर्पात् तस्योपर्य् आत्मानं निक्षिप्य पञ्चत्वं गतः ।
+  words:
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है, था
+      en: there is, there was
+    - word: मन्दरनाम्नि
+      lemma: मन्दरनामन्
+      form: adj.m.7.1
+      parts:
+        - मन्दर
+        - नामन्
+      hi: मंदर नामवाले
+      en: named Mandara
+    - word: पर्वते
+      lemma: पर्वत
+      form: n.m.7.1
+      hi: पर्वत पर
+      en: on a mountain
+    - at: दुर्दान्तो
+      word: दुर्दान्तः
+      lemma: दुर्दान्त
+      form: name.m.1.1
+      hi: दुर्दांत (नाम)
+      en: Durdānta, "hard to tame"
+    - word: नाम
+      lemma: नाम
+      form: ind
+      hi: नाम से
+      en: by name
+    - word: सिंहः
+      lemma: सिंह
+      form: n.m.1.1
+      hi: सिंह
+      en: a lion
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - word: सर्वदा
+      lemma: सर्वदा
+      form: ind
+      hi: हमेशा
+      en: always
+    - at: पशूनां
+      word: पशूनाम्
+      lemma: पशु
+      form: n.m.6.3
+      hi: पशुओं का
+      en: of animals
+    - at: वधं
+      word: वधम्
+      lemma: वध
+      form: n.m.2.1
+      hi: वध
+      en: killing
+    - at: कुर्वन्न्
+      word: कुर्वन्
+      lemma: कृ
+      form: v.at.m.1.1
+      hi: करता हुआ
+      en: doing
+    - word: आस्ते
+      lemma: आस्
+      form: v.lat.3.1
+      hi: रहता है
+      en: keeps on, sits
+    - word: अथ
+      lemma: अथ
+      form: ind
+      hi: अब, फिर
+      en: now, then
+    - at: कदाचिद्
+      word: कदाचित्
+      lemma: कदाचित्
+      form: ind
+      hi: एक बार
+      en: one day
+    - word: वृद्धशशकस्य
+      lemma: वृद्धशशक
+      form: n.m.6.1
+      parts:
+        - वृद्ध
+        - शशक
+      hi: बूढ़े ख़रगोश की
+      en: of an old hare
+    - word: वारः
+      lemma: वार
+      form: n.m.1.1
+      hi: बारी
+      en: turn
+    - word: समायातः
+      lemma: सम्-आ-या
+      form: v.ta.m.1.1
+      hi: आई
+      en: came
+    - word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: सिंहो
+      word: सिंहः
+      lemma: सिंह
+      form: n.m.1.1
+      hi: सिंह
+      en: a lion
+    - at: ऽपि
+      word: अपि
+      lemma: अपि
+      form: ind
+      hi: भी
+      en: too
+    - word: क्षुधापीडितः
+      lemma: क्षुधापीडित
+      form: adj.m.1.1
+      parts:
+        - क्षुधा
+        - पीडित
+      hi: भूख से सताया हुआ
+      en: tormented by hunger
+    - word: कोपात्
+      lemma: कोप
+      form: n.m.5.1
+      hi: क्रोध से
+      en: out of anger
+    - word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उससे
+      en: to him
+    - word: उवाच
+      lemma: वच्
+      form: v.lit.3.1
+      hi: कहा
+      en: said
+    - at: कुतस्
+      word: कुतः
+      lemma: कुतस्
+      form: ind
+      hi: क्यों, कहाँ से
+      en: why, from where
+    - at: त्वं
+      word: त्वम्
+      lemma: युष्मद्
+      form: pron.-.1.1
+      hi: तू
+      en: you
+    - word: विलम्ब्य
+      lemma: वि-लम्ब्
+      form: v.ya_absolutive
+      hi: देर करके
+      en: having delayed
+    - at: समागतो
+      word: समागतः
+      lemma: सम्-आ-गम्
+      form: v.ta.m.1.1
+      hi: आया हुआ
+      en: come
+    - at: ऽसि
+      word: असि
+      lemma: अस्
+      form: v.lat.2.1
+      hi: है
+      en: you are
+    - at: शशको
+      word: शशकः
+      lemma: शशक
+      form: n.m.1.1
+      hi: ख़रगोश
+      en: the hare
+    - at: ऽब्रवीत्
+      word: अब्रवीत्
+      lemma: ब्रू
+      form: v.lan.3.1
+      hi: बोला
+      en: said
+    - word: देव
+      lemma: देव
+      form: n.m.8.1
+      hi: महाराज
+      en: my lord
+    - at: नाहम्
+      word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: नाहम्
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: अपराधी
+      lemma: अपराधिन्
+      form: adj.m.1.1
+      hi: दोषी
+      en: to blame
+    - word: आगच्छन्
+      lemma: आ-गम्
+      form: v.at.m.1.1
+      hi: आता हुआ
+      en: while coming
+    - word: पथि
+      lemma: पथिन्
+      form: n.m.7.1
+      hi: रास्ते में
+      en: on the way
+    - word: सिंहान्तरेण
+      lemma: सिंहान्तर
+      form: n.n.3.1
+      parts:
+        - सिंह
+        - अन्तर
+      hi: दूसरे सिंह के द्वारा
+      en: by another lion
+    - at: बलाद्
+      word: बलात्
+      lemma: बल
+      form: n.n.5.1
+      hi: ज़बरदस्ती
+      en: by force
+    - word: धृतः
+      lemma: धृ
+      form: v.ta.m.1.1
+      hi: पकड़ा गया
+      en: was held
+    - word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: शशकस्
+      word: शशकः
+      lemma: शशक
+      form: n.m.1.1
+      hi: ख़रगोश
+      en: the hare
+    - at: तं
+      word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उससे
+      en: to him
+    - word: गृहीत्वा
+      lemma: ग्रह्
+      form: v.tva
+      hi: लेकर
+      en: having taken
+    - at: गभीरकूपं
+      word: गभीरकूपम्
+      lemma: गभीरकूप
+      form: n.m.2.1
+      parts:
+        - गभीर
+        - कूप
+      hi: गहरा कुआँ
+      en: a deep well
+    - at: दर्शयितुं
+      word: दर्शयितुम्
+      lemma: दृश्
+      form: v.tum.caus
+      hi: दिखाने के लिए
+      en: to show
+    - word: गतः
+      lemma: गम्
+      form: v.ta.m.1.1
+      hi: गया
+      en: went
+    - word: तस्मिन्
+      lemma: तद्
+      form: pron.n.7.1
+      hi: उस
+      en: in that
+    - word: कूपजले
+      lemma: कूपजल
+      form: n.n.7.1
+      parts:
+        - कूप
+        - जल
+      hi: कुएँ के पानी में
+      en: water of the well
+    - word: तस्य
+      lemma: तद्
+      form: pron.m.6.1
+      hi: उस
+      en: of that
+    - at: सिंहस्यैव
+      word: सिंहस्य
+      lemma: सिंह
+      form: n.m.6.1
+      hi: सिंह की
+      en: lion
+    - at: सिंहस्यैव
+      word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: very
+    - at: प्रतिबिम्बं
+      word: प्रतिबिम्बम्
+      lemma: प्रतिबिम्ब
+      form: n.n.2.1
+      hi: परछाईं
+      en: reflection
+    - word: दर्शितवान्
+      lemma: दृश्
+      form: v.tavat.m.1.1.caus
+      hi: दिखाई
+      en: showed
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: ऽसौ
+      word: असौ
+      lemma: अदस्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - at: क्रोधाध्मातो
+      word: क्रोधाध्मातः
+      lemma: क्रोधाध्मात
+      form: adj.m.1.1
+      parts:
+        - क्रोध
+        - आध्मात
+      hi: क्रोध से फूला हुआ
+      en: swollen with rage
+    - word: दर्पात्
+      lemma: दर्प
+      form: n.m.5.1
+      hi: घमंड से
+      en: out of pride
+    - at: तस्योपर्य्
+      word: तस्य
+      lemma: तद्
+      form: pron.m.6.1
+      hi: उसके
+      en: of that one
+    - at: तस्योपर्य्
+      word: उपरि
+      lemma: उपरि
+      form: ind
+      hi: ऊपर
+      en: upon
+    - at: आत्मानं
+      word: आत्मानम्
+      lemma: आत्मन्
+      form: n.m.2.1
+      hi: अपने को
+      en: himself
+    - word: निक्षिप्य
+      lemma: नि-क्षिप्
+      form: v.ya_absolutive
+      hi: फेंककर
+      en: having thrown
+    - at: पञ्चत्वं
+      word: पञ्चत्वम्
+      lemma: पञ्चत्व
+      form: n.n.2.1
+      hi: पाँच तत्त्वों में मिलना, मृत्यु
+      en: the state of the five elements, death
+    - word: गतः
+      lemma: गम्
+      form: v.ta.m.1.1
+      hi: गया
+      en: went
+  translation:
+    hi: मंदर नाम के पर्वत पर दुर्दांत नाम का एक सिंह था। वह हर समय पशुओं को मारता रहता था। … एक दिन बूढ़े ख़रगोश की बारी आई। … भूख से बेहाल सिंह ने क्रोध में उससे कहा, "तू देर करके क्यों आया?" ख़रगोश बोला, "महाराज, मेरा दोष नहीं। आते हुए रास्ते में एक दूसरे सिंह ने मुझे ज़बरदस्ती पकड़ लिया।" … फिर ख़रगोश उसे साथ लेकर एक गहरा कुआँ दिखाने गया। … उस कुएँ के पानी में उसने उसी सिंह की परछाईं दिखा दी। तब क्रोध से फूला हुआ वह सिंह घमंड में उस पर कूद पड़ा और मर गया।
+    en: On the mountain called Mandara there was a lion named Durdānta, "hard to tame". He was forever killing the animals. … One day the turn of the old hare came. … The lion, tormented by hunger, said to him in anger, "Why have you come so late?" The hare said, "My lord, I am not to blame. On the way another lion caught me by force." … Then the hare took him along to show him a deep well. … In the water of the well he showed him the reflection of that very lion. Swollen with rage, the lion in his pride threw himself upon it and died.
+  works:
+    - hi: 'छोटा जीता, और बल से नहीं: सिंह को उसी के क्रोध ने मारा'
+      en: 'The small one wins, and not by strength: the lion is killed by his own anger'
+    - hi: '"पञ्चत्वं गतः" (पाँच तत्त्वों में मिल गया) "मर गया" कहने का कोमल पुराना ढंग है'
+      en: pañcatvaṃ gataḥ, "went to the state of the five elements", is an old, gentle way to say "died"
+    - hi: हर कदम "ततः" (फिर) से आगे बढ़ता है; कथा रुकती नहीं
+      en: Each step moves on with tataḥ, "then"; the story never stands still
+  exercise:
+    hi: '"अस्ति … नाम …" से शुरू करके अपनी कहानी के पहले दो वाक्य लिखिए'
+    en: Begin with "asti … nāma …" and write the first two sentences of a story of your own
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: 2.123–124
+  source:
+    id: hitopadesa
+    where: 2.123–124
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0002-Hitop, 2-2251.conllu
+  tags: [story, animals, wisdom, courage]
+  check: checked
+  note:
+    hi: बीच के कुछ वाक्य छोड़े गए हैं; "…" वहाँ लगा है
+    en: Some sentences are left out where "…" stands
+
+- id: vyaghra-panthau
+  level: 3
+  kind: reader
+  title:
+    hi: बाघ का कंगन
+    en: The tiger's bracelet
+  text: एको वृद्धो व्याघ्रः स्नातः कुशहस्तः सरस्तीरे ब्रूते भो भो पान्थाः इदं सुवर्णकङ्कणं गृह्यताम् । … कुत्र तव कङ्कणम् । व्याघ्रो हस्तं प्रसार्य दर्शयति । पान्थो ऽवदत् कथं मारात्मके त्वयि विश्वासः । … तद् अत्र सरसि स्नात्वा सुवर्णकङ्कणम् इदं गृहाण । ततो यावद् असौ तद्वचःप्रतीतो लोभात् सरः स्नातुं प्रविष्टः तावन् महापङ्के निमग्नः पलायितुम् अक्षमः । तं पङ्के पतितं दृष्ट्वा व्याघ्रो ऽवदत् हह महापङ्के पतितो ऽसि । अतस् त्वाम् अहम् उत्थापयामि ।
+  words:
+    - at: एको
+      word: एकः
+      lemma: एक
+      form: num.m.1.1
+      hi: एक
+      en: one
+    - at: वृद्धो
+      word: वृद्धः
+      lemma: वृद्ध
+      form: adj.m.1.1
+      hi: बूढ़ा
+      en: old
+    - word: व्याघ्रः
+      lemma: व्याघ्र
+      form: n.m.1.1
+      hi: बाघ
+      en: a tiger
+    - word: स्नातः
+      lemma: स्ना
+      form: v.ta.m.1.1
+      hi: नहाया हुआ
+      en: bathed
+    - word: कुशहस्तः
+      lemma: कुशहस्त
+      form: adj.m.1.1
+      parts:
+        - कुश
+        - हस्त
+      hi: हाथ में कुश लिए
+      en: with sacred grass in hand
+    - word: सरस्तीरे
+      lemma: सरस्तीर
+      form: n.n.7.1
+      parts:
+        - सरस्
+        - तीर
+      hi: तालाब के किनारे
+      en: on the shore of a lake
+    - word: ब्रूते
+      lemma: ब्रू
+      form: v.lat.3.1.A
+      hi: कहता है
+      en: says
+    - at: भो
+      word: भोः
+      lemma: भोस्
+      form: ind
+      hi: अरे
+      en: ho!
+    - at: भो
+      word: भोः
+      lemma: भोस्
+      form: ind
+      hi: अरे
+      en: ho!
+    - word: पान्थाः
+      lemma: पान्थ
+      form: n.m.8.3
+      hi: राहगीरो
+      en: travellers!
+    - at: इदं
+      word: इदम्
+      lemma: इदम्
+      form: pron.n.1.1
+      hi: यह
+      en: this
+    - at: सुवर्णकङ्कणं
+      word: सुवर्णकङ्कणम्
+      lemma: सुवर्णकङ्कण
+      form: n.n.1.1
+      parts:
+        - सुवर्ण
+        - कङ्कण
+      hi: सोने का कंगन
+      en: golden bracelet
+    - word: गृह्यताम्
+      lemma: ग्रह्
+      form: v.lot.3.1.pass
+      hi: ले लिया जाए
+      en: let it be taken
+    - word: कुत्र
+      lemma: कुत्र
+      form: ind
+      hi: कहाँ
+      en: where
+    - word: तव
+      lemma: युष्मद्
+      form: pron.-.6.1
+      hi: तेरा
+      en: your
+    - word: कङ्कणम्
+      lemma: कङ्कण
+      form: n.n.1.1
+      hi: कंगन
+      en: bracelet
+    - at: व्याघ्रो
+      word: व्याघ्रः
+      lemma: व्याघ्र
+      form: n.m.1.1
+      hi: बाघ
+      en: a tiger
+    - at: हस्तं
+      word: हस्तम्
+      lemma: हस्त
+      form: n.m.2.1
+      hi: हाथ
+      en: hand, paw
+    - word: प्रसार्य
+      lemma: प्र-सृ
+      form: v.ya_absolutive.caus
+      hi: फैलाकर
+      en: having stretched out
+    - word: दर्शयति
+      lemma: दृश्
+      form: v.lat.3.1.caus
+      hi: दिखाता है
+      en: shows
+    - at: पान्थो
+      word: पान्थः
+      lemma: पान्थ
+      form: n.m.1.1
+      hi: राहगीर
+      en: the traveller
+    - at: ऽवदत्
+      word: अवदत्
+      lemma: वद्
+      form: v.lan.3.1
+      hi: बोला
+      en: said
+    - at: कथं
+      word: कथम्
+      lemma: कथम्
+      form: ind
+      hi: कैसे
+      en: how
+    - word: मारात्मके
+      lemma: मारात्मक
+      form: adj.m.7.1
+      hi: मारना जिसका स्वभाव है
+      en: murderous
+    - word: त्वयि
+      lemma: युष्मद्
+      form: pron.-.7.1
+      hi: तुझ पर
+      en: in you
+    - word: विश्वासः
+      lemma: विश्वास
+      form: n.m.1.1
+      hi: भरोसा
+      en: trust
+    - at: तद्
+      word: तत्
+      lemma: तद्
+      form: ind
+      hi: तो, इसलिए
+      en: so
+    - word: अत्र
+      lemma: अत्र
+      form: ind
+      hi: यहाँ
+      en: here
+    - word: सरसि
+      lemma: सरस्
+      form: n.n.7.1
+      hi: तालाब में
+      en: in the lake
+    - word: स्नात्वा
+      lemma: स्ना
+      form: v.tva
+      hi: नहाकर
+      en: having bathed
+    - word: सुवर्णकङ्कणम्
+      lemma: सुवर्णकङ्कण
+      form: n.n.2.1
+      parts:
+        - सुवर्ण
+        - कङ्कण
+      hi: सोने का कंगन
+      en: golden bracelet
+    - at: इदं
+      word: इदम्
+      lemma: इदम्
+      form: pron.n.2.1
+      hi: यह
+      en: this
+    - word: गृहाण
+      lemma: ग्रह्
+      form: v.lot.2.1
+      hi: ले
+      en: take
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: यावद्
+      word: यावत्
+      lemma: यावत्
+      form: ind
+      hi: जैसे ही
+      en: as soon as
+    - word: असौ
+      lemma: अदस्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - at: तद्वचःप्रतीतो
+      word: तद्वचःप्रतीतः
+      lemma: तद्वचःप्रतीत
+      form: adj.m.1.1
+      parts:
+        - तद्
+        - वचस्
+        - प्रतीत
+      hi: उसकी बात पर भरोसा करके
+      en: trusting his words
+    - word: लोभात्
+      lemma: लोभ
+      form: n.m.5.1
+      hi: लालच से
+      en: out of greed
+    - word: सरः
+      lemma: सरस्
+      form: n.n.2.1
+      hi: तालाब में
+      en: the lake
+    - at: स्नातुं
+      word: स्नातुम्
+      lemma: स्ना
+      form: v.tum
+      hi: नहाने के लिए
+      en: to bathe
+    - word: प्रविष्टः
+      lemma: प्र-विश्
+      form: v.ta.m.1.1
+      hi: उतरा
+      en: entered
+    - at: तावन्
+      word: तावत्
+      lemma: तावत्
+      form: ind
+      hi: वैसे ही
+      en: just then
+    - word: महापङ्के
+      lemma: महापङ्क
+      form: n.m.7.1
+      parts:
+        - महत्
+        - पङ्क
+      hi: गहरे कीचड़ में
+      en: in deep mud
+    - word: निमग्नः
+      lemma: नि-मज्ज्
+      form: v.ta.m.1.1
+      hi: धँसा हुआ
+      en: sunk
+    - word: पलायितुम्
+      lemma: परा-अय्
+      form: v.tum
+      hi: भागने में
+      en: to run away
+    - word: अक्षमः
+      lemma: अक्षम
+      form: adj.m.1.1
+      hi: असमर्थ
+      en: unable
+    - at: तं
+      word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उसको
+      en: him
+    - word: पङ्के
+      lemma: पङ्क
+      form: n.m.7.1
+      hi: कीचड़ में
+      en: in the mud
+    - at: पतितं
+      word: पतितम्
+      lemma: पत्
+      form: v.ta.m.2.1
+      hi: गिरा हुआ
+      en: fallen
+    - word: दृष्ट्वा
+      lemma: दृश्
+      form: v.tva
+      hi: देखकर
+      en: having seen
+    - at: व्याघ्रो
+      word: व्याघ्रः
+      lemma: व्याघ्र
+      form: n.m.1.1
+      hi: बाघ
+      en: a tiger
+    - at: ऽवदत्
+      word: अवदत्
+      lemma: वद्
+      form: v.lan.3.1
+      hi: बोला
+      en: said
+    - word: हह
+      lemma: हह
+      form: ind
+      hi: अरे रे
+      en: oh dear!
+    - word: महापङ्के
+      lemma: महापङ्क
+      form: n.m.7.1
+      parts:
+        - महत्
+        - पङ्क
+      hi: गहरे कीचड़ में
+      en: in deep mud
+    - at: पतितो
+      word: पतितः
+      lemma: पत्
+      form: v.ta.m.1.1
+      hi: गिरा हुआ
+      en: fallen
+    - at: ऽसि
+      word: असि
+      lemma: अस्
+      form: v.lat.2.1
+      hi: है
+      en: you are
+    - at: अतस्
+      word: अतः
+      lemma: अतस्
+      form: ind
+      hi: इसलिए
+      en: therefore
+    - word: त्वाम्
+      lemma: युष्मद्
+      form: pron.-.2.1
+      hi: तुझे
+      en: you
+    - word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: उत्थापयामि
+      lemma: उत्-स्था
+      form: v.lat.1.1.caus
+      hi: उठाता हूँ
+      en: I lift up
+  translation:
+    hi: एक बूढ़ा बाघ नहा-धोकर, हाथ में कुश लिए, तालाब के किनारे कहता है, "अरे राहगीरो, यह सोने का कंगन ले लो!" … "कहाँ है तेरा कंगन?" बाघ हाथ फैलाकर दिखाता है। राहगीर बोला, "तू तो जान लेनेवाला है, तुझ पर भरोसा कैसे?" … "तो इस तालाब में नहाकर यह सोने का कंगन ले ले।" उसकी बात पर भरोसा करके जैसे ही वह लालच में नहाने उतरा, वैसे ही गहरे कीचड़ में धँस गया और भाग न सका। उसे कीचड़ में गिरा देखकर बाघ बोला, "अरे रे, तू तो बड़े कीचड़ में गिर गया! ठहर, मैं तुझे उठाता हूँ।"
+    en: An old tiger, bathed and holding sacred grass, says on the shore of a lake, "Ho, travellers! Take this golden bracelet!" … "Where is your bracelet?" The tiger stretches out his paw and shows it. The traveller said, "You are a killer; how can one trust you?" … "Then bathe in this lake and take this golden bracelet." No sooner had he, believing those words, gone into the lake in his greed than he sank in deep mud and could not run away. Seeing him fallen in the mud, the tiger said, "Oh dear, you have fallen in deep mud! Wait, I shall lift you out."
+  works:
+    - hi: 'बाघ का धर्म दिखावा है, और यह कहा नहीं जाता: नहाया हुआ, हाथ में कुश। पढ़नेवाला ख़ुद समझता है'
+      en: 'The tiger''s piety is a show, and no one says so: bathed, sacred grass in hand. The reader sees it alone'
+    - hi: आख़िरी वाक्य मीठा है और इसीलिए डरावना
+      en: The last sentence is sweet, and therefore frightening
+    - hi: यावत् … तावत् (जैसे ही … वैसे ही) लालच और गिरने को एक पल में बाँध देता है
+      en: yāvat … tāvat, "no sooner … than", ties the greed and the fall into one moment
+  exercise:
+    hi: किसी ठग का एक वाक्य लिखिए जो सुनने में दयालु लगे
+    en: Write one sentence for a cheat that sounds kind
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: 1.6, 1.8, 1.17
+  source:
+    id: hitopadesa
+    where: 1.6, 1.8, 1.17
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  tags: [story, animals, wisdom]
+  check: checked
+  note:
+    hi: बीच के कुछ वाक्य छोड़े गए हैं; "…" वहाँ लगा है
+    en: Some sentences are left out where "…" stands
+
+- id: chaga-dhurtah
+  level: 4
+  kind: reader
+  title:
+    hi: बकरा या कुत्ता?
+    en: A goat or a dog?
+  text: तत्रैकेन धूर्तेन गच्छन् स ब्राह्मणो ऽभिहितः भो ब्राह्मण किम् इति त्वया कुक्कुरः स्कन्धेनोह्यते । विप्रेणोक्तं नायं श्वा किन्तु यज्ञच्छागः । अथान्तरस्थितेनान्येन धूर्तेन तथैवोक्तम् । तद् आकर्ण्य ब्राह्मणश् छागं भूमौ निधाय मुहुर् निरीक्ष्य पुनः स्कन्धे कृत्वा दोलायमानमतिश् चलितः । … ततस् तृतीयधूर्तवचनं श्रुत्वा स्वमतिभ्रमं निश्चित्य छागं त्यक्त्वा ब्राह्मणः स्नात्वा गृहं ययौ । छागश् च तैर् धूर्तैर् नीत्वा भक्षितः ।
+  words:
+    - at: तत्रैकेन
+      word: तत्र
+      lemma: तत्र
+      form: ind
+      hi: वहाँ
+      en: there
+    - at: तत्रैकेन
+      word: एकेन
+      lemma: एक
+      form: num.m.3.1
+      hi: एक के द्वारा
+      en: by one
+    - word: धूर्तेन
+      lemma: धूर्त
+      form: n.m.3.1
+      hi: ठग के द्वारा
+      en: rogue
+    - word: गच्छन्
+      lemma: गम्
+      form: v.at.m.1.1
+      hi: जाता हुआ
+      en: as he went
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: that
+    - at: ब्राह्मणो
+      word: ब्राह्मणः
+      lemma: ब्राह्मण
+      form: n.m.1.1
+      hi: ब्राह्मण
+      en: brahmin
+    - at: ऽभिहितः
+      word: अभिहितः
+      lemma: अभि-धा
+      form: v.ta.m.1.1
+      hi: से कहा गया
+      en: was spoken to
+    - at: भो
+      word: भोः
+      lemma: भोस्
+      form: ind
+      hi: अजी
+      en: sir!
+    - word: ब्राह्मण
+      lemma: ब्राह्मण
+      form: n.m.8.1
+      hi: हे ब्राह्मण
+      en: brahmin!
+    - word: किम्
+      lemma: किम्
+      form: ind
+      hi: क्यों (इति के साथ)
+      en: why (with iti)
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: so
+    - word: त्वया
+      lemma: युष्मद्
+      form: pron.-.3.1
+      hi: आपके द्वारा
+      en: by you
+    - word: कुक्कुरः
+      lemma: कुक्कुर
+      form: n.m.1.1
+      hi: कुत्ता
+      en: a dog
+    - at: स्कन्धेनोह्यते
+      word: स्कन्धेन
+      lemma: स्कन्ध
+      form: n.m.3.1
+      hi: कंधे से
+      en: on the shoulder
+    - at: स्कन्धेनोह्यते
+      word: उह्यते
+      lemma: वह्
+      form: v.lat.3.1.pass
+      hi: ढोया जाता है
+      en: is carried
+    - at: विप्रेणोक्तं
+      word: विप्रेण
+      lemma: विप्र
+      form: n.m.3.1
+      hi: ब्राह्मण के द्वारा
+      en: by the brahmin
+    - at: विप्रेणोक्तं
+      word: उक्तम्
+      lemma: वच्
+      form: v.ta.n.1.1
+      hi: कहा गया
+      en: it was said
+    - at: नायं
+      word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - at: नायं
+      word: अयम्
+      lemma: इदम्
+      form: pron.m.1.1
+      hi: यह
+      en: this
+    - word: श्वा
+      lemma: श्वन्
+      form: n.m.1.1
+      hi: कुत्ता
+      en: a dog
+    - word: किन्तु
+      lemma: किन्तु
+      form: ind
+      hi: बल्कि, पर
+      en: but
+    - word: यज्ञच्छागः
+      lemma: यज्ञच्छाग
+      form: n.m.1.1
+      parts:
+        - यज्ञ
+        - छाग
+      hi: यज्ञ का बकरा
+      en: a goat for sacrifice
+    - at: अथान्तरस्थितेनान्येन
+      word: अथ
+      lemma: अथ
+      form: ind
+      hi: फिर
+      en: then
+    - at: अथान्तरस्थितेनान्येन
+      word: अन्तरस्थितेन
+      lemma: अन्तरस्थित
+      form: adj.m.3.1
+      parts:
+        - अन्तर
+        - स्थित
+      hi: कुछ दूर खड़े
+      en: standing some way on
+    - at: अथान्तरस्थितेनान्येन
+      word: अन्येन
+      lemma: अन्य
+      form: pron.m.3.1
+      hi: दूसरे
+      en: by another
+    - word: धूर्तेन
+      lemma: धूर्त
+      form: n.m.3.1
+      hi: ठग के द्वारा
+      en: rogue
+    - at: तथैवोक्तम्
+      word: तथा
+      lemma: तथा
+      form: ind
+      hi: वैसे
+      en: so
+    - at: तथैवोक्तम्
+      word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: just
+    - at: तथैवोक्तम्
+      word: उक्तम्
+      lemma: वच्
+      form: v.ta.n.1.1
+      hi: कहा गया
+      en: it was said
+    - at: तद्
+      word: तत्
+      lemma: तद्
+      form: pron.n.2.1
+      hi: वह
+      en: that
+    - word: आकर्ण्य
+      lemma: आ-कर्ण्
+      form: v.ya_absolutive
+      hi: सुनकर
+      en: having heard
+    - at: ब्राह्मणश्
+      word: ब्राह्मणः
+      lemma: ब्राह्मण
+      form: n.m.1.1
+      hi: ब्राह्मण
+      en: brahmin
+    - at: छागं
+      word: छागम्
+      lemma: छाग
+      form: n.m.2.1
+      hi: बकरे को
+      en: the goat
+    - word: भूमौ
+      lemma: भूमि
+      form: n.f.7.1
+      hi: ज़मीन पर
+      en: on the ground
+    - word: निधाय
+      lemma: नि-धा
+      form: v.ya_absolutive
+      hi: रखकर
+      en: having set down
+    - word: मुहुर्
+      lemma: मुहुर्
+      form: ind
+      hi: बार-बार
+      en: again and again
+    - word: निरीक्ष्य
+      lemma: निर्-ईक्ष्
+      form: v.ya_absolutive
+      hi: देखकर
+      en: having looked
+    - at: पुनः
+      word: पुनर्
+      lemma: पुनर्
+      form: ind
+      hi: फिर
+      en: again
+    - word: स्कन्धे
+      lemma: स्कन्ध
+      form: n.m.7.1
+      hi: कंधे पर
+      en: on the shoulder
+    - word: कृत्वा
+      lemma: कृ
+      form: v.tva
+      hi: करके, रखकर
+      en: having put
+    - at: दोलायमानमतिश्
+      word: दोलायमानमतिः
+      lemma: दोलायमानमति
+      form: adj.m.1.1
+      parts:
+        - दोलायमान
+        - मति
+      hi: जिसका मन डगमगा रहा है
+      en: with a mind swinging to and fro
+    - word: चलितः
+      lemma: चल्
+      form: v.ta.m.1.1
+      hi: चल पड़ा
+      en: went on
+    - at: ततस्
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: तृतीयधूर्तवचनं
+      word: तृतीयधूर्तवचनम्
+      lemma: तृतीयधूर्तवचन
+      form: n.n.2.1
+      parts:
+        - तृतीय
+        - धूर्त
+        - वचन
+      hi: तीसरे ठग की बात
+      en: the third rogue's words
+    - word: श्रुत्वा
+      lemma: श्रु
+      form: v.tva
+      hi: सुनकर
+      en: having heard
+    - at: स्वमतिभ्रमं
+      word: स्वमतिभ्रमम्
+      lemma: स्वमतिभ्रम
+      form: n.m.2.1
+      parts:
+        - स्व
+        - मति
+        - भ्रम
+      hi: अपनी बुद्धि की भूल
+      en: the error of his own mind
+    - word: निश्चित्य
+      lemma: निस्-चि
+      form: v.ya_absolutive
+      hi: पक्का मानकर
+      en: having become sure of
+    - at: छागं
+      word: छागम्
+      lemma: छाग
+      form: n.m.2.1
+      hi: बकरे को
+      en: the goat
+    - word: त्यक्त्वा
+      lemma: त्यज्
+      form: v.tva
+      hi: छोड़कर
+      en: having let go
+    - word: ब्राह्मणः
+      lemma: ब्राह्मण
+      form: n.m.1.1
+      hi: ब्राह्मण
+      en: brahmin
+    - word: स्नात्वा
+      lemma: स्ना
+      form: v.tva
+      hi: नहाकर
+      en: having bathed
+    - at: गृहं
+      word: गृहम्
+      lemma: गृह
+      form: n.n.2.1
+      hi: घर
+      en: home
+    - word: ययौ
+      lemma: या
+      form: v.lit.3.1
+      hi: गया
+      en: went
+    - at: छागश्
+      word: छागः
+      lemma: छाग
+      form: n.m.1.1
+      hi: बकरा
+      en: the goat
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - at: तैर्
+      word: तैः
+      lemma: तद्
+      form: pron.m.3.3
+      hi: उन
+      en: by those
+    - at: धूर्तैर्
+      word: धूर्तैः
+      lemma: धूर्त
+      form: n.m.3.3
+      hi: ठगों के द्वारा
+      en: rogues
+    - word: नीत्वा
+      lemma: नी
+      form: v.tva
+      hi: ले जाकर
+      en: having led away
+    - word: भक्षितः
+      lemma: भक्ष्
+      form: v.ta.m.1.1
+      hi: खाया गया
+      en: was eaten
+  translation:
+    hi: (एक ब्राह्मण यज्ञ के लिए बकरा कंधे पर लिए जा रहा था।) वहाँ एक ठग ने उससे कहा, "ब्राह्मण देवता, आप कुत्ते को कंधे पर क्यों ढो रहे हैं?" ब्राह्मण ने कहा, "यह कुत्ता नहीं, यज्ञ का बकरा है।" आगे खड़े दूसरे ठग ने भी वही बात कही। यह सुनकर ब्राह्मण ने बकरे को ज़मीन पर रखा, बार-बार देखा, फिर कंधे पर रखकर डगमगाते मन से चल पड़ा। … तीसरे ठग की बात सुनकर उसे पक्का हो गया कि भूल उसी की है; वह बकरा छोड़कर, नहाकर घर चला गया। और ठग बकरे को ले जाकर खा गए।
+    en: (A brahmin was carrying a goat on his shoulder for a sacrifice.) There a rogue said to him as he went, "Sir, why do you carry a dog on your shoulder?" The brahmin said, "This is not a dog but a goat for the sacrifice." A second rogue, standing farther on, said just the same. Hearing that, the brahmin set the goat on the ground, looked at it again and again, put it back on his shoulder and went on with a wavering mind. … When he heard the third rogue say it, he became sure that the error was his own, let the goat go, bathed and went home. And the rogues led the goat away and ate it.
+  works:
+    - hi: 'एक ही झूठ तीन बार, और हर बार ब्राह्मण का भरोसा थोड़ा और गिरता है: इनकार, शक, हार'
+      en: 'One lie three times over, and each time the brahmin''s trust in himself sinks: denial, doubt, defeat'
+    - hi: 'मन की दशा काम में दिखती है: नीचे रखा, देखा, फिर उठाया'
+      en: 'The state of his mind is shown by what he does: sets it down, looks, picks it up again'
+    - hi: '"-त्वा/-य" (करके) की कड़ी चार-पाँच कामों को एक वाक्य में पिरो देती है'
+      en: A string of -tvā and -ya, "having done", threads four or five actions into one sentence
+  exercise:
+    hi: ऐसा एक वाक्य लिखिए जिसमें तीन काम "-त्वा" या "-य" से जुड़े हों और चौथा मुख्य क्रिया हो
+    en: Write one sentence with three actions in -tvā or -ya and a fourth as the main verb
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: 4.60, 4.66
+  source:
+    id: hitopadesa
+    where: 4.60, 4.66
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0004-Hitop, 4-8311.conllu
+  tags: [story, truth, wisdom]
+  check: checked
+  note:
+    hi: बीच के कुछ वाक्य छोड़े गए हैं; "…" वहाँ लगा है
+    en: Some sentences are left out where "…" stands
+
+- id: nakulah
+  level: 4
+  kind: reader
+  title:
+    hi: नेवला
+    en: The mongoose
+  text: ततस् तेन नकुलेन बालकसमीपम् आगच्छन् कृष्णसर्पो दृष्टो व्यापाद्य कोपात् खण्डं खण्डं कृत्वा भक्षितश् च । ततो ऽसौ नकुलो ब्राह्मणम् आयान्तम् अवलोक्य रक्तविलिप्तमुखपदः सत्वरम् उपगम्य तच्चरणयोर् लुलोठ । ततः स विप्रस् तथाविधं दृष्ट्वा मम बालको ऽनेन खादित इत्य् अवधार्य नकुलं व्यापादितवान् । अनन्तरं यावद् उपसृत्यापत्यं पश्यति ब्राह्मणस् तावद् बालकः सुस्थः स्वपिति सर्पश् च व्यापादितस् तिष्ठति । ततस् तम् उपकारकं नकुलं निरीक्ष्य भावितचेताः स ब्राह्मणः परं विषादम् अगमत् ।
+  words:
+    - at: ततस्
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - word: तेन
+      lemma: तद्
+      form: pron.m.3.1
+      hi: उस
+      en: by that
+    - word: नकुलेन
+      lemma: नकुल
+      form: n.m.3.1
+      hi: नेवले के द्वारा
+      en: mongoose
+    - word: बालकसमीपम्
+      lemma: बालकसमीप
+      form: n.n.2.1
+      parts:
+        - बालक
+        - समीप
+      hi: बच्चे के पास
+      en: near the child
+    - word: आगच्छन्
+      lemma: आ-गम्
+      form: v.at.m.1.1
+      hi: आता हुआ
+      en: coming
+    - at: कृष्णसर्पो
+      word: कृष्णसर्पः
+      lemma: कृष्णसर्प
+      form: n.m.1.1
+      parts:
+        - कृष्ण
+        - सर्प
+      hi: काला साँप
+      en: a black snake
+    - at: दृष्टो
+      word: दृष्टः
+      lemma: दृश्
+      form: v.ta.m.1.1
+      hi: देखा गया
+      en: was seen
+    - word: व्यापाद्य
+      lemma: वि-आ-पद्
+      form: v.ya_absolutive.caus
+      hi: मारकर
+      en: having killed
+    - word: कोपात्
+      lemma: कोप
+      form: n.m.5.1
+      hi: क्रोध से
+      en: out of anger
+    - at: खण्डं
+      word: खण्डम्
+      lemma: खण्ड
+      form: n.m.2.1
+      hi: टुकड़ा
+      en: piece
+    - at: खण्डं
+      word: खण्डम्
+      lemma: खण्ड
+      form: n.m.2.1
+      hi: टुकड़ा
+      en: piece
+    - word: कृत्वा
+      lemma: कृ
+      form: v.tva
+      hi: करके
+      en: having made
+    - at: भक्षितश्
+      word: भक्षितः
+      lemma: भक्ष्
+      form: v.ta.m.1.1
+      hi: खाया गया
+      en: was eaten
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: ऽसौ
+      word: असौ
+      lemma: अदस्
+      form: pron.m.1.1
+      hi: वह
+      en: that
+    - at: नकुलो
+      word: नकुलः
+      lemma: नकुल
+      form: n.m.1.1
+      hi: नेवला
+      en: mongoose
+    - word: ब्राह्मणम्
+      lemma: ब्राह्मण
+      form: n.m.2.1
+      hi: ब्राह्मण को
+      en: the brahmin
+    - word: आयान्तम्
+      lemma: आ-या
+      form: v.at.m.2.1
+      hi: आते हुए
+      en: coming
+    - word: अवलोक्य
+      lemma: अव-लोक्
+      form: v.ya_absolutive
+      hi: देखकर
+      en: having seen
+    - word: रक्तविलिप्तमुखपदः
+      lemma: रक्तविलिप्तमुखपद
+      form: adj.m.1.1
+      parts:
+        - रक्त
+        - विलिप्त
+        - मुख
+        - पद
+      hi: जिसका मुँह और पैर लहू से सने हैं
+      en: its mouth and feet smeared with blood
+    - word: सत्वरम्
+      lemma: सत्वरम्
+      form: ind
+      hi: जल्दी से
+      en: quickly
+    - word: उपगम्य
+      lemma: उप-गम्
+      form: v.ya_absolutive
+      hi: पास जाकर
+      en: having gone up
+    - at: तच्चरणयोर्
+      word: तच्चरणयोः
+      lemma: तच्चरण
+      form: n.m.7.2
+      parts:
+        - तद्
+        - चरण
+      hi: उसके दोनों पैरों में
+      en: at his feet
+    - word: लुलोठ
+      lemma: लुठ्
+      form: v.lit.3.1
+      hi: लोटा
+      en: rolled
+    - word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: that
+    - at: विप्रस्
+      word: विप्रः
+      lemma: विप्र
+      form: n.m.1.1
+      hi: ब्राह्मण
+      en: brahmin
+    - at: तथाविधं
+      word: तथाविधम्
+      lemma: तथाविध
+      form: adj.m.2.1
+      hi: उस हाल में
+      en: in that state
+    - word: दृष्ट्वा
+      lemma: दृश्
+      form: v.tva
+      hi: देखकर
+      en: having seen
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरा
+      en: my
+    - at: बालको
+      word: बालकः
+      lemma: बालक
+      form: n.m.1.1
+      hi: बच्चा
+      en: child
+    - at: ऽनेन
+      word: अनेन
+      lemma: इदम्
+      form: pron.m.3.1
+      hi: इसके द्वारा
+      en: by this one
+    - at: खादित
+      word: खादितः
+      lemma: खाद्
+      form: v.ta.m.1.1
+      hi: खाया गया
+      en: eaten
+    - at: इत्य्
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: so (ends the thought)
+    - word: अवधार्य
+      lemma: अव-धृ
+      form: v.ya_absolutive.caus
+      hi: पक्का मानकर
+      en: having concluded
+    - at: नकुलं
+      word: नकुलम्
+      lemma: नकुल
+      form: n.m.2.1
+      hi: नेवले को
+      en: the mongoose
+    - word: व्यापादितवान्
+      lemma: वि-आ-पद्
+      form: v.tavat.m.1.1.caus
+      hi: मार डाला
+      en: killed
+    - at: अनन्तरं
+      word: अनन्तरम्
+      lemma: अनन्तरम्
+      form: ind
+      hi: इसके बाद
+      en: after that
+    - at: यावद्
+      word: यावत्
+      lemma: यावत्
+      form: ind
+      hi: जब
+      en: when
+    - at: उपसृत्यापत्यं
+      word: उपसृत्य
+      lemma: उप-सृ
+      form: v.ya_absolutive
+      hi: पास जाकर
+      en: having gone near
+    - at: उपसृत्यापत्यं
+      word: अपत्यम्
+      lemma: अपत्य
+      form: n.n.2.1
+      hi: बच्चे को
+      en: his child
+    - word: पश्यति
+      lemma: दृश्
+      form: v.lat.3.1
+      hi: देखता है
+      en: looks at
+    - at: ब्राह्मणस्
+      word: ब्राह्मणः
+      lemma: ब्राह्मण
+      form: n.m.1.1
+      hi: ब्राह्मण
+      en: the brahmin
+    - at: तावद्
+      word: तावत्
+      lemma: तावत्
+      form: ind
+      hi: तब
+      en: then
+    - word: बालकः
+      lemma: बालक
+      form: n.m.1.1
+      hi: बच्चा
+      en: child
+    - word: सुस्थः
+      lemma: सुस्थ
+      form: adj.m.1.1
+      hi: भला-चंगा
+      en: safe and well
+    - word: स्वपिति
+      lemma: स्वप्
+      form: v.lat.3.1
+      hi: सोता है
+      en: sleeps
+    - at: सर्पश्
+      word: सर्पः
+      lemma: सर्प
+      form: n.m.1.1
+      hi: साँप
+      en: the snake
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - at: व्यापादितस्
+      word: व्यापादितः
+      lemma: वि-आ-पद्
+      form: v.ta.m.1.1.caus
+      hi: मारा हुआ
+      en: killed
+    - word: तिष्ठति
+      lemma: स्था
+      form: v.lat.3.1
+      hi: पड़ा है
+      en: lies, stays
+    - at: ततस्
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उस
+      en: that
+    - at: उपकारकं
+      word: उपकारकम्
+      lemma: उपकारक
+      form: adj.m.2.1
+      hi: भला करनेवाले
+      en: helpful
+    - at: नकुलं
+      word: नकुलम्
+      lemma: नकुल
+      form: n.m.2.1
+      hi: नेवले को
+      en: the mongoose
+    - word: निरीक्ष्य
+      lemma: निर्-ईक्ष्
+      form: v.ya_absolutive
+      hi: देखकर
+      en: having gazed at
+    - word: भावितचेताः
+      lemma: भावितचेतस्
+      form: adj.m.1.1
+      parts:
+        - भावित
+        - चेतस्
+      hi: जिसका मन पिघल गया
+      en: with heart moved
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: that
+    - word: ब्राह्मणः
+      lemma: ब्राह्मण
+      form: n.m.1.1
+      hi: ब्राह्मण
+      en: the brahmin
+    - at: परं
+      word: परम्
+      lemma: पर
+      form: adj.m.2.1
+      hi: बहुत गहरे
+      en: utmost
+    - word: विषादम्
+      lemma: विषाद
+      form: n.m.2.1
+      hi: दुख में
+      en: grief
+    - word: अगमत्
+      lemma: गम्
+      form: v.lun.3.1
+      hi: गया
+      en: went
+  translation:
+    hi: (ब्राह्मण अपने बच्चे की रखवाली के लिए पाले हुए नेवले को छोड़ गया था।) उस नेवले ने बच्चे के पास आते काले साँप को देखा, उसे मार डाला और क्रोध में टुकड़े-टुकड़े करके खा गया। फिर ब्राह्मण को आते देखकर वह नेवला, जिसका मुँह और पंजे लहू से सने थे, झट पास जाकर उसके पैरों में लोटने लगा। ब्राह्मण ने उसे उस हाल में देखा, समझा कि "इसने मेरा बच्चा खा लिया", और नेवले को मार डाला। फिर जब पास जाकर उसने बच्चे को देखा, तो बच्चा मज़े से सो रहा था और साँप मरा पड़ा था। उस भला करनेवाले नेवले को देखकर ब्राह्मण का मन पिघल गया और वह गहरे दुख में डूब गया।
+    en: '(A brahmin had left the mongoose he had reared to guard his child.) The mongoose saw a black snake coming near the child, killed it and in its anger tore it to pieces and ate it. Then, seeing the brahmin come, the mongoose, its mouth and paws smeared with blood, ran up and rolled at his feet. The brahmin saw it in that state, concluded "it has eaten my child", and killed the mongoose. Then he went up and looked: the child was sleeping peacefully, and the snake lay dead. He gazed at the mongoose that had served him so well, his heart melted, and he fell into the deepest grief.'
+  works:
+    - hi: पढ़नेवाला सच पहले से जानता है, ब्राह्मण नहीं। दुख इसी अंतर से बनता है
+      en: The reader knows the truth before the brahmin does. The grief is made of that gap
+    - hi: नेवले का प्यार (पैरों में लोटना) और ब्राह्मण का वार साथ-साथ वाक्यों में हैं
+      en: The mongoose's love, rolling at his feet, and the brahmin's blow stand in neighbouring sentences
+    - hi: 'यावत् … तावत् पर सच खुलता है, और लेखक कोई उपदेश नहीं देता: बस "परं विषादम् अगमत्"'
+      en: 'The truth opens at yāvat … tāvat, and the writer does not preach: only "he went to utter grief"'
+  exercise:
+    hi: 'जल्दी में हुई अपनी किसी भूल पर तीन वाक्य लिखिए: आपने क्या देखा, क्या समझा, सच क्या था'
+    en: 'Write three sentences on a mistake made in haste: what you saw, what you concluded, what was true'
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: '4.103'
+  source:
+    id: hitopadesa
+    where: '4.103'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0004-Hitop, 4-8311.conllu
+  tags: [story, grief, animals, wisdom]
+  check: checked
+  note:
+    hi: हमारी प्रति में "नकुलः व्यापादितवान्" छपा है; अर्थ के अनुसार यहाँ द्वितीया "नकुलं" रखी गई है
+    en: The open copy prints nakulaḥ vyāpāditavān; the sense needs the accusative nakulaṃ, given here
+
+- id: gardabhah
+  level: 4
+  kind: reader
+  title:
+    hi: बाघ की खाल में गधा
+    en: The donkey in the tiger's skin
+  text: अस्ति हस्तिनापुरे विलासो नाम रजकः । तस्य गर्दभो ऽतिभारवहनाद् दुर्बलो मुमूर्षुर् इवाभवत् । ततस् तेन रजकेनासौ व्याघ्रचर्मणा प्रच्छाद्यारण्यकसमीपे सस्यक्षेत्रे विमुक्तः । ततो दूरात् तम् अवलोक्य व्याघ्रबुद्ध्या क्षेत्रपतयः सत्वरं पलायन्ते । … ततस् तेन सस्यरक्षकेण चीत्कारशब्दाद् गर्दभो ऽयम् इति निश्चित्य लीलयैव व्यापादितः ।
+  words:
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है, था
+      en: there is, there was
+    - word: हस्तिनापुरे
+      lemma: हस्तिनापुर
+      form: name.n.7.1
+      hi: हस्तिनापुर में
+      en: in Hastināpura
+    - at: विलासो
+      word: विलासः
+      lemma: विलास
+      form: name.m.1.1
+      hi: विलास (नाम)
+      en: Vilāsa, a name
+    - word: नाम
+      lemma: नाम
+      form: ind
+      hi: नाम से
+      en: by name
+    - word: रजकः
+      lemma: रजक
+      form: n.m.1.1
+      hi: धोबी
+      en: a washerman
+    - word: तस्य
+      lemma: तद्
+      form: pron.m.6.1
+      hi: उसका
+      en: his
+    - at: गर्दभो
+      word: गर्दभः
+      lemma: गर्दभ
+      form: n.m.1.1
+      hi: गधा
+      en: donkey
+    - at: ऽतिभारवहनाद्
+      word: अतिभारवहनात्
+      lemma: अतिभारवहन
+      form: n.n.5.1
+      parts:
+        - अतिभार
+        - वहन
+      hi: बहुत बोझ ढोने से
+      en: from carrying too much
+    - at: दुर्बलो
+      word: दुर्बलः
+      lemma: दुर्बल
+      form: adj.m.1.1
+      hi: दुबला, कमज़ोर
+      en: weak
+    - at: मुमूर्षुर्
+      word: मुमूर्षुः
+      lemma: मुमूर्षु
+      form: adj.m.1.1
+      hi: मरने को हो रहा
+      en: about to die
+    - at: इवाभवत्
+      word: इव
+      lemma: इव
+      form: ind
+      hi: जैसा
+      en: as if
+    - at: इवाभवत्
+      word: अभवत्
+      lemma: भू
+      form: v.lan.3.1
+      hi: हो गया
+      en: became
+    - at: ततस्
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - word: तेन
+      lemma: तद्
+      form: pron.m.3.1
+      hi: उस
+      en: by that
+    - at: रजकेनासौ
+      word: रजकेन
+      lemma: रजक
+      form: n.m.3.1
+      hi: धोबी के द्वारा
+      en: washerman
+    - at: रजकेनासौ
+      word: असौ
+      lemma: अदस्
+      form: pron.m.1.1
+      hi: वह
+      en: it
+    - word: व्याघ्रचर्मणा
+      lemma: व्याघ्रचर्मन्
+      form: n.n.3.1
+      parts:
+        - व्याघ्र
+        - चर्मन्
+      hi: बाघ की खाल से
+      en: with a tiger's skin
+    - at: प्रच्छाद्यारण्यकसमीपे
+      word: प्रच्छाद्य
+      lemma: प्र-छद्
+      form: v.ya_absolutive.caus
+      hi: ढककर
+      en: having covered
+    - at: प्रच्छाद्यारण्यकसमीपे
+      word: अरण्यकसमीपे
+      lemma: अरण्यकसमीप
+      form: n.n.7.1
+      parts:
+        - अरण्यक
+        - समीप
+      hi: जंगल के पास
+      en: near the forest
+    - word: सस्यक्षेत्रे
+      lemma: सस्यक्षेत्र
+      form: n.n.7.1
+      parts:
+        - सस्य
+        - क्षेत्र
+      hi: फ़सल के खेत में
+      en: in a field of corn
+    - word: विमुक्तः
+      lemma: वि-मुच्
+      form: v.ta.m.1.1
+      hi: छोड़ा गया
+      en: was let loose
+    - at: ततो
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - word: दूरात्
+      lemma: दूर
+      form: n.n.5.1
+      hi: दूर से
+      en: from afar
+    - word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उसको
+      en: it
+    - word: अवलोक्य
+      lemma: अव-लोक्
+      form: v.ya_absolutive
+      hi: देखकर
+      en: having seen
+    - word: व्याघ्रबुद्ध्या
+      lemma: व्याघ्रबुद्धि
+      form: n.f.3.1
+      parts:
+        - व्याघ्र
+        - बुद्धि
+      hi: बाघ समझकर
+      en: with the thought "a tiger"
+    - word: क्षेत्रपतयः
+      lemma: क्षेत्रपति
+      form: n.m.1.3
+      parts:
+        - क्षेत्र
+        - पति
+      hi: खेतों के मालिक
+      en: owners of the fields
+    - at: सत्वरं
+      word: सत्वरम्
+      lemma: सत्वरम्
+      form: ind
+      hi: झट
+      en: quickly
+    - word: पलायन्ते
+      lemma: परा-अय्
+      form: v.lat.3.3.A
+      hi: भाग जाते हैं
+      en: run away
+    - at: ततस्
+      word: ततः
+      lemma: ततस्
+      form: ind
+      hi: फिर, तब
+      en: then
+    - word: तेन
+      lemma: तद्
+      form: pron.m.3.1
+      hi: उस
+      en: by that
+    - word: सस्यरक्षकेण
+      lemma: सस्यरक्षक
+      form: n.m.3.1
+      parts:
+        - सस्य
+        - रक्षक
+      hi: फ़सल के रखवाले के द्वारा
+      en: by the watchman of the corn
+    - at: चीत्कारशब्दाद्
+      word: चीत्कारशब्दात्
+      lemma: चीत्कारशब्द
+      form: n.m.5.1
+      parts:
+        - चीत्कार
+        - शब्द
+      hi: रेंकने की आवाज़ से
+      en: from the sound of braying
+    - at: गर्दभो
+      word: गर्दभः
+      lemma: गर्दभ
+      form: n.m.1.1
+      hi: गधा
+      en: donkey
+    - at: ऽयम्
+      word: अयम्
+      lemma: इदम्
+      form: pron.m.1.1
+      hi: यह
+      en: this
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: so (ends the thought)
+    - word: निश्चित्य
+      lemma: निस्-चि
+      form: v.ya_absolutive
+      hi: पक्का करके
+      en: having become sure
+    - at: लीलयैव
+      word: लीलया
+      lemma: लीला
+      form: n.f.3.1
+      hi: खेल-खेल में
+      en: with ease, in play
+    - at: लीलयैव
+      word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: just
+    - word: व्यापादितः
+      lemma: वि-आ-पद्
+      form: v.ta.m.1.1.caus
+      hi: मारा गया
+      en: was killed
+  translation:
+    hi: हस्तिनापुर में विलास नाम का एक धोबी था। उसका गधा बहुत बोझ ढोने से दुबला होकर मरने जैसा हो गया। तब धोबी ने उसे बाघ की खाल ओढ़ाकर जंगल के पास एक खेत में छोड़ दिया। दूर से उसे देखकर खेत के मालिक बाघ समझते और झट भाग जाते। … (एक दिन गधा रेंका।) रेंकने की आवाज़ से "यह तो गधा है", ऐसा पक्का करके खेत के रखवाले ने उसे खेल-खेल में मार डाला।
+    en: In Hastināpura there was a washerman named Vilāsa. His donkey had grown weak from carrying heavy loads and seemed about to die. So the washerman covered it with a tiger's skin and let it loose in a field near the forest. Seeing it from afar, the owners of the fields took it for a tiger and ran away at once. … (One day the donkey brayed.) From the sound of the braying the watchman became sure, "this is a donkey", and killed it with ease.
+  works:
+    - hi: 'पूरी कथा एक बात पर टिकी है: खाल बदली, आवाज़ नहीं। और यह बात लेखक कहता नहीं'
+      en: 'The whole tale rests on one thing: the skin changed, not the voice. And the writer does not say so'
+    - hi: '"लीलया एव" (खेल-खेल में) एक शब्द में दिखाता है कि डर कितना झूठा था'
+      en: līlayā eva, "with ease, as if in play", shows in a word how empty the fear had been
+  exercise:
+    hi: 'एक वाक्य लिखिए: किसी का भेद उसकी किस बात से खुला? "… शब्दात् … अयम् इति निश्चित्य …"'
+    en: 'Write one sentence on how someone was found out: "… śabdāt … ayam iti niścitya …"'
+  author:
+    hi: नारायण
+    en: Nārāyaṇa
+  work:
+    hi: हितोपदेश
+    en: Hitopadeśa
+  location: '3.10'
+  source:
+    id: hitopadesa
+    where: '3.10'
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  tags: [story, animals, truth]
+  check: checked
+  note:
+    hi: बीच के कुछ वाक्य छोड़े गए हैं; "…" वहाँ लगा है
+    en: Some sentences are left out where "…" stands
+
+- id: lavanam
+  level: 4
+  kind: reader
+  title:
+    hi: पानी में नमक
+    en: Salt in water
+  text: लवणम् एतद् उदके ऽवधायाथ मा प्रातर् उपसीदथा इति । स ह तथा चकार । … अङ्गास्यान्ताद् आचामेति । कथम् इति । लवणम् इति । मध्याद् आचामेति । कथम् इति । लवणम् इति । अन्ताद् आचामेति । कथम् इति । लवणम् इति ।
+  words:
+    - word: लवणम्
+      lemma: लवण
+      form: n.n.2.1
+      hi: नमक
+      en: salt
+    - at: एतद्
+      word: एतत्
+      lemma: एतद्
+      form: pron.n.2.1
+      hi: यह
+      en: this
+    - word: उदके
+      lemma: उदक
+      form: n.n.7.1
+      hi: पानी में
+      en: in water
+    - at: ऽवधायाथ
+      word: अवधाय
+      lemma: अव-धा
+      form: v.ya_absolutive
+      hi: डालकर
+      en: having put
+    - at: ऽवधायाथ
+      word: अथ
+      lemma: अथ
+      form: ind
+      hi: फिर
+      en: then
+    - word: मा
+      lemma: अस्मद्
+      form: pron.-.2.1
+      hi: मेरे पास
+      en: to me
+    - word: प्रातर्
+      lemma: प्रातर्
+      form: ind
+      hi: सवेरे
+      en: in the morning
+    - at: उपसीदथा
+      word: उपसीदथाः
+      lemma: उप-सद्
+      form: v.lan.2.1.A
+      hi: पास आकर बैठना (वैदिक रूप)
+      en: come and sit near (Vedic form)
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - at: स
+      word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: उसने, वह
+      en: he
+    - word: ह
+      lemma: ह
+      form: ind
+      hi: (पुरानी कथा का छोटा शब्द)
+      en: a particle of old story-telling
+    - word: तथा
+      lemma: तथा
+      form: ind
+      hi: वैसा
+      en: so
+    - word: चकार
+      lemma: कृ
+      form: v.lit.3.1
+      hi: किया
+      en: did
+    - at: अङ्गास्यान्ताद्
+      word: अङ्ग
+      lemma: अङ्ग
+      form: ind
+      hi: बेटा, प्यारे (पुकारने में)
+      en: dear boy
+    - at: अङ्गास्यान्ताद्
+      word: अस्य
+      lemma: इदम्
+      form: pron.n.6.1
+      hi: इसके
+      en: of this
+    - at: अङ्गास्यान्ताद्
+      word: अन्तात्
+      lemma: अन्त
+      form: n.m.5.1
+      hi: सिरे से
+      en: from the end
+    - at: आचामेति
+      word: आचाम
+      lemma: आ-चम्
+      form: v.lot.2.1
+      hi: घूँट भरो
+      en: sip
+    - at: आचामेति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: कथम्
+      lemma: कथम्
+      form: ind
+      hi: कैसा
+      en: how
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: लवणम्
+      lemma: लवण
+      form: adj.n.1.1
+      hi: नमकीन
+      en: salt, salty
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - at: मध्याद्
+      word: मध्यात्
+      lemma: मध्य
+      form: n.n.5.1
+      hi: बीच से
+      en: from the middle
+    - at: आचामेति
+      word: आचाम
+      lemma: आ-चम्
+      form: v.lot.2.1
+      hi: घूँट भरो
+      en: sip
+    - at: आचामेति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: कथम्
+      lemma: कथम्
+      form: ind
+      hi: कैसा
+      en: how
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: लवणम्
+      lemma: लवण
+      form: adj.n.1.1
+      hi: नमकीन
+      en: salt, salty
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - at: अन्ताद्
+      word: अन्तात्
+      lemma: अन्त
+      form: n.m.5.1
+      hi: सिरे से
+      en: from the end
+    - at: आचामेति
+      word: आचाम
+      lemma: आ-चम्
+      form: v.lot.2.1
+      hi: घूँट भरो
+      en: sip
+    - at: आचामेति
+      word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: कथम्
+      lemma: कथम्
+      form: ind
+      hi: कैसा
+      en: how
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+    - word: लवणम्
+      lemma: लवण
+      form: adj.n.1.1
+      hi: नमकीन
+      en: salt, salty
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा
+      en: ends the words spoken
+  translation:
+    hi: '"यह नमक पानी में डालकर कल सवेरे मेरे पास आना।" उसने वैसा ही किया। … "बेटा, इसके एक सिरे से चखो। कैसा है?" "नमकीन।" "बीच से चखो। कैसा है?" "नमकीन।" "दूसरे सिरे से चखो। कैसा है?" "नमकीन।"'
+    en: '"Put this salt in water, and come to me in the morning." He did so. … "Sip from this end, dear boy. How is it?" "Salt." "Sip from the middle. How is it?" "Salt." "Sip from the far end. How is it?" "Salt."'
+  works:
+    - hi: नमक दिखता नहीं, पर हर घूँट में है। पिता यही कहना चाहता है, और कहने से पहले चखवा देता है
+      en: The salt cannot be seen, yet it is in every sip. That is the father's point, and he lets his son taste it before he says it
+    - hi: तीन बार वही प्रश्न, तीन बार वही एक शब्द का उत्तर। दोहराव ही प्रमाण बन जाता है
+      en: Three times the same question, three times the same one-word answer. The repetition becomes the proof
+  exercise:
+    hi: 'एक ऐसी बात सोचिए जो दिखती नहीं पर हर जगह है। उसे तीन जगह "चखवाइए": आदि, मध्य, अंत'
+    en: 'Think of something unseen but everywhere. Let the reader "taste" it in three places: beginning, middle, end'
+  author:
+    hi: अज्ञात ऋषि
+    en: unknown seers
+  work:
+    hi: छान्दोग्य उपनिषद्
+    en: Chāndogya Upaniṣad
+  location: 6.13.1–2
+  source:
+    id: chandogyopanisad
+    where: 6.13.1–2
+    url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Chāndogyopaniṣad/Chāndogyopaniṣad-0109-ChU, 6, 13-8723.conllu
+  tags: [teaching, dialogue, wisdom]
+  check: checked
+  note:
+    hi: '"उपसीदथाः" पुराना वैदिक रूप है। बीच के कुछ वाक्य छोड़े गए हैं'
+    en: upasīdathāḥ is an old Vedic form. Some sentences in the middle are left out

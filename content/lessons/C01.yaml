@@ -1,0 +1,205 @@
+id: C01
+steps:
+  - kind: explain
+    text:
+      hi: |
+        आपके पास बीती बात कहने के दो ढंग हैं: **रामः गतवान्** और **मया पत्रं लिखितम्**। कहानियाँ प्रायः तीसरे ढंग से चलती हैं। वह एक ही शब्द में पूरा होता है:
+
+        | आज | बीता हुआ | |
+        |---|---|---|
+        | **पठति** | **अपठत्** | उसने पढ़ा |
+        | **पठन्ति** | **अपठन्** | उन्होंने पढ़ा |
+        | **पठामि** | **अपठम्** | मैंने पढ़ा |
+        | **पठामः** | **अपठाम** | हमने पढ़ा |
+
+        दो बातें हुईं: आगे **अ-** जुड़ा, और अंत छोटा हो गया। बीच का भाग वही रहा जो **पठति** में है। इसलिए **गच्छति** से **अगच्छत्**, **पश्यति** से **अपश्यत्**, **पिबति** से **अपिबत्**।
+
+        इस रूप में लिंग नहीं दिखता: **रामः अगच्छत्**, **सीता अगच्छत्**।
+
+        हिन्दी यहाँ धोखा देती है। "सिंह ने हिरन को देखा" में "ने" है, पर कर्ता सीधे रूप में रहेगा:
+
+        **सिंहः मृगम् अपश्यत्** = सिंह ने हिरन को देखा।
+
+        "ने" वाली तृतीया केवल **दृष्टः**, **लिखितम्** जैसे रूपों के साथ आती है।
+      en: |
+        You already have two ways to speak of the past: **रामः गतवान्** and **मया पत्रं लिखितम्**. Stories usually move with a third. It says everything in one word:
+
+        | Now | Past | |
+        |---|---|---|
+        | **पठति** | **अपठत्** | he, she read |
+        | **पठन्ति** | **अपठन्** | they read |
+        | **पठामि** | **अपठम्** | I read |
+        | **पठामः** | **अपठाम** | we read |
+
+        Two things have happened: **अ-** has come in front, and the ending has become shorter. The middle is the same as in **पठति**. So **गच्छति** gives **अगच्छत्**, **पश्यति** gives **अपश्यत्**, **पिबति** gives **अपिबत्**.
+
+        This form shows no gender: **रामः अगच्छत्**, **सीता अगच्छत्**.
+
+        Here Hindi misleads you. Its past marks the doer with “ने”; with this form the Sanskrit doer simply stays the subject:
+
+        **सिंहः मृगम् अपश्यत्** = the lion saw the deer.
+
+        The instrumental doer belongs only with forms such as **दृष्टः** and **लिखितम्**.
+  - kind: explain
+    text:
+      hi: |
+        ### छोटी बातें
+
+        1. धातु अ के सिवा किसी स्वर से शुरू हो तो **अ-** उसमें मिलकर बड़ा स्वर बनाता है: **इच्छति** से **ऐच्छत्** = उसने चाहा।
+        2. परंपरा में इस रूप का नाम लङ् है। व्याकरण का नियम इसे कल या उससे पहले की बात के लिए रखता है; साहित्य में यह हर बीती बात के लिए मिलता है। आज की बात के लिए **गतवान्**, **गतवती** लिखें तो किसी को आपत्ति नहीं होगी।
+
+        ### कहानी के शब्द
+
+        - **एकदा** = एक बार, एक दिन
+        - **अकस्मात्** = अचानक
+        - **सिंहः** = सिंह, शेर, **व्याघ्रः** = बाघ
+        - **शृगालः** = सियार
+        - **मृगः** = हिरन। पुराने ग्रंथों में कोई भी जंगली पशु।
+        - **भयम्** = डर। जिससे डर हो वह पंचमी में: **सिंहात् भयम्**। **भयात्** = डर के मारे।
+        - **धावनम्** = दौड़, दौड़ना
+      en: |
+        ### Small points
+
+        1. If the root begins with a vowel other than a, **अ-** melts into it and gives a longer vowel: **इच्छति** gives **ऐच्छत्** = he, she wished.
+        2. The traditional name of this form is laṅ. The grammar reserves it for yesterday and before; literature uses it for any past. For something that happened today, **गतवान्** and **गतवती** will satisfy everyone.
+
+        ### Words for a story
+
+        - **एकदा** = once, one day
+        - **अकस्मात्** = suddenly
+        - **सिंहः** = lion, **व्याघ्रः** = tiger
+        - **शृगालः** = jackal
+        - **मृगः** = deer. In old books, any wild animal.
+        - **भयम्** = fear. What one is afraid of takes the ablative: **सिंहात् भयम्**. **भयात्** = out of fear.
+        - **धावनम्** = running, a run
+  - kind: table
+    text: {hi: "पूरी तालिका। कहानी में सबसे अधिक पहला स्तंभ और तीसरा स्तंभ काम आते हैं।", en: "The whole table. In stories you will need the first and the third column most."}
+    table: {entry: paW.v1, table: lan.P.active}
+  - kind: example
+    text: {hi: "छह वाक्य, छह क्रियाएँ, और एक पूरी घटना। हर **अ-** के बाद की क्रिया पहचानिए।", en: "Six sentences, six verbs, one whole event. In each verb, look past the **अ-** and find the form you know."}
+    example:
+      text: "एकदा एकः मृगः नद्याः तीरे जलम् अपिबत्। अकस्मात् सः एकं सिंहम् अपश्यत्। भयात् सः शीघ्रम् अधावत्। सिंहः अपि अधावत्। मृगः नदीम् अतरत्। सिंहः तीरे अतिष्ठत्।"
+      meaning: {hi: "एक दिन एक हिरन नदी के किनारे पानी पी रहा था। अचानक उसने एक सिंह को देखा। डर के मारे वह तेज़ी से भागा। सिंह भी दौड़ा। हिरन नदी तैर गया। सिंह किनारे पर खड़ा रह गया।", en: "One day a deer was drinking at the bank of a river. Suddenly it saw a lion. Out of fear it ran fast. The lion ran too. The deer swam across the river. The lion stood on the bank."}
+      composed: true
+  - kind: exercise
+    exercise:
+      id: C01-1
+      kind: match
+      prompt: {hi: "हर रूप को अर्थ से जोड़िए।", en: "Match each form with its meaning."}
+      options: ["**अपठत्**|उसने पढ़ा · he read", "**अपठन्**|उन्होंने पढ़ा · they read", "**अपठम्**|मैंने पढ़ा · I read (past)", "**पठति**|वह पढ़ता है · he reads"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "आगे **अ-** हो तो बात बीती हुई है। अंत बताता है कि किसकी।", en: "**अ-** in front makes it past. The ending tells whose past it is."}]
+      skills: [tense.lan]
+  - kind: exercise
+    exercise:
+      id: C01-2
+      kind: type_form
+      prompt: {hi: "\"वह गया/गई\" एक शब्द में लिखिए, इस पाठ के रूप में।", en: "Write \"he, she went\" in one word, in the form of this lesson."}
+      show: "गच्छति"
+      answers: ["अगच्छत्"]
+      hints: [{hi: "आगे एक अक्षर बढ़ता है, और अंत की इ हट जाती है।", en: "One letter comes in front, and the final i goes."}]
+      skills: [tense.lan, "word:gam.v1"]
+  - kind: exercise
+    exercise:
+      id: C01-3
+      kind: type_form
+      prompt: {hi: "\"हमने खाया\" एक शब्द में लिखिए।", en: "Write \"we ate\" in one word."}
+      show: "खादामः"
+      answers: ["अखादाम"]
+      hints: [{hi: "\"हम\" का विसर्ग इस काल में नहीं रहता।", en: "The visarga of the \"we\" form does not survive in this tense."}]
+      skills: [tense.lan, "word:KAd.v1"]
+  - kind: exercise
+    exercise:
+      id: C01-4
+      kind: type_form
+      prompt: {hi: "\"मैंने चाहा\" एक शब्द में लिखिए।", en: "Write \"I wished\" in one word."}
+      show: "इच्छामि"
+      answers: ["ऐच्छम्"]
+      hints: [{hi: "धातु स्वर से शुरू होती है। अ और इ मिलकर यहाँ बड़ा स्वर बनाते हैं।", en: "The root begins with a vowel. Here a and i together give the long, heavy vowel."}]
+      skills: [tense.lan, "word:iz.v6"]
+  - kind: exercise
+    exercise:
+      id: C01-5
+      kind: choose
+      prompt: {hi: "\"सीता ने चित्र देखा।\" कौन-सा वाक्य ठीक है?", en: "\"Sītā saw a picture.\" Which sentence is right?"}
+      options: ["**सीतया चित्रम् अपश्यत्**", "**सीता चित्रम् अपश्यत्**", "**सीता चित्रम् अपश्यन्**"]
+      answers: ["1"]
+      hints: [{hi: "\"ने\" को छोड़कर सोचिए: देखने वाली कौन है, और कितनी?", en: "Who does the seeing, and how many are they?"}]
+      skills: [tense.lan, hindi.ne, agree.verb]
+  - kind: exercise
+    exercise:
+      id: C01-6
+      kind: fill
+      prompt: {hi: "सियार वन में रहता था।", en: "The jackal lived in the forest."}
+      show: "शृगालः वने ___।"
+      answers: ["(अवसत्/वसति_स्म/न्यवसत्/निवसति_स्म)"]
+      hints: [{hi: "\"रहना\" की वही धातु जो **वसति** में है।", en: "The same root as in **वसति**."}]
+      skills: [tense.lan, "word:vas.v1"]
+  - kind: exercise
+    exercise:
+      id: C01-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: अचानक हिरन ने बाघ को देखा।", en: "Build the sentence: Suddenly the deer saw a tiger."}
+      options: ["अपश्यत्", "व्याघ्रम्", "अकस्मात्", "मृगः"]
+      answers: ["अकस्मात् मृगः व्याघ्रम् अपश्यत्"]
+      hints: [{hi: "घटना का शब्द आगे, क्रिया अंत में।", en: "The word that sets the scene goes first, the verb last."}]
+      skills: [tense.lan, "word:akasmAt.ind", "word:vyAGra.n"]
+  - kind: exercise
+    exercise:
+      id: C01-8
+      kind: fix
+      prompt: {hi: "\"ने\" वाक्य में घुस आया है। सुधारिए: सिंह ने सियार से पूछा।", en: "The doer has the wrong case. Repair: The lion asked the jackal."}
+      show: "सिंहेन शृगालम् अपृच्छत्।"
+      answers: ["सिंहः शृगालम् अपृच्छत्", "सिंहेन शृगालः पृष्टः"]
+      hints: [{hi: "**अ-** वाले रूप के साथ कर्ता वैसा ही रहता है जैसा **पृच्छति** के साथ।", en: "With the **अ-** form the doer looks just as it does with **पृच्छति**."}]
+      explain: {hi: "दूसरा रास्ता भी है: **सिंहेन शृगालः पृष्टः**। दोनों ठीक हैं, दोनों को मिलाना ठीक नहीं।", en: "There is another way: **सिंहेन शृगालः पृष्टः**. Both are right; a mixture of the two is not."}
+      skills: [tense.lan, hindi.ne]
+  - kind: exercise
+    exercise:
+      id: C01-9
+      kind: fix
+      prompt: {hi: "क्रिया का वचन कर्ता से नहीं मिलता। सुधारिए: बच्चे डर के मारे भागे।", en: "The verb does not agree with its subject. Repair: The children ran away out of fear."}
+      show: "बालकाः भयात् अधावत्।"
+      answers: ["बालकाः (भयात्/भयेन) (अधावन्/धावितवन्तः)"]
+      hints: [{hi: "कर्ता बहुत हैं। **धावन्ति** से चलिए।", en: "There are many of them. Start from **धावन्ति**."}]
+      skills: [tense.lan, agree.verb, "word:Baya.n"]
+  - kind: exercise
+    exercise:
+      id: C01-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "एकदा शृगालः वने एकं गजम् अपश्यत्। सः भयात् न अवदत्।"
+      answers: ["hi:एक दिन सियार ने वन में एक हाथी को देखा। वह डर के मारे नहीं बोला।", "hi:एक बार सियार ने वन में एक हाथी देखा। वह डर के मारे कुछ नहीं बोला।", "hi:एक बार सियार ने जंगल में एक हाथी देखा। वह डर से नहीं बोला।", "en:Once a jackal saw an elephant in the forest. Out of fear he did not speak.", "en:One day the jackal saw an elephant in the forest. He did not speak out of fear."]
+      hints: [{hi: "दो वाक्य, एक ही कर्ता।", en: "Two sentences, one and the same doer."}]
+      skills: [tense.lan, "word:SfgAla.n", "word:ekadA.ind"]
+  - kind: exercise
+    exercise:
+      id: C01-11
+      kind: to_sanskrit
+      prompt: {hi: "सैनिकों ने पहाड़ पर एक बाघ को देखा। (**अ-** वाला रूप)", en: "The soldiers saw a tiger on the mountain. (Use the **अ-** form.)"}
+      answers: ["सैनिकाः (पर्वते/गिरौ) [एकं] व्याघ्रम् (अपश्यन्/दृष्टवन्तः)", "सैनिकैः (पर्वते/गिरौ) [एकः] व्याघ्रः दृष्टः"]
+      hints: [{hi: "\"सैनिकों ने\" में \"ने\" भूल जाइए। वे बहुत हैं, और क्रिया भी यही कहेगी।", en: "The soldiers are the plain subject. There are many of them, and the verb says so too."}]
+      skills: [tense.lan, hindi.ne, "word:vyAGra.n"]
+  - kind: exercise
+    exercise:
+      id: C01-12
+      kind: to_sanskrit
+      prompt: {hi: "एक दिन मैं बगीचे में दौड़ा/दौड़ी। (**अ-** वाला रूप)", en: "One day I ran in the park. (Use the **अ-** form.)"}
+      answers: ["एकदा [अहम्] उद्याने (अधावम्/धावितवान्/धावितवती)", "एकस्मिन्_दिने [अहम्] उद्याने (अधावम्/धावितवान्/धावितवती)"]
+      hints: [{hi: "\"मैं\" वाले रूप का अंत बहुत छोटा है: केवल **-म्**।", en: "The ending for \"I\" is very short: just **-म्**."}]
+      skills: [tense.lan, "word:ekadA.ind", "word:DAv.v1"]
+  - kind: write
+    text:
+      hi: |
+        अपने साथ घटी कोई छोटी, सच्ची घटना चुनिए: कहीं जाना, अचानक किसी को देखना, डरना या हँसना। पहले मन में क्रम बनाइए: कहाँ, क्या हुआ, फिर क्या हुआ।
+
+        "मैं" के लिए **अगच्छम्**, **अपश्यम्**, **अवदम्**; दूसरों के लिए **अगच्छत्**, **अगच्छन्**।
+      en: |
+        Choose a small, true event from your life: a walk, someone you suddenly saw, a fright, a laugh. First put it in order in your mind: where, what happened, what happened next.
+
+        For yourself use **अगच्छम्**, **अपश्यम्**, **अवदम्**; for others **अगच्छत्**, **अगच्छन्**.
+    exercise:
+      id: C01-13
+      kind: free_write
+      prompt: {hi: "**एकदा** से शुरू करके पाँच-छह वाक्यों में घटना लिखिए।", en: "Begin with **एकदा** and tell the event in five or six sentences."}
+      skills: [tense.lan, "word:ekadA.ind"]

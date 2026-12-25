@@ -1,0 +1,151 @@
+id: A12
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **फलम्** एक फल है। कई फल: **फलानि**। नपुंसक शब्दों का बहुवचन **-आनि** से बनता है, और कर्ता हो या कर्म, रूप एक ही रहता है।
+
+        | एक | कई | अर्थ |
+        |---|---|---|
+        | **वस्त्रम्** | **वस्त्राणि** | कपड़ा |
+        | **चित्रम्** | **चित्राणि** | चित्र |
+        | **नक्षत्रम्** | **नक्षत्राणि** | तारा |
+        | **शाकम्** | **शाकानि** | सब्ज़ी |
+        | **कुसुमम्** | **कुसुमानि** | फूल |
+
+        **एतानि** = ये, **तानि** = वे। विशेषण भी वही अंत लेता है: **सुन्दरम्** = सुंदर; **एतानि कुसुमानि सुन्दराणि** = ये फूल सुंदर हैं।
+      en: |
+        **फलम्** is one fruit. Several fruits: **फलानि**. Neuter nouns make their plural in **-आनि**, and the form is the same for subject and object.
+
+        | One | Several | Meaning |
+        |---|---|---|
+        | **वस्त्रम्** | **वस्त्राणि** | cloth, garment |
+        | **चित्रम्** | **चित्राणि** | picture |
+        | **नक्षत्रम्** | **नक्षत्राणि** | star |
+        | **शाकम्** | **शाकानि** | vegetable |
+        | **कुसुमम्** | **कुसुमानि** | flower |
+
+        **एतानि** = these, **तानि** = those. The adjective takes the same ending: **सुन्दरम्** = beautiful; **एतानि कुसुमानि सुन्दराणि** = these flowers are beautiful.
+  - kind: explain
+    text:
+      hi: |
+        ### न या ण?
+        **फलानि**, पर **चित्राणि**। शब्द में पहले कहीं र, ऋ या ष हो, तो बाद का न प्रायः ण बन जाता है। **पुष्पाणि** में ष है, **वस्त्राणि** में र।
+
+        बीच में च, ट, त वर्ग का कोई अक्षर, ल, श या स आ जाए, तो न वैसा ही रहता है। अभी बस कान से पकड़िए: र के बाद ण।
+
+        ### बहुत, चाहना
+
+        - **बहूनि** = बहुत-से, बहुत-सी (नपुंसक): **बहूनि फलानि**
+        - **इच्छति** = चाहता है: **अहं चित्राणि इच्छामि**
+      en: |
+        ### n or ṇ?
+        **फलानि**, but **चित्राणि**. If r, ṛ or ṣ stands earlier in the word, a later n usually becomes ṇ. **पुष्पाणि** has ṣ, **वस्त्राणि** has r.
+
+        If a consonant of the c, ṭ or t row, or l, ś or s, comes in between, the n stays. For now go by ear: after r, expect ṇ.
+
+        ### Many, to want
+
+        - **बहूनि** = many (neuter): **बहूनि फलानि**
+        - **इच्छति** = wants: **अहं चित्राणि इच्छामि**
+  - {kind: example, example: {text: "रात्रौ नक्षत्राणि पश्यामि।", meaning: {hi: "रात को तारे देखता/देखती हूँ।", en: "At night I look at the stars."}, composed: true}}
+  - {kind: example, example: {text: "आपणे बहूनि मधुराणि फलानि सन्ति।", meaning: {hi: "बाज़ार में बहुत-से मीठे फल हैं। (**सन्ति** = हैं)", en: "There are many sweet fruits in the market. (**सन्ति** = are, there are)"}, composed: true}}
+  - {kind: example, example: {text: "सा नूतनानि वस्त्राणि इच्छति।", meaning: {hi: "वह नए कपड़े चाहती है।", en: "She wants new clothes."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A12-1
+      kind: type_form
+      prompt: {hi: "\"पुस्तकें\" लिखिए।", en: "Write \"books\"."}
+      show: "पुस्तकम्"
+      answers: ["पुस्तकानि"]
+      hints: [{hi: "**फलम्** से जो बना, वैसा ही। शब्द में र या ष नहीं है।", en: "Do as with **फलम्**. The word has no r or ṣ."}]
+      skills: [case.1.p, stem.a-n]
+  - kind: exercise
+    exercise:
+      id: A12-2
+      kind: type_form
+      prompt: {hi: "\"चिट्ठियाँ\" लिखिए।", en: "Write \"letters\"."}
+      show: "पत्रम्"
+      answers: ["पत्राणि"]
+      hints: [{hi: "शब्द में र है। वह बाद के न के साथ क्या करता है?", en: "The word has an r. What does it do to a later n?"}]
+      skills: [case.1.p, script.natva]
+  - kind: exercise
+    exercise:
+      id: A12-3
+      kind: choose
+      prompt: {hi: "\"ये चित्र सुंदर हैं\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"These pictures are beautiful\"."}
+      options: ["**एते चित्राणि सुन्दराः**", "**एतानि चित्राणि सुन्दराणि**", "**एतानि चित्राणि सुन्दरम्**"]
+      answers: ["1"]
+      hints: [{hi: "तीनों शब्द एक ही लिंग और एक ही वचन में होने चाहिए।", en: "All three words need the same gender and the same number."}]
+      explain: {hi: "**एते** = ये (पुल्लिंग)। चित्र नपुंसक हैं, इसलिए **एतानि**।", en: "**एते** = these (masculine). Pictures are neuter, so **एतानि**."}
+      skills: [agree.adj, case.1.p]
+  - kind: exercise
+    exercise:
+      id: A12-4
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**नक्षत्राणि**|तारे · stars", "**वस्त्राणि**|कपड़े · clothes", "**शाकानि**|सब्ज़ियाँ · vegetables", "**कुसुमानि**|फूल · flowers"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "\"शाकाहारी\" क्या खाता है? \"निर्वस्त्र\" में क्या नहीं है?", en: "Think of the Hindi “शाकाहारी” (vegetarian) and “निर्वस्त्र” (without clothes)."}]
+      skills: ["word:nakzatra.n", "word:vastra.n", "word:SAka.n"]
+  - kind: exercise
+    exercise:
+      id: A12-5
+      kind: fill
+      prompt: {hi: "मैं सब्ज़ियाँ पकाता/पकाती हूँ।", en: "I cook vegetables."}
+      show: "अहं ___ पचामि।"
+      answers: ["शाकानि"]
+      hints: [{hi: "नपुंसक में कर्म का रूप कर्ता जैसा ही होता है।", en: "In the neuter the object looks just like the subject."}]
+      skills: [case.2.p, "word:SAka.n"]
+  - kind: exercise
+    exercise:
+      id: A12-6
+      kind: fix
+      prompt: {hi: "एक शब्द एकवचन में रह गया। सुधारिए: वह (पुरुष) बहुत-सी पुस्तकें चाहता है।", en: "One word is still in the singular. Repair: He wants many books."}
+      show: "सः बहूनि पुस्तकम् इच्छति।"
+      answers: ["सः बहूनि पुस्तकानि इच्छति"]
+      hints: [{hi: "\"बहुत-सी\" कह दिया, तो पुस्तक एक कैसे?", en: "If there are many, can the book be one?"}]
+      skills: [case.2.p, "word:bahu.adj", "word:iz.v6"]
+  - kind: exercise
+    exercise:
+      id: A12-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: क्या तुम ये फल चाहते हो?", en: "Build the question: Do you want these fruits?"}
+      options: ["इच्छसि", "फलानि", "एतानि", "त्वम्", "किम्"]
+      answers: ["किं त्वम् एतानि फलानि इच्छसि"]
+      hints: [{hi: "हाँ-ना के प्रश्न का शब्द पहले।", en: "The word that opens a yes-or-no question comes first."}]
+      skills: [syntax.question, "word:iz.v6", case.2.p]
+  - kind: exercise
+    exercise:
+      id: A12-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "उद्याने श्वेतानि पुष्पाणि सन्ति। बालिकाः तानि पश्यन्ति।"
+      answers: ["hi:बगीचे में सफ़ेद फूल हैं। लड़कियाँ उन्हें देखती हैं।", "hi:बगीचे में सफ़ेद फूल हैं। लड़कियाँ उनको देखती हैं।", "en:There are white flowers in the garden. The girls look at them.", "en:There are white flowers in the garden. The girls see them."]
+      hints: [{hi: "**तानि** फूलों के लिए आया है और कर्म है: \"उन्हें\"।", en: "**तानि** stands for the flowers and is the object: \"them\"."}]
+      skills: [case.1.p, case.2.p, syntax.exist]
+  - kind: exercise
+    exercise:
+      id: A12-9
+      kind: to_sanskrit
+      prompt: {hi: "ये नए कपड़े हैं।", en: "These are new clothes."}
+      answers: ["एतानि नूतनानि वस्त्राणि [सन्ति]"]
+      hints: [{hi: "तीनों शब्दों का अंत एक जैसा होगा, पर एक में ण।", en: "All three words end alike, but one of them has ṇ."}]
+      skills: [agree.adj, case.1.p, script.natva]
+  - kind: exercise
+    exercise:
+      id: A12-10
+      kind: to_sanskrit
+      prompt: {hi: "लड़के मीठे फल खाते हैं।", en: "The boys eat sweet fruits."}
+      answers: ["(बालकाः/बालाः) मधुराणि फलानि खादन्ति"]
+      hints: [{hi: "\"मीठे\" में र है।", en: "The word for sweet contains an r."}]
+      skills: [agree.adj, case.2.p, tense.lat.3.p, script.natva]
+  - kind: write
+    text:
+      hi: "रसोई, बाज़ार, अलमारी या रात का आकाश: किसी एक को चुनिए, जहाँ बहुत-सी चीज़ें हों।"
+      en: "The kitchen, the market, a cupboard or the night sky: choose one place with many things in it."
+    exercise:
+      id: A12-11
+      kind: free_write
+      prompt: {hi: "वहाँ क्या-क्या है और कैसा है, यह चार वाक्यों में लिखिए।", en: "Say in four sentences what is there and what it is like."}
+      skills: [case.1.p, agree.adj, script.natva]

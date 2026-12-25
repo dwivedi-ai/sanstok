@@ -1,0 +1,127 @@
+# The class of a verb, where the word list of the DCS or our reading of it names another than the texts have. `verbs.resolve` asks here first.
+# The learner sees the table made from this class, so it has to make the forms that stand in the texts.
+# Rule: the present system (present, imperfect, imperative, optative; active) of every verb with five uses or more in the 3rd person was
+# compared with what each class of its root makes. A verb moves when another class makes at least one and a half times as many of its forms,
+# both in the 3rd person and in all persons, and when it does not lose its commonest participle by that. tests/dictionary repeats the count.
+# number in the DCS word list	its spelling there	root and class	spelling in the Dhatupatha	why
+# ---- By the counts
+159573	BraMS	BraMS.v4	BranSu~	BraSyati 7, BraSyanti 4, BraSyeta 2: 15 of 22 present forms, class 1 makes 7
+157864	DA	De.v1	De\w	Daya 15, Dayati 13, aDayat 9: 52 of 53 present forms, class 3 makes 0
+156209	Kid	Kid.v4	Ki\da~\	Kidyati 3, Kidyata 1: 4 of 13 present forms, class 6 makes 0
+157506	Siz	Siz.v7	Si\zx~	Sinazwi 7, SiMzyAt 1: 8 of 18 present forms, class 1 makes 0
+158137	SraT	SranT.v9	SranTa~	SraTnITa 1, SraTnanti 1, aSraTnan 1: 4 of 5 present forms, class 1 makes 0
+158852	aBiprAR	an.v2	ana~	aBiprARyAt 4, aBiprARiti 4, aBiprARimi 3: 11 of 12 present forms, class 1 makes 0
+157919	anuprAR	an.v2	ana~	anuprARantu 10, anuprARiti 4, anuprARanti 3: 24 of 24 present forms, class 1 makes 13
+163153	prAR	an.v2	ana~	prARiti 36, prARanti 8, prARihi 4: 62 of 70 present forms, class 1 makes 21
+158510	apAs	as.v4	asu~	apAsyati 14, apAsyat 1, apAsya 1: 20 of 21 present forms, class 1 makes 0
+161321	nibuD	buD.v1	buDa~	niboDa 344, niboData 162, niboDaDvam 7: 523 of 524 present forms, class 4 makes 0
+157935	anubuD	buD.v4	bu\Da~\	anvabuDyata 13, anubuDyeta 5, anubuDyate 4: 31 of 31 present forms, class 1 makes 0
+157933	buD	buD.v4	bu\Da~\	buDyate 59, buDyase 31, abuDyata 27: 254 of 288 present forms, class 1 makes 19
+162557	pratibuD	buD.v4	bu\Da~\	pratibuDyate 22, pratyabuDyata 10, pratyabuDyanta 6: 48 of 48 present forms, class 1 makes 0
+163500	vibuD	buD.v4	bu\Da~\	vibuDyate 9, vyabuDyata 5, vibuDyeta 3: 21 of 23 present forms, class 1 makes 2
+159737	Acam	cam.v1	camu~	AcAmet 71, AcAmati 54, AcAma 5: 140 of 158 present forms, class 5 makes 0
+158229	dfh	dfMh.v1	dfhi~	dfMha 161, dfMhati 22, dfMhasva 18: 248 of 255 present forms, class 1 makes 0
+223648	samavadA	do.v4	do\	samavAdyanta 6: 6 of 6 present forms, class 1 makes 0
+156150	fD	fD.v5	fDu~	fDnoti 101, ArDnot 28, ArDnuvan 25: 191 of 234 present forms, class 4 makes 40
+156148	fj	fYj.v1	fji~\	fYjate 10, fYjase 3, fYje 3: 17 of 26 present forms, class 1 makes 7
+160215	udgf	gF.v6	gF	udgirati 8, udgiret 5, udgiranti 5: 19 of 20 present forms, class 9 makes 0
+162459	pratigf	gF.v9	gF	pratigfRAti 42, pratigfRIyAt 6, pratigfRanti 1: 49 of 49 present forms, class 6 makes 0
+160489	upaprez	iz.v4	iza~	upaprezya 10, upaprezyati 1: 11 of 11 present forms, class 6 makes 0
+218803	jf	jf.v1	jf\	jarate 8, jarante 6, jaratAm 1: 18 of 18 present forms, class 4 makes 0
+159711	Akfz	kfz.v1	kf\za~	Akarzati 5, Akarza 3, Akarzet 3: 17 of 17 present forms, class 6 makes 0
+156174	kfz	kfz.v1	kf\za~	karzati 25, karzet 11, karzanti 4: 55 of 87 present forms, class 6 makes 30
+161646	parikfz	kfz.v1	kf\za~	parikarzati 11, parikarzatu 3, paryakarzatAm 2: 22 of 23 present forms, class 6 makes 1
+162337	prakfz	kfz.v1	kf\za~	prakarzati 12, prakarzet 2, prakarzatu 2: 21 of 22 present forms, class 6 makes 1
+164857	saNkfz	kfz.v1	kf\za~	saNkarzet 4, saNkarzati 2, samakarzata 1: 8 of 8 present forms, class 6 makes 0
+160100	utkfz	kfz.v1	kf\za~	utkarzati 4, utkarzet 1: 5 of 9 present forms, class 6 makes 3
+163253	vikfz	kfz.v1	kf\za~	vikarzati 11, vyakarzat 3, vikarzasi 3: 24 of 30 present forms, class 6 makes 6
+164548	vyapakfz	kfz.v1	kf\za~	vyapakarzanti 2, vyapakarzati 2, vyapAkarzat 1: 9 of 12 present forms, class 6 makes 0
+156187	kliS	kliS.v4	kliSa~\	kliSyate 14, kliSyante 10, kliSyanti 8: 43 of 55 present forms, class 9 makes 12
+164868	saNkliS	kliS.v4	kliSa~\	saNkliSyate 3, saNkliSyanti 2, saNkliSyase 1: 6 of 6 present forms, class 9 makes 0
+164853	saNkuYc	kuc.v6	kuca~	saNkucanti 4, saNkucati 4, samakucan 1: 9 of 9 present forms, class 1 makes 0
+156197	kzi	kzi.v5	kzi\	kziRoti 19, kziRomi 7, akziRot 6: 44 of 69 present forms, class 1 makes 6
+159719	Akzi	kzi.v6	kzi\	Akziyet 1, Akziyati 1, Akziyanti 1: 3 of 7 present forms, class 1 makes 0
+157601	aDikzi	kzi.v6	kzi\	aDikziyanti 11: 11 of 13 present forms, class 1 makes 0
+156202	kzuB	kzuB.v4	kzuBa~	kzuByati 4, akzuByata 3, kzuByet 2: 12 of 15 present forms, class 1 makes 2
+157962	mA	mA.v3	mA\N	mimIte 111, amimIta 24, mimImahe 9: 169 of 201 present forms, class 4 makes 1
+218927	mf	mF.v9	mF	mfRIhi 9, mfRIta 1: 10 of 11 present forms, class 6 makes 0
+218812	mah	maMh.v1	mahi~\	maMhate 7, maMhase 5, amaMhata 4: 18 of 24 present forms, class 1 makes 2
+161414	nirmaT	manT.v1	manTa~	niramanTat 6, nirmanTataH 4, niramanTata 2: 15 of 18 present forms, class 1 makes 1
+160504	upamaT	manT.v1	manTa~	upamanTati 8, upAmanTat 1: 9 of 11 present forms, class 1 makes 0
+223241	maT	manT.v9	manTa~	maTnantu 2, maTnAti 1, maTnAmi 1: 5 of 5 present forms, class 1 makes 0
+163518	vimaT	manT.v9	manTa~	vimaTnIran 4, vyamaTnata 2, vimaTnate 1: 7 of 9 present forms, class 1 makes 2
+158533	mfz	mfz.v4	mfza~^	amfzyata 30, amfzyanta 14, mfzyate 10: 93 of 97 present forms, class 1 makes 0
+157260	nU	nu.v2	Ru	nOmi 7, numaH 3: 10 of 34 present forms, class 6 makes 0
+217430	praRU	nu.v2	Ru	praROti 15, praRuyAt 2, praROmi 1: 18 of 18 present forms, class 6 makes 0
+157393	pf	pF.v3	pF	pipartu 16, piparti 9, piparzi 3: 29 of 80 present forms, class 9 makes 0
+161316	nipf	pF.v9	pF	nipfRAti 5, nipfRAmi 2, nipfRanti 2: 9 of 10 present forms, class 3 makes 0
+157394	pf	pF.v9	pF	pfRIhi 16, pfRanti 10, pfRAti 6: 51 of 68 present forms, class 3 makes 7
+158764	aBipU	pU.v1	pUN	aBipavate 10, aByapavata 1: 11 of 11 present forms, class 9 makes 0
+159153	aBisampU	pU.v1	pUN	aBisampavate 9: 9 of 9 present forms, class 9 makes 0
+157464	atipU	pU.v1	pUN	atyapavata 7, atipavate 5, atipaveta 1: 13 of 13 present forms, class 9 makes 0
+159834	prI	prI.v9	prI\Y	prIRAti 332, prIRAtu 20, prIRAmi 17: 403 of 410 present forms, class 4 makes 6
+162920	prapuz	puz.v9	puza~	prapuzRAti 6: 6 of 6 present forms, class 4 makes 0
+158436	aparAD	rAD.v4	rA\Da~	aparADyati 29, aparADyanti 13, aparADyAmi 7: 61 of 83 present forms, class 5 makes 22
+158008	ri	rI.v9	rI\	riRAti 10, ariRAt 5, riRITaH 3: 31 of 52 present forms, class 6 makes 0
+222712	saMri	rI.v9	rI\	samariRan 4: 4 of 6 present forms, class 6 makes 0
+158006	riz	riz.v4	riza~	rizyati 34, rizyet 10, rizyataH 7: 65 of 66 present forms, class 1 makes 0
+160005	AsU	sU.v6	zU	AsuvaDvam 3, Asuva 3, Asuvati 1: 8 of 8 present forms, class 2 makes 1
+219756	si	si.v9	zi\Y	sinanti 3, sinAtu 1, sinantu 1: 9 of 12 present forms, class 5 makes 3
+162235	paristf	stF.v9	stFY	paristfRAti 27, paristfRAmi 7, paristfRIta 3: 40 of 42 present forms, class 5 makes 1
+157912	stf	stF.v9	stFY	stfRAti 72, stfRAmi 16, stfRIta 13: 137 of 197 present forms, class 5 makes 54
+159075	stamB	stamB.v9	stanBu~	astaBnAt 22, staBAna 19, staBnAmi 5: 64 of 68 present forms, class 1 makes 4
+163638	vizwamB	stamB.v9	stanBu~	vizwaBnoti 3, vyazwaBnuvan 2, vizwaBnAti 1: 7 of 8 present forms, class 1 makes 0
+223814	stf	stf.v5	stf\Y	stfRute 10, astfRot 1: 11 of 11 present forms, class 9 makes 0
+157750	anutap	tap.v4	ta\pa~\	anutapyeta 1, anvatapyanta 1, anutapyet 1: 5 of 6 present forms, class 1 makes 1
+162013	paritap	tap.v4	ta\pa~\	paritapyAmi 3, paryatapyat 2, paritapyati 1: 7 of 8 present forms, class 1 makes 1
+157239	tfp	tfp.v4	tf\pa~	tfpyati 94, tfpyanti 43, tfpyatu 35: 282 of 309 present forms, class 6 makes 0
+158094	vf	vf.v5	vfY	avfRot 10, vfRu 7, vfRoti 4: 38 of 102 present forms, class 1 makes 14
+159954	Avf	vf.v9	vfN	AvfRImahe 8, AvfRate 1: 9 of 9 present forms, class 5 makes 0
+222820	anuvf	vf.v9	vfN	anuvfRIzva 4, anuvfRIDvam 2: 6 of 6 present forms, class 5 makes 0
+163064	pravf	vf.v9	vfN	pravfRIte 28, prAvfRata 6, pravfRIran 4: 46 of 49 present forms, class 5 makes 2
+159014	vf	vf.v9	vfN	vfRIzva 146, vfRImahe 101, vfRIte 87: 537 of 614 present forms, class 5 makes 74
+163538	viyuj	yuj.v7	yu\ji~^r	viyuNkte 2, viyunakti 1, viyuYjyuH 1: 7 of 7 present forms, class 4 makes 0
+218748	pramI	mI.v4	mI\N	pramIyate 39, pramIyeta 18: 64 of 73 forms in the 3rd person, class 9 makes 6; Vaidya has mIyate "to perish"
+164685	vyfD	fD.v4	fDu~	vyfDyate 49, vyArDyata 6: 63 of 63 forms in the 3rd person, class 5 makes 0
+# ---- Read one by one: by meaning, another root, or forms that the engine does not make
+157419	Bf	Bf.v3	quBf\Y	biBarti, biBfyAt, biBrati: 165 of 173 in the classical texts; Bara is the imperative of the Veda
+156196	kzi	kzi.v6	kzi\	kziyati "dwells"; kzi of class 1 is "waste away"
+158812	maT	manT.v9	manTa~	maTnAti and maTnanti in the classical texts, 7 of 9; maTati is Vedic
+162951	pramaT	manT.v9	manTa~	as maT
+157303	vas	vas.v2	vasa~\	vaste "wears", listed with the classes of vas "to dwell"
+163587	vivas	vas.v2	vasa~\	as vas "wear"
+157258	naS	-		naSate, Anaw "reach": a Vedic root that the Dhatupatha lacks, not naSyati "perish"
+158676	Di	Dinv.v1	Divi~	Dinoti (3.1.80)
+157508	SI	Sad.v1	Sa\dx~	SIyate "falls" is the present of Sad (7.3.78), not of SI "lie"
+159638	avaSI	Sad.v1	Sa\dx~	avaSIyate is from Sad (7.3.78), not from SI "lie"
+159267	dA	dA.v2	dA\p	dAti "mows", not dyati
+161350	niravado	day.v1	daya~\	niravadayate
+162029	paridIv	dev.v1	devf~\	paridevate "laments"
+156219	gA	i.v2	i\R	agAt, agAH, aguH: the aorist of i takes the root gA (2.4.45)
+164881	saNgA	i.v2	i\R	as gA "go"
+157606	aDigA	i.v2	i\N	aDijage 8, aDyagIzwa 3: forms of aDi + iN "to study", which takes gA there (2.4.49, 2.4.50)
+226303	samudgA	sam-ud-i.v2	i\R	as gA "go"
+222550	avadA	do.v4	do\	avadyati "cuts off"
+221147	sandA	do.v4	do\	as ava-do
+156132	iz	iz.v4	iza~	izyati, izita "send", not icCati "wish"
+165451	samprakAs	kAS.v1	kASf~\	samprakASate; the list has a slip, kAs is "cough"
+157728	ci	ki.v3	ki\	aciket, cikitAm: ki "perceive", not ci "gather"
+218728	mI	mI.v9	mI\Y	minAti, a Vedic form of mInAti (7.3.81)
+157966	med	mid.v4	YimidA~	medyati
+172318	vizwamBay	stamB.v9	stanBu~	vizwamBayati with zw (8.3.67)
+# ---- The counts name another class, but the verb stays
+158389	DU	DU.v5	DUY	DUnoti and Dunoti are equally common; the participle is DUta, not Duta
+163355	viDU	DU.v5	DUY	as DU
+161558	nyaYc	aYc.v1	ancu~	nyacati and nyaYcati are equally common; Vaidya has aYc
+167042	aByas	as.v4	asu~	aByaset is how the texts write aByasyet; aByasyati is the usual present
+161564	nyas	as.v4	asu~	nyaset is how the law books write nyasyet; as of class 1 is "go, shine", as of class 4 "throw"
+208926	pravinyas	as.v4	asu~	as ni-as
+165127	samaByas	as.v4	asu~	as aBi-as
+165011	sannyas	as.v4	asu~	as ni-as
+163435	vinyas	as.v4	asu~	as ni-as
+158018	anuruD	ruD.v7	ru\Di~^r	its meanings, to bar and to confine, are those of class 7
+163114	prasU	sU.v2	zUN	prasUyate may be the passive; prasUte is the form that only "give birth" has
+165548	samprasU	sU.v2	zUN	as pra-sU
+164801	saMsaYj	saYj.v1	za\nja~	as saYj: saMsakta, 126 of 162 uses
+157907	saYj	saYj.v1	za\nja~	sajjate is of sajj.v1, but sakta, 362 of 479 uses, is of saYj
+158953	van	van.v1	vana~	vanute and vanate are equally common

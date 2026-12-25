@@ -1,0 +1,208 @@
+# The works quoted in content/library: idioms, maxims, sayings, passages, patterns and cards.
+# Each quotation links to the page or file where its wording was checked. Verse numbers are those of that edition, so they can
+# differ from printed books by one or two. The Hindi and English translations were written for sanstok.
+
+aitareyabrahmana:
+  label: "Aitareya Brāhmaṇa"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Aitareyabrāhmaṇa"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+arthasastra:
+  label: "Kauṭilya, Arthaśāstra"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Arthaśāstra"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+bhagavatapurana:
+  label: "Bhāgavatapurāṇa"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Bhāgavatapurāṇa"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+brahmasutrabhasya:
+  label: "Śaṅkara, commentary on the Brahmasūtra"
+  url: "https://sa.wikisource.org/wiki/ब्रह्मसूत्रम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+brhadaranyakopanisad:
+  label: "Bṛhadāraṇyaka Upaniṣad"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Bṛhadāraṇyakopaniṣad"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+canakyaniti:
+  label: "Cāṇakyanīti"
+  url: "https://sa.wikisource.org/wiki/चाणक्यनीतिः"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+candraloka:
+  label: "Jayadeva, Candrāloka"
+  url: "https://sa.wikisource.org/wiki/चन्द्रालोकः"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+chandogyopanisad:
+  label: "Chāndogya Upaniṣad"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Chāndogyopaniṣad"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+dasakumaracarita:
+  label: "Daṇḍin, Daśakumāracarita"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Daśakumāracarita"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+dutavakya:
+  label: "Bhāsa, Dūtavākya"
+  url: "https://sa.wikisource.org/wiki/दूतवाक्यम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+dvatrimsatputtalika:
+  label: "Dvātriṃśatputtalikā (Siṃhāsanadvātriṃśikā)"
+  url: "https://sa.wikisource.org/wiki/द्वात्रिंशत्पुत्तलिकासिंहासनम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+garudapurana:
+  label: "Garuḍapurāṇa"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Garuḍapurāṇa"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+gita:
+  label: "Bhagavadgītā"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Mahābhārata"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+harsacarita:
+  label: "Bāṇa, Harṣacarita"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Harṣacarita"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+hitopadesa:
+  label: "Nārāyaṇa, Hitopadeśa"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Hitopadeśa"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+jacob:
+  label: "G. A. Jacob, Laukikanyāyāñjali: a handful of popular maxims, parts 1-3"
+  url: "https://archive.org/details/PKEQ_laukika-nyaya-anjalih-a-handful-of-popular-maxims-current-in-sanskrit-literature"
+  licence: "old print, out of copyright"
+kadambari:
+  label: "Bāṇa, Kādambarī"
+  url: "https://sa.wikisource.org/wiki/कादम्बरी-काशिनाथपाण्डुरङ्गः"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+kathasaritsagara:
+  label: "Somadeva, Kathāsaritsāgara"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Kathāsaritsāgara"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+kathopanisad:
+  label: "Kaṭha Upaniṣad"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Kaṭhopaniṣad"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+kavyalamkaravrtti:
+  label: "Vāmana, Kāvyālaṃkārasūtravṛtti"
+  url: "https://sa.wikisource.org/wiki/काव्यालङ्कारसूत्रवृत्तिः_(कामधेनुव्याख्यासहिता)"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+kavyaprakasa:
+  label: "Mammaṭa, Kāvyaprakāśa"
+  url: "https://sa.wikisource.org/wiki/काव्यप्रकाशः"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+kiratarjuniya:
+  label: "Bhāravi, Kirātārjunīya"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Kirātārjunīya"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+kumarasambhava:
+  label: "Kālidāsa, Kumārasaṃbhava"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Kumārasaṃbhava"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+kuvalayananda:
+  label: "Appayya Dīkṣita, Kuvalayānanda"
+  url: "https://sa.wikisource.org/wiki/कुवलयानन्दः"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+lalitavistara:
+  label: "Lalitavistara"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Lalitavistara"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+mahabharata:
+  label: "Mahābhārata"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Mahābhārata"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+mahabhasya:
+  label: "Patañjali, Mahābhāṣya, opening chapter"
+  url: "https://sa.wikisource.org/wiki/महाभाष्यम्/पस्पशाह्निकम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+mahopanisad:
+  label: "Mahopaniṣad"
+  url: "https://sa.wikisource.org/wiki/महोपनिषत्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+malavikagnimitra:
+  label: "Kālidāsa, Mālavikāgnimitra"
+  url: "https://sa.wikisource.org/wiki/मालविकाग्निमित्रम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+manusmrti:
+  label: "Manusmṛti"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Manusmṛti"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+meghaduta:
+  label: "Kālidāsa, Meghadūta"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Meghadūta"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+mundakopanisad:
+  label: "Muṇḍaka Upaniṣad"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Muṇḍakopaniṣad"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+nirukta:
+  label: "Yāska, Nirukta"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Nirukta"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+pancatantra:
+  label: "Pañcatantra"
+  url: "https://sa.wikisource.org/wiki/पञ्चतन्त्रम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+pandavagita:
+  label: "Pāṇḍavagītā"
+  url: "https://sa.wikisource.org/wiki/पाण्डवगीता"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+raghuvamsa:
+  label: "Kālidāsa, Raghuvaṃśa"
+  url: "https://sa.wikisource.org/wiki/रघुवंशम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+ramayana:
+  label: "Vālmīki, Rāmāyaṇa"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Rāmāyaṇa"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+rgveda:
+  label: "Ṛgveda"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Ṛgveda"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+sabdakalpadruma:
+  label: "Śabdakalpadruma, a Sanskrit dictionary of the 19th century"
+  url: "https://sa.wikisource.org/wiki/शब्दकल्पद्रुमः"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+sahityadarpana:
+  label: "Viśvanātha, Sāhityadarpaṇa"
+  url: "https://sa.wikisource.org/wiki/साहित्यदर्पणम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+sakuntala:
+  label: "Kālidāsa, Abhijñānaśākuntala"
+  url: "https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+satakatraya:
+  label: "Bhartṛhari, Śatakatraya: Nītiśataka (1), Śṛṅgāraśataka (2), Vairāgyaśataka (3)"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Śatakatraya"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+sisupalavadha:
+  label: "Māgha, Śiśupālavadha"
+  url: "https://sa.wikisource.org/wiki/शिशुपालवधम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+sukraniti:
+  label: "Śukranīti"
+  url: "https://sa.wikisource.org/wiki/शुक्रनीतिसारः"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+svapnavasavadatta:
+  label: "Bhāsa, Svapnavāsavadatta"
+  url: "https://sa.wikisource.org/wiki/स्वप्नवासवदत्तम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+taittiriyopanisad:
+  label: "Taittirīya Upaniṣad"
+  url: "https://sa.wikisource.org/wiki/तैत्तिरीयोपनिषदत्/शिक्षावल्ली"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+uttararamacarita:
+  label: "Bhavabhūti, Uttararāmacarita"
+  url: "https://sa.wikisource.org/wiki/उत्तररामचरितम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+vacaspatya:
+  label: "Vācaspatya of Tārānātha, a Sanskrit dictionary of the 19th century"
+  url: "https://sa.wikisource.org/wiki/वाचस्पत्यम्"
+  licence: "text in the public domain; Sanskrit Wikisource, CC BY-SA 4.0"
+visnupurana:
+  label: "Viṣṇupurāṇa"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Viṣṇupurāṇa"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+yajnavalkya:
+  label: "Yājñavalkyasmṛti"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Yājñavalkyasmṛti"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+yogabhasya:
+  label: "Vyāsa, commentary on the Yogasūtra"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Yogasūtrabhāṣya"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"

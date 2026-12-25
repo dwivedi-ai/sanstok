@@ -1,0 +1,223 @@
+id: D14
+steps:
+  - kind: explain
+    text:
+      hi: |
+        सबसे अधिक बोले जाने वाले शब्द हर भाषा में टेढ़े होते हैं। संस्कृत में मित्र, स्त्री, रास्ता, आँख, गाय और दिन ऐसे ही हैं। पूरी तालिका रूप-कोश में है; यहाँ केवल वे खाने हैं जहाँ हाथ फिसलता है।
+
+        ### लोग
+
+        | शब्द | कर्ता | कर्म | तृतीया | षष्ठी | सप्तमी | कर्ता, बहुत |
+        |---|---|---|---|---|---|---|
+        | मित्र (पु.) | **सखा** | **सखायम्** | **सख्या** | **सख्युः** | **सख्यौ** | **सखायः** |
+        | पति (पु.) | **पतिः** | **पतिम्** | **पत्या** | **पत्युः** | **पत्यौ** | **पतयः** |
+        | स्त्री (स्त्री.) | **स्त्री** | **स्त्रियम्** | **स्त्रिया** | **स्त्रियाः** | **स्त्रियाम्** | **स्त्रियः** |
+        | नर (पु.) | **पुमान्** | **पुमांसम्** | **पुंसा** | **पुंसः** | **पुंसि** | **पुमांसः** |
+        | जवान (पु.) | **युवा** | **युवानम्** | **यूना** | **यूनः** | **यूनि** | **युवानः** |
+        | कुत्ता (पु.) | **श्वा** | **श्वानम्** | **शुना** | **शुनः** | **शुनि** | **श्वानः** |
+
+        **पतिः** अकेला हो और अर्थ पति (शौहर) हो, तभी ये टेढ़े रूप हैं। समास के अंत में वह **कविः** जैसा सीधा चलता है: **नृपतिः**, **नृपतिना**, **नृपतेः**।
+      en: |
+        In every language the words used most are the crooked ones. In Sanskrit these are friend, woman, road, eye, cow and day. The full tables are in the form dictionary; here are only the boxes where the hand slips.
+
+        ### People
+
+        | Word | doer | object | instrumental | genitive | locative | doer, many |
+        |---|---|---|---|---|---|---|
+        | friend (m.) | **सखा** | **सखायम्** | **सख्या** | **सख्युः** | **सख्यौ** | **सखायः** |
+        | husband (m.) | **पतिः** | **पतिम्** | **पत्या** | **पत्युः** | **पत्यौ** | **पतयः** |
+        | woman (f.) | **स्त्री** | **स्त्रियम्** | **स्त्रिया** | **स्त्रियाः** | **स्त्रियाम्** | **स्त्रियः** |
+        | man, male (m.) | **पुमान्** | **पुमांसम्** | **पुंसा** | **पुंसः** | **पुंसि** | **पुमांसः** |
+        | young man (m.) | **युवा** | **युवानम्** | **यूना** | **यूनः** | **यूनि** | **युवानः** |
+        | dog (m.) | **श्वा** | **श्वानम्** | **शुना** | **शुनः** | **शुनि** | **श्वानः** |
+
+        **पतिः** has these crooked forms only when it stands alone and means husband. At the end of a compound it goes straight, like **कविः**: **नृपतिः**, **नृपतिना**, **नृपतेः**.
+  - kind: explain
+    text:
+      hi: |
+        ### चीज़ें
+
+        | शब्द | कर्ता | कर्म | तृतीया | षष्ठी | सप्तमी | कर्ता, बहुत |
+        |---|---|---|---|---|---|---|
+        | रास्ता (पु.) | **पन्थाः** | **पन्थानम्** | **पथा** | **पथः** | **पथि** | **पन्थानः** |
+        | दिन (न.) | **अहः** | **अहः** | **अह्ना** | **अह्नः** | **अहनि** | **अहानि** |
+        | आँख (न.) | **अक्षि** | **अक्षि** | **अक्ष्णा** | **अक्ष्णः** | **अक्ष्णि** | **अक्षीणि** |
+        | हड्डी (न.) | **अस्थि** | **अस्थि** | **अस्थ्ना** | **अस्थ्नः** | **अस्थ्नि** | **अस्थीनि** |
+        | गाय, बैल | **गौः** | **गाम्** | **गवा** | **गोः** | **गवि** | **गावः** |
+        | नाव (स्त्री.) | **नौः** | **नावम्** | **नावा** | **नावः** | **नावि** | **नावः** |
+        | शोभा, लक्ष्मी (स्त्री.) | **श्रीः** | **श्रियम्** | **श्रिया** | **श्रियः** | **श्रियि** | **श्रियः** |
+        | धरती (स्त्री.) | **भूः** | **भुवम्** | **भुवा** | **भुवः** | **भुवि** | **भुवः** |
+
+        आँखें दो हों तो **अक्षिणी**।
+
+        ### जो सदा बहुवचन में रहते हैं
+
+        - **आपः** (स्त्री.) = जल। **शीतलाः आपः**, **अपः पिबति**, **अद्भिः**, **अप्सु**।
+        - **दाराः** (पु.) = पत्नी, एक हो तब भी। **तस्य दाराः आगताः।**
+        - **वर्षाः** (स्त्री.) = बरसात का मौसम।
+
+        जल के लिए रोज़ **जलम्** ही लिखिए। **आपः** मंत्र और कविता का शब्द है।
+      en: |
+        ### Things
+
+        | Word | doer | object | instrumental | genitive | locative | doer, many |
+        |---|---|---|---|---|---|---|
+        | road (m.) | **पन्थाः** | **पन्थानम्** | **पथा** | **पथः** | **पथि** | **पन्थानः** |
+        | day (n.) | **अहः** | **अहः** | **अह्ना** | **अह्नः** | **अहनि** | **अहानि** |
+        | eye (n.) | **अक्षि** | **अक्षि** | **अक्ष्णा** | **अक्ष्णः** | **अक्ष्णि** | **अक्षीणि** |
+        | bone (n.) | **अस्थि** | **अस्थि** | **अस्थ्ना** | **अस्थ्नः** | **अस्थ्नि** | **अस्थीनि** |
+        | cow, bull | **गौः** | **गाम्** | **गवा** | **गोः** | **गवि** | **गावः** |
+        | boat (f.) | **नौः** | **नावम्** | **नावा** | **नावः** | **नावि** | **नावः** |
+        | splendour, fortune (f.) | **श्रीः** | **श्रियम्** | **श्रिया** | **श्रियः** | **श्रियि** | **श्रियः** |
+        | earth (f.) | **भूः** | **भुवम्** | **भुवा** | **भुवः** | **भुवि** | **भुवः** |
+
+        A pair of eyes is **अक्षिणी**.
+
+        ### Always plural
+
+        - **आपः** (f.) = water. **शीतलाः आपः**, **अपः पिबति**, **अद्भिः**, **अप्सु**.
+        - **दाराः** (m.) = wife, even when there is one. **तस्य दाराः आगताः।**
+        - **वर्षाः** (f.) = the rainy season.
+
+        For everyday water write **जलम्**. **आपः** belongs to hymns and poetry.
+  - kind: read
+    text:
+      hi: |
+        अर्जुन ने कृष्ण को अब तक केवल मित्र समझा था। विराट रूप देखकर वे क्षमा माँगते हैं। (**सोढुम्** = सहने, क्षमा करने; **प्रिया** = प्यारी)
+
+        **सखा** और **सख्युः** साथ-साथ देखिए। तीन उपमाएँ, एक ही क्रिया **अर्हसि सोढुम्**, और दो शब्द में पूरा रिश्ता।
+      en: |
+        Until now Arjuna had thought of Kṛṣṇa only as a friend. After seeing his cosmic form he asks for forgiveness. (**सोढुम्** = to bear, to forgive; **प्रिया** = a beloved woman)
+
+        See **सखा** and **सख्युः** side by side. Three comparisons lean on the one verb **अर्हसि सोढुम्**, and each relationship takes just two words.
+    example:
+      text: "पितेव पुत्रस्य सखेव सख्युः प्रियः प्रियायार्हसि देव सोढुम्।"
+      meaning: {hi: "हे देव, जैसे पिता पुत्र को, मित्र मित्र को, प्रेमी अपनी प्रिया को क्षमा करता है, वैसे ही आप मुझे क्षमा करें।", en: "As a father with his son, a friend with his friend, a lover with his beloved, so, Lord, please bear with me."}
+      source: {id: dcs, where: "Mahābhārata 6.33.44 (Bhagavadgītā 11.44)"}
+  - kind: exercise
+    exercise:
+      id: D14-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match each form with its meaning."}
+      options: ["**सख्युः**|मित्र का · of the friend", "**पथि**|रास्ते में · on the road", "**अक्ष्णा**|आँख से · with the eye", "**गाम्**|गाय को · the cow, as object", "**स्त्रियः**|स्त्रियाँ · women", "**अहनि**|दिन में · in the day"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "अंत से विभक्ति पहचानिए, आरंभ से शब्द।", en: "Tell the case from the end, the word from the beginning."}]
+      skills: [stem.irregular]
+  - kind: exercise
+    exercise:
+      id: D14-2
+      kind: type_form
+      prompt: {hi: "“मित्र के साथ” लिखिए। (**सखा** शब्द से)", en: "Write “with a friend”. (from **सखा**)"}
+      show: "सखा … सह"
+      answers: ["सख्या सह"]
+      hints: [{hi: "तृतीया: **पत्या** जैसा।", en: "The instrumental, like **पत्या**."}]
+      skills: [stem.irregular, "word:saKi.n", govern.saha]
+  - kind: exercise
+    exercise:
+      id: D14-3
+      kind: type_form
+      prompt: {hi: "“रास्ते” (कर्ता, बहुत) लिखिए।", en: "Write “roads” (as the doers)."}
+      show: "पन्थाः"
+      answers: ["पन्थानः"]
+      hints: [{hi: "तालिका का आखिरी खाना।", en: "The last column of the table."}]
+      skills: [stem.irregular, "word:paTin.n"]
+  - kind: exercise
+    exercise:
+      id: D14-4
+      kind: type_form
+      prompt: {hi: "“नाव से” लिखिए।", en: "Write “by boat”."}
+      show: "नौः"
+      answers: ["नावा"]
+      hints: [{hi: "स्वर वाले अंत से पहले औ बदलकर आव् हो जाता है।", en: "Before an ending that begins with a vowel, au turns into āv."}]
+      skills: [stem.irregular, "word:nO.n", case.3.s]
+  - kind: exercise
+    exercise:
+      id: D14-5
+      kind: fill
+      prompt: {hi: "माँ की आँखों से आँसू गिरे। (दो आँखों से; **अश्रूणि** = आँसू)", en: "Tears fell from my mother's eyes. (from both eyes; **अश्रूणि** = tears)"}
+      show: "मातुः ___ अश्रूणि अपतन्।"
+      answers: ["(अक्षिभ्याम्/नेत्राभ्याम्/नयनाभ्याम्)"]
+      hints: [{hi: "अलग होना, पंचमी; और दो।", en: "Falling away needs the ablative; and there are two."}]
+      skills: [stem.irregular, "word:akzi.n", case.5.d]
+  - kind: exercise
+    exercise:
+      id: D14-6
+      kind: fix
+      prompt: {hi: "**सखा** यहाँ **कविः** की तरह चला दिया गया है। सुधारिए: मेरे मित्र आ गए।", en: "**सखा** has been treated like **कविः** here. Repair: My friends have come."}
+      show: "मम सखयः आगताः।"
+      answers: ["मम सखायः (आगताः/आगच्छन्/आगतवन्तः)"]
+      hints: [{hi: "बीच में लंबा आ आता है।", en: "There is a long ā in the middle."}]
+      skills: [stem.irregular, "word:saKi.n"]
+  - kind: exercise
+    exercise:
+      id: D14-7
+      kind: fix
+      prompt: {hi: "समास के अंत में **पतिः** सीधा चलता है। सुधारिए: राजा के द्वारा धन दिया गया।", en: "At the end of a compound **पतिः** is regular. Repair: Wealth was given by the king."}
+      show: "नृपत्या धनं दत्तम्।"
+      answers: ["नृपतिना धनं दत्तम्"]
+      hints: [{hi: "**कविना** याद कीजिए।", en: "Think of **कविना**."}]
+      skills: [stem.irregular, "word:pati.n", krt.ta]
+  - kind: exercise
+    exercise:
+      id: D14-8
+      kind: choose
+      prompt: {hi: "“ठंडा जल” के लिए सही जोड़ी कौन-सी है?", en: "Which pair is right for “cold water”?"}
+      options: ["**शीतला आपः**", "**शीतलम् आपः**", "**शीतलाः आपः**"]
+      answers: ["2"]
+      hints: [{hi: "यह शब्द सदा बहुत गिना जाता है।", en: "This word always counts as many."}]
+      skills: [number.fixed, "word:ap.n", agree.adj]
+  - kind: exercise
+    exercise:
+      id: D14-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: गाँव की स्त्रियाँ रास्ते में गीत गाती हैं।", en: "Build the sentence: The women of the village sing songs on the road."}
+      options: ["गायन्ति", "स्त्रियः", "पथि", "ग्रामस्य", "गीतानि"]
+      answers: ["ग्रामस्य_स्त्रियः पथि गीतानि गायन्ति"]
+      hints: [{hi: "किसकी कौन, कहाँ, क्या, और क्रिया।", en: "Whose who, where, what, and then the verb."}]
+      skills: [stem.irregular, "word:strI.n"]
+  - kind: exercise
+    exercise:
+      id: D14-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "युवा पथि वृद्धं श्वानम् अपश्यत्। सः शुने जलम् अयच्छत्।"
+      answers: ["hi:जवान ने रास्ते में एक बूढ़े कुत्ते को देखा। उसने कुत्ते को पानी दिया।", "hi:युवक ने रास्ते में बूढ़ा कुत्ता देखा और उसे जल दिया", "en:The young man saw an old dog on the road. He gave the dog water.", "en:On the road a youth saw an old dog, and he gave it water."]
+      hints: [{hi: "**शुने** चतुर्थी है: जिसे दिया गया।", en: "**शुने** is the dative: the one it was given to."}]
+      skills: [stem.irregular, "word:yuvan.n", "word:Svan.n"]
+  - kind: exercise
+    exercise:
+      id: D14-11
+      kind: to_sanskrit
+      prompt: {hi: "दिन में लोग काम करते हैं, रात में सोते हैं। (“दिन” के लिए **अहः**)", en: "By day people work, by night they sleep. (use **अहः** for day)"}
+      answers: ["(अहनि/अह्नि) जनाः कार्यं कुर्वन्ति रात्रौ_[च] [ते] (स्वपन्ति/शेरते)", "(अहनि/अह्नि) जनाः कार्याणि कुर्वन्ति रात्रौ_[च] [ते] (स्वपन्ति/शेरते)"]
+      hints: [{hi: "दोनों समय सप्तमी में।", en: "Both times stand in the locative."}]
+      skills: [stem.irregular, "word:ahan.n", case.7.s]
+  - kind: exercise
+    exercise:
+      id: D14-12
+      kind: to_sanskrit
+      prompt: {hi: "मैं मित्र के साथ नाव से नदी पार करता/करती हूँ।", en: "With my friend I cross the river by boat."}
+      answers: ["अहं (सख्या/मित्रेण/सुहृदा) सह (नावा/नौकया) नदीं तरामि", "अहं (सख्या/मित्रेण/सुहृदा) सह (नावा/नौकया) नदीम् (उत्तरामि/सन्तरामि)"]
+      hints: [{hi: "दो तृतीया हैं: साथ वाला और साधन।", en: "There are two instrumentals: the companion and the means."}]
+      skills: [stem.irregular, govern.saha, "word:tF.v1"]
+  - kind: write
+    text:
+      hi: |
+        एक यात्रा लिखिए जो आपने किसी मित्र के साथ की: रास्ता, साथ चलने वाले, जो दिखा। **सखा**, **पन्थाः** और **अहः** के कम-से-कम दो-दो रूप आएँ, और ऊपर की तालिकाओं से तीन और शब्द।
+
+        फिर जाँचिए:
+        - हर टेढ़ा रूप तालिका से मिलाइए; याद पर भरोसा मत कीजिए।
+        - आँखें दो हैं तो द्विवचन है?
+        - अंत में एक वाक्य: उस दिन की कौन-सी बात अब भी आपके साथ चलती है?
+      en: |
+        Write about a journey you made with a friend: the road, those who walked with you, what you saw. Use at least two forms each of **सखा**, **पन्थाः** and **अहः**, and three more words from the tables above.
+
+        Then check:
+        - Compare every crooked form with the table; do not trust your memory.
+        - Two eyes: is it the dual?
+        - One sentence to close: what from that day still walks with you?
+    exercise:
+      id: D14-13
+      kind: free_write
+      prompt: {hi: "मित्र के साथ एक यात्रा, आठ-दस वाक्यों में।", en: "A journey with a friend, in eight to ten sentences."}
+      skills: [stem.irregular, write.story]

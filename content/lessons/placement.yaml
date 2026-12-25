@@ -1,0 +1,147 @@
+# The placement check of note 03, section 10: about 35 minutes, no help. Items 1 to 12 are scored.
+# Exercises are written as in the lessons (README.md). Extra fields:
+#   stage   the stage whose work the item tests
+#   tests   the point the item is about
+#   retry   correct Sanskrit that avoids the point: never mark it wrong, ask again with the form named in `ask`
+#   scored  false for the two free pieces
+
+title: {hi: "कहाँ से शुरू करें?", en: "Where should you start?"}
+minutes: 35
+intro:
+  hi: "यह परीक्षा नहीं है। इससे केवल यह पता चलता है कि कौन-सा पाठ आपके लिए पहला हो। जो न आए, उसे खाली छोड़ दीजिए। यदि संस्कृत में एक वाक्य भी नहीं लिखा है, तो इसे छोड़कर सीधे पहले पाठ से शुरू कीजिए।"
+  en: "This is not an exam. It only shows which lesson should be your first. Leave blank whatever you do not know. If you have never written a sentence in Sanskrit, skip this and begin with the first lesson."
+
+marking:
+  - {hi: "सन्धि की जाँच नहीं होती: बालको विद्यालयं गच्छति उतना ही सही है जितना बालकः विद्यालयं गच्छति।", en: "Joined and unjoined spellings are equally right."}
+  - {hi: "शब्दों का क्रम कोई भी हो सकता है।", en: "Any word order is right."}
+  - {hi: "जो शुद्ध उत्तर सूची में नहीं है, वह भी सही है।", en: "A correct answer counts even if it is not in the list."}
+
+items:
+  - id: P-1
+    kind: to_sanskrit
+    stage: A
+    prompt: {hi: "लड़का विद्यालय जाता है।", en: "The boy goes to school."}
+    answers: ["(बालकः/बालः/कुमारः) (विद्यालयं/विद्यालयाय/पाठशालां/पाठशालायै) (गच्छति/याति)"]
+    tests: {hi: "जाने का लक्ष्य: द्वितीया या चतुर्थी, सप्तमी नहीं (२.३.१२)", en: "The goal of going: accusative or dative, not locative (2.3.12)"}
+    skills: [govern.gam]
+  - id: P-2
+    kind: to_sanskrit
+    stage: A
+    prompt: {hi: "वे दोनों पढ़ते हैं।", en: "The two of them read."}
+    answers: ["तौ [द्वौ/उभौ] (पठतः/अधीयाते)", "ते [द्वे/उभे] (पठतः/अधीयाते)"]
+    tests: {hi: "द्विवचन (१.४.२२)", en: "The dual (1.4.22)"}
+    skills: [tense.lat.3.d, agree.verb]
+  - id: P-3
+    kind: to_sanskrit
+    stage: A
+    prompt: {hi: "ये फूल सुंदर हैं।", en: "These flowers are beautiful."}
+    answers: ["(एतानि/इमानि) (पुष्पाणि/कुसुमानि) (सुन्दराणि/रम्याणि/शोभनानि/मनोहराणि) [सन्ति]"]
+    tests: {hi: "नपुंसकलिंग बहुवचन का मेल", en: "Agreement in the neuter plural"}
+    skills: [agree.adj, case.1.p]
+  - id: P-4
+    kind: to_sanskrit
+    stage: B
+    prompt: {hi: "राम लक्ष्मण के साथ वन जाता है।", en: "Rāma goes to the forest with Lakṣmaṇa."}
+    answers: ["रामः लक्ष्मणेन_(सह/साकं/सार्धं/समं) (वनं/वनाय/अरण्यं/अरण्याय) (गच्छति/याति)", "रामः (सह/साकं/सार्धं/समं)_लक्ष्मणेन (वनं/वनाय/अरण्यं/अरण्याय) (गच्छति/याति)"]
+    tests: {hi: "सह के साथ तृतीया (२.३.१९)", en: "saha with the instrumental (2.3.19)"}
+    skills: [govern.saha, govern.gam]
+  - id: P-5
+    kind: to_sanskrit
+    stage: B
+    prompt: {hi: "बच्चे को फल अच्छा लगता है।", en: "The child likes fruit."}
+    answers: ["(बालकाय/बालाय/शिशवे/बालिकायै) (फलं_रोचते/फलानि_रोचन्ते)"]
+    tests: {hi: "रुच् के साथ चतुर्थी (१.४.३३)", en: "The dative with ruc (1.4.33)"}
+    skills: [govern.ruc, verb.atmanepada]
+  - id: P-6
+    kind: to_sanskrit
+    stage: B
+    prompt: {hi: "मैंने दो पुस्तकें पढ़ीं।", en: "I read two books. (in the past)"}
+    answers:
+      - "मया द्वे पुस्तके पठिते"
+      - "मया पुस्तकद्वयं पठितम्"
+      - "[अहं] द्वे पुस्तके पठितवान् [अस्मि]"
+      - "[अहं] द्वे पुस्तके पठितवती [अस्मि]"
+    retry: ["[अहं] द्वे पुस्तके अपठम्", "[अहं] पुस्तकद्वयम् अपठम्"]
+    ask: {hi: "यह भी शुद्ध है। अब यही बात मया से शुरू करके लिखिए।", en: "That is correct too. Now say the same, beginning with mayā."}
+    tests: {hi: "\"ने\" वाला भूतकाल और नपुंसकलिंग द्विवचन (३.४.७०, २.३.१८)", en: "The past with mayā, and the neuter dual (3.4.70, 2.3.18)"}
+    skills: [krt.ta, hindi.ne]
+  - id: P-7
+    kind: to_sanskrit
+    stage: B
+    prompt: {hi: "पानी पीकर बालक सो गया।", en: "Having drunk water, the boy fell asleep."}
+    answers:
+      - "(जलं/पानीयं/वारि)_पीत्वा (बालकः/बालः/शिशुः) (सुप्तः/सुप्तवान्/अस्वपत्/शयितः/अशेत)"
+      - "(जलं/पानीयं/वारि)_पीत्वा (बालकेन/बालेन/शिशुना) (सुप्तम्/शयितम्)"
+    tests: {hi: "क्त्वा (३.४.२१)", en: "The form in -tvā (3.4.21)"}
+    skills: [krt.tva, krt.ta-motion]
+  - id: P-8
+    kind: to_sanskrit
+    stage: B
+    prompt: {hi: "राजा की आज्ञा से मंत्री आया। (राजन् और मन्त्रिन् शब्द लीजिए)", en: "By the king's order the minister came. (Use rājan and mantrin.)"}
+    answers:
+      - "राज्ञः_आज्ञया मन्त्री (आगतः/आगच्छत्/आगतवान्)"
+      - "राज्ञः_आज्ञया मन्त्रिणा आगतम्"
+    retry: ["नृपस्य_आज्ञया मन्त्री (आगतः/आगच्छत्/आगतवान्)"]
+    ask: {hi: "यह भी शुद्ध है। अब राजन् शब्द से लिखिए।", en: "That is correct too. Now use the word rājan."}
+    tests: {hi: "राजन् और मन्त्रिन् के रूप", en: "The forms of rājan and mantrin"}
+    skills: [stem.an, stem.in]
+  - id: P-9
+    kind: to_sanskrit
+    stage: C
+    prompt: {hi: "मेरे द्वारा पुस्तक पढ़ी जाती है।", en: "A book is read by me."}
+    answers: ["मया (पुस्तकं/ग्रन्थः) पठ्यते"]
+    tests: {hi: "कर्मवाच्य (३.१.६७, १.३.१३, २.३.१८)", en: "The passive (3.1.67, 1.3.13, 2.3.18)"}
+    skills: [voice.passive]
+  - id: P-10
+    kind: to_sanskrit
+    stage: C
+    prompt: {hi: "पिता पुत्र से काम करवाता है।", en: "The father has his son do the work."}
+    answers: ["(पिता/जनकः) (पुत्रेण/पुत्रं/सुतेन/सुतं) (कार्यं/कर्म) कारयति"]
+    tests: {hi: "प्रेरणार्थक क्रिया; कृ के साथ करने वाला तृतीया या द्वितीया में (१.४.५३)", en: "The causative; with kṛ the one made to act is instrumental or accusative (1.4.53)"}
+    skills: [verb.causative]
+  - id: P-11
+    kind: to_sanskrit
+    stage: C
+    prompt: {hi: "मेरे घर आने पर वह चला गया। (\"मयि …\" से शुरू कीजिए)", en: "When I had come home, he left. (Begin with mayi.)"}
+    answers:
+      - "मयि_गृहम्_आगते [सति] सः (गतः/गतवान्/अगच्छत्/निर्गतः/निरगच्छत्)"
+      - "मयि_गृहम्_आगतायाम् [सत्याम्] सः (गतः/गतवान्/अगच्छत्/निर्गतः/निरगच्छत्)"
+      - "मयि_गृहम्_(आगते/आगतायाम्) तेन_गतम्"
+    retry: ["यदा_अहं_गृहम्_(आगच्छम्/आगतः/आगता/आगतवान्/आगतवती) तदा_सः_(गतः/गतवान्/अगच्छत्)"]
+    ask: {hi: "यह भी शुद्ध है। अब इसे मयि से शुरू करके लिखिए।", en: "That is correct too. Now begin with mayi."}
+    explain: {hi: "स्त्री लिखे तो आगतायाम्, पुरुष लिखे तो आगते।", en: "A woman writes āgatāyām, a man āgate."}
+    tests: {hi: "सति सप्तमी (२.३.३७)", en: "The locative absolute (2.3.37)"}
+    skills: [syntax.absolute]
+  - id: P-12
+    kind: from_sanskrit
+    stage: D
+    prompt: {hi: "इस शब्द का अर्थ लिखिए।", en: "What does this word mean?"}
+    show: "हर्षनिर्भरः"
+    answers: ["hi:हर्ष से भरा हुआ", "hi:आनंद से भरा", "hi:बहुत प्रसन्न", "hi:खुशी से भरा हुआ", "en:full of joy", "en:filled with joy", "en:overjoyed"]
+    explain: {hi: "\"हर्ष पर आश्रित\" नहीं। पुरानी संस्कृत में \"निर्भर\" का अर्थ है \"भरा हुआ\"।", en: "Not \"dependent on joy\". In older Sanskrit nirbhara means \"full\"."}
+    tests: {hi: "वही शब्द, दूसरा अर्थ", en: "Same word as in Hindi, another meaning"}
+    skills: [hindi.friends]
+  - id: P-13
+    kind: free_write
+    scored: false
+    minutes: 15
+    prompt: {hi: "पंद्रह मिनट \"मेरा बचपन\" पर संस्कृत में लिखिए। जितना हो सके, उतना।", en: "Write in Sanskrit about your childhood for fifteen minutes, as much as you can."}
+    skills: [write.day]
+  - id: P-14
+    kind: free_write
+    scored: false
+    prompt: {hi: "इस श्लोक के शब्दों को सादे गद्य के क्रम में रखिए और अर्थ लिखिए।", en: "Put the words of this verse into plain prose order and give the meaning."}
+    show: "अजरामरवत्प्राज्ञो विद्यामर्थं च चिन्तयेत्। गृहीत इव केशेषु मृत्युना धर्ममाचरेत्॥"
+    source: hitopadesa
+    sample:
+      order: "प्राज्ञः अजरामरवत् विद्याम् अर्थं च चिन्तयेत्। मृत्युना केशेषु गृहीतः इव धर्मम् आचरेत्।"
+      meaning: {hi: "बुद्धिमान व्यक्ति विद्या और धन के बारे में ऐसे सोचे मानो न बुढ़ापा आएगा, न मृत्यु; और धर्म ऐसे करे मानो मृत्यु ने बाल पकड़ रखे हों।", en: "The wise should think of learning and wealth as if they would never age or die, and practise dharma as if death already held them by the hair."}
+    skills: [read.verse]
+
+# Read from the top; the first row that fits decides. If the free writing and the items disagree, trust the free writing.
+result:
+  - {start: E01, when: "all of 1-12", free_text: {hi: "लेख में अपनी शैली है", en: "the free piece already has a style of its own"}}
+  - {start: D01, when: "at least 10 of 1-12", free_text: {hi: "लेख एक पन्ना भर है, भूलें छोटी हैं", en: "the free piece fills a page with only small errors"}}
+  - {start: C01, when: "at least 6 of 1-8", free_text: {hi: "लेख के वाक्य आपस में जुड़े हैं", en: "the sentences of the free piece are linked"}}
+  - {start: B01, when: "at least 3 of 1-5", free_text: {hi: "छोटे-छोटे सही वाक्य हैं", en: "short correct sentences"}}
+  - {start: A01, when: "otherwise", free_text: {hi: "कुछ शब्द, या कुछ नहीं", en: "a few words, or nothing"}}

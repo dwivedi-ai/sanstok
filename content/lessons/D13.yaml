@@ -1,0 +1,236 @@
+id: D13
+steps:
+  - kind: explain
+    text:
+      hi: |
+        पुरानी भाषा में कंप्यूटर कैसे लिखें? रास्ता वही है जो हर जीवित भाषा का है: जो शब्द चल पड़ा है उसे लीजिए, और नया हो तो पहली बार उसका अर्थ वाक्य में ही बता दीजिए।
+
+        | चीज़ | सबसे प्रचलित शब्द | यह भी मिलता है |
+        |---|---|---|
+        | कंप्यूटर | **सङ्गणकम्** | **गणकम्** |
+        | इंटरनेट | **अन्तर्जालम्** | **जालपुटम्** |
+        | वेबसाइट | **जालपुटम्** | **जालस्थानम्** |
+        | फ़ोन | **दूरभाषः**, **दूरवाणी** | |
+        | रेलगाड़ी | **रेलयानम्** | |
+        | हवाई जहाज़ | **विमानम्** | |
+        | अस्पताल | **चिकित्सालयः** | **रुग्णालयः** |
+        | सरकार | **सर्वकारः** | |
+
+        देखिए, **जालपुटम्** दो पंक्तियों में आया: कोई उसे इंटरनेट के लिए लिखता है, अधिकतर लोग वेबसाइट के लिए। इन शब्दों पर अभी सबकी एक राय नहीं है। इसीलिए दो नियम रखिए: एक चीज़ के लिए पूरे लेख में एक ही शब्द, और पहली बार उसकी व्याख्या।
+
+        - **यन्त्रम्** = मशीन
+        - **विज्ञानम्** = साइंस; पुराने ग्रंथों में समझ, गहरा ज्ञान
+        - **परिभाषा** = पारिभाषिक नियम या शब्द, परिभाषा
+      en: |
+        How does one write “computer” in an old language? The way every living language does: take the word that has caught on, and if it is new, tell its meaning inside the sentence the first time.
+
+        | Thing | Most used word | Also found |
+        |---|---|---|
+        | computer | **सङ्गणकम्** | **गणकम्** |
+        | internet | **अन्तर्जालम्** | **जालपुटम्** |
+        | website | **जालपुटम्** | **जालस्थानम्** |
+        | telephone | **दूरभाषः**, **दूरवाणी** | |
+        | train | **रेलयानम्** | |
+        | aeroplane | **विमानम्** | |
+        | hospital | **चिकित्सालयः** | **रुग्णालयः** |
+        | government | **सर्वकारः** | |
+
+        Notice that **जालपुटम्** appears in two rows: some use it for the internet, most for a website. There is no full agreement on these words yet. So keep two rules: one word for one thing through the whole piece, and an explanation the first time.
+
+        - **यन्त्रम्** = machine
+        - **विज्ञानम्** = science; in old books, understanding
+        - **परिभाषा** = a technical rule or term, a definition
+  - kind: explain
+    text:
+      hi: |
+        ### एक बार, चुपचाप, समझा दीजिए
+
+        तीन ढंग हैं:
+
+        1. विशेषण से: **गणनाय निर्मितं यन्त्रं सङ्गणकम्।** = गिनने के लिए बनी मशीन, कंप्यूटर।
+        2. **नाम** से: **सङ्गणकं नाम यन्त्रम्** = कंप्यूटर नाम की मशीन।
+        3. **इति** से: **यत् जनाः अन्तर्जालम् इति वदन्ति** = जिसे लोग अंतर्जाल कहते हैं।
+
+        उसके बाद बेझिझक वही शब्द लिखते जाइए। हर बार समझाना पाठक का अपमान है।
+
+        **निर्मितम्** = बना हुआ, **गणना** = गिनती।
+
+        ### नाम
+
+        नाम भी वाक्य का अंग है, इसलिए उसे विभक्ति चाहिए।
+
+        | नाम | क्या करें | उदाहरण |
+        |---|---|---|
+        | पुरुष, अंत में व्यंजन | **-अः** जोड़िए | **लिङ्कनः**, **लिङ्कनस्य** |
+        | अंत में -इ, -उ | **कविः**, **गुरुः** जैसा | **गान्धिः**, **गान्धेः** |
+        | स्त्री, अंत में व्यंजन | मूल रूप बिना बदले, साथ में **महोदया** | **एलिजाबेत् महोदया** |
+        | शहर | **-नगरम्** जोड़िए | **लन्दननगरे** |
+        | शहर, अंत में -ई | **नदी** जैसा | **दिल्ली**, **दिल्ल्याम्** |
+
+        अंग्रेज़ी के साधारण शब्दों पर विभक्ति मत चिपकाइए: ~~टेबलस्य~~ नहीं। उनके लिए संस्कृत शब्द ढूँढिए, या बात को दूसरी तरह कहिए।
+      en: |
+        ### Explain it once, quietly
+
+        There are three ways:
+
+        1. With a description: **गणनाय निर्मितं यन्त्रं सङ्गणकम्।** = a machine made for counting, the computer.
+        2. With **नाम**: **सङ्गणकं नाम यन्त्रम्** = a machine called the computer.
+        3. With **इति**: **यत् जनाः अन्तर्जालम् इति वदन्ति** = what people call the internet.
+
+        After that, go on using the word without apology. To explain it every time insults the reader.
+
+        **निर्मितम्** = made, **गणना** = counting.
+
+        ### Names
+
+        A name is part of the sentence too, so it needs a case ending.
+
+        | Name | What to do | Example |
+        |---|---|---|
+        | man, ends in a consonant | add **-अः** | **लिङ्कनः**, **लिङ्कनस्य** |
+        | ends in -i, -u | like **कविः**, **गुरुः** | **गान्धिः**, **गान्धेः** |
+        | woman, ends in a consonant | leave the name bare and add **महोदया** | **एलिजाबेत् महोदया** |
+        | city | add **-नगरम्** | **लन्दननगरे** |
+        | city, ends in -ī | like **नदी** | **दिल्ली**, **दिल्ल्याम्** |
+
+        Do not glue Sanskrit endings to ordinary English words: not ~~टेबलस्य~~. Find a Sanskrit word for them, or say the thing another way.
+  - kind: read
+    text:
+      hi: |
+        एक दादी के बारे में, आज के शब्दों में। गिनिए कि नई चीज़ें कितनी हैं और समझाई कितनी बार गईं।
+      en: |
+        About a grandmother, in the words of today. Count how many new things there are, and how often they are explained.
+    example:
+      text: "मम पितामही दूरभाषात् बिभेति स्म। यन्त्रेण कथं हृदयं वदेत् इति सा अपृच्छत्। अद्य सा प्रतिदिनं दूरभाषेण मया सह भाषते।"
+      meaning: {hi: "मेरी दादी फ़ोन से डरती थीं। वे पूछती थीं कि मशीन से हृदय कैसे बोले। आज वे हर दिन फ़ोन पर मुझसे बात करती हैं।", en: "My grandmother used to be afraid of the telephone. How can the heart speak through a machine, she asked. Today she talks with me on the telephone every day."}
+      composed: true
+  - {kind: rule, rule: script.foreign}
+  - kind: exercise
+    exercise:
+      id: D13-1
+      kind: match
+      prompt: {hi: "चीज़ को उसके शब्द से जोड़िए।", en: "Match each thing with its word."}
+      options: ["**सङ्गणकम्**|कंप्यूटर · computer", "**अन्तर्जालम्**|इंटरनेट · internet", "**विमानम्**|हवाई जहाज़ · aeroplane", "**चिकित्सालयः**|अस्पताल · hospital", "**सर्वकारः**|सरकार · government"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "शब्दों को तोड़िए: गिनना, जाल, चिकित्सा, आलय।", en: "Take the words apart: to count, a net, treatment, a house."}]
+      skills: [vocab.modern]
+  - kind: exercise
+    exercise:
+      id: D13-2
+      kind: choose
+      prompt: {hi: "लेख में **अन्तर्जालम्** पहली बार आ रहा है। कौन-सा वाक्य नए पाठक की मदद करता है? (**सूचना** = जानकारी)", en: "**अन्तर्जालम्** appears for the first time in your piece. Which sentence helps a new reader? (**सूचना** = information)"}
+      options: ["**अन्तर्जालं सुन्दरम् अस्ति।**", "**अन्तर्जालम् अन्तर्जालम् एव।**", "**येन दूरस्थाः अपि जनाः सूचनाः लभन्ते, तत् अन्तर्जालम्।**"]
+      answers: ["2"]
+      hints: [{hi: "कौन-सा वाक्य बताता है कि वह चीज़ करती क्या है?", en: "Which sentence tells what the thing does?"}]
+      explain: {hi: "**दूरस्थः** = दूर रहने वाला। जो-वह वाला वाक्य परिभाषा का सबसे सीधा ढंग है।", en: "**दूरस्थः** = far away. A “which … that” sentence is the plainest way to define."}
+      skills: [vocab.modern, syntax.relative]
+  - kind: exercise
+    exercise:
+      id: D13-3
+      kind: type_form
+      prompt: {hi: "“लिंकन के” (षष्ठी) लिखिए।", en: "Write “of Lincoln”."}
+      show: "लिङ्कनः"
+      answers: ["लिङ्कनस्य"]
+      hints: [{hi: "**रामः** जैसा।", en: "Like **रामः**."}]
+      skills: [vocab.names, case.6.s]
+  - kind: exercise
+    exercise:
+      id: D13-4
+      kind: type_form
+      prompt: {hi: "“दिल्ली में” लिखिए।", en: "Write “in Delhi”."}
+      show: "दिल्ली"
+      answers: ["(दिल्ल्यां/दिल्लीनगरे/दिल्लीनगर्याम्)"]
+      hints: [{hi: "**नदी** की सप्तमी याद कीजिए।", en: "Recall the locative of **नदी**."}]
+      skills: [vocab.names, stem.ii-f]
+  - kind: exercise
+    exercise:
+      id: D13-5
+      kind: fill
+      prompt: {hi: "मैं कंप्यूटर से लिखता/लिखती हूँ।", en: "I write with a computer."}
+      show: "अहं ___ लिखामि।"
+      answers: ["(सङ्गणकेन/संगणकेन/गणकेन)"]
+      hints: [{hi: "साधन है: कलम वाली विभक्ति।", en: "It is the means: the case you used for the pen."}]
+      skills: ["word:saNgaRaka.n", case.3.s]
+  - kind: exercise
+    exercise:
+      id: D13-6
+      kind: fix
+      prompt: {hi: "अंग्रेज़ी शब्द पर विभक्ति चिपका दी गई है। सुधारिए: शिक्षक स्कूल में पढ़ाते हैं। (**पाठयति** = पढ़ाता है)", en: "A Sanskrit ending has been glued to an English word. Repair: The teacher teaches in the school. (**पाठयति** = teaches)"}
+      show: "शिक्षकः स्कूले पाठयति।"
+      answers: ["शिक्षकः (विद्यालये/पाठशालायां) पाठयति"]
+      hints: [{hi: "यह शब्द तो आप पाठ A07 से जानते हैं।", en: "You have known this word since lesson A07."}]
+      skills: [vocab.modern, case.7.s]
+  - kind: exercise
+    exercise:
+      id: D13-7
+      kind: fix
+      prompt: {hi: "नाम को बिना विभक्ति छोड़ दिया गया है। सुधारिए: डेविड का घर लंदन में है।", en: "The names have been left without endings. Repair: David's house is in London."}
+      show: "डेविड गृहं लन्दन अस्ति।"
+      answers: ["डेविडस्य_गृहं (लन्दननगरे/लन्दने) [अस्ति]"]
+      hints: [{hi: "दो विभक्तियाँ चाहिए: एक “का”, एक “में”। शहर के साथ **-नगर-** जोड़िए।", en: "Two endings are missing: one for “of”, one for “in”. Add **-नगर-** to the city."}]
+      skills: [vocab.names, case.6.s, case.7.s]
+  - kind: exercise
+    exercise:
+      id: D13-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: गिनने के लिए बनी मशीन को कंप्यूटर कहते हैं। (**उच्यते** = कहा जाता है)", en: "Build the sentence: A machine made for counting is called a computer. (**उच्यते** = is called)"}
+      options: ["इति", "यन्त्रं", "उच्यते", "गणनाय", "सङ्गणकम्", "निर्मितं"]
+      answers: ["गणनाय निर्मितं यन्त्रं सङ्गणकम्_इति उच्यते"]
+      hints: [{hi: "पहले चीज़ का वर्णन, फिर नाम, और नाम के ठीक पीछे **इति**।", en: "First the description, then the name, with **इति** right behind the name."}]
+      skills: ["word:yantra.n", syntax.iti, voice.passive]
+  - kind: exercise
+    exercise:
+      id: D13-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "विज्ञानेन मनुष्यः विमानं निर्मितवान्। किन्तु शान्तिं कः निर्मास्यति?"
+      answers: ["hi:विज्ञान से मनुष्य ने हवाई जहाज़ बनाया। पर शांति कौन बनाएगा?", "hi:विज्ञान के द्वारा मानव ने विमान बना लिया, लेकिन शांति का निर्माण कौन करेगा?", "en:By science man has made the aeroplane. But who will make peace?", "en:With science human beings built the aeroplane, but who will build peace?"]
+      hints: [{hi: "**निर्मितवान्** = बनाया; **निर्मास्यति** उसी का भविष्य है।", en: "**निर्मितवान्** = made; **निर्मास्यति** is the future of the same verb."}]
+      skills: ["word:vijYAna.n", "word:vimAna.n", tense.lrt]
+  - kind: exercise
+    exercise:
+      id: D13-10
+      kind: to_sanskrit
+      prompt: {hi: "भाई रेलगाड़ी से दिल्ली गया।", en: "My brother went to Delhi by train."}
+      answers: ["[मम] भ्राता रेलयानेन (दिल्लीं/दिल्लीनगरं/दिल्लीनगरीम्) अगच्छत्", "[मम] भ्राता रेलयानेन (दिल्लीं/दिल्लीनगरं/दिल्लीनगरीम्) (गतः/गतवान्) [अस्ति]"]
+      hints: [{hi: "साधन तृतीया में, जहाँ जाए वह द्वितीया में।", en: "The means in the instrumental, the goal in the accusative."}]
+      skills: [vocab.modern, vocab.names, govern.gam]
+  - kind: exercise
+    exercise:
+      id: D13-11
+      kind: to_sanskrit
+      prompt: {hi: "जिस मशीन से हम दूर के लोगों को देखते हैं, उसे दूरदर्शन कहते हैं। (**दूरदर्शनम्**; “दूर के लोग” = **दूरस्थाः जनाः**)", en: "The machine with which we see people far away is called television. (**दूरदर्शनम्**; “people far away” = **दूरस्थाः जनाः**)"}
+      answers: ["येन यन्त्रेण [वयं] दूरस्थान्_जनान् पश्यामः तत् दूरदर्शनम् (उच्यते/अस्ति)", "येन यन्त्रेण [वयं] दूरस्थान्_जनान् पश्यामः तत् दूरदर्शनम्_इति (उच्यते/कथ्यते)", "येन यन्त्रेण [वयं] दूरस्थान्_जनान् पश्यामः तत् (जनाः/जनाः_तत्) दूरदर्शनम्_इति (वदन्ति/कथयन्ति)"]
+      hints: [{hi: "मशीन साधन है: “जिस मशीन से” के दोनों शब्द तृतीया में। दूसरे आधे में उसका जोड़ीदार आएगा।", en: "The machine is the means: both words of “by which machine” are instrumental. The second half needs its partner."}]
+      skills: [vocab.modern, syntax.relative, "word:pariBAzA.n"]
+  - kind: explain
+    text:
+      hi: |
+        ### सौ में से
+
+        **प्रतिशतम्** = हर सौ में, प्रतिशत। आज के समाचारों में संख्या उसके साथ आती है: **दश प्रतिशतं जनाः**। पुराना ढंग भी सुंदर है और हर काल में समझ आता है: **शते दश जनाः** = सौ में दस लोग।
+      en: |
+        ### Out of a hundred
+
+        **प्रतिशतम्** = per hundred, per cent. In today's news the number stands beside it: **दश प्रतिशतं जनाः**. The older way is handsome too, and clear in any age: **शते दश जनाः** = ten people in a hundred.
+  - kind: write
+    text:
+      hi: |
+        अपने हाथ की एक आधुनिक चीज़ किसी ऐसे पाठक को समझाइए जिसने वह कभी देखी नहीं: हज़ार साल पहले का कवि, या सौ साल बाद का बच्चा। उसका नाम पहले वाक्य में मत बताइए। पहले बताइए कि वह क्या करती है, कैसी दिखती है, और उससे आपका जीवन कैसे बदला। फिर नाम दीजिए।
+
+        फिर जाँचिए:
+        - नया शब्द एक ही बार समझाया, और आगे हर जगह वही शब्द?
+        - हर नाम में विभक्ति है?
+        - कोई अंग्रेज़ी शब्द संस्कृत के कपड़े में तो नहीं घुस आया?
+      en: |
+        Explain a modern thing in your hand to a reader who has never seen one: a poet of a thousand years ago, or a child a hundred years from now. Do not give its name in the first sentence. Say what it does, how it looks, and how it has changed your life. Then name it.
+
+        Then check:
+        - Is the new word explained once, and the same word used from then on?
+        - Does every name have its case?
+        - Has any English word slipped in wearing Sanskrit dress?
+    exercise:
+      id: D13-12
+      kind: free_write
+      prompt: {hi: "एक आधुनिक चीज़ का परिचय, आठ वाक्यों में।", en: "Introduce one modern thing in eight sentences."}
+      skills: [vocab.modern, vocab.names]

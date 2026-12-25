@@ -1,0 +1,215 @@
+id: C04
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "कौन" से "कोई" बनाना हिन्दी में भी आसान है और संस्कृत में भी। **किम्** के किसी भी रूप के पीछे **-चित्** जोड़ दीजिए:
+
+        | प्रश्न | उत्तर | |
+        |---|---|---|
+        | **कः** | **कश्चित्** | कोई (पुरुष) |
+        | **का** | **काचित्** | कोई (स्त्री) |
+        | **किम्** | **किञ्चित्** | कुछ, थोड़ा |
+        | **के** | **केचित्** | कुछ लोग |
+        | **कस्य** | **कस्यचित्** | किसी का |
+        | **केन** | **केनचित्** | किसी ने, किसी से |
+        | **कस्मिन्** | **कस्मिंश्चित्** | किसी में |
+        | **कदा** | **कदाचित्** | कभी, एक समय |
+
+        ढलता केवल पहला भाग है। **-चित्** पत्थर की तरह वैसा ही रहता है, इसलिए ~~कश्चितस्य~~ नहीं, **कस्यचित्**।
+
+        कहानियों में "किसी गाँव में" बार-बार आएगा: **कस्मिंश्चित् ग्रामे** = किसी गाँव में।
+
+        **-चित्** की जगह **-चन** और **अपि** भी चलते हैं: **कश्चन** = कोई, **कः अपि** = कोई भी।
+      en: |
+        From "who" to "someone" is one small step. Add **-चित्** to any form of **किम्**:
+
+        | Question | Answer | |
+        |---|---|---|
+        | **कः** | **कश्चित्** | someone, some man |
+        | **का** | **काचित्** | some woman |
+        | **किम्** | **किञ्चित्** | something, a little |
+        | **के** | **केचित्** | some people |
+        | **कस्य** | **कस्यचित्** | someone's |
+        | **केन** | **केनचित्** | by someone |
+        | **कस्मिन्** | **कस्मिंश्चित्** | in some |
+        | **कदा** | **कदाचित्** | at some time, once |
+
+        Only the first part changes. **-चित्** stays as fixed as a stone: not ~~कश्चितस्य~~ but **कस्यचित्**.
+
+        In stories you will keep meeting "in a certain village": **कस्मिंश्चित् ग्रामे** = in a certain village.
+
+        **-चन** and **अपि** do the same work as **-चित्**: **कश्चन** = someone, **कः अपि** = anyone at all.
+  - kind: explain
+    text:
+      hi: |
+        ### कोई नहीं, कुछ नहीं, कभी नहीं
+        हिन्दी की तरह ही: "कोई" के साथ एक **न**।
+
+        - **कश्चित् न वदति** = कोई नहीं बोलता
+        - **किञ्चित् न पश्यामि** = मुझे कुछ नहीं दिखता
+        - **कदापि न विस्मरामि** = कभी नहीं भूलता, भूलती
+
+        **न** एक ही बार। दो बार आए तो वाक्य उलटकर पक्का "हाँ" हो जाता है:
+
+        **न कश्चित् न वदति** = ऐसा कोई नहीं जो न बोले, यानी सब बोलते हैं।
+
+        ### और चार शब्द
+        - **क्वचित्** = कहीं, कहीं-कहीं
+        - **सर्वत्र** = सब जगह
+        - **सर्वदा** = हमेशा
+        - **चिरात्** = बहुत समय बाद, बहुत समय से
+      en: |
+        ### No one, nothing, never
+        Take the word for "some" and add a single **न**.
+
+        - **कश्चित् न वदति** = no one speaks
+        - **किञ्चित् न पश्यामि** = I see nothing
+        - **कदापि न विस्मरामि** = I never forget
+
+        Only one **न**. If there are two, the sentence turns round and becomes a firm yes:
+
+        **न कश्चित् न वदति** = there is no one who does not speak, that is, all speak.
+
+        ### Four more words
+        - **क्वचित्** = somewhere, here and there
+        - **सर्वत्र** = everywhere
+        - **सर्वदा** = always
+        - **चिरात्** = after a long time, for a long time
+  - kind: example
+    example:
+      text: "कस्मिंश्चित् नगरे काचित् वृद्धा महिला वसति स्म। सा सर्वदा अन्येषां साहाय्यम् अकरोत्। कदाचित् सा रुग्णा अभवत्। तदा सर्वे जनाः तस्याः गृहम् आगच्छन्।"
+      meaning: {hi: "किसी नगर में एक बूढ़ी महिला रहती थी। वह हमेशा दूसरों की मदद करती थी। एक समय वह बीमार पड़ी। तब सब लोग उसके घर आए।", en: "In a certain town there lived an old woman. She always helped others. Once she fell ill. Then all the people came to her house."}
+      composed: true
+  - kind: example
+    text: {hi: "एक पुरानी पंक्ति। **रिपुः** = शत्रु। पुस्तक में ये शब्द एक-दूसरे से जुड़े हैं; वैसा लिखा हुआ पढ़ना आप अगले तीन पाठों में सीखेंगे।", en: "A line from an old book. **रिपुः** = enemy. In the book these words run into each other; the next three lessons teach you to read them that way."}
+    example:
+      text: "न कश्चित् कस्यचित् मित्रं, न कश्चित् कस्यचित् रिपुः।"
+      meaning: {hi: "न कोई किसी का मित्र है, न कोई किसी का शत्रु। (आगे कहा है: मित्र और शत्रु व्यवहार से बनते हैं।)", en: "No one is anyone's friend, no one is anyone's enemy. (The verse goes on: friends and enemies are made by the way people behave.)"}
+      source: {id: dcs, where: "Hitopadeśa 1.72, शब्द अलग करके · words set apart (DCS: Hitop, 1, 72.4)"}
+  - kind: exercise
+    exercise:
+      id: C04-1
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**कश्चित्**|कोई पुरुष · some man", "**काचित्**|कोई स्त्री · some woman", "**केचित्**|कुछ लोग · some people", "**किञ्चित्**|कुछ, थोड़ा · something, a little", "**क्वचित्**|कहीं · somewhere", "**कदाचित्**|कभी · at some time"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**-चित्** हटाकर प्रश्न वाला शब्द देखिए।", en: "Take **-चित्** away and look at the question word."}]
+      skills: [pron.indefinite]
+  - kind: exercise
+    exercise:
+      id: C04-2
+      kind: type_form
+      prompt: {hi: "\"किसी का\" लिखिए (पुरुष)।", en: "Write \"someone's\" (a man's)."}
+      show: "कश्चित्"
+      answers: ["(कस्यचित्/कस्यचन/कस्य_अपि)"]
+      hints: [{hi: "पहले \"किसका\" लिखिए, फिर पीछे वही छोटा शब्द।", en: "First write \"whose\", then the same small word behind it."}]
+      skills: [pron.indefinite, case.6.s]
+  - kind: exercise
+    exercise:
+      id: C04-3
+      kind: type_form
+      prompt: {hi: "\"किसी स्त्री के साथ\" में \"किसी\" लिखिए।", en: "Write the word \"some\" as in \"with some woman\"."}
+      show: "काचित्"
+      answers: ["(कयाचित्/कयाचन/कया_अपि)"]
+      hints: [{hi: "**सह** के साथ तृतीया। **तया** से मिलता-जुलता।", en: "**सह** wants the instrumental. It resembles **तया**."}]
+      skills: [pron.indefinite, case.3.s]
+  - kind: exercise
+    exercise:
+      id: C04-4
+      kind: choose
+      prompt: {hi: "\"कोई नहीं हँसता।\"", en: "\"No one laughs.\""}
+      options: ["**न कश्चित् न हसति**", "**कश्चित् हसति**", "**न कश्चित् हसति**"]
+      answers: ["2"]
+      hints: [{hi: "**न** गिनिए।", en: "Count the **न**."}]
+      skills: [syntax.negation, pron.indefinite]
+  - kind: exercise
+    exercise:
+      id: C04-5
+      kind: choose
+      prompt: {hi: "**न कश्चित् तत्र न अगच्छत्** का अर्थ क्या है?", en: "What does **न कश्चित् तत्र न अगच्छत्** mean?"}
+      options: ["वहाँ कोई नहीं गया · no one went there", "वहाँ सब गए · everyone went there", "वहाँ कोई एक गया · one person went there"]
+      answers: ["1"]
+      hints: [{hi: "\"ऐसा कोई नहीं जो न गया हो।\" अब इसे सीधे कहिए।", en: "\"There was no one who did not go.\" Now say it straight."}]
+      skills: [syntax.negation]
+  - kind: exercise
+    exercise:
+      id: C04-6
+      kind: fill
+      prompt: {hi: "किसी गाँव में एक किसान रहता था।", en: "In a certain village there lived a farmer."}
+      show: "___ ग्रामे कृषकः प्रतिवसति स्म।"
+      answers: ["(कस्मिंश्चित्/कस्मिंश्चन/कस्मिन्_अपि/एकस्मिन्)"]
+      hints: [{hi: "\"किसमें\" वाले रूप के न् और **-चित्** के बीच श् आता है।", en: "Between the n of \"in which\" and **-चित्** a ś slips in."}]
+      skills: [pron.indefinite, case.7.s]
+  - kind: exercise
+    exercise:
+      id: C04-7
+      kind: fill
+      prompt: {hi: "मैं उसे कभी नहीं भूलता/भूलती।", en: "I never forget him."}
+      show: "अहं तं ___ न विस्मरामि।"
+      answers: ["(कदापि/कदाचित्/कदाचन/कदा_अपि)"]
+      hints: [{hi: "\"नहीं\" वाक्य में है। अब \"कभी\" चाहिए।", en: "The \"not\" is there already. You need the word for \"ever\"."}]
+      skills: ["word:kadApi.ind", syntax.negation]
+  - kind: exercise
+    exercise:
+      id: C04-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: बहुत समय बाद मेरा मित्र घर आया।", en: "Build the sentence: After a long time my friend came home."}
+      options: ["गृहम्", "मित्रम्", "चिरात्", "आगच्छत्", "मम"]
+      answers: ["चिरात् मम_मित्रं गृहम् आगच्छत्"]
+      hints: [{hi: "समय का शब्द आगे। **मित्रम्** यहाँ कर्ता है।", en: "The time word goes first. Here **मित्रम्** is the subject."}]
+      skills: ["word:cirAt.ind", verb.prefix]
+  - kind: exercise
+    exercise:
+      id: C04-9
+      kind: fix
+      prompt: {hi: "गलत भाग ढल गया है। सुधारिए: किसी लड़के की पुस्तक यहाँ है।", en: "The wrong part has been declined. Repair: Some boy's book is here."}
+      show: "कश्चितस्य बालकस्य पुस्तकम् अत्र अस्ति।"
+      answers: ["(कस्यचित्/कस्यचन/कस्य_अपि) बालकस्य पुस्तकम् अत्र अस्ति"]
+      hints: [{hi: "अंत **-चित्** के बाद नहीं लगता, उससे पहले लगता है।", en: "The ending does not come after **-चित्**; it comes before."}]
+      skills: [pron.indefinite]
+  - kind: exercise
+    exercise:
+      id: C04-10
+      kind: fix
+      prompt: {hi: "\"कोई\" का लिंग गलत है। सुधारिए: कोई महिला रास्ते पर गा रही थी।", en: "The gender of \"some\" is wrong. Repair: Some woman was singing on the road."}
+      show: "कश्चित् महिला मार्गे अगायत्।"
+      answers: ["(काचित्/काचन/का_अपि) महिला मार्गे अगायत्"]
+      hints: [{hi: "प्रश्न पूछकर देखिए: \"कौन महिला?\" संस्कृत में कैसे पूछेंगे?", en: "Ask the question first: how would you say \"which woman?\" in Sanskrit?"}]
+      skills: [pron.indefinite, agree.adj]
+  - kind: exercise
+    exercise:
+      id: C04-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "केचित् सर्वदा हसन्ति, केचित् कदापि न हसन्ति।"
+      answers: ["hi:कुछ लोग हमेशा हँसते हैं, कुछ कभी नहीं हँसते", "hi:कुछ लोग सदा हँसते हैं, कुछ लोग कभी नहीं हँसते हैं", "en:Some always laugh, some never laugh", "en:Some people are always laughing, others never laugh"]
+      hints: [{hi: "**केचित्** दो बार: दो अलग टोलियाँ।", en: "**केचित्** twice: two different groups."}]
+      skills: [pron.indefinite, "word:sarvadA.ind", "word:kadApi.ind"]
+  - kind: exercise
+    exercise:
+      id: C04-12
+      kind: to_sanskrit
+      prompt: {hi: "घर में कोई नहीं है।", en: "There is no one in the house."}
+      answers: ["गृहे (कश्चित्/कश्चन/कः_अपि) न अस्ति"]
+      hints: [{hi: "तीन बातें: कहाँ, कौन, और एक **न**। \"है\" भी लिखिए।", en: "Three things: where, who, and a single **न**. Write the \"is\" as well."}]
+      skills: [pron.indefinite, syntax.negation]
+  - kind: exercise
+    exercise:
+      id: C04-13
+      kind: to_sanskrit
+      prompt: {hi: "किसी ने मुझे कुछ नहीं दिया।", en: "No one gave me anything."}
+      answers: ["(कश्चित्/कश्चन/कः_अपि) मह्यं (किञ्चित्/किञ्चन/किम्_अपि) न (अयच्छत्/अददात्/दत्तवान्)", "(केनचित्/केनचन/केन_अपि) मह्यं (किञ्चित्/किञ्चन/किम्_अपि) न दत्तम्"]
+      hints: [{hi: "\"किसी\" और \"कुछ\" दोनों एक ही तरह बनते हैं, और **न** फिर भी एक ही रहता है। पाने वाला चतुर्थी में।", en: "\"Anyone\" and \"anything\" are made the same way, and there is still only one **न**. The receiver takes the dative."}]
+      skills: [pron.indefinite, syntax.negation, govern.dA]
+  - kind: write
+    text:
+      hi: |
+        कुछ बातें आप हमेशा करते हैं, कुछ कभी नहीं। कुछ जगहें हैं जहाँ कोई नहीं जाता। कोई है जिसने कभी आपके लिए कुछ किया, और आप उसे कभी नहीं भूलते।
+      en: |
+        There are things you always do and things you never do. There are places where no one goes. There is someone who once did something for you, and you have never forgotten it.
+    exercise:
+      id: C04-14
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए। **सर्वदा**, **कदापि** और **कश्चित्** या **काचित्** ज़रूर आएँ।", en: "Write five sentences. Use **सर्वदा**, **कदापि**, and **कश्चित्** or **काचित्**."}
+      skills: [pron.indefinite, syntax.negation, "word:sarvadA.ind"]

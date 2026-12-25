@@ -1,0 +1,161 @@
+# Gender and number of nouns that the DCS word list does not settle. Made from the tagged words of the corpus and read by eye.
+# 1. The list writes "mfn" for 97 nouns whose gender varies (adjectives are "adj"). Here is the gender of most of their words;
+#    a second one where it has a third of them or more. Masculine forms of a feminine come from the ends of compounds (tIkzRadaMzwraH).
+#    Without words in the corpus: mn. A feminine printed under its stem in -a has its own lemma here.
+# 2. Names of a pair stand in the dual only (number 2).
+# 3. The list prints "mf" or "fn" under a stem in -a, and at least three quarters of its words (five or more, not at the end of
+#    a compound) are the feminine in -A or -I: that is the word. yajyA stands only in compounds (devayajyA).
+# 4. sUta "charioteer" is masculine. The neuter, 131 times and only in later texts such as those of alchemy, is a word for mercury.
+# number in the list	lemma	genders	number	words in the corpus
+25061	BUkadamba	m		m4 n1
+49135	BallAtaka	m		m39 f3 n3
+25736	BfgukacCa	n		n6 m2
+127187	SUkA	f		m3 n2 f1
+127317	SfNgin	m		m50 f9 n1
+132578	Sigru	m		m65 n8
+132580	Sigruka	m		m12 n5 f2
+6666	aYji	m		m25 n3
+20637	anveza	m		m2
+55230	avIci	m		m31 f2 n1
+54579	avalguja	m		m10 n4 f2
+211183	bahizpavamAna	mn		m69 n46 f14
+154196	baqiSa	mn		m20 n12
+148899	biwaka	mn		
+52142	cUlikA	f		m11 f9 n2
+164411	capala	m		m64 n6 f4
+50797	cazaka	n		n23 m7 f3
+51860	cirBawa	n		n4 f1 m1
+173478	cullikA	f		f7 n1 m1
+146620	dAqima	mn		m65 n59 f5
+84785	dIpyaka	mn		m21 n13 f2
+100546	daMzwrA	f		m149 f57 n16
+100840	daRqaka	m		m34 n1
+100835	daRqotpala	mn		
+172156	gArA	f		m10 f7 n4
+125303	gErika	n		n118 m11 f3
+130204	gavAkzI	f		f15
+125341	godanta	n		f4 m3 n3
+109019	haritAla	n		n106 f3 m1
+111084	hoQa	mn		m3 n2
+63540	indrapuzpa	n		n1
+88842	jAraRa	n		n254 f87 m13
+88372	jalOkasA	f		m2
+23084	kASmarya	m		m15 n7 f1
+22688	kAlAnusArin	m		m3
+13987	kAmalA	f		f52 m5 n2
+166626	kUzmARqa	m		m49 n14 f13
+169141	kUzmARqaka	mn		m4 n3
+682	kaYcuka	mn		n8 m7 f1
+2198	kambu	m		m14 f2
+1681	kandala	mn		f1
+1658	kandara	m		m61 n14 f10
+1745	kapAwa	mn		n12 m11
+12200	karpAsa	m		m7 n2
+13009	kazAya	m		f3 m2
+23295	kiwwa	n		n133 m9 f1
+166013	kokilAkza	m		m21 n2 f1
+133777	krAmaRa	n		n149 m8 f1
+24381	kuTA	f		f13 m5
+135499	kzIrakanda	mn		m11 n10 f2
+134839	kzIramorawa	mn		m4 n2
+80572	laGubadara	m		m1 f1 n1
+81203	lavaRotkawa	n		n1
+66853	lelitaka	mn		m3 n2 f1
+78348	mAkzika	n		n437 m90 f11
+79218	mAraRa	n		n176 m3 f2
+27079	maRqala	n		n814 m342 f31
+27054	maRqapa	mn		m84 n59 f3
+137599	mftasaYjIvanI	f		f12 n4 m3
+137494	mustaka	n		n6 m2 f1
+33770	nAla	mn		m76 n55 f15
+33325	nAqIhiNgu	n		f2 n2
+43661	naKara	m		m15
+32960	nasA	f		n9 m7 f1
+28097	nivItA	f		m1
+28068	nivfta	mn		
+93481	pAtana	n		n126 m4 f4
+15471	paRqAlu	mn		
+150901	pewA	f		f7
+151249	pracIbala	m		m1 f1
+139868	pratisAraRa	n		n34 f7 m1
+153974	preNKa	m		m27 f4
+70410	rAjAdana	mn		n5 m4 f2
+70367	rAjasarzapa	m		m3 n1
+66088	raRaraRaka	m		m2
+213659	ru	m		m5 n2 f1
+106503	sIDu	m		m23 n6 f2
+113893	sPuliNga	m		m15 f1
+105171	sarzapa	m		m139 n18
+97554	surasa	m		m4 f2
+95900	taRqula	m		m247 n15 f7
+96632	taraRqa	mn		
+83245	tfRaSUnya	n		n1
+83015	tuza	m		m118 n13 f5
+46681	vArttAkaSAkawa	mn		
+46682	vArttAkaSAkina	mn		
+47116	vAstukaSAkawa	mn		
+47117	vAstukaSAkina	mn		
+118796	vEnayika	mn		
+67917	vajrakanda	mn		n12 m11 f1
+75111	vallUra	n		n9 m1
+75555	vasa	mn		
+68178	vawaka	m		m28 f9 n8
+47299	vijala	n		f1
+138288	vilepya	mn		
+121084	vyAGranaKa	mn		n6 m3 f3
+74247	yazwyAhva	mn		m14 n8 f1
+41957	zazwika	m		m56 n4
+49227	BavASarva	m	2	m13 dual 13 of 13
+209683	DAtAviDAtf	m	2	m5 dual 5 of 5
+116428	SaRqAmarka	m	2	m9 dual 9 of 9
+125987	SuBaspati	m	2	m11 dual 11 of 11
+60409	aSvin	m	2	m1325 dual 1304 of 1325
+220495	agnAvizRu	m	2	m20 dual 20 of 20
+224606	agnIvaruRa	m	2	m9 dual 9 of 9
+168534	agnIzoma	m	2	m203 dual 196 of 203
+213104	agnizoma	m	2	m6 dual 6 of 6
+101163	dampati	m	2	m144 dual 139 of 144
+146413	darSapUrRamAsa	m	2	m24 dual 24 of 24
+218778	dyAvAkzam	f	2	f12 dual 12 of 12
+90304	dyAvApfTivI	f	2	f562 dual 543 of 562
+63631	indrAbfhaspati	m	2	m17 dual 17 of 17
+63630	indrApUzan	m	2	m5 dual 5 of 5
+63629	indrAparvata	m	2	m8 dual 8 of 8
+63645	indrAsoma	m	2	m22 dual 18 of 22
+63641	indrAvaruRa	m	2	m67 dual 55 of 67
+63642	indrAvizRu	m	2	m28 dual 26 of 28
+135865	mitrAvaruRa	m	2	m401 dual 380 of 401
+95016	pitAputra	m	2	m22 dual 22 of 22
+144727	puzkarasraj	m	2	m5 dual 5 of 5
+79934	rodas	n	2	n228 f1 dual 229 of 229
+79938	rodasI	f	2	f133 dual 127 of 133
+199095	sUryAcandramas	m	2	m62 dual 62 of 62
+42129	saMyAjyA	f	2	f47 dual 45 of 47
+101351	somApUzan	m	2	m6 dual 6 of 6
+101359	somArudra	m	2	m16 dual 16 of 16
+45948	upAMSvantaryAma	m	2	m6 dual 6 of 6
+75899	vAtAparjanya	m	2	m3 dual 3 of 3
+58795	AbADA	f		f7 m1
+58437	AnupUrvI	f		f42 n4
+116807	SarapuNKA	f		f24 m2
+54751	avahelA	f		f8 n1
+53930	avakA	f		f28 m2
+148706	bfhannaqA	f		f32 m1
+169763	codanA	f		f36 n7
+130183	garhaRA	f		f6 n2
+109121	hareRukA	f		f13 m2
+5175	kOkilI	f		f5
+1464	kadalI	f		f72 m1
+1703	kanDarA	f		f14 m3
+78907	mAnanA	f		f17 n1
+77424	mahAmedA	f		f14 m2
+34792	nikumBilA	f		f9
+94765	piqakA	f		f70 m9
+84463	trEDAtavIyA	f		f6 n1
+46679	vArttAkI	f		f14 m1
+141511	vIwA	f		f10
+68248	vaRijyA	f		f18 n1
+123112	vimAnanA	f		f10 n3
+73168	yajyA	f		f114 n1
+1467	kadalI	f		the same word as 1464
+98854	sUta	m		m1135 in the classical texts

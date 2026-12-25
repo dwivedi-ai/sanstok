@@ -1,0 +1,220 @@
+id: D16
+steps:
+  - kind: explain
+    text:
+      hi: |
+        आप “जिज्ञासा” और “पिपासा” रोज़ के हिन्दी शब्दों की तरह जानते हैं। इनके भीतर एक पूरी क्रिया छिपी है: जानने की इच्छा, पीने की इच्छा।
+
+        ### इच्छा वाली क्रिया
+
+        धातु का पहला अक्षर दोहराया जाता है और **-स-** जुड़ता है।
+
+        | खुला रूप | एक क्रिया | संज्ञा | विशेषण |
+        |---|---|---|---|
+        | **ज्ञातुम् इच्छति** | **जिज्ञासते** | **जिज्ञासा** (जानने की इच्छा) | **जिज्ञासुः** (जानने को उत्सुक) |
+        | **पातुम् इच्छति** | **पिपासति** | **पिपासा** (प्यास) | **पिपासुः** (प्यासा) |
+        | **मोक्तुम् इच्छति** (छूटना चाहता है) | **मुमुक्षते** | **मुमुक्षा** | **मुमुक्षुः** (मोक्ष चाहने वाला) |
+        | **कर्तुम् इच्छति** | **चिकीर्षति** | **चिकीर्षा** | **चिकीर्षुः** |
+        | **तरितुम् इच्छति** | **तितीर्षति** | **तितीर्षा** | **तितीर्षुः** (पार करने को उत्सुक) |
+
+        लिखते समय क्रिया के लिए **कर्तुम् इच्छति** ही लीजिए, वह सबको समझ आता है। पर **जिज्ञासा**, **जिज्ञासुः**, **पिपासा** बेझिझक लिखिए। विशेषण का कर्म द्वितीया में आता है: **सत्यं जिज्ञासुः** = सत्य जानने को उत्सुक।
+      en: |
+        You know “जिज्ञासा” and “पिपासा” as everyday Hindi words. A whole verb is folded inside each: the wish to know, the wish to drink.
+
+        ### The verb of wishing
+
+        The first syllable of the root is doubled and **-स-** is added.
+
+        | Opened out | One verb | Noun | Adjective |
+        |---|---|---|---|
+        | **ज्ञातुम् इच्छति** | **जिज्ञासते** | **जिज्ञासा** (wish to know) | **जिज्ञासुः** (eager to know) |
+        | **पातुम् इच्छति** | **पिपासति** | **पिपासा** (thirst) | **पिपासुः** (thirsty) |
+        | **मोक्तुम् इच्छति** (wants to be free) | **मुमुक्षते** | **मुमुक्षा** | **मुमुक्षुः** (seeker of release) |
+        | **कर्तुम् इच्छति** | **चिकीर्षति** | **चिकीर्षा** | **चिकीर्षुः** |
+        | **तरितुम् इच्छति** | **तितीर्षति** | **तितीर्षा** | **तितीर्षुः** (eager to cross) |
+
+        For the verb itself write **कर्तुम् इच्छति**; everyone understands it. But use **जिज्ञासा**, **जिज्ञासुः** and **पिपासा** freely. The adjective takes its object in the accusative: **सत्यं जिज्ञासुः** = eager to know the truth.
+  - kind: explain
+    text:
+      hi: |
+        ### बार-बार, बहुत ज़ोर से
+
+        **देदीप्यते** = खूब चमकता है (**दीप्यते** = चमकता है)। यह रूप पुराना और दुर्लभ है। पहचान लीजिए, लिखिए **पुनः पुनः** या **भृशम्** के साथ सीधी क्रिया। केवल **देदीप्यमानः** = जगमगाता हुआ, आज भी अच्छा लगता है: **देदीप्यमानः सूर्यः**। **भृशम्** = बहुत, ज़ोर से।
+
+        ### जो नहीं था, उसे वैसा बना देना
+
+        यह ढंग बहुत काम का है। शब्द के अंत का अ बदलकर **-ई** होता है, और उसमें **करोति** या **भवति** जुड़ता है:
+
+        | पहले | बना देना | बन जाना |
+        |---|---|---|
+        | **स्पष्टः** (साफ़) | **स्पष्टीकरोति** = साफ़ करता है | **स्पष्टीभवति** |
+        | **स्वः** (अपना) | **स्वीकरोति** = अपना बना लेता है, मान लेता है | |
+        | **एकः** | **एकीकरोति** = एक करता है | **एकीभवति** |
+        | **दृढः** (मज़बूत) | **दृढीकरोति** | **दृढीभवति** |
+        | **लघुः** | **लघूकरोति** = हल्का करता है | **लघूभवति** |
+
+        अंत में उ हो तो वही लंबा हो जाता है: **लघू-**। “करके” में **-य** आता है, क्योंकि जोड़ उपसर्ग जैसा है: **स्वीकृत्य**, **स्पष्टीकृत्य**। भूतकाल: **स्वीकृतम्**, **स्वीकृतवान्**।
+
+        अर्थ पर ध्यान दीजिए: जो पहले से साफ़ है, उसे **स्पष्टीकरोति** नहीं कहते। बदलाव ज़रूरी है।
+      en: |
+        ### Again and again, very strongly
+
+        **देदीप्यते** = shines brightly (**दीप्यते** = shines). This form is old and rare. Learn to recognise it, and write the plain verb with **पुनः पुनः** or **भृशम्**. Only **देदीप्यमानः** = blazing, still sounds good today: **देदीप्यमानः सूर्यः**. **भृशम्** = very much, strongly.
+
+        ### To make something what it was not
+
+        This pattern is very useful. The final a of the word turns into **-ई**, and **करोति** or **भवति** is joined to it:
+
+        | Before | to make so | to become so |
+        |---|---|---|
+        | **स्पष्टः** (clear) | **स्पष्टीकरोति** = makes clear | **स्पष्टीभवति** |
+        | **स्वः** (one's own) | **स्वीकरोति** = makes one's own, accepts | |
+        | **एकः** | **एकीकरोति** = unites | **एकीभवति** |
+        | **दृढः** (firm) | **दृढीकरोति** | **दृढीभवति** |
+        | **लघुः** | **लघूकरोति** = lightens | **लघूभवति** |
+
+        A final u just becomes long: **लघू-**. For “having done” use **-य**, because the joint behaves like a prefix: **स्वीकृत्य**, **स्पष्टीकृत्य**. The past: **स्वीकृतम्**, **स्वीकृतवान्**.
+
+        Mind the sense: you do not say **स्पष्टीकरोति** of what was clear already. There must be a change.
+  - kind: read
+    text:
+      hi: |
+        रघुवंश का दूसरा श्लोक। महान् कवि अपनी पुस्तक के आरंभ में अपने बारे में यह कहता है। (**सूर्यप्रभवः** = सूर्य से निकला, **अल्पविषया** = थोड़े में पहुँचने वाली, **मतिः** = बुद्धि, **दुस्तरः** = जिसे पार करना कठिन हो, **मोहः** = नासमझी, **उडुपः** = छोटी डोंगी, **सागरः** = समुद्र)
+
+        **क्व … क्व** = कहाँ यह, कहाँ वह! दो चीज़ों की दूरी दिखाने का सबसे छोटा ढंग। और **तितीर्षुः** एक ही शब्द में पूरी नादान इच्छा।
+      en: |
+        The second verse of the Raghuvaṃśa. This is how a great poet speaks of himself at the start of his book. (**सूर्यप्रभवः** = sprung from the Sun, **अल्पविषया** = of small reach, **मतिः** = mind, **दुस्तरः** = hard to cross, **मोहः** = folly, **उडुपः** = small raft, **सागरः** = ocean)
+
+        **क्व … क्व** = where is this, and where is that! It is the shortest way to show how far apart two things are. And **तितीर्षुः** holds the whole foolish wish in one word.
+    example:
+      text: "क्व सूर्यप्रभवो वंशः क्व चाल्पविषया मतिः। तितीर्षुर्दुस्तरं मोहादुडुपेनास्मि सागरम्॥"
+      meaning: {hi: "कहाँ सूर्य से निकला वह वंश, और कहाँ मेरी छोटी-सी बुद्धि! नासमझी में मैं डोंगी से उस समुद्र को पार करना चाहता हूँ जिसे पार करना कठिन है।", en: "Where is that line sprung from the Sun, and where my mind of little reach! In my folly I want to cross on a raft the ocean that is so hard to cross."}
+      source: {id: raghuvamsha, where: "1.2"}
+  - {kind: rule, rule: "5.4.50"}
+  - kind: exercise
+    exercise:
+      id: D16-1
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match each word with its meaning."}
+      options: ["**जिज्ञासुः**|जानने को उत्सुक · eager to know", "**पिपासा**|प्यास · thirst", "**मुमुक्षुः**|मोक्ष चाहने वाला · seeker of release", "**स्वीकरोति**|मान लेता है · accepts", "**स्पष्टीकरोति**|साफ़ करता है · makes clear", "**देदीप्यमानः**|जगमगाता हुआ · blazing"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**-सा**, **-सुः** में इच्छा है; **-ई-** में बदलाव।", en: "**-सा** and **-सुः** carry a wish; **-ई-** carries a change."}]
+      skills: [verb.desiderative, derive.cvi, verb.intensive]
+  - kind: exercise
+    exercise:
+      id: D16-2
+      kind: type_form
+      prompt: {hi: "सरल रूप में खोलिए: “करना चाहता है”।", en: "Open it out into the plain form: “wants to do”."}
+      show: "चिकीर्षति"
+      answers: ["कर्तुम् इच्छति"]
+      hints: [{hi: "दो शब्द: **-तुम्** वाला और “चाहता है”।", en: "Two words: the one in **-तुम्**, and “wants”."}]
+      skills: [verb.desiderative, krt.tum]
+  - kind: exercise
+    exercise:
+      id: D16-3
+      kind: type_form
+      prompt: {hi: "“एक हो जाता है” बनाइए।", en: "Make “becomes one”."}
+      show: "एकः + भवति"
+      answers: ["एकीभवति"]
+      hints: [{hi: "अंत का अ बदलकर **-ई** होगा।", en: "The final a turns into **-ई**."}]
+      skills: [derive.cvi]
+  - kind: exercise
+    exercise:
+      id: D16-4
+      kind: type_form
+      prompt: {hi: "“साफ़ करके” लिखिए।", en: "Write “having made clear”."}
+      show: "स्पष्टीकरोति"
+      answers: ["स्पष्टीकृत्य"]
+      hints: [{hi: "यह जोड़ उपसर्ग जैसा है, तो **-त्वा** नहीं।", en: "The joint behaves like a prefix, so not **-त्वा**."}]
+      skills: [derive.cvi, krt.ya]
+  - kind: exercise
+    exercise:
+      id: D16-5
+      kind: choose
+      prompt: {hi: "“शिक्षक ने प्रश्न का अर्थ साफ़ किया।” सबसे अच्छा वाक्य?", en: "“The teacher made the meaning of the question clear.” Which is best?"}
+      options: ["**शिक्षकः प्रश्नस्य अर्थं स्पष्टीकृतवान्।**", "**शिक्षकः प्रश्नस्य अर्थं स्पष्टः कृतवान्।**", "**शिक्षकः प्रश्नस्य अर्थः स्पष्टीभवति।**"]
+      answers: ["0"]
+      hints: [{hi: "शिक्षक करने वाला है, और साफ़ वह हुआ जो पहले नहीं था।", en: "The teacher is the doer, and something became clear that was not."}]
+      skills: [derive.cvi, krt.tavat]
+  - kind: exercise
+    exercise:
+      id: D16-6
+      kind: fill
+      prompt: {hi: "उसने मेरी विनती मान ली।", en: "He accepted my request."}
+      show: "तेन मम प्रार्थना ___।"
+      answers: ["(स्वीकृता/अङ्गीकृता)"]
+      hints: [{hi: "“अपना बना ली”, और **प्रार्थना** स्त्रीलिंग है।", en: "“Made his own”, and **प्रार्थना** is feminine."}]
+      skills: ["word:svI-kf.v8", krt.ta, agree.ta]
+  - kind: exercise
+    exercise:
+      id: D16-7
+      kind: fix
+      prompt: {hi: "जोड़ में विभक्ति रह गई है। सुधारिए: नदी और समुद्र एक हो जाते हैं।", en: "A case ending has been left inside the joint. Repair: The river and the ocean become one."}
+      show: "नदी सागरः च एकःभवतः।"
+      answers: ["नदी सागरः च (एकीभवतः/एकीभूतौ)"]
+      hints: [{hi: "“एक” का अंत -ई में बदलिए; क्रिया दो की ही रहे।", en: "Change the end of “one” to -ī; the verb stays dual."}]
+      skills: [derive.cvi, agree.mixed]
+  - kind: exercise
+    exercise:
+      id: D16-8
+      kind: fix
+      prompt: {hi: "यहाँ संज्ञा चाहिए थी, क्रिया आ गई। सुधारिए: बच्चे में जानने की इच्छा है।", en: "A verb has come where a noun is needed. Repair: There is a wish to know in the child."}
+      show: "बालके जिज्ञासते अस्ति।"
+      answers: ["बालके जिज्ञासा (अस्ति/वर्तते/विद्यते)", "बालकस्य जिज्ञासा (अस्ति/वर्तते/विद्यते)", "बालकः जिज्ञासुः [अस्ति]"]
+      hints: [{hi: "तालिका में तीसरा खाना।", en: "The third column of the table."}]
+      skills: [verb.desiderative, "word:jijYAsA.n"]
+  - kind: exercise
+    exercise:
+      id: D16-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: सत्य जानने को उत्सुक मनुष्य प्रश्न से नहीं डरता।", en: "Build the sentence: One who is eager to know the truth does not fear a question."}
+      options: ["न", "सत्यं", "बिभेति", "नरः", "प्रश्नात्", "जिज्ञासुः"]
+      answers: ["सत्यं_जिज्ञासुः नरः प्रश्नात् न बिभेति"]
+      hints: [{hi: "विशेषण अपने कर्म को साथ लेकर संज्ञा से पहले आता है।", en: "The adjective brings its object along and stands before the noun."}]
+      skills: ["word:jijYAsu.adj", case.5.s]
+  - kind: exercise
+    exercise:
+      id: D16-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "सा दोषं स्वीकृत्य मौनेन अतिष्ठत्। तेन मम कोपः लघूभूतः।"
+      answers: ["hi:वह अपनी गलती मानकर चुप खड़ी रही। उससे मेरा क्रोध हल्का हो गया।", "hi:दोष मानकर वह मौन रही। इससे मेरा गुस्सा कम हो गया।", "en:Having admitted her fault she stood in silence. By that my anger was lightened.", "en:She accepted the fault and stayed silent, and so my anger grew light."]
+      hints: [{hi: "**मौनम्** = चुप्पी। **लघूभूतः** = हल्का हो गया।", en: "**मौनम्** = silence. **लघूभूतः** = became light."}]
+      skills: [derive.cvi, krt.ya]
+  - kind: exercise
+    exercise:
+      id: D16-11
+      kind: to_sanskrit
+      prompt: {hi: "मुझे पुराने गीत सुनने की इच्छा है। (सरल ढंग से; **पुरातनम्** = पुराना)", en: "I want to hear old songs. (in the plain way; **पुरातनम्** = old)"}
+      answers: ["अहं (पुरातनानि/प्राचीनानि)_गीतानि श्रोतुम् इच्छामि", "अहं (पुरातनानि/प्राचीनानि)_गीतानि शुश्रूषे"]
+      hints: [{hi: "**-तुम्** और **इच्छामि**। गीत बहुत हैं और नपुंसक।", en: "**-तुम्** and **इच्छामि**. The songs are many, and neuter."}]
+      skills: [verb.desiderative, krt.tum, agree.adj]
+  - kind: exercise
+    exercise:
+      id: D16-12
+      kind: to_sanskrit
+      prompt: {hi: "यह कथा सबके हृदय को एक करती है।", en: "This story makes the hearts of all one."}
+      answers: ["(एषा/इयं)_कथा सर्वेषां_(हृदयानि/हृदयं/मनांसि) एकीकरोति"]
+      hints: [{hi: "“एक करती है” एक ही शब्द में।", en: "Say “makes one” in a single word."}]
+      skills: [derive.cvi, pron.sarva]
+  - kind: write
+    text:
+      hi: |
+        लिखिए कि आप क्या जानना चाहते हैं और अभी तक नहीं जान पाए। एक ही प्रश्न लीजिए, सचमुच का। **जिज्ञासा** कैसे जागी, उसने आपको कहाँ-कहाँ भेजा, क्या **स्पष्टीभूतम्** हुआ, क्या नहीं। कालिदास का **क्व … क्व** एक बार अपने ऊपर आज़माइए।
+
+        फिर जाँचिए:
+        - **-ई** वाला जोड़ वहीं है जहाँ सचमुच कुछ बदला?
+        - इच्छा वाली क्रिया की जगह **-तुम् इच्छामि** अधिक साफ़ तो नहीं?
+        - आखिरी वाक्य प्रश्न हो सकता है। उत्तर देना ज़रूरी नहीं।
+      en: |
+        Write what you want to know and have not yet found out. Take one question only, a real one. How the **जिज्ञासा** woke, where it sent you, what became clear (**स्पष्टीभूतम्**) and what did not. Try Kālidāsa's **क्व … क्व** once, on yourself.
+
+        Then check:
+        - Is the **-ई** joint used only where something truly changed?
+        - Would **-तुम् इच्छामि** be clearer than the verb of wishing?
+        - The last sentence may be a question. You do not have to answer it.
+    exercise:
+      id: D16-13
+      kind: free_write
+      prompt: {hi: "एक प्रश्न जो आपको नहीं छोड़ता, आठ-दस वाक्यों में।", en: "A question that will not leave you, in eight to ten sentences."}
+      skills: [verb.desiderative, derive.cvi]

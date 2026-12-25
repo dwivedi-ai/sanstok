@@ -1,0 +1,176 @@
+id: A04
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब सामने वाले से बात। "तू" या "तुम" (एक व्यक्ति) के लिए क्रिया **-सि** पर समाप्त होती है।
+
+        - **त्वम्** = तू, तुम (एक)
+        - **त्वं पठसि** = तुम पढ़ते हो, तुम पढ़ती हो
+
+        | मैं | तुम | वह |
+        |---|---|---|
+        | **पठामि** | **पठसि** | **पठति** |
+        | **गच्छामि** | **गच्छसि** | **गच्छति** |
+
+        ### "आप"
+        - **भवान्** = आप (पुरुष)
+        - **भवती** = आप (स्त्री)
+
+        यहाँ हिन्दी से एक फ़र्क है। "आप जाते हैं" में क्रिया बहुवचन की है। संस्कृत में **भवान् गच्छति**: क्रिया ठीक "वह" वाली, **-ति** के साथ।
+      en: |
+        Now you speak to someone. For "you", one person, the verb ends in **-सि**.
+
+        - **त्वम्** = you (one person, close to you)
+        - **त्वं पठसि** = you read
+
+        | I | you | he, she |
+        |---|---|---|
+        | **पठामि** | **पठसि** | **पठति** |
+        | **गच्छामि** | **गच्छसि** | **गच्छति** |
+
+        ### The polite "you"
+        - **भवान्** = you, sir
+        - **भवती** = you, madam
+
+        Here Sanskrit parts from Hindi. Hindi uses a plural verb with “आप”. Sanskrit says **भवान् गच्छति**, with exactly the "he" form in **-ति**.
+  - kind: explain
+    text:
+      hi: |
+        ### प्रश्न
+        प्रश्न का शब्द प्रायः वाक्य के आरंभ में आता है।
+
+        | शब्द | अर्थ | उदाहरण |
+        |---|---|---|
+        | **कः** | कौन (पुरुष) | **कः पठति?** |
+        | **का** | कौन (स्त्री) | **का हसति?** |
+        | **किम्** | क्या | **किं पश्यसि?** |
+        | **कुत्र** | कहाँ | **कुत्र गच्छसि?** |
+        | **कदा** | कब | **कदा पठसि?** |
+        | **कथम्** | कैसे | **कथं क्रीडति?** |
+
+        "क्या" वाला हाँ-ना का प्रश्न भी **किम्** से बनता है: **किं त्वं पठसि?** = क्या तुम पढ़ते हो?
+
+        - **आम्** = हाँ
+        - **इदानीम्** = अभी, इस समय
+
+        "नहीं" के लिए वही **न**: **न, अहं न पठामि।**
+      en: |
+        ### Questions
+        The question word usually opens the sentence.
+
+        | Word | Meaning | Example |
+        |---|---|---|
+        | **कः** | who (a man) | **कः पठति?** |
+        | **का** | who (a woman) | **का हसति?** |
+        | **किम्** | what | **किं पश्यसि?** |
+        | **कुत्र** | where | **कुत्र गच्छसि?** |
+        | **कदा** | when | **कदा पठसि?** |
+        | **कथम्** | how | **कथं क्रीडति?** |
+
+        A yes-or-no question also starts with **किम्**: **किं त्वं पठसि?** = Do you read?
+
+        - **आम्** = yes
+        - **इदानीम्** = now
+
+        For "no" use the same **न**: **न, अहं न पठामि।**
+  - {kind: example, example: {text: "भवान् कुत्र गच्छति? अहं तत्र गच्छामि।", meaning: {hi: "आप कहाँ जा रहे हैं? मैं वहाँ जा रहा/रही हूँ।", en: "Where are you going? I am going there."}, composed: true}}
+  - {kind: example, example: {text: "किं भवती इदानीं लिखति? आम्, इदानीं लिखामि।", meaning: {hi: "क्या आप अभी लिख रही हैं? हाँ, अभी लिख रही हूँ।", en: "Are you writing now? Yes, I am writing now."}, composed: true}}
+  - {kind: example, example: {text: "त्वं कः? अहं मोहनः।", meaning: {hi: "तुम कौन हो? मैं मोहन हूँ।", en: "Who are you? I am Mohana."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A04-1
+      kind: match
+      prompt: {hi: "प्रश्न के शब्दों को अर्थ से जोड़िए।", en: "Match the question words with their meanings."}
+      options: ["**कुत्र**|कहाँ · where", "**कदा**|कब · when", "**कथम्**|कैसे · how", "**किम्**|क्या · what", "**का**|कौन (स्त्री) · who (a woman)"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**अत्र** और **तत्र** जगह बताते हैं। वैसा ही अंत किस प्रश्न में है?", en: "**अत्र** and **तत्र** tell the place. Which question word ends the same way?"}]
+      skills: [syntax.question, "word:kutra.ind", "word:kadA.ind"]
+  - kind: exercise
+    exercise:
+      id: A04-2
+      kind: choose
+      prompt: {hi: "\"आप (पुरुष) लिखते हैं\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"you (sir) write\"."}
+      options: ["**भवान् लिखसि**", "**भवान् लिखति**", "**भवान् लिखामि**"]
+      answers: ["1"]
+      hints: [{hi: "**भवान्** के साथ वही क्रिया आती है जो **सः** के साथ।", en: "**भवान्** takes the same verb form as **सः**."}]
+      skills: [use.bhavat, agree.verb]
+  - kind: exercise
+    exercise:
+      id: A04-3
+      kind: type_form
+      prompt: {hi: "\"मैं\" से \"तुम\" में बदलिए।", en: "Change from \"I\" to \"you\"."}
+      show: "पिबामि"
+      answers: ["पिबसि"]
+      hints: [{hi: "**पठसि** का अंत देखिए।", en: "Look at the end of **पठसि**."}]
+      skills: [tense.lat.2.s]
+  - kind: exercise
+    exercise:
+      id: A04-4
+      kind: fill
+      prompt: {hi: "तुम कहाँ खेलते हो?", en: "Where do you play?"}
+      show: "त्वं कुत्र ___?"
+      answers: ["क्रीडसि"]
+      hints: [{hi: "\"खेलता है\" पिछले पाठ में था। अब उसका अंत \"तुम\" के लिए बदलिए।", en: "You met \"plays\" in the last lesson. Give it the \"you\" ending."}]
+      skills: [tense.lat.2.s, "word:krIq.v1"]
+  - kind: exercise
+    exercise:
+      id: A04-5
+      kind: order
+      prompt: {hi: "प्रश्न बनाइए: क्या आप (स्त्री) यहाँ पढ़ती हैं?", en: "Build the question: Do you (madam) read here?"}
+      options: ["पठति", "भवती", "अत्र", "किम्"]
+      answers: ["किं भवती अत्र पठति"]
+      hints: [{hi: "हाँ-ना का प्रश्न किस शब्द से शुरू होता है?", en: "Which word opens a yes-or-no question?"}]
+      skills: [syntax.question, use.bhavat]
+  - kind: exercise
+    exercise:
+      id: A04-6
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "कः तत्र हसति?"
+      answers: ["hi:वहाँ कौन हँसता है?", "hi:वहाँ कौन हँस रहा है?", "en:Who is laughing there?", "en:Who laughs there?"]
+      hints: [{hi: "**कः** उसी के लिए पूछता है जिसके लिए **सः** आता है।", en: "**कः** asks about the person for whom one would say **सः**."}]
+      skills: [syntax.question]
+  - kind: exercise
+    exercise:
+      id: A04-7
+      kind: fix
+      prompt: {hi: "हिन्दी का \"आप … हैं\" यहाँ गड़बड़ कर रहा है। सुधारिए: आप (पुरुष) जाते हैं।", en: "Repair the sentence: You (sir) go."}
+      show: "भवान् गच्छसि।"
+      answers: ["भवान् गच्छति"]
+      hints: [{hi: "**-सि** केवल एक शब्द के साथ आता है। वह शब्द यहाँ है क्या?", en: "**-सि** goes with one word only. Is that word here?"}]
+      explain: {hi: "**त्वं गच्छसि**, पर **भवान् गच्छति**। एक ही बातचीत में दोनों न मिलाइए।", en: "**त्वं गच्छसि**, but **भवान् गच्छति**. Do not mix the two in one conversation."}
+      skills: [use.bhavat]
+  - kind: exercise
+    exercise:
+      id: A04-8
+      kind: to_sanskrit
+      prompt: {hi: "तुम कब पढ़ते हो?", en: "When do you read? (to a close friend)"}
+      answers: ["कदा [त्वं] पठसि"]
+      hints: [{hi: "प्रश्न के शब्द से शुरू कीजिए। \"तुम\" लिखें या न लिखें, क्रिया बता देगी।", en: "Start with the question word. You may write \"you\" or leave it to the verb."}]
+      skills: [syntax.question, tense.lat.2.s]
+  - kind: exercise
+    exercise:
+      id: A04-9
+      kind: to_sanskrit
+      prompt: {hi: "कौन (स्त्री) बोल रही है?", en: "Who is speaking? (it is a woman)"}
+      answers: ["का [इदानीं] वदति"]
+      hints: [{hi: "\"कौन\" का स्त्रीलिंग शब्द **सा** जैसा सुनाई देता है।", en: "The feminine \"who\" rhymes with **सा**."}]
+      skills: [syntax.question, "word:kim.pron"]
+  - kind: exercise
+    exercise:
+      id: A04-10
+      kind: to_sanskrit
+      prompt: {hi: "हाँ, मैं अभी लिख रहा/रही हूँ।", en: "Yes, I am writing now."}
+      answers: ["आम् [अहम्] इदानीं लिखामि"]
+      hints: [{hi: "\"हाँ\" पहले। फिर समय का शब्द, फिर क्रिया।", en: "\"Yes\" first, then the word for the time, then the verb."}]
+      skills: ["word:Am.ind", "word:idAnIm.ind", tense.lat.1.s]
+  - kind: write
+    text:
+      hi: "किसी ऐसे व्यक्ति को मन में लाइए जिससे आप आज मिलेंगे। उससे क्या पूछना चाहेंगे?"
+      en: "Think of someone you will meet today. What would you like to ask them?"
+    exercise:
+      id: A04-11
+      kind: free_write
+      prompt: {hi: "उस व्यक्ति से दो प्रश्न पूछिए, और एक प्रश्न का उत्तर अपनी ओर से दीजिए।", en: "Ask that person two questions, and answer one question about yourself."}
+      skills: [syntax.question, tense.lat.2.s]

@@ -1,0 +1,8 @@
+.field { display: grid; gap: 0.4375rem; min-width: 0; }
+.label { color: var(--secondary); font-size: 0.875rem; font-weight: 600; line-height: 1.375rem; }
+.input { width: 100%; min-height: 3.375rem; padding: 0.75rem 1.125rem; border: 1px solid var(--border); border-radius: 0.6875rem; background: var(--paper); font-weight: 500; }
+.input:hover { border-color: var(--card-border); }
+.input:focus-visible { border-color: var(--accent); }
+.input::placeholder { color: var(--secondary); opacity: 0.8; }
+.help { color: var(--secondary); font-size: 0.875rem; line-height: 1.375rem; }
+textarea.input { max-height: 60dvh; resize: vertical; field-sizing: content; }

@@ -1,0 +1,202 @@
+id: C16
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "सूरज डूबने पर हम घर आए।" यहाँ दो बातें हैं और दोनों के करने वाले अलग हैं: सूरज डूबा, हम आए। पहली बात केवल समय बताती है। संस्कृत उसे पूरी की पूरी सप्तमी में रख देती है:
+
+        **सूर्ये अस्तं गते वयं गृहम् आगच्छाम** = सूरज डूबने पर हम घर आए
+
+        हिन्दी का "पर" और संस्कृत की सप्तमी, दोनों एक ही ढंग से सोचते हैं। बस इतना याद रखिए कि सप्तमी में दोनों शब्द जाएँगे, करने वाला भी और उसका काम भी:
+
+        | | सीधी बात | "... पर" |
+        |---|---|---|
+        | पुरुष | **पिता गतः** | **पितरि गते** = पिता के जाने पर |
+        | स्त्री | **माता गता** | **मातरि गतायाम्** = माँ के जाने पर |
+        | बहुत | **मासाः अतीताः** | **मासेषु अतीतेषु** = महीने बीतने पर |
+        | मैं | **अहम् आगतः**, **अहम् आगता** | **मयि आगते**, **मयि आगतायाम्** = मेरे आने पर |
+
+        काम अभी चल रहा हो तो **गच्छन्** या **-मान** वाला रूप: **बालकेषु क्रीडत्सु माता सुप्ता** = बच्चे खेल रहे थे, तब माँ सो गई।
+
+        इसे सति सप्तमी कहते हैं। **सति** का अर्थ है "होने पर": **एवं सति** = ऐसा होने पर।
+      en: |
+        "When the sun had set, we came home." There are two events here, each with its own doer: the sun set, we came. The first only tells the time. Sanskrit puts the whole of it into the locative:
+
+        **सूर्ये अस्तं गते वयं गृहम् आगच्छाम** = when the sun had set, we came home
+
+        Remember just this: both words go into the locative, the doer and what the doer did:
+
+        | | plain statement | "when ..." |
+        |---|---|---|
+        | a man | **पिता गतः** | **पितरि गते** = when Father had gone |
+        | a woman | **माता गता** | **मातरि गतायाम्** = when Mother had gone |
+        | many | **मासाः अतीताः** | **मासेषु अतीतेषु** = when months had passed |
+        | I | **अहम् आगतः**, **अहम् आगता** | **मयि आगते**, **मयि आगतायाम्** = when I had come |
+
+        If the action is still going on, use the form of **गच्छन्** or **-मान**: **बालकेषु क्रीडत्सु माता सुप्ता** = while the children were playing, Mother fell asleep.
+
+        This is called sati saptamī, in English the locative absolute. **सति** means "being": **एवं सति** = this being so.
+  - kind: explain
+    text:
+      hi: |
+        ### दो सावधानियाँ
+        1. करने वाला एक ही हो तो यह ढंग नहीं। तब **-त्वा** ही ठीक है: ~~मयि गृहम् आगते अहं सुप्तः~~ नहीं, **गृहम् आगत्य अहं सुप्तः**।
+
+        2. "के देखते-देखते", "के रहते भी", यानी परवाह न करते हुए: यहाँ षष्ठी भी आती है। **पितुः पश्यतः बालकः अपतत्** = पिता के देखते-देखते बच्चा गिर गया। **शिशोः रुदतः सा गता** = बच्चे के रोते रहने पर भी वह चली गई।
+
+        ### शब्द
+        - **अस्तम्** = डूबने की जगह; **अस्तं गच्छति** = डूबता है
+        - **उदयः** = उगना, **सूर्योदयः** = सूर्योदय; **उदितः** = उगा हुआ
+        - **अतीतः** = बीता हुआ
+        - **समागमः** = मिलना, **वियोगः** = बिछोह
+        - **दुःसहः** = जो सहा न जाए
+      en: |
+        ### Two cautions
+        1. Do not use it when both actions have the same doer. Then **-त्वा** is right: not ~~मयि गृहम् आगते अहं सुप्तः~~ but **गृहम् आगत्य अहं सुप्तः**.
+
+        2. "Before his very eyes", "in spite of", that is, taking no notice: here the genitive is used too. **पितुः पश्यतः बालकः अपतत्** = the boy fell while his father looked on. **शिशोः रुदतः सा गता** = though the baby was crying, she left.
+
+        ### Words
+        - **अस्तम्** = the place where the sun sets; **अस्तं गच्छति** = sets
+        - **उदयः** = rising, **सूर्योदयः** = sunrise; **उदितः** = risen
+        - **अतीतः** = past, gone by
+        - **समागमः** = meeting, **वियोगः** = separation
+        - **दुःसहः** = hard to bear
+  - {kind: rule, rule: voice.absolute}
+  - kind: read
+    text:
+      hi: |
+        "... पर" वाले छह स्थान ढूँढिए। हर जगह दोनों शब्द सप्तमी में हैं। (**एकदा** = एक दिन, एक बार)
+      en: |
+        Find the six places that say "when ...". In each of them both words are in the locative. (**एकदा** = once, one day)
+    example:
+      text: "सूर्योदये पिता नगरम् अगच्छत्। पितरि गते गृहे कोलाहलः न आसीत्। मासेषु अतीतेषु तस्य पत्रम् आगतम्। पत्रे पठिते माता तूष्णीम् अतिष्ठत्। वियोगः तस्यै दुःसहः आसीत्। एकदा सूर्ये अस्तं गते कश्चित् द्वारम् आगच्छत्। मयि द्वारम् आगते सः अहसत्। सः पिता एव आसीत्। तस्मिन् आगते पुनः गृहे कोलाहलः अभवत्।"
+      meaning: {hi: "सूर्योदय के समय पिता शहर गए। पिता के जाने पर घर में शोर न रहा। महीने बीतने पर उनका पत्र आया। पत्र पढ़े जाने पर माँ चुप रहीं। बिछोह उनके लिए असह्य था। एक दिन सूरज डूबने पर कोई दरवाज़े पर आया। मेरे दरवाज़े तक आने पर वह हँसा। वे पिता ही थे। उनके आने पर घर में फिर शोर हुआ।", en: "At sunrise Father left for the city. When Father had gone, there was no noise in the house. When months had passed, a letter from him came. When the letter had been read, Mother stood silent. The separation was hard for her to bear. Once, when the sun had set, someone came to the door. When I had come to the door, he laughed. It was Father himself. When he had come, there was noise in the house again."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        पिछले दो पाठों के शब्द यहाँ मिल गए: **पथिकः**, **छाया**, **समागमः**। (**आश्रित्य** = सहारा लेकर, **विश्रम्य** = आराम करके, **तद्वत्** = वैसे ही, **भूतसमागमः** = प्राणियों का मिलना)
+      en: |
+        Words from this lesson and an earlier one come together here: **पथिकः**, **छाया**, **समागमः**. (**आश्रित्य** = resorting to, **विश्रम्य** = having rested, **तद्वत्** = just so, **भूतसमागमः** = the meeting of beings)
+    example:
+      text: "यथा हि पथिकः कश्चित् छायाम् आश्रित्य तिष्ठति। विश्रम्य च पुनः गच्छेत् तद्वत् भूतसमागमः॥"
+      meaning: {hi: "जैसे कोई राही छाया का सहारा लेकर ठहरता है, और आराम करके फिर चल देता है, वैसा ही है प्राणियों का मिलना।", en: "As some traveller takes to the shade and stays there, and having rested goes on again, such is the meeting of living beings."}
+      source: {id: dcs, where: "Hitopadeśa 4.77, शब्द अलग करके · words set apart (DCS: Hitop, 4, 77.1–2)"}
+  - kind: exercise
+    exercise:
+      id: C16-1
+      kind: match
+      prompt: {hi: "टुकड़े को अर्थ से जोड़िए।", en: "Match the phrase with its meaning."}
+      options: ["**सूर्ये उदिते**|सूरज निकलने पर · when the sun had risen", "**पितरि गते**|पिता के जाने पर · when Father had gone", "**मातरि गतायाम्**|माँ के जाने पर · when Mother had gone", "**पितुः पश्यतः**|पिता के देखते-देखते · while Father looked on", "**एवं सति**|ऐसा होने पर · this being so"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "तीन में सप्तमी के दो-दो रूप हैं। षष्ठी वाला एक ही है।", en: "Look for the one phrase in the genitive. It has a different shade of meaning."}]
+      skills: [syntax.absolute]
+  - kind: exercise
+    exercise:
+      id: C16-2
+      kind: type_form
+      prompt: {hi: "सप्तमी, एकवचन में लिखिए (स्त्रीलिंग)।", en: "Write the locative singular (feminine)."}
+      show: "आगता"
+      answers: ["आगतायाम्"]
+      hints: [{hi: "**लतायाम्** जैसा।", en: "Like **लतायाम्**."}]
+      skills: [syntax.absolute, case.7.s]
+  - kind: exercise
+    exercise:
+      id: C16-3
+      kind: choose
+      prompt: {hi: "\"कहानी सुनाई जाने पर बच्चे सो गए।\"", en: "\"When the story had been told, the children fell asleep.\""}
+      options: ["**कथा कथितायां बालकाः सुप्ताः**", "**कथायां कथिते बालकाः सुप्ताः**", "**कथायां कथितायां बालकाः सुप्ताः**"]
+      answers: ["2"]
+      hints: [{hi: "दो शब्द सप्तमी में हों, और दोनों का लिंग एक हो।", en: "Two words in the locative, and both of the same gender."}]
+      skills: [syntax.absolute, agree.ta]
+  - kind: exercise
+    exercise:
+      id: C16-4
+      kind: choose
+      prompt: {hi: "\"घर आकर सीता ने खाना पकाया।\"", en: "\"Having come home, Sītā cooked.\""}
+      options: ["**गृहम् आगत्य सीता भोजनम् अपचत्**", "**सीतायां गृहम् आगतायां सीता भोजनम् अपचत्**", "**गृहम् आगता सीतायां भोजनम् अपचत्**"]
+      answers: ["0"]
+      hints: [{hi: "आने वाली और पकाने वाली एक ही है।", en: "The one who came and the one who cooked are the same."}]
+      skills: [syntax.absolute, krt.ya]
+  - kind: exercise
+    exercise:
+      id: C16-5
+      kind: fill
+      prompt: {hi: "गुरु के आने पर विद्यार्थी उठ खड़े हुए।", en: "When the teacher came, the students stood up."}
+      show: "गुरौ ___ विद्यार्थिनः उदतिष्ठन्।"
+      answers: ["(आगते/आगच्छति/प्रविष्टे/समागते)"]
+      hints: [{hi: "**गुरौ** किस विभक्ति में है? \"आया हुआ\" को भी वहीं ले जाइए।", en: "Which case is **गुरौ** in? Take \"come\" to the same place."}]
+      skills: [syntax.absolute, case.7.s]
+  - kind: exercise
+    exercise:
+      id: C16-6
+      kind: fill
+      prompt: {hi: "बहुत दिन बीतने पर उसका पत्र आया।", en: "When many days had passed, his letter came."}
+      show: "बहुषु दिनेषु ___ तस्य पत्रम् आगतम्।"
+      answers: ["(अतीतेषु/गतेषु/व्यतीतेषु)"]
+      hints: [{hi: "दिन बहुत हैं।", en: "There are many days."}]
+      skills: [syntax.absolute, case.7.p, "word:atIta.adj"]
+  - kind: exercise
+    exercise:
+      id: C16-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: सूरज डूबने पर पक्षी पेड़ों पर आते हैं।", en: "Build the sentence: When the sun has set, the birds come to the trees."}
+      options: ["वृक्षान्", "गते", "खगाः", "सूर्ये", "आगच्छन्ति", "अस्तम्"]
+      answers: ["सूर्ये_अस्तं_गते खगाः वृक्षान् आगच्छन्ति", "अस्तं_गते_सूर्ये खगाः वृक्षान् आगच्छन्ति"]
+      hints: [{hi: "समय वाला टुकड़ा पहले पूरा कीजिए, फिर पक्षियों की बात।", en: "Finish the piece that tells the time, then come to the birds."}]
+      skills: [syntax.absolute, "word:asta.n"]
+  - kind: exercise
+    exercise:
+      id: C16-8
+      kind: fix
+      prompt: {hi: "आधा टुकड़ा सप्तमी में है, आधा नहीं। सुधारिए: मेरे मित्र के आने पर माँ ने फल दिए।", en: "Half the phrase is in the locative, half is not. Repair: When my friend had come, Mother gave fruit."}
+      show: "मम मित्रे आगतं माता फलानि अयच्छत्।"
+      answers: ["मम_मित्रे आगते माता फलानि अयच्छत्"]
+      hints: [{hi: "**मित्रे** का साथी भी उसी विभक्ति में चाहिए।", en: "The partner of **मित्रे** needs the same case."}]
+      skills: [syntax.absolute, agree.ta]
+  - kind: exercise
+    exercise:
+      id: C16-9
+      kind: fix
+      prompt: {hi: "करने वाला एक ही है, फिर भी उसे अलग कर दिया गया। सुधारिए: घर आकर मैंने खाना खाया।", en: "There is only one doer, yet the sentence treats them as two. Repair: Having come home, I ate."}
+      show: "मयि गृहम् आगते अहं भोजनम् अखादम्।"
+      answers: ["[अहं] गृहम् आगत्य भोजनम् अखादम्", "गृहम् आगत्य अहं भोजनम् अखादम्"]
+      hints: [{hi: "\"आकर\" के लिए आपके पास पहले से एक छोटा रूप है।", en: "For \"having come\" you already have one short form."}]
+      skills: [syntax.absolute, krt.ya]
+  - kind: exercise
+    exercise:
+      id: C16-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "वियोगे दुःसहे सति सा मित्राय पत्रम् अलिखत्।"
+      answers: ["hi:बिछोह असह्य होने पर उसने मित्र को पत्र लिखा", "hi:जब वियोग सहा न गया, तब उसने मित्र के लिए पत्र लिखा", "en:When the separation became unbearable, she wrote a letter to her friend", "en:The separation being hard to bear, she wrote her friend a letter"]
+      hints: [{hi: "**सति** को \"होने पर\" पढ़िए। उसके पहले के दोनों शब्द उसी के साथ हैं।", en: "Read **सति** as \"being\". The two words before it belong to it."}]
+      skills: [syntax.absolute, "word:viyoga.n", "word:duHsaha.adj"]
+  - kind: exercise
+    exercise:
+      id: C16-11
+      kind: to_sanskrit
+      prompt: {hi: "सूरज निकलने पर पक्षी गाते हैं।", en: "When the sun has risen, the birds sing."}
+      answers: ["सूर्ये_उदिते (खगाः/पक्षिणः) गायन्ति", "उदिते_सूर्ये (खगाः/पक्षिणः) गायन्ति", "(सूर्योदये/सूर्योदये_सति) (खगाः/पक्षिणः) गायन्ति"]
+      hints: [{hi: "\"सूरज\" और \"निकला हुआ\", दोनों सप्तमी में।", en: "Both \"sun\" and \"risen\" in the locative."}]
+      skills: [syntax.absolute, "word:udaya.n"]
+  - kind: exercise
+    exercise:
+      id: C16-12
+      kind: to_sanskrit
+      prompt: {hi: "सीता, तुम्हारे चले जाने पर घर में शोर नहीं होता। (**त्वयि** से शुरू कीजिए)", en: "Sītā, when you are gone, there is no noise in the house. (Begin with **त्वयि**.)"}
+      answers: ["[सीते] त्वयि_गतायां गृहे कोलाहलः न भवति", "[सीते] त्वयि_गतायां गृहे कोलाहलः न (अस्ति/वर्तते)"]
+      hints: [{hi: "सीता गई है, इसलिए \"गया हुआ\" स्त्रीलिंग में होगा।", en: "It is Sītā who has gone, so \"gone\" must be feminine."}]
+      skills: [syntax.absolute, pron.yuzmad, "word:kolAhala.n"]
+  - kind: write
+    text:
+      hi: |
+        किसी के जाने और लौटने की बात लिखिए: कोई अपना, आप स्वयं, या कोई ऋतु। उसके जाने पर घर में, मन में क्या बदला? उसके लौटने पर क्या हुआ?
+      en: |
+        Write about someone's going away and coming back: one of your own people, you yourself, or a season. What changed in the house or in your mind when they had gone? What happened when they returned?
+    exercise:
+      id: C16-13
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। \"... के जाने पर\", \"... के आने पर\", \"दिन बीतने पर\" जैसे तीन टुकड़े सप्तमी में हों।", en: "Write six sentences with three phrases in the locative, such as \"when ... had gone\", \"when ... came\", \"when the days had passed\"."}
+      skills: [syntax.absolute, tense.lan]

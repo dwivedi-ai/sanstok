@@ -1,0 +1,220 @@
+id: C05
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब तक हर शब्द अलग खड़ा था। पुस्तकों में शब्द एक-दूसरे को छूते हैं और छूते ही उनका किनारा बदल जाता है। इसका नाम संधि है। हिन्दी में आप इसे जानते हैं: "मनोरथ", "निर्बल", "निश्चय"।
+
+        सबसे अधिक बदलता है विसर्ग। अभी आपको जोड़ना नहीं है, केवल पहचानना है। जो दिखे, उससे पीछे लौटिए:
+
+        | जो दिखे | जो छिपा है | जुड़ा | अलग |
+        |---|---|---|---|
+        | **-ओऽ** | **-अः**, आगे अ | **रामोऽत्र** | **रामः अत्र** |
+        | **-ओ** | **-अः** | **रामो गच्छति** | **रामः गच्छति** |
+        | **-अ**, फिर कोई और स्वर | **-अः** | **राम एव** | **रामः एव** |
+        | **-आ** | **-आः** | **बालका आगताः** | **बालकाः आगताः** |
+        | **-इर्**, **-उर्** | **-इः**, **-उः** | **कविरस्ति** | **कविः अस्ति** |
+        | **-श्च** | विसर्ग, आगे च | **रामश्च** | **रामः च** |
+        | **-स्त** | विसर्ग, आगे त | **रामस्तत्र** | **रामः तत्र** |
+
+        क, प, स और श, ष के पहले विसर्ग जैसा का तैसा रहता है: **रामः पठति**।
+
+        ऽ का नाम अवग्रह है। इसे बोलते नहीं। यह बताता है कि यहाँ एक अ था।
+      en: |
+        Until now every word has stood alone. In books the words touch, and where they touch their edges change. This is called sandhi. Hindi has it too, inside words such as “मनोरथ”, “निर्बल” and “निश्चय”.
+
+        What changes most is the visarga. You need not join anything yet, only recognise it. Start from what you see and go back:
+
+        | What you see | What is hidden | Joined | Apart |
+        |---|---|---|---|
+        | **-ओऽ** | **-अः**, then a | **रामोऽत्र** | **रामः अत्र** |
+        | **-ओ** | **-अः** | **रामो गच्छति** | **रामः गच्छति** |
+        | **-अ**, then another vowel | **-अः** | **राम एव** | **रामः एव** |
+        | **-आ** | **-आः** | **बालका आगताः** | **बालकाः आगताः** |
+        | **-इर्**, **-उर्** | **-इः**, **-उः** | **कविरस्ति** | **कविः अस्ति** |
+        | **-श्च** | visarga, then c | **रामश्च** | **रामः च** |
+        | **-स्त** | visarga, then t | **रामस्तत्र** | **रामः तत्र** |
+
+        Before k, p, s and before ś, ṣ the visarga stays as it is: **रामः पठति**.
+
+        The sign ऽ is called avagraha. It is not spoken. It tells you that an a stood here.
+  - kind: explain
+    text:
+      hi: |
+        ### दो अपवाद
+        - **सः** और **एषः** व्यंजन के आगे विसर्ग छोड़ देते हैं: **स गच्छति**, **एष बालकः**।
+        - **पुनः** और **प्रातः** में विसर्ग असल में र् है, इसलिए अ के बाद भी र् दिखेगा: **पुनरपि**, **प्रातरेव**।
+
+        ### संदेह हो तो क्रिया से पूछिए
+        **बालका गच्छन्ति**: क्रिया बहुत लोगों की है, तो यह **बालकाः** ही है। **नृप आगच्छति**: क्रिया एक की है, तो **नृपः**; **नृपा आगच्छन्ति** में **नृपाः**।
+
+        ### शब्द
+        - **नृपः** = राजा
+        - **मूषिकः** = चूहा
+        - **विधिः** = भाग्य; नियम, ढंग। शब्द पुल्लिंग है।
+        - **उद्यमः** = मेहनत, उद्योग
+        - **सिद्धिः** = सफलता, काम का पूरा होना
+        - **मनोरथः** = मन की इच्छा
+      en: |
+        ### Two exceptions
+        - **सः** and **एषः** drop their visarga before a consonant: **स गच्छति**, **एष बालकः**.
+        - In **पुनः** and **प्रातः** the visarga is really an r, so you will see r even after a: **पुनरपि**, **प्रातरेव**.
+
+        ### When in doubt, ask the verb
+        **बालका गच्छन्ति**: the verb speaks of many, so this must be **बालकाः**. **नृप आगच्छति**: the verb speaks of one, so **नृपः**; in **नृपा आगच्छन्ति** it is **नृपाः**.
+
+        ### Words
+        - **नृपः** = king
+        - **मूषिकः** = mouse
+        - **विधिः** = fate; also rule, method. The word is masculine.
+        - **उद्यमः** = effort, exertion
+        - **सिद्धिः** = success, accomplishment
+        - **मनोरथः** = wish, dream of the heart
+  - kind: read
+    text:
+      hi: |
+        पहले अलग शब्दों में पढ़िए। (**कुपितः** = क्रोधित, **खादितुम्** = खाने के लिए)
+
+        **एकः मुनिः वने वसति स्म। सः एकं मूषिकम् अपश्यत्। मूषिकः व्याघ्रात् भीतः। ततः मुनिः तं मूषिकं व्याघ्रम् अकरोत्। सर्वे जनाः अवदन्, "अयं व्याघ्रः मूषिकः अस्ति।" व्याघ्रः कुपितः अभवत्, मुनिं च खादितुम् ऐच्छत्। मुनिः अवदत्, "पुनः मूषिकः भव।" व्याघ्रः पुनः अपि मूषिकः अभवत्।**
+
+        अब वही कहानी, विसर्ग जुड़े हुए। कथा हितोपदेश की है, शब्द यहाँ सरल किए गए हैं।
+      en: |
+        First read it with the words apart. (**कुपितः** = angry, **खादितुम्** = to eat)
+
+        **एकः मुनिः वने वसति स्म। सः एकं मूषिकम् अपश्यत्। मूषिकः व्याघ्रात् भीतः। ततः मुनिः तं मूषिकं व्याघ्रम् अकरोत्। सर्वे जनाः अवदन्, "अयं व्याघ्रः मूषिकः अस्ति।" व्याघ्रः कुपितः अभवत्, मुनिं च खादितुम् ऐच्छत्। मुनिः अवदत्, "पुनः मूषिकः भव।" व्याघ्रः पुनः अपि मूषिकः अभवत्।**
+
+        Now the same story with every visarga joined. The tale is from the Hitopadeśa; the wording here is simplified.
+    example:
+      text: "एको मुनिर्वने वसति स्म। स एकं मूषिकम् अपश्यत्। मूषिको व्याघ्रात् भीतः। ततो मुनिस्तं मूषिकं व्याघ्रम् अकरोत्। सर्वे जना अवदन्, \"अयं व्याघ्रो मूषिकोऽस्ति।\" व्याघ्रः कुपितोऽभवत्, मुनिं च खादितुम् ऐच्छत्। मुनिरवदत्, \"पुनर्मूषिको भव।\" व्याघ्रः पुनरपि मूषिकोऽभवत्।"
+      meaning: {hi: "एक मुनि वन में रहते थे। उन्होंने एक चूहे को देखा। चूहा बाघ से डरा हुआ था। तब मुनि ने उस चूहे को बाघ बना दिया। सब लोग बोले, \"यह बाघ तो चूहा है।\" बाघ क्रोधित हुआ और उसने मुनि को खाना चाहा। मुनि बोले, \"फिर चूहा हो जा।\" बाघ फिर से चूहा हो गया।", en: "A sage lived in a forest. He saw a mouse. The mouse was afraid of a tiger. So the sage turned the mouse into a tiger. All the people said, \"This tiger is a mouse.\" The tiger grew angry and wanted to eat the sage. The sage said, \"Be a mouse again.\" The tiger became a mouse once more."}
+      composed: true
+  - {kind: example, text: {hi: "और यह मूल पुस्तक का वाक्य है, जैसा लिखा गया था। अब आप इसे पढ़ सकते हैं। **अथ** = तब, अब।", en: "And this sentence is from the old book itself, just as it was written. You can read it now. **अथ** = then, now."}, example: {text: "अथ तं व्याघ्रं मुनिर्मूषिकोऽयम् इति पश्यति।", meaning: {hi: "अब मुनि उस बाघ को \"यह चूहा है\" ऐसे देखते हैं।", en: "Now the sage looks at that tiger and thinks, \"This is a mouse.\""}, source: {id: dcs, where: "Hitopadeśa 4 (DCS: Hitop, 4, 16.12)"}}}
+  - kind: exercise
+    exercise:
+      id: C05-1
+      kind: match
+      prompt: {hi: "जुड़े रूप को अलग रूप से मिलाइए।", en: "Match the joined form with the words apart."}
+      options: ["**सोऽपि**|**सः अपि**", "**नृपो वदति**|**नृपः वदति**", "**नृप एव**|**नृपः एव**", "**नृपा वदन्ति**|**नृपाः वदन्ति**", "**नृपश्च**|**नृपः च**", "**मुनिरवदत्**|**मुनिः अवदत्**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "तालिका का बायाँ भाग देखिए: कौन-सा निशान दिख रहा है?", en: "Look at the left side of the table: which sign do you see?"}]
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C05-2
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "मूषिकोऽत्र"
+      answers: ["मूषिकः अत्र"]
+      hints: [{hi: "ऽ एक छिपा हुआ अ है। उससे पहले का ओ विसर्ग से बना है।", en: "ऽ is a hidden a. The o before it was made from a visarga."}]
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C05-3
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "गुरुर्वदति"
+      answers: ["गुरुः वदति"]
+      hints: [{hi: "उ के बाद का र् कहाँ से आया?", en: "Where did the r after u come from?"}]
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C05-4
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "नृपस्तत्र"
+      answers: ["नृपः तत्र"]
+      hints: [{hi: "बीच का स् शब्द का अपना अक्षर नहीं है। वह विसर्ग का बदला हुआ रूप है।", en: "The s is not part of the word; it is a visarga in disguise."}]
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C05-5
+      kind: type_form
+      prompt: {hi: "दोनों शब्द अलग-अलग लिखिए।", en: "Write the two words apart."}
+      show: "पुनरपि"
+      answers: ["पुनः अपि"]
+      hints: [{hi: "यह दो अपवादों वाले भाग से है।", en: "This one is from the part on exceptions."}]
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C05-6
+      kind: choose
+      prompt: {hi: "**कन्या गायन्ति** में **कन्या** असल में क्या है?", en: "In **कन्या गायन्ति**, what is **कन्या** really?"}
+      options: ["**कन्या**", "**कन्याः**", "**कन्यया**"]
+      answers: ["1"]
+      hints: [{hi: "क्रिया से पूछिए: गाने वाली एक है या बहुत?", en: "Ask the verb: is one girl singing, or many?"}]
+      explain: {hi: "**कन्या गायति** होता तो एक ही कन्या होती।", en: "Had it been **कन्या गायति**, there would be just one girl."}
+      skills: [sandhi.read.visarga, agree.verb]
+  - kind: exercise
+    exercise:
+      id: C05-7
+      kind: choose
+      prompt: {hi: "\"राजा आता है\" कौन-सा है?", en: "Which one means \"the king comes\"?"}
+      options: ["**नृपा आगच्छन्ति**", "**नृपम् आगच्छति**", "**नृप आगच्छति**"]
+      answers: ["2"]
+      hints: [{hi: "एक राजा। विसर्ग गया, अ रह गया, और दूसरा स्वर अलग खड़ा है।", en: "One king. The visarga has gone, the a has stayed, and the next vowel stands by itself."}]
+      skills: [sandhi.read.visarga, "word:nfpa.n"]
+  - kind: exercise
+    exercise:
+      id: C05-8
+      kind: fill
+      prompt: {hi: "**प्रातरेव गच्छामि** को अलग कीजिए।", en: "Take **प्रातरेव गच्छामि** apart."}
+      show: "___ एव गच्छामि।"
+      answers: ["प्रातः"]
+      hints: [{hi: "\"सुबह\" वाला शब्द, जैसा आप उसे अकेला लिखते हैं।", en: "The word for \"in the morning\", as you write it when it stands alone."}]
+      skills: [sandhi.read.visarga, "word:prAtar.ind"]
+  - kind: exercise
+    exercise:
+      id: C05-9
+      kind: order
+      prompt: {hi: "अलग शब्दों में वाक्य बनाइए: मेहनत ही सफलता का कारण है।", en: "Build the sentence with the words apart: Effort alone is the cause of success."}
+      options: ["कारणम्", "एव", "सिद्धेः", "उद्यमः"]
+      answers: ["उद्यमः_एव सिद्धेः कारणम्"]
+      hints: [{hi: "**एव** उसी शब्द के पीछे रहता है जिस पर ज़ोर है।", en: "**एव** stands right behind the word it stresses."}]
+      skills: ["word:udyama.n", "word:sidDi.n", syntax.particles]
+  - kind: exercise
+    exercise:
+      id: C05-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "नृपो नगरं गतः, सैनिकाश्च वनं गताः।"
+      answers: ["hi:राजा नगर गया और सैनिक वन गए", "hi:राजा शहर को गया और सैनिक जंगल को गए", "en:The king went to the city, and the soldiers went to the forest", "en:The king has gone to town and the soldiers to the forest"]
+      hints: [{hi: "**-ओ** और **-श्च** के पीछे विसर्ग देखिए।", en: "Look for the visarga behind **-ओ** and **-श्च**."}]
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C05-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "कविर्गुरुश्च मित्रे स्तः। कविरद्यापि गुरुं नमति।"
+      answers: ["hi:कवि और गुरु मित्र हैं। कवि आज भी गुरु को प्रणाम करता है।", "hi:कवि और गुरु दोनों मित्र हैं। कवि आज भी गुरु को नमस्कार करते हैं।", "en:The poet and the teacher are friends. Even today the poet bows to the teacher.", "en:The poet and the guru are friends. The poet still bows to the guru today."]
+      hints: [{hi: "**अद्यापि** दो शब्द हैं: **अद्य** और **अपि**।", en: "**अद्यापि** is two words: **अद्य** and **अपि**."}]
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: C05-12
+      kind: to_sanskrit
+      prompt: {hi: "राजा ने एक चूहे को देखा। (शब्द अलग-अलग लिखिए)", en: "The king saw a mouse. (Keep the words apart.)"}
+      answers: ["(नृपः/राजा) [एकं] (मूषिकम्/मूषकम्) अपश्यत्", "(नृपः/राजा) [एकं] (मूषिकं/मूषकं) दृष्टवान्", "(नृपेण/राज्ञा) [एकः] (मूषिकः/मूषकः) दृष्टः"]
+      hints: [{hi: "कहानी वाला भूतकाल। \"ने\" पर ध्यान मत दीजिए।", en: "Use the storytelling past."}]
+      skills: [tense.lan, "word:nfpa.n", "word:mUzika.n"]
+  - kind: read
+    text:
+      hi: |
+        एक पूरा श्लोक अब आपके लिए खुला है। इसमें एक भी शब्द दूसरे से जुड़कर बदला नहीं है। ज़ोर से पढ़िए और पहले स्वयं अर्थ निकालिए। (**सिध्यन्ति** = पूरे होते हैं, **सुप्तस्य** = सोए हुए का)
+      en: |
+        A whole verse now lies open to you. Not one of its words has been changed by its neighbour. Read it aloud, and try to find the meaning yourself first. (**सिध्यन्ति** = are accomplished, **सुप्तस्य** = of the sleeping one)
+    example:
+      text: "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः। न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः॥"
+      meaning: {hi: "काम मेहनत से ही पूरे होते हैं, मन की इच्छाओं से नहीं। सोए हुए सिंह के मुँह में हिरन अपने आप नहीं घुसते।", en: "Tasks are accomplished by effort, not by wishes. Deer do not walk into the mouth of a sleeping lion."}
+      source: {id: dcs, where: "Hitopadeśa, introduction (DCS: Hitop, 0, 36.1-2)"}
+  - kind: write
+    text:
+      hi: |
+        श्लोक आपसे भी कुछ पूछता है। कौन-सा काम आपकी मेहनत से पूरा हुआ? और कौन-सा अभी मन में ही है?
+      en: |
+        The verse has a question for you too. Which task did you finish by your own effort? And which one is still only in your mind?
+    exercise:
+      id: C05-13
+      kind: free_write
+      prompt: {hi: "चार-पाँच वाक्य लिखिए, शब्द अलग-अलग। **उद्यमः** और **मनोरथः** दोनों आएँ।", en: "Write four or five sentences, words apart. Use both **उद्यमः** and **मनोरथः**."}
+      skills: ["word:udyama.n", "word:manoraTa.n", tense.lan]

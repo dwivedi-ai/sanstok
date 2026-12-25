@@ -1,0 +1,190 @@
+id: B02
+steps:
+  - kind: explain
+    text:
+      hi: |
+        हिन्दी का "ने" आपको एक बड़ा लाभ देता है।
+
+        "मैंने पत्र लिखा", "मैंने कहानी लिखी": क्रिया "मैं" के साथ नहीं, लिखी गई चीज़ के साथ बदलती है। संस्कृत का सबसे स्वाभाविक भूतकाल ठीक ऐसा ही दिखता है।
+
+        | हिन्दी | संस्कृत |
+        |---|---|
+        | मैंने पत्र लिखा | **मया पत्रं लिखितम्** |
+        | सीता ने कहानी लिखी | **सीतया कथा लिखिता** |
+        | राम ने लेख लिखा | **रामेण लेखः लिखितः** |
+
+        "ने" की जगह तृतीया विभक्ति: **मया**, **त्वया**, **तेन**, **तया**, **रामेण**, **सीतया**। चीज़ कर्ता के रूप में आती है, **-म्** वाले कर्म के रूप में नहीं: **कथा**, **लेखः**।
+
+        शब्दशः अर्थ है "मेरे द्वारा पत्र लिखा गया"। पर इसमें बनावट नहीं है; संस्कृत में लोग ऐसे ही कहते हैं।
+
+        (**लेखः** = लेख)
+      en: |
+        Hindi gives you a real advantage here. Its past tense says, roughly, "by me a letter written", and the verb follows the thing written, not the writer. The most natural past tense of Sanskrit looks just the same.
+
+        | English | Sanskrit |
+        |---|---|
+        | I wrote a letter | **मया पत्रं लिखितम्** |
+        | Sītā wrote a story | **सीतया कथा लिखिता** |
+        | Rāma wrote an article | **रामेण लेखः लिखितः** |
+
+        The doer stands in the instrumental: **मया**, **त्वया**, **तेन**, **तया**, **रामेण**, **सीतया**. The thing stands in the form of a subject, not in the object form with **-म्**: **कथा**, **लेखः**.
+
+        Word for word it means "by me a letter was written". Yet it is not stiff at all; this is how Sanskrit speakers put it.
+
+        (**लेखः** = article, piece of writing)
+  - kind: explain
+    text:
+      hi: |
+        ### हिन्दी का साथ कहाँ छूटता है
+
+        1. लिंग संस्कृत का चलेगा। "मैंने पुस्तक पढ़ी", पर **मया पुस्तकं पठितम्**, क्योंकि **पुस्तकम्** नपुंसक है।
+        2. "को" हो तो भी मेल होगा: "मैंने पुस्तक को पढ़ा" भी **मया पुस्तकं पठितम्** ही है।
+        3. कुछ वाक्यों में हिन्दी "ने" नहीं लगाती, संस्कृत तृतीया लगाती है: "वह फल लाया" = **तेन फलम् आनीतम्**।
+
+        ### वचन
+        **मया पत्राणि लिखितानि** = मैंने पत्र लिखे। दो हों तो **द्वे पत्रे लिखिते**।
+
+        ### नए रूप
+
+        | | |
+        |---|---|
+        | **गृहीतम्** | लिया, पकड़ा |
+        | **भुक्तम्** | खाया (भोजन) |
+        | **आनीतम्** | लाया |
+        | **उक्तम्** | कहा |
+        | **ज्ञातम्** | जाना |
+
+        पिछले पाठ के रूप भी यहीं से बने हैं। **-वान्** हटाइए: **पठितम्**, **दृष्टम्**, **पीतम्**, **श्रुतम्**, **दत्तम्**, **कृतम्**, **क्रीतम्**, **प्राप्तम्**, **पृष्टम्**, **खादितम्**, **विस्मृतम्**।
+
+        - **काव्यम्** = काव्य, **सत्यम्** = सच, **वार्ता** = समाचार, ख़बर
+      en: |
+        ### Where Sanskrit goes its own way
+
+        1. Use the Sanskrit gender. The Hindi word for book is feminine, but **मया पुस्तकं पठितम्**, since **पुस्तकम्** is neuter.
+        2. The verb always agrees with the thing, however Hindi may phrase it.
+        3. With "brought" and a few other verbs Hindi keeps an ordinary subject; Sanskrit still uses the instrumental: **तेन फलम् आनीतम्** = he brought a fruit.
+
+        ### Number
+        **मया पत्राणि लिखितानि** = I wrote letters. For two, **द्वे पत्रे लिखिते**.
+
+        ### New forms
+
+        | | |
+        |---|---|
+        | **गृहीतम्** | took, seized |
+        | **भुक्तम्** | ate (a meal) |
+        | **आनीतम्** | brought |
+        | **उक्तम्** | said |
+        | **ज्ञातम्** | came to know |
+
+        The forms of the last lesson come from here. Take away **-वान्**: **पठितम्**, **दृष्टम्**, **पीतम्**, **श्रुतम्**, **दत्तम्**, **कृतम्**, **क्रीतम्**, **प्राप्तम्**, **पृष्टम्**, **खादितम्**, **विस्मृतम्**.
+
+        - **काव्यम्** = poetry, a poem, **सत्यम्** = truth, **वार्ता** = news
+  - {kind: example, example: {text: "मया एषा वार्ता ह्यः श्रुता।", meaning: {hi: "मैंने यह ख़बर कल सुनी।", en: "I heard this news yesterday."}, composed: true}}
+  - {kind: example, example: {text: "त्वया सत्यम् उक्तम्।", meaning: {hi: "तुमने सच कहा।", en: "You spoke the truth."}, composed: true}}
+  - {kind: example, example: {text: "जनकेन मह्यं द्वे पुस्तके दत्ते।", meaning: {hi: "पिता ने मुझे दो पुस्तकें दीं।", en: "Father gave me two books."}, composed: true}}
+  - kind: explain
+    text:
+      hi: |
+        ### दोनों ढंग सही हैं
+        **अहं पत्रं लिखितवान्** और **मया पत्रं लिखितम्**: बात एक है। पहले में रूप लिखने वाले के साथ चलता है, दूसरे में पत्र के साथ। दोनों को मिलाइए मत: ~~अहं पत्रं लिखितम्~~ गलत है।
+      en: |
+        ### Both ways are right
+        **अहं पत्रं लिखितवान्** and **मया पत्रं लिखितम्** say the same thing. In the first the form follows the writer, in the second the letter. Do not mix them: ~~अहं पत्रं लिखितम्~~ is wrong.
+  - kind: exercise
+    exercise:
+      id: B02-1
+      kind: choose
+      prompt: {hi: "\"मैंने कहानी सुनी\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"I heard a story\"."}
+      options: ["**मया कथा श्रुता**", "**मया कथां श्रुतम्**", "**अहं कथा श्रुता**"]
+      answers: ["0"]
+      hints: [{hi: "\"मैंने\" का रूप, फिर कहानी का, फिर दोनों का मेल।", en: "First the form of \"by me\", then the story, then their agreement."}]
+      skills: [krt.ta, hindi.ne]
+  - kind: exercise
+    exercise:
+      id: B02-2
+      kind: match
+      prompt: {hi: "\"ने\" वाले रूप को अर्थ से जोड़िए।", en: "Match the doer with its meaning."}
+      options: ["**मया**|मैंने · by me", "**त्वया**|तुमने · by you", "**तेन**|उसने (पुरुष) · by him", "**तया**|उसने (स्त्री) · by her", "**केन**|किसने · by whom"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "ये वही रूप हैं जो **सह** से पहले आते हैं।", en: "These are the forms that stand before **सह**."}]
+      skills: [hindi.ne, case.3.s]
+  - kind: exercise
+    exercise:
+      id: B02-3
+      kind: fill
+      prompt: {hi: "मैंने पुस्तकें पढ़ीं।", en: "I read (past) the books."}
+      show: "मया पुस्तकानि ___।"
+      answers: ["पठितानि"]
+      hints: [{hi: "अंतिम शब्द **पुस्तकानि** का अंत अपना लेता है।", en: "The last word borrows the ending of **पुस्तकानि**."}]
+      skills: [agree.ta, krt.ta]
+  - kind: exercise
+    exercise:
+      id: B02-4
+      kind: type_form
+      prompt: {hi: "**वार्ता** के साथ रखने लायक बनाइए।", en: "Change it so that it goes with **वार्ता**."}
+      show: "ज्ञातम्"
+      answers: ["ज्ञाता"]
+      hints: [{hi: "\"ख़बर\" यहाँ भी स्त्रीलिंग है।", en: "The word for news is feminine."}]
+      skills: [agree.ta, "word:jYA.v9"]
+  - kind: exercise
+    exercise:
+      id: B02-5
+      kind: fix
+      prompt: {hi: "दो ढंग मिल गए हैं। \"मैंने पुस्तकें पढ़ीं\" को **मया** से शुरू करके सुधारिए।", en: "Two patterns are mixed. Repair, beginning with **मया**: I read the books."}
+      show: "अहं पुस्तकानि पठितम्।"
+      answers: ["मया पुस्तकानि पठितानि"]
+      hints: [{hi: "**मया** के साथ क्रिया-शब्द किसकी गिनती करता है?", en: "With **मया**, whose number does the last word count?"}]
+      skills: [krt.ta, agree.ta, hindi.ne]
+  - kind: exercise
+    exercise:
+      id: B02-6
+      kind: fix
+      prompt: {hi: "हिन्दी के लिंग ने गलती करवाई। सुधारिए: राम ने नई पुस्तक ख़रीदी।", en: "The Hindi gender has crept in. Repair: Rāma bought a new book."}
+      show: "रामेण नूतना पुस्तकं क्रीता।"
+      answers: ["रामेण नूतनं पुस्तकं क्रीतम्"]
+      hints: [{hi: "\"पुस्तक\" का संस्कृत लिंग याद कीजिए। दो शब्द बदलेंगे।", en: "Recall the Sanskrit gender of the word for book. Two words change."}]
+      skills: [hindi.gender, agree.ta, agree.adj]
+  - kind: exercise
+    exercise:
+      id: B02-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: यह लेख किसने लिखा?", en: "Build the question: Who wrote this article?"}
+      options: ["लिखितः", "लेखः", "एषः", "केन"]
+      answers: ["एषः_लेखः केन लिखितः"]
+      hints: [{hi: "**एषः** लेख के साथ रहेगा।", en: "**एषः** stays with the article."}]
+      skills: [krt.ta, syntax.question, "word:leKa.n"]
+  - kind: exercise
+    exercise:
+      id: B02-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "कन्यया पुष्पाणि आनीतानि, जनन्या माला कृता।"
+      answers: ["hi:बेटी फूल लाई, माँ ने माला बनाई", "hi:लड़की फूल लाई, माँ ने माला बनाई", "en:The daughter brought flowers and the mother made a garland", "en:The girl brought flowers, the mother made a garland"]
+      hints: [{hi: "**जनन्या** = माँ ने। हिन्दी में \"लाई\" के साथ \"ने\" नहीं आता।", en: "**जनन्या** = by the mother."}]
+      skills: [krt.ta, "word:A-nI.v1", hindi.ne]
+  - kind: exercise
+    exercise:
+      id: B02-9
+      kind: to_sanskrit
+      prompt: {hi: "मैंने दो पुस्तकें पढ़ीं।", en: "I read two books. (in the past)"}
+      answers: ["मया द्वे पुस्तके पठिते", "[अहं] द्वे पुस्तके (पठितवान्/पठितवती) [अस्मि]"]
+      hints: [{hi: "दो हैं, और नपुंसक हैं। गिनती तीनों शब्दों में दिखेगी।", en: "There are two, and they are neuter. All three words show it."}]
+      skills: [krt.ta, case.1.d, agree.ta]
+  - kind: exercise
+    exercise:
+      id: B02-10
+      kind: to_sanskrit
+      prompt: {hi: "शिक्षक ने क्या कहा?", en: "What did the teacher say?"}
+      answers: ["(शिक्षकेण/शिक्षिकया/अध्यापकेन) किम् (उक्तम्/कथितम्)", "(शिक्षकः/अध्यापकः) किम् (उक्तवान्/कथितवान्)", "(शिक्षिका/अध्यापिका) किम् (उक्तवती/कथितवती)"]
+      hints: [{hi: "\"क्या\" नपुंसक है। \"शिक्षक\" में ष नहीं, पर क्ष में ष छिपा है।", en: "\"What\" is neuter. There is a hidden ṣ in the word for teacher, in kṣ."}]
+      skills: [krt.ta, "word:vac.v2", script.natva, syntax.question]
+  - kind: write
+    text:
+      hi: "आज या कल आपने क्या-क्या किया? इस बार हर वाक्य **मया** से शुरू कीजिए।"
+      en: "What have you done today or yesterday? This time begin every sentence with **मया**."
+    exercise:
+      id: B02-11
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए। चीज़ों के लिंग अलग-अलग हों, और एक जगह वे कई हों।", en: "Write five sentences. Let the things have different genders, and let one of them be plural."}
+      skills: [krt.ta, hindi.ne, agree.ta]

@@ -1,0 +1,169 @@
+id: A09
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "घर में", "मेज़ पर", "रविवार को": हिन्दी में तीन अलग शब्द, संस्कृत में एक ही अंत। जहाँ कुछ होता है और जब होता है, दोनों के लिए यही रूप है। इसे सप्तमी विभक्ति कहते हैं।
+
+        | शब्द | में, पर | |
+        |---|---|---|
+        | **विद्यालयः** | **विद्यालये** | अ की जगह **-ए** |
+        | **गृहम्** | **गृहे** | नपुंसक में भी वही |
+        | **पाठशाला** = पाठशाला | **पाठशालायाम्** | स्त्रीलिंग में **-आयाम्** |
+
+        अब पिछले पाठ वाला फ़र्क साफ़ है:
+
+        - **विद्यालयं गच्छति** = विद्यालय जाता है (पहुँचना है)
+        - **विद्यालये पठति** = विद्यालय में पढ़ता है (वहीं है)
+      en: |
+        "In the house", "on the road", "on Sunday": English changes the small word, Sanskrit has one ending. It tells both where something happens and when. This form is called the locative, in Sanskrit the "seventh" case.
+
+        | Word | in, on, at | |
+        |---|---|---|
+        | **विद्यालयः** | **विद्यालये** | **-ए** in place of a |
+        | **गृहम्** | **गृहे** | the same for neuters |
+        | **पाठशाला** = school | **पाठशालायाम्** | feminines take **-आयाम्** |
+
+        Now the difference from lesson A07 is clear:
+
+        - **विद्यालयं गच्छति** = goes to school (will arrive)
+        - **विद्यालये पठति** = reads at school (is there)
+  - kind: explain
+    text:
+      hi: |
+        ### रहना, खड़ा होना, बैठना
+
+        - **वसति** = रहता है
+        - **तिष्ठति** = खड़ा है, ठहरता है
+        - **उपविशति** = बैठता है
+        - **वनम्** = वन
+        - **मार्गः** = रास्ता, सड़क
+
+        ### कब
+
+        - **रविवासरः** = रविवार; **रविवासरे** = रविवार को
+        - **दिनम्** = दिन; **दिने** = दिन में
+        - **रात्रौ** = रात को, रात में
+
+        "रात को" में हिन्दी का "को" देखकर **-म्** मत लगाइए। समय भी "में" वाला रूप लेता है। **रात्रौ** का अंत अलग है, क्योंकि **रात्रिः** = रात, इ पर समाप्त होता है। अभी इसे एक शब्द की तरह याद रखिए।
+      en: |
+        ### To live, stand, sit
+
+        - **वसति** = lives, stays
+        - **तिष्ठति** = stands, stays
+        - **उपविशति** = sits down
+        - **वनम्** = forest
+        - **मार्गः** = road, way
+
+        ### When
+
+        - **रविवासरः** = Sunday; **रविवासरे** = on Sunday
+        - **दिनम्** = day; **दिने** = by day
+        - **रात्रौ** = at night
+
+        Hindi says "rāt ko", with the word it also uses for objects. Do not use **-म्** for that reason: time takes the "in, on, at" form. **रात्रौ** ends differently because **रात्रिः** = night, ends in -i. Learn it as one word for now.
+  - {kind: example, example: {text: "अहं नगरे वसामि, सः ग्रामे वसति।", meaning: {hi: "मैं शहर में रहता/रहती हूँ, वह गाँव में रहता है।", en: "I live in a city; he lives in a village."}, composed: true}}
+  - {kind: example, example: {text: "बालिका पाठशालायां पठति, उद्याने च क्रीडति।", meaning: {hi: "लड़की पाठशाला में पढ़ती है और बगीचे में खेलती है।", en: "The girl studies at school and plays in the park."}, composed: true}}
+  - {kind: example, example: {text: "रविवासरे अहं कार्यालयं न गच्छामि।", meaning: {hi: "रविवार को मैं दफ़्तर नहीं जाता/जाती।", en: "On Sunday I do not go to the office."}, composed: true}}
+  - kind: table
+    text: {hi: "एक शब्द के तीन रूप, जो अब आपके हैं।", en: "Three forms of one word that are yours now."}
+    table: {entry: grAma.n, table: m, only: {case: [1, 2, 7], number: [1]}}
+  - kind: exercise
+    exercise:
+      id: A09-1
+      kind: choose
+      prompt: {hi: "\"मोहन बगीचे में बैठता है\" कौन-सा है?", en: "Which one means \"Mohana sits in the garden\"?"}
+      options: ["**मोहनः उद्यानम् उपविशति**", "**मोहनः उद्याने उपविशति**"]
+      answers: ["1"]
+      hints: [{hi: "क्या वह बगीचे की ओर जा रहा है, या वहीं है?", en: "Is he on his way to the garden, or in it?"}]
+      skills: [case.7.s]
+  - kind: exercise
+    exercise:
+      id: A09-2
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**गृहं गच्छति**|घर जाता है · goes home", "**गृहे वसति**|घर में रहता है · stays at home", "**मार्गे तिष्ठति**|रास्ते पर खड़ा है · stands on the road", "**मार्गं पश्यति**|रास्ता देखता है · looks at the road"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "**-ए** का अर्थ \"में\" या \"पर\"। बिंदी का अर्थ लक्ष्य या कर्म।", en: "**-ए** is \"in\" or \"on\". The dot marks a goal or an object."}]
+      skills: [case.7.s, case.2.s]
+  - kind: exercise
+    exercise:
+      id: A09-3
+      kind: type_form
+      prompt: {hi: "\"वन में\" लिखिए।", en: "Write \"in the forest\"."}
+      show: "वनम्"
+      answers: ["वने"]
+      hints: [{hi: "**गृहम्** और **गृहे** को देखिए।", en: "Look at **गृहम्** and **गृहे**."}]
+      skills: [case.7.s, "word:vana.n"]
+  - kind: exercise
+    exercise:
+      id: A09-4
+      kind: type_form
+      prompt: {hi: "\"पाठशाला में\" लिखिए।", en: "Write \"in the school\"."}
+      show: "पाठशाला"
+      answers: ["पाठशालायाम्"]
+      hints: [{hi: "स्त्रीलिंग शब्द का आ बना रहता है और उसके बाद दो अक्षर जुड़ते हैं।", en: "The feminine keeps its ā, and more is added after it."}]
+      skills: [case.7.s, "word:pAWaSAlA.n"]
+  - kind: exercise
+    exercise:
+      id: A09-5
+      kind: fill
+      prompt: {hi: "वह (पुरुष) रात को पढ़ता है।", en: "He reads at night."}
+      show: "सः ___ पठति।"
+      answers: ["रात्रौ"]
+      hints: [{hi: "यह वही शब्द है जिसे पूरा याद रखने को कहा था। अंत \"औ\" है।", en: "This is the word you were asked to learn whole. It ends in au."}]
+      skills: ["word:rAtri.n", case.7.s]
+  - kind: exercise
+    exercise:
+      id: A09-6
+      kind: fix
+      prompt: {hi: "हिन्दी के \"को\" ने गलती करवा दी। सुधारिए: रविवार को मैं पत्र लिखता/लिखती हूँ।", en: "Repair the sentence: On Sunday I write a letter."}
+      show: "रविवासरम् अहं पत्रं लिखामि।"
+      answers: ["रविवासरे [अहं] पत्रं लिखामि"]
+      hints: [{hi: "\"रविवार को\" समय है, कर्म नहीं।", en: "Sunday is a time here, not an object."}]
+      explain: {hi: "**रविवासरे** और **रात्रौ**: समय \"में\" वाले रूप में।", en: "**रविवासरे** and **रात्रौ**: time takes the \"in, on\" form."}
+      skills: [case.7.s, "word:ravivAsara.n"]
+  - kind: exercise
+    exercise:
+      id: A09-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह (पुरुष) भी गाँव में रहता है।", en: "Build the sentence: He too lives in a village."}
+      options: ["वसति", "अपि", "ग्रामे", "सः"]
+      answers: ["सः_अपि ग्रामे वसति"]
+      hints: [{hi: "\"वह भी\": **अपि** किसके पीछे जाएगा?", en: "\"He too\": which word does **अपि** follow?"}]
+      explain: {hi: "**सः ग्रामे अपि वसति** लिखें तो अर्थ बदल जाता है: वह गाँव में भी रहता है।", en: "**सः ग्रामे अपि वसति** would mean something else: he lives in a village too, besides other places."}
+      skills: [syntax.particles, case.7.s]
+  - kind: exercise
+    exercise:
+      id: A09-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "दिने सः कार्यालये तिष्ठति, सायं च गृहम् आगच्छति।"
+      answers: ["hi:दिन में वह दफ़्तर में रहता है और शाम को घर आता है", "hi:दिन में वह दफ़्तर में ठहरता है और शाम को घर आता है", "en:By day he stays at the office, and in the evening he comes home"]
+      hints: [{hi: "**तिष्ठति** यहाँ \"ठहरता है, रहता है\" के अर्थ में है।", en: "**तिष्ठति** here means \"stays\"."}]
+      skills: [case.7.s, "word:sTA.v1", "word:sAyam.ind"]
+  - kind: exercise
+    exercise:
+      id: A09-9
+      kind: to_sanskrit
+      prompt: {hi: "तुम कहाँ रहते हो? मैं यहीं शहर में रहता/रहती हूँ।", en: "Where do you live? I live right here in the city."}
+      answers: ["कुत्र [त्वं] (वससि/निवससि)। [अहम्] अत्र_एव नगरे (वसामि/निवसामि)"]
+      hints: [{hi: "\"यहीं\" दो शब्दों से बनता है। \"शहर में\" को **-ए** चाहिए।", en: "\"Right here\" takes two words. \"In the city\" needs **-ए**."}]
+      skills: [case.7.s, "word:vas.v1", syntax.question]
+  - kind: exercise
+    exercise:
+      id: A09-10
+      kind: to_sanskrit
+      prompt: {hi: "महिला बाज़ार जाती है। वह बाज़ार में फल देखती है।", en: "The woman goes to the market. She sees a fruit in the market."}
+      answers: ["महिला आपणं गच्छति। [सा] आपणे फलं पश्यति"]
+      hints: [{hi: "एक ही शब्द दो बार आएगा, पर अलग अंत के साथ।", en: "The same noun comes twice, with two different endings."}]
+      skills: [case.7.s, govern.gam, case.2.s]
+  - kind: write
+    text:
+      hi: "आप कहाँ रहते हैं? दिन में कहाँ होते हैं, रात को क्या करते हैं, रविवार को कहाँ जाते हैं?"
+      en: "Where do you live? Where are you by day, what do you do at night, where do you go on Sunday?"
+    exercise:
+      id: A09-11
+      kind: free_write
+      prompt: {hi: "इनमें से जो सच हो, चार वाक्यों में लिखिए। \"में\" और \"जाना\" दोनों आएँ।", en: "Answer in four true sentences. Use both \"in\" and \"going to\"."}
+      skills: [case.7.s, govern.gam, write.day]

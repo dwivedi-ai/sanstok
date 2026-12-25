@@ -1,0 +1,1429 @@
+about: {hi: परिवार और लोग, en: Family and people}
+entries:
+
+- id: nara.n
+  lemma: nara
+  pos: n
+  nominal: {stem: nara, genders: [m]}
+  level: 1
+  topics: [people]
+  near:
+    - {id: manuzya.n, hi: मनुष्य जाति का कोई भी, en: 'any human being, as opposed to animals'}
+    - {id: puruza.n, hi: 'पुरुष, स्त्री से अलग; दर्शन में चेतन आत्मा भी', en: a male person; in philosophy also the conscious self}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nara.n#1
+      hi: आदमी, मनुष्य
+      en: man, human being
+      usage: classical
+      examples:
+        - {sa: naraH kAryam karoti, hi: आदमी काम करता है।, en: The man does the work., composed: true}
+      source: {id: vaidya, where: 'nara, p. 370'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nArI.n
+  lemma: nArI
+  pos: n
+  nominal: {stem: nArI, genders: [f]}
+  level: 1
+  topics: [people]
+  near:
+    - {id: strI.n, hi: सबसे आम शब्द, en: the commonest word}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nArI.n#1
+      hi: स्त्री, औरत
+      en: woman
+      usage: classical
+      source: {id: vaidya, where: 'nArI, p. 375'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: strI.n
+  lemma: strI
+  pos: n
+  nominal: {stem: strI, genders: [f]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: strI.n#1
+      hi: स्त्री, औरत
+      en: woman
+      usage: classical
+      examples:
+        - {sa: strI gItam gAyati, hi: औरत गीत गाती है।, en: The woman sings a song., composed: true}
+      source: {id: vaidya, where: 'strI, p. 805'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puruza.n
+  lemma: puruza
+  pos: n
+  nominal: {stem: puruza, genders: [m]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: puruza.n#1
+      hi: पुरुष, आदमी
+      en: man, male person
+      usage: classical
+      source: {id: vaidya, where: 'puruza, p. 445'}
+      hi_by: sanstok
+      reviewed: false
+    - id: puruza.n#2
+      hi: आत्मा, परम पुरुष
+      en: the soul, the supreme being
+      usage: classical
+      source: {id: vaidya, where: 'puruza, p. 445'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: manuzya.n
+  lemma: manuzya
+  pos: n
+  nominal: {stem: manuzya, genders: [m]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: manuzya.n#1
+      hi: मनुष्य, इंसान
+      en: human being, man
+      usage: classical
+      examples:
+        - {sa: manuzyAH suKam icCanti, hi: मनुष्य सुख चाहते हैं।, en: Human beings want happiness., composed: true}
+      source: {id: vaidya, where: 'manuzya, p. 553'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAnava.n
+  lemma: mAnava
+  pos: n
+  nominal: {stem: mAnava, genders: [m]}
+  level: 2
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAnava.n#1
+      hi: मानव, मनुष्य
+      en: human being
+      usage: classical
+      source: {id: vaidya, where: 'mAnava, p. 569'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jana.n
+  lemma: jana
+  pos: n
+  nominal: {stem: jana, genders: [m]}
+  level: 1
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jana.n#1
+      hi: व्यक्ति, लोग
+      en: person, people
+      usage: classical
+      note: {hi: '"लोग" के लिए बहुवचन जनाः, या समूह के अर्थ में एकवचन जनः।', en: 'For "people" use the plural janāḥ, or the singular janaḥ for people as a group.'}
+      examples:
+        - {sa: bahavaH janAH atra vasanti, hi: यहाँ बहुत लोग रहते हैं।, en: Many people live here., composed: true}
+      source: {id: vaidya, where: 'jana, p. 283'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyakti.n
+  lemma: vyakti
+  pos: n
+  nominal: {stem: vyakti, genders: [f]}
+  level: 4
+  topics: [people]
+  false_friend: {hi: 'हिंदी में "व्यक्ति" आदमी है और पुल्लिंग; संस्कृत में स्त्रीलिंग, और पुराना अर्थ "प्रकट होना"। आदमी के लिए जन या नर लिखें।', en: In Hindi vyakti is a person and masculine; in Sanskrit it is feminine and first means "manifestation". For a person use jana or nara.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vyakti.n#1
+      hi: प्रकट होना, प्रकट रूप
+      en: manifestation, becoming visible
+      usage: classical
+      source: {id: vaidya, where: 'vyakti, p. 696'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vyakti.n#2
+      hi: व्यक्ति, एक आदमी
+      en: person, individual
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bAla.n
+  lemma: bAla
+  pos: n
+  nominal: {stem: bAla, genders: [m]}
+  level: 1
+  topics: [people, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bAla.n#1
+      hi: बच्चा, लड़का
+      en: child, boy
+      usage: classical
+      examples:
+        - {sa: bAlaH krIqati, hi: बच्चा खेलता है।, en: The child plays., composed: true}
+      source: {id: vaidya, where: 'bAla, p. 506'}
+      hi_by: sanstok
+      reviewed: false
+    - id: bAla.n#2
+      hi: नासमझ व्यक्ति
+      en: a simpleton, an ignorant person
+      usage: classical
+      source: {id: vaidya, where: 'bAla, p. 506'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bAlaka.n
+  lemma: bAlaka
+  pos: n
+  nominal: {stem: bAlaka, genders: [m]}
+  level: 1
+  topics: [people, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bAlaka.n#1
+      hi: लड़का
+      en: boy
+      usage: classical
+      examples:
+        - {sa: bAlakaH paWati, hi: लड़का पढ़ता है।, en: The boy reads., composed: true}
+      source: {id: vaidya, where: 'bAlaka, p. 507'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bAlikA.n
+  lemma: bAlikA
+  pos: n
+  nominal: {stem: bAlikA, genders: [f]}
+  level: 1
+  topics: [people, childhood]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: bAlikA.n#1
+      hi: लड़की
+      en: girl
+      usage: classical
+      examples:
+        - {sa: bAlikA hasati, hi: लड़की हँसती है।, en: The girl laughs., composed: true}
+      source: {id: vaidya, where: 'bAlikA, p. 507'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bAlA.n
+  lemma: bAlA
+  pos: n
+  nominal: {stem: bAlA, genders: [f]}
+  level: 3
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bAlA.n#1
+      hi: लड़की, किशोरी
+      en: girl, young woman
+      usage: classical
+      source: {id: vaidya, where: 'bAlA, p. 506'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SiSu.n
+  lemma: SiSu
+  pos: n
+  nominal: {stem: SiSu, genders: [m]}
+  level: 1
+  topics: [people, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SiSu.n#1
+      hi: शिशु, छोटा बच्चा
+      en: baby, infant, young child
+      usage: classical
+      examples:
+        - {sa: SiSuH dugDam pibati, hi: शिशु दूध पीता है।, en: The baby drinks milk., composed: true}
+      source: {id: vaidya, where: 'SiSu, p. 720'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kumAra.n
+  lemma: kumAra
+  pos: n
+  nominal: {stem: kumAra, genders: [m]}
+  level: 2
+  topics: [people, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kumAra.n#1
+      hi: लड़का, कुमार
+      en: boy, youth
+      usage: classical
+      source: {id: vaidya, where: 'kumAra, p. 195'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kumAra.n#2
+      hi: राजकुमार
+      en: prince
+      usage: classical
+      source: {id: vaidya, where: 'kumAra, p. 195'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kumArI.n
+  lemma: kumArI
+  pos: n
+  nominal: {stem: kumArI, genders: [f]}
+  level: 2
+  topics: [people, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kumArI.n#1
+      hi: कन्या, कुँवारी लड़की
+      en: girl, unmarried girl
+      usage: classical
+      source: {id: vaidya, where: 'kumArI, p. 195'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kanyA.n
+  lemma: kanyA
+  pos: n
+  nominal: {stem: kanyA, genders: [f]}
+  level: 2
+  topics: [people, family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kanyA.n#1
+      hi: लड़की, बेटी
+      en: girl, daughter
+      usage: classical
+      source: {id: vaidya, where: 'kanyA, p. 166'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yuvan.n
+  lemma: yuvan
+  pos: n
+  nominal: {stem: yuvan, genders: [m]}
+  level: 3
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yuvan.n#1
+      hi: युवक, जवान
+      en: young man, youth
+      usage: classical
+      note: {hi: 'रूप अनियमित हैं: युवा, युवानम्, यूना।', en: 'Irregular forms: yuvā, yuvānam, yūnā.'}
+      examples:
+        - {sa: yuvA vfdDam sevate, hi: युवक बूढ़े की सेवा करता है।, en: The young man serves the old man., composed: true}
+      source: {id: vaidya, where: 'yuvan, p. 599'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yuvati.n
+  lemma: yuvati
+  pos: n
+  nominal: {stem: yuvati, genders: [f]}
+  level: 3
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yuvati.n#1
+      hi: युवती
+      en: young woman
+      usage: classical
+      source: {id: vaidya, where: 'yuvati, p. 599'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfdDa.n
+  lemma: vfdDa
+  pos: n
+  nominal: {stem: vfdDa, genders: [m]}
+  level: 2
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vfdDa.n#1
+      hi: बूढ़ा, बुज़ुर्ग
+      en: old man, elder
+      usage: classical
+      examples:
+        - {sa: vfdDaH SanEH calati, hi: बूढ़ा धीरे चलता है।, en: The old man walks slowly., composed: true}
+      source: {id: vaidya, where: 'vfdDa, p. 688'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfdDA.n
+  lemma: vfdDA
+  pos: n
+  nominal: {stem: vfdDA, genders: [f]}
+  level: 3
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vfdDA.n#1
+      hi: बुढ़िया, बूढ़ी स्त्री
+      en: old woman
+      usage: classical
+      source: {id: vaidya, where: 'vfdDA, p. 688'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAtf.n
+  lemma: mAtf
+  pos: n
+  nominal: {stem: mAtf, genders: [f]}
+  level: 1
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAtf.n#1
+      hi: माँ, माता
+      en: mother
+      usage: classical
+      examples:
+        - {sa: mAtA putram paSyati, hi: माँ बेटे को देखती है।, en: Mother sees her son., composed: true}
+      source: {id: vaidya, where: 'mAtf, p. 566'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pitf.n
+  lemma: pitf
+  pos: n
+  nominal: {stem: pitf, genders: [m]}
+  level: 1
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pitf.n#1
+      hi: पिता, बाप
+      en: father
+      usage: classical
+      note: {hi: द्विवचन पितरौ = माता-पिता; बहुवचन पितरः = पूर्वज भी।, en: The dual pitarau means "parents"; the plural pitaraḥ also "ancestors".}
+      examples:
+        - {sa: pitA gfham AgacCati, hi: पिता घर आते हैं।, en: Father comes home., composed: true}
+      source: {id: vaidya, where: 'pitf, p. 437'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAtApitf.n
+  lemma: mAtApitf
+  pos: n
+  nominal: {stem: mAtApitf, genders: [m], only_number: 2}
+  level: 3
+  topics: [family]
+  checked: [vaidya, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAtApitf.n#1
+      hi: माता-पिता
+      en: parents, mother and father
+      usage: classical
+      note: {hi: 'सदा द्विवचन: मातापितरौ, मातापित्रोः।', en: 'Always in the dual: mātāpitarau, mātāpitroḥ.'}
+      examples:
+        - {sa: mAtApitarO putram rakzataH, hi: माता-पिता बेटे की रक्षा करते हैं।, en: The parents protect their son., composed: true}
+      source: {id: wiktionary, where: 'skt:mAtApitf'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: janaka.n
+  lemma: janaka
+  pos: n
+  nominal: {stem: janaka, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: janaka.n#1
+      hi: पिता, पैदा करने वाला
+      en: father, begetter
+      usage: classical
+      source: {id: vaidya, where: 'janaka, p. 284'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jananI.n
+  lemma: jananI
+  pos: n
+  nominal: {stem: jananI, genders: [f]}
+  level: 2
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jananI.n#1
+      hi: माँ, जन्म देने वाली
+      en: mother
+      usage: classical
+      examples:
+        - {sa: jananI SiSave dugDam yacCati, hi: माँ बच्चे को दूध देती है।, en: The mother gives the baby milk., composed: true}
+      source: {id: vaidya, where: 'jananI, p. 284'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: putra.n
+  lemma: putra
+  pos: n
+  nominal: {stem: putra, genders: [m]}
+  level: 1
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: putra.n#1
+      hi: बेटा, पुत्र
+      en: son
+      usage: classical
+      examples:
+        - {sa: putraH pitaram namati, hi: बेटा पिता को प्रणाम करता है।, en: The son bows to his father., composed: true}
+      source: {id: vaidya, where: 'putra, p. 442'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: putrI.n
+  lemma: putrI
+  pos: n
+  nominal: {stem: putrI, genders: [f]}
+  level: 1
+  topics: [family]
+  near:
+    - {id: duhitf.n, hi: 'पुराना, साहित्य में ज़्यादा', en: older and more literary}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: putrI.n#1
+      hi: बेटी
+      en: daughter
+      usage: classical
+      source: {id: vaidya, where: 'putrI, p. 443'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: duhitf.n
+  lemma: duhitf
+  pos: n
+  nominal: {stem: duhitf, genders: [f]}
+  level: 2
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: duhitf.n#1
+      hi: बेटी
+      en: daughter
+      usage: classical
+      source: {id: vaidya, where: 'duhitf, p. 339'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BrAtf.n
+  lemma: BrAtf
+  pos: n
+  nominal: {stem: BrAtf, genders: [m]}
+  level: 1
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BrAtf.n#1
+      hi: भाई
+      en: brother
+      usage: classical
+      examples:
+        - {sa: mama BrAtA vEdyaH asti, hi: मेरा भाई वैद्य है।, en: My brother is a doctor., composed: true}
+      source: {id: vaidya, where: 'BrAtf, p. 539'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BaginI.n
+  lemma: BaginI
+  pos: n
+  nominal: {stem: BaginI, genders: [f]}
+  level: 1
+  topics: [family]
+  near:
+    - {id: svasf.n, hi: 'अर्थ वही; रूप मातृ जैसे, पर स्वसारम्', en: same meaning; declined like mātṛ but svasāram}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BaginI.n#1
+      hi: बहन
+      en: sister
+      usage: classical
+      source: {id: vaidya, where: 'BaginI, p. 517'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svasf.n
+  lemma: svasf
+  pos: n
+  nominal: {stem: svasf, genders: [f]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svasf.n#1
+      hi: बहन
+      en: sister
+      usage: classical
+      source: {id: vaidya, where: 'svasf, p. 822'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: agraja.n
+  lemma: agraja
+  pos: n
+  nominal: {stem: agraja, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: agraja.n#1
+      hi: बड़ा भाई
+      en: elder brother
+      usage: classical
+      source: {id: vaidya, where: 'agraja, p. 4'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anuja.n
+  lemma: anuja
+  pos: n
+  nominal: {stem: anuja, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anuja.n#1
+      hi: छोटा भाई
+      en: younger brother
+      usage: classical
+      source: {id: vaidya, where: 'anuja, p. 22'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pitAmaha.n
+  lemma: pitAmaha
+  pos: n
+  nominal: {stem: pitAmaha, genders: [m]}
+  level: 2
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pitAmaha.n#1
+      hi: दादा
+      en: grandfather, father's father
+      usage: classical
+      source: {id: vaidya, where: 'pitAmaha, p. 437'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pitAmahI.n
+  lemma: pitAmahI
+  pos: n
+  nominal: {stem: pitAmahI, genders: [f]}
+  level: 2
+  topics: [family]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pitAmahI.n#1
+      hi: दादी
+      en: grandmother, father's mother
+      usage: classical
+      examples:
+        - {sa: pitAmahI kaTAH kaTayati, hi: दादी कहानियाँ सुनाती है।, en: Grandmother tells stories., composed: true}
+      source: {id: dcs_lookup, where: '95018'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAtAmaha.n
+  lemma: mAtAmaha
+  pos: n
+  nominal: {stem: mAtAmaha, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAtAmaha.n#1
+      hi: नाना
+      en: grandfather, mother's father
+      usage: classical
+      source: {id: vaidya, where: 'mAtAmaha, p. 566'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAtAmahI.n
+  lemma: mAtAmahI
+  pos: n
+  nominal: {stem: mAtAmahI, genders: [f]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAtAmahI.n#1
+      hi: नानी
+      en: grandmother, mother's mother
+      usage: classical
+      source: {id: vaidya, where: 'mAtAmahI, p. 566'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pitfvya.n
+  lemma: pitfvya
+  pos: n
+  nominal: {stem: pitfvya, genders: [m]}
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pitfvya.n#1
+      hi: चाचा, ताऊ
+      en: uncle, father's brother
+      usage: classical
+      source: {id: vaidya, where: 'pitfvya, p. 438'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAtula.n
+  lemma: mAtula
+  pos: n
+  nominal: {stem: mAtula, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAtula.n#1
+      hi: मामा
+      en: uncle, mother's brother
+      usage: classical
+      source: {id: vaidya, where: 'mAtula, p. 566'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pOtra.n
+  lemma: pOtra
+  pos: n
+  nominal: {stem: pOtra, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pOtra.n#1
+      hi: पोता
+      en: grandson, son's son
+      usage: classical
+      source: {id: vaidya, where: 'pOtra, p. 454'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pOtrI.n
+  lemma: pOtrI
+  pos: n
+  nominal: {stem: pOtrI, genders: [f]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pOtrI.n#1
+      hi: पोती
+      en: granddaughter
+      usage: classical
+      source: {id: dcs_lookup, where: '151024'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pati.n
+  lemma: pati
+  pos: n
+  nominal: {stem: pati, genders: [m]}
+  level: 2
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pati.n#1
+      hi: पति
+      en: husband
+      usage: classical
+      note: {hi: 'समास के बाहर रूप अनियमित: पत्या, पत्ये, पत्युः, पत्यौ; "स्वामी" अर्थ में समास के अंत में हरि जैसे।', en: 'On its own it is irregular: patyā, patye, patyuḥ, patyau. At the end of a compound it follows hari.'}
+      source: {id: vaidya, where: 'pati, p. 407'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pati.n#2
+      hi: स्वामी, मालिक
+      en: lord, master
+      usage: classical
+      source: {id: vaidya, where: 'pati, p. 407'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: patnI.n
+  lemma: patnI
+  pos: n
+  nominal: {stem: patnI, genders: [f]}
+  level: 2
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: patnI.n#1
+      hi: पत्नी
+      en: wife
+      usage: classical
+      examples:
+        - {sa: patnI patinA saha gacCati, hi: पत्नी पति के साथ जाती है।, en: The wife goes with her husband., composed: true}
+      source: {id: vaidya, where: 'patnI, p. 408'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BAryA.n
+  lemma: BAryA
+  pos: n
+  nominal: {stem: BAryA, genders: [f]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BAryA.n#1
+      hi: पत्नी
+      en: wife
+      usage: classical
+      source: {id: vaidya, where: 'BAryA, p. 524'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bartf.n
+  lemma: Bartf
+  pos: n
+  nominal: {stem: Bartf, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bartf.n#1
+      hi: पति
+      en: husband
+      usage: classical
+      source: {id: vaidya, where: 'Bartf, p. 520'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Bartf.n#2
+      hi: पालने वाला, स्वामी
+      en: supporter, lord
+      usage: classical
+      source: {id: vaidya, where: 'Bartf, p. 520'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dAra.n
+  lemma: dAra
+  pos: n
+  nominal: {stem: dAra, genders: [m], only_number: 3}
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dAra.n#1
+      hi: पत्नी
+      en: wife
+      usage: classical
+      note: {hi: 'सदा पुल्लिंग बहुवचन: दाराः।', en: 'Always masculine plural: dārāḥ.'}
+      source: {id: vaidya, where: 'dAra, p. 330'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vaDU.n
+  lemma: vaDU
+  pos: n
+  nominal: {stem: vaDU, genders: [f]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vaDU.n#1
+      hi: दुल्हन, बहू
+      en: bride, daughter-in-law
+      usage: classical
+      source: {id: vaidya, where: 'vaDU, p. 637'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vara.n
+  lemma: vara
+  pos: n
+  nominal: {stem: vara, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vara.n#1
+      hi: दूल्हा
+      en: bridegroom
+      usage: classical
+      source: {id: vaidya, where: 'vara, p. 640'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vara.n#2
+      hi: वरदान
+      en: boon, gift
+      usage: classical
+      examples:
+        - {sa: devaH varam dadAti, hi: देवता वरदान देता है।, en: The god grants a boon., composed: true}
+      source: {id: vaidya, where: 'vara, p. 640'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SvaSura.n
+  lemma: SvaSura
+  pos: n
+  nominal: {stem: SvaSura, genders: [m]}
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SvaSura.n#1
+      hi: ससुर
+      en: father-in-law
+      usage: classical
+      source: {id: vaidya, where: 'SvaSura, p. 735'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SvaSrU.n
+  lemma: SvaSrU
+  pos: n
+  nominal: {stem: SvaSrU, genders: [f]}
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SvaSrU.n#1
+      hi: सास
+      en: mother-in-law
+      usage: classical
+      source: {id: vaidya, where: 'SvaSrU, p. 735'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jAmAtf.n
+  lemma: jAmAtf
+  pos: n
+  nominal: {stem: jAmAtf, genders: [m]}
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jAmAtf.n#1
+      hi: दामाद
+      en: son-in-law
+      usage: classical
+      source: {id: vaidya, where: 'jAmAtf, p. 289'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kuwumba.n
+  lemma: kuwumba
+  pos: n
+  nominal: {stem: kuwumba, genders: [n]}
+  level: 2
+  topics: [family]
+  near:
+    - {id: parivAra.n, hi: पुराना अर्थ नौकर-चाकर, en: in old texts the attendants}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kuwumba.n#1
+      hi: परिवार, कुटुंब
+      en: family, household
+      usage: classical
+      examples:
+        - {sa: mama kuwumbam grAme vasati, hi: मेरा परिवार गाँव में रहता है।, en: My family lives in a village., composed: true}
+      source: {id: vaidya, where: 'kuwumba, p. 193'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parivAra.n
+  lemma: parivAra
+  pos: n
+  nominal: {stem: parivAra, genders: [m]}
+  level: 4
+  topics: [family]
+  false_friend: {hi: हिंदी में "परिवार" घर के लोग हैं; पुराने संस्कृत में नौकर-चाकर। साफ़ लिखना हो तो कुटुम्ब लिखें।, en: 'Hindi parivār is the family; in old Sanskrit it is the retinue. To be clear, use kuṭumba.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: parivAra.n#1
+      hi: साथ चलने वाले लोग, नौकर-चाकर
+      en: retinue, attendants, train
+      usage: classical
+      source: {id: vaidya, where: 'parivAra, p. 420'}
+      hi_by: sanstok
+      reviewed: false
+    - id: parivAra.n#2
+      hi: परिवार
+      en: family
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kula.n
+  lemma: kula
+  pos: n
+  nominal: {stem: kula, genders: [n]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kula.n#1
+      hi: कुल, वंश, ख़ानदान
+      en: family, lineage
+      usage: classical
+      examples:
+        - {sa: saH uttame kule jAtaH, hi: वह अच्छे कुल में पैदा हुआ।, en: He was born in a good family., composed: true}
+      source: {id: vaidya, where: 'kula, p. 196'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vaMSa.n
+  lemma: vaMSa
+  pos: n
+  nominal: {stem: vaMSa, genders: [m]}
+  level: 3
+  topics: [family, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vaMSa.n#1
+      hi: वंश, कुल
+      en: lineage, dynasty
+      usage: classical
+      source: {id: vaidya, where: 'vaMSa, p. 633'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vaMSa.n#2
+      hi: बाँस
+      en: bamboo
+      usage: classical
+      source: {id: vaidya, where: 'vaMSa, p. 633'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gotra.n
+  lemma: gotra
+  pos: n
+  nominal: {stem: gotra, genders: [n]}
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gotra.n#1
+      hi: गोत्र, कुल
+      en: clan, lineage
+      usage: classical
+      source: {id: vaidya, where: 'gotra, p. 250'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: banDu.n
+  lemma: banDu
+  pos: n
+  nominal: {stem: banDu, genders: [m]}
+  level: 3
+  topics: [family, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: banDu.n#1
+      hi: रिश्तेदार, सगा, अपना
+      en: relative, kinsman
+      usage: classical
+      examples:
+        - {sa: vipadi yaH sahAyaH saH banDuH, hi: 'विपत्ति में जो साथ दे, वही अपना है।', en: He who helps in trouble is a true kinsman., composed: true}
+      source: {id: vaidya, where: 'banDu, p. 501'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bAnDava.n
+  lemma: bAnDava
+  pos: n
+  nominal: {stem: bAnDava, genders: [m]}
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bAnDava.n#1
+      hi: रिश्तेदार
+      en: relative, kinsman
+      usage: classical
+      source: {id: vaidya, where: 'bAnDava, p. 506'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pUrvaja.n
+  lemma: pUrvaja
+  pos: n
+  nominal: {stem: pUrvaja, genders: [m]}
+  level: 3
+  topics: [family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pUrvaja.n#1
+      hi: पूर्वज, पुरखे
+      en: ancestor, forefather
+      usage: classical
+      examples:
+        - {sa: aham pUrvajAn smarAmi, hi: मैं पूर्वजों को याद करता हूँ।, en: I remember my ancestors., composed: true}
+      source: {id: vaidya, where: 'pUrvaja, p. 449'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pUrvaja.n#2
+      hi: बड़ा भाई
+      en: elder brother
+      usage: classical
+      source: {id: vaidya, where: 'pUrvaja, p. 449'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: santAna.n
+  lemma: santAna
+  pos: n
+  nominal: {stem: santAna, genders: [m]}
+  level: 4
+  topics: [family]
+  false_friend: {hi: पुल्लिंग; हिंदी की तरह स्त्रीलिंग नहीं। कभी नपुंसक भी।, en: 'Masculine, not feminine as in Hindi; sometimes neuter.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: santAna.n#1
+      hi: संतान, बच्चे
+      en: offspring, children
+      usage: classical
+      source: {id: dcs_lookup, where: '17486'}
+      hi_by: sanstok
+      reviewed: false
+    - id: santAna.n#2
+      hi: लगातार सिलसिला
+      en: continuous succession, continuity
+      usage: classical
+      source: {id: vaidya, where: 'santAna, p. 753'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: santati.n
+  lemma: santati
+  pos: n
+  nominal: {stem: santati, genders: [f]}
+  level: 4
+  topics: [family, future]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: santati.n#1
+      hi: संतान, आने वाली पीढ़ी
+      en: offspring, descendants, progeny
+      usage: classical
+      source: {id: vaidya, where: 'santati, p. 753'}
+      hi_by: sanstok
+      reviewed: false
+    - id: santati.n#2
+      hi: लगातार सिलसिला
+      en: uninterrupted line, continuity
+      usage: classical
+      source: {id: vaidya, where: 'santati, p. 753'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prajA.n
+  lemma: prajA
+  pos: n
+  nominal: {stem: prajA, genders: [f]}
+  level: 3
+  topics: [society, family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prajA.n#1
+      hi: प्रजा, जनता
+      en: subjects, people
+      usage: classical
+      examples:
+        - {sa: rAjA prajAH pAlayati, hi: राजा प्रजा का पालन करता है।, en: The king looks after his people., composed: true}
+      source: {id: vaidya, where: 'prajA, p. 459'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prajA.n#2
+      hi: संतान
+      en: offspring, children
+      usage: classical
+      source: {id: vaidya, where: 'prajA, p. 459'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mitra.n
+  lemma: mitra
+  pos: n
+  nominal: {stem: mitra, genders: [n]}
+  level: 1
+  topics: [people, society]
+  false_friend: {hi: 'हिंदी में पुल्लिंग, संस्कृत में नपुंसकलिंग।', en: 'Masculine in Hindi, neuter in Sanskrit.'}
+  near:
+    - {id: saKi.n, hi: 'दिल का, बराबरी का साथी', en: a close companion and equal}
+    - {id: suhfd.n, hi: जो भला चाहे, en: 'a well-wisher, a true-hearted friend'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mitra.n#1
+      hi: मित्र, दोस्त
+      en: friend
+      usage: classical
+      note: {hi: 'नपुंसक: मित्रम्, चाहे मित्र आदमी हो। मित्रः (पुल्लिंग) = सूर्य, एक देवता।', en: 'Neuter, even for a man: mitram. The masculine mitraḥ is the sun, a god.'}
+      examples:
+        - {sa: tat mama mitram, hi: वह मेरा मित्र है।, en: That is my friend., composed: true}
+      source: {id: vaidya, where: 'mitra, p. 573'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saKi.n
+  lemma: saKi
+  pos: n
+  nominal: {stem: saKi, genders: [m]}
+  level: 3
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saKi.n#1
+      hi: सखा, साथी, दोस्त
+      en: friend, companion
+      usage: classical
+      note: {hi: 'रूप अनियमित: सखा, सखायम्, सख्या, सख्युः।', en: 'Irregular: sakhā, sakhāyam, sakhyā, sakhyuḥ.'}
+      source: {id: vaidya, where: 'saKi, p. 745'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saKI.n
+  lemma: saKI
+  pos: n
+  nominal: {stem: saKI, genders: [f]}
+  level: 2
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saKI.n#1
+      hi: सहेली
+      en: friend (of a woman), female companion
+      usage: classical
+      source: {id: vaidya, where: 'saKI, p. 745'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: suhfd.n
+  lemma: suhfd
+  pos: n
+  nominal: {stem: suhfd, genders: [m]}
+  level: 3
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: suhfd.n#1
+      hi: सच्चा मित्र, भला चाहने वाला
+      en: friend, well-wisher
+      usage: classical
+      source: {id: vaidya, where: 'suhfd, p. 789'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Satru.n
+  lemma: Satru
+  pos: n
+  nominal: {stem: Satru, genders: [m]}
+  level: 2
+  topics: [people, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Satru.n#1
+      hi: शत्रु, दुश्मन
+      en: enemy
+      usage: classical
+      examples:
+        - {sa: kroDaH manuzyasya SatruH, hi: क्रोध मनुष्य का दुश्मन है।, en: Anger is man's enemy., composed: true}
+      source: {id: vaidya, where: 'Satru, p. 707'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ari.n
+  lemma: ari
+  pos: n
+  nominal: {stem: ari, genders: [m]}
+  level: 3
+  topics: [people, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ari.n#1
+      hi: शत्रु
+      en: enemy
+      usage: classical
+      source: {id: vaidya, where: 'ari, p. 62'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: atiTi.n
+  lemma: atiTi
+  pos: n
+  nominal: {stem: atiTi, genders: [m]}
+  level: 2
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: atiTi.n#1
+      hi: मेहमान, अतिथि
+      en: guest
+      usage: classical
+      examples:
+        - {sa: atiTiH devaH Bavati, hi: अतिथि देवता होता है।, en: A guest is a god., composed: true}
+      source: {id: vaidya, where: 'atiTi, p. 11'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gfhasTa.n
+  lemma: gfhasTa
+  pos: n
+  nominal: {stem: gfhasTa, genders: [m]}
+  level: 3
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gfhasTa.n#1
+      hi: गृहस्थ, घर-बार वाला
+      en: householder
+      usage: classical
+      source: {id: vaidya, where: 'gfhasTa, p. 248'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gfhiRI.n
+  lemma: gfhiRI
+  pos: n
+  nominal: {stem: gfhiRI, genders: [f]}
+  level: 3
+  topics: [people, family]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: gfhiRI.n#1
+      hi: गृहिणी, घर की मालकिन
+      en: wife, mistress of the house
+      usage: classical
+      source: {id: vaidya, where: 'gfhiRI, p. 249'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prativeSin.n
+  lemma: prativeSin
+  pos: n
+  nominal: {stem: prativeSin, genders: [m]}
+  level: 4
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: prativeSin.n#1
+      hi: पड़ोसी
+      en: neighbour
+      usage: classical
+      source: {id: vaidya, where: 'prativeSin, p. 467'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sahAya.n
+  lemma: sahAya
+  pos: n
+  nominal: {stem: sahAya, genders: [m]}
+  level: 3
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sahAya.n#1
+      hi: साथी, मददगार
+      en: helper, companion
+      usage: classical
+      note: {hi: '"मदद" अलग शब्द है: साहाय्यम्।', en: '"Help" is a different word: sāhāyya.'}
+      examples:
+        - {sa: dEvam vIrARAm sahAyaH, hi: भाग्य वीरों का साथी है।, en: Fortune helps the brave., composed: true}
+      source: {id: vaidya, where: 'sahAya, p. 769'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nAman.n
+  lemma: nAman
+  pos: n
+  nominal: {stem: nAman, genders: [n]}
+  level: 1
+  topics: [people, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nAman.n#1
+      hi: नाम
+      en: name
+      usage: classical
+      note: {hi: 'नपुंसक, -अन् वाला: नाम, नाम्नी, नामानि।', en: 'Neuter, a stem in -an: nāma, nāmnī, nāmāni.'}
+      examples:
+        - {sa: mama nAma rAmaH, hi: मेरा नाम राम है।, en: My name is Rama., composed: true}
+      source: {id: vaidya, where: 'nAman, p. 375'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mahilA.n
+  lemma: mahilA
+  pos: n
+  nominal: {stem: mahilA, genders: [f]}
+  level: 3
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mahilA.n#1
+      hi: महिला, स्त्री
+      en: woman, lady
+      usage: classical
+      source: {id: vaidya, where: 'mahilA, p. 564'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sajjana.n
+  lemma: sajjana
+  pos: n
+  nominal: {stem: sajjana, genders: [m]}
+  level: 2
+  topics: [people, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sajjana.n#1
+      hi: भला आदमी
+      en: good man, good person
+      usage: classical
+      examples:
+        - {sa: sajjanaH satyam vadati, hi: भला आदमी सच बोलता है।, en: A good man speaks the truth., composed: true}
+      source: {id: vaidya, where: 'sajjana, p. 748'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: durjana.n
+  lemma: durjana
+  pos: n
+  nominal: {stem: durjana, genders: [m]}
+  level: 2
+  topics: [people, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: durjana.n#1
+      hi: दुष्ट, बुरा आदमी
+      en: wicked man, bad person
+      usage: classical
+      source: {id: vaidya, where: 'durjana, p. 335'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vaMSaja.n
+  lemma: vaMSaja
+  pos: n
+  nominal: {stem: vaMSaja, genders: [m]}
+  level: 4
+  topics: [family, future]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vaMSaja.n#1
+      hi: वंशज, वंश में जन्मा
+      en: descendant, one born in the family
+      usage: classical
+      source: {id: dcs_lookup, where: '67533'}
+      hi_by: sanstok
+      reviewed: false

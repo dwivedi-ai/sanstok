@@ -1,0 +1,2757 @@
+{
+ "title": "sanstok data shapes",
+ "$defs": {
+  "Advice": {
+   "additionalProperties": false,
+   "properties": {
+    "slots": {
+     "items": {
+      "$ref": "#/$defs/Slot"
+     },
+     "title": "Slots",
+     "type": "array"
+    },
+    "suggestions": {
+     "items": {
+      "$ref": "#/$defs/Suggestion"
+     },
+     "title": "Suggestions",
+     "type": "array"
+    }
+   },
+   "required": [
+    "slots",
+    "suggestions"
+   ],
+   "title": "Advice",
+   "type": "object"
+  },
+  "Analysis": {
+   "additionalProperties": false,
+   "properties": {
+    "lemma": {
+     "$ref": "#/$defs/Sa"
+    },
+    "entry_id": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Entry Id"
+    },
+    "features": {
+     "$ref": "#/$defs/Features"
+    },
+    "verb": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/VerbSpec"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "members": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Sa"
+     },
+     "title": "Members",
+     "type": "array"
+    },
+    "score": {
+     "default": 0.0,
+     "title": "Score",
+     "type": "number"
+    },
+    "source": {
+     "default": "forms",
+     "enum": [
+      "forms",
+      "kosha",
+      "library",
+      "guess"
+     ],
+     "title": "Source",
+     "type": "string"
+    }
+   },
+   "required": [
+    "lemma",
+    "entry_id",
+    "features"
+   ],
+   "title": "Analysis",
+   "type": "object"
+  },
+  "Bi": {
+   "additionalProperties": false,
+   "description": "Text for the reader, in both languages.",
+   "properties": {
+    "hi": {
+     "title": "Hi",
+     "type": "string"
+    },
+    "en": {
+     "title": "En",
+     "type": "string"
+    }
+   },
+   "required": [
+    "hi",
+    "en"
+   ],
+   "title": "Bi",
+   "type": "object"
+  },
+  "Built": {
+   "additionalProperties": false,
+   "properties": {
+    "text": {
+     "$ref": "#/$defs/Sa"
+    },
+    "words": {
+     "items": {
+      "$ref": "#/$defs/Form"
+     },
+     "title": "Words",
+     "type": "array"
+    },
+    "why": {
+     "items": {
+      "$ref": "#/$defs/Bi"
+     },
+     "title": "Why",
+     "type": "array"
+    }
+   },
+   "required": [
+    "text",
+    "words",
+    "why"
+   ],
+   "title": "Built",
+   "type": "object"
+  },
+  "Card": {
+   "additionalProperties": false,
+   "description": "Something to recall at growing intervals.",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "exercise": {
+     "$ref": "#/$defs/Exercise"
+    },
+    "due": {
+     "title": "Due",
+     "type": "string"
+    },
+    "interval_days": {
+     "title": "Interval Days",
+     "type": "number"
+    },
+    "ease": {
+     "title": "Ease",
+     "type": "number"
+    },
+    "lapses": {
+     "title": "Lapses",
+     "type": "integer"
+    },
+    "origin": {
+     "enum": [
+      "lesson",
+      "mistake",
+      "word"
+     ],
+     "title": "Origin",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "exercise",
+    "due",
+    "interval_days",
+    "ease",
+    "lapses",
+    "origin"
+   ],
+   "title": "Card",
+   "type": "object"
+  },
+  "Cell": {
+   "additionalProperties": false,
+   "description": "One box of a table. Several forms may be correct; the usual one comes first. Empty = the form does not exist.",
+   "properties": {
+    "features": {
+     "$ref": "#/$defs/Features"
+    },
+    "label": {
+     "$ref": "#/$defs/Bi"
+    },
+    "forms": {
+     "items": {
+      "$ref": "#/$defs/Form"
+     },
+     "title": "Forms",
+     "type": "array"
+    }
+   },
+   "required": [
+    "features",
+    "label",
+    "forms"
+   ],
+   "title": "Cell",
+   "type": "object"
+  },
+  "Change": {
+   "additionalProperties": false,
+   "description": "A one-click change to a sentence: past, plural, passive, negative, question ...",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "title": {
+     "$ref": "#/$defs/Bi"
+    },
+    "result": {
+     "$ref": "#/$defs/Sa"
+    },
+    "changed": {
+     "items": {
+      "maxItems": 3,
+      "minItems": 3,
+      "prefixItems": [
+       {
+        "$ref": "#/$defs/Sa"
+       },
+       {
+        "$ref": "#/$defs/Sa"
+       },
+       {
+        "$ref": "#/$defs/Bi"
+       }
+      ],
+      "type": "array"
+     },
+     "title": "Changed",
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "title",
+    "result",
+    "changed"
+   ],
+   "title": "Change",
+   "type": "object"
+  },
+  "CheckResult": {
+   "additionalProperties": false,
+   "properties": {
+    "reading": {
+     "$ref": "#/$defs/Reading"
+    },
+    "diagnostics": {
+     "items": {
+      "$ref": "#/$defs/Diagnostic"
+     },
+     "title": "Diagnostics",
+     "type": "array"
+    },
+    "ok": {
+     "title": "Ok",
+     "type": "boolean"
+    },
+    "understood": {
+     "title": "Understood",
+     "type": "number"
+    },
+    "summary": {
+     "$ref": "#/$defs/Bi"
+    },
+    "score": {
+     "$ref": "#/$defs/Score"
+    }
+   },
+   "required": [
+    "reading",
+    "diagnostics",
+    "ok",
+    "understood",
+    "summary",
+    "score"
+   ],
+   "title": "CheckResult",
+   "type": "object"
+  },
+  "Derivation": {
+   "additionalProperties": false,
+   "properties": {
+    "form": {
+     "$ref": "#/$defs/Form"
+    },
+    "parts": {
+     "items": {
+      "maxItems": 2,
+      "minItems": 2,
+      "prefixItems": [
+       {
+        "$ref": "#/$defs/Sa"
+       },
+       {
+        "$ref": "#/$defs/Bi"
+       }
+      ],
+      "type": "array"
+     },
+     "title": "Parts",
+     "type": "array"
+    },
+    "simple": {
+     "$ref": "#/$defs/Bi"
+    },
+    "steps": {
+     "items": {
+      "$ref": "#/$defs/DerivationStep"
+     },
+     "title": "Steps",
+     "type": "array"
+    }
+   },
+   "required": [
+    "form",
+    "parts",
+    "simple",
+    "steps"
+   ],
+   "title": "Derivation",
+   "type": "object"
+  },
+  "DerivationStep": {
+   "additionalProperties": false,
+   "properties": {
+    "rule": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/RuleRef"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "before": {
+     "$ref": "#/$defs/Sa"
+    },
+    "after": {
+     "$ref": "#/$defs/Sa"
+    },
+    "say": {
+     "$ref": "#/$defs/Bi"
+    }
+   },
+   "required": [
+    "rule",
+    "before",
+    "after",
+    "say"
+   ],
+   "title": "DerivationStep",
+   "type": "object"
+  },
+  "Diagnostic": {
+   "additionalProperties": false,
+   "properties": {
+    "code": {
+     "title": "Code",
+     "type": "string"
+    },
+    "level": {
+     "enum": [
+      "error",
+      "check",
+      "suggestion",
+      "unknown"
+     ],
+     "title": "Level",
+     "type": "string"
+    },
+    "start": {
+     "title": "Start",
+     "type": "integer"
+    },
+    "end": {
+     "title": "End",
+     "type": "integer"
+    },
+    "related": {
+     "default": [],
+     "items": {
+      "maxItems": 2,
+      "minItems": 2,
+      "prefixItems": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "integer"
+       }
+      ],
+      "type": "array"
+     },
+     "title": "Related",
+     "type": "array"
+    },
+    "title": {
+     "$ref": "#/$defs/Bi"
+    },
+    "hints": {
+     "items": {
+      "$ref": "#/$defs/Bi"
+     },
+     "title": "Hints",
+     "type": "array"
+    },
+    "explain": {
+     "$ref": "#/$defs/Bi"
+    },
+    "rules": {
+     "items": {
+      "$ref": "#/$defs/RuleRef"
+     },
+     "title": "Rules",
+     "type": "array"
+    },
+    "fixes": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Fix"
+     },
+     "title": "Fixes",
+     "type": "array"
+    },
+    "example": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Example"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "confidence": {
+     "maximum": 1,
+     "minimum": 0,
+     "title": "Confidence",
+     "type": "number"
+    }
+   },
+   "required": [
+    "code",
+    "level",
+    "start",
+    "end",
+    "title",
+    "hints",
+    "explain",
+    "rules",
+    "confidence"
+   ],
+   "title": "Diagnostic",
+   "type": "object"
+  },
+  "Edit": {
+   "additionalProperties": false,
+   "properties": {
+    "start": {
+     "title": "Start",
+     "type": "integer"
+    },
+    "end": {
+     "title": "End",
+     "type": "integer"
+    },
+    "text": {
+     "title": "Text",
+     "type": "string"
+    }
+   },
+   "required": [
+    "start",
+    "end",
+    "text"
+   ],
+   "title": "Edit",
+   "type": "object"
+  },
+  "Entry": {
+   "additionalProperties": false,
+   "description": "A dictionary word. `id` is \"<slp1>.<pos>\", for verbs \"<prefix->...<root>.v<gana>\"; a repeat adds \".2\":\ndeva.n, mahat.adj, gam.v1, A-gam.v1, hari.n.2",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "lemma": {
+     "$ref": "#/$defs/Sa"
+    },
+    "pos": {
+     "enum": [
+      "n",
+      "adj",
+      "pron",
+      "num",
+      "v",
+      "ind",
+      "name",
+      "prefix"
+     ],
+     "title": "Pos",
+     "type": "string"
+    },
+    "nominal": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/NominalSpec"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "verb": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/VerbSpec"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "senses": {
+     "items": {
+      "$ref": "#/$defs/Sense"
+     },
+     "title": "Senses",
+     "type": "array"
+    },
+    "count": {
+     "default": 0,
+     "title": "Count",
+     "type": "integer"
+    },
+    "rank": {
+     "anyOf": [
+      {
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Rank"
+    },
+    "level": {
+     "anyOf": [
+      {
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Level"
+    },
+    "false_friend": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "synonyms": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Synonyms",
+     "type": "array"
+    },
+    "near": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Near"
+     },
+     "title": "Near",
+     "type": "array"
+    },
+    "topics": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Topics",
+     "type": "array"
+    },
+    "related": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Related",
+     "type": "array"
+    },
+    "parts": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Parts",
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "lemma",
+    "pos",
+    "senses"
+   ],
+   "title": "Entry",
+   "type": "object"
+  },
+  "Example": {
+   "additionalProperties": false,
+   "properties": {
+    "text": {
+     "$ref": "#/$defs/Sa"
+    },
+    "meaning": {
+     "$ref": "#/$defs/Bi"
+    },
+    "source": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Source"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "composed": {
+     "default": false,
+     "title": "Composed",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "text",
+    "meaning"
+   ],
+   "title": "Example",
+   "type": "object"
+  },
+  "Exercise": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "choose",
+      "match",
+      "order",
+      "type_form",
+      "fill",
+      "to_sanskrit",
+      "from_sanskrit",
+      "fix",
+      "free_write",
+      "letter"
+     ],
+     "title": "Kind",
+     "type": "string"
+    },
+    "prompt": {
+     "$ref": "#/$defs/Bi"
+    },
+    "show": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Sa"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "options": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Options",
+     "type": "array"
+    },
+    "answers": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Answers",
+     "type": "array"
+    },
+    "hints": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Bi"
+     },
+     "title": "Hints",
+     "type": "array"
+    },
+    "explain": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "skills": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Skills",
+     "type": "array"
+    },
+    "source": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Source"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    }
+   },
+   "required": [
+    "id",
+    "kind",
+    "prompt",
+    "skills"
+   ],
+   "title": "Exercise",
+   "type": "object"
+  },
+  "Family": {
+   "additionalProperties": false,
+   "description": "Everything one word can become, in one object. This is the one-click view.",
+   "properties": {
+    "entry_id": {
+     "title": "Entry Id",
+     "type": "string"
+    },
+    "lemma": {
+     "$ref": "#/$defs/Sa"
+    },
+    "transformations": {
+     "items": {
+      "$ref": "#/$defs/Transformation"
+     },
+     "title": "Transformations",
+     "type": "array"
+    },
+    "tables": {
+     "items": {
+      "$ref": "#/$defs/Table"
+     },
+     "title": "Tables",
+     "type": "array"
+    }
+   },
+   "required": [
+    "entry_id",
+    "lemma",
+    "transformations",
+    "tables"
+   ],
+   "title": "Family",
+   "type": "object"
+  },
+  "Features": {
+   "additionalProperties": false,
+   "description": "What a form is. Fields that do not apply stay None.",
+   "properties": {
+    "pos": {
+     "enum": [
+      "n",
+      "adj",
+      "pron",
+      "num",
+      "v",
+      "ind",
+      "name",
+      "prefix"
+     ],
+     "title": "Pos",
+     "type": "string"
+    },
+    "gender": {
+     "anyOf": [
+      {
+       "enum": [
+        "m",
+        "f",
+        "n"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Gender"
+    },
+    "case": {
+     "anyOf": [
+      {
+       "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Case"
+    },
+    "number": {
+     "anyOf": [
+      {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Number"
+    },
+    "person": {
+     "anyOf": [
+      {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Person"
+    },
+    "lakara": {
+     "anyOf": [
+      {
+       "enum": [
+        "lat",
+        "lan",
+        "lrt",
+        "lot",
+        "vidhilin",
+        "lit",
+        "lut",
+        "lun",
+        "lrn",
+        "ashirlin"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Lakara"
+    },
+    "pada": {
+     "anyOf": [
+      {
+       "enum": [
+        "P",
+        "A"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Pada"
+    },
+    "voice": {
+     "anyOf": [
+      {
+       "enum": [
+        "active",
+        "passive",
+        "impersonal"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Voice"
+    },
+    "krt": {
+     "anyOf": [
+      {
+       "enum": [
+        "ta",
+        "tavat",
+        "at",
+        "ana",
+        "ya_passive",
+        "syat",
+        "syamana",
+        "tavya",
+        "aniya",
+        "ya_gerundive",
+        "tva",
+        "ya_absolutive",
+        "tum",
+        "ana_noun",
+        "ti_noun",
+        "a_noun",
+        "tr",
+        "aka",
+        "in_agent"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Krt"
+    },
+    "derived": {
+     "default": "",
+     "enum": [
+      "",
+      "causative",
+      "desiderative",
+      "intensive"
+     ],
+     "title": "Derived",
+     "type": "string"
+    },
+    "degree": {
+     "default": "",
+     "enum": [
+      "",
+      "comparative",
+      "superlative"
+     ],
+     "title": "Degree",
+     "type": "string"
+    }
+   },
+   "required": [
+    "pos"
+   ],
+   "title": "Features",
+   "type": "object"
+  },
+  "Fix": {
+   "additionalProperties": false,
+   "properties": {
+    "label": {
+     "$ref": "#/$defs/Bi"
+    },
+    "edits": {
+     "items": {
+      "$ref": "#/$defs/Edit"
+     },
+     "title": "Edits",
+     "type": "array"
+    },
+    "result": {
+     "title": "Result",
+     "type": "string"
+    }
+   },
+   "required": [
+    "label",
+    "edits",
+    "result"
+   ],
+   "title": "Fix",
+   "type": "object"
+  },
+  "Form": {
+   "additionalProperties": false,
+   "properties": {
+    "text": {
+     "$ref": "#/$defs/Sa"
+    },
+    "features": {
+     "$ref": "#/$defs/Features"
+    },
+    "status": {
+     "default": "usual",
+     "enum": [
+      "usual",
+      "permitted",
+      "rare",
+      "vedic"
+     ],
+     "title": "Status",
+     "type": "string"
+    },
+    "attested": {
+     "anyOf": [
+      {
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Attested"
+    },
+    "rules": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/RuleRef"
+     },
+     "title": "Rules",
+     "type": "array"
+    },
+    "note": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    }
+   },
+   "required": [
+    "text",
+    "features"
+   ],
+   "title": "Form",
+   "type": "object"
+  },
+  "Frame": {
+   "additionalProperties": false,
+   "description": "A participant a word calls for, and the case that shows it.",
+   "properties": {
+    "role": {
+     "enum": [
+      "agent",
+      "object",
+      "instrument",
+      "recipient",
+      "source",
+      "place",
+      "relation",
+      "content",
+      "companion",
+      "other"
+     ],
+     "title": "Role",
+     "type": "string"
+    },
+    "cases": {
+     "items": {
+      "enum": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "type": "integer"
+     },
+     "title": "Cases",
+     "type": "array"
+    },
+    "question": {
+     "$ref": "#/$defs/Bi"
+    },
+    "required": {
+     "default": false,
+     "title": "Required",
+     "type": "boolean"
+    },
+    "status": {
+     "default": "rule",
+     "enum": [
+      "rule",
+      "attested",
+      "disputed"
+     ],
+     "title": "Status",
+     "type": "string"
+    },
+    "voice": {
+     "anyOf": [
+      {
+       "enum": [
+        "active",
+        "passive",
+        "impersonal"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Voice"
+    },
+    "note": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    }
+   },
+   "required": [
+    "role",
+    "cases",
+    "question"
+   ],
+   "title": "Frame",
+   "type": "object"
+  },
+  "Gloss": {
+   "additionalProperties": false,
+   "properties": {
+    "word": {
+     "$ref": "#/$defs/Sa"
+    },
+    "meaning": {
+     "$ref": "#/$defs/Bi"
+    }
+   },
+   "required": [
+    "word",
+    "meaning"
+   ],
+   "title": "Gloss",
+   "type": "object"
+  },
+  "Graded": {
+   "additionalProperties": false,
+   "properties": {
+    "correct": {
+     "title": "Correct",
+     "type": "boolean"
+    },
+    "close": {
+     "default": false,
+     "title": "Close",
+     "type": "boolean"
+    },
+    "verdict": {
+     "default": "",
+     "enum": [
+      "",
+      "right",
+      "also",
+      "other",
+      "close",
+      "unsure",
+      "wrong",
+      "empty",
+      "unchecked"
+     ],
+     "title": "Verdict",
+     "type": "string"
+    },
+    "message": {
+     "$ref": "#/$defs/Bi"
+    },
+    "expected": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Sa"
+     },
+     "title": "Expected",
+     "type": "array"
+    },
+    "diagnostics": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Diagnostic"
+     },
+     "title": "Diagnostics",
+     "type": "array"
+    }
+   },
+   "required": [
+    "correct",
+    "message"
+   ],
+   "title": "Graded",
+   "type": "object"
+  },
+  "Hit": {
+   "additionalProperties": false,
+   "properties": {
+    "entry": {
+     "$ref": "#/$defs/Entry"
+    },
+    "matched": {
+     "enum": [
+      "lemma",
+      "form",
+      "english",
+      "hindi",
+      "prefix",
+      "fuzzy"
+     ],
+     "title": "Matched",
+     "type": "string"
+    },
+    "form": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Form"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "score": {
+     "title": "Score",
+     "type": "number"
+    }
+   },
+   "required": [
+    "entry",
+    "matched",
+    "score"
+   ],
+   "title": "Hit",
+   "type": "object"
+  },
+  "Lesson": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "stage": {
+     "enum": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "title": "Stage",
+     "type": "string"
+    },
+    "order": {
+     "title": "Order",
+     "type": "integer"
+    },
+    "title": {
+     "$ref": "#/$defs/Bi"
+    },
+    "goal": {
+     "$ref": "#/$defs/Bi"
+    },
+    "minutes": {
+     "title": "Minutes",
+     "type": "integer"
+    },
+    "needs": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Needs",
+     "type": "array"
+    },
+    "words": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Words",
+     "type": "array"
+    },
+    "skills": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Skills",
+     "type": "array"
+    },
+    "steps": {
+     "items": {
+      "$ref": "#/$defs/Step"
+     },
+     "title": "Steps",
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "stage",
+    "order",
+    "title",
+    "goal",
+    "minutes",
+    "steps"
+   ],
+   "title": "Lesson",
+   "type": "object"
+  },
+  "Near": {
+   "additionalProperties": false,
+   "description": "A word close in meaning, and how it differs, so that a writer can choose.",
+   "properties": {
+    "entry_id": {
+     "title": "Entry Id",
+     "type": "string"
+    },
+    "difference": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    }
+   },
+   "required": [
+    "entry_id"
+   ],
+   "title": "Near",
+   "type": "object"
+  },
+  "NominalSpec": {
+   "additionalProperties": false,
+   "description": "All the form engine needs to inflect a noun, adjective, pronoun or numeral.",
+   "properties": {
+    "stem": {
+     "title": "Stem",
+     "type": "string"
+    },
+    "pos": {
+     "default": "n",
+     "enum": [
+      "n",
+      "adj",
+      "pron",
+      "num",
+      "name"
+     ],
+     "title": "Pos",
+     "type": "string"
+    },
+    "genders": {
+     "items": {
+      "enum": [
+       "m",
+       "f",
+       "n"
+      ],
+      "type": "string"
+     },
+     "title": "Genders",
+     "type": "array"
+    },
+    "feminine": {
+     "default": "",
+     "title": "Feminine",
+     "type": "string"
+    },
+    "only_number": {
+     "anyOf": [
+      {
+       "enum": [
+        1,
+        2,
+        3
+       ],
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Only Number"
+    },
+    "klass": {
+     "default": "",
+     "title": "Klass",
+     "type": "string"
+    }
+   },
+   "required": [
+    "stem",
+    "genders"
+   ],
+   "title": "NominalSpec",
+   "type": "object"
+  },
+  "Part": {
+   "additionalProperties": false,
+   "description": "A participant in a sentence to be built.",
+   "properties": {
+    "role": {
+     "title": "Role",
+     "type": "string"
+    },
+    "entry_id": {
+     "title": "Entry Id",
+     "type": "string"
+    },
+    "number": {
+     "default": 1,
+     "enum": [
+      1,
+      2,
+      3
+     ],
+     "title": "Number",
+     "type": "integer"
+    },
+    "adjectives": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Adjectives",
+     "type": "array"
+    },
+    "case": {
+     "anyOf": [
+      {
+       "enum": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Case"
+    }
+   },
+   "required": [
+    "role",
+    "entry_id"
+   ],
+   "title": "Part",
+   "type": "object"
+  },
+  "Piece": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "journal",
+      "letter",
+      "story",
+      "essay",
+      "speech",
+      "memoir",
+      "teaching",
+      "verse",
+      "sample"
+     ],
+     "title": "Kind",
+     "type": "string"
+    },
+    "title": {
+     "title": "Title",
+     "type": "string"
+    },
+    "text": {
+     "title": "Text",
+     "type": "string"
+    },
+    "created": {
+     "title": "Created",
+     "type": "string"
+    },
+    "updated": {
+     "title": "Updated",
+     "type": "string"
+    },
+    "author": {
+     "default": "",
+     "title": "Author",
+     "type": "string"
+    },
+    "place": {
+     "default": "",
+     "title": "Place",
+     "type": "string"
+    },
+    "audience": {
+     "default": "",
+     "title": "Audience",
+     "type": "string"
+    },
+    "purpose": {
+     "default": "",
+     "title": "Purpose",
+     "type": "string"
+    },
+    "vikrama_date": {
+     "default": "",
+     "title": "Vikrama Date",
+     "type": "string"
+    },
+    "translation_hi": {
+     "default": "",
+     "title": "Translation Hi",
+     "type": "string"
+    },
+    "translation_en": {
+     "default": "",
+     "title": "Translation En",
+     "type": "string"
+    },
+    "explanation": {
+     "default": "",
+     "title": "Explanation",
+     "type": "string"
+    },
+    "glosses": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Gloss"
+     },
+     "title": "Glosses",
+     "type": "array"
+    },
+    "licence": {
+     "default": "",
+     "title": "Licence",
+     "type": "string"
+    },
+    "status": {
+     "default": "draft",
+     "enum": [
+      "draft",
+      "finished"
+     ],
+     "title": "Status",
+     "type": "string"
+    },
+    "helped": {
+     "default": false,
+     "title": "Helped",
+     "type": "boolean"
+    },
+    "version": {
+     "default": 1,
+     "title": "Version",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "id",
+    "kind",
+    "title",
+    "text",
+    "created",
+    "updated"
+   ],
+   "title": "Piece",
+   "type": "object"
+  },
+  "Progress": {
+   "additionalProperties": false,
+   "properties": {
+    "stage": {
+     "enum": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "title": "Stage",
+     "type": "string"
+    },
+    "lessons_done": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Lessons Done",
+     "type": "array"
+    },
+    "next_lesson": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Next Lesson"
+    },
+    "due": {
+     "title": "Due",
+     "type": "integer"
+    },
+    "words_known": {
+     "title": "Words Known",
+     "type": "integer"
+    },
+    "skills": {
+     "items": {
+      "$ref": "#/$defs/Skill"
+     },
+     "title": "Skills",
+     "type": "array"
+    },
+    "samples": {
+     "items": {
+      "additionalProperties": true,
+      "type": "object"
+     },
+     "title": "Samples",
+     "type": "array"
+    }
+   },
+   "required": [
+    "stage",
+    "lessons_done",
+    "next_lesson",
+    "due",
+    "words_known",
+    "skills",
+    "samples"
+   ],
+   "title": "Progress",
+   "type": "object"
+  },
+  "Reading": {
+   "additionalProperties": false,
+   "properties": {
+    "text": {
+     "title": "Text",
+     "type": "string"
+    },
+    "script": {
+     "enum": [
+      "devanagari",
+      "iast",
+      "slp1",
+      "hk",
+      "itrans",
+      "velthuis",
+      "wx",
+      "plain"
+     ],
+     "title": "Script",
+     "type": "string"
+    },
+    "tokens": {
+     "items": {
+      "$ref": "#/$defs/Token"
+     },
+     "title": "Tokens",
+     "type": "array"
+    },
+    "sentences": {
+     "items": {
+      "$ref": "#/$defs/Sentence"
+     },
+     "title": "Sentences",
+     "type": "array"
+    }
+   },
+   "required": [
+    "text",
+    "script",
+    "tokens",
+    "sentences"
+   ],
+   "title": "Reading",
+   "type": "object"
+  },
+  "RuleCard": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "title": {
+     "$ref": "#/$defs/Bi"
+    },
+    "say": {
+     "$ref": "#/$defs/Bi"
+    },
+    "detail": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "sutra": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Sa"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "examples": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Example"
+     },
+     "title": "Examples",
+     "type": "array"
+    },
+    "wrong": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Example"
+     },
+     "title": "Wrong",
+     "type": "array"
+    },
+    "sources": {
+     "items": {
+      "$ref": "#/$defs/Source"
+     },
+     "title": "Sources",
+     "type": "array"
+    },
+    "level": {
+     "maximum": 5,
+     "minimum": 1,
+     "title": "Level",
+     "type": "integer"
+    },
+    "disputed": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "see": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "See",
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "title",
+    "say",
+    "sources",
+    "level"
+   ],
+   "title": "RuleCard",
+   "type": "object"
+  },
+  "RuleRef": {
+   "additionalProperties": false,
+   "description": "`id` is a key of the rule library: a sutra number such as \"1.4.33\", or a named rule such as \"agree.adj-noun\".",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ],
+   "title": "RuleRef",
+   "type": "object"
+  },
+  "Sa": {
+   "additionalProperties": false,
+   "description": "Sanskrit in the internal code and in the two scripts we show.",
+   "properties": {
+    "slp1": {
+     "title": "Slp1",
+     "type": "string"
+    },
+    "deva": {
+     "title": "Deva",
+     "type": "string"
+    },
+    "iast": {
+     "title": "Iast",
+     "type": "string"
+    }
+   },
+   "required": [
+    "slp1",
+    "deva",
+    "iast"
+   ],
+   "title": "Sa",
+   "type": "object"
+  },
+  "Score": {
+   "additionalProperties": false,
+   "description": "The three numbers a writer follows.",
+   "properties": {
+    "words": {
+     "title": "Words",
+     "type": "integer"
+    },
+    "clauses": {
+     "title": "Clauses",
+     "type": "integer"
+    },
+    "accuracy": {
+     "title": "Accuracy",
+     "type": "number"
+    },
+    "distinct_words": {
+     "title": "Distinct Words",
+     "type": "integer"
+    },
+    "range": {
+     "additionalProperties": {
+      "type": "integer"
+     },
+     "title": "Range",
+     "type": "object"
+    }
+   },
+   "required": [
+    "words",
+    "clauses",
+    "accuracy",
+    "distinct_words",
+    "range"
+   ],
+   "title": "Score",
+   "type": "object"
+  },
+  "SearchResult": {
+   "additionalProperties": false,
+   "properties": {
+    "query": {
+     "title": "Query",
+     "type": "string"
+    },
+    "read_as": {
+     "items": {
+      "$ref": "#/$defs/Sa"
+     },
+     "title": "Read As",
+     "type": "array"
+    },
+    "hits": {
+     "items": {
+      "$ref": "#/$defs/Hit"
+     },
+     "title": "Hits",
+     "type": "array"
+    }
+   },
+   "required": [
+    "query",
+    "read_as",
+    "hits"
+   ],
+   "title": "SearchResult",
+   "type": "object"
+  },
+  "Sense": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "en": {
+     "title": "En",
+     "type": "string"
+    },
+    "hi": {
+     "default": "",
+     "title": "Hi",
+     "type": "string"
+    },
+    "hi_by": {
+     "default": "",
+     "enum": [
+      "",
+      "source",
+      "sanstok"
+     ],
+     "title": "Hi By",
+     "type": "string"
+    },
+    "usage": {
+     "default": "",
+     "enum": [
+      "",
+      "classical",
+      "modern",
+      "vedic",
+      "disputed",
+      "technical"
+     ],
+     "title": "Usage",
+     "type": "string"
+    },
+    "note": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "case_note": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "frames": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Frame"
+     },
+     "title": "Frames",
+     "type": "array"
+    },
+    "examples": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Example"
+     },
+     "title": "Examples",
+     "type": "array"
+    },
+    "source": {
+     "$ref": "#/$defs/Source"
+    },
+    "reviewed": {
+     "default": false,
+     "title": "Reviewed",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "en",
+    "source"
+   ],
+   "title": "Sense",
+   "type": "object"
+  },
+  "Sentence": {
+   "additionalProperties": false,
+   "properties": {
+    "start": {
+     "title": "Start",
+     "type": "integer"
+    },
+    "end": {
+     "title": "End",
+     "type": "integer"
+    },
+    "words": {
+     "items": {
+      "$ref": "#/$defs/Word"
+     },
+     "title": "Words",
+     "type": "array"
+    },
+    "score": {
+     "title": "Score",
+     "type": "number"
+    },
+    "alternatives": {
+     "default": [],
+     "items": {
+      "items": {
+       "$ref": "#/$defs/Word"
+      },
+      "type": "array"
+     },
+     "title": "Alternatives",
+     "type": "array"
+    },
+    "certain": {
+     "title": "Certain",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "start",
+    "end",
+    "words",
+    "score",
+    "certain"
+   ],
+   "title": "Sentence",
+   "type": "object"
+  },
+  "SentenceSpec": {
+   "additionalProperties": false,
+   "description": "A meaning, to be turned into a sentence: the compiler's input.",
+   "properties": {
+    "verb": {
+     "title": "Verb",
+     "type": "string"
+    },
+    "lakara": {
+     "default": "lat",
+     "enum": [
+      "lat",
+      "lan",
+      "lrt",
+      "lot",
+      "vidhilin",
+      "lit",
+      "lut",
+      "lun",
+      "lrn",
+      "ashirlin"
+     ],
+     "title": "Lakara",
+     "type": "string"
+    },
+    "voice": {
+     "default": "active",
+     "enum": [
+      "active",
+      "passive",
+      "impersonal"
+     ],
+     "title": "Voice",
+     "type": "string"
+    },
+    "krt": {
+     "anyOf": [
+      {
+       "enum": [
+        "ta",
+        "tavat",
+        "at",
+        "ana",
+        "ya_passive",
+        "syat",
+        "syamana",
+        "tavya",
+        "aniya",
+        "ya_gerundive",
+        "tva",
+        "ya_absolutive",
+        "tum",
+        "ana_noun",
+        "ti_noun",
+        "a_noun",
+        "tr",
+        "aka",
+        "in_agent"
+       ],
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Krt"
+    },
+    "person": {
+     "default": 3,
+     "enum": [
+      1,
+      2,
+      3
+     ],
+     "title": "Person",
+     "type": "integer"
+    },
+    "parts": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/Part"
+     },
+     "title": "Parts",
+     "type": "array"
+    },
+    "adverbs": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Adverbs",
+     "type": "array"
+    },
+    "negative": {
+     "default": false,
+     "title": "Negative",
+     "type": "boolean"
+    },
+    "question": {
+     "default": false,
+     "title": "Question",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "verb"
+   ],
+   "title": "SentenceSpec",
+   "type": "object"
+  },
+  "Skill": {
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "title": {
+     "$ref": "#/$defs/Bi"
+    },
+    "strength": {
+     "maximum": 1,
+     "minimum": 0,
+     "title": "Strength",
+     "type": "number"
+    },
+    "seen": {
+     "title": "Seen",
+     "type": "integer"
+    },
+    "last": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Last"
+    }
+   },
+   "required": [
+    "id",
+    "title",
+    "strength",
+    "seen"
+   ],
+   "title": "Skill",
+   "type": "object"
+  },
+  "Slot": {
+   "additionalProperties": false,
+   "description": "A place in the sentence that can be filled: who? what? where? with what?",
+   "properties": {
+    "role": {
+     "title": "Role",
+     "type": "string"
+    },
+    "question": {
+     "$ref": "#/$defs/Bi"
+    },
+    "cases": {
+     "items": {
+      "enum": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "type": "integer"
+     },
+     "title": "Cases",
+     "type": "array"
+    },
+    "required": {
+     "title": "Required",
+     "type": "boolean"
+    },
+    "filled_by": {
+     "anyOf": [
+      {
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Filled By"
+    }
+   },
+   "required": [
+    "role",
+    "question",
+    "cases",
+    "required"
+   ],
+   "title": "Slot",
+   "type": "object"
+  },
+  "Source": {
+   "additionalProperties": false,
+   "description": "Where a fact comes from. `id` is a key in one of content/sources/*.yaml.",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "where": {
+     "default": "",
+     "title": "Where",
+     "type": "string"
+    },
+    "url": {
+     "default": "",
+     "title": "Url",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ],
+   "title": "Source",
+   "type": "object"
+  },
+  "Step": {
+   "additionalProperties": false,
+   "properties": {
+    "kind": {
+     "enum": [
+      "explain",
+      "example",
+      "table",
+      "exercise",
+      "read",
+      "write",
+      "rule"
+     ],
+     "title": "Kind",
+     "type": "string"
+    },
+    "text": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Bi"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "example": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Example"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "table": {
+     "anyOf": [
+      {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Table"
+    },
+    "exercise": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Exercise"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
+    },
+    "passage": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Passage"
+    },
+    "rule": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Rule"
+    }
+   },
+   "required": [
+    "kind"
+   ],
+   "title": "Step",
+   "type": "object"
+  },
+  "Suggestion": {
+   "additionalProperties": false,
+   "description": "Something to add or change, with the exact form.",
+   "properties": {
+    "text": {
+     "$ref": "#/$defs/Sa"
+    },
+    "entry_id": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "title": "Entry Id"
+    },
+    "features": {
+     "$ref": "#/$defs/Features"
+    },
+    "why": {
+     "$ref": "#/$defs/Bi"
+    },
+    "edits": {
+     "items": {
+      "$ref": "#/$defs/Edit"
+     },
+     "title": "Edits",
+     "type": "array"
+    },
+    "result": {
+     "title": "Result",
+     "type": "string"
+    }
+   },
+   "required": [
+    "text",
+    "entry_id",
+    "features",
+    "why",
+    "edits",
+    "result"
+   ],
+   "title": "Suggestion",
+   "type": "object"
+  },
+  "Table": {
+   "additionalProperties": false,
+   "description": "A table ready to draw: rows x columns of cells.",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "title": {
+     "$ref": "#/$defs/Bi"
+    },
+    "explain": {
+     "$ref": "#/$defs/Bi"
+    },
+    "rows": {
+     "items": {
+      "$ref": "#/$defs/Bi"
+     },
+     "title": "Rows",
+     "type": "array"
+    },
+    "columns": {
+     "items": {
+      "$ref": "#/$defs/Bi"
+     },
+     "title": "Columns",
+     "type": "array"
+    },
+    "cells": {
+     "items": {
+      "items": {
+       "$ref": "#/$defs/Cell"
+      },
+      "type": "array"
+     },
+     "title": "Cells",
+     "type": "array"
+    }
+   },
+   "required": [
+    "id",
+    "title",
+    "explain",
+    "rows",
+    "columns",
+    "cells"
+   ],
+   "title": "Table",
+   "type": "object"
+  },
+  "Token": {
+   "additionalProperties": false,
+   "description": "A piece of the text as written. All tokens joined give back the text exactly.",
+   "properties": {
+    "start": {
+     "title": "Start",
+     "type": "integer"
+    },
+    "end": {
+     "title": "End",
+     "type": "integer"
+    },
+    "text": {
+     "title": "Text",
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "word",
+      "space",
+      "punct",
+      "digit",
+      "other"
+     ],
+     "title": "Kind",
+     "type": "string"
+    }
+   },
+   "required": [
+    "start",
+    "end",
+    "text",
+    "kind"
+   ],
+   "title": "Token",
+   "type": "object"
+  },
+  "Transformation": {
+   "additionalProperties": false,
+   "description": "One thing a word can become: 'past', 'having done', 'cause to do', 'feminine', 'more ...'.",
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "group": {
+     "enum": [
+      "tense",
+      "voice",
+      "participle",
+      "indeclinable",
+      "noun",
+      "derived",
+      "gender",
+      "degree",
+      "case"
+     ],
+     "title": "Group",
+     "type": "string"
+    },
+    "title": {
+     "$ref": "#/$defs/Bi"
+    },
+    "explain": {
+     "$ref": "#/$defs/Bi"
+    },
+    "sample": {
+     "$ref": "#/$defs/Form"
+    },
+    "level": {
+     "maximum": 5,
+     "minimum": 1,
+     "title": "Level",
+     "type": "integer"
+    },
+    "table": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Table"
+    }
+   },
+   "required": [
+    "id",
+    "group",
+    "title",
+    "explain",
+    "sample",
+    "level"
+   ],
+   "title": "Transformation",
+   "type": "object"
+  },
+  "VerbSpec": {
+   "additionalProperties": false,
+   "description": "All the form engine needs to conjugate a verb.",
+   "properties": {
+    "root": {
+     "title": "Root",
+     "type": "string"
+    },
+    "gana": {
+     "maximum": 10,
+     "minimum": 1,
+     "title": "Gana",
+     "type": "integer"
+    },
+    "prefixes": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "title": "Prefixes",
+     "type": "array"
+    },
+    "upadesha": {
+     "default": "",
+     "title": "Upadesha",
+     "type": "string"
+    },
+    "padas": {
+     "default": [],
+     "items": {
+      "enum": [
+       "P",
+       "A"
+      ],
+      "type": "string"
+     },
+     "title": "Padas",
+     "type": "array"
+    },
+    "derived": {
+     "default": "",
+     "enum": [
+      "",
+      "causative",
+      "desiderative",
+      "intensive"
+     ],
+     "title": "Derived",
+     "type": "string"
+    }
+   },
+   "required": [
+    "root",
+    "gana"
+   ],
+   "title": "VerbSpec",
+   "type": "object"
+  },
+  "Word": {
+   "additionalProperties": false,
+   "description": "One Sanskrit word found in the text, sandhi undone.",
+   "properties": {
+    "index": {
+     "title": "Index",
+     "type": "integer"
+    },
+    "start": {
+     "title": "Start",
+     "type": "integer"
+    },
+    "end": {
+     "title": "End",
+     "type": "integer"
+    },
+    "text": {
+     "$ref": "#/$defs/Sa"
+    },
+    "surface": {
+     "title": "Surface",
+     "type": "string"
+    },
+    "analyses": {
+     "items": {
+      "$ref": "#/$defs/Analysis"
+     },
+     "title": "Analyses",
+     "type": "array"
+    },
+    "chosen": {
+     "default": 0,
+     "title": "Chosen",
+     "type": "integer"
+    },
+    "sandhi": {
+     "default": [],
+     "items": {
+      "$ref": "#/$defs/RuleRef"
+     },
+     "title": "Sandhi",
+     "type": "array"
+    }
+   },
+   "required": [
+    "index",
+    "start",
+    "end",
+    "text",
+    "surface",
+    "analyses"
+   ],
+   "title": "Word",
+   "type": "object"
+  }
+ }
+}

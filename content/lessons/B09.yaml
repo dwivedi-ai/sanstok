@@ -1,0 +1,181 @@
+id: B09
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मैं घर जाकर खाना खाता हूँ।" एक ही व्यक्ति दो काम करे, एक के बाद दूसरा, तो पहले काम को छोटा कर दिया जाता है। संस्कृत में "-कर, -करके" के लिए **-त्वा** आता है।
+
+        | क्रिया | करके | |
+        |---|---|---|
+        | **गच्छति** | **गत्वा** | जाकर |
+        | **पिबति** | **पीत्वा** | पीकर |
+        | **पश्यति** | **दृष्ट्वा** | देखकर |
+        | **शृणोति** = सुनता है | **श्रुत्वा** | सुनकर |
+        | **करोति** | **कृत्वा** | करके |
+        | **पठति** | **पठित्वा** | पढ़कर |
+        | **लिखति** | **लिखित्वा** | लिखकर |
+        | **खादति** | **खादित्वा** | खाकर |
+        | **स्नाति** | **स्नात्वा** | नहाकर |
+        | **यच्छति** | **दत्त्वा** | देकर |
+        | **वदति** | **उक्त्वा** | कहकर |
+
+        **अहं गृहं गत्वा खादामि** = मैं घर जाकर खाता/खाती हूँ।
+
+        इस रूप का लिंग, वचन, कुछ नहीं बदलता। इसे याद करने का सहारा: **गतम्**, **पीतम्**, **दृष्टम्** के आगे का हिस्सा लीजिए।
+      en: |
+        "Having gone home, I eat." When one person does two things, one after the other, the first can be made short. For "having done" Sanskrit uses **-त्वा**.
+
+        | Verb | Having done | |
+        |---|---|---|
+        | **गच्छति** | **गत्वा** | having gone |
+        | **पिबति** | **पीत्वा** | having drunk |
+        | **पश्यति** | **दृष्ट्वा** | having seen |
+        | **शृणोति** = hears | **श्रुत्वा** | having heard |
+        | **करोति** | **कृत्वा** | having done |
+        | **पठति** | **पठित्वा** | having read |
+        | **लिखति** | **लिखित्वा** | having written |
+        | **खादति** | **खादित्वा** | having eaten |
+        | **स्नाति** | **स्नात्वा** | having bathed |
+        | **यच्छति** | **दत्त्वा** | having given |
+        | **वदति** | **उक्त्वा** | having said |
+
+        **अहं गृहं गत्वा खादामि** = I go home and eat.
+
+        This form never changes, neither for gender nor for number. A help for the memory: take the first part of **गतम्**, **पीतम्**, **दृष्टम्**.
+  - kind: explain
+    text:
+      hi: |
+        ### एक ही शर्त
+        दोनों कामों का करने वाला एक होना चाहिए। "राम के आने पर मैं गया" में दो लोग हैं; वहाँ यह रूप नहीं चलेगा।
+
+        काल अंतिम क्रिया बताती है:
+
+        - **पत्रं पठित्वा हसति** = पत्र पढ़कर हँसता है
+        - **पत्रं पठित्वा हसितवान्** = पत्र पढ़कर हँसा
+        - **पत्रं पठित्वा हसिष्यति** = पत्र पढ़कर हँसेगा
+
+        एक के बाद एक कई जोड़ सकते हैं: **स्नात्वा, दुग्धं पीत्वा, कार्यालयं गतः**।
+
+        ### सुबह के शब्द
+
+        - **मुखम्** = मुँह, चेहरा, **दन्तः** = दाँत
+        - **प्रक्षालयति** = धोता है
+        - **स्नानम्** = स्नान
+        - **समाचारपत्रम्** = अख़बार, **दूरभाषः** = फ़ोन
+      en: |
+        ### One condition
+        Both actions must have the same doer. "When Rāma came, I left" has two people in it, and this form will not do there.
+
+        The last verb tells the time:
+
+        - **पत्रं पठित्वा हसति** = reads the letter and laughs
+        - **पत्रं पठित्वा हसितवान्** = read the letter and laughed
+        - **पत्रं पठित्वा हसिष्यति** = will read the letter and laugh
+
+        You can string several together: **स्नात्वा, दुग्धं पीत्वा, कार्यालयं गतः**.
+
+        ### Words for the morning
+
+        - **मुखम्** = mouth, face, **दन्तः** = tooth
+        - **प्रक्षालयति** = washes
+        - **स्नानम्** = bath
+        - **समाचारपत्रम्** = newspaper, **दूरभाषः** = telephone
+  - {kind: example, example: {text: "जनकः समाचारपत्रं पठित्वा कार्यालयं गच्छति।", meaning: {hi: "पिता अख़बार पढ़कर दफ़्तर जाते हैं।", en: "Father reads the newspaper and goes to the office."}, composed: true}}
+  - {kind: example, example: {text: "सा तां वार्तां श्रुत्वा भीता।", meaning: {hi: "वह यह ख़बर सुनकर डर गई।", en: "Hearing that news, she took fright."}, composed: true}}
+  - {kind: example, example: {text: "मित्रं दृष्ट्वा बालकः मोदते।", meaning: {hi: "मित्र को देखकर लड़का प्रसन्न होता है।", en: "The boy is glad to see his friend."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B09-1
+      kind: match
+      prompt: {hi: "क्रिया को उसके \"करके\" वाले रूप से जोड़िए।", en: "Match the verb with its \"having done\" form."}
+      options: ["**गच्छति**|**गत्वा**", "**पिबति**|**पीत्वा**", "**पश्यति**|**दृष्ट्वा**", "**वदति**|**उक्त्वा**", "**यच्छति**|**दत्त्वा**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "भूतकाल के रूप **गतम्**, **दृष्टम्**, **उक्तम्** सहारा देंगे।", en: "The past forms **गतम्**, **दृष्टम्**, **उक्तम्** will help."}]
+      skills: [krt.tva]
+  - kind: exercise
+    exercise:
+      id: B09-2
+      kind: type_form
+      prompt: {hi: "\"करके\" लिखिए।", en: "Write \"having done\"."}
+      show: "करोति"
+      answers: ["कृत्वा"]
+      hints: [{hi: "भूत का रूप **कृतम्** है। उसका आगे का हिस्सा लीजिए।", en: "The past is **कृतम्**. Take its first part."}]
+      skills: [krt.tva, "word:kf.v8"]
+  - kind: exercise
+    exercise:
+      id: B09-3
+      kind: fix
+      prompt: {hi: "यह रूप वर्तमान से बना दिया गया। सुधारिए: पानी पीकर वह गया।", en: "This form has been built on the wrong part. Repair: Having drunk water, he left."}
+      show: "जलं पात्वा सः गतः।"
+      answers: ["जलं_पीत्वा सः (गतः/गतवान्)"]
+      hints: [{hi: "**पीतम्** याद है? स्वर वहीं से आएगा।", en: "Remember **पीतम्**? The vowel comes from there."}]
+      skills: [krt.tva, "word:pA.v1"]
+  - kind: exercise
+    exercise:
+      id: B09-4
+      kind: choose
+      prompt: {hi: "इनमें से किस वाक्य को **-त्वा** से नहीं जोड़ सकते?", en: "Which of these cannot be joined with **-त्वा**?"}
+      options: ["राम नहाया। फिर राम ने खाया। · Rāma bathed. Then Rāma ate.", "राम आया। फिर मैं गया। · Rāma came. Then I left.", "मैंने पत्र लिखा। फिर मैं सो गया। · I wrote a letter. Then I slept."]
+      answers: ["1"]
+      hints: [{hi: "हर जोड़ी में गिनिए: करने वाले कितने हैं?", en: "Count the doers in each pair."}]
+      skills: [krt.tva]
+  - kind: exercise
+    exercise:
+      id: B09-5
+      kind: fill
+      prompt: {hi: "पत्र लिखकर मैं पढ़ूँगा/पढ़ूँगी।", en: "After writing the letter I shall read."}
+      show: "पत्रं ___ अहं पठिष्यामि।"
+      answers: ["लिखित्वा", "लेखित्वा"]
+      hints: [{hi: "**पठित्वा** के ढंग पर।", en: "Made like **पठित्वा**."}]
+      skills: [krt.tva, tense.lrt]
+  - kind: exercise
+    exercise:
+      id: B09-6
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह (स्त्री) बाज़ार जाकर फल देखेगी।", en: "Build the sentence: She will go to the market and look at the fruit."}
+      options: ["द्रक्ष्यति", "फलानि", "गत्वा", "आपणम्", "सा"]
+      answers: ["सा आपणं_गत्वा फलानि द्रक्ष्यति"]
+      hints: [{hi: "\"बाज़ार जाकर\" साथ रहेगा, फिर दूसरा काम।", en: "Keep \"to the market, having gone\" together; the second action follows."}]
+      skills: [krt.tva, tense.lrt, govern.gam]
+  - kind: exercise
+    exercise:
+      id: B09-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "बालिका मुखं प्रक्षालयति, स्नानं कृत्वा च विद्यालयं गच्छति।"
+      answers: ["hi:लड़की मुँह धोती है और नहाकर विद्यालय जाती है", "hi:लड़की चेहरा धोती है और स्नान करके विद्यालय जाती है", "en:The girl washes her face, and after a bath she goes to school", "en:The girl washes her face and, having bathed, goes to school"]
+      hints: [{hi: "तीन काम, एक करने वाली।", en: "Three actions, one doer."}]
+      skills: [krt.tva, "word:pra-kzal.v10", "word:snAna.n"]
+  - kind: exercise
+    exercise:
+      id: B09-8
+      kind: to_sanskrit
+      prompt: {hi: "पानी पीकर बालक सो गया।", en: "Having drunk water, the boy fell asleep."}
+      answers: ["(जलं/पानीयं)_पीत्वा (बालकः/बालः/शिशुः) (सुप्तः/सुप्तवान्/शयितः)"]
+      hints: [{hi: "पहला काम छोटा, दूसरा भूतकाल में।", en: "The first action short, the second in the past."}]
+      skills: [krt.tva, krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: B09-9
+      kind: to_sanskrit
+      prompt: {hi: "यह कहानी सुनकर सब लोग हँसे। (**हसितवन्तः** लगाइए)", en: "Hearing this story, everyone laughed. (use **हसितवन्तः**)"}
+      answers: ["(एतां/इमां)_कथां_श्रुत्वा सर्वे [जनाः] (हसितवन्तः/हसिताः)"]
+      hints: [{hi: "कहानी सुनने का कर्म है। \"यह\" भी उसी विभक्ति में: **एताम्** = इसे (स्त्रीलिंग)।", en: "The story is the object of hearing. \"This\" takes the same case: **एताम्** = this (feminine object)."}]
+      skills: [krt.tva, case.2.s, krt.tavat]
+  - kind: exercise
+    exercise:
+      id: B09-10
+      kind: to_sanskrit
+      prompt: {hi: "मित्र को पुस्तक देकर मैं घर गई।", en: "Having given the book to a friend, I went home. (a woman speaking)"}
+      answers: ["मित्राय_पुस्तकं_दत्त्वा अहं गृहं (गता/गतवती)", "पुस्तकं_मित्राय_दत्त्वा अहं गृहं (गता/गतवती)"]
+      hints: [{hi: "मित्र पाने वाला है। अंतिम क्रिया बोलने वाली के साथ चलेगी।", en: "The friend is the receiver. The last verb goes with the woman who speaks."}]
+      skills: [krt.tva, govern.dA, krt.ta-motion]
+  - kind: write
+    text:
+      hi: "अपनी सुबह फिर से लिखिए, पर इस बार वाक्यों को जोड़कर। पाठ A20 का लेख सामने रखिए और देखिए कि कितना छोटा हो जाता है।"
+      en: "Write your morning again, this time joining the sentences. Put your piece from lesson A20 beside it and see how much shorter it becomes."
+    exercise:
+      id: B09-11
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए। हर वाक्य में एक **-त्वा** वाला रूप हो।", en: "Write five sentences, each with one form in **-त्वा**."}
+      skills: [krt.tva, write.day]

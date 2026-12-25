@@ -1,0 +1,230 @@
+id: E15
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **संस्मरणम्** = संस्मरण, यादों का लेख। आप उसे किसी ऐसे के लिए लिख रहे हैं जो अभी जन्मा नहीं: **भावी** = आने वाला, **सन्ततिः** = संतान, आने वाली पीढ़ी। वह आपकी भाषा समझेगा, आपकी दुनिया नहीं।
+
+        | आप जानते हैं | वह नहीं जानेगा | इसलिए लिखिए |
+        |---|---|---|
+        | “तब” कब था | साल, ऋतु | तिथि, और आपकी उम्र: **तदा अहं सप्तवर्षः आसम्।** |
+        | **सरला** कौन है | रिश्ता | **सरला, मम मातुः भगिनी** |
+        | फ़ोन क्या है | चीज़ | एक वाक्य में, संस्कृत में ही, जैसे D13 में |
+        | शाम को गली कैसी लगती थी | आवाज़, गंध, रोशनी | यही सबसे कीमती है |
+
+        **सप्तवर्षः** = सात साल का, स्त्री के लिए **सप्तवर्षा**। **बाल्यम्** = बचपन, **अनुभवः** = अनुभव।
+
+        बड़े विचार हर सदी में मिल जाते हैं। आपकी गली का एकमात्र बल्ब केवल आपके पास है।
+      en: |
+        **संस्मरणम्** = memoir, a piece made of memories. You are writing it for someone not yet born: **भावी** = who is to come, **सन्ततिः** = offspring, the coming generation. That reader will understand your language but not your world.
+
+        | You know | They will not know | So write |
+        |---|---|---|
+        | when “then” was | the year, the season | the date, and your age: **तदा अहं सप्तवर्षः आसम्।** |
+        | who **सरला** is | the relation | **सरला, मम मातुः भगिनी** |
+        | what a telephone is | the thing | one sentence, in Sanskrit itself, as in D13 |
+        | how the lane felt in the evening | sounds, smells, light | this is the most precious of all |
+
+        **सप्तवर्षः** = seven years old, for a woman **सप्तवर्षा**. **बाल्यम्** = childhood, **अनुभवः** = experience.
+
+        Great thoughts can be found in any century. The one bulb in your lane is something only you have.
+  - kind: explain
+    text:
+      hi: |
+        ### एक प्रसंग, तीन समय
+
+        | समय | कौन | क्रिया |
+        |---|---|---|
+        | तब | वह बच्चा जो आप थे | **अपश्यम्**, **श्रुतवान्**, **पठन्ति स्म** |
+        | अब | आप, लिखते हुए | **स्मरामि**, **जानामि** |
+        | आगे | पाठक | **पश्य**, **द्रक्ष्यसि**, **भवतु** |
+
+        ज़्यादातर “तब” में रहिए। “अब” एक-दो बार, “आगे” शायद केवल अंत में।
+
+        पूरा जीवन मत लिखिए। एक दिन लिखिए। बाण की तरह अपने को **सः** या **सा** भी कह सकते हैं; दुख तब सहने लायक दूरी पर आ जाता है।
+
+        ### सच
+
+        **साक्षी** = गवाह। गवाह की तीन आदतें:
+        1. जो देखा, वह; जो सुना, उस पर **इति श्रुतम्**।
+        2. जो याद नहीं: **न स्मरामि**। यह लिखने से बाकी सब पर भरोसा बढ़ता है।
+        3. जो लोग जीवित हैं, उनसे पहले पूछ लीजिए।
+      en: |
+        ### One episode, three times
+
+        | Time | Who | Verb |
+        |---|---|---|
+        | then | the child you were | **अपश्यम्**, **श्रुतवान्**, **पठन्ति स्म** |
+        | now | you, writing | **स्मरामि**, **जानामि** |
+        | to come | the reader | **पश्य**, **द्रक्ष्यसि**, **भवतु** |
+
+        Stay mostly in “then”. Come to “now” once or twice, and to “what is to come” perhaps only at the end.
+
+        Do not write a whole life. Write one day. Like Bāṇa you may also call yourself **सः** or **सा**; grief then stands at a distance where it can be borne.
+
+        ### Truth
+
+        **साक्षी** = witness. A witness has three habits:
+        1. What was seen is told as seen; what was heard carries **इति श्रुतम्**.
+        2. What is not remembered: **न स्मरामि**. To write this makes all the rest more trusted.
+        3. Ask people who are living before you write about them.
+  - kind: read
+    text:
+      hi: |
+        कल्हण, कश्मीर का इतिहास शुरू करते हुए। (**श्लाघ्यः** = प्रशंसा के योग्य, **गुणवान्** = गुणी, **रागः** = लगाव, **द्वेषः** = बैर, **बहिष्कृता** = बाहर रखी हुई, **भूतार्थः** = जो सचमुच हुआ, **स्थेयः** = पंच, फ़ैसला करने वाला, **सरस्वती** = यहाँ, वाणी)
+
+        अपनों के बारे में लिखते समय यह सबसे कठिन है: न सजाना, न बदला लेना।
+      en: |
+        Kalhaṇa, as he begins his history of Kashmir. (**श्लाघ्यः** = worthy of praise, **गुणवान्** = having merit, **रागः** = attachment, **द्वेषः** = hatred, **बहिष्कृता** = kept out, **भूतार्थः** = what really happened, **स्थेयः** = an arbiter, a judge, **सरस्वती** = here, speech)
+
+        When one writes about one's own people this is the hardest thing: neither to adorn nor to take revenge.
+    example:
+      text: "श्लाघ्यः स एव गुणवान् रागद्वेषबहिष्कृता। भूतार्थकथने यस्य स्थेयस्येव सरस्वती॥"
+      meaning: {hi: "वही गुणी प्रशंसा के योग्य है जिसकी वाणी, जो हुआ उसे कहते समय, पंच की वाणी की तरह लगाव और बैर से दूर रहती है।", en: "That writer of merit alone deserves praise whose speech, in telling what happened, keeps out love and hate like the speech of a judge."}
+      source: {id: rajatarangini, where: "1.7"}
+  - kind: read
+    text:
+      hi: |
+        और भवभूति, जिन्हें अपने समय में पाठक नहीं मिले। (**केचित्** = कुछ लोग, **इह** = यहाँ, **प्रथयन्ति** = फैलाते हैं, **अवज्ञा** = तिरस्कार, **यत्नः** = प्रयत्न, **उत्पत्स्यते** = जन्म लेगा, **समानधर्मा** = जो मेरे जैसा हो, **निरवधिः** = जिसकी सीमा नहीं, **विपुला** = विशाल, **पृथ्वी** = पृथ्वी)
+
+        पिछले पाठ में सीखा: यह **वसन्ततिलका** है। तेरह सौ साल बाद आप पढ़ रहे हैं, यानी वह पाठक जन्म ले चुका है। वह आप हैं।
+      en: |
+        And Bhavabhūti, who found no readers in his own time. (**केचित्** = some people, **इह** = here, **प्रथयन्ति** = spread, **अवज्ञा** = contempt, **यत्नः** = effort, **उत्पत्स्यते** = will be born, **समानधर्मा** = one whose nature is like mine, **निरवधिः** = without limit, **विपुला** = wide, **पृथ्वी** = the earth)
+
+        You learnt it in the last lesson: this is a **वसन्ततिलका**. Some thirteen hundred years later you are reading it, and so that reader has been born. It is you.
+    example:
+      text: "ये नाम केचिदिह नः प्रथयन्त्यवज्ञां जानन्ति ते किमपि तान्प्रति नैष यत्नः। उत्पत्स्यतेऽस्ति मम कोऽपि समानधर्मा कालो ह्ययं निरवधिर्विपुला च पृथ्वी॥"
+      meaning: {hi: "जो लोग यहाँ हमारा तिरस्कार फैलाते हैं, वे कुछ जानते होंगे; यह प्रयत्न उनके लिए नहीं। कोई जन्म लेगा, या है ही, जो मेरे जैसा हो। क्योंकि यह काल असीम है और पृथ्वी विशाल।", en: "Those who spread contempt for us here may know something; this effort is not for them. Someone will be born, or already lives, whose nature is like mine. For time is without limit, and the earth is wide."}
+      source: {id: kavyaprakasha, where: "7, verse 189, quoting Bhavabhūti, Mālatīmādhava, act 1"}
+  - kind: exercise
+    exercise:
+      id: E15-1
+      kind: match
+      prompt: {hi: "वाक्य किस समय में खड़ा है? (**वीथी** = गली, **अकरवम्** = मैंने बनाया)", en: "In which time does each sentence stand? (**वीथी** = lane, **अकरवम्** = I made)"}
+      options: ["**तदा अहं पत्रेण नौकाम् अकरवम्।**|तब · then", "**अद्य तत् स्मरामि हसामि च।**|अब · now", "**त्वं तां वीथीं न द्रक्ष्यसि।**|आने वाला पाठक · the reader to come"]
+      answers: ["0", "1", "2"]
+      hints: [{hi: "क्रिया का काल देखिए।", en: "Look at the tense of the verb."}]
+      skills: [write.memoir]
+  - kind: exercise
+    exercise:
+      id: E15-2
+      kind: choose
+      prompt: {hi: "तीन सौ साल बाद के पाठक को कौन-सा वाक्य कुछ दिखाता है? (**विद्युत्** = बिजली, **वीथी** = गली, **आनन्दिताः** = खुश)", en: "Which sentence shows something to a reader three hundred years from now? (**विद्युत्** = lightning, today electricity; **वीथी** = lane, **आनन्दिताः** = glad)"}
+      options: ["**तस्मिन् दिने सर्वे आनन्दिताः आसन्।**", "**विद्युत् गता। सर्वे वीथ्याम् उपविश्य कथाः अकथयन्।**", "**तत् सर्वं यूयं जानीथ एव।**"]
+      answers: ["1"]
+      hints: [{hi: "किसमें आप कैमरा रख सकते हैं?", en: "In which one could you set up a camera?"}]
+      skills: [write.memoir, style.rasa]
+  - kind: exercise
+    exercise:
+      id: E15-3
+      kind: type_form
+      prompt: {hi: "“आने वाले लोग” दिया है; “आने वाले लोगों के लिए” लिखिए।", en: "You have “the people to come”; write “for the people to come”."}
+      show: "भाविनः जनाः"
+      answers: ["भाविभ्यः जनेभ्यः", "भाविजनेभ्यः"]
+      hints: [{hi: "चतुर्थी बहुवचन, दोनों शब्दों में **-भ्यः**।", en: "Dative plural, **-भ्यः** in both words."}]
+      skills: ["word:BAvin.adj", case.4.p]
+  - kind: exercise
+    exercise:
+      id: E15-4
+      kind: fill
+      prompt: {hi: "भवभूति: क्योंकि यह काल असीम है, और पृथ्वी विशाल।", en: "Bhavabhūti: For time is without limit, and the earth is wide."}
+      show: "कालः हि अयं ___, विपुला च पृथ्वी।"
+      answers: ["निरवधिः"]
+      hints: [{hi: "“बिना” वाला उपसर्ग, और “सीमा” का शब्द।", en: "The prefix for “without” and the word for “limit”."}]
+      skills: [write.memoir, style.rhythm]
+  - kind: exercise
+    exercise:
+      id: E15-5
+      kind: fill
+      prompt: {hi: "गवाह की ईमानदारी: उस अध्यापक का नाम मुझे याद नहीं।", en: "The honesty of a witness: I do not remember that teacher's name."}
+      show: "तस्य अध्यापकस्य नाम अहं न ___।"
+      answers: ["स्मरामि"]
+      hints: [{hi: "“अब” वाला समय, उत्तम पुरुष।", en: "The time is “now”, first person."}]
+      skills: [write.memoir, "word:sAkzin.n"]
+  - kind: exercise
+    exercise:
+      id: E15-6
+      kind: fix
+      prompt: {hi: "“तब” और “अब” मिल गए। सुधारिए: तब मैं सात साल का/की था/थी।", en: "“Then” and “now” have got mixed. Repair: I was seven years old then."}
+      show: "तदा अहं सप्तवर्षः अस्मि।"
+      answers: ["तदा अहं (सप्तवर्षः/सप्तवर्षा/सप्तवर्षीयः/सप्तवर्षीया) (आसम्/अभवम्)"]
+      hints: [{hi: "**तदा** के साथ भूतकाल।", en: "With **तदा** the past."}]
+      skills: [write.memoir, tense.lan]
+  - kind: exercise
+    exercise:
+      id: E15-7
+      kind: fix
+      prompt: {hi: "बाण की तरह “वह” से शुरू किया, फिर “मैं” निकल आया। एक ही रखिए: वह बालक था, और उसने पिता से पूछा।", en: "It began with “he”, like Bāṇa, and then an “I” slipped out. Keep to one: He was a child, and he asked his father."}
+      show: "सः बालः आसीत्, पितरं च अपृच्छम्।"
+      answers: ["सः बालः आसीत् पितरं च अपृच्छत्"]
+      hints: [{hi: "दूसरी क्रिया का पुरुष बदलिए।", en: "Change the person of the second verb."}]
+      skills: [write.memoir, agree.verb]
+  - kind: exercise
+    exercise:
+      id: E15-8
+      kind: order
+      prompt: {hi: "समर्पण बनाइए: जिनका जन्म नहीं हुआ, उनके लिए यह लिखता/लिखती हूँ।", en: "Build a dedication: For those whose birth has not yet been, I write this."}
+      options: ["लिखामि", "न", "येषां", "तेभ्यः", "जन्म", "इदं", "अभवत्"]
+      answers: ["येषां_जन्म_न_अभवत् तेभ्यः इदं लिखामि"]
+      hints: [{hi: "संबंध की जोड़ी: षष्ठी से शुरू, चतुर्थी से उत्तर।", en: "A relative pair: it opens in the genitive and is answered in the dative."}]
+      skills: [syntax.relative, write.memoir]
+  - kind: exercise
+    exercise:
+      id: E15-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**वीथी** = गली, **अधः** = नीचे)", en: "Write the meaning. (**वीथी** = lane, **अधः** = beneath)"}
+      show: "मम बाल्ये वीथ्याम् एकः एव दीपः आसीत्। तस्य अधः सर्वे बालकाः पठन्ति स्म।"
+      answers: ["hi:मेरे बचपन में गली में एक ही दीया था। उसके नीचे सब बच्चे पढ़ा करते थे।", "hi:बचपन में हमारी गली में केवल एक दीपक था, जिसके नीचे सारे बच्चे पढ़ते थे।", "en:In my childhood there was only one lamp in the lane. Under it all the children used to study.", "en:When I was a child there was just one light in our lane, and all the children read beneath it."]
+      hints: [{hi: "**स्म** क्रिया को बीते समय में ले जाता है।", en: "**स्म** takes the verb into the past."}]
+      skills: [write.memoir, "word:bAlya.n"]
+  - kind: exercise
+    exercise:
+      id: E15-10
+      kind: to_sanskrit
+      prompt: {hi: "मैं उस दिन का गवाह था/थी। (**साक्षी**, स्त्री के लिए **साक्षिणी**)", en: "I was a witness of that day. (**साक्षी**, for a woman **साक्षिणी**)"}
+      answers: ["अहं तस्य_दिनस्य (साक्षी/साक्षिणी) (आसम्/अभवम्)"]
+      hints: [{hi: "“उस दिन का”: दोनों शब्द षष्ठी में।", en: "“Of that day”: both words are genitive."}]
+      skills: ["word:sAkzin.n", case.6.s, write.memoir]
+  - kind: exercise
+    exercise:
+      id: E15-11
+      kind: to_sanskrit
+      prompt: {hi: "पाठक से सीधे: हे पाठक, हम भी हँसे थे।", en: "Straight to the reader: Reader, we too laughed."}
+      answers: ["[हे] पाठक वयम्_अपि (अहसाम/हसितवन्तः/हसितवत्यः)"]
+      hints: [{hi: "पहले सम्बोधन, फिर तीन शब्द।", en: "First the address, then three words."}]
+      skills: [write.memoir, case.8.s, tense.lan]
+  - kind: write
+    text:
+      hi: |
+        अपने बचपन का एक प्रसंग लिखिए, पंद्रह से पच्चीस वाक्य, ऐसे पाठक के लिए जो तीन सौ साल बाद आएगा।
+
+        1. तिथि, जगह, आपकी उम्र। हर व्यक्ति का नाम और रिश्ता।
+        2. एक घंटे की कहानी, पूरे साल की नहीं। आवाज़, गंध, रोशनी, हाथ।
+        3. एक चीज़ जिसे वह नहीं पहचानेगा, संस्कृत में समझाई हुई।
+        4. जो भूल गए, वहाँ **न स्मरामि**।
+        5. अंत में, चाहें तो, एक वाक्य सीधे उससे।
+
+        फिर जाँचिए:
+        - कहीं भाव का नाम लिया? उसे चेष्टा में बदलिए (E07)।
+        - सबसे कठिन बात सबसे सादे वाक्य में है?
+        - कल्हण की कसौटी: सजाया तो नहीं? बदला तो नहीं लिया?
+        - एक बार ज़ोर से पढ़ा?
+      en: |
+        Write one episode of your childhood, fifteen to twenty-five sentences, for a reader who will come three hundred years from now.
+
+        1. The date, the place, your age. Every person's name and relation to you.
+        2. The story of an hour and not of a year. Sounds, smells, light, hands.
+        3. One thing the reader will not recognise, explained in Sanskrit.
+        4. Where you have forgotten: **न स्मरामि**.
+        5. At the end, if you like, one sentence straight to the reader.
+
+        Then check:
+        - Did you name a feeling anywhere? Turn it into an action (E07).
+        - Is the hardest thing in the plainest sentence?
+        - Kalhaṇa's test: did you adorn? Did you take revenge?
+        - Have you read it aloud once?
+    exercise:
+      id: E15-12
+      kind: free_write
+      prompt: {hi: "बचपन का एक प्रसंग, दूर के पाठक के लिए: 15–25 वाक्य।", en: "One episode of your childhood for a distant reader: 15–25 sentences."}
+      skills: [write.memoir]

@@ -1,0 +1,223 @@
+id: E09
+steps:
+  - kind: explain
+    text:
+      hi: |
+        वाक्य सही हो, साफ़ हो, सुंदर भी हो, और फिर भी गलत लगे: शोक-सभा में मज़ाक, बच्चे से दफ़्तर की भाषा, अजनबी को “अरे”। कमी जिसकी है उसका नाम है **औचित्यम्** = उचित होना, जँचना। क्षेमेन्द्र ने इसी पर पूरी पुस्तक लिखी।
+
+        हर शब्द से तीन प्रश्न:
+
+        | प्रश्न | संस्कृत में |
+        |---|---|
+        | कौन बोल रहा है? | **कः वदति?** |
+        | किससे? | **कं प्रति?** |
+        | कहाँ, किस मौके पर? | **कस्मिन् प्रसङ्गे?** (**प्रसङ्गः** = मौका, संदर्भ) |
+
+        ### पुकारने के शब्द
+
+        **सम्बोधनम्** = पुकार; पहला ही शब्द रिश्ता तय कर देता है।
+
+        | किसे | सम्बोधन | फिर क्रिया |
+        |---|---|---|
+        | बच्चे को | **वत्स**, **वत्से** | **पठ**, **शृणु** |
+        | मित्र को | **सखे**, **मित्र** | **आगच्छ** |
+        | बड़े या अजनबी को | **श्रीमन्**, **मान्ये** | **आगच्छतु भवान्**, **शृणोतु भवती** |
+        | सभा को | **मान्याः सभ्याः** | **शृण्वन्तु भवन्तः** |
+
+        एक बार **भवान्** चुना तो पूरे लेख में वही, और क्रिया प्रथम पुरुष में।
+      en: |
+        A sentence can be correct, clear, even beautiful, and still feel wrong: a joke at a mourning, office language to a child, “hey” to a stranger. What is missing is **औचित्यम्** = fitness, being right for the place. Kṣemendra wrote a whole book on it.
+
+        Three questions for every word:
+
+        | Question | In Sanskrit |
+        |---|---|
+        | Who is speaking? | **कः वदति?** |
+        | To whom? | **कं प्रति?** |
+        | Where, on what occasion? | **कस्मिन् प्रसङ्गे?** (**प्रसङ्गः** = occasion, context) |
+
+        ### Words of address
+
+        **सम्बोधनम्** = address; the very first word settles the relationship.
+
+        | To whom | Address | Then the verb |
+        |---|---|---|
+        | a child | **वत्स**, **वत्से** | **पठ**, **शृणु** |
+        | a friend | **सखे**, **मित्र** | **आगच्छ** |
+        | an elder or a stranger | **श्रीमन्**, **मान्ये** | **आगच्छतु भवान्**, **शृणोतु भवती** |
+        | an assembly | **मान्याः सभ्याः** | **शृण्वन्तु भवन्तः** |
+
+        Once you have chosen **भवान्**, keep it through the whole piece, with the verb in the third person.
+  - kind: explain
+    text:
+      hi: |
+        ### एक ही खबर, चार मुँह
+
+        खबर: बारिश नहीं हुई।
+
+        - किसान: **मेघाः रिक्ताः गताः।** = बादल खाली निकल गए।
+        - बच्चा: **मम नौका न चलति।** = मेरी नाव नहीं चलती।
+        - समाचार: **अस्मिन् मासे वृष्टिः न अभवत्।**
+        - माँ: **कूपे जलम् अल्पम्।** = कुएँ में पानी कम है।
+
+        **मेघः** = बादल, **रिक्तः** = खाली, **कूपः** = कुआँ, **अल्पः** = थोड़ा।
+
+        ### सीमा
+
+        **मर्यादा** = सीमा।
+
+        - चित्र बोलने वाले की दुनिया से हो। बच्चा “संसार की नश्वरता” नहीं कहता।
+        - ताज़े दुख में उपदेश नहीं। **जातस्य हि ध्रुवो मृत्युः** (**ध्रुवः** = पक्का) सच है, पर पहले दिन वह ठंडा लगता है।
+        - बड़े अवसर पर शब्द छोटे रखिए। बड़ा मौका खुद बोलता है।
+        - छोटा-सा **च** भी: बेकार **च** बिना बुलाया मेहमान है।
+      en: |
+        ### One piece of news, four mouths
+
+        The news: it did not rain.
+
+        - A farmer: **मेघाः रिक्ताः गताः।** = The clouds went by empty.
+        - A child: **मम नौका न चलति।** = My boat will not go.
+        - The news bulletin: **अस्मिन् मासे वृष्टिः न अभवत्।**
+        - A mother: **कूपे जलम् अल्पम्।** = There is little water in the well.
+
+        **मेघः** = cloud, **रिक्तः** = empty, **कूपः** = well, **अल्पः** = little.
+
+        ### Bounds
+
+        **मर्यादा** = limit, bounds.
+
+        - Let the picture come from the speaker's own world. A child does not say “the transience of existence”.
+        - No sermon to fresh grief. **जातस्य हि ध्रुवो मृत्युः** (**ध्रुवः** = certain) is true, but on the first day it feels cold.
+        - On a great occasion keep the words small. The occasion speaks for itself.
+        - Even the little **च**: an idle **च** is a guest whom nobody invited.
+  - kind: read
+    text:
+      hi: |
+        मनु बोलने की मर्यादा दो पंक्तियों में रखते हैं। (**ब्रूयात्** = बोले, **अप्रियम्** = जो अच्छा न लगे, **अनृतम्** = झूठ, **सनातनः** = सदा का)
+
+        पहली पंक्ति अकेली पढ़ें तो लगता है कि मीठा झूठ चलेगा। दूसरी पंक्ति वह दरवाज़ा बंद करती है। दोनों को साथ रखिए: कड़वा सच बोलने से पहले **प्रसङ्गः** देखिए, पर मीठे झूठ का कोई प्रसंग नहीं।
+      en: |
+        Manu sets the bounds of speech in two lines. (**ब्रूयात्** = one should speak, **अप्रियम्** = unpleasant, **अनृतम्** = untruth, **सनातनः** = everlasting)
+
+        Read alone, the first line seems to allow a sweet lie. The second line shuts that door. Keep the two together: before a bitter truth look at the **प्रसङ्गः**, but for a sweet lie there is no occasion.
+    example:
+      text: "सत्यं ब्रूयात् प्रियं ब्रूयान्न ब्रूयात् सत्यमप्रियम्। प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः॥"
+      meaning: {hi: "सच बोले, प्रिय बोले; ऐसा सच न बोले जो अप्रिय हो। और प्रिय लगने वाला झूठ भी न बोले। यही सदा का धर्म है।", en: "One should speak the truth and speak what is pleasant; one should not speak an unpleasant truth. Nor should one speak a pleasant untruth. This is the everlasting law."}
+      source: {id: dcs, where: "Manusmṛti 4.138"}
+  - kind: exercise
+    exercise:
+      id: E09-1
+      kind: match
+      prompt: {hi: "वाक्य को बोलने वाले से जोड़िए। (**हस्ताक्षरम्** = दस्तखत, **चिरात्** = बहुत समय से)", en: "Match each sentence with its speaker. (**हस्ताक्षरम्** = signature, **चिरात्** = for a long time)"}
+      options: ["**वत्स, शनैः खाद।**|माँ · a mother", "**सखे, कुत्र आसीः? चिरात् न दृष्टः।**|पुराना मित्र · an old friend", "**मान्याः सभ्याः, श्रूयतां मम वचनम्।**|वक्ता · a public speaker", "**श्रीमन्, भवान् अत्र हस्ताक्षरं करोतु।**|दफ़्तर का कर्मचारी · an office clerk"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "पहला शब्द ही बता देता है।", en: "The first word already tells you."}]
+      skills: [style.aucitya, "word:samboDana.n"]
+  - kind: exercise
+    exercise:
+      id: E09-2
+      kind: choose
+      prompt: {hi: "मित्र के पिता कल चल बसे। पत्र का पहला वाक्य? (**समीपम्** = पास, **समाचारः** = यहाँ, ख़बर)", en: "Your friend's father died yesterday. What is the first sentence of your letter? (**समीपम्** = near, **समाचारः** = here, news)"}
+      options: ["**सखे, जातस्य हि ध्रुवो मृत्युः, अतः शोकं त्यज।**", "**सखे, अहं तव समीपम् आगच्छामि।**", "**श्रीमन्, भवतः पितुः मरणस्य समाचारः प्राप्तः।**"]
+      answers: ["1"]
+      hints: [{hi: "एक उपदेश है, एक दफ़्तर की चिट्ठी।", en: "One is a sermon, one an office letter."}]
+      skills: [style.aucitya, write.letter]
+  - kind: exercise
+    exercise:
+      id: E09-3
+      kind: type_form
+      prompt: {hi: "मित्र से कहते हैं **उपविश**। वही बात किसी बुज़ुर्ग से, **भवान्** के साथ।", en: "To a friend you say **उपविश**. Say the same to an elder, with **भवान्**."}
+      show: "उपविश → भवान् ___"
+      answers: ["उपविशतु", "भवान् उपविशतु"]
+      hints: [{hi: "प्रथम पुरुष की आज्ञा: **-तु**।", en: "The third-person command, in **-तु**."}]
+      skills: [use.bhavat, tense.lot.3.s, style.aucitya]
+  - kind: exercise
+    exercise:
+      id: E09-4
+      kind: fill
+      prompt: {hi: "मनु के अनुसार: प्रिय लगने वाला झूठ भी न बोले।", en: "After Manu: Nor should one speak a pleasant untruth."}
+      show: "प्रियम् अपि ___ न ब्रूयात्।"
+      answers: ["(अनृतम्/असत्यम्)"]
+      hints: [{hi: "“सच” वाले शब्द के आगे “न” वाला अ- या अन्- लगाइए।", en: "Put the negative a- or an- before a word for truth."}]
+      skills: [style.aucitya, tense.vidhilin]
+  - kind: exercise
+    exercise:
+      id: E09-5
+      kind: fix
+      prompt: {hi: "आदर आधे रास्ते में टूट गया। सुधारिए: आप कब आएँगे?", en: "The respect breaks off halfway. Repair: When will you come? (respectfully)"}
+      show: "भवान् कदा आगमिष्यसि?"
+      answers: ["(भवान्/भवती) कदा आगमिष्यति"]
+      hints: [{hi: "**भवान्** के साथ क्रिया किस पुरुष में रहती है?", en: "In which person does the verb stand with **भवान्**?"}]
+      skills: [use.bhavat, tense.lrt, style.aucitya]
+  - kind: exercise
+    exercise:
+      id: E09-6
+      kind: fix
+      prompt: {hi: "यह दफ़्तर की भाषा है, और सामने पाँच साल का बच्चा। सुधारिए: बेटा, पानी पियो।", en: "This is the language of an office, and the listener is a child of five. Repair: Dear, drink the water."}
+      show: "श्रीमन्, जलस्य पानं क्रियताम्।"
+      answers: ["(वत्स/वत्से/पुत्र/पुत्रि) जलं_पिब"]
+      hints: [{hi: "बच्चे का सम्बोधन, फिर दो शब्द।", en: "The address for a child, then two words."}]
+      skills: [style.aucitya, tense.lot.2.s, case.8.s]
+  - kind: exercise
+    exercise:
+      id: E09-7
+      kind: order
+      prompt: {hi: "किसान का वाक्य बनाइए: इस साल बादल खाली गए, कुएँ सूखे हैं। (**शुष्कः** = सूखा)", en: "Build the farmer's sentence: This year the clouds went by empty and the wells are dry. (**शुष्कः** = dry)"}
+      options: ["शुष्काः", "अस्मिन्", "रिक्ताः", "कूपाः", "वर्षे", "गताः", "मेघाः"]
+      answers: ["अस्मिन्_वर्षे मेघाः_रिक्ताः_गताः कूपाः_शुष्काः"]
+      hints: [{hi: "पहले समय, फिर दो छोटे वाक्य।", en: "First the time, then two short sentences."}]
+      skills: [style.aucitya, agree.ta, pron.idam]
+  - kind: exercise
+    exercise:
+      id: E09-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "राजा सभायाम् अवदत्, “विजयः अस्माकम्।” वृद्धा अवदत्, “मम पुत्रः कुत्र?”"
+      answers: ["hi:राजा ने सभा में कहा, “जीत हमारी है।” बूढ़ी स्त्री ने कहा, “मेरा बेटा कहाँ है?”", "en:The king said in the assembly, “The victory is ours.” An old woman said, “Where is my son?”", "en:In the court the king declared that victory was theirs. The old woman asked where her son was."]
+      hints: [{hi: "एक ही घटना, दो मुँह।", en: "One event, two mouths."}]
+      skills: [style.aucitya, syntax.iti]
+  - kind: exercise
+    exercise:
+      id: E09-9
+      kind: to_sanskrit
+      prompt: {hi: "बच्चे के मुँह से: आज चाँद मेरे साथ चलता है।", en: "In a child's words: Today the moon is walking with me."}
+      answers: ["अद्य (चन्द्रः/चन्द्रमाः) मया_सह (चलति/गच्छति)"]
+      hints: [{hi: "“मेरे साथ” में तृतीया।", en: "“With me” takes the instrumental."}]
+      skills: [govern.saha, style.aucitya]
+  - kind: exercise
+    exercise:
+      id: E09-10
+      kind: to_sanskrit
+      prompt: {hi: "बुज़ुर्ग स्त्री से, आदर के साथ: आप यहाँ बैठें, मैं पानी लाता/लाती हूँ।", en: "To an elderly woman, with respect: Please sit here; I shall bring water."}
+      answers: ["भवती अत्र उपविशतु । अहं जलम् (आनयामि/आनेष्यामि/आहरामि)"]
+      hints: [{hi: "**भवान्** का स्त्रीलिंग, और आज्ञा **-तु** में।", en: "The feminine of **भवान्**, and the command in **-तु**."}]
+      skills: [use.bhavat, tense.lot.3.s, style.aucitya]
+  - kind: write
+    text:
+      hi: |
+        एक ही घटना चुनिए जो आपके परिवार में हुई: शादी, बिजली का जाना, किसी का घर छोड़ना। उसे तीन लोगों के मुँह से कहिए, चार-चार वाक्यों में:
+
+        1. घर का सबसे छोटा।
+        2. सबसे बड़ा।
+        3. कोई जो बाहर से देख रहा है: पड़ोसी, डाकिया, बिल्ली।
+
+        फिर जाँचिए:
+        - नाम छिपाकर पढ़िए। बोलने वाला पहचाना जाता है?
+        - हर एक की उपमाएँ उसी की दुनिया की हैं?
+        - **त्वम्** और **भवान्** कहीं मिले तो नहीं?
+      en: |
+        Choose one event that happened in your family: a wedding, a power cut, someone leaving home. Tell it through three mouths, four sentences each:
+
+        1. The youngest in the house.
+        2. The eldest.
+        3. Someone who watches from outside: a neighbour, the postman, the cat.
+
+        Then check:
+        - Read it with the names hidden. Can one tell who speaks?
+        - Do each one's comparisons come from their own world?
+        - Have **त्वम्** and **भवान्** got mixed anywhere?
+    exercise:
+      id: E09-11
+      kind: free_write
+      prompt: {hi: "एक घटना, तीन मुँह, चार-चार वाक्य।", en: "One event, three mouths, four sentences each."}
+      skills: [style.aucitya]

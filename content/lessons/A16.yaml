@@ -1,0 +1,174 @@
+id: A16
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "कलम से लिखता हूँ।" काम जिस साधन से हो, उस पर तृतीया विभक्ति आती है।
+
+        | शब्द | से, के द्वारा | |
+        |---|---|---|
+        | **हस्तः** | **हस्तेन** | पुल्लिंग और नपुंसक: **-एन** |
+        | **जिह्वा** = जीभ | **जिह्वया** | स्त्रीलिंग: **-अया** |
+
+        - **बालकः हस्तेन खादति** = लड़का हाथ से खाता है
+        - **कलमेन लिखामि** = कलम से लिखता/लिखती हूँ
+
+        पाठ A12 का नियम यहाँ भी चलता है: र या ष के बाद न का ण। **पुत्रेण**, **पुष्पेण**।
+      en: |
+        "I write with a pen." The tool by which something is done takes the instrumental, the "third" case.
+
+        | Word | with, by | |
+        |---|---|---|
+        | **हस्तः** | **हस्तेन** | masculine and neuter: **-एन** |
+        | **जिह्वा** = tongue | **जिह्वया** | feminine: **-अया** |
+
+        - **बालकः हस्तेन खादति** = the boy eats with his hand
+        - **कलमेन लिखामि** = I write with a pen
+
+        The rule from lesson A12 holds here too: after r or ṣ, n becomes ṇ. **पुत्रेण**, **पुष्पेण**.
+  - kind: explain
+    text:
+      hi: |
+        ### किसके साथ
+        "के साथ" के लिए वही तृतीया, और उसके बाद **सह** = साथ:
+
+        **मित्रेण सह गच्छामि** = मित्र के साथ जाता/जाती हूँ।
+
+        हिन्दी के "मित्र के साथ" को देखकर ~~मित्रस्य सह~~ मत लिखिए।
+
+        | | |
+        |---|---|
+        | **मया सह** | मेरे साथ |
+        | **त्वया सह** | तुम्हारे साथ |
+        | **तेन सह**, **तया सह** | उसके साथ (पुरुष), उसके साथ (स्त्री) |
+        | **केन सह** | किसके साथ |
+
+        ### कैसे
+        ढंग बताने में भी यही रूप आता है: **स्नेहेन वदति** = स्नेह से बोलता है।
+
+        - **दण्डः** = डंडा, **लोकयानम्** = बस
+        - **परिश्रमः** = मेहनत, **स्नेहः** = स्नेह, प्यार
+        - **कर्णः** = कान
+        - **सिञ्चति** = सींचता है
+      en: |
+        ### In whose company
+        "Together with" takes the same case, followed by **सह** = with, together:
+
+        **मित्रेण सह गच्छामि** = I go with a friend.
+
+        Hindi uses its "of" word here. Do not copy it: ~~मित्रस्य सह~~ is wrong.
+
+        | | |
+        |---|---|
+        | **मया सह** | with me |
+        | **त्वया सह** | with you |
+        | **तेन सह**, **तया सह** | with him, with her |
+        | **केन सह** | with whom |
+
+        ### In what manner
+        The same form tells how something is done: **स्नेहेन वदति** = speaks with affection.
+
+        - **दण्डः** = stick, **लोकयानम्** = bus
+        - **परिश्रमः** = hard work, **स्नेहः** = affection
+        - **कर्णः** = ear
+        - **सिञ्चति** = waters, sprinkles
+  - {kind: example, example: {text: "कृषकः जलेन वृक्षान् सिञ्चति।", meaning: {hi: "किसान पानी से पेड़ों को सींचता है।", en: "The farmer waters the trees."}, composed: true}}
+  - {kind: example, example: {text: "अहं लोकयानेन कार्यालयं गच्छामि।", meaning: {hi: "मैं बस से दफ़्तर जाता/जाती हूँ।", en: "I go to the office by bus."}, composed: true}}
+  - {kind: example, example: {text: "सीता कन्यया सह उद्याने चलति।", meaning: {hi: "सीता बेटी के साथ बगीचे में टहलती है।", en: "Sītā walks in the park with her daughter."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A16-1
+      kind: type_form
+      prompt: {hi: "\"डंडे से\" लिखिए।", en: "Write \"with a stick\"."}
+      show: "दण्डः"
+      answers: ["दण्डेन"]
+      hints: [{hi: "**हस्तः** से जो बना, वही ढंग।", en: "Do as with **हस्तः**."}]
+      skills: [case.3.s, "word:daRqa.n"]
+  - kind: exercise
+    exercise:
+      id: A16-2
+      kind: type_form
+      prompt: {hi: "\"माला से\" लिखिए।", en: "Write \"with a garland\"."}
+      show: "माला"
+      answers: ["मालया"]
+      hints: [{hi: "**जिह्वा** का रूप देखिए: लंबा आ छोटा हो जाता है।", en: "Look at **जिह्वा**: the long ā becomes short."}]
+      skills: [case.3.s, "word:mAlA.n"]
+  - kind: exercise
+    exercise:
+      id: A16-3
+      kind: choose
+      prompt: {hi: "\"राम के साथ\" कौन-सा है?", en: "Which one means \"with Rāma\"?"}
+      options: ["**रामस्य सह**", "**रामेण सह**", "**सह रामः**"]
+      answers: ["1"]
+      hints: [{hi: "\"के\" पर मत जाइए। **सह** से पहले कौन-सी विभक्ति आती है?", en: "Which case stands before **सह**? It is not the one for \"of\"."}]
+      skills: [govern.saha, script.natva]
+  - kind: exercise
+    exercise:
+      id: A16-4
+      kind: match
+      prompt: {hi: "शब्दों को अर्थ से जोड़िए।", en: "Match the phrases with their meanings."}
+      options: ["**मया सह**|मेरे साथ · with me", "**त्वया सह**|तुम्हारे साथ · with you", "**तया सह**|उसके साथ (स्त्री) · with her", "**केन सह**|किसके साथ · with whom"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "\"म\" मेरे लिए, \"त्व\" तुम्हारे लिए।", en: "m for me, tv for you."}]
+      skills: [govern.saha, case.3.s]
+  - kind: exercise
+    exercise:
+      id: A16-5
+      kind: fill
+      prompt: {hi: "छात्र मेहनत से पढ़ता है।", en: "The student studies with hard work."}
+      show: "छात्रः ___ पठति।"
+      answers: ["परिश्रमेण"]
+      hints: [{hi: "शब्द में र है, इसलिए अंत के न पर ध्यान दीजिए।", en: "The word contains an r, so mind the n in the ending."}]
+      skills: [case.3.s, script.natva, "word:pariSrama.n"]
+  - kind: exercise
+    exercise:
+      id: A16-6
+      kind: fix
+      prompt: {hi: "हिन्दी का \"के\" चला आया। सुधारिए: वह (पुरुष) मित्र के साथ खेलता है।", en: "Hindi has crept in. Repair: He plays with a friend."}
+      show: "सः मित्रस्य सह क्रीडति।"
+      answers: ["सः मित्रेण_सह क्रीडति"]
+      hints: [{hi: "**मित्रम्** नपुंसक है, पर इस विभक्ति में पुल्लिंग जैसा ही चलता है।", en: "**मित्रम्** is neuter, but in this case it goes like a masculine."}]
+      skills: [govern.saha]
+  - kind: exercise
+    exercise:
+      id: A16-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: तुम किसके साथ बाज़ार जाते हो?", en: "Build the question: With whom do you go to the market?"}
+      options: ["गच्छसि", "सह", "आपणम्", "केन", "त्वम्"]
+      answers: ["त्वं केन_सह आपणं गच्छसि"]
+      hints: [{hi: "**सह** अपने शब्द के ठीक बाद।", en: "**सह** comes right after its word."}]
+      skills: [govern.saha, syntax.question]
+  - kind: exercise
+    exercise:
+      id: A16-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "जनकः स्नेहेन पुत्रस्य कर्णे वदति।"
+      answers: ["hi:पिता स्नेह से बेटे के कान में बोलता है", "hi:पिता प्यार से बेटे के कान में बोलते हैं", "hi:पिता स्नेह से पुत्र के कान में कहते हैं", "en:The father speaks with affection in his son's ear", "en:The father speaks lovingly in his son's ear"]
+      hints: [{hi: "तीन अंत देखिए: ढंग, मालिक, जगह।", en: "Look at three endings: manner, owner, place."}]
+      skills: [case.3.s, case.6.s, case.7.s]
+  - kind: exercise
+    exercise:
+      id: A16-9
+      kind: to_sanskrit
+      prompt: {hi: "मैं कलम से पत्र लिखता/लिखती हूँ।", en: "I write a letter with a pen."}
+      answers: ["[अहं] (कलमेन/लेखन्या) पत्रं लिखामि"]
+      hints: [{hi: "कलम साधन है, पत्र कर्म।", en: "The pen is the tool, the letter the object."}]
+      skills: [case.3.s, case.2.s]
+  - kind: exercise
+    exercise:
+      id: A16-10
+      kind: to_sanskrit
+      prompt: {hi: "क्या तुम मेरे साथ घर आते हो?", en: "Are you coming home with me?"}
+      answers: ["किं [त्वं] मया_सह गृहम् आगच्छसि", "अपि_[त्वं]_मया_सह_गृहम्_आगच्छसि"]
+      hints: [{hi: "\"घर\" लक्ष्य है। \"मेरे साथ\" ऊपर की तालिका में है।", en: "Home is the goal. \"With me\" is in the table above."}]
+      skills: [govern.saha, govern.gam, syntax.question]
+  - kind: write
+    text:
+      hi: "आप काम पर या बाज़ार कैसे और किसके साथ जाते हैं? घर में कौन-सा काम किस चीज़ से होता है?"
+      en: "How and with whom do you go to work or to the market? What do you do at home, and with what?"
+    exercise:
+      id: A16-11
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए। कम से कम दो में साधन और एक में **सह** हो।", en: "Write five sentences. Name a tool in at least two, and use **सह** in one."}
+      skills: [case.3.s, govern.saha, write.day]

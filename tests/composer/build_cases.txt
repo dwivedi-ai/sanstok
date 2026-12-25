@@ -1,0 +1,258 @@
+# source | request | the words expected, each as it stands alone
+# "~" before the words: the source has another order, which is free; only the forms are compared.
+# source "rule: X" = worked out by hand from that rule of the notes; anything else is an example printed there.
+
+# ---- the clauses of the engine review (notes 06, 07, 05), as far as one request can say them
+review: notes 07 §1, persons | pac.v1 agent=yuzmad.pron agent=devadatta.name | tvam devadattaH ca pacaTaH
+review: notes 07 §1, persons | pac.v1 agent=asmad.pron agent=devadatta.name | aham devadattaH ca pacAvaH
+review: notes 07 §1, persons | pac.v1 agent=yuzmad.pron agent=asmad.pron | tvam aham ca pacAvaH
+review: notes 07 §1, sum of numbers | pac.v1 agent=tad.pron*3 agent=asmad.pron | te aham ca pacAmaH
+review: notes 07 §1, or | pac.v1 agent=tad.pron*3 agent:or=rAma.name | te rAmaH vA pacati
+review: notes 07 §1, or | kf.v8 agent=tad.pron agent:or=yuzmad.pron*3 | saH yUyam vA kuruTa
+review: notes 07 §1, or | gam.v1 agent=asmad.pron agent:or=tad.pron | aham saH vA gacCati
+review: notes 07 §1, mixed gender | dfS.v1 krt:ta object=pitf.n object=mAtf.n | pitA mAtA ca dfzwO
+review: notes 07 §1, neuter in the group | dfS.v1 krt:ta object=rAma.name object=mitra.n | rAmaH mitram ca dfzwe
+review: notes 07 §1, predicate noun | as.v2 agent=rAma.name predicate=mitra.n of:predicate=asmad.pron | rAmaH mama mitram asti
+review: notes 06, passive | gam.v1 passive agent=devadatta.name place=grAma.n | devadattena grAmaH gamyate
+review: notes 06, impersonal | As.v2 impersonal agent=devadatta.name | devadattena Asyate
+kaumudi 2.3.18 | han.v2 krt:ta agent=rAma.name instrument=bARa.n object=vAlin.name | rAmeRa bARena vAlI hataH
+kashika 3.4.70 | kf.v8 krt:ta agent=Bavat.pron object=kawa.n | BavatA kawaH kftaH
+kashika 3.4.72 | gam.v1 krt:ta agent=devadatta.name place=grAma.n | devadattaH grAmam gataH
+kashika 3.4.72 | gam.v1 krt:ta passive agent=devadatta.name place=grAma.n | devadattena grAmaH gataH
+kashika 3.4.72 | gam.v1 krt:ta impersonal agent=devadatta.name | devadattena gatam
+review: notes 05 §1, -tavat | gam.v1 krt:tavat agent=devadatta.name place=grAma.n | devadattaH grAmam gatavAn
+kashika 3.4.70 | kf.v8 krt:tavya agent=Bavat.pron object=kawa.n | BavatA kawaH kartavyaH
+kashika 3.4.70 | As.v2 krt:tavya agent=Bavat.pron | BavatA Asitavyam
+review: notes 07 §1, instrumental predicate | BU.v1 krt:tavya agent=asmad.pron predicate=anucara.n | mayA anucareRa Bavitavyam
+review: notes 06, two objects | duh.v2 agent=gopAla.n source=go.n object=dugDa.n | gopAlaH gAm dugDam dogDi
+review: notes 06, two objects, passive | duh.v2 passive agent=gopAla.n source=go.n object=dugDa.n | gopAlena gOH dugDam duhyate
+kashika 1.4.52 | gam.v1:causative agent=rAma.name causee=mARavaka.n place=grAma.n | rAmaH mARavakam grAmam gamayati
+kale §809 | kf.v8:causative agent=rAma.name causee=Bftya.n object=kawa.n | rAmaH Bftyena kawam kArayati
+kashika 1.4.25 | BI.v3 agent=tad.pron source=cora.n*3 | saH coreByaH biBeti
+kashika 1.4.33 | ruc.v1 recipient=devadatta.name agent=modaka.n | devadattAya modakaH rocate
+kaumudi 2.3.19 | A-gam.v1 agent=pitf.n companion=putra.n+saha.ind | ~ putreRa saha pitA AgacCati
+review: notes 07 §1, twenty | krIq.v1 agent=bAlaka.n+viMSati.num | viMSatiH bAlakAH krIqanti
+rule: agree.numeral, twenty, instrumental (the notes have viMSatyA purEH) | BUz.v10 instrument=puzpa.n+viMSati.num agent=tad.pron object=gfha.n | saH viMSatyA puzpEH gfham BUzayati
+review: notes 07 §1, three | gam.v1 agent=bAlikA.n+tri.num | tisraH bAlikAH gacCanti
+rule: agree.numeral, lakh (the notes have gavAM lakzam) | dfS.v1 agent=asmad.pron object=go.n+lakza.num | aham gavAm lakzam paSyAmi
+review: notes 04, prohibition | gam.v1 lot p2 not | mA gamaH
+review: notes 07 §4, sma | vas.v1 agent=tad.pron +sma.ind | saH vasati sma
+review: notes 07 §4, question | gam.v1 agent=tad.pron ask | kim saH gacCati
+review: notes 07 §3, nobody | gam.v1 agent=kim.pron+api.ind not | kaH api na gacCati
+
+# ---- which case: examples of the grammarians (notes 06)
+kashika 2.3.12 | gam.v1 place=grAma.n | grAmam gacCati
+kashika 2.3.12 | gam.v1 place=grAma.n@4 | grAmAya gacCati
+kashika 1.4.24 | A-gam.v1 source=grAma.n | grAmAt AgacCati
+speijer §43 | anu-gam.v1 object=go.n | gAm anugacCati
+kashika 1.4.24 | ava-ruh.v1 source=parvata.n | parvatAt avarohati
+kashika 1.4.46 | aDi-sTA.v1 place=grAma.n | grAmam aDitizWati
+kashika 1.4.46 | aDi-As.v2 place=parvata.n | parvatam aDyAste
+kashika 1.4.46 | aDi-SI.v2 place=grAma.n | grAmam aDiSete
+kashika 1.4.45 | As.v2 place=kawa.n | kawe Aste
+kashika 1.4.31 | pra-BU.v1 agent=gaNgA.name source=himavat.name | ~ himavataH gaNgA praBavati
+kashika 1.4.30 | jan.v4 agent=vfScika.n source=gomaya.n | ~ gomayAt vfScikaH jAyate
+kashika 1.4.32 | dA.v3 recipient=upADyAya.n object=go.n | upADyAyAya gAm dadAti
+kashika 1.4.43 | div.v4 instrument=akza.n*3 | akzEH dIvyati
+rule: 1.4.51 (the source has brUte) | brU.v2 object=mARavaka.n content=Darma.n | mARavakam Darmam bravIti
+kashika 1.4.51 | pracC.v6 object=mARavaka.n content=paTin.n | mARavakam panTAnam pfcCati
+kashika 1.4.29 | aDi-i.v2 source=upADyAya.n | upADyAyAt aDIte
+rule: 1.4.34 (the source has Sapate) | Sap.v1 recipient=devadatta.name | devadattAya Sapati
+kashika 1.4.36 | spfh.v10 recipient=puzpa.n*3 | puzpeByaH spfhayati
+kale §874 | snih.v4 agent=pitf.n other=putra.n | ~ pitA putre snihyati
+kashika 1.4.37 | kruD.v4 recipient=devadatta.name | devadattAya kruDyati
+kashika 1.4.25 | BI.v3 source=cora.n*3 | coreByaH biBeti
+kashika 1.4.25 | rakz.v1 source=cora.n*3 | coreByaH rakzati
+kashika 1.4.24 | vi-ram.v1 source=aDarma.n | aDarmAt viramati
+kashika 1.4.26 | parA-ji.v1 object=Satru.n*3 | SatrUn parAjayate
+kashika 1.4.26 | parA-ji.v1 source=aDyayana.n | aDyayanAt parAjayate
+kaumudi 1.4.28 | ni-lI.v4 agent=kfzRa.name source=mAtf.n | ~ mAtuH nilIyate kfzRaH
+rule: case.2 | han.v2 agent=vIra.n object=siMha.n | vIraH siMham hanti
+kashika 1.4.51 | duh.v2 source=go.n object=payas.n | gAm payaH dogDi
+kaumudi 1.4.51 | nI.v1 object=ajA.n place=grAma.n | ~ grAmam ajAm nayati
+kashika 1.4.49 | kf.v8 object=kawa.n | kawam karoti
+kashika 1.4.50 | dfS.v1 object=cora.n*3 | corAn paSyati
+kashika 1.4.50 | Bakz.v10 object=viza.n | vizam Bakzayati
+kashika 1.4.42 | lU.v9 instrument=dAtra.n | dAtreRa lunAti
+kaumudi 1.4.44 | Baj.v1 object=hari.name recipient=mukti.n | ~ muktaye harim Bajati
+apte §48 | cur.v10 agent=rAma.name object=Dana.n | rAmaH Danam corayati
+kaumudi 2.3.2 | sev.v1 passive object=hari.name | hariH sevyate
+kashika 2.3.16 | namas-kf.v8 object=deva.n*3 | devAn namaskaroti
+
+# ---- having someone do it (notes 06, 1.4.52-53)
+kashika 1.4.52 | As.v2:causative causee=devadatta.name | devadattam Asayati
+kashika 1.4.52 | pac.v1:causative causee=devadatta.name object=odana.n | devadattena odanam pAcayati
+kashika 1.4.52 | aDi-i.v2:causative causee=mARavaka.n object=veda.n | mARavakam vedam aDyApayati
+kashika 1.4.52 | Buj.v7:causative causee=mARavaka.n object=odana.n | mARavakam odanam Bojayati
+kashika 1.4.52 | buD.v4:causative causee=mARavaka.n object=Darma.n | mARavakam Darmam boDayati
+scl_guidelines | pA.v1:causative agent=mAtf.n causee=bAla.n object=kzIra.n | mAtA bAlam kzIram pAyayati
+kaumudi 1.4.52 | KAd.v1:causative causee=bAlaka.n object=anna.n | bAlakena annam KAdayati
+apte §47 | gam.v1:causative passive causee=rAma.name place=grAma.n | rAmaH grAmam gamyate
+kale §810 | kf.v8:causative passive causee=Bftya.n object=kawa.n | BftyaH kawam kAryate
+rule: 1.4.52 | paW.v1:causative agent=guru.n causee=Sizya.n object=veda.n | guruH Sizyam vedam pAWayati
+rule: 1.4.52 | svap.v2:causative agent=mAtf.n causee=SiSu.n | mAtA SiSum svApayati
+rule: 1.4.52 | sTA.v1:causative agent=nara.n causee=aSva.n | naraH aSvam sTApayati
+rule: 1.4.52 vArttika dfS | dfS.v1:causative agent=guru.n causee=Sizya.n object=sUrya.n | guruH SizyAya sUryam darSayati
+rule: 1.4.53 | kf.v8:causative agent=guru.n causee=Sizya.n object=kArya.n lan | guruH SizyeRa kAryam akArayat
+rule: 1.4.52 | gam.v1:causative agent=pitf.n causee=putra.n place=vidyAlaya.n lrt | pitA putram vidyAlayam gamayizyati
+
+# ---- plain sentences: subject, object, receiver, means, place, from where
+rule: agree.verb-subject | paW.v1 agent=bAlaka.n object=pustaka.n | bAlakaH pustakam paWati
+rule: agree.verb-subject, dual | paW.v1 agent=bAlaka.n*2 object=pustaka.n | bAlakO pustakam paWataH
+rule: agree.verb-subject, plural | paW.v1 agent=bAlaka.n*3 object=pustaka.n*3 | bAlakAH pustakAni paWanti
+rule: case.2 | KAd.v1 agent=bAlikA.n object=Pala.n*3 | bAlikA PalAni KAdati
+rule: case.2 | pA.v1 agent=aSva.n object=jala.n | aSvaH jalam pibati
+rule: case.4 | dA.v3 agent=bAlaka.n recipient=mitra.n object=pustaka.n | bAlakaH mitrAya pustakam dadAti
+rule: case.4 | dA.v3 agent=mAtf.n recipient=putra.n object=dugDa.n lan | mAtA putrAya dugDam adadAt
+rule: case.3 | liK.v6 agent=CAtra.n instrument=leKanI.n object=patra.n | CAtraH leKanyA patram liKati
+rule: case.5 | pat.v1 agent=Pala.n source=vfkza.n | Palam vfkzAt patati
+rule: case.7 | vas.v1 agent=muni.n place=vana.n | muniH vane vasati
+rule: case.7 | krIq.v1 agent=bAlaka.n*3 place=udyAna.n | bAlakAH udyAne krIqanti
+rule: case.6 | paW.v1 agent=putra.n of:agent=asmad.pron object=pustaka.n | mama putraH pustakam paWati
+rule: case.6 | dfS.v1 agent=asmad.pron object=putra.n of:object=rAjan.n | aham rAjYaH putram paSyAmi
+rule: case.6 | nam.v1 agent=Sizya.n object=pAda.n*2 of:object=guru.n | SizyaH guroH pAdO namati
+rule: 2.3.19 | gam.v1 agent=rAma.name companion=sItA.name place=vana.n | rAmaH sItayA saha vanam gacCati
+rule: 2.3.19 | krIq.v1 agent=bAlaka.n companion=mitra.n*3 | bAlakaH mitrEH saha krIqati
+speijer §60 | sam-gam.v1 agent=ratna.n companion=ratna.n | ratnam ratnena saMgacCate
+rule: 2.3.32 | gam.v1 agent=rAma.name place=vana.n companion=sItA.name+vinA.ind | rAmaH sItayA vinA vanam gacCati
+rule: 2.3.8 | gam.v1 agent=bAlaka.n place=gfha.n+prati.ind | bAlakaH gfham prati gacCati
+rule: 2.3.5 | paW.v1 agent=CAtra.n time=mAsa.n@2 object=vyAkaraRa.n | mAsam CAtraH vyAkaraRam paWati
+rule: 2.3.64 | svap.v2 agent=nara.n time=rAtri.n | rAtrO naraH svapiti
+rule: 1.4.32 | kaT.v10 agent=mAtf.n recipient=bAlaka.n object=kaTA.n | mAtA bAlakAya kaTAm kaTayati
+rule: order.object | dA.v3 agent=nfpa.n recipient=kavi.n object=Dana.n lrt | nfpaH kavaye Danam dAsyati
+
+# ---- time and command
+rule: tense.past | gam.v1 agent=bAlaka.n place=vana.n lan | bAlakaH vanam agacCat
+rule: tense.past | KAd.v1 agent=bAlaka.n*3 object=Pala.n*3 lan | bAlakAH PalAni aKAdan
+rule: tense.past | as.v2 agent=nfpa.n lan place=nagara.n | nagare nfpaH AsIt
+rule: tense.future | gam.v1 agent=asmad.pron place=gfha.n lrt | aham gfham gamizyAmi
+rule: tense.future | paW.v1 agent=asmad.pron*3 lrt | vayam paWizyAmaH
+rule: tense.command | gam.v1 lot p2 place=gfha.n | gfham gacCa
+rule: tense.command | paW.v1 lot agent=yuzmad.pron*3 object=pustaka.n | yUyam pustakam paWata
+rule: tense.command | A-gam.v1 lot agent=Bavat.pron | BavAn AgacCatu
+rule: tense.should | vad.v1 vidhilin agent=nara.n object=satya.n | naraH satyam vadet
+rule: tense.should | paW.v1 vidhilin agent=CAtra.n*3 | CAtrAH paWeyuH
+rule: tense.past | paW.v1 p1 lan object=pustaka.n | pustakam apaWam
+rule: agree.verb-subject | dfS.v1 p2 object=candra.n | candram paSyasi
+
+# ---- the past in -ta and -tavat
+rule: voice.tavat | paW.v1 krt:tavat agent=bAlikA.n object=pustaka.n | bAlikA pustakam paWitavatI
+rule: voice.tavat | paW.v1 krt:tavat agent=bAlaka.n*3 object=pustaka.n | bAlakAH pustakam paWitavantaH
+rule: voice.tavat | pat.v1 krt:tavat agent=Pala.n | Palam patitavat
+rule: voice.tavat, person | gam.v1 krt:tavat p1 place=vana.n | aham vanam gatavAn
+rule: voice.tavat, person | gam.v1 krt:tavat agent:f=asmad.pron place=vana.n | aham vanam gatavatI
+rule: voice.ta | gam.v1 krt:ta agent=sItA.name place=vana.n | sItA vanam gatA
+rule: voice.ta | A-gam.v1 krt:ta agent=atiTi.n | atiTiH AgataH
+rule: voice.ta | svap.v2 krt:ta agent=bAlaka.n | bAlakaH suptaH
+rule: voice.ta | jan.v4 krt:ta agent=putra.n | putraH jAtaH
+rule: voice.ta | pra-viS.v6 krt:ta agent=nfpa.n place=nagara.n | nfpaH nagaram pravizwaH
+rule: voice.ta | pra-Ap.v5 krt:ta agent=rAma.name object=vana.n | rAmaH vanam prAptaH
+rule: voice.ta, passive | paW.v1 krt:ta agent=bAlaka.n object=pustaka.n | bAlakena pustakam paWitam
+rule: voice.ta, passive | liK.v6 krt:ta agent=asmad.pron object=patra.n*3 | mayA patrARi liKitAni
+rule: voice.ta, passive | dfS.v1 krt:ta agent=rAma.name object=nadI.n | rAmeRa nadI dfzwA
+rule: voice.ta, passive | dA.v3 krt:ta agent=nfpa.n recipient=kavi.n object=Dana.n | nfpeRa kavaye Danam dattam
+rule: voice.ta, passive | Buj.v7 krt:ta agent=yuzmad.pron object=odana.n | tvayA odanaH BuktaH
+rule: voice.ta with AsIt | gam.v1 krt:ta agent=tad.pron lan | saH gataH AsIt
+rule: voice.ta with AsIt | kf.v8 krt:tavat agent=asmad.pron object=kArya.n lan | aham kAryam kftavAn Asam
+rule: voice.ta not | gam.v1 krt:ta agent=tad.pron not | saH na gataH
+
+# ---- must be done
+rule: voice.gerundive | gam.v1 krt:tavya agent=asmad.pron | mayA gantavyam
+rule: voice.gerundive | paW.v1 krt:tavya agent=CAtra.n object=granTa.n | CAtreRa granTaH paWitavyaH
+rule: voice.gerundive | paW.v1 krt:aniya object=kaTA.n | kaTA paWanIyA
+rule: voice.gerundive | dA.v3 krt:tavya agent=yuzmad.pron recipient=mitra.n object=Pala.n*3 | tvayA mitrAya PalAni dAtavyAni
+rule: voice.gerundive not | kf.v8 krt:tavya not agent=asmad.pron object=pApa.n | mayA pApam na kartavyam
+
+# ---- passive and impersonal
+rule: voice.passive | paW.v1 passive agent=bAlaka.n object=pustaka.n | bAlakena pustakam paWyate
+rule: voice.passive | paW.v1 passive agent=bAlaka.n object=pustaka.n*3 | bAlakena pustakAni paWyante
+rule: voice.passive | dfS.v1 passive agent=nara.n object=asmad.pron | nareRa aham dfSye
+rule: voice.passive | dfS.v1 passive agent=asmad.pron object=yuzmad.pron | mayA tvam dfSyase
+rule: voice.passive | kf.v8 passive object=kArya.n lan agent=Bftya.n | Bftyena kAryam akriyata
+rule: voice.passive | pA.v1 passive agent=aSva.n*3 object=jala.n | aSvEH jalam pIyate
+rule: voice.passive | dA.v3 passive agent=rAma.name recipient=bAlaka.n object=Pala.n | rAmeRa bAlakAya Palam dIyate
+rule: voice.passive, two objects | pracC.v6 passive agent=Sizya.n object=guru.n content=praSna.n | SizyeRa guruH praSnam pfcCyate
+rule: voice.passive | Sru.v1 passive agent=jana.n*3 object=kaTA.n | janEH kaTA SrUyate
+rule: voice.impersonal | svap.v2 impersonal agent=bAlaka.n | bAlakena supyate
+rule: voice.impersonal | has.v1 impersonal agent=bAlikA.n*3 | bAlikABiH hasyate
+rule: voice.impersonal | sTA.v1 impersonal agent=asmad.pron | mayA sTIyate
+rule: voice.passive command | paW.v1 passive lot object=pustaka.n | pustakam paWyatAm
+
+# ---- adjectives, pronouns, numerals
+rule: agree.adj-noun | KAd.v1 agent=bAlaka.n object=Pala.n+maDura.adj | bAlakaH maDuram Palam KAdati
+rule: agree.adj-noun | gE.v1 agent=bAlikA.n+sundara.adj object=gIta.n | sundarI bAlikA gItam gAyati
+rule: agree.adj-noun | gam.v1 agent=nara.n+mahat.adj*3 | mahAntaH narAH gacCanti
+rule: agree.adj-noun | vas.v1 agent=muni.n place=vana.n+mahat.adj | muniH mahati vane vasati
+rule: agree.adj-noun | dA.v3 recipient=nara.n+vfdDa.adj object=anna.n agent=asmad.pron | aham vfdDAya narAya annam dadAmi
+rule: agree.adj-noun, pronoun | paW.v1 agent=bAlaka.n+tad.pron object=pustaka.n+etad.pron | saH bAlakaH etat pustakam paWati
+rule: agree.adj-noun, pronoun | gam.v1 agent=bAlikA.n+tad.pron*3 | tAH bAlikAH gacCanti
+rule: agree.adj-noun, pronoun | dfS.v1 agent=asmad.pron object=nadI.n+tad.pron | aham tAm nadIm paSyAmi
+rule: agree.adj-noun, pronoun | krIq.v1 agent=bAlaka.n+sarva.pron*3 | sarve bAlakAH krIqanti
+rule: agree.adj-noun, pronoun | dA.v3 agent=guru.n recipient=bAlikA.n+tad.pron object=mAlA.n | guruH tasyE bAlikAyE mAlAm dadAti
+rule: order of attributes, apte §405 | dfS.v1 agent=asmad.pron object=pustaka.n+sundara.adj+tri.num+tad.pron of:object=guru.n | aham tAni guroH trIRi sundarARi pustakAni paSyAmi
+rule: agree.numeral, two | gam.v1 agent=bAlaka.n+dvi.num | dvO bAlakO gacCataH
+rule: agree.numeral, two, feminine | gam.v1 agent=bAlikA.n+dvi.num | dve bAlike gacCataH
+rule: agree.numeral, one | dfS.v1 agent=asmad.pron object=siMha.n+eka.num | aham ekam siMham paSyAmi
+rule: agree.numeral, one, feminine | dfS.v1 agent=asmad.pron object=nadI.n+eka.num | aham ekAm nadIm paSyAmi
+rule: agree.numeral, three | KAd.v1 agent=bAlaka.n object=Pala.n+tri.num | bAlakaH trIRi PalAni KAdati
+rule: agree.numeral, four | as.v2 agent=veda.n+catur.num | catvAraH vedAH santi
+rule: agree.numeral, five | gam.v1 agent=nara.n+paYcan.num | paYca narAH gacCanti
+rule: agree.numeral, five, instrumental | KAd.v1 passive agent=nara.n+paYcan.num object=Pala.n | paYcaBiH narEH Palam KAdyate
+rule: agree.numeral, twenty, object | dfS.v1 agent=nfpa.n object=aSva.n+viMSati.num | nfpaH viMSatim aSvAn paSyati
+rule: agree.numeral, hundred | dA.v3 agent=nfpa.n object=go.n+Sata.num recipient=kavi.n | nfpaH kavaye Satam gAH dadAti
+
+# ---- being, having, describing
+rule: be.copula | as.v2 agent=asmad.pron predicate=CAtra.n | aham CAtraH asmi
+rule: be.copula | as.v2 agent=tad.pron*3 predicate=CAtra.n | te CAtrAH santi
+rule: be.copula | as.v2 agent:f=tad.pron predicate=bAlikA.n | sA bAlikA asti
+rule: be.copula | as.v2 agent=Pala.n predicate=maDura.adj | Palam maDuram asti
+rule: be.copula | as.v2 agent=nadI.n predicate=dIrGa.adj lan | nadI dIrGA AsIt
+rule: be.copula | BU.v1 agent=bAlaka.n predicate=paRqita.n lrt | bAlakaH paRqitaH Bavizyati
+rule: be.copula | as.v2 agent=veda.n*3 predicate=pramARa.n | vedAH pramARam santi
+rule: be.copula not | as.v2 not agent=tad.pron predicate=cora.n | saH coraH na asti
+rule: be.have | as.v2 relation=asmad.pron agent=pustaka.n | mama pustakam asti
+rule: be.have | as.v2 relation=nfpa.n agent=putra.n+dvi.num | nfpasya dvO putrO staH
+rule: be.have not | as.v2 not relation=asmad.pron agent=Dana.n | mama Danam na asti
+rule: order.existential | as.v2 place=vana.n agent=siMha.n | vane siMhaH asti
+rule: order.existential | as.v2 place=nagara.n agent=nfpa.n lan | nagare nfpaH AsIt
+rule: agree.mixed-gender | as.v2 agent=pitf.n agent=mAtf.n predicate=prasanna.adj | pitA mAtA ca prasannO staH
+rule: agree.and | gam.v1 agent=rAma.name agent=sItA.name agent=lakzmaRa.name place=vana.n | rAmaH sItA lakzmaRaH ca vanam gacCanti
+rule: agree.and, tavat | gam.v1 krt:tavat agent=rAma.name agent=sItA.name | rAmaH sItA ca gatavantO
+rule: agree.bhavat | gam.v1 agent=Bavat.pron place=gfha.n | BavAn gfham gacCati
+rule: agree.bhavat | gam.v1 agent:f=Bavat.pron place=gfha.n | BavatI gfham gacCati
+
+# ---- not and don't
+rule: neg.na | gam.v1 not agent=bAlaka.n place=vana.n | bAlakaH vanam na gacCati
+rule: neg.na | vad.v1 not vidhilin agent=nara.n object=asatya.n | naraH asatyam na vadet
+rule: neg.ma | kf.v8 lot p2 not object=Soka.n | Sokam mA kArzIH
+rule: neg.ma | BU.v1 lot agent=yuzmad.pron not predicate=mUrKa.n | tvam mUrKaH mA BUH
+rule: neg.ma | gam.v1 lot not agent=Bavat.pron | BavAn mA gamat
+
+# ---- questions
+rule: q.wh | gam.v1 agent=kim.pron | kaH gacCati
+rule: q.wh | gam.v1 agent:f=kim.pron | kA gacCati
+rule: q.wh | KAd.v1 agent=bAlaka.n object=kim.pron | kim bAlakaH KAdati
+rule: q.wh | dfS.v1 agent=yuzmad.pron object:m=kim.pron | kam tvam paSyasi
+rule: q.wh | dA.v3 agent=yuzmad.pron object=pustaka.n recipient=kim.pron | kasmE tvam pustakam dadAsi
+rule: q.wh | gam.v1 agent=yuzmad.pron +kutra.ind | kutra tvam gacCasi
+rule: q.wh | A-gam.v1 agent=pitf.n +kadA.ind lrt | kadA pitA Agamizyati
+rule: q.wh, adjective | paW.v1 agent=bAlaka.n+kim.pron | kaH bAlakaH paWati
+rule: q.yes-no | paW.v1 agent=yuzmad.pron object=pustaka.n ask | kim tvam pustakam paWasi
+rule: q.yes-no, api | paW.v1 agent=yuzmad.pron ask +api.ind | api tvam paWasi
+
+# ---- little words and where they stand
+rule: order.adverb-time | gam.v1 agent=asmad.pron place=gfha.n +adya.ind | adya aham gfham gacCAmi
+rule: order.adverb-time | gam.v1 agent=asmad.pron place=gfha.n +Svas.ind lrt | SvaH aham gfham gamizyAmi
+rule: order.manner | DAv.v1 agent=aSva.n +SIGram.ind | aSvaH SIGram DAvati
+rule: order.manner not | vad.v1 not agent=bAlaka.n +uccEs.ind | bAlakaH uccEH na vadati
+rule: order.connective | gam.v1 agent=tad.pron +kintu.ind not | kintu saH na gacCati
+rule: order.enclitic | paW.v1 agent=bAlaka.n +tu.ind | bAlakaH tu paWati
+rule: order.vocative | A-gam.v1 lot p2 address=bAlaka.n +atra.ind | bAlaka atra AgacCa
+rule: order.vocative | paW.v1 lot p2 address=sItA.name object=pustaka.n | sIte pustakam paWa
+rule: api after its word | paW.v1 agent=bAlikA.n+api.ind | bAlikA api paWati
+rule: eva after its word | dfS.v1 agent=asmad.pron object=rAma.name+eva.ind | aham rAmam eva paSyAmi
+rule: adverb from adjective, notes 05 §9 | gE.v1 agent=bAlikA.n +maDura.adj | bAlikA maDuram gAyati
+rule: 1.3.23 only for "reveals himself" | sTA.v1 agent=rAjan.n | rAjA tizWati
+rule: 1.3.23 only for "reveals himself" | sTA.v1 agent=rAjan.n lit | rAjA tasTO
+rule: 2.3.18; jAnIte 2.3.51 is another meaning | jYA.v9 agent=rAjan.n | rAjA jAnAti
+rule: 2.3.18; jAnIte 2.3.51 is another meaning | jYA.v9 agent=tad.pron instrument=manas.n | saH manasA jAnAti

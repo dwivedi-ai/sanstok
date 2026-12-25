@@ -1,0 +1,2560 @@
+about: {hi: 'छोटे शब्द: कहाँ, कब, कैसे, और, लेकिन', en: 'Little words: where, when, how, and, but'}
+entries:
+
+- id: na.ind
+  lemma: na
+  pos: ind
+  level: 1
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: na.ind#1
+      hi: नहीं, न
+      en: not, no
+      usage: classical
+      examples:
+        - {sa: aham na jAnAmi, hi: मैं नहीं जानता।, en: I do not know., composed: true}
+      source: {id: vaidya, where: 'na, p. 365'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mA.ind
+  lemma: mA
+  pos: ind
+  level: 1
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mA.ind#1
+      hi: मत, न (मना करने के लिए)
+      en: do not (in prohibitions)
+      usage: classical
+      note: {hi: 'आज्ञार्थ के साथ आम है; पुराना ढंग मा + लुङ् (बिना अ-) है: मा गमः।', en: 'Common with the imperative; the older way is mā with the aorist without its a-: mā gamaḥ.'}
+      examples:
+        - {sa: mA gacCa, hi: मत जाओ।, en: Do not go., composed: true}
+      source: {id: vaidya, where: 'mA, p. 565'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ca.ind
+  lemma: ca
+  pos: ind
+  level: 1
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ca.ind#1
+      hi: और
+      en: and
+      usage: classical
+      note: {hi: 'दूसरे शब्द के बाद आता है, बीच में नहीं; वाक्य के शुरू में कभी नहीं।', en: 'It comes after the second word, not between the two, and never begins a sentence.'}
+      examples:
+        - {sa: rAmaH lakzmaRaH ca vanam gacCataH, hi: राम और लक्ष्मण वन जाते हैं।, en: Rama and Lakshmana go to the forest., composed: true}
+      source: {id: vaidya, where: 'ca, p. 261'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vA.ind
+  lemma: vA
+  pos: ind
+  level: 1
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vA.ind#1
+      hi: या
+      en: or
+      usage: classical
+      note: {hi: शब्द के बाद आता है।, en: It follows its word.}
+      examples:
+        - {sa: Palam vA jalam vA dehi, hi: फल या पानी दो।, en: Give me fruit or water., composed: true}
+      source: {id: vaidya, where: 'vA, p. 649'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vA.ind#2
+      hi: क्या (हाँ-ना वाले सवाल में, आज की बोलचाल)
+      en: marks a yes-no question in modern speech
+      usage: classical
+      source: {id: notes-modern, where: §5}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aTavA.ind
+  lemma: aTavA
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: aTavA.ind#1
+      hi: या, अथवा
+      en: or, or rather
+      usage: classical
+      source: {id: dcs_lookup, where: '7472'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: api.ind
+  lemma: api
+  pos: ind
+  level: 1
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: api.ind#1
+      hi: भी
+      en: also, too
+      usage: classical
+      note: {hi: 'जिस शब्द पर ज़ोर हो, उसके बाद।', en: It follows the word it stresses.}
+      examples:
+        - {sa: aham api gacCAmi, hi: मैं भी जाता हूँ।, en: I am going too., composed: true}
+      source: {id: vaidya, where: 'api, p. 41'}
+      hi_by: sanstok
+      reviewed: false
+    - id: api.ind#2
+      hi: चाहे, फिर भी
+      en: even, although
+      usage: classical
+      source: {id: vaidya, where: 'api, p. 41'}
+      hi_by: sanstok
+      reviewed: false
+    - id: api.ind#3
+      hi: क्या (वाक्य के शुरू में सवाल)
+      en: begins a yes-no question
+      usage: classical
+      source: {id: vaidya, where: 'api, p. 41'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: eva.ind
+  lemma: eva
+  pos: ind
+  level: 1
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: eva.ind#1
+      hi: ही
+      en: only, just, indeed
+      usage: classical
+      note: {hi: 'जिस शब्द पर ज़ोर हो, उसके ठीक बाद।', en: It comes right after the word it stresses.}
+      examples:
+        - {sa: satyam eva jayate, hi: सच की ही जीत होती है।, en: Truth alone triumphs., composed: false, source: {id: notes-idioms, where: Muṇḍakopaniṣad 3.1.6}}
+      source: {id: vaidya, where: 'eva, p. 154'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: iva.ind
+  lemma: iva
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: iva.ind#1
+      hi: जैसा, की तरह
+      en: like, as
+      usage: classical
+      note: {hi: उपमान के बाद; दोनों शब्द एक ही विभक्ति में।, en: It follows the thing compared to; both words are in the same case.}
+      examples:
+        - {sa: muKam candraH iva, hi: चाँद जैसा चेहरा।, en: A face like the moon., composed: true}
+      source: {id: vaidya, where: 'iva, p. 118'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: iti.ind
+  lemma: iti
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: iti.ind#1
+      hi: ऐसा, यह (कही बात के अंत में)
+      en: thus, so (closes a quotation)
+      usage: classical
+      note: {hi: 'हिंदी "कि" की जगह: कही बात पहले, फिर इति।', en: 'It does the work of Hindi "ki", but after the words quoted.'}
+      examples:
+        - {sa: saH gacCAmi iti vadati, hi: वह कहता है कि मैं जाता हूँ।, en: 'He says, "I am going."', composed: true}
+      source: {id: vaidya, where: 'iti, p. 117'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tu.ind
+  lemma: tu
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tu.ind#1
+      hi: लेकिन, तो
+      en: but, on the other hand
+      usage: classical
+      note: {hi: वाक्य के शुरू में कभी नहीं; पहले शब्द के बाद।, en: Never first in the sentence; it follows the first word.}
+      examples:
+        - {sa: aham gacCAmi saH tu na gacCati, hi: 'मैं जाता हूँ, वह तो नहीं जाता।', en: 'I am going, but he is not.', composed: true}
+      source: {id: vaidya, where: 'tu, p. 311'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kintu.ind
+  lemma: kintu
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: kintu.ind#1
+      hi: लेकिन, किंतु
+      en: but, however
+      usage: classical
+      source: {id: vaidya, where: 'kintu, p. 188'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parantu.ind
+  lemma: parantu
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: parantu.ind#1
+      hi: लेकिन, परंतु
+      en: but, however
+      usage: classical
+      source: {id: dcs_lookup, where: '209142'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hi.ind
+  lemma: hi
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hi.ind#1
+      hi: क्योंकि
+      en: for, because
+      usage: classical
+      source: {id: vaidya, where: 'hi, p. 832'}
+      hi_by: sanstok
+      reviewed: false
+    - id: hi.ind#2
+      hi: निश्चय ही, सचमुच
+      en: surely, indeed
+      usage: classical
+      note: {hi: वाक्य के शुरू में कभी नहीं।, en: Never first in the sentence.}
+      source: {id: vaidya, where: 'hi, p. 832'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yatas.ind
+  lemma: yatas
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yatas.ind#1
+      hi: क्योंकि
+      en: because, since
+      usage: classical
+      source: {id: vaidya, where: 'yatas, p. 590'}
+      hi_by: sanstok
+      reviewed: false
+    - id: yatas.ind#2
+      hi: जहाँ से
+      en: from where, whence
+      usage: classical
+      source: {id: vaidya, where: 'yatas, p. 590'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: atas.ind
+  lemma: atas
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: atas.ind#1
+      hi: इसलिए
+      en: therefore, hence
+      usage: classical
+      examples:
+        - {sa: vfzwiH Bavati ataH na gacCAmi, hi: 'बारिश है, इसलिए नहीं जाता।', en: 'It is raining, so I am not going.', composed: true}
+      source: {id: vaidya, where: 'atas, p. 9'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tasmAt.ind
+  lemma: tasmAt
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tasmAt.ind#1
+      hi: इसलिए, उस कारण
+      en: therefore, for that reason
+      usage: classical
+      source: {id: dcs_lookup, where: '203521'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yadi.ind
+  lemma: yadi
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yadi.ind#1
+      hi: अगर, यदि
+      en: if
+      usage: classical
+      examples:
+        - {sa: yadi saH AgacCati tarhi aham gacCAmi, hi: अगर वह आता है तो मैं जाता हूँ।, en: 'If he comes, I go.', composed: true}
+      source: {id: vaidya, where: 'yadi, p. 593'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cet.ind
+  lemma: cet
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: cet.ind#1
+      hi: अगर
+      en: if
+      usage: classical
+      note: {hi: वाक्य के शुरू में कभी नहीं; शर्त के अंत में।, en: Never first; it closes the condition.}
+      examples:
+        - {sa: vfzwiH Bavati cet na gacCAmi, hi: बारिश हो तो नहीं जाता।, en: If it rains I do not go., composed: true}
+      source: {id: vaidya, where: 'cet, p. 277'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tarhi.ind
+  lemma: tarhi
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tarhi.ind#1
+      hi: तो, तब
+      en: then, in that case
+      usage: classical
+      source: {id: vaidya, where: 'tarhi, p. 306'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yadyapi.ind
+  lemma: yadyapi
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: yadyapi.ind#1
+      hi: हालाँकि, यद्यपि
+      en: although, even though
+      usage: classical
+      source: {id: vaidya, where: 'yadi, p. 593'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: taTApi.ind
+  lemma: taTApi
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: taTApi.ind#1
+      hi: फिर भी
+      en: still, even so, nevertheless
+      usage: classical
+      examples:
+        - {sa: yadyapi saH bAlaH taTApi DIraH, hi: 'हालाँकि वह बच्चा है, फिर भी धीर है।', en: 'Although he is a child, he is steady.', composed: true}
+      source: {id: vaidya, where: 'taTA, p. 300'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anyaTA.ind
+  lemma: anyaTA
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anyaTA.ind#1
+      hi: नहीं तो, वरना
+      en: otherwise, else
+      usage: classical
+      source: {id: vaidya, where: 'anyaTA, p. 33'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nanu.ind
+  lemma: nanu
+  pos: ind
+  level: 5
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: nanu.ind#1
+      hi: है न, क्या नहीं
+      en: surely, is it not that
+      usage: classical
+      source: {id: vaidya, where: 'nanu, p. 368'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Kalu.ind
+  lemma: Kalu
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Kalu.ind#1
+      hi: सचमुच, निश्चय ही
+      en: indeed, surely, certainly
+      usage: classical
+      note: {hi: वाक्य के शुरू में नहीं।, en: Not at the beginning of a sentence.}
+      source: {id: vaidya, where: 'Kalu, p. 227'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kila.ind
+  lemma: kila
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kila.ind#1
+      hi: सचमुच, निश्चय ही
+      en: indeed, verily, assuredly
+      usage: classical
+      source: {id: dcs_lookup, where: '23492'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kila.ind#2
+      hi: कहते हैं कि, सुना है
+      en: they say, as the story goes
+      usage: classical
+      source: {id: notes-syntax, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nUnam.ind
+  lemma: nUnam
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nUnam.ind#1
+      hi: ज़रूर, निश्चय ही
+      en: certainly, surely
+      usage: classical
+      source: {id: vaidya, where: 'nUnam, p. 397'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: avaSyam.ind
+  lemma: avaSyam
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: avaSyam.ind#1
+      hi: ज़रूर
+      en: necessarily, certainly
+      usage: classical
+      source: {id: vaidya, where: 'avaSyam, p. 76'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bata.ind
+  lemma: bata
+  pos: ind
+  level: 5
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: bata.ind#1
+      hi: हाय, अफ़सोस
+      en: alas, oh
+      usage: classical
+      source: {id: vaidya, where: 'bata, p. 499'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aho.ind
+  lemma: aho
+  pos: ind
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aho.ind#1
+      hi: अहो, वाह
+      en: oh! ah! (wonder or joy)
+      usage: classical
+      examples:
+        - {sa: aho ramaRIyam, hi: 'वाह, कितना सुंदर!', en: 'Oh, how lovely!', composed: true}
+      source: {id: vaidya, where: 'aho, p. 90'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hA.ind
+  lemma: hA
+  pos: ind
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hA.ind#1
+      hi: हाय
+      en: alas!
+      usage: classical
+      note: {hi: 'जिसके लिए दुख हो, वह द्वितीया में, या सीधे पुकारकर संबोधन में।', en: 'The one lamented is in the accusative, or is called on directly in the vocative.'}
+      source: {id: vaidya, where: 'hA, p. 830'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Dik.ind
+  lemma: Dik
+  pos: ind
+  level: 4
+  topics: [feelings, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Dik.ind#1
+      hi: धिक्कार, छि
+      en: shame on, fie
+      usage: classical
+      note: {hi: 'जिसे धिक्कारें, वह द्वितीया में।', en: The one blamed is in the accusative.}
+      source: {id: vaidya, where: 'Dik, p. 360'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: he.ind
+  lemma: he
+  pos: ind
+  level: 2
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: he.ind#1
+      hi: हे, अरे
+      en: oh! (calling someone)
+      usage: classical
+      source: {id: vaidya, where: 'he, p. 837'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bos.ind
+  lemma: Bos
+  pos: ind
+  level: 3
+  topics: [speech]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: Bos.ind#1
+      hi: अजी, सुनो
+      en: hello, sir! (calling someone)
+      usage: classical
+      source: {id: vaidya, where: 'Bos, p. 538'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Am.ind
+  lemma: Am
+  pos: ind
+  level: 1
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Am.ind#1
+      hi: हाँ
+      en: 'yes'
+      usage: classical
+      examples:
+        - {sa: Am aham gacCAmi, hi: 'हाँ, मैं जाता हूँ।', en: 'Yes, I am going.', composed: true}
+      source: {id: notes-syntax, where: '§9, answers'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: om.ind
+  lemma: om
+  pos: ind
+  level: 3
+  topics: [religion]
+  checked: [vaidya, vidyut_kosha, wiktionary]
+  senses:
+    - id: om.ind#1
+      hi: ओम
+      en: the sacred syllable om
+      usage: classical
+      source: {id: vaidya, where: 'om, p. 156'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: namas.ind
+  lemma: namas
+  pos: ind
+  level: 1
+  topics: [religion, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: namas.ind#1
+      hi: नमस्कार, प्रणाम
+      en: homage to, salutation to
+      usage: classical
+      note: {hi: 'जिसे नमस्कार हो, वह चतुर्थी में।', en: The one honoured is in the dative.}
+      examples:
+        - {sa: gurave namaH, hi: गुरु को नमस्कार।, en: Homage to the teacher., composed: true}
+      source: {id: vaidya, where: 'namas, p. 369'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svasti.ind
+  lemma: svasti
+  pos: ind
+  level: 3
+  topics: [religion, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svasti.ind#1
+      hi: कल्याण हो
+      en: may it be well with, hail
+      usage: classical
+      note: {hi: 'जिसका भला चाहें, वह चतुर्थी में।', en: The one wished well is in the dative.}
+      source: {id: vaidya, where: 'svasti, p. 822'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svAgatam.ind
+  lemma: svAgatam
+  pos: ind
+  level: 1
+  topics: [society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svAgatam.ind#1
+      hi: स्वागत
+      en: welcome
+      usage: classical
+      note: {hi: 'आने वाले का स्वागत करने के लिए; "धन्यवाद" के जवाब में नहीं। जिसका स्वागत हो, वह चतुर्थी में (ते)।', en: 'Said to someone arriving, not as an answer to "thank you"; the one welcomed is in the dative (te).'}
+      examples:
+        - {sa: svAgatam te, hi: तुम्हारा स्वागत है।, en: Welcome to you., composed: true}
+      source: {id: vaidya, where: 'svAgata, p. 822'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: iha.ind
+  lemma: iha
+  pos: ind
+  level: 2
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: iha.ind#1
+      hi: यहाँ
+      en: here
+      usage: classical
+      source: {id: vaidya, where: 'iha, p. 119'}
+      hi_by: sanstok
+      reviewed: false
+    - id: iha.ind#2
+      hi: इस लोक में
+      en: in this world
+      usage: classical
+      source: {id: dcs_lookup, where: '63959'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: atra.ind
+  lemma: atra
+  pos: ind
+  level: 1
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: atra.ind#1
+      hi: यहाँ
+      en: here
+      usage: classical
+      examples:
+        - {sa: atra AgacCa, hi: यहाँ आओ।, en: Come here., composed: true}
+      source: {id: vaidya, where: 'atra, p. 12'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tatra.ind
+  lemma: tatra
+  pos: ind
+  level: 1
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tatra.ind#1
+      hi: वहाँ
+      en: there
+      usage: classical
+      examples:
+        - {sa: tatra kaH asti, hi: 'वहाँ कौन है?', en: 'Who is there?', composed: true}
+      source: {id: vaidya, where: 'tatra, p. 300'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kutra.ind
+  lemma: kutra
+  pos: ind
+  level: 1
+  topics: [places, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kutra.ind#1
+      hi: कहाँ
+      en: where?
+      usage: classical
+      examples:
+        - {sa: BavAn kutra vasati, hi: 'आप कहाँ रहते हैं?', en: 'Where do you live?', composed: true}
+      source: {id: vaidya, where: 'kutra, p. 194'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kva.ind
+  lemma: kva
+  pos: ind
+  level: 3
+  topics: [places, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kva.ind#1
+      hi: कहाँ
+      en: where?
+      usage: classical
+      source: {id: vaidya, where: 'kva, p. 217'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yatra.ind
+  lemma: yatra
+  pos: ind
+  level: 2
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yatra.ind#1
+      hi: जहाँ
+      en: where (relative)
+      usage: classical
+      examples:
+        - {sa: yatra vidyA tatra suKam, hi: 'जहाँ विद्या, वहाँ सुख।', en: Where there is learning there is happiness., composed: true}
+      source: {id: vaidya, where: 'yatra, p. 591'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarvatra.ind
+  lemma: sarvatra
+  pos: ind
+  level: 2
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sarvatra.ind#1
+      hi: हर जगह, सब जगह
+      en: everywhere
+      usage: classical
+      source: {id: dcs_lookup, where: '105151'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anyatra.ind
+  lemma: anyatra
+  pos: ind
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anyatra.ind#1
+      hi: और कहीं, दूसरी जगह
+      en: elsewhere, in another place
+      usage: classical
+      note: {hi: '"से अलग, के सिवा" के साथ पंचमी।', en: '"Elsewhere than" takes the ablative.'}
+      source: {id: vaidya, where: 'anyatra, p. 33'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ekatra.ind
+  lemma: ekatra
+  pos: ind
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ekatra.ind#1
+      hi: एक जगह, इकट्ठे
+      en: in one place, together
+      usage: classical
+      source: {id: vaidya, where: 'ekatra, p. 153'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kutrApi.ind
+  lemma: kutrApi
+  pos: ind
+  level: 3
+  topics: [places]
+  checked: [wiktionary]
+  senses:
+    - id: kutrApi.ind#1
+      hi: कहीं, कहीं भी
+      en: anywhere, somewhere
+      usage: classical
+      source: {id: wiktionary, where: 'skt:kutrApi'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kutas.ind
+  lemma: kutas
+  pos: ind
+  level: 2
+  topics: [places, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kutas.ind#1
+      hi: कहाँ से
+      en: from where?
+      usage: classical
+      examples:
+        - {sa: BavAn kutaH AgacCati, hi: 'आप कहाँ से आते हैं?', en: 'Where do you come from?', composed: true}
+      source: {id: vaidya, where: 'kutas, p. 194'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kutas.ind#2
+      hi: क्यों, किस कारण
+      en: why?
+      usage: classical
+      source: {id: dcs_lookup, where: '24343'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tatas.ind
+  lemma: tatas
+  pos: ind
+  level: 2
+  topics: [places, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tatas.ind#1
+      hi: वहाँ से
+      en: from there, thence
+      usage: classical
+      source: {id: vaidya, where: 'tatas, p. 300'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tatas.ind#2
+      hi: फिर, उसके बाद
+      en: then, after that
+      usage: classical
+      examples:
+        - {sa: tataH saH gfham agacCat, hi: फिर वह घर गया।, en: Then he went home., composed: true}
+      source: {id: vaidya, where: 'tatas, p. 300'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: itas.ind
+  lemma: itas
+  pos: ind
+  level: 3
+  topics: [places, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: itas.ind#1
+      hi: यहाँ से, अब से
+      en: from here, hence
+      usage: classical
+      source: {id: vaidya, where: 'itas, p. 117'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarvatas.ind
+  lemma: sarvatas
+  pos: ind
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sarvatas.ind#1
+      hi: सब ओर से, चारों ओर
+      en: on all sides, from every side
+      usage: classical
+      note: {hi: 'जिसके चारों ओर, वह द्वितीया में।', en: What is surrounded is in the accusative.}
+      source: {id: vaidya, where: 'sarvatas, p. 766'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upari.ind
+  lemma: upari
+  pos: ind
+  level: 2
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: upari.ind#1
+      hi: ऊपर
+      en: above, upon, on top of
+      usage: classical
+      note: {hi: 'जिसके ऊपर, वह षष्ठी में।', en: What it is above is in the genitive.}
+      examples:
+        - {sa: vfkzasya upari KagaH asti, hi: पेड़ के ऊपर पक्षी है।, en: There is a bird on the tree., composed: true}
+      source: {id: vaidya, where: 'upari, p. 141'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aDas.ind
+  lemma: aDas
+  pos: ind
+  level: 2
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aDas.ind#1
+      hi: नीचे
+      en: below, under
+      usage: classical
+      note: {hi: 'जिसके नीचे, वह षष्ठी में।', en: What it is under is in the genitive.}
+      examples:
+        - {sa: vfkzasya aDaH bAlaH upaviSati, hi: पेड़ के नीचे बच्चा बैठता है।, en: The child sits under the tree., composed: true}
+      source: {id: vaidya, where: 'aDas, p. 14'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: antar.ind
+  lemma: antar
+  pos: ind
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: antar.ind#1
+      hi: अंदर, भीतर
+      en: inside, within
+      usage: classical
+      source: {id: vaidya, where: 'antar, p. 29'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bahis.ind
+  lemma: bahis
+  pos: ind
+  level: 2
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bahis.ind#1
+      hi: बाहर
+      en: outside
+      usage: classical
+      note: {hi: 'जिसके बाहर, वह पंचमी में।', en: What it is outside of is in the ablative.}
+      examples:
+        - {sa: grAmAt bahiH nadI asti, hi: गाँव के बाहर नदी है।, en: Outside the village there is a river., composed: true}
+      source: {id: vaidya, where: 'bahis, p. 504'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puratas.ind
+  lemma: puratas
+  pos: ind
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: puratas.ind#1
+      hi: सामने, आगे
+      en: in front of, before
+      usage: classical
+      note: {hi: 'जिसके सामने, वह षष्ठी में।', en: What it is in front of is in the genitive.}
+      source: {id: vaidya, where: 'puratas, p. 444'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: agre.ind
+  lemma: agre
+  pos: ind
+  level: 3
+  topics: [places, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: agre.ind#1
+      hi: आगे, सामने
+      en: in front of, before
+      usage: classical
+      note: {hi: 'जिसके आगे, वह षष्ठी में।', en: What it is in front of is in the genitive.}
+      source: {id: vaidya, where: 'agre, p. 5'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pfzWatas.ind
+  lemma: pfzWatas
+  pos: ind
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pfzWatas.ind#1
+      hi: पीछे
+      en: behind, at the back
+      usage: classical
+      source: {id: vaidya, where: 'pfzWatas, p. 452'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samIpe.ind
+  lemma: samIpe
+  pos: ind
+  level: 2
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: samIpe.ind#1
+      hi: पास, नज़दीक
+      en: near
+      usage: classical
+      note: {hi: 'जिसके पास, वह षष्ठी में।', en: What it is near is in the genitive.}
+      examples:
+        - {sa: nadyAH samIpe vfkzaH asti, hi: नदी के पास पेड़ है।, en: There is a tree near the river., composed: true}
+      source: {id: vaidya, where: 'samIpa, p. 761'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dUram.ind
+  lemma: dUram
+  pos: ind
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dUram.ind#1
+      hi: दूर
+      en: far, to a distance
+      usage: classical
+      note: {hi: 'जिससे दूर, वह पंचमी या षष्ठी में।', en: What it is far from is in the ablative or the genitive.}
+      source: {id: vaidya, where: 'dUra, p. 339'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paritas.ind
+  lemma: paritas
+  pos: ind
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paritas.ind#1
+      hi: चारों ओर
+      en: around, on all sides
+      usage: classical
+      note: {hi: 'जिसके चारों ओर, वह द्वितीया में।', en: What is surrounded is in the accusative.}
+      examples:
+        - {sa: grAmam paritaH vfkzAH santi, hi: गाँव के चारों ओर पेड़ हैं।, en: There are trees all round the village., composed: true}
+      source: {id: vaidya, where: 'paritas, p. 417'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uBayatas.ind
+  lemma: uBayatas
+  pos: ind
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: uBayatas.ind#1
+      hi: दोनों ओर
+      en: on both sides
+      usage: classical
+      note: {hi: 'जिसके दोनों ओर, वह द्वितीया में।', en: What has it on both sides is in the accusative.}
+      source: {id: vaidya, where: 'uBayatas, p. 146'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: antarA.ind
+  lemma: antarA
+  pos: ind
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: antarA.ind#1
+      hi: बीच में
+      en: between, in the middle
+      usage: classical
+      note: {hi: 'जिनके बीच, वे द्वितीया में।', en: The things on either side are in the accusative.}
+      source: {id: vaidya, where: 'antarA, p. 30'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prati.ind
+  lemma: prati
+  pos: ind
+  level: 2
+  topics: [places, linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prati.ind#1
+      hi: की ओर, के प्रति
+      en: towards, to
+      usage: classical
+      note: {hi: द्वितीया के बाद आता है। हिंदी "के प्रति" जैसी षष्ठी नहीं।, en: 'It follows an accusative, not a genitive as in Hindi.'}
+      examples:
+        - {sa: saH gfham prati gacCati, hi: वह घर की ओर जाता है।, en: He goes towards home., composed: true}
+      source: {id: vaidya, where: 'prati, p. 461'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saha.ind
+  lemma: saha
+  pos: ind
+  level: 1
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saha.ind#1
+      hi: के साथ
+      en: with, together with
+      usage: classical
+      note: {hi: 'साथी तृतीया में, हिंदी "के साथ" जैसी षष्ठी में नहीं।', en: 'The companion is in the instrumental, not the genitive as in Hindi.'}
+      examples:
+        - {sa: bAlaH mitreRa saha krIqati, hi: बच्चा मित्र के साथ खेलता है।, en: The child plays with his friend., composed: true}
+      source: {id: dcs_lookup, where: '105689'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAkam.ind
+  lemma: sAkam
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAkam.ind#1
+      hi: के साथ
+      en: with, together with
+      usage: classical
+      note: {hi: साथी तृतीया में।, en: The companion is in the instrumental.}
+      source: {id: dcs_lookup, where: '111733'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sArDam.ind
+  lemma: sArDam
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sArDam.ind#1
+      hi: के साथ
+      en: with, together with
+      usage: classical
+      note: {hi: साथी तृतीया में।, en: The companion is in the instrumental.}
+      source: {id: dcs_lookup, where: '166835'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vinA.ind
+  lemma: vinA
+  pos: ind
+  level: 2
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vinA.ind#1
+      hi: के बिना
+      en: without
+      usage: classical
+      note: {hi: 'द्वितीया, तृतीया या पंचमी के साथ।', en: 'With the accusative, instrumental or ablative.'}
+      examples:
+        - {sa: jalam vinA jIvanam nAsti, hi: पानी के बिना जीवन नहीं है।, en: Without water there is no life., composed: true}
+      source: {id: vaidya, where: 'vinA, p. 666'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: fte.ind
+  lemma: fte
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: fte.ind#1
+      hi: के सिवा, के बिना
+      en: except, without
+      usage: classical
+      note: {hi: पंचमी के साथ।, en: With the ablative.}
+      examples:
+        - {sa: jYAnAt fte muktiH nAsti, hi: ज्ञान के बिना मुक्ति नहीं है।, en: Without knowledge there is no release., composed: true}
+      source: {id: vaidya, where: 'fte, p. 151'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: alam.ind
+  lemma: alam
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: alam.ind#1
+      hi: बस, रहने दो (तृतीया के साथ)
+      en: enough of, no more of (with the instrumental)
+      usage: classical
+      examples:
+        - {sa: alam cintayA, hi: चिंता मत करो।, en: Enough of worrying., composed: true}
+      source: {id: vaidya, where: 'alam, p. 69'}
+      hi_by: sanstok
+      reviewed: false
+    - id: alam.ind#2
+      hi: काफ़ी, समर्थ (चतुर्थी के साथ)
+      en: able, equal to, sufficient for (with the dative)
+      usage: classical
+      source: {id: vaidya, where: 'alam, p. 69'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kfte.ind
+  lemma: kfte
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kfte.ind#1
+      hi: के लिए
+      en: for the sake of, for
+      usage: classical
+      note: {hi: 'जिसके लिए, वह षष्ठी में, या समास में।', en: 'The one it is for is in the genitive, or in a compound.'}
+      examples:
+        - {sa: putrasya kfte pitA Danam rakzati, hi: बेटे के लिए पिता धन बचाता है।, en: The father keeps his money for his son., composed: true}
+      source: {id: vaidya, where: 'kfte, p. 204'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: adya.ind
+  lemma: adya
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: adya.ind#1
+      hi: आज
+      en: today
+      usage: classical
+      examples:
+        - {sa: adya aham saMskftam paWAmi, hi: आज मैं संस्कृत पढ़ता हूँ।, en: Today I study Sanskrit., composed: true}
+      source: {id: vaidya, where: 'adya, p. 13'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Svas.ind
+  lemma: Svas
+  pos: ind
+  level: 1
+  topics: [time]
+  false_friend: {hi: 'हिंदी "कल" के दो शब्द हैं: आने वाला श्वः, बीता हुआ ह्यः।', en: 'Hindi has one word, kal, for both; Sanskrit has śvaḥ "tomorrow" and hyaḥ "yesterday".'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Svas.ind#1
+      hi: कल (आने वाला)
+      en: tomorrow
+      usage: classical
+      examples:
+        - {sa: SvaH aham AgamizyAmi, hi: कल मैं आऊँगा।, en: I shall come tomorrow., composed: true}
+      source: {id: vaidya, where: 'Svas, p. 735'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hyas.ind
+  lemma: hyas
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hyas.ind#1
+      hi: कल (बीता हुआ)
+      en: yesterday
+      usage: classical
+      examples:
+        - {sa: hyaH saH AgacCat, hi: कल वह आया।, en: He came yesterday., composed: true}
+      source: {id: vaidya, where: 'hyas, p. 839'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paraSvas.ind
+  lemma: paraSvas
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paraSvas.ind#1
+      hi: परसों (आने वाला)
+      en: the day after tomorrow
+      usage: classical
+      source: {id: vaidya, where: 'paraSvas, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prAtar.ind
+  lemma: prAtar
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prAtar.ind#1
+      hi: सवेरे, सुबह
+      en: in the morning
+      usage: classical
+      examples:
+        - {sa: prAtaH uttizWa, hi: सुबह उठो।, en: Get up in the morning., composed: true}
+      source: {id: vaidya, where: 'prAtar, p. 488'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAyam.ind
+  lemma: sAyam
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAyam.ind#1
+      hi: शाम को
+      en: in the evening
+      usage: classical
+      examples:
+        - {sa: bAlAH sAyam krIqanti, hi: बच्चे शाम को खेलते हैं।, en: The children play in the evening., composed: true}
+      source: {id: vaidya, where: 'sAyam, p. 775'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: divA.ind
+  lemma: divA
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: divA.ind#1
+      hi: दिन में
+      en: by day
+      usage: classical
+      source: {id: vaidya, where: 'divA, p. 332'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: naktam.ind
+  lemma: naktam
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, vidyut_kosha, wiktionary]
+  senses:
+    - id: naktam.ind#1
+      hi: रात में
+      en: at night, by night
+      usage: classical
+      source: {id: vaidya, where: 'naktam, p. 365'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: idAnIm.ind
+  lemma: idAnIm
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: idAnIm.ind#1
+      hi: अब, इस समय
+      en: now, at this moment
+      usage: classical
+      examples:
+        - {sa: idAnIm kutra gacCasi, hi: 'अब कहाँ जा रहे हो?', en: 'Where are you going now?', composed: true}
+      source: {id: vaidya, where: 'idAnIm, p. 117'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aDunA.ind
+  lemma: aDunA
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aDunA.ind#1
+      hi: अब, आजकल
+      en: now, at present
+      usage: classical
+      source: {id: vaidya, where: 'aDunA, p. 16'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tadA.ind
+  lemma: tadA
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tadA.ind#1
+      hi: तब
+      en: then, at that time
+      usage: classical
+      source: {id: vaidya, where: 'tadA, p. 301'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kadA.ind
+  lemma: kadA
+  pos: ind
+  level: 1
+  topics: [time, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kadA.ind#1
+      hi: कब
+      en: when?
+      usage: classical
+      examples:
+        - {sa: pitA kadA AgacCati, hi: 'पिता कब आते हैं?', en: 'When does father come?', composed: true}
+      source: {id: vaidya, where: 'kadA, p. 165'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yadA.ind
+  lemma: yadA
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yadA.ind#1
+      hi: जब
+      en: when
+      usage: classical
+      examples:
+        - {sa: yadA vfzwiH Bavati tadA mayUrAH nftyanti, hi: 'जब बारिश होती है, तब मोर नाचते हैं।', en: When it rains the peacocks dance., composed: true}
+      source: {id: vaidya, where: 'yadA, p. 593'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sadA.ind
+  lemma: sadA
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sadA.ind#1
+      hi: सदा, हमेशा
+      en: always
+      usage: classical
+      examples:
+        - {sa: sadA satyam vada, hi: हमेशा सच बोलो।, en: Always speak the truth., composed: true}
+      source: {id: vaidya, where: 'sadA, p. 752'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarvadA.ind
+  lemma: sarvadA
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sarvadA.ind#1
+      hi: हमेशा, हर समय
+      en: always, at all times
+      usage: classical
+      source: {id: vaidya, where: 'sarvadA, p. 766'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kadAcit.ind
+  lemma: kadAcit
+  pos: ind
+  level: 2
+  topics: [time]
+  false_friend: {hi: 'हिंदी "कदाचित्" = शायद; पुराने संस्कृत में पहले "कभी, किसी समय"।', en: 'Hindi kadācit is "perhaps"; in Sanskrit it is first of all "at some time, once".'}
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: kadAcit.ind#1
+      hi: कभी, एक बार
+      en: once, at some time
+      usage: classical
+      source: {id: vaidya, where: 'kadA, p. 165'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kadAcit.ind#2
+      hi: कभी-कभी
+      en: sometimes
+      usage: classical
+      source: {id: vaidya, where: 'kadA, p. 165'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kadApi.ind
+  lemma: kadApi
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: kadApi.ind#1
+      hi: कभी (नहीं के साथ)
+      en: ever (mostly with a negative)
+      usage: classical
+      examples:
+        - {sa: asatyam kadApi mA vada, hi: झूठ कभी मत बोलो।, en: Never tell a lie., composed: true}
+      source: {id: vaidya, where: 'kadA, p. 165'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ekadA.ind
+  lemma: ekadA
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ekadA.ind#1
+      hi: एक बार, एक दिन
+      en: once, once upon a time
+      usage: classical
+      examples:
+        - {sa: ekadA saH vanam agacCat, hi: एक दिन वह जंगल गया।, en: Once he went to the forest., composed: true}
+      source: {id: vaidya, where: 'ekadA, p. 153'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: purA.ind
+  lemma: purA
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: purA.ind#1
+      hi: पुराने समय में, पहले
+      en: formerly, in olden times
+      usage: classical
+      examples:
+        - {sa: purA atra nagaram AsIt, hi: पहले यहाँ शहर था।, en: Long ago there was a city here., composed: true}
+      source: {id: vaidya, where: 'purA, p. 444'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: punar.ind
+  lemma: punar
+  pos: ind
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: punar.ind#1
+      hi: फिर, दुबारा
+      en: again, once more
+      usage: classical
+      examples:
+        - {sa: punaH vada, hi: फिर बोलो।, en: Say it again., composed: true}
+      source: {id: vaidya, where: 'punar, p. 443'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muhus.ind
+  lemma: muhus
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya]
+  senses:
+    - id: muhus.ind#1
+      hi: बार-बार
+      en: again and again, often
+      usage: classical
+      source: {id: vaidya, where: 'muhus, p. 579'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: asakft.ind
+  lemma: asakft
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: asakft.ind#1
+      hi: कई बार, बार-बार
+      en: repeatedly, more than once
+      usage: classical
+      source: {id: vaidya, where: 'asakft, p. 85'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sakft.ind
+  lemma: sakft
+  pos: ind
+  level: 3
+  topics: [time, number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sakft.ind#1
+      hi: एक बार
+      en: once, one time
+      usage: classical
+      source: {id: vaidya, where: 'sakft, p. 745'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paScAt.ind
+  lemma: paScAt
+  pos: ind
+  level: 2
+  topics: [time, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paScAt.ind#1
+      hi: बाद में, पीछे
+      en: afterwards, behind
+      usage: classical
+      note: {hi: 'जिसके पीछे या बाद, वह षष्ठी में।', en: What it is behind or after is in the genitive.}
+      source: {id: vaidya, where: 'paScAt, p. 426'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anantaram.ind
+  lemma: anantaram
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: anantaram.ind#1
+      hi: के बाद, तुरंत बाद
+      en: after, immediately after
+      usage: classical
+      note: {hi: 'जिसके बाद, वह पंचमी में।', en: What comes before is in the ablative.}
+      examples:
+        - {sa: BojanAt anantaram saH gacCati, hi: भोजन के बाद वह जाता है।, en: After the meal he goes., composed: true}
+      source: {id: vaidya, where: 'anantaram, p. 18'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pUrvam.ind
+  lemma: pUrvam
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pUrvam.ind#1
+      hi: पहले
+      en: before, earlier, formerly
+      usage: classical
+      note: {hi: 'जिससे पहले, वह पंचमी में।', en: What comes after is in the ablative.}
+      examples:
+        - {sa: BojanAt pUrvam hastO prakzAlaya, hi: भोजन से पहले हाथ धोओ।, en: Wash your hands before eating., composed: true}
+      source: {id: vaidya, where: 'pUrva, p. 449'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prAk.ind
+  lemma: prAk
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: prAk.ind#1
+      hi: पहले
+      en: before, formerly
+      usage: classical
+      note: {hi: 'जिससे पहले, वह पंचमी में।', en: What it is before is in the ablative.}
+      source: {id: vaidya, where: 'prAk, p. 485'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aTa.ind
+  lemma: aTa
+  pos: ind
+  level: 3
+  topics: [time, linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aTa.ind#1
+      hi: अब, इसके बाद (नई बात की शुरुआत)
+      en: now, then (opens a new topic)
+      usage: classical
+      source: {id: dcs_lookup, where: '7467'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tAvat.ind
+  lemma: tAvat
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tAvat.ind#1
+      hi: तब तक, इतनी देर
+      en: so long, in the meantime, for that time
+      usage: classical
+      source: {id: vaidya, where: 'tAvat, p. 309'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yAvat.ind
+  lemma: yAvat
+  pos: ind
+  level: 3
+  topics: [time, linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yAvat.ind#1
+      hi: जब तक
+      en: as long as, until
+      usage: classical
+      source: {id: vaidya, where: 'yAvat, p. 597'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cirAt.ind
+  lemma: cirAt
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cirAt.ind#1
+      hi: बहुत देर बाद, लंबे समय से
+      en: after a long time
+      usage: classical
+      source: {id: vaidya, where: 'cira, p. 274'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ciram.ind
+  lemma: ciram
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ciram.ind#1
+      hi: देर तक, बहुत समय तक
+      en: for a long time
+      usage: classical
+      examples:
+        - {sa: ciram jIva, hi: लंबी उम्र हो।, en: May you live long., composed: true}
+      source: {id: vaidya, where: 'cira, p. 274'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: acirAt.ind
+  lemma: acirAt
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: acirAt.ind#1
+      hi: जल्दी ही, थोड़ी देर में
+      en: soon, before long
+      usage: classical
+      source: {id: vaidya, where: 'acira, p. 7'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sahasA.ind
+  lemma: sahasA
+  pos: ind
+  level: 3
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sahasA.ind#1
+      hi: अचानक
+      en: suddenly, rashly
+      usage: classical
+      source: {id: vaidya, where: 'sahasA, p. 769'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sadyas.ind
+  lemma: sadyas
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sadyas.ind#1
+      hi: तुरंत, उसी समय
+      en: at once, immediately, instantly
+      usage: classical
+      source: {id: vaidya, where: 'sadyas, p. 752'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Jawiti.ind
+  lemma: Jawiti
+  pos: ind
+  level: 4
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Jawiti.ind#1
+      hi: झट से, फ़ौरन
+      en: quickly, at once
+      usage: classical
+      source: {id: vaidya, where: 'Jawiti, p. 296'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SIGram.ind
+  lemma: SIGram
+  pos: ind
+  level: 1
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SIGram.ind#1
+      hi: जल्दी
+      en: quickly, fast
+      usage: classical
+      examples:
+        - {sa: SIGram AgacCa, hi: जल्दी आओ।, en: Come quickly., composed: true}
+      source: {id: vaidya, where: 'SIGra, p. 721'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SanEs.ind
+  lemma: SanEs
+  pos: ind
+  level: 1
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: SanEs.ind#1
+      hi: धीरे
+      en: slowly, gently
+      usage: classical
+      examples:
+        - {sa: SanEH vada, hi: धीरे बोलो।, en: Speak slowly., composed: true}
+      source: {id: vaidya, where: 'SanEs, p. 707'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uccEs.ind
+  lemma: uccEs
+  pos: ind
+  level: 2
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: uccEs.ind#1
+      hi: ज़ोर से, ऊँचे
+      en: loudly, aloud, high
+      usage: classical
+      examples:
+        - {sa: uccEH mA hasa, hi: ज़ोर से मत हँसो।, en: Do not laugh loudly., composed: true}
+      source: {id: vaidya, where: 'uccEs, p. 122'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nIcEs.ind
+  lemma: nIcEs
+  pos: ind
+  level: 4
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nIcEs.ind#1
+      hi: नीचे, धीमी आवाज़ में
+      en: low, below, in a low voice
+      usage: classical
+      source: {id: vaidya, where: 'nIcEs, p. 396'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tUzRIm.ind
+  lemma: tUzRIm
+  pos: ind
+  level: 2
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tUzRIm.ind#1
+      hi: चुपचाप
+      en: silently, quietly
+      usage: classical
+      examples:
+        - {sa: bAlaH tUzRIm tizWati, hi: बच्चा चुप रहता है।, en: The boy stays silent., composed: true}
+      source: {id: vaidya, where: 'tUzRIm, p. 314'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: evam.ind
+  lemma: evam
+  pos: ind
+  level: 1
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: evam.ind#1
+      hi: ऐसे, इस तरह
+      en: thus, so, in this way
+      usage: classical
+      examples:
+        - {sa: evam mA kuru, hi: ऐसा मत करो।, en: Do not do that., composed: true}
+      source: {id: vaidya, where: 'evam, p. 154'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: itTam.ind
+  lemma: itTam
+  pos: ind
+  level: 4
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: itTam.ind#1
+      hi: इस तरह
+      en: thus, in this manner
+      usage: classical
+      source: {id: vaidya, where: 'itTam, p. 117'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: taTA.ind
+  lemma: taTA
+  pos: ind
+  level: 1
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: taTA.ind#1
+      hi: वैसे, उस तरह
+      en: so, in that way
+      usage: classical
+      source: {id: vaidya, where: 'taTA, p. 300'}
+      hi_by: sanstok
+      reviewed: false
+    - id: taTA.ind#2
+      hi: और
+      en: and, also
+      usage: classical
+      source: {id: vaidya, where: 'taTA, p. 300'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yaTA.ind
+  lemma: yaTA
+  pos: ind
+  level: 2
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yaTA.ind#1
+      hi: जैसे, जिस तरह
+      en: as, just as
+      usage: classical
+      examples:
+        - {sa: yaTA rAjA taTA prajA, hi: 'जैसा राजा, वैसी प्रजा।', en: 'As the king, so the people.', composed: true, source: {id: dcs, where: Bṛhatkathāślokasaṃgraha 19.43}}
+      source: {id: vaidya, where: 'yaTA, p. 591'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kaTam.ind
+  lemma: kaTam
+  pos: ind
+  level: 1
+  topics: [manner, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kaTam.ind#1
+      hi: कैसे, किस तरह
+      en: how?
+      usage: classical
+      examples:
+        - {sa: kaTam etat Bavati, hi: 'यह कैसे होता है?', en: 'How does this happen?', composed: true}
+      source: {id: vaidya, where: 'kaTam, p. 163'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarvaTA.ind
+  lemma: sarvaTA
+  pos: ind
+  level: 3
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sarvaTA.ind#1
+      hi: हर तरह से, बिल्कुल
+      en: in every way, entirely
+      usage: classical
+      source: {id: vaidya, where: 'sarvaTA, p. 766'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samyak.ind
+  lemma: samyak
+  pos: ind
+  level: 2
+  topics: [manner]
+  checked: [vaidya, vidyut_kosha, wiktionary]
+  senses:
+    - id: samyak.ind#1
+      hi: ठीक से, अच्छी तरह
+      en: well, properly, rightly
+      usage: classical
+      examples:
+        - {sa: samyak paWa, hi: ठीक से पढ़ो।, en: Read properly., composed: true}
+      source: {id: vaidya, where: 'samyac, p. 765'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfTA.ind
+  lemma: vfTA
+  pos: ind
+  level: 3
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vfTA.ind#1
+      hi: बेकार, व्यर्थ
+      en: in vain, uselessly
+      usage: classical
+      source: {id: vaidya, where: 'vfTA, p. 688'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: miTyA.ind
+  lemma: miTyA
+  pos: ind
+  level: 4
+  topics: [manner, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: miTyA.ind#1
+      hi: झूठ-मूठ, ग़लत
+      en: falsely, wrongly
+      usage: classical
+      source: {id: vaidya, where: 'miTyA, p. 573'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svayam.ind
+  lemma: svayam
+  pos: ind
+  level: 3
+  topics: [manner, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svayam.ind#1
+      hi: ख़ुद, अपने आप
+      en: oneself, by oneself
+      usage: classical
+      source: {id: vaidya, where: 'svayam, p. 821'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parasparam.ind
+  lemma: parasparam
+  pos: ind
+  level: 3
+  topics: [manner, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: parasparam.ind#1
+      hi: आपस में, एक-दूसरे को
+      en: each other, one another
+      usage: classical
+      source: {id: vaidya, where: 'paraspara, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: atIva.ind
+  lemma: atIva
+  pos: ind
+  level: 2
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: atIva.ind#1
+      hi: बहुत, बेहद
+      en: very, exceedingly
+      usage: classical
+      examples:
+        - {sa: etat atIva sundaram, hi: यह बहुत सुंदर है।, en: This is very beautiful., composed: true}
+      source: {id: vaidya, where: 'atIva, p. 11'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BfSam.ind
+  lemma: BfSam
+  pos: ind
+  level: 4
+  topics: [manner]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BfSam.ind#1
+      hi: बहुत, ज़ोर से
+      en: very much, intensely, exceedingly
+      usage: classical
+      source: {id: dcs_lookup, where: '202709'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: atyantam.ind
+  lemma: atyantam
+  pos: ind
+  level: 3
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: atyantam.ind#1
+      hi: बहुत ही, बेहद
+      en: extremely, exceedingly, very much
+      usage: classical
+      source: {id: vaidya, where: 'atyanta, p. 12'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prAyas.ind
+  lemma: prAyas
+  pos: ind
+  level: 3
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prAyas.ind#1
+      hi: अकसर, आम तौर पर
+      en: mostly, generally
+      usage: classical
+      source: {id: vaidya, where: 'prAyas, p. 490'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kevalam.ind
+  lemma: kevalam
+  pos: ind
+  level: 2
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kevalam.ind#1
+      hi: सिर्फ़, केवल
+      en: only, merely
+      usage: classical
+      source: {id: vaidya, where: 'kevala, p. 208'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viSezatas.ind
+  lemma: viSezatas
+  pos: ind
+  level: 4
+  topics: [manner]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: viSezatas.ind#1
+      hi: ख़ास तौर पर
+      en: especially, particularly
+      usage: classical
+      source: {id: vaidya, where: 'viSezatas, p. 678'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kiYcit.ind
+  lemma: kiYcit
+  pos: ind
+  level: 2
+  topics: [number]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: kiYcit.ind#1
+      hi: थोड़ा, कुछ
+      en: a little, somewhat
+      usage: classical
+      examples:
+        - {sa: kiYcit jalam dehi, hi: थोड़ा पानी दो।, en: Give me a little water., composed: true}
+      source: {id: vaidya, where: 'kiYcit, p. 188'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Izat.ind
+  lemma: Izat
+  pos: ind
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Izat.ind#1
+      hi: थोड़ा-सा
+      en: a little, slightly
+      usage: classical
+      source: {id: vaidya, where: 'Izat, p. 121'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kim.ind.2
+  lemma: kim
+  pos: ind
+  level: 1
+  topics: [question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kim.ind.2#1
+      hi: क्या (हाँ-ना वाला सवाल)
+      en: marks a yes-no question
+      usage: classical
+      examples:
+        - {sa: kim saH gacCati, hi: 'क्या वह जाता है?', en: 'Is he going?', composed: true}
+      source: {id: vaidya, where: 'kim, p. 188'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kim.ind.2#2
+      hi: क्यों
+      en: why?
+      usage: classical
+      source: {id: vaidya, where: 'kim, p. 188'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kimarTam.ind
+  lemma: kimarTam
+  pos: ind
+  level: 2
+  topics: [question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kimarTam.ind#1
+      hi: किसलिए, क्यों
+      en: for what purpose, why?
+      usage: classical
+      examples:
+        - {sa: kimarTam rodizi, hi: 'क्यों रोते हो?', en: 'Why are you crying?', composed: true}
+      source: {id: vaidya, where: 'kimarTam, p. 188'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: varam.ind
+  lemma: varam
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: varam.ind#1
+      hi: (…से) बेहतर
+      en: better (than)
+      usage: classical
+      examples:
+        - {sa: varam mOnam na ca asatyam, hi: चुप रहना झूठ से अच्छा है।, en: Better silence than a lie., composed: true, source: {id: dcs, where: Hitopadeśa 1.130}}
+      source: {id: vaidya, where: 'vara, p. 640'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kfpayA.ind
+  lemma: kfpayA
+  pos: ind
+  level: 2
+  topics: [society, modern]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kfpayA.ind#1
+      hi: कृपया, मेहरबानी करके
+      en: please
+      usage: modern
+      note: {hi: पुराने संस्कृत में विनती -तुम् अर्हसि या कर्मवाच्य आज्ञार्थ से होती है।, en: Older Sanskrit asks politely with -tum arhasi or a passive imperative.}
+      examples:
+        - {sa: kfpayA atra upaviSatu, hi: कृपया यहाँ बैठिए।, en: Please sit here., composed: true}
+      source: {id: notes-modern, where: §5}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DanyavAda.n
+  lemma: DanyavAda
+  pos: n
+  nominal: {stem: DanyavAda, genders: [m]}
+  level: 1
+  topics: [society, modern]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DanyavAda.n#1
+      hi: धन्यवाद, शुक्रिया
+      en: thank you, thanks
+      usage: modern
+      source: {id: notes-modern, where: §5}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sma.ind
+  lemma: sma
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sma.ind#1
+      hi: था, थी (वर्तमान की क्रिया के साथ भूतकाल)
+      en: makes a present-tense verb past
+      usage: classical
+      note: {hi: 'वर्तमान की क्रिया के बाद लगाएँ: वसति स्म = रहता था।', en: 'Put it after a present verb: vasati sma, "lived, used to live".'}
+      examples:
+        - {sa: ekaH rAjA vasati sma, hi: एक राजा रहता था।, en: There once lived a king., composed: true}
+      source: {id: notes-syntax, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dizwyA.ind
+  lemma: dizwyA
+  pos: ind
+  level: 4
+  topics: [feelings, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dizwyA.ind#1
+      hi: ख़ुशी की बात है, सौभाग्य से
+      en: luckily, fortunately
+      usage: classical
+      examples:
+        - {sa: dizwyA tvam jIvasi, hi: ख़ुशी की बात है कि तुम ज़िंदा हो।, en: Thank heaven you are alive., composed: true}
+      source: {id: vaidya, where: 'dizwi, p. 333'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nAma.ind
+  lemma: nAma
+  pos: ind
+  level: 3
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nAma.ind#1
+      hi: नाम का
+      en: by name, named
+      usage: classical
+      note: {hi: नाम के तुरंत बाद आता है।, en: It comes right after the name.}
+      examples:
+        - {sa: daSaraTaH nAma rAjA AsIt, hi: दशरथ नाम का एक राजा था।, en: There was a king named Dasharatha., composed: true}
+      source: {id: notes-syntax, where: §10}
+      hi_by: sanstok
+      reviewed: false
+    - id: nAma.ind#2
+      hi: सचमुच, भला
+      en: indeed, really
+      usage: classical
+      source: {id: vaidya, where: 'nAma, p. 374'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jAtu.ind
+  lemma: jAtu
+  pos: ind
+  level: 5
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jAtu.ind#1
+      hi: कभी, कभी भी (प्रायः "न" के साथ)
+      en: ever, at all (mostly with na)
+      usage: classical
+      source: {id: vaidya, where: 'jAtu, p. 289'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tadAnIm.ind
+  lemma: tadAnIm
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tadAnIm.ind#1
+      hi: उस समय, तब
+      en: at that time, then
+      usage: classical
+      source: {id: vaidya, where: 'tadAnIm, p. 301'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: itastataH.ind
+  lemma: itastataH
+  pos: ind
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: itastataH.ind#1
+      hi: इधर-उधर
+      en: here and there
+      usage: classical
+      source: {id: vaidya, where: 'itas, p. 117'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBitas.ind
+  lemma: aBitas
+  pos: ind
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aBitas.ind#1
+      hi: चारों ओर, दोनों ओर
+      en: around, on both sides, near
+      usage: classical
+      note: {hi: 'जिसके चारों ओर, वह द्वितीया में।', en: What is surrounded is in the accusative.}
+      source: {id: vaidya, where: 'aBitas, p. 47'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAkzAt.ind
+  lemma: sAkzAt
+  pos: ind
+  level: 4
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAkzAt.ind#1
+      hi: सामने, प्रत्यक्ष
+      en: in person, before one's eyes, openly
+      usage: classical
+      source: {id: vaidya, where: 'sAkzAt, p. 770'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nityam.ind
+  lemma: nityam
+  pos: ind
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nityam.ind#1
+      hi: रोज़, हमेशा
+      en: always, constantly, daily
+      usage: classical
+      examples:
+        - {sa: nityam paWa, hi: रोज़ पढ़ो।, en: Read every day., composed: true}
+      source: {id: vaidya, where: 'nitya, p. 379'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pratidinam.ind
+  lemma: pratidinam
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: pratidinam.ind#1
+      hi: हर दिन, रोज़
+      en: every day, daily
+      usage: classical
+      examples:
+        - {sa: aham pratidinam saMskftam liKAmi, hi: मैं रोज़ संस्कृत लिखता हूँ।, en: I write Sanskrit every day., composed: true}
+      source: {id: vaidya, where: 'pratidinam, p. 461'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: praBfti.ind
+  lemma: praBfti
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: praBfti.ind#1
+      hi: से लेकर, से (समय)
+      en: beginning from, since
+      usage: classical
+      note: {hi: पंचमी के बाद।, en: It follows an ablative.}
+      examples:
+        - {sa: bAlyAt praBfti, hi: बचपन से।, en: Since childhood., composed: true}
+      source: {id: vaidya, where: 'praBfti, p. 474'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: antareRa.ind
+  lemma: antareRa
+  pos: ind
+  level: 5
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: antareRa.ind#1
+      hi: के बिना
+      en: without
+      usage: classical
+      note: {hi: द्वितीया के साथ।, en: With the accusative.}
+      source: {id: vaidya, where: 'antareRa, p. 31'}
+      hi_by: sanstok
+      reviewed: false
+    - id: antareRa.ind#2
+      hi: के बीच
+      en: between, amidst
+      usage: classical
+      source: {id: vaidya, where: 'antareRa, p. 31'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muDA.ind
+  lemma: muDA
+  pos: ind
+  level: 5
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: muDA.ind#1
+      hi: बेकार, व्यर्थ
+      en: in vain, uselessly
+      usage: classical
+      source: {id: vaidya, where: 'muDA, p. 578'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hanta.ind
+  lemma: hanta
+  pos: ind
+  level: 5
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hanta.ind#1
+      hi: अहो, हाय (ख़ुशी या दुख)
+      en: oh! alas! (joy or grief)
+      usage: classical
+      source: {id: vaidya, where: 'hanta, p. 826'}
+      hi_by: sanstok
+      reviewed: false

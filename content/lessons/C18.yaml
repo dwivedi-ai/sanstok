@@ -1,0 +1,224 @@
+id: C18
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब तक हर क्रिया में धातु और अंत के बीच एक अ था: पठ्-अ-ति। कुछ पुरानी, बहुत काम की धातुओं में यह अ नहीं होता; अंत सीधे धातु पर लगता है। **अस्ति** और **स्नाति** आप जानते हैं। उन्हीं के साथी:
+
+        | वह | वे | मैं | तुम, आज्ञा | |
+        |---|---|---|---|---|
+        | **याति** | **यान्ति** | **यामि** | **याहि** | जाना |
+        | **ब्रवीति** | **ब्रुवन्ति** | **ब्रवीमि** | **ब्रूहि** | बोलना |
+        | **हन्ति** | **घ्नन्ति** | **हन्मि** | **जहि** | मारना |
+        | **रोदिति** | **रुदन्ति** | **रोदिमि** | **रुदिहि** | रोना |
+        | **शेते** | **शेरते** | **शये** | **शेष्व** | लेटना, सोना |
+        | **अधीते** | **अधीयते** | **अधीये** | **अधीष्व** | पढ़ना, अध्ययन करना |
+
+        एक ही नियम पकड़ लीजिए: अकेले व्यक्ति के साथ धातु भारी रहती है, बहुतों के साथ हल्की। **अस्ति** पर **सन्ति**; **रोदिति** पर **रुदन्ति**; **ब्रवीमि** पर **ब्रूमः** = हम बोलते हैं।
+
+        परंपरा में यह दूसरा गण है।
+      en: |
+        Until now every verb had an a between root and ending: paṭh-a-ti. A few old and very useful roots do without it; the ending goes straight on to the root. You know **अस्ति** and **स्नाति**. Here are their companions:
+
+        | he, she | they | I | command to "you" | |
+        |---|---|---|---|---|
+        | **याति** | **यान्ति** | **यामि** | **याहि** | go |
+        | **ब्रवीति** | **ब्रुवन्ति** | **ब्रवीमि** | **ब्रूहि** | say, speak |
+        | **हन्ति** | **घ्नन्ति** | **हन्मि** | **जहि** | strike, kill |
+        | **रोदिति** | **रुदन्ति** | **रोदिमि** | **रुदिहि** | weep |
+        | **शेते** | **शेरते** | **शये** | **शेष्व** | lie, sleep |
+        | **अधीते** | **अधीयते** | **अधीये** | **अधीष्व** | study |
+
+        Hold on to one rule: with a single person the root is heavy, with many it is light. **अस्ति** but **सन्ति**; **रोदिति** but **रुदन्ति**; **ब्रवीमि** but **ब्रूमः** = we say.
+
+        This is the second class.
+  - kind: explain
+    text:
+      hi: |
+        ### जो अपना पहला अक्षर दोहराती हैं
+        **यच्छति** = देता है, आप लिखते आए हैं। उसी अर्थ में **ददाति** और भी अधिक चलता है। दा का पहला अक्षर दोहराया गया: द-दा। यह तीसरा गण है:
+
+        | वह | वे | मैं | हम | तुम, आज्ञा | |
+        |---|---|---|---|---|---|
+        | **ददाति** | **ददति** | **ददामि** | **दद्मः** | **देहि** | देना |
+        | **दधाति** | **दधति** | **दधामि** | **दध्मः** | **धेहि** | रखना, धारण करना |
+        | **जुहोति** | **जुह्वति** | **जुहोमि** | **जुहुमः** | **जुहुधि** | अग्नि में आहुति देना |
+        | **बिभेति** | **बिभ्यति** | **बिभेमि** | **बिभीमः** | | डरना |
+
+        इस गण में "वे" के रूप में न नहीं आता: **पठन्ति**, पर **ददति**। भूल यहीं होती है, क्योंकि हिन्दी में "ददाति" और "ददति" लगभग एक-से सुनाई देते हैं। पहला एक का है, दूसरा बहुतों का।
+
+        **बिभेति** के साथ जिससे डर हो वह पंचमी में: **व्याघ्रात् बिभेति**। **अभिदधाति** = कहता है, इसी **दधाति** से बना है।
+
+        भूतकाल और "चाहिए" वाले रूप जो बार-बार मिलेंगे:
+
+        | | भूत | चाहिए |
+        |---|---|---|
+        | बोलना | **अब्रवीत्** | **ब्रूयात्** |
+        | देना | **अददात्** | **दद्यात्** |
+        | मारना | **अहन्** | **हन्यात्** |
+        | सोना | **अशेत** | **शयीत** |
+        | रोना | **अरोदीत्** या **अरोदत्** | **रुद्यात्** |
+      en: |
+        ### Those that repeat their first sound
+        You have been writing **यच्छति** = gives. For the same meaning **ददाति** is even more common. The first sound of dā is said twice: da-dā. This is the third class:
+
+        | he, she | they | I | we | command to "you" | |
+        |---|---|---|---|---|---|
+        | **ददाति** | **ददति** | **ददामि** | **दद्मः** | **देहि** | give |
+        | **दधाति** | **दधति** | **दधामि** | **दध्मः** | **धेहि** | put, hold |
+        | **जुहोति** | **जुह्वति** | **जुहोमि** | **जुहुमः** | **जुहुधि** | offer into the fire |
+        | **बिभेति** | **बिभ्यति** | **बिभेमि** | **बिभीमः** | | fear |
+
+        In this class the "they" form has no n: **पठन्ति**, but **ददति**. This is where slips happen, for **ददाति** and **ददति** sound almost alike. The first is one person, the second is many.
+
+        With **बिभेति** the thing feared is in the ablative: **व्याघ्रात् बिभेति** = is afraid of the tiger. **अभिदधाति** = says, is made from this **दधाति**.
+
+        Past and "should" forms you will keep meeting:
+
+        | | past | should |
+        |---|---|---|
+        | say | **अब्रवीत्** | **ब्रूयात्** |
+        | give | **अददात्** | **दद्यात्** |
+        | strike | **अहन्** | **हन्यात्** |
+        | sleep | **अशेत** | **शयीत** |
+        | weep | **अरोदीत्** or **अरोदत्** | **रुद्यात्** |
+  - kind: table
+    text: {hi: "**ददाति** की पूरी तालिका। एकवचन के तीनों रूपों में धातु का आ बना रहता है, बाकी सब में हट जाता है।", en: "The whole table of **ददाति**. The three singular forms keep the ā of the root; everywhere else it drops out."}
+    table: {entry: dA.v3, table: lat.P.active}
+  - kind: read
+    text:
+      hi: |
+        **ब्रूयान्न** में दो शब्द हैं: **ब्रूयात् न**। **सत्यमप्रियम्** में भी: **सत्यम् अप्रियम्**। (**अप्रियम्** = जो प्रिय न हो)
+      en: |
+        **ब्रूयान्न** holds two words, **ब्रूयात् न**, and so does **सत्यमप्रियम्**: **सत्यम् अप्रियम्**. (**अप्रियम्** = unpleasant)
+    example:
+      text: "सत्यं ब्रूयात् प्रियं ब्रूयान्न ब्रूयात् सत्यमप्रियम्।"
+      meaning: {hi: "सच बोलना चाहिए, प्रिय बोलना चाहिए; ऐसा सच नहीं बोलना चाहिए जो अप्रिय हो।", en: "One should speak the truth, one should speak what is pleasant; one should not speak a truth that is unpleasant."}
+      source: {id: dcs, where: "Manusmṛti 4.138 (DCS: ManuS, 4, 138.1)"}
+  - kind: read
+    text:
+      hi: |
+        हर पंक्ति एक सीढ़ी है: जो मिला, वही अगले का कारण बनता है। पंचमी इसे दिखाती है: **विनयात्**, **पात्रत्वात्**, **धनात्**। (**विनयः** = विनम्रता, **पात्रता**, **पात्रत्वम्** = योग्यता, **आप्नोति** = पाता है, **धर्मः** = धर्म, **सुखम्** = सुख)
+      en: |
+        The verse is a flight of steps: what is gained becomes the cause of the next thing. The ablative shows it: **विनयात्**, **पात्रत्वात्**, **धनात्**. (**विनयः** = humility, **पात्रता**, **पात्रत्वम्** = worthiness, **आप्नोति** = obtains, **धर्मः** = right conduct, **सुखम्** = happiness)
+    example:
+      text: "विद्या ददाति विनयं विनयाद् याति पात्रताम्। पात्रत्वाद् धनमाप्नोति धनाद् धर्मं ततः सुखम्॥"
+      meaning: {hi: "विद्या विनय देती है, विनय से मनुष्य योग्यता तक पहुँचता है; योग्यता से धन पाता है, धन से धर्म, और उससे सुख।", en: "Learning gives humility, through humility one comes to worthiness; from worthiness one gains wealth, from wealth right conduct, and from that, happiness."}
+      source: {id: dcs, where: "Hitopadeśa, प्रस्तावना 6 · prologue 6 (DCS: Hitop, 0, 6.1–2)"}
+  - kind: exercise
+    exercise:
+      id: C18-1
+      kind: match
+      prompt: {hi: "\"वह\" को \"वे\" से जोड़िए।", en: "Match \"he\" with \"they\"."}
+      options: ["**ब्रवीति**|**ब्रुवन्ति**", "**हन्ति**|**घ्नन्ति**", "**रोदिति**|**रुदन्ति**", "**ददाति**|**ददति**", "**शेते**|**शेरते**", "**याति**|**यान्ति**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "बहुतों के साथ धातु हल्की हो जाती है।", en: "With many, the root grows light."}]
+      skills: [verb.gana2, verb.gana3, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: C18-2
+      kind: type_form
+      prompt: {hi: "\"हम देते हैं\" लिखिए।", en: "Write \"we give\"."}
+      show: "ददामि"
+      answers: ["(दद्मः/दद्महे)"]
+      hints: [{hi: "दा का आ यहाँ गिर जाता है। अंत **-मः** है।", en: "The ā of dā drops out here. The ending is **-मः**."}]
+      skills: [verb.gana3, tense.lat.1.p, "word:dA.v3"]
+  - kind: exercise
+    exercise:
+      id: C18-3
+      kind: type_form
+      prompt: {hi: "\"बोलो\" (एक व्यक्ति से) लिखिए।", en: "Write \"speak\" (to one person)."}
+      show: "ब्रवीति"
+      answers: ["ब्रूहि"]
+      hints: [{hi: "हल्की धातु ब्रू, और **याहि** वाला अंत।", en: "The light root brū, with the ending of **याहि**."}]
+      skills: [verb.gana2, tense.lot.2.s, "word:brU.v2"]
+  - kind: exercise
+    exercise:
+      id: C18-4
+      kind: choose
+      prompt: {hi: "\"लोग धन देते हैं।\"", en: "\"People give money.\""}
+      options: ["**जनाः धनं ददति**", "**जनाः धनं ददाति**", "**जनाः धनं ददातु**"]
+      answers: ["0"]
+      hints: [{hi: "\"वे\" वाला रूप चाहिए, और इस गण में उसमें न नहीं आता।", en: "You need the \"they\" form, and in this class it has no n."}]
+      skills: [verb.gana3, agree.verb]
+  - kind: exercise
+    exercise:
+      id: C18-5
+      kind: fill
+      prompt: {hi: "बच्चा माँ के पास सोता है।", en: "The child sleeps beside its mother."}
+      show: "शिशुः मातुः समीपे ___।"
+      answers: ["(शेते/स्वपिति)"]
+      hints: [{hi: "**-ते** वाली क्रिया है, और अकेले बच्चे की बात है।", en: "It is a verb in **-ते**, and there is only one child."}]
+      skills: [verb.gana2, "word:SI.v2"]
+  - kind: exercise
+    exercise:
+      id: C18-6
+      kind: fill
+      prompt: {hi: "मैं किसी से नहीं डरता, नहीं डरती।", en: "I am not afraid of anyone."}
+      show: "अहं कस्मात् अपि न ___।"
+      answers: ["बिभेमि"]
+      hints: [{hi: "\"वह डरता है\" **बिभेति** है। केवल अंत बदलिए।", en: "\"He fears\" is **बिभेति**. Change only the ending."}]
+      skills: [verb.gana3, "word:BI.v3"]
+  - kind: exercise
+    exercise:
+      id: C18-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: दादाजी सुबह अग्नि में आहुति देते हैं।", en: "Build the sentence: In the morning Grandfather makes an offering in the fire."}
+      options: ["जुहोति", "अग्नौ", "पितामहः", "प्रातः"]
+      answers: ["पितामहः प्रातः अग्नौ जुहोति"]
+      hints: [{hi: "कौन, कब, किसमें, और अंत में क्रिया।", en: "Who, when, into what, and the verb last."}]
+      skills: [verb.gana3, "word:hu.v3"]
+  - kind: exercise
+    exercise:
+      id: C18-8
+      kind: fix
+      prompt: {hi: "धातु भारी रह गई। सुधारिए: बच्चे रोते हैं।", en: "The root has stayed heavy. Repair: The children are crying."}
+      show: "बालकाः रोदन्ति।"
+      answers: ["बालकाः रुदन्ति"]
+      hints: [{hi: "**सन्ति** को याद कीजिए: बहुतों के साथ हल्का रूप।", en: "Remember **सन्ति**: with many, the light form."}]
+      skills: [verb.gana2, "word:rud.v2"]
+  - kind: exercise
+    exercise:
+      id: C18-9
+      kind: fix
+      prompt: {hi: "एक व्यक्ति दे रहा है, क्रिया बहुतों की है। सुधारिए: वह मित्र को पुस्तक देता है।", en: "One person is giving, but the verb is for many. Repair: He gives a book to his friend."}
+      show: "सः मित्राय पुस्तकं ददति।"
+      answers: ["सः मित्राय पुस्तकं (ददाति/दत्ते/यच्छति)"]
+      hints: [{hi: "केवल एक मात्रा का अंतर है।", en: "The two forms differ by the length of one vowel."}]
+      skills: [verb.gana3, "word:dA.v3"]
+  - kind: exercise
+    exercise:
+      id: C18-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "ये प्रतिदिनम् अधीयते ते प्रश्नात् न बिभ्यति।"
+      answers: ["hi:जो रोज़ पढ़ते हैं वे प्रश्न से नहीं डरते", "hi:जो लोग प्रतिदिन अध्ययन करते हैं, वे सवाल से नहीं डरते", "en:Those who study every day are not afraid of a question", "en:People who study daily do not fear a question"]
+      hints: [{hi: "दोनों क्रियाएँ \"वे\" की हैं। (**प्रतिदिनम्** = रोज़)", en: "Both verbs are \"they\" forms. (**प्रतिदिनम्** = every day)"}]
+      skills: [verb.gana2, verb.gana3, syntax.relative]
+  - kind: exercise
+    exercise:
+      id: C18-11
+      kind: to_sanskrit
+      prompt: {hi: "तुम क्यों रो रही हो? बोलो। (एक व्यक्ति से)", en: "Why are you crying? Speak. (to one person)"}
+      answers: ["[त्वं] (किमर्थं/कस्मात्/कुतः/किं) रोदिषि? (ब्रूहि/वद/कथय)"]
+      hints: [{hi: "\"तू\" वाला अंत **-सि** है, जो यहाँ इ के बाद **-षि** हो जाता है।", en: "The \"you\" ending **-सि** turns into **-षि** after i."}]
+      skills: [verb.gana2, "word:rud.v2", tense.lot.2.s]
+  - kind: exercise
+    exercise:
+      id: C18-12
+      kind: to_sanskrit
+      prompt: {hi: "मत रो। मैं तुम्हें फल दूँगी। (**मा** से शुरू कीजिए)", en: "Do not cry. I shall give you some fruit. (Begin with **मा**.)"}
+      answers: ["मा रुदिहि। [अहं] (तुभ्यं/ते) (फलं/फलानि) (दास्यामि/दास्ये)", "मा (रोदीः/रुदः)। [अहं] (तुभ्यं/ते) (फलं/फलानि) (दास्यामि/दास्ये)"]
+      hints: [{hi: "**मा** के साथ आज्ञा का रूप। \"दूँगी\" में धातु दोहराई नहीं जाती: दा सीधे भविष्य में।", en: "**मा** with the command form. In the future the root is not repeated: dā goes straight in."}]
+      skills: [verb.gana2, syntax.prohibition, tense.lrt, "word:dA.v3"]
+  - kind: write
+    text:
+      hi: |
+        एक छोटे बच्चे का रोना और चुप होना लिखिए। वह क्यों रोता है, कौन क्या बोलता है, कौन क्या देता है, अंत में कौन सो जाता है?
+      en: |
+        Write how a small child cries and grows quiet. Why does it cry, who says what, who gives it what, and who falls asleep in the end?
+    exercise:
+      id: C18-13
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **रोदिति**, **ब्रवीति**, **ददाति**, **शेते** अपने किसी भी रूप में आएँ।", en: "Write six sentences. Use **रोदिति**, **ब्रवीति**, **ददाति** and **शेते** in any of their forms."}
+      skills: [verb.gana2, verb.gana3]

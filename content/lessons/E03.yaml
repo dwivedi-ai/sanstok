@@ -1,0 +1,214 @@
+id: E03
+steps:
+  - kind: explain
+    text:
+      hi: |
+        लोग समझते हैं कि बल बड़े शब्दों से आता है। अच्छे गद्य में वह प्रायः तीन सादी चीज़ों से आता है: ठीक क्रिया, छोटा वाक्य, और सही जगह पर रुकना।
+
+        **ओजः** = लेख का तेज, बल; **माधुर्यम्** = मिठास, कोमलता; **बलम्** = बल। वीरता और क्रोध को **ओजः** चाहिए, प्रेम और शोक को **माधुर्यम्**, और साफ़ होना दोनों को।
+
+        ### ठीक क्रिया
+
+        **करोति** और **अस्ति** सब कुछ कर लेते हैं, इसलिए कुछ दिखाते नहीं।
+
+        | ढीला | कसा हुआ |
+        |---|---|
+        | **सः गमनं करोति।** | **सः धावति।** या **सः गच्छति।** |
+        | **नदी शीघ्रा अस्ति।** | **नदी धावति।** |
+        | **सा दुःखिता अस्ति।** | **सा रोदिति।** |
+        | **अग्निः वनस्य नाशं करोति।** | **अग्निः वनं दहति।** |
+
+        **धावति** = दौड़ता है, **रोदिति** = रोता है, **दहति** = जलाता है।
+      en: |
+        People think that force comes from big words. In good prose it mostly comes from three plain things: the exact verb, the short sentence, and stopping in the right place.
+
+        **ओजः** = vigour, force in writing; **माधुर्यम्** = sweetness; **बलम्** = strength. Courage and anger want **ओजः**, love and grief want **माधुर्यम्**, and both need to be clear.
+
+        ### The exact verb
+
+        **करोति** and **अस्ति** can do everything, and so they show nothing.
+
+        | Slack | Tight |
+        |---|---|
+        | **सः गमनं करोति।** | **सः धावति।** or **सः गच्छति।** |
+        | **नदी शीघ्रा अस्ति।** | **नदी धावति।** |
+        | **सा दुःखिता अस्ति।** | **सा रोदिति।** |
+        | **अग्निः वनस्य नाशं करोति।** | **अग्निः वनं दहति।** |
+
+        **धावति** = runs, **रोदिति** = weeps, **दहति** = burns.
+  - kind: explain
+    text:
+      hi: |
+        ### लय: लंबा, लंबा, छोटा
+
+        **लयः** = लय। दो लंबे वाक्यों के बाद एक छोटा वाक्य आए तो पाठक वहीं रुकता है। इसलिए सबसे ज़रूरी बात छोटे वाक्य को दीजिए।
+
+        **सः सर्वान् ग्रामान् अगच्छत्, सर्वाणि द्वाराणि अपश्यत्, सर्वान् जनान् अपृच्छत्। पुत्रः न आसीत्।**
+
+        ### चढ़ाव: फ़ैसला अंत में
+
+        **उद्दीपनम्** = भड़काना, और तेज़ करना। एक ही साँचे को दोहराइए और फ़ैसला अंतिम शब्द तक रोकिए:
+
+        **यः यः सत्यं वदति, यः यः न बिभेति, यः यः श्रान्तः अपि चलति, तस्य तस्य अहं मित्रम्।**
+
+        **यः यः … तस्य तस्य** = जो-जो … उस-उस का। (**श्रान्तः** = थका हुआ)
+
+        ### अंतिम शब्द
+
+        वाक्य का आखिरी शब्द कान में सबसे देर तक रहता है। वहाँ **अस्ति** मत छोड़िए; वह शब्द रखिए जिसके लिए वाक्य लिखा गया।
+      en: |
+        ### Rhythm: long, long, short
+
+        **लयः** = rhythm. When a short sentence follows two long ones, the reader stops there. So give the most important thing to the short sentence.
+
+        **सः सर्वान् ग्रामान् अगच्छत्, सर्वाणि द्वाराणि अपश्यत्, सर्वान् जनान् अपृच्छत्। पुत्रः न आसीत्।**
+
+        ### Climbing: keep the verdict for the end
+
+        **उद्दीपनम्** = kindling, making something blaze. Repeat one frame, and hold the verdict back until the last word:
+
+        **यः यः सत्यं वदति, यः यः न बिभेति, यः यः श्रान्तः अपि चलति, तस्य तस्य अहं मित्रम्।**
+
+        **यः यः … तस्य तस्य** = whoever … of each such person. (**श्रान्तः** = tired)
+
+        ### The last word
+
+        The last word of a sentence stays longest in the ear. Do not leave **अस्ति** there; put the word for whose sake the sentence was written.
+  - kind: read
+    text:
+      hi: |
+        भर्तृहरि, जीवन के अंतिम छोर से। (**भोगः** = सुख, **भुक्तः** = भोगा गया, **तपः** = तप, **तप्तः** = तपाया गया, **यातः** = गया, **तृष्णा** = चाह, **जीर्णः** = बूढ़ा, जर्जर)
+
+        एक साँचा, चार बार: **न … वयम् एव …**। एक भी विशेषण नहीं, एक भी बड़ा समास नहीं। **एव** हर बार उँगली हमारी ओर मोड़ देता है। **यातः** से **याताः**: एक मात्रा ने समय और मनुष्य को बदल दिया।
+      en: |
+        Bhartṛhari, from the far end of life. (**भोगः** = pleasure, **भुक्तः** = consumed, **तपः** = austerity, **तप्तः** = scorched, **यातः** = gone, **तृष्णा** = craving, **जीर्णः** = old, worn out)
+
+        One frame, four times: **न … वयम् एव …**. There is not one adjective for ornament and not one long compound. Each time **एव** turns the finger towards us. From **यातः** to **याताः**: one long vowel changes time into people.
+    example:
+      text: "भोगा न भुक्ता वयमेव भुक्तास्तपो न तप्तं वयमेव तप्ताः। कालो न यातो वयमेव यातास्तृष्णा न जीर्णा वयमेव जीर्णाः॥"
+      meaning: {hi: "हमने सुख नहीं भोगे, हम ही भोग लिए गए। हमने तप नहीं तपा, हम ही तप गए। समय नहीं बीता, हम ही बीत गए। चाह बूढ़ी नहीं हुई, हम ही बूढ़े हो गए।", en: "We did not consume pleasures; we ourselves were consumed. We did not perform austerity; we ourselves were scorched. Time did not pass; it was we who passed. Craving did not grow old; it was we who grew old."}
+      source: {id: dcs, where: "Śatakatraya 3.7"}
+  - kind: exercise
+    exercise:
+      id: E03-1
+      kind: match
+      prompt: {hi: "ढीले वाक्य को उसकी कसी हुई क्रिया से जोड़िए।", en: "Match each slack phrase with its exact verb."}
+      options: ["**रोदनं करोति**|**रोदिति**", "**वनस्य नाशं करोति** (अग्निः)|**दहति**", "**शीघ्रं गमनं करोति**|**धावति**", "**प्रश्नं करोति**|**पृच्छति**", "**दानं करोति**|**यच्छति**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "काम का नाम ही क्रिया बन सकता है क्या?", en: "Can the name of the action itself become the verb?"}]
+      skills: [style.force]
+  - kind: exercise
+    exercise:
+      id: E03-2
+      kind: choose
+      prompt: {hi: "सबसे ज़रूरी बात: बेटा नहीं लौटा। किस रूप में वह सबसे गहरी उतरती है? (**ज्वालयति** = जलाता है)", en: "The thing that matters: the son did not come back. In which version does it go deepest? (**ज्वालयति** = lights)"}
+      options: ["**पुत्रः न आगच्छत् इति कारणात् माता प्रतिदिनं द्वारे तिष्ठति दीपं च ज्वालयति।**", "**माता प्रतिदिनं दीपं ज्वालयति, द्वारे तिष्ठति, मार्गं पश्यति। पुत्रः न आगच्छति।**", "**माता अतीव अतीव दुःखिता अस्ति यतः पुत्रः न आगच्छति।**"]
+      answers: ["1"]
+      hints: [{hi: "छोटा वाक्य कहाँ है, और उसके पहले क्या है?", en: "Where is the short sentence, and what comes before it?"}]
+      skills: [style.rhythm, style.force]
+  - kind: exercise
+    exercise:
+      id: E03-3
+      kind: type_form
+      prompt: {hi: "एक शब्द में कसिए।", en: "Tighten it into one word."}
+      show: "सः भोजनं करोति → सः ___"
+      answers: ["खादति", "भुङ्क्ते", "अत्ति"]
+      hints: [{hi: "वह क्रिया जिससे “भोजन” निकला है, या रोज़ वाली।", en: "The verb behind the word for a meal, or the everyday one."}]
+      skills: [style.force, tense.lat.3.s]
+  - kind: exercise
+    exercise:
+      id: E03-4
+      kind: fill
+      prompt: {hi: "जो-जो माँगता है, उस-उस को वह देती है। (**याचते** = माँगता है)", en: "Whoever asks, to each she gives. (**याचते** = asks for)"}
+      show: "यः यः याचते, ___ ___ सा यच्छति।"
+      answers: ["तस्मै तस्मै"]
+      hints: [{hi: "देने के साथ चतुर्थी, और वह भी दो बार।", en: "Giving takes the dative, and here it comes twice."}]
+      skills: [style.force, govern.dA, syntax.relative]
+  - kind: exercise
+    exercise:
+      id: E03-5
+      kind: fill
+      prompt: {hi: "भर्तृहरि के साँचे में: रास्ता नहीं थका, हम ही थक गए।", en: "In Bhartṛhari's frame: The road did not grow tired; it was we who grew tired."}
+      show: "मार्गः न श्रान्तः, वयम् ___ ___।"
+      answers: ["एव श्रान्ताः"]
+      hints: [{hi: "“ही”, और फिर वही शब्द बहुवचन में।", en: "First the word that points at us, then the same word in the plural."}]
+      skills: [style.force, agree.ta, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: E03-6
+      kind: fix
+      prompt: {hi: "**करोति** हटाकर सीधी क्रिया लाइए: सैनिक गाँव की रक्षा करते हैं।", en: "Remove **करोति** and bring in the direct verb: The soldiers protect the village."}
+      show: "सैनिकाः ग्रामस्य रक्षणं कुर्वन्ति।"
+      answers: ["सैनिकाः ग्रामं (रक्षन्ति/पालयन्ति)"]
+      hints: [{hi: "अब गाँव सीधा कर्म बन जाएगा।", en: "Now the village becomes the direct object."}]
+      skills: [style.force, case.2.s, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: E03-7
+      kind: fix
+      prompt: {hi: "अंतिम शब्द कमज़ोर है। वाक्य को छोटा कीजिए ताकि वह “सत्य” पर रुके: मेरा धन केवल सत्य है।", en: "The last word is weak. Shorten the sentence so that it stops on “truth”: My only wealth is truth."}
+      show: "सत्यम् एव मम धनम् अस्ति इति अहं वदामि।"
+      answers: ["मम_धनं_सत्यम्", "मम_धनं_सत्यम्_एव", "मम_धनम्_एकं_सत्यम्"]
+      hints: [{hi: "क्रिया की ज़रूरत नहीं। क्रम उलटिए।", en: "No verb is needed. Turn the order round."}]
+      skills: [style.force, syntax.copula, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E03-8
+      kind: order
+      prompt: {hi: "चढ़ाव बनाइए, फ़ैसला अंत में: जो-जो गिरा और फिर उठा, उस-उस को प्रणाम। (**नमः** = प्रणाम)", en: "Build the climb, with the verdict last: Whoever fell and rose again, to each of them my salute. (**नमः** = salutation)"}
+      options: ["नमः", "यः", "पुनः", "तस्मै", "पतितः", "यः", "उत्थितः", "तस्मै"]
+      answers: ["यः_यः_पतितः पुनः_उत्थितः तस्मै_तस्मै_नमः"]
+      hints: [{hi: "दो जोड़े: **यः यः** और **तस्मै तस्मै**।", en: "Two pairs: **यः यः** and **तस्मै तस्मै**."}]
+      skills: [style.force, style.rhythm, govern.namas]
+  - kind: exercise
+    exercise:
+      id: E03-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "गृहं दग्धम्। धनं गतम्। मित्राणि दूरे। सः अहसत्।"
+      answers: ["hi:घर जल गया। धन चला गया। मित्र दूर हैं। वह हँसा।", "hi:घर जल गया, पैसा गया, दोस्त दूर थे। वह हँस पड़ा।", "en:The house was burnt. The money was gone. The friends were far away. He laughed.", "en:The house has burned down, the wealth is gone, friends are far off. He laughed."]
+      hints: [{hi: "**दग्धम्** = जला हुआ। चारों वाक्य अलग-अलग ही रखिए।", en: "**दग्धम्** = burnt. Keep the four sentences apart."}]
+      skills: [style.rhythm, krt.ta]
+  - kind: exercise
+    exercise:
+      id: E03-10
+      kind: to_sanskrit
+      prompt: {hi: "समय नहीं गया, हम ही गए। (**यातः** या **गतः** से)", en: "Time did not go; it was we who went. (with **यातः** or **गतः**)"}
+      answers: ["(कालः/समयः) न_यातः वयम्_एव_याताः", "(कालः/समयः) न_गतः वयम्_एव_गताः"]
+      hints: [{hi: "श्लोक की तीसरी पंक्ति, अब बिना जोड़ के।", en: "The third line of the verse, now with the words apart."}]
+      skills: [style.force, krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: E03-11
+      kind: to_sanskrit
+      prompt: {hi: "आग बुझ गई। माँ नहीं सोई। (दो छोटे वाक्य; **शान्तः** = बुझा हुआ, शांत)", en: "The fire went out. Mother did not sleep. (two short sentences; **शान्तः** = gone out, calm)"}
+      answers: ["अग्निः शान्तः [अभवत्] । माता न (सुप्ता/अस्वपत्/सुप्तवती/अशेत)"]
+      hints: [{hi: "क्रिया सीधी रखिए; “और” मत जोड़िए।", en: "Keep the verbs direct, and do not add “and”."}]
+      skills: [style.rhythm, krt.ta-motion]
+  - kind: write
+    text:
+      hi: |
+        अपने जीवन का एक मिनट चुनिए जिसमें कुछ बदल गया: फ़ोन की घंटी, दरवाज़ा, एक चिट्ठी। उसे दस छोटे वाक्यों में लिखिए।
+
+        नियम कड़े हैं, इसलिए खेल अच्छा है:
+        1. **करोति** और **अस्ति** नहीं।
+        2. भाव का कोई नाम नहीं; केवल जो हुआ।
+        3. दो लंबे वाक्य, फिर एक तीन शब्द का।
+        4. अंतिम शब्द वही हो जिसके लिए आपने यह मिनट चुना।
+
+        ज़ोर से पढ़िए। जहाँ आवाज़ अपने आप धीमी हुई, वहीं आपका सच्चा वाक्य है।
+      en: |
+        Choose one minute of your life in which something changed: a telephone ringing, a door, a letter. Write it in ten short sentences.
+
+        The rules are strict, which makes it a good game:
+        1. No **करोति** and no **अस्ति**.
+        2. No feeling is named; only what happened.
+        3. Two long sentences, then one of three words.
+        4. Let the last word be the one for which you chose this minute.
+
+        Read it aloud. Where your voice slowed by itself, there is your true sentence.
+    exercise:
+      id: E03-12
+      kind: free_write
+      prompt: {hi: "एक मिनट जिसमें कुछ बदल गया, दस वाक्यों में।", en: "A minute in which something changed, in ten sentences."}
+      skills: [style.force, style.rhythm]

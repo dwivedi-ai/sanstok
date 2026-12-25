@@ -1,0 +1,277 @@
+# One row per DCS text. Written for sanstok by hand; DCS itself gives neither genre nor author.
+# genre   what kind of text it is
+# author  the traditional or usual attribution, for display only; empty where unknown, disputed or collective
+# tier    3 = simple narrative, first choice for a beginner's example; 2 = literature worth quoting; 1 = other; 0 = technical, Vedic or Buddhist Hybrid: only when nothing else has the word
+# period  only where the DCS time slot is plainly wrong or missing; see works.py
+title	genre	author	tier	period
+Abhidharmakośa	philosophy	Vasubandhu	1	
+Abhidharmakośabhāṣya	commentary	Vasubandhu	0	
+Abhidhānacintāmaṇi	lexicon	Hemacandra	0	
+Abhinavacintāmaṇi	medicine		0	
+Acintyastava	poetry	Nāgārjuna	1	
+Agastīyaratnaparīkṣā	treatise		1	
+Agnipurāṇa	purana		1	
+Aitareya-Āraṇyaka	veda		0	
+Aitareyabrāhmaṇa	veda		0	
+Aitareyopaniṣad	veda		0	
+Amarakośa	lexicon	Amarasiṃha	0	
+Amaraughaśāsana	tantra		0	
+Amaruśataka	poetry	Amaru	2	
+Amṛtabindūpaniṣat	veda		0	
+Arthaśāstra	treatise	Kauṭilya	2	
+Atharvaprāyaścittāni	veda		0	
+Atharvaveda (Paippalāda)	veda		0	
+Atharvaveda (Śaunaka)	veda		0	
+Atharvavedapariśiṣṭa	veda		0	
+Avadānaśataka	buddhist		0	
+Ayurvedarasāyana	commentary		0	
+Aṣṭasāhasrikā	buddhist		0	
+Aṣṭādhyāyī	treatise	Pāṇini	1	
+Aṣṭāvakragīta	philosophy		1	
+Aṣṭāṅgahṛdayasaṃhitā	medicine	Vāgbhaṭa	0	
+Aṣṭāṅganighaṇṭu	lexicon		0	
+Aṣṭāṅgasaṃgraha	medicine	Vāgbhaṭa	0	
+Baudhāyanadharmasūtra	veda		0	
+Baudhāyanagṛhyasūtra	veda		0	
+Baudhāyanaśrautasūtra	veda		0	
+Bhadrabāhucarita	poetry		1	
+Bhairavastava	poetry		1	
+Bhallaṭaśataka	poetry	Bhallaṭa	2	
+Bhramarāṣṭaka	poetry		1	
+Bhāgavatapurāṇa	purana		2	
+Bhāradvājagṛhyasūtra	veda		0	
+Bhāradvājaśrautasūtra	veda		0	
+Bhāratamañjarī	poetry	Kṣemendra	2	
+Bhāvaprakāśa	medicine	Bhāvamiśra	0	
+Bodhicaryāvatāra	philosophy	Śāntideva	2	
+Brahmabindūpaniṣat	veda		0	
+Buddhacarita	poetry	Aśvaghoṣa	2	
+Bījanighaṇṭu	lexicon		0	
+Bṛhadāraṇyakopaniṣad	veda		0	
+Bṛhatkathāślokasaṃgraha	story	Budhasvāmin	2	
+Carakasaṃhitā	medicine	Caraka	0	
+Carakatattvapradīpikā	commentary		0	
+Caurapañcaśikā	poetry	Bilhaṇa	1	medieval
+Chāndogyopaniṣad	veda		0	
+Commentary on Amaraughaśāsana	commentary		0	
+Commentary on the Kādambarīsvīkaraṇasūtramañjarī	commentary		0	
+Commentary on the Kāvyālaṃkāravṛtti	commentary		0	
+Daśakumāracarita	story	Daṇḍin	2	
+Devīkālottarāgama	tantra		0	
+Devīmāhātmya	purana		1	
+Dhanurveda	treatise		1	
+Dhanvantarinighaṇṭu	lexicon		0	
+Divyāvadāna	buddhist		0	
+Drāhyāyaṇaśrautasūtra	veda		0	
+Garbhopaniṣat	veda		0	
+Garuḍapurāṇa	purana		1	
+Gautamadharmasūtra	veda		0	
+Gaṇakārikā	philosophy		1	
+Gheraṇḍasaṃhitā	tantra		0	
+Gobhilagṛhyasūtra	veda		0	
+Gokarṇapurāṇasāraḥ	purana		1	
+Gopathabrāhmaṇa	veda		0	
+Gorakṣaśataka	tantra		0	
+Gītagovinda	poetry	Jayadeva	1	
+Gūḍhārthadīpikā	commentary		0	
+Gṛhastharatnākara	law		1	
+Haribhaktivilāsa	law	Gopālabhaṭṭa	1	
+Harivaṃśa	epic		2	
+Harṣacarita	poetry	Bāṇa	2	
+Haṃsadūta	poetry	Rūpagosvāmin	1	
+Haṃsasaṃdeśa	poetry		1	
+Haṭhayogapradīpikā	tantra	Svātmārāma	0	
+Hiraṇyakeśigṛhyasūtra	veda		0	
+Hiraṇyakeśiśrautasūtra	veda		0	
+Hitopadeśa	story	Nārāyaṇa	3	
+Indu (ad AHS)	commentary		0	
+Jaiminigṛhyasūtra	veda		0	
+Jaiminīya-Upaniṣad-Brāhmaṇa	veda		0	
+Jaiminīyabrāhmaṇa	veda		0	
+Jaiminīyaśrautasūtra	veda		0	
+Janmamaraṇavicāra	philosophy		1	
+Kaiyadevanighaṇṭu	lexicon		0	
+Kathāsaritsāgara	story	Somadeva	2	
+Kauśikasūtra	veda		0	
+Kauśikasūtradārilabhāṣya	commentary		0	
+Kauśikasūtrakeśavapaddhati	commentary		0	
+Kauṣītakagṛhyasūtra	veda		0	
+Kauṣītakibrāhmaṇa	veda		0	
+Kauṣītakyupaniṣad	veda		0	
+Kaṭhopaniṣad	veda		0	
+Kaṭhāraṇyaka	veda		0	vedic
+Khādiragṛhyasūtra	veda		0	
+Kirātārjunīya	poetry	Bhāravi	2	
+Kokilasaṃdeśa	poetry	Uddaṇḍa	1	
+Kumārasaṃbhava	poetry	Kālidāsa	2	
+Kādambarīsvīkaraṇasūtramañjarī	treatise		1	
+Kālikāpurāṇa	purana		1	
+Kāmasūtra	treatise	Vātsyāyana	1	
+Kātyāyanasmṛti	law		1	
+Kātyāyanaśrautasūtra	veda		0	
+Kāvyādarśa	treatise	Daṇḍin	1	
+Kāvyālaṃkāra	treatise	Bhāmaha	1	
+Kāvyālaṃkāravṛtti	treatise	Vāmana	1	
+Kāśikāvṛtti	treatise	Jayāditya, Vāmana	1	
+Kāṭhakagṛhyasūtra	veda		0	
+Kāṭhakasaṃhitā	veda		0	
+Kūrmapurāṇa	purana		1	
+Kṛṣiparāśara	treatise		1	
+Kṛṣṇāmṛtamahārṇava	law		1	
+Lalitavistara	buddhist		0	
+Laṅkāvatārasūtra	buddhist		0	
+Liṅgapurāṇa	purana		1	
+Lāṭyāyanaśrautasūtra	veda		0	
+Madanapālanighaṇṭu	lexicon		0	
+Mahābhārata	epic	Vyāsa	2	
+Mahācīnatantra	tantra		0	
+Maitrāyaṇīsaṃhitā	veda		0	
+Manusmṛti	law	Manu	2	
+Matsyapurāṇa	purana		1	
+Maṇimāhātmya	treatise		1	
+Meghadūta	poetry	Kālidāsa	2	
+Mugdhāvabodhinī	commentary		0	
+Mukundamālā	poetry	Kulaśekhara	1	
+Muṇḍakopaniṣad	veda		0	
+Mānavagṛhyasūtra	veda		0	
+Mānavaśrautasūtra	veda		0	
+Mātṛkābhedatantra	tantra		0	
+Mīmāṃsāsūtrabhāṣya	philosophy	Śabara	1	
+Mūlamadhyamakārikāḥ	philosophy	Nāgārjuna	1	
+Mṛgendratantra	tantra		0	
+Mṛgendraṭīkā	commentary		0	
+Narasiṃhapurāṇa	purana		1	
+Narmamālā	poetry	Kṣemendra	1	
+Nibandhasaṃgraha	commentary		0	
+Nighaṇṭuśeṣa	lexicon	Hemacandra	0	
+Nirukta	veda	Yāska	0	
+Nyāyabhāṣya	philosophy	Vātsyāyana	1	
+Nyāyabindu	philosophy	Dharmakīrti	1	
+Nyāyasūtra	philosophy	Gautama	1	
+Nādabindūpaniṣat	veda		0	
+Nāradasmṛti	law		1	
+Nāḍīparīkṣā	medicine		0	
+Nāṭyaśāstra	treatise	Bharata	1	
+Nāṭyaśāstravivṛti	commentary	Abhinavagupta	0	
+Padārthacandrikā	commentary		0	
+Paramānandīyanāmamālā	lexicon		0	
+Paraśurāmakalpasūtra	tantra		0	
+Parāśaradharmasaṃhitā	law		1	
+Parāśarasmṛtiṭīkā	commentary		0	
+Pañcaviṃśabrāhmaṇa	veda		0	
+Pañcārthabhāṣya	philosophy	Kauṇḍinya	1	
+Prasannapadā	commentary	Candrakīrti	0	
+Pāraskaragṛhyasūtra	veda		0	
+Pāśupatasūtra	philosophy		1	
+Rasahṛdayatantra	alchemy		0	
+Rasakāmadhenu	alchemy		0	
+Rasamañjarī	alchemy		0	
+Rasaprakāśasudhākara	alchemy		0	
+Rasaratnasamuccaya	alchemy		0	
+Rasaratnasamuccayabodhinī	commentary		0	
+Rasaratnasamuccayadīpikā	commentary		0	
+Rasaratnasamuccayaṭīkā	commentary		0	
+Rasaratnākara	alchemy		0	
+Rasasaṃketakalikā	alchemy		0	
+Rasataraṅgiṇī	alchemy		0	
+Rasendracintāmaṇi	alchemy		0	
+Rasendracūḍāmaṇi	alchemy		0	
+Rasendrasārasaṃgraha	alchemy		0	
+Rasikapriyā	commentary		0	
+Rasikasaṃjīvanī	commentary		0	
+Rasādhyāya	alchemy		0	
+Rasādhyāyaṭīkā	commentary		0	
+Rasārṇava	alchemy		0	
+Rasārṇavakalpa	alchemy		0	
+Ratnadīpikā	treatise		1	
+Ratnaṭīkā	commentary		0	
+Rājamārtaṇḍa	commentary	Bhoja	0	
+Rājanighaṇṭu	lexicon		0	
+Rāmāyaṇa	epic	Vālmīki	2	
+Saddharmapuṇḍarīkasūtra	buddhist		0	early
+Sarvadarśanasaṃgraha	philosophy	Mādhava	1	
+Sarvāṅgasundarā	commentary		0	
+Saundarānanda	poetry	Aśvaghoṣa	2	
+Saṃvitsiddhi	philosophy		1	
+Saṅghabhedavastu	buddhist		0	
+Skandapurāṇa	purana		1	
+Skandapurāṇa (Revākhaṇḍa)	purana		1	
+Smaradīpikā	treatise		1	
+Spandakārikā	philosophy		1	
+Spandakārikānirṇaya	commentary		0	
+Sphuṭārthāvyākhyā	commentary		0	
+Suśrutasaṃhitā	medicine	Suśruta	0	
+Sāmavidhānabrāhmaṇa	veda		0	
+Sātvatatantra	tantra		0	
+Sāṃkhyakārikā	philosophy	Īśvarakṛṣṇa	1	
+Sāṃkhyakārikābhāṣya	philosophy	Gauḍapāda	1	
+Sāṃkhyatattvakaumudī	philosophy	Vācaspatimiśra	1	
+Sūryasiddhānta	treatise		1	
+Sūryaśataka	poetry	Mayūra	1	
+Sūryaśatakaṭīkā	commentary		0	
+Taittirīyabrāhmaṇa	veda		0	
+Taittirīyasaṃhitā	veda		0	
+Taittirīyopaniṣad	veda		0	
+Taittirīyāraṇyaka	veda		0	
+Tantrasāra	tantra	Abhinavagupta	0	
+Tantrākhyāyikā	story		3	
+Tantrāloka	tantra	Abhinavagupta	0	
+Tarkasaṃgraha	philosophy	Annaṃbhaṭṭa	1	
+Tattvavaiśāradī	commentary	Vācaspatimiśra	0	
+Toḍalatantra	tantra		0	
+Trikāṇḍaśeṣa	lexicon	Puruṣottamadeva	0	
+Uḍḍāmareśvaratantra	tantra		0	
+Vaikhānasadharmasūtra	veda		0	
+Vaikhānasagṛhyasūtra	veda		0	
+Vaikhānasaśrautasūtra	veda		0	
+Vaitānasūtra	veda		0	
+Vaiśeṣikasūtra	philosophy	Kaṇāda	1	
+Vaiśeṣikasūtravṛtti	commentary		0	
+Varāhapurāṇa	purana		1	
+Vasiṣṭhadharmasūtra	veda		0	
+Vetālapañcaviṃśatikā	story		3	
+Viṃśatikākārikā	philosophy	Vasubandhu	1	
+Viṃśatikāvṛtti	philosophy	Vasubandhu	1	
+Viṣṇupurāṇa	purana		2	
+Viṣṇusmṛti	law		1	
+Vājasaneyisaṃhitā (Mādhyandina)	veda		0	
+Vārāhagṛhyasūtra	veda		0	
+Vārāhaśrautasūtra	veda		0	
+Vātūlanāthasūtras	tantra		0	
+Vātūlanāthasūtravṛtti	commentary		0	
+Vṛddhayamasmṛti	law		1	
+Yogaratnākara	medicine		0	
+Yogasūtra	philosophy	Patañjali	1	
+Yogasūtrabhāṣya	philosophy	Vyāsa	1	
+Yājñavalkyasmṛti	law	Yājñavalkya	2	
+Ānandakanda	alchemy		0	
+Āpastambadharmasūtra	veda		0	
+Āpastambagṛhyasūtra	veda		0	
+Āpastambaśrautasūtra	veda		0	
+Āryāsaptaśatī	poetry	Govardhana	1	
+Āyurvedadīpikā	commentary	Cakrapāṇidatta	0	
+Āśvalāyanagṛhyasūtra	veda		0	
+Āśvālāyanaśrautasūtra	veda		0	
+Śatakatraya	poetry	Bhartṛhari	2	
+Śatapathabrāhmaṇa	veda		0	
+Śikṣāsamuccaya	philosophy	Śāntideva	1	classical
+Śira'upaniṣad	veda		0	
+Śivapurāṇa	purana		1	
+Śivasūtra	philosophy		1	
+Śivasūtravārtika	commentary		0	
+Śukasaptati	story		3	
+Śvetāśvataropaniṣad	veda		0	
+Śyainikaśāstra	treatise		1	
+Śāktavijñāna	tantra		0	
+Śārṅgadharasaṃhitā	medicine	Śārṅgadhara	0	
+Śārṅgadharasaṃhitādīpikā	commentary		0	
+Śāṅkhāyanagṛhyasūtra	veda		0	
+Śāṅkhāyanaśrautasūtra	veda		0	vedic
+Śāṅkhāyanāraṇyaka	veda		0	
+Ṛgveda	veda		0	
+Ṛgvedakhilāni	veda		0	
+Ṛgvedavedāṅgajyotiṣa	veda		0	
+Ṛgvidhāna	veda		0	
+Ṛtusaṃhāra	poetry	Kālidāsa	2	
+Ṣaḍviṃśabrāhmaṇa	veda		0	
+Ṭikanikayātrā	treatise		1	

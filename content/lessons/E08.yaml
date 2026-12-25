@@ -1,0 +1,187 @@
+id: E08
+steps:
+  - kind: explain
+    text:
+      hi: |
+        कभी सबसे ज़रूरी बात वही होती है जो कही नहीं गई। आनन्दवर्धन ने इसे **ध्वनिः** कहा: घंटा बज चुकने के बाद जो गूँज रहती है। **व्यञ्जना** = इशारे से अर्थ जगाने की शक्ति।
+
+        | कहा गया | समझा गया |
+        |---|---|
+        | **सूर्यः अस्तं गतः।** = सूर्य डूब गया। | चरवाहे से: गायें घर ले चलो। प्रेमी से: अब मिलने का समय है। |
+        | **तव पात्रं पूर्णम् एव।** = तुम्हारी थाली भरी ही है। | तुमने कुछ खाया नहीं। क्या बात है? |
+        | **द्वारम् उद्घाटितम् अस्ति।** = दरवाज़ा खुला है। | चले जाओ। या: लौट आओ। |
+
+        वाक्य एक ही है, अर्थ बोलने वाले और सुनने वाले से बनता है। इसलिए ध्वनि के लिए रहस्यमय शब्द नहीं, साफ़ परिस्थिति चाहिए। जिसे उजाला चाहिए, वह दीये की देखभाल करता है: सीधा अर्थ जितना साफ़, इशारा उतना दूर जाता है।
+      en: |
+        Sometimes the most important thing is the one that was not said. Ānandavardhana called it **ध्वनिः**: the resonance that stays after the bell has been struck. **व्यञ्जना** = the power of waking a meaning by suggestion.
+
+        | Said | Understood |
+        |---|---|
+        | **सूर्यः अस्तं गतः।** = The sun has set. | To a cowherd: take the cows home. To a lover: it is time to meet. |
+        | **तव पात्रं पूर्णम् एव।** = Your plate is still full. | You have eaten nothing. What is the matter? |
+        | **द्वारम् उद्घाटितम् अस्ति।** = The door is open. | Go. Or: come back. |
+
+        The sentence is the same; the meaning is made by who speaks and who hears. So suggestion needs a clear situation and not mysterious words. Whoever wants light takes care of the lamp: the clearer the plain sense, the farther the hint will travel.
+  - kind: explain
+    text:
+      hi: |
+        ### चार औज़ार
+
+        1. **सङ्केतः** = इशारा: किसी को एक छोटा, बेमतलब-सा काम करते दिखाइए, ठीक उस समय जब बड़ी बात हो रही हो।
+        2. **मौनम्**: प्रश्न पूछा गया, उत्तर नहीं आया। अगला वाक्य किसी और चीज़ का हो।
+        3. एक छोटा शब्द: **अपि**, **एव**, **तु**। **पुत्रः अपि आगतः।** = बेटा भी आया: मतलब, उसकी आशा नहीं थी।
+        4. **अवसानम्** = अंत: अर्थ बताने वाला आखिरी वाक्य काट दीजिए।
+
+        ### सबसे आम भूल
+
+        लेखक इशारा करता है, फिर डर जाता है कि पाठक नहीं समझेगा, और समझा देता है:
+
+        **वृद्धा द्वारे दीपं स्थापयति। सा पुत्रं प्रतीक्षते इति अर्थः।**
+
+        दूसरा वाक्य पहले का गला घोंट देता है। **इति अर्थः** = यानी; कहानी में यह शब्द दिखे तो रुक जाइए।
+
+        पर याद रखिए: पत्र में तिथि, निबंध में तर्क, सूचना में पता, ये इशारे से नहीं कहे जाते। ध्वनि कहानी, कविता और अंत के लिए है।
+      en: |
+        ### Four tools
+
+        1. **सङ्केतः** = sign, hint: show someone doing a small, seemingly pointless thing at the very moment when something great is being spoken of.
+        2. **मौनम्**: a question was asked and no answer came. Let the next sentence be about something else.
+        3. One small word: **अपि**, **एव**, **तु**. **पुत्रः अपि आगतः।** = Even the son came: that is, nobody had expected him.
+        4. **अवसानम्** = the end: cut the last sentence, the one that explains the meaning.
+
+        ### The commonest mistake
+
+        The writer gives a hint, then is afraid that the reader will miss it, and explains:
+
+        **वृद्धा द्वारे दीपं स्थापयति। सा पुत्रं प्रतीक्षते इति अर्थः।**
+
+        The second sentence strangles the first. **इति अर्थः** = that is to say; if you see it in a story, stop.
+
+        But remember: the date in a letter, the reason in an essay, the address in a notice are not given by hints. Suggestion is for stories, for poems and for endings.
+  - kind: read
+    text:
+      hi: |
+        ऋषि अंगिरा हिमालय के पास शिव का रिश्ता लेकर आए हैं। पार्वती वहीं खड़ी हैं, अपनी ही शादी की बात सुनती हुई। (**वादी** = बोलता हुआ, **देवर्षिः** = देवताओं के बीच का ऋषि, **पार्श्वम्** = बगल, **अधोमुखी** = नीचे मुँह किए, **लीला** = खेल, **पत्रम्** = यहाँ, पंखुड़ी, **गणयामास** = गिनने लगी)
+
+        लाज और खुशी का नाम कहीं नहीं है। क्या उन्होंने सचमुच पंखुड़ियाँ गिनीं? गिनती कितनी निकली? कालिदास कुछ नहीं बताते, और दो आधी पंक्तियों में हम पूरी पार्वती को देख लेते हैं।
+      en: |
+        The sage Aṅgiras has come to Himālaya with Śiva's offer of marriage. Pārvatī is standing there, listening to talk of her own wedding. (**वादी** = speaking, **देवर्षिः** = a seer among the gods, **पार्श्वम्** = side, **अधोमुखी** = with lowered face, **लीला** = play, **पत्रम्** = here, petal, **गणयामास** = counted)
+
+        Neither shyness nor joy is named. Did she really count the petals? How many were there? Kālidāsa tells us nothing, and in a single verse we see the whole of Pārvatī.
+    example:
+      text: "एवं वादिनि देवर्षौ पार्श्वे पितुरधोमुखी। लीलाकमलपत्राणि गणयामास पार्वती॥"
+      meaning: {hi: "देवर्षि ऐसा कह रहे थे, और पिता की बगल में मुँह नीचे किए खड़ी पार्वती हाथ के कमल की पंखुड़ियाँ गिनने लगीं।", en: "While the divine seer was speaking so, Pārvatī, at her father's side with lowered face, counted the petals of the lotus she was playing with."}
+      source: {id: dcs, where: "Kumārasaṃbhava 6.84"}
+  - kind: exercise
+    exercise:
+      id: E08-1
+      kind: match
+      prompt: {hi: "कही बात को अनकही बात से जोड़िए। (**चायम्** = चाय)", en: "Match what is said with what is left unsaid. (**चायम्** = tea)"}
+      options: ["**पिता मम पत्रं पुनः पुनः पठति।**|मेरी याद आती है · he misses me", "**पुत्रः अपि आगतः।**|उसकी आशा नहीं थी · nobody expected him", "**तव चायं शीतलं जातम्।**|तुम कहीं और खोए हो · your mind is elsewhere", "**सः मम नाम विस्मृतवान्, मम गीतं न।**|स्मृति गई, स्नेह नहीं · memory has gone, love has not"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "सोचिए: कोई यह बात क्यों कहेगा?", en: "Think why anyone would say this."}]
+      skills: [style.dhvani]
+  - kind: exercise
+    exercise:
+      id: E08-2
+      kind: choose
+      prompt: {hi: "कहानी: बेटा दस साल बाद लौटा। माँ ने दरवाज़ा खोला। सबसे अच्छा अंतिम वाक्य? (**ओदनम्** = भात)", en: "The story: a son returns after ten years. His mother opens the door. Which is the best last sentence? (**ओदनम्** = cooked rice)"}
+      options: ["**माता अतीव प्रसन्ना अभवत्, यतः पुत्रः आगतः।**", "**माता अवदत्, “ओदनं शीतलं भवति।”**", "**एवं मातुः स्नेहः सर्वदा महान् भवति।**"]
+      answers: ["1"]
+      hints: [{hi: "कौन-सा वाक्य कहता है कि वह रोज़ थाली लगाती रही, बिना यह कहे?", en: "Which sentence tells us that she set his plate every day, without saying so?"}]
+      skills: [style.dhvani, "word:avasAna.n"]
+  - kind: exercise
+    exercise:
+      id: E08-3
+      kind: type_form
+      prompt: {hi: "**गणयामास** पुराना रूप है। अपने गद्य के लिए वही बात लिखिए: “उसने गिना”।", en: "**गणयामास** is an old form. For your own prose write the same thing: “she counted”."}
+      show: "गणयति (ह्यः)"
+      answers: ["अगणयत्", "गणितवती"]
+      hints: [{hi: "आगे **अ-** और अंत में **-त्**।", en: "**अ-** in front and **-त्** at the end."}]
+      skills: [tense.lan, tense.lit]
+  - kind: exercise
+    exercise:
+      id: E08-4
+      kind: fill
+      prompt: {hi: "सब आए। बेटा भी आया। (यानी: उसकी आशा नहीं थी)", en: "All came. Even the son came. (that is, he was not expected)"}
+      show: "सर्वे आगताः। पुत्रः ___ आगतः।"
+      answers: ["अपि"]
+      hints: [{hi: "एक ही छोटा शब्द पूरी कहानी कह देता है।", en: "One small word tells the whole story."}]
+      skills: [style.dhvani, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: E08-5
+      kind: fix
+      prompt: {hi: "समझाने वाला हिस्सा काट दीजिए।", en: "Cut the part that explains."}
+      show: "सः प्रतिदिनं मार्गं पश्यति, सः पुत्रं प्रतीक्षते इति अर्थः।"
+      answers: ["सः प्रतिदिनं मार्गं पश्यति"]
+      hints: [{hi: "इशारा कहाँ पूरा हो गया था?", en: "Where was the hint already complete?"}]
+      skills: [style.dhvani, write.revise]
+  - kind: exercise
+    exercise:
+      id: E08-6
+      kind: fix
+      prompt: {hi: "एक शब्द ने कालिदास का सारा काम बिगाड़ दिया। उसे हटाइए। (**लज्जा** = लाज)", en: "One word has ruined all of Kālidāsa's work. Remove it. (**लज्जा** = shyness)"}
+      show: "पार्वती लज्जया कमलस्य पत्राणि अगणयत्।"
+      answers: ["पार्वती कमलस्य_पत्राणि अगणयत्"]
+      hints: [{hi: "भाव का नाम कहाँ है?", en: "Where is the feeling named?"}]
+      skills: [style.dhvani, style.rasa]
+  - kind: exercise
+    exercise:
+      id: E08-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: पिता के बोलते समय बेटी ज़मीन देखती है। (**वदति** यहाँ “बोलते हुए” की सप्तमी है)", en: "Build the sentence: While her father is speaking the daughter looks at the ground. (**वदति** is here the locative of “speaking”)"}
+      options: ["पश्यति", "वदति", "पुत्री", "पितरि", "भूमिं"]
+      answers: ["पितरि_वदति पुत्री भूमिं पश्यति"]
+      hints: [{hi: "श्लोक की पहली पंक्ति का साँचा: **वादिनि देवर्षौ**।", en: "It is the frame of the verse's first line: **वादिनि देवर्षौ**."}]
+      skills: [syntax.absolute, style.dhvani]
+  - kind: exercise
+    exercise:
+      id: E08-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**दूरवाणी** = फ़ोन)", en: "Write the meaning. (**दूरवाणी** = telephone)"}
+      show: "अहम् अपृच्छम्, “कुशलम्?” इति। सः अवदत्, “अद्य वृष्टिः अभवत्।” ततः दूरवाणी मौनम् अभजत्।"
+      answers: ["hi:मैंने पूछा, “सब ठीक?” उसने कहा, “आज बारिश हुई थी।” फिर फ़ोन चुप हो गया।", "hi:मैंने पूछा कि कुशल तो है। वह बोला, आज वर्षा थी। उसके बाद फ़ोन मौन हो गया।", "en:I asked, “Are you well?” He said, “It rained today.” Then the telephone fell silent.", "en:I asked if all was well. He said there had been rain today. After that the phone was silent."]
+      hints: [{hi: "प्रश्न का उत्तर नहीं मिला। अनुवाद में भी मत जोड़िए।", en: "The question was not answered. Do not add an answer in your translation."}]
+      skills: [style.dhvani, syntax.iti]
+  - kind: exercise
+    exercise:
+      id: E08-9
+      kind: to_sanskrit
+      prompt: {hi: "तुम्हारी थाली भरी ही है। (**पात्रम्** = थाली, बरतन)", en: "Your plate is still full. (**पात्रम्** = plate, dish)"}
+      answers: ["(तव/भवतः/भवत्याः) पात्रं पूर्णम्_एव [अस्ति]", "(तव/भवतः/भवत्याः) पात्रम् (अधुना/इदानीम्)_अपि पूर्णम् [अस्ति]"]
+      hints: [{hi: "ज़ोर “भरी” पर है।", en: "The stress is on “full”."}]
+      skills: [style.dhvani, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: E08-10
+      kind: to_sanskrit
+      prompt: {hi: "दादी ने आज भी दो प्याले रखे। (**चषकः** = प्याला, **पितामही** = दादी, **अस्थापयत्** = रखे)", en: "Today too grandmother put out two cups. (**चषकः** = cup, **पितामही** = grandmother, **अस्थापयत्** = put)"}
+      answers: ["पितामही अद्य_अपि (द्वौ_चषकौ/चषकौ/चषकद्वयम्) (अस्थापयत्/स्थापितवती)"]
+      hints: [{hi: "“आज भी”: दो शब्द; “दो प्याले” द्विवचन, द्वितीया।", en: "“Today too” is two words; “two cups” is dual, accusative."}]
+      skills: [style.dhvani, case.2.d]
+  - kind: write
+    text:
+      hi: |
+        छोटी कहानी लिखिए, बारह वाक्य से ज़्यादा नहीं। पहले कॉपी के किनारे एक वाक्य में लिख लीजिए कि कहानी सचमुच किस बारे में है: “वह माफ़ी माँगना चाहता है”, “वह जानती है कि वे नहीं लौटेंगे”।
+
+        अब कहानी लिखिए और वह वाक्य कहीं मत आने दीजिए।
+
+        फिर जाँचिए:
+        - किसी को पढ़ाइए और पूछिए: यह किस बारे में है? उसका उत्तर किनारे वाले वाक्य से मिलाइए।
+        - न मिले तो शब्द मत बढ़ाइए, परिस्थिति साफ़ कीजिए।
+        - अंतिम वाक्य काटकर देखिए। कहानी बेहतर हुई?
+      en: |
+        Write a short story of no more than twelve sentences. First note in the margin, in one sentence, what the story is really about: “he wants to ask forgiveness”, “she knows that they will not come back”.
+
+        Now write the story, and let that sentence appear nowhere.
+
+        Then check:
+        - Let someone read it, and ask: what is it about? Compare the answer with the sentence in the margin.
+        - If they do not match, do not add words; make the situation clearer.
+        - Try it without the last sentence. Is the story better?
+    exercise:
+      id: E08-11
+      kind: free_write
+      prompt: {hi: "एक कहानी जिसकी असली बात कही नहीं गई, बारह वाक्यों तक।", en: "A story whose real matter is not said, in up to twelve sentences."}
+      skills: [style.dhvani, write.story]

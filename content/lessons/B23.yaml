@@ -1,0 +1,166 @@
+id: B23
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "उसने कहा कि मैं आऊँगा।" हिन्दी में "कि" बात के पहले आता है। संस्कृत में बात ज्यों की त्यों लिखी जाती है, और उसके ठीक बाद एक छोटा शब्द आता है: **इति** = ऐसा, यह (कहा, सोचा)।
+
+        **अहम् आगमिष्यामि इति सः उक्तवान्** = "मैं आऊँगा", ऐसा उसने कहा।
+
+        दो बातें पकड़िए:
+
+        1. बोलने वाले के अपने शब्द रखिए। "उसने कहा कि वह आएगा" में भी संस्कृत में **अहम् आगमिष्यामि इति**, क्योंकि उसने "मैं" ही कहा था।
+        2. **इति** बात के अंतिम शब्द से सटकर आता है। वह बंद करने वाला उद्धरण-चिह्न है।
+
+        **सः उक्तवान्** आगे भी आ सकता है: **सः उक्तवान् अहम् आगमिष्यामि इति।**
+      en: |
+        "He said that he would come." English puts "that" before the words and changes the person. Sanskrit writes the words just as they were spoken and closes them with a small word: **इति** = thus, so (said or thought).
+
+        **अहम् आगमिष्यामि इति सः उक्तवान्** = "I shall come", so he said.
+
+        Two things to hold on to:
+
+        1. Keep the speaker's own words. For "he said that he would come" write **अहम् आगमिष्यामि इति**, since what he said was "I".
+        2. **इति** follows right after the last word of the quotation. Think of it as the closing quotation mark.
+
+        **सः उक्तवान्** may also go first: **सः उक्तवान् अहम् आगमिष्यामि इति।**
+  - kind: explain
+    text:
+      hi: |
+        ### केवल बोली हुई बात नहीं
+
+        | | |
+        |---|---|
+        | सोचना | **सः पण्डितः इति जनाः मन्यन्ते** = लोग मानते हैं कि वह विद्वान है |
+        | जानना | **त्वं श्रान्तः इति अहं जानामि** = मैं जानता/जानती हूँ कि तुम थके हो |
+        | पूछना | **कुत्र गच्छसि इति माता पृच्छति** = माँ पूछती है कि कहाँ जाते हो |
+        | नाम | **मोहनः इति मम नाम** = मेरा नाम मोहन है |
+
+        **मन्यते** = मानता है, सोचता है; **मन्ये** = मैं मानता/मानती हूँ। यह **-ते** वाली क्रिया है। **जानाति** = जानता है, **जानामि** = जानता/जानती हूँ।
+
+        ### कारण
+
+        - **यतः** = क्योंकि: **अहं न आगतः यतः रुग्णः आसम्** = मैं नहीं आया, क्योंकि बीमार था (**आसम्** = था, "मैं" के साथ)
+        - **अतः** = इसलिए: **अहं रुग्णः आसम् अतः न आगतः**
+        - **हि** = क्योंकि, निश्चय ही। यह **च** की तरह दूसरे स्थान पर आता है: **सः हि मम मित्रम्**।
+
+        - **कारणम्** = कारण, **संशयः** = संदेह, **आशा** = आशा
+      en: |
+        ### Not only for speech
+
+        | | |
+        |---|---|
+        | thinking | **सः पण्डितः इति जनाः मन्यन्ते** = people think that he is learned |
+        | knowing | **त्वं श्रान्तः इति अहं जानामि** = I know that you are tired |
+        | asking | **कुत्र गच्छसि इति माता पृच्छति** = mother asks where you are going |
+        | naming | **मोहनः इति मम नाम** = my name is Mohana |
+
+        **मन्यते** = thinks, believes; **मन्ये** = I think. It is a verb in **-ते**. **जानाति** = knows, **जानामि** = I know.
+
+        ### Giving a reason
+
+        - **यतः** = because: **अहं न आगतः यतः रुग्णः आसम्** = I did not come because I was ill (**आसम्** = I was)
+        - **अतः** = therefore: **अहं रुग्णः आसम् अतः न आगतः**
+        - **हि** = for, indeed. Like **च** it stands in second place: **सः हि मम मित्रम्**.
+
+        - **कारणम्** = reason, **संशयः** = doubt, **आशा** = hope
+  - {kind: example, example: {text: "अलं चिन्तया इति पितामही उक्तवती।", meaning: {hi: "दादी ने कहा, \"चिंता मत करो।\"", en: "\"Do not worry\", said grandmother."}, composed: true}}
+  - {kind: example, example: {text: "सः सत्यं वदति इति मम विश्वासः। अत्र न संशयः।", meaning: {hi: "मेरा विश्वास है कि वह सच बोलता है। इसमें संदेह नहीं।", en: "I trust that he is telling the truth. There is no doubt about it."}, composed: true}}
+  - {kind: example, example: {text: "अद्य वृष्टिः भविष्यति इति मन्ये। अतः गृहे एव तिष्ठामि।", meaning: {hi: "मुझे लगता है कि आज बारिश होगी। इसलिए घर में ही रहता/रहती हूँ।", en: "I think it will rain today. So I am staying at home."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B23-1
+      kind: choose
+      prompt: {hi: "सीता ने कहा कि वह आज नहीं आएगी। कौन-सा वाक्य सही है?", en: "Sītā said that she would not come today. Which sentence is right?"}
+      options: ["**सीता इति उक्तवती सा अद्य न आगमिष्यति**", "**अद्य अहं न आगमिष्यामि इति सीता उक्तवती**", "**इति अद्य अहं न आगमिष्यामि सीता उक्तवती**"]
+      answers: ["1"]
+      hints: [{hi: "सीता के मुँह से कौन-से शब्द निकले? और इति कहाँ बैठता है?", en: "Which words came from Sītā's own mouth? And where does iti stand?"}]
+      skills: [syntax.iti]
+  - kind: exercise
+    exercise:
+      id: B23-2
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**यतः**|क्योंकि · because", "**अतः**|इसलिए · therefore", "**इति**|ऐसा (कहा, सोचा) · thus (said, thought)", "**संशयः**|संदेह · doubt", "**मन्यते**|मानता है · thinks"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"य\" कारण लाता है, \"अ\" परिणाम।", en: "y- brings the reason, a- the result."}]
+      skills: [syntax.cause, "word:man.v4"]
+  - kind: exercise
+    exercise:
+      id: B23-3
+      kind: fill
+      prompt: {hi: "मेरा नाम राधा है।", en: "My name is Rādhā."}
+      show: "राधा ___ मम नाम।"
+      answers: ["इति"]
+      hints: [{hi: "नाम को बंद करने वाला शब्द।", en: "The word that closes off the name."}]
+      skills: [syntax.iti, "word:iti.ind"]
+  - kind: exercise
+    exercise:
+      id: B23-4
+      kind: type_form
+      prompt: {hi: "\"वह मानता है\" से \"मैं मानता/मानती हूँ\"।", en: "From \"he thinks\" to \"I think\"."}
+      show: "मन्यते"
+      answers: ["मन्ये"]
+      hints: [{hi: "**लभते** से \"मैं\" कैसे बना था?", en: "How did you make \"I\" from **लभते**?"}]
+      skills: ["word:man.v4", verb.atmanepada]
+  - kind: exercise
+    exercise:
+      id: B23-5
+      kind: fix
+      prompt: {hi: "**इति** गलत जगह है। सुधारिए: बालक कहता है कि मैं पढ़ता हूँ।", en: "**इति** is in the wrong place. Repair: The boy says that he is reading."}
+      show: "बालकः वदति इति अहं पठामि।"
+      answers: ["[अहं]_पठामि_इति (बालकः/बालः)_वदति", "[अहं]_पठामि_इति वदति_(बालकः/बालः)", "(बालकः/बालः)_वदति_[अहं]_पठामि_इति", "(बालकः/बालः)_[अहं]_पठामि_इति_वदति"]
+      hints: [{hi: "यह हिन्दी के \"कि\" की जगह पर बैठा है। इसे बात के अंत में ले जाइए।", en: "It stands where \"that\" would. Move it to the end of the words spoken."}]
+      skills: [syntax.iti]
+  - kind: exercise
+    exercise:
+      id: B23-6
+      kind: fix
+      prompt: {hi: "एक छोटा शब्द आगे नहीं आ सकता। सुधारिए: क्योंकि वह मेरा भाई है।", en: "One small word may not stand first. Repair: For he is my brother."}
+      show: "हि सः मम भ्राता।"
+      answers: ["सः_हि मम_भ्राता [अस्ति]", "यतः सः मम_भ्राता [अस्ति]"]
+      hints: [{hi: "यह **च** के परिवार का है। वह कहाँ बैठता है?", en: "It belongs with **च**. Where does that stand?"}]
+      skills: [syntax.cause, syntax.particles, "word:hi.ind"]
+  - kind: exercise
+    exercise:
+      id: B23-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: \"तुम कौन हो?\", ऐसा राजा ने पूछा।", en: "Build the sentence: \"Who are you?\", asked the king."}
+      options: ["पृष्टवान्", "राजा", "इति", "कः", "त्वम्"]
+      answers: ["(त्वं/कः)_(कः/त्वम्)_इति राजा पृष्टवान्"]
+      hints: [{hi: "पहले बोले हुए शब्द, फिर उन्हें बंद कीजिए, फिर पूछने वाला।", en: "First the words spoken, then close them, then the one who asked."}]
+      skills: [syntax.iti, syntax.question]
+  - kind: exercise
+    exercise:
+      id: B23-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मम पुत्रः शीघ्रम् आगमिष्यति इति मातुः आशा। अतः सा द्वारं पश्यति।"
+      answers: ["hi:माँ को आशा है कि मेरा बेटा जल्दी आएगा। इसलिए वह दरवाज़ा देखती है।", "hi:माँ की आशा है कि उसका बेटा जल्दी आएगा। इसलिए वह दरवाज़े की ओर देखती है।", "en:The mother hopes that her son will come soon. So she watches the door.", "en:\"My son will come soon\" is the mother's hope. Therefore she looks at the door."]
+      hints: [{hi: "**मम** यहाँ माँ का अपना शब्द है।", en: "**मम** here is the mother's own word."}]
+      skills: [syntax.iti, syntax.cause, "word:ASA.n"]
+  - kind: exercise
+    exercise:
+      id: B23-9
+      kind: to_sanskrit
+      prompt: {hi: "मैं दफ़्तर नहीं गया क्योंकि मैं थका हुआ था। (पुरुष)", en: "I did not go to the office because I was tired. (a man speaking)"}
+      answers: ["अहं_कार्यालयं_न_(गतः/गतवान्)_यतः_[अहं]_श्रान्तः_आसम्", "[अहं]_श्रान्तः_आसम्_अतः_कार्यालयं_न_(गतः/गतवान्)", "(अहं_श्रान्तः/श्रान्तः_अहं)_अतः_कार्यालयं_न_(गतः/गतवान्)"]
+      hints: [{hi: "\"क्योंकि\" के लिए \"य\" वाला शब्द। \"था\" यहाँ \"मैं\" के साथ है।", en: "Use the y- word for \"because\". \"Was\" goes with \"I\" here."}]
+      skills: [syntax.cause, krt.ta-motion, "word:yatas.ind"]
+  - kind: exercise
+    exercise:
+      id: B23-10
+      kind: to_sanskrit
+      prompt: {hi: "मैं मानता/मानती हूँ कि यह पुस्तक उत्तम है।", en: "I think that this book is excellent."}
+      answers: ["एतत्_पुस्तकम्_उत्तमम्_[अस्ति]_इति [अहं] मन्ये", "इदं_पुस्तकम्_उत्तमम्_[अस्ति]_इति [अहं] मन्ये", "[अहं] मन्ये_यत्_(एतत्/इदं)_पुस्तकम्_उत्तमम्_[अस्ति]"]
+      hints: [{hi: "पहले वह बात जो आप मानते हैं, पूरी। फिर उसे बंद कीजिए।", en: "First, in full, what you think. Then close it."}]
+      skills: [syntax.iti, "word:man.v4", agree.adj]
+  - kind: write
+    text:
+      hi: "किसी सच्ची बातचीत को याद कीजिए: किसने क्या कहा, आपने क्या सोचा, और क्यों।"
+      en: "Recall a real conversation: who said what, what you thought, and why."
+    exercise:
+      id: B23-11
+      kind: free_write
+      prompt: {hi: "आठ वाक्य लिखिए। **इति** तीन बार आए, और एक-एक बार **यतः** और **अतः**।", en: "Write eight sentences. Use **इति** three times, and **यतः** and **अतः** once each."}
+      skills: [syntax.iti, syntax.cause, krt.tavat]

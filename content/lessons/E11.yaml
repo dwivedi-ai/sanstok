@@ -1,0 +1,226 @@
+id: E11
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **छन्दः** = छन्द: बोलने में लंबे और छोटे का नियत क्रम। छन्द याद रखवाता है, इसलिए जो बात सदियों चलनी थी, वह अक्सर छन्द में कही गई।
+
+        **अक्षरम्** = यहाँ एक स्वर वाली ध्वनि-इकाई। छन्द में हर अक्षर या हल्का है या भारी: **लघु** या **गुरु** = भारी। नापने का पैमाना है **मात्रा** = उतना समय जितने में छोटा अ बोला जाता है।
+
+        | वज़न | कब | मात्राएँ |
+        |---|---|---|
+        | गुरु | स्वर लंबा हो: आ ई ऊ ए ऐ ओ औ | दो |
+        | गुरु | छोटे स्वर पर अनुस्वार या विसर्ग हो | दो |
+        | गुरु | छोटे स्वर के आगे दो व्यंजन आएँ | दो |
+        | लघु | बाकी सब | एक |
+
+        ### देवनागरी में आसान तरीका
+
+        लिखा हुआ हर अक्षर एक गिनिए। जिसका स्वर छोटा हो, उसका अगला अक्षर देखिए: अगला संयुक्त है तो यह भारी। ध्यान रहे, वज़न संयुक्त अक्षर का अपना नहीं बढ़ता, उससे पहले वाले का बढ़ता है।
+      en: |
+        **छन्दः** = metre: a fixed order of long and short in speaking. Metre helps the memory, and so things meant to last for centuries were often said in metre.
+
+        **अक्षरम्** = here, a unit of sound with one vowel, a syllable. In metre each syllable is either light or heavy: **लघु** or **गुरु** = heavy. The measure is the **मात्रा** = the time it takes to say a short a.
+
+        | Weight | When | Mātrās |
+        |---|---|---|
+        | heavy | the vowel is long: ā ī ū e ai o au | two |
+        | heavy | a short vowel carries ṃ or ḥ | two |
+        | heavy | a short vowel is followed by two consonants | two |
+        | light | everything else | one |
+
+        ### An easy way in Devanagari
+
+        Count each written letter-group as one. If its vowel is short, look at the next one: if the next is a conjunct, this one is heavy. Note that the conjunct does not gain weight itself; the one before it does.
+  - kind: explain
+    text:
+      hi: |
+        ### एक पंक्ति साथ-साथ
+
+        **उद्यमेन हि सिध्यन्ति** = मेहनत से ही सिद्ध होते हैं। (**उद्यमः** = मेहनत, **सिध्यति** = सिद्ध होता है)
+
+        | “उ” | “द्य” | “मे” | “न” | “हि” | “सि” | “ध्य” | “न्ति” |
+        |---|---|---|---|---|---|---|---|
+        | ग | ल | ग | ल | ल | ग | ग | ल |
+
+        ग = गुरु, ल = लघु। “उ” छोटा है, पर आगे “द्य” है, इसलिए भारी। “हि” के आगे अकेला “स” है, इसलिए हल्का। शब्द कहाँ खत्म होता है, इससे फ़र्क नहीं पड़ता; कान पूरी पंक्ति एक साँस में सुनता है।
+
+        ### दो बातें याद रखिए
+
+        1. पहले जोड़, फिर गिनती। **न अस्ति** तीन अक्षर हैं: ल ग ल। **नास्ति** दो हैं: ग ल।
+        2. पंक्ति का आखिरी अक्षर दोनों माना जा सकता है, क्योंकि वहाँ ठहराव है।
+
+        **यतिः** = यति: छन्द के बीच या अंत का ठहराव। अच्छी पंक्ति में यति किसी शब्द के बीच नहीं पड़ती।
+      en: |
+        ### One line together
+
+        **उद्यमेन हि सिध्यन्ति** = It is by effort that they succeed. (**उद्यमः** = effort, **सिध्यति** = succeeds, is accomplished)
+
+        | “उ” | “द्य” | “मे” | “न” | “हि” | “सि” | “ध्य” | “न्ति” |
+        |---|---|---|---|---|---|---|---|
+        | H | L | H | L | L | H | H | L |
+
+        H = heavy, L = light. “उ” is short, but “द्य” follows, and so it is heavy. After “हि” there is only a single “स”, and so it is light. Where a word ends makes no difference; the ear hears the whole line in one breath.
+
+        ### Two things to remember
+
+        1. Join first, then count. **न अस्ति** is three syllables: L H L. **नास्ति** is two: H L.
+        2. The last syllable of a line may count as either, because there is a pause.
+
+        **यतिः** = the pause in the middle or at the end of a metrical line. In a good line the pause does not fall inside a word.
+  - kind: read
+    text:
+      hi: |
+        वही पंक्ति, पूरी। पहले हाथ की ताली से पढ़िए: ग पर लंबी ताली, ल पर छोटी। (**कार्यम्** = काम, **मनोरथः** = मन की इच्छा)
+
+        क्रम यह है:
+        - पहले आठ: ग ल ग ल, ल ग ग ल
+        - अगले आठ: ग ग ल ल, ल ग ल ग
+
+        दूसरे आठ का अंत सुनिए: ल ग ल ग। यही झूला आप हर श्लोक के अंत में सुनेंगे।
+      en: |
+        The same line, complete. First read it clapping: a long clap for H, a short one for L. (**कार्यम्** = work, task, **मनोरथः** = a wish of the mind)
+
+        The order is:
+        - the first eight: H L H L, L H H L
+        - the next eight: H H L L, L H L H
+
+        Listen to the end of the second eight: L H L H. That swing is what you will hear at the end of every śloka.
+    example:
+      text: "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः।"
+      meaning: {hi: "काम मेहनत से ही पूरे होते हैं, मन की इच्छाओं से नहीं।", en: "Tasks are accomplished by effort and not by wishes."}
+      source: {id: dcs, where: "Hitopadeśa 0.36"}
+  - kind: exercise
+    exercise:
+      id: E11-1
+      kind: match
+      prompt: {hi: "हर शब्द का पहला अक्षर कैसा है, और क्यों?", en: "What is the first syllable of each word, and why?"}
+      options: ["**राजा**|भारी: लंबा स्वर · heavy: long vowel", "**सत्यम्**|भारी: आगे संयुक्त · heavy: a conjunct follows", "**संसारः**|भारी: अनुस्वार · heavy: it carries ṃ", "**मुखम्**|हल्का · light"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "स्वर लंबा है? बिंदी है? आगे दो व्यंजन हैं? तीनों नहीं तो हल्का।", en: "Is the vowel long? Is there a dot? Are there two consonants next? If none of these, it is light."}]
+      skills: [metre.weight]
+  - kind: exercise
+    exercise:
+      id: E11-2
+      kind: choose
+      prompt: {hi: "**हि सिध्यन्ति** में “हि” हल्का है। किसमें “हि” भारी हो जाएगा?", en: "In **हि सिध्यन्ति** the syllable “हि” is light. In which will “हि” become heavy?"}
+      options: ["**हि कार्यम्**", "**हि मनोरथः**", "**हि श्रमः**"]
+      answers: ["2"]
+      hints: [{hi: "अगला शब्द किससे शुरू होता है, एक व्यंजन से या दो से?", en: "Does the next word begin with one consonant or with two?"}]
+      skills: [metre.weight]
+  - kind: exercise
+    exercise:
+      id: E11-3
+      kind: type_form
+      prompt: {hi: "**पुत्रः** का पहला अक्षर **लघु** है या **गुरु**?", en: "Is the first syllable of **पुत्रः** **लघु** or **गुरु**?"}
+      show: "पु-त्रः"
+      answers: ["गुरु"]
+      hints: [{hi: "उ छोटा है, पर उसके आगे क्या लिखा है?", en: "The u is short, but what is written after it?"}]
+      skills: [metre.weight, "word:guru.adj"]
+  - kind: exercise
+    exercise:
+      id: E11-4
+      kind: type_form
+      prompt: {hi: "**विद्यया** में कितनी मात्राएँ हैं? संख्या संस्कृत शब्द में।", en: "How many mātrās are there in **विद्यया**? Give the number as a Sanskrit word."}
+      show: "वि-द्य-या"
+      answers: ["पञ्च"]
+      hints: [{hi: "भारी की दो, हल्के की एक। पहले को ध्यान से देखिए।", en: "Two for a heavy, one for a light. Look closely at the first."}]
+      explain: {hi: "“वि” के आगे संयुक्त है: दो। “द्य” छोटा: एक। “या” लंबा: दो।", en: "After “वि” comes a conjunct: two. “द्य” is short: one. “या” is long: two."}
+      skills: [metre.weight, "word:mAtrA.n"]
+  - kind: exercise
+    exercise:
+      id: E11-5
+      kind: choose
+      prompt: {hi: "गीता की पंक्ति है **योगः कर्मसु कौशलम्** (2.50) = योग कर्मों में कुशलता है। इसका क्रम कौन-सा है? (**कौशलम्** = कुशलता)", en: "A line of the Gītā is **योगः कर्मसु कौशलम्** (2.50) = Yoga is skill in works. Which is its pattern? (**कौशलम्** = skill)"}
+      options: ["ग ग ग ल ल ग ल ग · H H H L L H L H", "ग ल ग ल ल ग ल ग · H L H L L H L H", "ग ग ल ल ल ग ल ग · H H L L L H L H"]
+      answers: ["0"]
+      hints: [{hi: "“क” के आगे “र्म” है, और “र्म” के आगे अकेला “सु”।", en: "After “क” comes “र्म”, and after “र्म” only a single “सु”."}]
+      skills: [metre.weight]
+  - kind: exercise
+    exercise:
+      id: E11-6
+      kind: fill
+      prompt: {hi: "आठ अक्षर गिनकर पूरा कीजिए; अंत का झूला सुनिए: ल ग ल ग। अर्थ: कार्य इच्छाओं से नहीं।", en: "Complete it, counting eight syllables, and hear the swing at the end: L H L H. Meaning: tasks, but not by wishes."}
+      show: "कार्याणि न ___"
+      answers: ["मनोरथैः"]
+      hints: [{hi: "चार अक्षर चाहिए, तृतीया बहुवचन।", en: "Four syllables are wanted, instrumental plural."}]
+      skills: [metre.weight, case.3.p]
+  - kind: exercise
+    exercise:
+      id: E11-7
+      kind: type_form
+      prompt: {hi: "पहले जोड़िए, फिर गिनिए। दो शब्दों को एक कीजिए।", en: "Join first, then count. Make the two words one."}
+      show: "न + अस्ति (ल ग ल · L H L)"
+      answers: ["नास्ति"]
+      hints: [{hi: "अ + अ मिलकर आ। अब कितने अक्षर बचे?", en: "a + a makes ā. How many syllables are left now?"}]
+      skills: [metre.weight, sandhi.write.vowel]
+  - kind: exercise
+    exercise:
+      id: E11-8
+      kind: fix
+      prompt: {hi: "यह पंक्ति छन्द के लिए आई थी, पर शब्द हिल गए और अंत का ल ग ल ग खो गया। उसे लौटाइए: बालक वन जाता है।", en: "This line was meant for a verse, but its words have shifted and the L H L H at the end is lost. Bring it back: The boy goes to the forest."}
+      show: "बालकः वनं गच्छति।"
+      answers: ["वनं_गच्छति_बालकः"]
+      hints: [{hi: "“बा-ल-कः” ग ल ग है। उसे अंत में रखने पर उससे पहले क्या चाहिए?", en: "“बा-ल-कः” is H L H. With that at the end, what is needed before it?"}]
+      explain: {hi: "ल ग ग ल, ल ग ल ग: रोज़ का वाक्य, और पूरा छन्द में। संस्कृत का खुला शब्द-क्रम यहीं काम आता है।", en: "L H H L, L H L H: an everyday sentence, and wholly in metre. This is where the free word order of Sanskrit helps."}
+      skills: [metre.weight, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E11-9
+      kind: order
+      prompt: {hi: "गीता 6.35 का एक चरण बनाइए। अंत: ल ग ल ग। अर्थ: और वैराग्य से पकड़ा जाता है। (**वैराग्यम्** = वैराग्य, **गृह्यते** = पकड़ा जाता है)", en: "Build one quarter of Gītā 6.35. It ends L H L H. Meaning: and it is grasped by letting go of desire. (**वैराग्यम्** = freedom from desire, **गृह्यते** = is grasped)"}
+      options: ["गृह्यते", "वैराग्येण", "च"]
+      answers: ["वैराग्येण_च_गृह्यते"]
+      hints: [{hi: "“च” कहीं भी अकेला सबसे पहले नहीं बैठता।", en: "“च” never sits first by itself."}]
+      skills: [metre.weight, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E11-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए, फिर ताली से पढ़िए। (**बिन्दुः** = बूँद, **निपातः** = गिरना, **क्रमशः** = धीरे-धीरे, **पूर्यते** = भरता है, **घटः** = घड़ा)", en: "Write the meaning, then read it clapping. (**बिन्दुः** = drop, **निपातः** = falling, **क्रमशः** = by degrees, **पूर्यते** = is filled, **घटः** = pot)"}
+      show: "जलबिन्दुनिपातेन क्रमशः पूर्यते घटः।"
+      answers: ["hi:पानी की बूँदें गिरने से घड़ा धीरे-धीरे भर जाता है।", "hi:बूँद-बूँद जल गिरने से क्रमशः घड़ा भरता है।", "en:By the falling of drops of water a pot is filled little by little.", "en:Drop by drop, as water falls, the pot gradually fills."]
+      hints: [{hi: "पहला लंबा शब्द तीन का समास है: जल, बूँद, गिरना।", en: "The first long word is a compound of three: water, drop, falling."}]
+      source: {id: dcs, where: "Hitopadeśa 2.10"}
+      skills: [metre.weight, compound.tatpurusha]
+  - kind: exercise
+    exercise:
+      id: E11-11
+      kind: to_sanskrit
+      prompt: {hi: "छन्द सुनकर लिखिए (आठ अक्षर, अंत ल ग ल ग): लड़कियाँ वन जाती हैं। (**बालिकाः** = लड़कियाँ)", en: "Write it with the metre in your ear (eight syllables, ending L H L H): The girls go to the forest. (**बालिकाः** = girls)"}
+      answers: ["वनं_गच्छन्ति_बालिकाः"]
+      hints: [{hi: "E11-8 वाला क्रम।", en: "The order of E11-8."}]
+      skills: [metre.weight, agree.verb]
+  - kind: write
+    text:
+      hi: |
+        आज का लेखन छोटा है, पर कान से। अपने किसी पुराने लेख से तीन वाक्य लीजिए।
+
+        1. हर वाक्य को सही जगह जोड़कर लिखिए।
+        2. हर अक्षर के ऊपर ल या ग लिखिए।
+        3. शब्दों का क्रम बदलकर देखिए: क्या किसी वाक्य का अंत ल ग ल ग बन सकता है?
+
+        फिर जाँचिए:
+        - लंबे स्वर, अनुस्वार, विसर्ग और “आगे संयुक्त”: चारों देखे?
+        - क्रम बदलने से अर्थ का ज़ोर तो नहीं बिगड़ा?
+        - ज़ोर से पढ़ा?
+
+        तीनों वाक्य और उनके चिह्न यहाँ लिखिए।
+      en: |
+        Today's writing is short, but it is done by ear. Take three sentences from one of your older pieces.
+
+        1. Write each with the words joined where they should be.
+        2. Over every syllable write L or H.
+        3. Try changing the order of the words: can any of the sentences be made to end L H L H?
+
+        Then check:
+        - Long vowels, ṃ, ḥ, and “a conjunct follows”: did you look for all four?
+        - Has the new order spoiled the stress of the meaning?
+        - Did you read it aloud?
+
+        Write the three sentences here with their marks.
+    exercise:
+      id: E11-12
+      kind: free_write
+      prompt: {hi: "अपने तीन वाक्य, हर अक्षर के वज़न के साथ।", en: "Three sentences of your own, with the weight of every syllable."}
+      skills: [metre.weight]

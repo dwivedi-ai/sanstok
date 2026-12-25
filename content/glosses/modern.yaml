@@ -1,0 +1,1530 @@
+about: {hi: आज की ज़िंदगी, en: Modern life}
+entries:
+
+- id: saNgaRaka.n
+  lemma: saNgaRaka
+  pos: n
+  nominal: {stem: saNgaRaka, genders: [n]}
+  level: 2
+  topics: [modern]
+  checked: []
+  senses:
+    - id: saNgaRaka.n#1
+      hi: कंप्यूटर
+      en: computer
+      usage: modern
+      note: {hi: सबसे प्रचलित शब्द; विद्वानों में पूरी सहमति नहीं। कुछ लोग गणकम् भी लिखते हैं।, en: 'The best supported word, though not every scholar accepts a standard. Some write gaṇaka.'}
+      examples:
+        - {sa: aham saNgaRakena liKAmi, hi: मैं कंप्यूटर से लिखता हूँ।, en: I write with a computer., composed: true}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: antarjAla.n
+  lemma: antarjAla
+  pos: n
+  nominal: {stem: antarjAla, genders: [n]}
+  level: 3
+  topics: [modern]
+  checked: [wiktionary]
+  senses:
+    - id: antarjAla.n#1
+      hi: इंटरनेट
+      en: internet
+      usage: modern
+      note: {hi: 'सरकारी मानक पुस्तक "जालपुटम्" देती है, पर वह शब्द प्रायः वेबसाइट के लिए चलता है।', en: 'The CSU standard gives jālapuṭa, but most writers use that for a website.'}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jAlapuwa.n
+  lemma: jAlapuwa
+  pos: n
+  nominal: {stem: jAlapuwa, genders: [n]}
+  level: 4
+  topics: [modern]
+  checked: []
+  senses:
+    - id: jAlapuwa.n#1
+      hi: वेबसाइट
+      en: website
+      usage: modern
+      note: {hi: 'सबसे प्रचलित; जालस्थलम्, जालस्थानम् भी मिलते हैं।', en: The commonest; jālasthala and jālasthāna are also found.}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vipatra.n
+  lemma: vipatra
+  pos: n
+  nominal: {stem: vipatra, genders: [n]}
+  level: 4
+  topics: [modern]
+  checked: [dcs_lookup]
+  senses:
+    - id: vipatra.n#1
+      hi: ई-मेल
+      en: e-mail
+      usage: disputed
+      note: {hi: 'कोई एक शब्द जमा नहीं है: विपत्रम्, ई-पत्रम्, ईमेल। पहली बार कोष्ठक में "ई-मेल" लिखें।', en: 'No clear winner among vipatra, ī-patra and the borrowed word. Give the English in brackets the first time.'}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dUravARI.n
+  lemma: dUravARI
+  pos: n
+  nominal: {stem: dUravARI, genders: [f]}
+  level: 2
+  topics: [modern]
+  checked: [wiktionary]
+  senses:
+    - id: dUravARI.n#1
+      hi: टेलीफ़ोन, फ़ोन
+      en: telephone, phone
+      usage: modern
+      note: {hi: '"दूरभाषः" भी ख़ूब चलता है।', en: dūrabhāṣa is also widely used.}
+      examples:
+        - {sa: saH dUravARyA vadati, hi: वह फ़ोन पर बोलता है।, en: He talks on the phone., composed: true}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: caladUravARI.n
+  lemma: caladUravARI
+  pos: n
+  nominal: {stem: caladUravARI, genders: [f]}
+  level: 3
+  topics: [modern]
+  checked: []
+  senses:
+    - id: caladUravARI.n#1
+      hi: मोबाइल फ़ोन
+      en: mobile phone
+      usage: modern
+      note: {hi: मानक पुस्तक का शब्द; जङ्गमदूरवाणी आदि भी मिलते हैं।, en: The CSU word; forms with jaṅgama- are also found.}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dUradarSana.n
+  lemma: dUradarSana
+  pos: n
+  nominal: {stem: dUradarSana, genders: [n]}
+  level: 3
+  topics: [modern]
+  false_friend: {hi: 'पुराने कोशों में दूर तक देखना, दूरंदेशी; टीवी का अर्थ आज का है।', en: 'In the old dictionaries it is seeing far, foresight; "television" is the modern sense.'}
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dUradarSana.n#1
+      hi: टीवी, टेलीविज़न
+      en: television
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AkASavARI.n
+  lemma: AkASavARI
+  pos: n
+  nominal: {stem: AkASavARI, genders: [f]}
+  level: 3
+  topics: [modern]
+  false_friend: {hi: हिंदी में "आकाशवाणी" रेडियो है; पुराने ग्रंथों में आसमान से आई देवता की आवाज़।, en: Hindi ākāśvāṇī is the radio; in old texts it is a divine voice from the sky.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AkASavARI.n#1
+      hi: आसमान से आई आवाज़, देववाणी
+      en: a voice from the sky
+      usage: classical
+      source: {id: vaidya, where: 'AkASavARI, p. 92'}
+      hi_by: sanstok
+      reviewed: false
+    - id: AkASavARI.n#2
+      hi: रेडियो
+      en: radio
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tantrAMSa.n
+  lemma: tantrAMSa
+  pos: n
+  nominal: {stem: tantrAMSa, genders: [m]}
+  level: 4
+  topics: [modern]
+  checked: []
+  senses:
+    - id: tantrAMSa.n#1
+      hi: सॉफ़्टवेयर
+      en: software
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saYcikA.n
+  lemma: saYcikA
+  pos: n
+  nominal: {stem: saYcikA, genders: [f]}
+  level: 4
+  topics: [modern]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: saYcikA.n#1
+      hi: फ़ाइल
+      en: file
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lokayAna.n
+  lemma: lokayAna
+  pos: n
+  nominal: {stem: lokayAna, genders: [n]}
+  level: 3
+  topics: [modern, travel]
+  checked: []
+  senses:
+    - id: lokayAna.n#1
+      hi: बस
+      en: bus
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: relayAna.n
+  lemma: relayAna
+  pos: n
+  nominal: {stem: relayAna, genders: [n]}
+  level: 3
+  topics: [modern, travel]
+  checked: []
+  senses:
+    - id: relayAna.n#1
+      hi: रेलगाड़ी
+      en: train
+      usage: modern
+      note: {hi: 1956 की अनुवादकला में भी यही शब्द है।, en: Already in Charudeva Shastri's textbook of 1956.}
+      examples:
+        - {sa: relayAnam vilambena AgacCati, hi: रेलगाड़ी देर से आती है।, en: The train comes late., composed: true}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kArayAna.n
+  lemma: kArayAna
+  pos: n
+  nominal: {stem: kArayAna, genders: [n]}
+  level: 4
+  topics: [modern, travel]
+  checked: [wiktionary]
+  senses:
+    - id: kArayAna.n#1
+      hi: मोटर कार
+      en: motor car
+      usage: disputed
+      note: {hi: कोई एक शब्द जमा नहीं है; केवल यानम् भी काफ़ी हो सकता है।, en: No clear winner; plain yāna is often enough.}
+      source: {id: wiktionary, where: 'skt:kArayAna'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vimAna.n
+  lemma: vimAna
+  pos: n
+  nominal: {stem: vimAna, genders: [n, m]}
+  level: 3
+  topics: [modern, travel, religion]
+  false_friend: {hi: पुराने ग्रंथों में "विमान" देवताओं का रथ या महल है; "हवाई जहाज़" आज का अर्थ है।, en: In old texts vimāna is a chariot or palace of the gods; "aeroplane" is the modern sense.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vimAna.n#1
+      hi: देवताओं का उड़ने वाला रथ
+      en: a flying chariot of the gods
+      usage: classical
+      source: {id: dcs_lookup, where: '47516'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vimAna.n#2
+      hi: हवाई जहाज़
+      en: aeroplane
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vimAnapattana.n
+  lemma: vimAnapattana
+  pos: n
+  nominal: {stem: vimAnapattana, genders: [n]}
+  level: 4
+  topics: [modern, travel]
+  checked: []
+  senses:
+    - id: vimAnapattana.n#1
+      hi: हवाई अड्डा
+      en: airport
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sTAnaka.n
+  lemma: sTAnaka
+  pos: n
+  nominal: {stem: sTAnaka, genders: [n]}
+  level: 4
+  topics: [modern, travel]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sTAnaka.n#1
+      hi: स्टेशन
+      en: station
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvicakrikA.n
+  lemma: dvicakrikA
+  pos: n
+  nominal: {stem: dvicakrikA, genders: [f]}
+  level: 4
+  topics: [modern, travel]
+  checked: [wiktionary]
+  senses:
+    - id: dvicakrikA.n#1
+      hi: साइकिल
+      en: bicycle
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cIwikA.n
+  lemma: cIwikA
+  pos: n
+  nominal: {stem: cIwikA, genders: [f]}
+  level: 4
+  topics: [modern, travel]
+  checked: []
+  senses:
+    - id: cIwikA.n#1
+      hi: टिकट
+      en: ticket
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cikitsAlaya.n
+  lemma: cikitsAlaya
+  pos: n
+  nominal: {stem: cikitsAlaya, genders: [m]}
+  level: 3
+  topics: [modern, body]
+  checked: [wiktionary]
+  senses:
+    - id: cikitsAlaya.n#1
+      hi: अस्पताल
+      en: hospital
+      usage: modern
+      note: {hi: '"रुग्णालयः" भी मिलता है।', en: rugṇālaya is also found.}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vArtApatra.n
+  lemma: vArtApatra
+  pos: n
+  nominal: {stem: vArtApatra, genders: [n]}
+  level: 3
+  topics: [modern, language]
+  checked: []
+  senses:
+    - id: vArtApatra.n#1
+      hi: अख़बार
+      en: newspaper
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vittakoza.n
+  lemma: vittakoza
+  pos: n
+  nominal: {stem: vittakoza, genders: [m]}
+  level: 3
+  topics: [modern, trade]
+  checked: []
+  senses:
+    - id: vittakoza.n#1
+      hi: बैंक
+      en: bank
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarvakAra.n
+  lemma: sarvakAra
+  pos: n
+  nominal: {stem: sarvakAra, genders: [m]}
+  level: 3
+  topics: [modern, society]
+  checked: []
+  senses:
+    - id: sarvakAra.n#1
+      hi: सरकार
+      en: government
+      usage: modern
+      note: {hi: सरकार नाम की संस्था के लिए सबसे प्रचलित; राज करने की क्रिया शासन है।, en: The usual word for the body; the act of ruling is śāsana.}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SAsana.n
+  lemma: SAsana
+  pos: n
+  nominal: {stem: SAsana, genders: [n]}
+  level: 3
+  topics: [society, modern]
+  false_friend: {hi: हिंदी में "शासन" सरकार भी है; उसके लिए आज सर्वकार ज़्यादा चलता है।, en: Hindi śāsan is also "the government"; for that modern Sanskrit mostly writes sarvakāra.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SAsana.n#1
+      hi: राज करना, हुकूमत
+      en: ruling, governing
+      usage: classical
+      source: {id: vaidya, where: 'SAsana, p. 716'}
+      hi_by: sanstok
+      reviewed: false
+    - id: SAsana.n#2
+      hi: आज्ञा, हुक्म
+      en: command, order
+      usage: classical
+      source: {id: vaidya, where: 'SAsana, p. 716'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prajAtantra.n
+  lemma: prajAtantra
+  pos: n
+  nominal: {stem: prajAtantra, genders: [n]}
+  level: 4
+  topics: [modern, society]
+  checked: []
+  senses:
+    - id: prajAtantra.n#1
+      hi: लोकतंत्र
+      en: democracy
+      usage: modern
+      note: {hi: '"लोकतन्त्रम्" भी उतना ही चलता है।', en: lokatantra is equally common.}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nirvAcana.n
+  lemma: nirvAcana
+  pos: n
+  nominal: {stem: nirvAcana, genders: [n]}
+  level: 4
+  topics: [modern, society]
+  checked: [vidyut_kosha]
+  senses:
+    - id: nirvAcana.n#1
+      hi: चुनाव
+      en: election
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nyAyADISa.n
+  lemma: nyAyADISa
+  pos: n
+  nominal: {stem: nyAyADISa, genders: [m]}
+  level: 4
+  topics: [modern, society]
+  checked: []
+  senses:
+    - id: nyAyADISa.n#1
+      hi: जज, न्यायाधीश
+      en: judge
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Arakzaka.n
+  lemma: Arakzaka
+  pos: n
+  nominal: {stem: Arakzaka, genders: [m]}
+  level: 4
+  topics: [modern, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Arakzaka.n#1
+      hi: पहरेदार, रक्षक
+      en: watchman, guard
+      usage: classical
+      source: {id: vaidya, where: 'Arakzaka, p. 106'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Arakzaka.n#2
+      hi: पुलिसवाला
+      en: policeman
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vEjYAnika.n
+  lemma: vEjYAnika
+  pos: n
+  nominal: {stem: vEjYAnika, genders: [m]}
+  level: 4
+  topics: [modern, learning]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vEjYAnika.n#1
+      hi: वैज्ञानिक
+      en: scientist
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBiyantf.n
+  lemma: aBiyantf
+  pos: n
+  nominal: {stem: aBiyantf, genders: [m]}
+  level: 4
+  topics: [modern, work]
+  checked: [wiktionary]
+  senses:
+    - id: aBiyantf.n#1
+      hi: इंजीनियर
+      en: engineer
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cAlaka.n
+  lemma: cAlaka
+  pos: n
+  nominal: {stem: cAlaka, genders: [m]}
+  level: 4
+  topics: [modern, travel]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: cAlaka.n#1
+      hi: ड्राइवर
+      en: driver
+      usage: modern
+      note: {hi: पुराना शब्द सारथि है; पुराने कोशों में चालक बेक़ाबू हाथी है।, en: The old word is sārathi; in the old dictionaries cālaka is an unruly elephant.}
+      source: {id: notes-dictionary, where: 'Doubtful: modern use only'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAraTi.n
+  lemma: sAraTi
+  pos: n
+  nominal: {stem: sAraTi, genders: [m]}
+  level: 3
+  topics: [travel, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAraTi.n#1
+      hi: सारथि, रथ हाँकने वाला
+      en: charioteer
+      usage: classical
+      source: {id: vaidya, where: 'sAraTi, p. 775'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: CAyAcitra.n
+  lemma: CAyAcitra
+  pos: n
+  nominal: {stem: CAyAcitra, genders: [n]}
+  level: 4
+  topics: [modern, art]
+  checked: [wiktionary]
+  senses:
+    - id: CAyAcitra.n#1
+      hi: फ़ोटो
+      en: photograph
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: calaccitra.n
+  lemma: calaccitra
+  pos: n
+  nominal: {stem: calaccitra, genders: [n]}
+  level: 4
+  topics: [modern, art]
+  checked: []
+  senses:
+    - id: calaccitra.n#1
+      hi: फ़िल्म
+      en: film, movie
+      usage: modern
+      note: {hi: वीडियो के लिए भी चलता है।, en: Also used for "video".}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: utpIWikA.n
+  lemma: utpIWikA
+  pos: n
+  nominal: {stem: utpIWikA, genders: [f]}
+  level: 4
+  topics: [modern, home]
+  checked: [wiktionary]
+  senses:
+    - id: utpIWikA.n#1
+      hi: मेज़
+      en: table
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mahAvidyAlaya.n
+  lemma: mahAvidyAlaya
+  pos: n
+  nominal: {stem: mahAvidyAlaya, genders: [m]}
+  level: 3
+  topics: [modern, learning]
+  checked: []
+  senses:
+    - id: mahAvidyAlaya.n#1
+      hi: कॉलेज
+      en: college
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viSvavidyAlaya.n
+  lemma: viSvavidyAlaya
+  pos: n
+  nominal: {stem: viSvavidyAlaya, genders: [m]}
+  level: 3
+  topics: [modern, learning]
+  checked: []
+  senses:
+    - id: viSvavidyAlaya.n#1
+      hi: विश्वविद्यालय
+      en: university
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAryAlaya.n
+  lemma: kAryAlaya
+  pos: n
+  nominal: {stem: kAryAlaya, genders: [m]}
+  level: 3
+  topics: [modern, work]
+  checked: [dcs_lookup]
+  senses:
+    - id: kAryAlaya.n#1
+      hi: दफ़्तर
+      en: office
+      usage: modern
+      examples:
+        - {sa: saH kAryAlayam gacCati, hi: वह दफ़्तर जाता है।, en: He goes to the office., composed: true}
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pustakAlaya.n
+  lemma: pustakAlaya
+  pos: n
+  nominal: {stem: pustakAlaya, genders: [m]}
+  level: 3
+  topics: [modern, learning]
+  checked: []
+  senses:
+    - id: pustakAlaya.n#1
+      hi: पुस्तकालय
+      en: library
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAryakrama.n
+  lemma: kAryakrama
+  pos: n
+  nominal: {stem: kAryakrama, genders: [m]}
+  level: 4
+  topics: [modern, society]
+  checked: []
+  senses:
+    - id: kAryakrama.n#1
+      hi: कार्यक्रम
+      en: programme, event
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAgada.n
+  lemma: kAgada
+  pos: n
+  nominal: {stem: kAgada, genders: [n]}
+  level: 4
+  topics: [modern, learning]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kAgada.n#1
+      hi: काग़ज़
+      en: paper
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: UrjA.n
+  lemma: UrjA
+  pos: n
+  nominal: {stem: UrjA, genders: [f]}
+  level: 5
+  topics: [modern, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: UrjA.n#1
+      hi: ऊर्जा
+      en: energy
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nimeza.n
+  lemma: nimeza
+  pos: n
+  nominal: {stem: nimeza, genders: [m]}
+  level: 4
+  topics: [time, modern]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: nimeza.n#1
+      hi: पलक झपकना, पल
+      en: twinkling of an eye, moment
+      usage: classical
+      source: {id: dcs_lookup, where: '27494'}
+      hi_by: sanstok
+      reviewed: false
+    - id: nimeza.n#2
+      hi: मिनट
+      en: minute
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: GaRwA.n
+  lemma: GaRwA
+  pos: n
+  nominal: {stem: GaRwA, genders: [f]}
+  level: 3
+  topics: [home, modern]
+  false_friend: {hi: पुराने संस्कृत में केवल बजने वाली घंटी। समय के लिए होरा पुराना और साफ़ शब्द है।, en: In old Sanskrit only a bell. For the hour horā is older and clearer.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: GaRwA.n#1
+      hi: घंटी, घंटा (बजने वाला)
+      en: bell
+      usage: classical
+      source: {id: vaidya, where: 'GaRwA, p. 258'}
+      hi_by: sanstok
+      reviewed: false
+    - id: GaRwA.n#2
+      hi: घंटा (60 मिनट)
+      en: hour
+      usage: modern
+      source: {id: notes-dictionary, where: 'Doubtful: modern use only'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: horA.n
+  lemma: horA
+  pos: n
+  nominal: {stem: horA, genders: [f]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: horA.n#1
+      hi: घंटा (60 मिनट)
+      en: hour
+      usage: classical
+      source: {id: vaidya, where: 'horA, p. 838'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SatAbdI.n
+  lemma: SatAbdI
+  pos: n
+  nominal: {stem: SatAbdI, genders: [f]}
+  level: 4
+  topics: [time, modern]
+  checked: []
+  senses:
+    - id: SatAbdI.n#1
+      hi: शताब्दी, सौ साल
+      en: century
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paryAvaraRa.n
+  lemma: paryAvaraRa
+  pos: n
+  nominal: {stem: paryAvaraRa, genders: [n]}
+  level: 4
+  topics: [modern, nature]
+  checked: [vidyut_kosha]
+  senses:
+    - id: paryAvaraRa.n#1
+      hi: पर्यावरण
+      en: environment
+      usage: modern
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BojanAlaya.n
+  lemma: BojanAlaya
+  pos: n
+  nominal: {stem: BojanAlaya, genders: [m]}
+  level: 4
+  topics: [modern, food]
+  checked: []
+  senses:
+    - id: BojanAlaya.n#1
+      hi: भोजनालय, होटल
+      en: restaurant
+      usage: modern
+      note: {hi: प्रमाण बहुत कम।, en: Thinly attested.}
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cAya.n
+  lemma: cAya
+  pos: n
+  nominal: {stem: cAya, genders: [n]}
+  level: 4
+  topics: [modern, food]
+  checked: [vidyut_kosha]
+  senses:
+    - id: cAya.n#1
+      hi: चाय
+      en: tea
+      usage: modern
+      note: {hi: प्रमाण बहुत कम।, en: Thinly attested.}
+      source: {id: notes-dictionary, where: Modern coinages}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yantra.n
+  lemma: yantra
+  pos: n
+  nominal: {stem: yantra, genders: [n]}
+  level: 3
+  topics: [work, modern]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yantra.n#1
+      hi: यंत्र, मशीन
+      en: instrument, machine, contrivance
+      usage: classical
+      source: {id: vaidya, where: 'yantra, p. 593'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samasyA.n
+  lemma: samasyA
+  pos: n
+  nominal: {stem: samasyA, genders: [f]}
+  level: 4
+  topics: [language, modern]
+  false_friend: {hi: हिंदी में "समस्या" मुश्किल है; पुराने संस्कृत में कविता की पहेली। लंबे समय तक पढ़े जाने वाले लेख में प्रश्न या कृच्छ्र लिखें।, en: Hindi samasyā is a problem; in old Sanskrit it is a verse puzzle. In lasting prose write praśna or kṛcchra.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: samasyA.n#1
+      hi: अधूरा श्लोक पूरा करने की पहेली
+      en: part of a stanza given to be completed
+      usage: classical
+      source: {id: vaidya, where: 'samasyA, p. 758'}
+      hi_by: sanstok
+      reviewed: false
+    - id: samasyA.n#2
+      hi: समस्या, मुश्किल
+      en: problem
+      usage: modern
+      source: {id: notes-dictionary, where: 'Doubtful: modern use only'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kfcCra.n
+  lemma: kfcCra
+  pos: n
+  nominal: {stem: kfcCra, genders: [n, m]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kfcCra.n#1
+      hi: कठिनाई, कष्ट
+      en: difficulty, hardship, trouble
+      usage: classical
+      source: {id: vaidya, where: 'kfcCra, p. 203'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yojanA.n
+  lemma: yojanA
+  pos: n
+  nominal: {stem: yojanA, genders: [f]}
+  level: 4
+  topics: [work, modern]
+  false_friend: {hi: हिंदी में "योजना" प्लान है; पुराने संस्कृत में जोड़ना।, en: Hindi yojnā is a plan; in old Sanskrit it is "joining".}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yojanA.n#1
+      hi: जोड़ना, मिलाना
+      en: joining, uniting
+      usage: classical
+      source: {id: vaidya, where: 'yojanA, p. 600'}
+      hi_by: sanstok
+      reviewed: false
+    - id: yojanA.n#2
+      hi: योजना
+      en: plan, scheme
+      usage: modern
+      source: {id: notes-dictionary, where: 'Doubtful: other'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mahattvapUrRa.adj
+  lemma: mahattvapUrRa
+  pos: adj
+  nominal: {stem: mahattvapUrRa, genders: [m, f, n], feminine: mahattvapUrRA}
+  level: 4
+  topics: [modern]
+  checked: []
+  senses:
+    - id: mahattvapUrRa.adj#1
+      hi: महत्त्वपूर्ण
+      en: important
+      usage: modern
+      note: {hi: 'पुराने कोशों में नहीं है; गुरु, महत् या प्रधान लिखें।', en: 'Not in the old dictionaries; write guru, mahat or pradhāna.'}
+      source: {id: notes-dictionary, where: 'Doubtful: modern use only'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mahattva.n
+  lemma: mahattva
+  pos: n
+  nominal: {stem: mahattva, genders: [n]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mahattva.n#1
+      hi: बड़प्पन, महत्त्व
+      en: greatness, importance
+      usage: classical
+      source: {id: vaidya, where: 'mahattva, p. 559'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: agrima.adj
+  lemma: agrima
+  pos: adj
+  nominal: {stem: agrima, genders: [m, f, n], feminine: agrimA}
+  level: 5
+  topics: [time, modern]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: agrima.adj#1
+      hi: सबसे आगे का, पहला
+      en: foremost, first
+      usage: classical
+      source: {id: vaidya, where: 'agrima, p. 5'}
+      hi_by: sanstok
+      reviewed: false
+    - id: agrima.adj#2
+      hi: अगला
+      en: next
+      usage: modern
+      source: {id: notes-dictionary, where: 'Doubtful: modern use only'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SoDa.n
+  lemma: SoDa
+  pos: n
+  nominal: {stem: SoDa, genders: [m]}
+  level: 5
+  topics: [learning, modern]
+  false_friend: {hi: हिंदी में "शोध" रिसर्च है; पुराने संस्कृत में शुद्ध करना। खोज के लिए अन्वेषण लिखें।, en: 'Hindi śodh is research; in old Sanskrit it is "purification". For "search, inquiry" write anveṣaṇa.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SoDa.n#1
+      hi: शुद्ध करना, सफ़ाई
+      en: purification, cleansing
+      usage: classical
+      source: {id: vaidya, where: 'SoDa, p. 728'}
+      hi_by: sanstok
+      reviewed: false
+    - id: SoDa.n#2
+      hi: शोध, रिसर्च
+      en: research
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anvezaRa.n
+  lemma: anvezaRa
+  pos: n
+  nominal: {stem: anvezaRa, genders: [n]}
+  level: 4
+  topics: [learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anvezaRa.n#1
+      hi: खोज, ढूँढ़ना
+      en: search, seeking, inquiry
+      usage: classical
+      source: {id: dcs_lookup, where: '20638'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Avedana.n
+  lemma: Avedana
+  pos: n
+  nominal: {stem: Avedana, genders: [n]}
+  level: 5
+  topics: [speech, modern]
+  false_friend: {hi: 'हिंदी में "आवेदन" अर्ज़ी है; पुराने संस्कृत में बताना, सूचना देना।', en: 'Hindi āvedan is an application; in old Sanskrit it is announcing, informing.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Avedana.n#1
+      hi: बताना, सूचना देना
+      en: announcing, informing
+      usage: classical
+      source: {id: dcs_lookup, where: '62460'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Avedana.n#2
+      hi: अर्ज़ी
+      en: application
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vijYApana.n
+  lemma: vijYApana
+  pos: n
+  nominal: {stem: vijYApana, genders: [n]}
+  level: 5
+  topics: [speech, modern]
+  false_friend: {hi: हिंदी में "विज्ञापन" इश्तहार है; पुराने संस्कृत में आदर से की गई विनती।, en: Hindi vijñāpan is an advertisement; in old Sanskrit it is a respectful request.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vijYApana.n#1
+      hi: आदर से बताना, निवेदन
+      en: respectful statement, request
+      usage: classical
+      source: {id: vaidya, where: 'vijYApana, p. 662'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vijYApana.n#2
+      hi: विज्ञापन, इश्तहार
+      en: advertisement
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prakASana.n
+  lemma: prakASana
+  pos: n
+  nominal: {stem: prakASana, genders: [n]}
+  level: 5
+  topics: [light, modern]
+  false_friend: {hi: 'हिंदी में "प्रकाशन" किताब छापना है; पुराने संस्कृत में रोशन करना, प्रकट करना।', en: 'Hindi prakāśan is publishing; in old Sanskrit it is lighting up, making known.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: prakASana.n#1
+      hi: रोशन करना, प्रकट करना
+      en: illuminating, making known
+      usage: classical
+      source: {id: vaidya, where: 'prakASana, p. 456'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prakASana.n#2
+      hi: छापना, प्रकाशन
+      en: publishing
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upADi.n
+  lemma: upADi
+  pos: n
+  nominal: {stem: upADi, genders: [m]}
+  level: 5
+  topics: [thinking, modern]
+  false_friend: {hi: 'हिंदी में "उपाधि" डिग्री या ख़िताब है और स्त्रीलिंग; पुराने संस्कृत में भेस, शर्त, और शब्द पुल्लिंग है।', en: 'Hindi upādhi is a degree or title, and feminine; in old Sanskrit it is a disguise or a limiting condition, and masculine.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: upADi.n#1
+      hi: छल, भेस
+      en: fraud, disguise
+      usage: classical
+      source: {id: vaidya, where: 'upADi, p. 145'}
+      hi_by: sanstok
+      reviewed: false
+    - id: upADi.n#2
+      hi: गुण, विशेषण (दर्शन में बाँधने वाली शर्त)
+      en: attribute, limiting condition (in philosophy)
+      usage: classical
+      source: {id: vaidya, where: 'upADi, p. 145'}
+      hi_by: sanstok
+      reviewed: false
+    - id: upADi.n#3
+      hi: डिग्री, ख़िताब
+      en: degree, title
+      usage: modern
+      note: {hi: पुल्लिंग; हिंदी में स्त्रीलिंग है।, en: Masculine; in Hindi it is feminine.}
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anuroDa.n
+  lemma: anuroDa
+  pos: n
+  nominal: {stem: anuroDa, genders: [m]}
+  level: 5
+  topics: [speech]
+  false_friend: {hi: 'हिंदी में "अनुरोध" विनती है; संस्कृत में पहले "मन रखना, बात मानना"।', en: 'Hindi anurodh is a request; in Sanskrit first of all "compliance, regard".'}
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: anuroDa.n#1
+      hi: बात मानना, लिहाज़
+      en: compliance, regard, consideration
+      usage: classical
+      source: {id: vaidya, where: 'anuroDa, p. 25'}
+      hi_by: sanstok
+      reviewed: false
+    - id: anuroDa.n#2
+      hi: विनती
+      en: request, entreaty
+      usage: classical
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sampAdaka.n
+  lemma: sampAdaka
+  pos: n
+  nominal: {stem: sampAdaka, genders: [m]}
+  level: 5
+  topics: [work, modern]
+  false_friend: {hi: हिंदी में "संपादक" एडिटर है; पुराने संस्कृत में काम पूरा करने वाला।, en: Hindi sampādak is an editor; in old Sanskrit it is one who brings something about.}
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sampAdaka.n#1
+      hi: पूरा करने वाला
+      en: accomplishing, bringing about
+      usage: classical
+      source: {id: dcs_lookup, where: '30618'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sampAdaka.n#2
+      hi: संपादक
+      en: editor
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samBAvanA.n
+  lemma: samBAvanA
+  pos: n
+  nominal: {stem: samBAvanA, genders: [f]}
+  level: 5
+  topics: [thinking]
+  false_friend: {hi: हिंदी में "संभावना" का अर्थ है हो सकना; संस्कृत में आदर भी।, en: Hindi sambhāvnā is possibility; in Sanskrit it is also esteem.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: samBAvanA.n#1
+      hi: आदर
+      en: esteem, honour
+      usage: classical
+      source: {id: vaidya, where: 'samBAvanA, p. 764'}
+      hi_by: sanstok
+      reviewed: false
+    - id: samBAvanA.n#2
+      hi: अनुमान, संभव मानना
+      en: supposition, possibility
+      usage: classical
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prastAva.n
+  lemma: prastAva
+  pos: n
+  nominal: {stem: prastAva, genders: [m]}
+  level: 5
+  topics: [speech, modern]
+  false_friend: {hi: हिंदी में "प्रस्ताव" सुझाव है; पुराने संस्कृत में मौक़ा या भूमिका।, en: Hindi prastāv is a proposal; in old Sanskrit it is an occasion or an introduction.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prastAva.n#1
+      hi: मौक़ा, प्रसंग, भूमिका
+      en: occasion, introduction, beginning
+      usage: classical
+      source: {id: vaidya, where: 'prastAva, p. 483'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prastAva.n#2
+      hi: प्रस्ताव
+      en: proposal
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AkroSa.n
+  lemma: AkroSa
+  pos: n
+  nominal: {stem: AkroSa, genders: [m]}
+  level: 5
+  topics: [speech, faults]
+  false_friend: {hi: हिंदी में "आक्रोश" ग़ुस्सा है; संस्कृत में गाली या फटकार।, en: Hindi ākroś is anger; in Sanskrit it is abuse or scolding.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: AkroSa.n#1
+      hi: गाली, फटकार
+      en: abuse, scolding, reviling
+      usage: classical
+      source: {id: vaidya, where: 'AkroSa, p. 93'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Apatti.n
+  lemma: Apatti
+  pos: n
+  nominal: {stem: Apatti, genders: [f]}
+  level: 5
+  topics: [feelings]
+  false_friend: {hi: हिंदी में "मुझे आपत्ति है" = एतराज़; संस्कृत में मुख्य अर्थ मुसीबत।, en: Hindi āpatti is an objection; in Sanskrit chiefly misfortune.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Apatti.n#1
+      hi: मुसीबत
+      en: misfortune, calamity
+      usage: classical
+      source: {id: vaidya, where: 'Apatti, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Apad.n
+  lemma: Apad
+  pos: n
+  nominal: {stem: Apad, genders: [f]}
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Apad.n#1
+      hi: मुसीबत, आपदा
+      en: misfortune, calamity, distress
+      usage: classical
+      examples:
+        - {sa: Apadi mitram na tyajet, hi: मुसीबत में मित्र को न छोड़े।, en: One should not leave a friend in trouble., composed: true}
+      source: {id: vaidya, where: 'Apad, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Andolana.n
+  lemma: Andolana
+  pos: n
+  nominal: {stem: Andolana, genders: [n]}
+  level: 5
+  topics: [motion, modern]
+  false_friend: {hi: हिंदी में "आंदोलन" जन-आंदोलन है; पुराने संस्कृत में झूलना।, en: Hindi āndolan is a campaign; in old Sanskrit it is swinging.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Andolana.n#1
+      hi: झूलना
+      en: swinging, rocking
+      usage: classical
+      source: {id: vaidya, where: 'Andolana, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Andolana.n#2
+      hi: आंदोलन
+      en: movement, campaign
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anuvAda.n
+  lemma: anuvAda
+  pos: n
+  nominal: {stem: anuvAda, genders: [m]}
+  level: 4
+  topics: [language, modern]
+  false_friend: {hi: हिंदी में "अनुवाद" तरजुमा है; पुराने संस्कृत में कही बात को दोहराना।, en: Hindi anuvād is translation; in old Sanskrit it is saying something again.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anuvAda.n#1
+      hi: दोहराना, फिर से कहना
+      en: repetition, saying again in explanation
+      usage: classical
+      source: {id: vaidya, where: 'anuvAda, p. 26'}
+      hi_by: sanstok
+      reviewed: false
+    - id: anuvAda.n#2
+      hi: अनुवाद
+      en: translation
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saNkoca.n
+  lemma: saNkoca
+  pos: n
+  nominal: {stem: saNkoca, genders: [m]}
+  level: 4
+  topics: [feelings]
+  false_friend: {hi: हिंदी में "संकोच" झिझक है; संस्कृत में पहले सिकुड़ना।, en: Hindi saṅkoc is hesitation; in Sanskrit first of all shrinking.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: saNkoca.n#1
+      hi: सिकुड़ना
+      en: contraction, shrinking
+      usage: classical
+      source: {id: vaidya, where: 'saNkoca, p. 746'}
+      hi_by: sanstok
+      reviewed: false
+    - id: saNkoca.n#2
+      hi: झिझक, लाज
+      en: shyness, hesitation
+      usage: classical
+      source: {id: dcs_lookup, where: '8792'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udAsIna.adj
+  lemma: udAsIna
+  pos: adj
+  nominal: {stem: udAsIna, genders: [m, f, n], feminine: udAsInA}
+  level: 4
+  topics: [feelings]
+  false_friend: {hi: हिंदी "उदास" दुखी है; संस्कृत उदासीन = जो किसी का पक्ष न ले।, en: 'Hindi udās is "sad"; Sanskrit udāsīna is "neutral, indifferent".'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: udAsIna.adj#1
+      hi: तटस्थ, बेपरवाह
+      en: indifferent, neutral
+      usage: classical
+      source: {id: vaidya, where: 'udAsIna, p. 130'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AdarSa.n
+  lemma: AdarSa
+  pos: n
+  nominal: {stem: AdarSa, genders: [m]}
+  level: 5
+  topics: [home, modern]
+  false_friend: {hi: हिंदी में "आदर्श" नमूना है; पुराने संस्कृत में आईना।, en: Hindi ādarś is an ideal; in old Sanskrit it is a mirror.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AdarSa.n#1
+      hi: आईना
+      en: mirror
+      usage: classical
+      source: {id: vaidya, where: 'AdarSa, p. 99'}
+      hi_by: sanstok
+      reviewed: false
+    - id: AdarSa.n#2
+      hi: आदर्श
+      en: ideal
+      usage: modern
+      source: {id: notes-modern, where: §7}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anuSAsana.n
+  lemma: anuSAsana
+  pos: n
+  nominal: {stem: anuSAsana, genders: [n]}
+  level: 4
+  topics: [learning, modern]
+  false_friend: {hi: 'हिंदी में "अनुशासन" डिसिप्लिन है; संस्कृत में सिखावन, आज्ञा।', en: 'Hindi anuśāsan is discipline; in Sanskrit it is instruction, precept.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: anuSAsana.n#1
+      hi: उपदेश, सिखावन, नियम
+      en: instruction, advice, precept
+      usage: classical
+      source: {id: vaidya, where: 'anuSAsana, p. 26'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prArTanA.n
+  lemma: prArTanA
+  pos: n
+  nominal: {stem: prArTanA, genders: [f]}
+  level: 3
+  topics: [speech, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prArTanA.n#1
+      hi: विनती, माँग, प्रार्थना
+      en: request, entreaty, prayer
+      usage: classical
+      source: {id: vaidya, where: 'prArTanA, p. 491'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyasana.n
+  lemma: vyasana
+  pos: n
+  nominal: {stem: vyasana, genders: [n]}
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vyasana.n#1
+      hi: बुरी लत
+      en: vice, bad habit
+      usage: classical
+      source: {id: vaidya, where: 'vyasana, p. 699'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vyasana.n#2
+      hi: मुसीबत
+      en: calamity, misfortune
+      usage: classical
+      source: {id: vaidya, where: 'vyasana, p. 699'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rAga.n
+  lemma: rAga
+  pos: n
+  nominal: {stem: rAga, genders: [m]}
+  level: 4
+  topics: [feelings, art, color]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAga.n#1
+      hi: लगाव, प्रेम
+      en: attachment, passion, love
+      usage: classical
+      source: {id: vaidya, where: 'rAga, p. 608'}
+      hi_by: sanstok
+      reviewed: false
+    - id: rAga.n#2
+      hi: रंग, लाली
+      en: colour, redness
+      usage: classical
+      source: {id: vaidya, where: 'rAga, p. 608'}
+      hi_by: sanstok
+      reviewed: false
+    - id: rAga.n#3
+      hi: संगीत का राग
+      en: a musical mode
+      usage: classical
+      source: {id: vaidya, where: 'rAga, p. 608'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vigraha.n
+  lemma: vigraha
+  pos: n
+  nominal: {stem: vigraha, genders: [m]}
+  level: 5
+  topics: [conflict, body, language]
+  false_friend: {hi: हिंदी में "विग्रह" प्रायः मूर्ति है।, en: In Hindi vigrah is often an idol.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vigraha.n#1
+      hi: लड़ाई, झगड़ा
+      en: war, quarrel, strife
+      usage: classical
+      source: {id: vaidya, where: 'vigraha, p. 659'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vigraha.n#2
+      hi: शरीर, आकार
+      en: body, form
+      usage: classical
+      source: {id: vaidya, where: 'vigraha, p. 659'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vigraha.n#3
+      hi: समास तोड़कर बताना
+      en: resolution of a compound
+      usage: classical
+      source: {id: vaidya, where: 'vigraha, p. 659'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paryApta.adj
+  lemma: paryApta
+  pos: adj
+  nominal: {stem: paryApta, genders: [m, f, n], feminine: paryAptA}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paryApta.adj#1
+      hi: काफ़ी
+      en: enough, sufficient
+      usage: classical
+      source: {id: vaidya, where: 'paryApta, p. 423'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: praviDi.n
+  lemma: praviDi
+  pos: n
+  nominal: {stem: praviDi, genders: [m]}
+  level: 5
+  topics: [modern]
+  checked: [vidyut_kosha]
+  senses:
+    - id: praviDi.n#1
+      hi: टेक्नोलॉजी, तकनीक
+      en: technology
+      usage: modern
+      source: {id: notes-dictionary, where: 'Doubtful: other'}
+      hi_by: sanstok
+      reviewed: false

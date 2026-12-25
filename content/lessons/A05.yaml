@@ -1,0 +1,158 @@
+id: A05
+steps:
+  - kind: explain
+    text:
+      hi: |
+        हिन्दी में दो लिंग हैं, संस्कृत में तीन। तीसरा है **नपुंसकलिङ्गम्** = नपुंसकलिंग। बहुत-सी चीज़ों के नाम इसी में हैं, और उनका चिह्न है **-म्**।
+
+        - **फलम्** = फल
+        - **गृहम्** = घर
+        - **जलम्** = पानी
+        - **पुष्पम्** = फूल
+        - **पुस्तकम्** = पुस्तक
+        - **मित्रम्** = मित्र
+
+        "यह" के भी तीन रूप हैं:
+
+        | | यह | वह | शब्द |
+        |---|---|---|---|
+        | पुल्लिंग | **एषः** | **सः** | **वृक्षः** = पेड़, **कलमः** = कलम |
+        | स्त्रीलिंग | **एषा** | **सा** | **लता** = बेल |
+        | नपुंसक | **एतत्** | **तत्** | **फलम्** |
+
+        **एषः**, **एषा** देखिए: **सः**, **सा** के आगे "ए" लगा है, और स बदलकर ष हो गया है।
+      en: |
+        Hindi has two genders, Sanskrit three. The third is **नपुंसकलिङ्गम्** = the neuter. Many names of things belong to it, and their mark is **-म्**.
+
+        - **फलम्** = fruit
+        - **गृहम्** = house, home
+        - **जलम्** = water
+        - **पुष्पम्** = flower
+        - **पुस्तकम्** = book
+        - **मित्रम्** = friend
+
+        "This" has three forms as well:
+
+        | | this | that | Words |
+        |---|---|---|---|
+        | masculine | **एषः** | **सः** | **वृक्षः** = tree, **कलमः** = pen |
+        | feminine | **एषा** | **सा** | **लता** = creeper |
+        | neuter | **एतत्** | **तत्** | **फलम्** |
+
+        Look at **एषः** and **एषा**: they are **सः** and **सा** with "e" in front, and the s has turned into ṣ.
+  - kind: explain
+    text:
+      hi: |
+        ### हिन्दी का लिंग साथ मत लाइए
+        हिन्दी में "पुस्तक" स्त्रीलिंग है, संस्कृत में **पुस्तकम्** नपुंसक। हिन्दी में "मित्र" पुल्लिंग है, संस्कृत में **मित्रम्** नपुंसक, चाहे वह मित्र पुरुष हो या स्त्री: **मोहनः मम मित्रम्**, **गीता मम मित्रम्**।
+
+        इसलिए नया शब्द उसके अंत के साथ याद कीजिए: "पुस्तक" नहीं, **पुस्तकम्**।
+
+        लिंग पुरुष या स्त्री होने की बात नहीं है। वह शब्द का स्वभाव है, जैसे हिन्दी में "मेज़" स्त्रीलिंग है और "कमरा" पुल्लिंग।
+      en: |
+        ### Leave the Hindi gender behind
+        Hindi treats “पुस्तक” as feminine; in Sanskrit **पुस्तकम्** is neuter. Hindi treats “मित्र” as masculine; in Sanskrit **मित्रम्** is neuter, whether the friend is a man or a woman: **मोहनः मम मित्रम्**, **गीता मम मित्रम्**.
+
+        So learn every new word with its ending: not the bare word but **पुस्तकम्**.
+
+        Gender here is not about men and women. It is a habit of the word, as in Hindi, where a table is feminine and a room masculine.
+  - {kind: example, example: {text: "किम् एतत्? एतत् पुस्तकम्।", meaning: {hi: "यह क्या है? यह पुस्तक है।", en: "What is this? This is a book."}, composed: true}}
+  - {kind: example, example: {text: "एषः वृक्षः। एषा लता। तत् पुष्पम्।", meaning: {hi: "यह पेड़ है। यह बेल है। वह फूल है।", en: "This is a tree. This is a creeper. That is a flower."}, composed: true}}
+  - {kind: example, example: {text: "मीरा मम मित्रम्।", meaning: {hi: "मीरा मेरी मित्र है।", en: "Mira is my friend."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A05-1
+      kind: match
+      prompt: {hi: "सही \"यह\" चुनकर जोड़े बनाइए।", en: "Pair each word with its \"this\"."}
+      options: ["**एषः**|**कलमः**", "**एषा**|**लता**", "**एतत्**|**गृहम्**"]
+      answers: ["0", "1", "2"]
+      hints: [{hi: "शब्द का अंत देखिए: **-ः**, आ या **-म्**।", en: "Look at the end of the word: **-ः**, ā or **-म्**."}]
+      skills: [stem.a-n, stem.a-m, stem.aa-f]
+  - kind: exercise
+    exercise:
+      id: A05-2
+      kind: choose
+      prompt: {hi: "\"यह पुस्तक है\": कौन-सा वाक्य सही है?", en: "Which sentence says \"This is a book\"?"}
+      options: ["**एषा पुस्तकम्**", "**एतत् पुस्तकम्**", "**एषः पुस्तकम्**"]
+      answers: ["1"]
+      hints: [{hi: "हिन्दी का \"पुस्तक अच्छी है\" भूल जाइए। **-म्** कौन-सा लिंग बताता है?", en: "Forget the Hindi gender. Which gender does **-म्** show?"}]
+      skills: [hindi.gender, "word:pustaka.n"]
+  - kind: exercise
+    exercise:
+      id: A05-3
+      kind: letter
+      prompt: {hi: "\"फूल\" का नपुंसक चिह्न भरिए।", en: "Supply the neuter mark of \"flower\"."}
+      show: "पुष्प_"
+      answers: ["पुष्पम्"]
+      hints: [{hi: "**जलम्** के अंत में क्या है?", en: "What stands at the end of **जलम्**?"}]
+      skills: [stem.a-n]
+  - kind: exercise
+    exercise:
+      id: A05-4
+      kind: fill
+      prompt: {hi: "वह (दूर) पेड़ है।", en: "That is a tree."}
+      show: "___ वृक्षः।"
+      answers: ["सः"]
+      hints: [{hi: "संस्कृत में लड़के और पेड़ के लिए \"वह\" एक ही शब्द है, क्योंकि दोनों पुल्लिंग हैं।", en: "\"That\" for a boy and for a tree is the same word, since both are masculine."}]
+      skills: ["word:tad.pron", "word:vfkza.n"]
+  - kind: exercise
+    exercise:
+      id: A05-5
+      kind: choose
+      prompt: {hi: "**रामः मम मित्रम्**: राम पुरुष है, फिर **मित्रम्** क्यों?", en: "**रामः मम मित्रम्**: Rāma is a man, so why **मित्रम्**?"}
+      options: ["क्योंकि इस शब्द का अपना लिंग नपुंसक है · because the word itself is neuter", "क्योंकि वाक्य में गलती है · because the sentence is wrong", "क्योंकि राम कर्ता नहीं है · because Rāma is not the subject"]
+      answers: ["0"]
+      hints: [{hi: "लिंग व्यक्ति का है या शब्द का?", en: "Does the gender belong to the person or to the word?"}]
+      explain: {hi: "हर शब्द अपना लिंग रखता है: **रामः** पुल्लिंग, **मित्रम्** नपुंसक।", en: "Each word keeps its own gender: **रामः** masculine, **मित्रम्** neuter."}
+      skills: [hindi.gender, "word:mitra.n"]
+  - kind: exercise
+    exercise:
+      id: A05-6
+      kind: fix
+      prompt: {hi: "लिंग गलत है: यह फल है।", en: "The gender is wrong: This is a fruit."}
+      show: "एषः फलम्।"
+      answers: ["एतत् फलम् [अस्ति]"]
+      hints: [{hi: "**फलम्** के साथ \"यह\" का कौन-सा रूप आएगा?", en: "Which \"this\" goes with **फलम्**?"}]
+      skills: [hindi.gender, stem.a-n]
+  - kind: exercise
+    exercise:
+      id: A05-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "किं तत् गृहम्? न, सः वृक्षः।"
+      answers: ["hi:क्या वह घर है? नहीं, वह पेड़ है।", "en:Is that a house? No, that is a tree."]
+      hints: [{hi: "यहाँ **किम्** हाँ-ना का प्रश्न बना रहा है।", en: "Here **किम्** makes a yes-or-no question."}]
+      skills: [syntax.question, stem.a-n]
+  - kind: exercise
+    exercise:
+      id: A05-8
+      kind: to_sanskrit
+      prompt: {hi: "यह पानी है।", en: "This is water."}
+      answers: ["एतत् जलम् [अस्ति]"]
+      hints: [{hi: "दो शब्द काफ़ी हैं, और दोनों नपुंसक हैं।", en: "Two words are enough, and both are neuter."}]
+      skills: [stem.a-n, syntax.copula]
+  - kind: exercise
+    exercise:
+      id: A05-9
+      kind: to_sanskrit
+      prompt: {hi: "यह लड़की मेरी मित्र है।", en: "This girl is my friend."}
+      answers: ["एषा (बालिका/बाला/कुमारी) मम मित्रम् [अस्ति]"]
+      hints: [{hi: "\"यह\" लड़की के साथ चलेगा, \"मित्र\" अपने लिंग में रहेगा।", en: "\"This\" goes with the girl; the word for friend keeps its own gender."}]
+      skills: [hindi.gender, "word:etad.pron"]
+  - kind: exercise
+    exercise:
+      id: A05-10
+      kind: to_sanskrit
+      prompt: {hi: "वह कौन (पुरुष) है? वह मेरा शिक्षक है।", en: "Who is he? He is my teacher (a man)."}
+      answers: ["सः कः [अस्ति]। सः मम शिक्षकः [अस्ति]"]
+      hints: [{hi: "दूसरे वाक्य में **मम** आएगा, और \"शिक्षक\" को उसका चिह्न चाहिए।", en: "The second sentence needs **मम**, and the word for teacher needs its mark."}]
+      skills: [syntax.question, case.1.s]
+  - kind: write
+    text:
+      hi: "अपने चारों ओर की चीज़ें देखिए। जिनके नाम आप जानते हैं, उन्हें दिखाइए: **एतत् …**, **एषः …**, **एषा …**।"
+      en: "Look at the things around you. Point out the ones you can name: **एतत् …**, **एषः …**, **एषा …**."
+    exercise:
+      id: A05-11
+      kind: free_write
+      prompt: {hi: "चार चीज़ों या लोगों के नाम लेकर चार छोटे वाक्य लिखिए। उनमें कम से कम दो लिंग हों।", en: "Name four things or people in four short sentences, using at least two genders."}
+      skills: [stem.a-n, hindi.gender]

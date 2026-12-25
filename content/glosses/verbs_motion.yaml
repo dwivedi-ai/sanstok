@@ -1,0 +1,1923 @@
+about: {hi: 'चलना, जाना, आना, ठहरना', en: Verbs of movement and rest}
+entries:
+
+- id: gam.v1
+  lemma: gam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [], upadesha: ga\mx~, padas: [P]}
+  present: gacCati
+  level: 1
+  topics: [motion]
+  near:
+    - {id: yA.v2, hi: 'अर्थ वही; पुस्तकों में अधिक, बोलचाल में गम्', en: 'same meaning; more literary, while gam is the everyday word'}
+  related: [gati.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: gam.v1#1
+      hi: जाना
+      en: to go
+      usage: classical
+      cases: {hi: 'जहाँ जाना हो, वह द्वितीया (रामम्) में; चलकर जाने के अर्थ में चतुर्थी (रामाय) भी ठीक। सप्तमी नहीं।', en: The place you go to is in the accusative (rāmam); the dative is also right for real movement. Not the locative.}
+      examples:
+        - {sa: bAlakaH grAmam gacCati, hi: लड़का गाँव जाता है।, en: The boy goes to the village., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+    - id: gam.v1#2
+      hi: बीतना (समय)
+      en: to pass (of time)
+      usage: classical
+      examples:
+        - {sa: kAlaH SIGram gacCati, hi: समय जल्दी बीतता है।, en: Time passes quickly., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-gam.v1
+  lemma: Agam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [A], upadesha: ga\mx~, padas: [P]}
+  present: AgacCati
+  level: 1
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-gam.v1#1
+      hi: आना
+      en: to come
+      usage: classical
+      cases: {hi: 'जहाँ से आए, वह पंचमी (रामात्) में; जहाँ आए, वह द्वितीया (रामम्) में।', en: 'The place you come from is in the ablative (rāmāt), the place you come to in the accusative (rāmam).'}
+      examples:
+        - {sa: atiTiH nagarAt AgacCati, hi: मेहमान शहर से आता है।, en: The guest comes from the city., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prati-A-gam.v1
+  lemma: pratyAgam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [prati, A], upadesha: ga\mx~, padas: [P]}
+  present: pratyAgacCati
+  level: 2
+  topics: [motion]
+  near:
+    - {id: vft.v1, hi: ज़ोर लौट पड़ने या रुक जाने पर, en: stresses turning back or stopping}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: prati-A-gam.v1#1
+      hi: लौटना, वापस आना
+      en: to come back, to return
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: pitA nagarAt pratyAgacCati, hi: पिता शहर से लौटते हैं।, en: Father comes back from the city., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nis-gam.v1
+  lemma: nirgam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [nis], upadesha: ga\mx~, padas: [P]}
+  present: nirgacCati
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nis-gam.v1#1
+      hi: निकलना, बाहर जाना
+      en: to go out, to leave
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: bAlikA gfhAt nirgacCati, hi: लड़की घर से निकलती है।, en: The girl goes out of the house., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-gam.v1
+  lemma: anugam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [anu], upadesha: ga\mx~, padas: [P]}
+  present: anugacCati
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-gam.v1#1
+      hi: पीछे-पीछे जाना, साथ चलना
+      en: to follow, to go after
+      usage: classical
+      cases: {hi: 'जिसके पीछे जाएँ, वह द्वितीया (रामम्) में ("के पीछे" के लिए षष्ठी नहीं)।', en: 'The one followed is in the accusative (rāmam), not the genitive.'}
+      examples:
+        - {sa: SizyaH gurum anugacCati, hi: शिष्य गुरु के पीछे जाता है।, en: The pupil follows the teacher., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ava-gam.v1
+  lemma: avagam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [ava], upadesha: ga\mx~, padas: [P]}
+  present: avagacCati
+  level: 2
+  topics: [knowing]
+  near:
+    - {id: jYA.v9, hi: जानना; अव-गम् में बात पकड़ में आना, en: jñā is to know; ava-gam is to grasp the meaning}
+    - {id: buD.v4, hi: 'जागना और समझना, दोनों', en: both to wake up and to realise}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ava-gam.v1#1
+      hi: समझना
+      en: to understand
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: aham tava vacanam avagacCAmi, hi: मैं तुम्हारी बात समझता हूँ।, en: I understand what you say., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sam-gam.v1
+  lemma: saNgam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [sam], upadesha: ga\mx~, padas: [A]}
+  present: saNgacCate
+  level: 3
+  topics: [motion, society]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sam-gam.v1#1
+      hi: मिलना (किसी से), इकट्ठा होना
+      en: to meet, to come together
+      usage: classical
+      cases: {hi: 'जिससे मिलें, वह तृतीया (रामेण) में, सह हो या न हो।', en: 'The person met is in the instrumental (rāmeṇa), with or without saha.'}
+      note: {hi: 'यहाँ आत्मनेपद: संगच्छते। हिंदी जैसा "मिल्" द्वितीया के साथ न लिखें।', en: 'Middle voice here: saṃgacchate. Do not copy Hindi and use mil with the accusative.'}
+      examples:
+        - {sa: rAmaH mitreRa saha saNgacCate, hi: राम मित्र से मिलता है।, en: Rama meets his friend., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-gam.v1
+  lemma: upagam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [upa], upadesha: ga\mx~, padas: [P]}
+  present: upagacCati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-gam.v1#1
+      hi: पास जाना, पहुँचना
+      en: to go near, to approach
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: SizyaH AcAryam upagacCati, hi: शिष्य आचार्य के पास जाता है।, en: The pupil goes up to the teacher., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aDi-gam.v1
+  lemma: aDigam
+  pos: v
+  verb: {root: gam, gana: 1, prefixes: [aDi], upadesha: ga\mx~, padas: [P]}
+  present: aDigacCati
+  level: 3
+  topics: [knowing]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aDi-gam.v1#1
+      hi: पाना, प्राप्त करना
+      en: to obtain
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: udyamena naraH Danam aDigacCati, hi: मेहनत से आदमी धन पाता है।, en: By effort a man gains wealth., composed: true}
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+    - id: aDi-gam.v1#2
+      hi: जानना, सीख लेना
+      en: to learn, to come to know
+      usage: classical
+      source: {id: vaidya, where: 'gam, p. 235'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yA.v2
+  lemma: yA
+  pos: v
+  verb: {root: yA, gana: 2, prefixes: [], upadesha: yA\, padas: [P]}
+  present: yAti
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: yA.v2#1
+      hi: जाना
+      en: to go
+      usage: classical
+      cases: {hi: 'जहाँ जाना हो, वह द्वितीया (रामम्) में; चलकर जाने के अर्थ में चतुर्थी (रामाय) भी ठीक। सप्तमी नहीं।', en: The place you go to is in the accusative (rāmam); the dative is also right for real movement. Not the locative.}
+      note: {hi: 'भाववाचक शब्द की द्वितीया के साथ "हो जाना": नाशम् याति = नष्ट हो जाता है।', en: 'With an abstract noun in the accusative it means "become": nāśaṃ yāti, "perishes".'}
+      examples:
+        - {sa: rAjA vanam yAti, hi: राजा वन को जाता है।, en: The king goes to the forest., composed: true}
+      source: {id: vaidya, where: 'yA, p. 595'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-yA.v2
+  lemma: AyA
+  pos: v
+  verb: {root: yA, gana: 2, prefixes: [A], upadesha: yA\, padas: [P]}
+  present: AyAti
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-yA.v2#1
+      hi: आना
+      en: to come
+      usage: classical
+      examples:
+        - {sa: vasantaH AyAti, hi: वसंत आ रहा है।, en: Spring is coming., composed: true}
+      source: {id: vaidya, where: 'yA, p. 595'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-yA.v2
+  lemma: prayA
+  pos: v
+  verb: {root: yA, gana: 2, prefixes: [pra], upadesha: yA\, padas: [P]}
+  present: prayAti
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-yA.v2#1
+      hi: प्रस्थान करना, चल पड़ना
+      en: to set out, to depart
+      usage: classical
+      examples:
+        - {sa: senA prAtaH prayAti, hi: सेना सवेरे कूच करती है।, en: The army sets out in the morning., composed: true}
+      source: {id: vaidya, where: 'yA, p. 595'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: i.v2
+  lemma: i
+  pos: v
+  verb: {root: i, gana: 2, prefixes: [], upadesha: i\R, padas: [P]}
+  present: eti
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: i.v2#1
+      hi: जाना
+      en: to go
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: naraH mftyoH vaSam eti, hi: मनुष्य मृत्यु के वश में जाता है।, en: Man goes into the power of death., composed: true}
+      source: {id: vaidya, where: 'i, p. 115'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-i.v2
+  lemma: upe
+  pos: v
+  verb: {root: i, gana: 2, prefixes: [upa], upadesha: i\R, padas: [P]}
+  present: upEti
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-i.v2#1
+      hi: पास जाना, पाना
+      en: to approach, to attain
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: SiSuH mAtaram upEti, hi: बच्चा माँ के पास जाता है।, en: The child goes up to his mother., composed: true}
+      source: {id: vaidya, where: 'i, p. 115'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-i.v2
+  lemma: udi
+  pos: v
+  verb: {root: i, gana: 2, prefixes: [ud], upadesha: i\R, padas: [P]}
+  present: udeti
+  level: 4
+  topics: [nature, time]
+  near:
+    - {id: sTA.v1, hi: 'व्यक्ति का उठना उत्-स्था है, सूरज का उद्-इ', en: people get up with ut-sthā; the sun rises with ud-i}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-i.v2#1
+      hi: उगना, उदय होना
+      en: to rise (of the sun or moon)
+      usage: classical
+      examples:
+        - {sa: prAcyAm sUryaH udeti, hi: सूरज पूरब में उगता है।, en: The sun rises in the east., composed: true}
+      source: {id: vaidya, where: 'i, p. 115'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vraj.v1
+  lemma: vraj
+  pos: v
+  verb: {root: vraj, gana: 1, prefixes: [], upadesha: vraja~, padas: [P]}
+  present: vrajati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vraj.v1#1
+      hi: जाना, चलना
+      en: to go, to walk
+      usage: classical
+      cases: {hi: 'जहाँ जाना हो, वह द्वितीया (रामम्) में; चलकर जाने के अर्थ में चतुर्थी (रामाय) भी ठीक। सप्तमी नहीं।', en: The place you go to is in the accusative (rāmam); the dative is also right for real movement. Not the locative.}
+      examples:
+        - {sa: muniH vanam vrajati, hi: मुनि वन को जाता है।, en: The sage goes to the forest., composed: true}
+      source: {id: dcs_lookup, where: '157500'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cal.v1
+  lemma: cal
+  pos: v
+  verb: {root: cal, gana: 1, prefixes: [], upadesha: cala~, padas: [P]}
+  present: calati
+  level: 1
+  topics: [motion]
+  false_friend: {hi: 'हिंदी "चलना" का हर काम चल् से नहीं होता: "चलो, घर चलें" के लिए गम् लिखें। चल् का पहला अर्थ "हिलना" है।', en: Hindi chalnā covers more than cal. For "let us go home" use gam. The first meaning of cal is "to stir".}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: cal.v1#1
+      hi: हिलना, डोलना, अपनी जगह से हटना
+      en: to move, to stir, to shake
+      usage: classical
+      examples:
+        - {sa: vAyunA patrARi calanti, hi: हवा से पत्ते हिलते हैं।, en: The leaves stir in the wind., composed: true}
+      source: {id: vaidya, where: 'cal, p. 268'}
+      hi_by: sanstok
+      reviewed: false
+    - id: cal.v1#2
+      hi: चलना
+      en: to walk, to go along
+      usage: classical
+      examples:
+        - {sa: bAlaH SanEH calati, hi: बच्चा धीरे-धीरे चलता है।, en: The child walks slowly., composed: true}
+      source: {id: vaidya, where: 'cal, p. 268'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-cal.v1
+  lemma: vical
+  pos: v
+  verb: {root: cal, gana: 1, prefixes: [vi], upadesha: cala~, padas: [P]}
+  present: vicalati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-cal.v1#1
+      hi: डगमगाना, विचलित होना
+      en: to waver, to swerve from
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: DIraH nyAyyAt paTaH na vicalati, hi: धीर व्यक्ति न्याय के रास्ते से नहीं डिगता।, en: A steady person does not swerve from the just path., composed: true, source: {id: dcs, where: 'Bhartṛhari, Śatakatraya 1.84'}}
+      source: {id: vaidya, where: 'cal, p. 268'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: car.v1
+  lemma: car
+  pos: v
+  verb: {root: car, gana: 1, prefixes: [], upadesha: cara~, padas: [P]}
+  present: carati
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: car.v1#1
+      hi: घूमना, चलना-फिरना
+      en: to move about, to roam
+      usage: classical
+      examples:
+        - {sa: mfgAH vane caranti, hi: हिरन वन में घूमते हैं।, en: Deer roam in the forest., composed: true}
+      source: {id: vaidya, where: 'car, p. 267'}
+      hi_by: sanstok
+      reviewed: false
+    - id: car.v1#2
+      hi: आचरण करना, पालन करना
+      en: to practise, to observe
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: Darmam cara, hi: धर्म का आचरण करो।, en: Practise what is right., composed: true}
+      source: {id: vaidya, where: 'car, p. 267'}
+      hi_by: sanstok
+      reviewed: false
+    - id: car.v1#3
+      hi: चरना
+      en: to graze
+      usage: classical
+      examples:
+        - {sa: gAvaH kzetre caranti, hi: गायें खेत में चरती हैं।, en: The cows graze in the field., composed: true}
+      source: {id: vaidya, where: 'car, p. 267'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-car.v1
+  lemma: vicar
+  pos: v
+  verb: {root: car, gana: 1, prefixes: [vi], upadesha: cara~, padas: [P]}
+  present: vicarati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-car.v1#1
+      hi: घूमना-फिरना, विचरना
+      en: to wander about, to roam
+      usage: classical
+      cases: {hi: 'जिस इलाक़े में घूमें, वह द्वितीया (रामम्) में; सप्तमी (रामे) भी मिलती है।', en: The region roamed over is in the accusative (rāmam); the locative is also found.}
+      examples:
+        - {sa: muniH vanam vicarati, hi: मुनि वन में विचरता है।, en: The sage wanders through the forest., composed: true}
+      source: {id: vaidya, where: 'car, p. 267'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-car.v1
+  lemma: Acar
+  pos: v
+  verb: {root: car, gana: 1, prefixes: [A], upadesha: cara~, padas: [P]}
+  present: Acarati
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-car.v1#1
+      hi: आचरण करना, व्यवहार करना
+      en: to practise, to behave
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: yat yat Acarati SrezWaH tat tat eva itaraH janaH, hi: 'श्रेष्ठ व्यक्ति जो-जो करता है, वही दूसरे लोग भी करते हैं।', en: 'Whatever the best man does, other people do too.', composed: false, source: {id: dcs, where: Bhagavadgītā 3.21}}
+      source: {id: vaidya, where: 'car, p. 267'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aw.v1
+  lemma: aw
+  pos: v
+  verb: {root: aw, gana: 1, prefixes: [], upadesha: awa~, padas: [P]}
+  present: awati
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aw.v1#1
+      hi: भटकना, घूमना
+      en: to wander
+      usage: classical
+      cases: {hi: 'जिस इलाक़े में घूमें, वह द्वितीया (रामम्) में।', en: The region wandered over is in the accusative (rāmam).}
+      examples:
+        - {sa: BikzuH grAmam awati, hi: भिक्षु गाँव में घूमता है।, en: The monk wanders through the village., composed: true}
+      source: {id: vaidya, where: 'aw, p. 9'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pari-aw.v1
+  lemma: paryaw
+  pos: v
+  verb: {root: aw, gana: 1, prefixes: [pari], upadesha: awa~, padas: [P]}
+  present: paryawati
+  level: 4
+  topics: [motion, travel]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: pari-aw.v1#1
+      hi: घूमना, सैर करना
+      en: to travel around, to roam
+      usage: classical
+      note: {hi: आज "पर्यटन" इसी से बना है।, en: 'The modern word paryaṭana, "tourism", comes from it.'}
+      examples:
+        - {sa: saH deSam paryawati, hi: वह देश घूमता है।, en: He travels around the country., composed: true}
+      source: {id: dcs_lookup, where: '162253'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bram.v1
+  lemma: Bram
+  pos: v
+  verb: {root: Bram, gana: 1, prefixes: [], upadesha: Bramu~, padas: [P]}
+  present: Bramati
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Bram.v1#1
+      hi: घूमना, चक्कर लगाना
+      en: to roam, to go round
+      usage: classical
+      cases: {hi: 'जिस इलाक़े में घूमें, वह द्वितीया (रामम्) में।', en: The region roamed over is in the accusative (rāmam).}
+      examples:
+        - {sa: saH nagaram Bramati, hi: वह शहर में घूमता है।, en: He roams through the town., composed: true}
+      source: {id: vaidya, where: 'Bram, p. 538'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Bram.v1#2
+      hi: भूल करना, भ्रम में पड़ना
+      en: to err, to be confused
+      usage: classical
+      source: {id: vaidya, where: 'Bram, p. 538'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pari-Bram.v1
+  lemma: pariBram
+  pos: v
+  verb: {root: Bram, gana: 1, prefixes: [pari], upadesha: Bramu~, padas: [P]}
+  present: pariBramati
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: pari-Bram.v1#1
+      hi: चारों ओर घूमना, भटकना
+      en: to wander about
+      usage: classical
+      examples:
+        - {sa: SfgAlaH vane pariBramati, hi: सियार वन में भटकता है।, en: The jackal wanders about in the forest., composed: true}
+      source: {id: vaidya, where: 'Bram, p. 538'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DAv.v1
+  lemma: DAv
+  pos: v
+  verb: {root: DAv, gana: 1, prefixes: [], upadesha: DAvu~^, padas: [P]}
+  present: DAvati
+  level: 1
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: DAv.v1#1
+      hi: दौड़ना
+      en: to run
+      usage: classical
+      examples:
+        - {sa: aSvaH vegena DAvati, hi: घोड़ा तेज़ी से दौड़ता है।, en: The horse runs fast., composed: true}
+      source: {id: vaidya, where: 'DAv, p. 359'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-DAv.v1
+  lemma: anuDAv
+  pos: v
+  verb: {root: DAv, gana: 1, prefixes: [anu], upadesha: DAvu~^, padas: [P]}
+  present: anuDAvati
+  level: 3
+  topics: [motion]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: anu-DAv.v1#1
+      hi: पीछे दौड़ना
+      en: to run after, to chase
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kukkuraH biqAlam anuDAvati, hi: कुत्ता बिल्ली के पीछे दौड़ता है।, en: The dog runs after the cat., composed: true}
+      source: {id: dcs_lookup, where: '157780'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parA-ay.v1
+  lemma: palAy
+  pos: v
+  verb: {root: ay, gana: 1, prefixes: [parA], upadesha: aya~\, padas: [A]}
+  present: palAyate
+  level: 3
+  topics: [motion, conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: parA-ay.v1#1
+      hi: भाग जाना
+      en: to run away, to flee
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      note: {hi: 'परा का र् यहाँ ल् हो जाता है: पलायते।', en: 'The r of parā becomes l here: palāyate.'}
+      examples:
+        - {sa: coraH gfhAt palAyate, hi: चोर घर से भाग जाता है।, en: The thief flees from the house., composed: true}
+      source: {id: vaidya, where: 'ay, p. 59'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pat.v1
+  lemma: pat
+  pos: v
+  verb: {root: pat, gana: 1, prefixes: [], upadesha: patx~, padas: [P]}
+  present: patati
+  level: 1
+  topics: [motion]
+  false_friend: {hi: 'पढ़ना = पठ् (ठ से), गिरना = पत् (त से)।', en: Do not mix up paṭh "read" (with ṭh) and pat "fall" (with t).}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pat.v1#1
+      hi: गिरना
+      en: to fall
+      usage: classical
+      cases: {hi: 'जहाँ से गिरे, वह पंचमी (रामात्) में; जहाँ गिरे, वह सप्तमी (रामे) में।', en: 'What it falls from is in the ablative (rāmāt), where it lands in the locative (rāme).'}
+      examples:
+        - {sa: vfkzAt patram BUmO patati, hi: पेड़ से पत्ता ज़मीन पर गिरता है।, en: A leaf falls from the tree onto the ground., composed: true}
+      source: {id: vaidya, where: 'pat, p. 406'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pat.v1#2
+      hi: उड़ना
+      en: to fly
+      usage: classical
+      source: {id: vaidya, where: 'pat, p. 406'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-pat.v1
+  lemma: utpat
+  pos: v
+  verb: {root: pat, gana: 1, prefixes: [ud], upadesha: patx~, padas: [P]}
+  present: utpatati
+  level: 3
+  topics: [motion]
+  false_friend: {hi: हिंदी "उत्पात" (उपद्रव) अलग बात है; क्रिया का सीधा अर्थ ऊपर उड़ना है।, en: Hindi utpāt means "mischief"; the verb simply means "fly up".}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-pat.v1#1
+      hi: उड़ जाना, ऊपर उछलना
+      en: to fly up, to leap up
+      usage: classical
+      examples:
+        - {sa: KagAH AkASe utpatanti, hi: पक्षी आकाश में उड़ते हैं।, en: The birds fly up into the sky., composed: true}
+      source: {id: vaidya, where: 'pat, p. 406'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-ni-pat.v1
+  lemma: praRipat
+  pos: v
+  verb: {root: pat, gana: 1, prefixes: [pra, ni], upadesha: patx~, padas: [P]}
+  present: praRipatati
+  level: 4
+  topics: [religion]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-ni-pat.v1#1
+      hi: पैरों पड़ना, दंडवत करना
+      en: to fall at someone's feet, to bow down before
+      usage: classical
+      cases: {hi: 'जिसे प्रणाम करें, वह द्वितीया (रामम्) या चतुर्थी (रामाय) में।', en: The person honoured is in the accusative (rāmam) or the dative (rāmāya).}
+      examples:
+        - {sa: SizyaH gurum praRipatati, hi: शिष्य गुरु को दंडवत प्रणाम करता है।, en: The pupil prostrates himself before the teacher., composed: true}
+      source: {id: dcs_lookup, where: '162427'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-qI.v4
+  lemma: uqqI
+  pos: v
+  verb: {root: qI, gana: 4, prefixes: [ud], upadesha: qIN, padas: [A]}
+  present: uqqIyate
+  level: 2
+  topics: [motion, animals]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-qI.v4#1
+      hi: उड़ना
+      en: to fly, to fly up
+      usage: classical
+      examples:
+        - {sa: KagaH uqqIyate, hi: पक्षी उड़ता है।, en: The bird flies up., composed: true}
+      source: {id: vaidya, where: 'qI, p. 298'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: plu.v1
+  lemma: plu
+  pos: v
+  verb: {root: plu, gana: 1, prefixes: [], upadesha: plu\N, padas: [A]}
+  present: plavate
+  level: 3
+  topics: [motion, water]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: plu.v1#1
+      hi: तैरना, बहना
+      en: to float, to swim
+      usage: classical
+      examples:
+        - {sa: nOkA jale plavate, hi: नाव पानी पर तैरती है।, en: The boat floats on the water., composed: true}
+      source: {id: vaidya, where: 'plu, p. 496'}
+      hi_by: sanstok
+      reviewed: false
+    - id: plu.v1#2
+      hi: कूदना
+      en: to leap, to jump
+      usage: classical
+      source: {id: vaidya, where: 'plu, p. 496'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-plu.v1
+  lemma: utplu
+  pos: v
+  verb: {root: plu, gana: 1, prefixes: [ud], upadesha: plu\N, padas: [A]}
+  present: utplavate
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-plu.v1#1
+      hi: उछलना, कूदना
+      en: to jump up, to leap
+      usage: classical
+      examples:
+        - {sa: maRqUkaH utplavate, hi: मेंढक उछलता है।, en: The frog leaps., composed: true}
+      source: {id: vaidya, where: 'plu, p. 496'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tF.v1
+  lemma: tF
+  pos: v
+  verb: {root: tF, gana: 1, prefixes: [], upadesha: tF, padas: [P]}
+  present: tarati
+  level: 2
+  topics: [motion, water]
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tF.v1#1
+      hi: पार करना
+      en: to cross
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH nadIm tarati, hi: वह नदी पार करता है।, en: He crosses the river., composed: true}
+      source: {id: vaidya, where: 'tF, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tF.v1#2
+      hi: तैरना
+      en: to swim, to float
+      usage: classical
+      source: {id: vaidya, where: 'tF, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-tF.v1
+  lemma: uttF
+  pos: v
+  verb: {root: tF, gana: 1, prefixes: [ud], upadesha: tF, padas: [P]}
+  present: uttarati
+  level: 3
+  topics: [motion]
+  false_friend: {hi: '"जवाब देना" के लिए यह क्रिया नहीं; प्रति-वच् लिखें। संज्ञा उत्तर (जवाब) ठीक है।', en: Not "to answer". For that use prati-vac. The noun uttara "answer" is right.}
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-tF.v1#1
+      hi: पार उतरना, पार हो जाना
+      en: to cross over, to get across
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: naraH duHKam uttarati, hi: मनुष्य दुख के पार उतर जाता है।, en: A man gets across his sorrow., composed: true}
+      source: {id: vaidya, where: 'tF, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ava-tF.v1
+  lemma: avatF
+  pos: v
+  verb: {root: tF, gana: 1, prefixes: [ava], upadesha: tF, padas: [P]}
+  present: avatarati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ava-tF.v1#1
+      hi: उतरना, नीचे आना
+      en: to come down, to descend
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: saH parvatAt avatarati, hi: वह पहाड़ से उतरता है।, en: He comes down from the mountain., composed: true}
+      source: {id: vaidya, where: 'tF, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-tF.v1
+  lemma: vitF
+  pos: v
+  verb: {root: tF, gana: 1, prefixes: [vi], upadesha: tF, padas: [P]}
+  present: vitarati
+  level: 4
+  topics: [giving]
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-tF.v1#1
+      hi: बाँटना, देना
+      en: to give, to bestow
+      usage: classical
+      cases: {hi: 'जो दें, वह द्वितीया (रामम्) में; जिसे दें, वह चतुर्थी (रामाय) या सप्तमी (रामे) में।', en: 'The gift is in the accusative (rāmam), the receiver in the dative (rāmāya) or the locative (rāme).'}
+      examples:
+        - {sa: guruH SizyAya vidyAm vitarati, hi: गुरु शिष्य को विद्या देता है।, en: The teacher gives his pupil knowledge., composed: true}
+      source: {id: vaidya, where: 'tF, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-ruh.v1
+  lemma: Aruh
+  pos: v
+  verb: {root: ruh, gana: 1, prefixes: [A], upadesha: ru\ha~, padas: [P]}
+  present: Arohati
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-ruh.v1#1
+      hi: चढ़ना, सवार होना
+      en: to climb, to mount
+      usage: classical
+      cases: {hi: 'जिस पर चढ़ें, वह द्वितीया (रामम्) में; सप्तमी (रामे) भी मिलती है।', en: What you climb is in the accusative (rāmam); the locative (rāme) is also found.}
+      examples:
+        - {sa: vAnaraH vfkzam Arohati, hi: बंदर पेड़ पर चढ़ता है।, en: The monkey climbs the tree., composed: true}
+      source: {id: vaidya, where: 'ruh, p. 613'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ava-ruh.v1
+  lemma: avaruh
+  pos: v
+  verb: {root: ruh, gana: 1, prefixes: [ava], upadesha: ru\ha~, padas: [P]}
+  present: avarohati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ava-ruh.v1#1
+      hi: उतरना
+      en: to climb down, to get down
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: bAlaH vfkzAt avarohati, hi: बच्चा पेड़ से उतरता है।, en: The boy climbs down from the tree., composed: true}
+      source: {id: vaidya, where: 'ruh, p. 613'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-ruh.v1.2
+  lemma: Aropay
+  pos: v
+  verb: {root: ruh, gana: 1, prefixes: [A], upadesha: ru\ha~, padas: [P], derived: causative}
+  present: Aropayati
+  level: 4
+  topics: [motion, work]
+  false_friend: {hi: हिंदी "आरोप लगाना" वाला अर्थ इस क्रिया का मुख्य अर्थ नहीं है; "दोष मढ़ना" के लिए दोष के साथ लिखें।, en: Hindi ārop means "accusation". The verb itself means "to place on".}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-ruh.v1.2#1
+      hi: चढ़ाना, ऊपर रखना
+      en: to make climb, to place on
+      usage: classical
+      cases: {hi: 'जो चीज़ रखें, वह द्वितीया (रामम्) में; जिस पर, वह सप्तमी (रामे) में।', en: 'The thing placed is in the accusative (rāmam), what it is placed on in the locative (rāme).'}
+      examples:
+        - {sa: pitA putram aSve Aropayati, hi: पिता बेटे को घोड़े पर चढ़ाता है।, en: The father lifts his son onto the horse., composed: true}
+      source: {id: vaidya, where: 'ruh, p. 613'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-viS.v6
+  lemma: praviS
+  pos: v
+  verb: {root: viS, gana: 6, prefixes: [pra], upadesha: vi\Sa~, padas: [P]}
+  present: praviSati
+  level: 1
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-viS.v6#1
+      hi: अंदर जाना, प्रवेश करना
+      en: to enter, to go in
+      usage: classical
+      cases: {hi: 'जिसमें जाएँ, वह द्वितीया (रामम्) में; सप्तमी (रामे) भी मिलती है।', en: The place entered is in the accusative (rāmam); the locative (rāme) is also found.}
+      examples:
+        - {sa: CAtraH kakzam praviSati, hi: छात्र कमरे में जाता है।, en: The student enters the room., composed: true}
+      source: {id: vaidya, where: 'viS, p. 676'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-viS.v6
+  lemma: upaviS
+  pos: v
+  verb: {root: viS, gana: 6, prefixes: [upa], upadesha: vi\Sa~, padas: [P]}
+  present: upaviSati
+  level: 1
+  topics: [motion]
+  near:
+    - {id: As.v2, hi: 'आस् बैठे रहना है, उप-विश् बैठ जाना', en: 'ās is to be sitting, upa-viś is to sit down'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-viS.v6#1
+      hi: बैठना
+      en: to sit down
+      usage: classical
+      cases: {hi: 'जहाँ, वह सप्तमी (रामे) में।', en: The place is in the locative (rāme).}
+      examples:
+        - {sa: atra upaviSa, hi: यहाँ बैठो।, en: Sit here., composed: true}
+        - {sa: guruH Asane upaviSati, hi: गुरु आसन पर बैठता है।, en: The teacher sits down on the seat., composed: true}
+      source: {id: vaidya, where: 'viS, p. 676'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sTA.v1
+  lemma: sTA
+  pos: v
+  verb: {root: sTA, gana: 1, prefixes: [], upadesha: zWA\, padas: [P]}
+  present: tizWati
+  level: 1
+  topics: [rest]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sTA.v1#1
+      hi: खड़ा होना, ठहरना, रहना
+      en: to stand, to stay
+      usage: classical
+      cases: {hi: 'जहाँ, वह सप्तमी (रामे) में।', en: The place is in the locative (rāme).}
+      examples:
+        - {sa: vfkzaH nadyAH tIre tizWati, hi: पेड़ नदी के किनारे खड़ा है।, en: The tree stands on the river bank., composed: true}
+        - {sa: kzaRam tizWa, hi: ज़रा ठहरो।, en: Wait a moment., composed: true}
+      source: {id: vaidya, where: 'sTA, p. 807'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-sTA.v1
+  lemma: utTA
+  pos: v
+  verb: {root: sTA, gana: 1, prefixes: [ud], upadesha: zWA\, padas: [P]}
+  present: uttizWati
+  level: 1
+  topics: [motion]
+  false_friend: {hi: '"उत्तिष्ठ" का अर्थ "उठो" है, "जवाब दो" नहीं।', en: 'uttiṣṭha means "stand up", not "answer".'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-sTA.v1#1
+      hi: उठना, खड़े होना
+      en: to get up, to stand up
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: bAlakaH prAtaH uttizWati, hi: लड़का सवेरे उठता है।, en: The boy gets up in the morning., composed: true}
+      source: {id: vaidya, where: 'sTA, p. 807'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-sTA.v1
+  lemma: prasTA
+  pos: v
+  verb: {root: sTA, gana: 1, prefixes: [pra], upadesha: zWA\, padas: [A]}
+  present: pratizWate
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-sTA.v1#1
+      hi: चल पड़ना, रवाना होना
+      en: to set out, to depart
+      usage: classical
+      cases: {hi: 'जिस ओर जाएँ, वह द्वितीया (रामम्) + प्रति में।', en: The destination is in the accusative (rāmam) followed by prati.}
+      note: {hi: 'प्र के साथ आत्मनेपद: प्रतिष्ठते।', en: 'With pra the verb is in the middle voice: pratiṣṭhate.'}
+      examples:
+        - {sa: paTikaH nagaram prati pratizWate, hi: यात्री शहर की ओर चल पड़ता है।, en: The traveller sets out for the city., composed: true}
+      source: {id: vaidya, where: 'sTA, p. 807'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-sTA.v1
+  lemma: upasTA
+  pos: v
+  verb: {root: sTA, gana: 1, prefixes: [upa], upadesha: zWA\, padas: [A, P]}
+  present: upatizWate
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-sTA.v1#1
+      hi: पास आना, सेवा में हाज़िर होना
+      en: to come near, to attend on
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: SizyaH gurum upatizWate, hi: शिष्य गुरु की सेवा में हाज़िर होता है।, en: The pupil attends on his teacher., composed: true}
+      source: {id: vaidya, where: 'sTA, p. 807'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sTA.v1.2
+  lemma: sTApay
+  pos: v
+  verb: {root: sTA, gana: 1, prefixes: [], upadesha: zWA\, padas: [P], derived: causative}
+  present: sTApayati
+  level: 3
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sTA.v1.2#1
+      hi: रखना
+      en: to put, to place
+      usage: classical
+      cases: {hi: 'जो रखें, वह द्वितीया (रामम्) में; जहाँ रखें, वह सप्तमी (रामे) में।', en: 'The thing put is in the accusative (rāmam), the place in the locative (rāme).'}
+      examples:
+        - {sa: mAtA pAtram BUmO sTApayati, hi: माँ बर्तन ज़मीन पर रखती है।, en: Mother puts the pot on the ground., composed: true}
+      source: {id: dcs_lookup, where: '157916'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sTA.v1.2#2
+      hi: स्थापित करना, बनाना (संस्था)
+      en: to establish, to found
+      usage: classical
+      source: {id: vaidya, where: 'sTA, p. 807'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: As.v2
+  lemma: As
+  pos: v
+  verb: {root: As, gana: 2, prefixes: [], upadesha: Asa~\, padas: [A]}
+  present: Aste
+  level: 3
+  topics: [rest]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: As.v2#1
+      hi: बैठे रहना, बैठना
+      en: to sit, to be seated
+      usage: classical
+      cases: {hi: 'जहाँ, वह सप्तमी (रामे) में।', en: The place is in the locative (rāme).}
+      examples:
+        - {sa: rAjA siMhAsane Aste, hi: राजा सिंहासन पर बैठा है।, en: The king is seated on the throne., composed: true}
+      source: {id: vaidya, where: 'As, p. 112'}
+      hi_by: sanstok
+      reviewed: false
+    - id: As.v2#2
+      hi: रहना, बने रहना
+      en: to stay, to remain
+      usage: classical
+      source: {id: dcs_lookup, where: '156126'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vas.v1
+  lemma: vas
+  pos: v
+  verb: {root: vas, gana: 1, prefixes: [], upadesha: va\sa~, padas: [P]}
+  present: vasati
+  level: 1
+  topics: [rest, home]
+  near:
+    - {id: jIv.v1, hi: '"ज़िंदा रहना" जीव् है, "कहीं रहना" वस्', en: 'jīv is to be alive, vas is to live somewhere'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vas.v1#1
+      hi: रहना, बसना
+      en: to live, to dwell
+      usage: classical
+      cases: {hi: 'जहाँ या जिसके यहाँ रहें, वह सप्तमी (रामे) में।', en: 'The place, or the person you live with, is in the locative (rāme).'}
+      examples:
+        - {sa: aham grAme vasAmi, hi: मैं गाँव में रहता हूँ।, en: I live in a village., composed: true}
+      source: {id: vaidya, where: 'vas, p. 646'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ni-vas.v1
+  lemma: nivas
+  pos: v
+  verb: {root: vas, gana: 1, prefixes: [ni], upadesha: va\sa~, padas: [P]}
+  present: nivasati
+  level: 3
+  topics: [rest, home]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ni-vas.v1#1
+      hi: रहना, निवास करना
+      en: to reside, to dwell
+      usage: classical
+      cases: {hi: 'जहाँ, वह सप्तमी (रामे) में।', en: The place is in the locative (rāme).}
+      examples:
+        - {sa: fzayaH vane nivasanti, hi: ऋषि वन में रहते हैं।, en: The seers live in the forest., composed: true}
+      source: {id: vaidya, where: 'vas, p. 646'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SI.v2
+  lemma: SI
+  pos: v
+  verb: {root: SI, gana: 2, prefixes: [], upadesha: SIN, padas: [A]}
+  present: Sete
+  level: 2
+  topics: [rest, body]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: SI.v2#1
+      hi: लेटना, सोना
+      en: to lie down, to sleep
+      usage: classical
+      cases: {hi: 'जहाँ, वह सप्तमी (रामे) में।', en: The place is in the locative (rāme).}
+      examples:
+        - {sa: SiSuH SayyAyAm Sete, hi: शिशु बिस्तर पर सोता है।, en: The baby is lying asleep on the bed., composed: true}
+      source: {id: vaidya, where: 'SI, p. 721'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svap.v2
+  lemma: svap
+  pos: v
+  verb: {root: svap, gana: 2, prefixes: [], upadesha: Yizva\pa~, padas: [P]}
+  present: svapiti
+  level: 1
+  topics: [rest, body]
+  false_friend: {hi: 'हिंदी "स्वप्न" से "सपना देखना" न समझें: स्वपिति = सोता है।', en: 'Do not think of Hindi svapna "dream": svapiti means "sleeps".'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: svap.v2#1
+      hi: सोना
+      en: to sleep
+      usage: classical
+      examples:
+        - {sa: bAlaH rAtrO svapiti, hi: बच्चा रात को सोता है।, en: The child sleeps at night., composed: true}
+      source: {id: vaidya, where: 'svap, p. 820'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jAgf.v2
+  lemma: jAgf
+  pos: v
+  verb: {root: jAgf, gana: 2, prefixes: [], upadesha: jAgf, padas: [P]}
+  present: jAgarti
+  level: 2
+  topics: [rest, body]
+  near:
+    - {id: buD.v4, hi: 'नींद खुलना प्र-बुध् है, जागते रहना जागृ', en: 'pra-budh is to wake up, jāgṛ to be awake'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: jAgf.v2#1
+      hi: जागना, जागते रहना
+      en: to be awake, to stay awake
+      usage: classical
+      examples:
+        - {sa: mAtA rAtrO jAgarti, hi: माँ रात को जागती है।, en: Mother stays awake at night., composed: true}
+      source: {id: vaidya, where: 'jAgf, p. 288'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-kram.v1
+  lemma: Akram
+  pos: v
+  verb: {root: kram, gana: 1, prefixes: [A], upadesha: kramu~, padas: [A, P]}
+  present: Akramate
+  level: 4
+  topics: [motion, conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-kram.v1#1
+      hi: हमला करना
+      en: to attack
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      note: {hi: परस्मैपद "आक्रामति" भी मिलता है।, en: The active ākrāmati is also found.}
+      examples:
+        - {sa: SatruH nagaram Akramate, hi: शत्रु शहर पर हमला करता है।, en: The enemy attacks the city., composed: true}
+      source: {id: dcs_lookup, where: '159714'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ati-kram.v1
+  lemma: atikram
+  pos: v
+  verb: {root: kram, gana: 1, prefixes: [ati], upadesha: kramu~, padas: [P]}
+  present: atikrAmati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ati-kram.v1#1
+      hi: लाँघना, पार करना
+      en: to go beyond, to cross
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH maryAdAm na atikrAmati, hi: वह मर्यादा नहीं लाँघता।, en: He does not overstep the bounds., composed: true}
+      source: {id: vaidya, where: 'kram, p. 213'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ati-kram.v1#2
+      hi: बीत जाना
+      en: to pass, to elapse
+      usage: classical
+      source: {id: vaidya, where: 'kram, p. 213'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-sf.v1
+  lemma: prasf
+  pos: v
+  verb: {root: sf, gana: 1, prefixes: [pra], upadesha: sf\, padas: [P]}
+  present: prasarati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-sf.v1#1
+      hi: फैलना
+      en: to spread
+      usage: classical
+      examples:
+        - {sa: kIrtiH loke prasarati, hi: यश दुनिया में फैलता है।, en: Fame spreads in the world., composed: true}
+      source: {id: vaidya, where: 'sf, p. 793'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-sf.v1
+  lemma: anusf
+  pos: v
+  verb: {root: sf, gana: 1, prefixes: [anu], upadesha: sf\, padas: [P]}
+  present: anusarati
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-sf.v1#1
+      hi: पीछे चलना, अनुसरण करना
+      en: to follow, to go after
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: bAlAH nAyakam anusaranti, hi: बच्चे अगुआ के पीछे चलते हैं।, en: The children follow the leader., composed: true}
+      source: {id: vaidya, where: 'sf, p. 793'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: apa-sf.v1
+  lemma: apasf
+  pos: v
+  verb: {root: sf, gana: 1, prefixes: [apa], upadesha: sf\, padas: [P]}
+  present: apasarati
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: apa-sf.v1#1
+      hi: हट जाना, दूर होना
+      en: to go away, to move off
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: mArgAt apasara, hi: रास्ते से हटो।, en: Move out of the way., composed: true}
+      source: {id: vaidya, where: 'sf, p. 793'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nis-sf.v1
+  lemma: niHsf
+  pos: v
+  verb: {root: sf, gana: 1, prefixes: [nis], upadesha: sf\, padas: [P]}
+  present: niHsarati
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nis-sf.v1#1
+      hi: निकलना, बाहर आना
+      en: to come out, to go out
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: biqAlaH gfhAt niHsarati, hi: बिल्ली घर से निकलती है।, en: The cat comes out of the house., composed: true}
+      source: {id: dcs_lookup, where: '161241'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sKal.v1
+  lemma: sKal
+  pos: v
+  verb: {root: sKal, gana: 1, prefixes: [], upadesha: sKala~, padas: [P]}
+  present: sKalati
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sKal.v1#1
+      hi: लड़खड़ाना, फिसलना
+      en: to stumble, to slip
+      usage: classical
+      examples:
+        - {sa: vfdDaH mArge sKalati, hi: बूढ़ा रास्ते में लड़खड़ाता है।, en: The old man stumbles on the road., composed: true}
+      source: {id: vaidya, where: 'sKal, p. 802'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sKal.v1#2
+      hi: चूकना, ग़लती करना
+      en: to err, to blunder
+      usage: classical
+      source: {id: vaidya, where: 'sKal, p. 802'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vft.v1
+  lemma: vft
+  pos: v
+  verb: {root: vft, gana: 1, prefixes: [], upadesha: vftu~\, padas: [A]}
+  present: vartate
+  level: 2
+  topics: [being]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vft.v1#1
+      hi: होना, मौजूद होना
+      en: to be, to exist
+      usage: classical
+      examples:
+        - {sa: gfhe jalam vartate, hi: घर में पानी है।, en: There is water in the house., composed: true}
+      source: {id: vaidya, where: 'vft, p. 686'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vft.v1#2
+      hi: बर्ताव करना
+      en: to behave
+      usage: classical
+      cases: {hi: 'जिसके साथ बर्ताव करें, वह सप्तमी (रामे) में।', en: The person you behave towards is in the locative (rāme).}
+      examples:
+        - {sa: saH sarvezu snehena vartate, hi: वह सबसे प्यार से पेश आता है।, en: He behaves lovingly towards everyone., composed: true}
+      source: {id: dcs_lookup, where: '157267'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ni-vft.v1
+  lemma: nivft
+  pos: v
+  verb: {root: vft, gana: 1, prefixes: [ni], upadesha: vftu~\, padas: [A]}
+  present: nivartate
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ni-vft.v1#1
+      hi: लौटना
+      en: to return, to come back
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: kfzakaH kzetrAt nivartate, hi: किसान खेत से लौटता है।, en: The farmer returns from the field., composed: true}
+      source: {id: vaidya, where: 'vft, p. 686'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ni-vft.v1#2
+      hi: रुक जाना, छोड़ देना
+      en: to cease, to turn away from
+      usage: classical
+      cases: {hi: 'जिस काम से हटें, वह पंचमी (रामात्) में।', en: What you turn away from is in the ablative (rāmāt).}
+      examples:
+        - {sa: sajjanaH pApAt nivartate, hi: भला आदमी पाप से दूर रहता है।, en: A good man turns away from evil., composed: true}
+      source: {id: dcs_lookup, where: '161481'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-vft.v1
+  lemma: pravft
+  pos: v
+  verb: {root: vft, gana: 1, prefixes: [pra], upadesha: vftu~\, padas: [A]}
+  present: pravartate
+  level: 3
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-vft.v1#1
+      hi: लग जाना, शुरू होना
+      en: to begin, to set about
+      usage: classical
+      cases: {hi: 'जिस काम में लगें, वह सप्तमी (रामे) या चतुर्थी (रामाय) में।', en: The work begun is in the locative (rāme) or the dative (rāmāya).}
+      examples:
+        - {sa: saH kArye pravartate, hi: वह काम में लग जाता है।, en: He sets to work., composed: true}
+      source: {id: vaidya, where: 'vft, p. 686'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pari-vft.v1
+  lemma: parivft
+  pos: v
+  verb: {root: vft, gana: 1, prefixes: [pari], upadesha: vftu~\, padas: [A]}
+  present: parivartate
+  level: 3
+  topics: [change]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pari-vft.v1#1
+      hi: घूमना, बदल जाना
+      en: to turn round, to change
+      usage: classical
+      note: {hi: '"बदलना" वाला अर्थ आज अधिक चलता है। पुराने ग्रंथों में "घूमना, चक्कर काटना" मुख्य है।', en: '"To change" is commoner today; in old texts "to revolve, to turn round" is the main meaning.'}
+      examples:
+        - {sa: kAlaH parivartate, hi: समय बदलता है।, en: Times change., composed: true}
+      source: {id: vaidya, where: 'vft, p. 686'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-vft.v1
+  lemma: anuvft
+  pos: v
+  verb: {root: vft, gana: 1, prefixes: [anu], upadesha: vftu~\, padas: [A]}
+  present: anuvartate
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-vft.v1#1
+      hi: पीछे चलना, के अनुसार चलना
+      en: to follow, to comply with
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: prajAH rAjAnam anuvartante, hi: प्रजा राजा के पीछे चलती है।, en: The people follow the king., composed: true}
+      source: {id: vaidya, where: 'vft, p. 686'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: laNG.v1.2
+  lemma: laNGay
+  pos: v
+  verb: {root: laNG, gana: 1, prefixes: [], upadesha: laGi~\, padas: [P], derived: causative}
+  present: laNGayati
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: laNG.v1.2#1
+      hi: लाँघना
+      en: to leap over, to cross
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: vAnaraH samudram laNGayati, hi: बंदर समुद्र लाँघता है।, en: The monkey leaps over the sea., composed: true}
+      source: {id: vaidya, where: 'laNG, p. 619'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nI.v1
+  lemma: nI
+  pos: v
+  verb: {root: nI, gana: 1, prefixes: [], upadesha: RI\Y, padas: [P, A]}
+  present: nayati
+  level: 2
+  topics: [motion, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nI.v1#1
+      hi: ले जाना
+      en: to lead, to take
+      usage: classical
+      cases: {hi: 'जिसे या जो ले जाएँ, वह द्वितीया (रामम्) में; जहाँ ले जाएँ, वह भी द्वितीया (रामम्) में।', en: Both the thing or person taken and the place it is taken to are in the accusative (rāmam).}
+      examples:
+        - {sa: kfzakaH gAm grAmam nayati, hi: किसान गाय को गाँव ले जाता है।, en: The farmer takes the cow to the village., composed: true}
+      source: {id: vaidya, where: 'nI, p. 395'}
+      hi_by: sanstok
+      reviewed: false
+    - id: nI.v1#2
+      hi: बिताना (समय)
+      en: to pass, to spend (time)
+      usage: classical
+      source: {id: vaidya, where: 'nI, p. 395'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-nI.v1
+  lemma: AnI
+  pos: v
+  verb: {root: nI, gana: 1, prefixes: [A], upadesha: RI\Y, padas: [P, A]}
+  present: Anayati
+  level: 1
+  topics: [motion, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-nI.v1#1
+      hi: लाना
+      en: to bring
+      usage: classical
+      cases: {hi: 'जो लाएँ, वह द्वितीया (रामम्) में; जहाँ से, वह पंचमी (रामात्) में।', en: 'What you bring is in the accusative (rāmam), where from in the ablative (rāmāt).'}
+      examples:
+        - {sa: jalam Anaya, hi: पानी लाओ।, en: Bring water., composed: true}
+      source: {id: vaidya, where: 'nI, p. 395'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: apa-nI.v1
+  lemma: apanI
+  pos: v
+  verb: {root: nI, gana: 1, prefixes: [apa], upadesha: RI\Y, padas: [P, A]}
+  present: apanayati
+  level: 4
+  topics: [motion, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: apa-nI.v1#1
+      hi: दूर करना, हटाना
+      en: to take away, to remove
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: vEdyaH rogam apanayati, hi: वैद्य रोग दूर करता है।, en: The doctor removes the disease., composed: true}
+      source: {id: vaidya, where: 'nI, p. 395'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pari-nI.v1
+  lemma: pariRI
+  pos: v
+  verb: {root: nI, gana: 1, prefixes: [pari], upadesha: RI\Y, padas: [P, A]}
+  present: pariRayati
+  level: 4
+  topics: [family]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pari-nI.v1#1
+      hi: विवाह करना (पुरुष का)
+      en: to marry (said of the man)
+      usage: classical
+      cases: {hi: 'जिस कन्या से विवाह हो, वह द्वितीया (रामम्) में ("से" के लिए तृतीया नहीं)।', en: 'The bride is in the accusative (rāmam), not the instrumental.'}
+      examples:
+        - {sa: rAmaH sItAm pariRayati, hi: राम सीता से विवाह करता है।, en: Rama marries Sita., composed: true}
+      source: {id: vaidya, where: 'nI, p. 395'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nis-nI.v1
+  lemma: nirRI
+  pos: v
+  verb: {root: nI, gana: 1, prefixes: [nis], upadesha: RI\Y, padas: [P, A]}
+  present: nirRayati
+  level: 4
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nis-nI.v1#1
+      hi: निर्णय करना, तय करना
+      en: to decide, to settle
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: paRqitAH arTam nirRayanti, hi: विद्वान अर्थ तय करते हैं।, en: The scholars settle the meaning., composed: true}
+      source: {id: vaidya, where: 'nI, p. 395'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vah.v1
+  lemma: vah
+  pos: v
+  verb: {root: vah, gana: 1, prefixes: [], upadesha: va\ha~^, padas: [P, A]}
+  present: vahati
+  level: 2
+  topics: [motion, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vah.v1#1
+      hi: ढोना, ले जाना
+      en: to carry
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: gardaBaH BAram vahati, hi: गधा बोझ ढोता है।, en: The donkey carries the load., composed: true}
+      source: {id: vaidya, where: 'vah, p. 648'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vah.v1#2
+      hi: बहना
+      en: to flow
+      usage: classical
+      examples:
+        - {sa: nadI vahati, hi: नदी बहती है।, en: The river flows., composed: true}
+      source: {id: vaidya, where: 'vah, p. 648'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hf.v1
+  lemma: hf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [], upadesha: hf\Y, padas: [P, A]}
+  present: harati
+  level: 3
+  topics: [motion, conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: hf.v1#1
+      hi: ले जाना
+      en: to carry, to take
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+    - id: hf.v1#2
+      hi: छीन लेना, चुराना
+      en: to take away, to steal
+      usage: classical
+      examples:
+        - {sa: coraH Danam harati, hi: चोर धन ले जाता है।, en: The thief carries off the money., composed: true}
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-hf.v1
+  lemma: Ahf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [A], upadesha: hf\Y, padas: [P, A]}
+  present: Aharati
+  level: 4
+  topics: [work]
+  false_friend: {hi: हिंदी "आहार" = भोजन; क्रिया आ-हृ का पहला अर्थ "लाना" है।, en: Hindi āhār is "food"; the verb ā-hṛ first of all means "to bring".}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-hf.v1#1
+      hi: लाना, ले आना
+      en: to bring, to fetch
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: SizyaH samiDaH Aharati, hi: शिष्य समिधाएँ लाता है।, en: The pupil brings firewood., composed: true}
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-hf.v1
+  lemma: vihf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [vi], upadesha: hf\Y, padas: [P]}
+  present: viharati
+  level: 3
+  topics: [feelings, motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-hf.v1#1
+      hi: घूमना-फिरना, मन बहलाना
+      en: to stroll, to spend time pleasantly
+      usage: classical
+      cases: {hi: 'जहाँ, वह सप्तमी (रामे) में।', en: The place is in the locative (rāme).}
+      examples:
+        - {sa: bAlAH udyAne viharanti, hi: बच्चे बाग़ में मौज से घूमते हैं।, en: The children stroll and play in the garden., composed: true}
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-hf.v1
+  lemma: prahf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [pra], upadesha: hf\Y, padas: [P]}
+  present: praharati
+  level: 4
+  topics: [conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-hf.v1#1
+      hi: वार करना, मारना
+      en: to strike, to hit
+      usage: classical
+      cases: {hi: 'जिस पर वार करें, वह सप्तमी (रामे) में।', en: The one struck at is in the locative (rāme).}
+      examples:
+        - {sa: vIraH SatrO praharati, hi: वीर शत्रु पर वार करता है।, en: The hero strikes at the enemy., composed: true}
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sam-hf.v1
+  lemma: saMhf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [sam], upadesha: hf\Y, padas: [P, A]}
+  present: saMharati
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sam-hf.v1#1
+      hi: समेटना, वापस खींचना
+      en: to draw together, to withdraw
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: sUryaH kiraRAn saMharati, hi: सूरज अपनी किरणें समेटता है।, en: The sun draws in its rays., composed: true}
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sam-hf.v1#2
+      hi: नष्ट करना
+      en: to destroy
+      usage: classical
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pari-hf.v1
+  lemma: parihf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [pari], upadesha: hf\Y, padas: [P, A]}
+  present: pariharati
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pari-hf.v1#1
+      hi: टालना, छोड़ना
+      en: to avoid, to shun
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: durjanam parihara, hi: दुष्ट से दूर रहो।, en: Avoid the wicked man., composed: true}
+      source: {id: vaidya, where: 'hf, p. 835'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-hf.v1
+  lemma: udDf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [ud], upadesha: hf\Y, padas: [P, A]}
+  present: udDarati
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-hf.v1#1
+      hi: ऊपर निकालना, उबारना
+      en: to lift out, to rescue
+      usage: classical
+      cases: {hi: 'जिसे निकालें, वह द्वितीया (रामम्) में; जहाँ से, वह पंचमी (रामात्) में।', en: 'The one rescued is in the accusative (rāmam), what from in the ablative (rāmāt).'}
+      examples:
+        - {sa: saH bAlam kUpAt udDarati, hi: वह बच्चे को कुएँ से निकालता है।, en: He pulls the child out of the well., composed: true}
+      source: {id: dcs_lookup, where: '160242'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-A-hf.v1
+  lemma: udAhf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [ud, A], upadesha: hf\Y, padas: [P, A]}
+  present: udAharati
+  level: 4
+  topics: [speech, learning]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-A-hf.v1#1
+      hi: उदाहरण देना
+      en: to give as an example, to cite
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: AcAryaH Slokam udAharati, hi: आचार्य श्लोक का उदाहरण देते हैं।, en: The teacher cites a verse as an example., composed: true}
+      source: {id: dcs_lookup, where: '160195'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-ava-hf.v1
+  lemma: vyavahf
+  pos: v
+  verb: {root: hf, gana: 1, prefixes: [vi, ava], upadesha: hf\Y, padas: [P]}
+  present: vyavaharati
+  level: 4
+  topics: [society]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-ava-hf.v1#1
+      hi: व्यवहार करना, बर्ताव करना
+      en: to deal with, to behave
+      usage: classical
+      cases: {hi: 'जिसके साथ व्यवहार करें, वह सप्तमी (रामे) में।', en: The person dealt with is in the locative (rāme).}
+      examples:
+        - {sa: saH mitrezu sAralyena vyavaharati, hi: वह मित्रों से सरलता से पेश आता है।, en: He deals simply and honestly with his friends., composed: true}
+      source: {id: dcs_lookup, where: '164607'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-iz.v4.2
+  lemma: prezay
+  pos: v
+  verb: {root: iz, gana: 4, prefixes: [pra], upadesha: iza~, padas: [P], derived: causative}
+  present: prezayati
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-iz.v4.2#1
+      hi: भेजना
+      en: to send
+      usage: classical
+      cases: {hi: 'जिसे भेजें, वह द्वितीया (रामम्) में; जिसके पास, वह चतुर्थी (रामाय), षष्ठी (रामस्य) या सप्तमी (रामे) में मिलता है; जहाँ, वह द्वितीया (रामम्) में।', en: 'What or whom you send is in the accusative (rāmam); the receiver is found in the dative (rāmāya), genitive (rāmasya) or locative (rāme); the place in the accusative (rāmam).'}
+      examples:
+        - {sa: aham mitrAya patram prezayAmi, hi: मैं मित्र को चिट्ठी भेजता हूँ।, en: I send my friend a letter., composed: true}
+      source: {id: vaidya, where: 'iz, p. 119'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-Sram.v4
+  lemma: viSram
+  pos: v
+  verb: {root: Sram, gana: 4, prefixes: [vi], upadesha: Sramu~, padas: [P]}
+  present: viSrAmyati
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-Sram.v4#1
+      hi: आराम करना, सुस्ताना
+      en: to rest
+      usage: classical
+      examples:
+        - {sa: SrAntaH paTikaH vfkzasya CAyAyAm viSrAmyati, hi: थका यात्री पेड़ की छाया में सुस्ताता है।, en: The tired traveller rests in the shade of the tree., composed: true}
+      source: {id: vaidya, where: 'Sram, p. 731'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sram.v4
+  lemma: Sram
+  pos: v
+  verb: {root: Sram, gana: 4, prefixes: [], upadesha: Sramu~, padas: [P]}
+  present: SrAmyati
+  level: 4
+  topics: [body]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Sram.v4#1
+      hi: थकना, मेहनत करना
+      en: to grow tired, to toil
+      usage: classical
+      examples:
+        - {sa: kfzakaH kzetre SrAmyati, hi: किसान खेत में मेहनत करता है।, en: The farmer toils in the field., composed: true}
+      source: {id: dcs_lookup, where: '159054'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tvar.v1
+  lemma: tvar
+  pos: v
+  verb: {root: tvar, gana: 1, prefixes: [], upadesha: YitvarA~\, padas: [A]}
+  present: tvarate
+  level: 3
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tvar.v1#1
+      hi: जल्दी करना
+      en: to hurry
+      usage: classical
+      examples:
+        - {sa: tvarasva, hi: जल्दी करो।, en: Hurry up!, composed: true}
+      source: {id: vaidya, where: 'tvar, p. 321'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kUrd.v1
+  lemma: kUrd
+  pos: v
+  verb: {root: kUrd, gana: 1, prefixes: [], upadesha: kurda~\, padas: [A]}
+  present: kUrdate
+  level: 4
+  topics: [motion]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kUrd.v1#1
+      hi: कूदना
+      en: to leap, to jump
+      usage: classical
+      note: {hi: यह क्रिया कम मिलती है; उत्प्लु अधिक आम है।, en: A rare verb; utplu is commoner.}
+      examples:
+        - {sa: bAlAH kUrdante, hi: बच्चे कूदते हैं।, en: The children leap about., composed: true}
+      source: {id: dcs_lookup, where: '156167'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sf.v1
+  lemma: sf
+  pos: v
+  verb: {root: sf, gana: 1, prefixes: [], upadesha: sf\, padas: [P]}
+  present: sarati
+  level: 4
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sf.v1#1
+      hi: सरकना, चलना
+      en: to move, to glide
+      usage: classical
+      examples:
+        - {sa: sarpaH sarati, hi: साँप सरकता है।, en: The snake glides along., composed: true}
+      source: {id: vaidya, where: 'sf, p. 793'}
+      hi_by: sanstok
+      reviewed: false

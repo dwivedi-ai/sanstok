@@ -1,0 +1,1237 @@
+# Case frames of verbs, part 1: going, staying, being, becoming.
+# Source: docs/research_notes/How to write correct Sanskrit/06, section 4. Active voice; the subject is added by the program.
+- id: gam.v1
+  means:
+    hi: जाना
+    en: to go
+  rules: ["2.3.12", "1.4.24"]
+  frames:
+    - role: place
+      cases: [2, 4]
+      ask: where_to
+      required: true
+      status: rule
+      note:
+        hi: सचमुच चलकर जाना हो तो द्वितीया या चतुर्थी; मन से जाना हो या रास्ता बताना हो तो केवल द्वितीया
+        en: for real movement, accusative or dative; for going in thought, or for the road itself, only the accusative
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+      note:
+        hi: साहित्य में मिलता है, पर नियम द्वितीया का है
+        en: found in literature, but the rule is the accusative
+    - role: other
+      cases: [2]
+      ask: which_way
+      status: rule
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  passive: [0]
+  examples:
+    - sa: ग्रामं गच्छति
+      hi: गाँव जाता है
+      en: goes to the village
+      source: kashika 2.3.12
+    - sa: ग्रामाय गच्छति
+      hi: गाँव जाता है
+      en: goes to the village
+      source: kashika 2.3.12
+    - sa: पन्थानं गच्छति
+      hi: रास्ते पर चलता है
+      en: goes along the road
+      source: kashika 2.3.12
+  sources: [kashika 2.3.12, apte §71, speijer §134]
+
+- id: A-gam.v1
+  means:
+    hi: आना
+    en: to come
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+      note:
+        hi: काम कहाँ हो रहा है, यह सप्तमी बताती है
+        en: the locative says where it happens
+  passive: [1]
+  examples:
+    - sa: ग्रामाद् आगच्छति
+      hi: गाँव से आता है
+      en: comes from the village
+      source: kashika 1.4.24
+  sources: [kashika 1.4.24, kashika 1.4.29, kashika 2.3.36]
+
+- id: A-gam.v1#learn
+  means:
+    hi: (किसी से) सीखना
+    en: to learn from
+  derived: causative
+  rules: ["1.4.29"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: [kashika 1.4.29]
+
+- id: anu-gam.v1
+  means:
+    hi: पीछे-पीछे जाना
+    en: to follow
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+      note:
+        hi: अकेली धातु का कर्म नहीं होता, पर अनु लगने पर होता है
+        en: the prefix anu gives the verb an object
+  passive: [0]
+  examples:
+    - sa: गाम् अनुगच्छति
+      hi: गाय के पीछे-पीछे जाता है
+      en: follows the cow
+      source: speijer §43
+  sources: [speijer §43]
+
+- id: sam-gam.v1
+  means:
+    hi: मिलना, जुड़ना
+    en: to meet, to join with
+  pada: A
+  frames:
+    - role: companion
+      cases: [3]
+      ask: with_whom
+      required: true
+      status: rule
+  examples:
+    - sa: रत्नं रत्नेन संगच्छते
+      hi: रत्न से रत्न मिलता है
+      en: jewel joins jewel
+      source: speijer §60
+  sources: [speijer §60]
+
+- id: vraj.v1
+  means:
+    hi: जाना
+    en: to go
+  rules: ["2.3.12", "2.3.15"]
+  frames:
+    - role: place
+      cases: [2, 4]
+      ask: where_to
+      required: true
+      status: rule
+      note:
+        hi: मन से जाना हो तो केवल द्वितीया
+        en: for going in thought, only the accusative
+    - role: other
+      cases: [4]
+      ask: to_do
+      status: rule
+      note:
+        hi: 'काम का नाम चतुर्थी में: पाकाय = पकाने के लिए'
+        en: 'the name of the action in the dative: pākāya, in order to cook'
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+      note:
+        hi: साहित्य में मिलता है, पर नियम द्वितीया का है
+        en: found in literature, but the rule is the accusative
+  passive: [0]
+  examples:
+    - sa: पाकाय व्रजति
+      hi: पकाने जाता है
+      en: goes to cook
+      source: kashika 2.3.15
+    - sa: मनसा हरिं व्रजति
+      hi: मन से हरि के पास जाता है
+      en: goes to Hari in thought
+      source: kaumudi 2.3.12
+  sources: [kashika 2.3.15, kaumudi 2.3.12, speijer §134]
+
+- id: yA.v2
+  means:
+    hi: जाना; (भाव के नाम के साथ) हो जाना
+    en: to go; with an abstract noun, to become
+  rules: ["2.3.12", "2.3.14"]
+  frames:
+    - role: place
+      cases: [2, 4]
+      ask: where_to
+      required: true
+      status: rule
+    - role: other
+      cases: [4]
+      ask: for_what
+      status: rule
+    - role: content
+      cases: [2]
+      ask: into_what
+      status: rule
+      note:
+        hi: 'निद्रां ययौ = सो गया: भाव का नाम द्वितीया में'
+        en: 'nidrāṃ yayau, fell asleep: the state is in the accusative'
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+      note:
+        hi: साहित्य में मिलता है, पर नियम द्वितीया का है
+        en: found in literature, but the rule is the accusative
+  passive: [0]
+  examples:
+    - sa: फलेभ्यो याति
+      hi: फल लाने जाता है
+      en: goes to fetch fruit
+      source: kale §828
+    - sa: निद्रां ययौ
+      hi: सो गया
+      en: fell asleep
+      source: kale §800
+  sources: [kale §828, kale §800, speijer §134]
+
+- id: i.v2
+  means:
+    hi: जाना
+    en: to go
+  frames:
+    - role: place
+      cases: [2]
+      ask: where_to
+      required: true
+      status: rule
+    - role: other
+      cases: [3]
+      ask: how
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+      note:
+        hi: साहित्य में मिलता है, पर नियम द्वितीया का है
+        en: found in literature, but the rule is the accusative
+  passive: [0]
+  examples:
+    - sa: मनसा कृष्णम् एति
+      hi: मन से कृष्ण के पास जाता है
+      en: goes to Krishna in thought
+      source: kale §800
+  sources: [kale §800, kaumudi 2.3.18, speijer §134]
+
+- id: nis-gA.v3
+  same: [nis-i.v2]
+  means:
+    hi: बाहर निकलना
+    en: to go out
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      required: true
+      status: rule
+  examples:
+    - sa: निरगान् नगर्याः
+      hi: नगरी से बाहर निकला
+      en: went out of the city
+      source: speijer §94
+  sources: [speijer §94]
+
+- id: pra-sTA.v1
+  means:
+    hi: चल पड़ना, रवाना होना
+    en: to set out
+  pada: A
+  frames:
+    - role: place
+      cases: [2]
+      ask: where_to
+      status: rule
+      note:
+        hi: 'साथ में प्रति आता है: गृहं प्रति'
+        en: 'with prati: gṛhaṃ prati'
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: attested
+    - role: other
+      cases: [4]
+      ask: for_what
+      status: rule
+  examples:
+    - sa: गृहं प्रति प्रतस्थे
+      hi: घर की ओर चल पड़ा
+      en: set out for home
+      source: speijer §179
+  sources: [speijer §179, speijer §134, apte §65]
+
+- id: pat.v1
+  means:
+    hi: गिरना
+    en: to fall
+  rules: ["1.4.24", "2.3.28"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where_to
+      status: rule
+  examples:
+    - sa: धावतो ऽश्वात् पतति
+      hi: दौड़ते घोड़े से गिरता है
+      en: falls from a running horse
+      source: kale §833
+    - sa: पपात भूमौ
+      hi: ज़मीन पर गिरा
+      en: fell to the ground
+      source: speijer §134
+  sources: [kale §833, speijer §134]
+
+- id: ava-ruh.v1
+  means:
+    hi: उतरना
+    en: to come down
+  rules: ["1.4.24", "2.3.28"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      required: true
+      status: rule
+  examples:
+    - sa: पर्वताद् अवरोहति
+      hi: पहाड़ से उतरता है
+      en: comes down from the mountain
+      source: kashika 1.4.24
+  sources: [kashika 1.4.24]
+
+- id: A-ruh.v1
+  means:
+    hi: चढ़ना
+    en: to climb, to mount
+  frames:
+    - role: object
+      cases: [2, 7]
+      ask: on_what
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: तरौ आरूढा
+      hi: पेड़ पर चढ़ी हुई
+      en: having climbed the tree
+      source: speijer §134
+  sources: [apte §30, speijer §134]
+
+- id: ava-tF.v1
+  means:
+    hi: नीचे उतरना
+    en: to go down, to get off
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where_to
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+      note:
+        hi: काम कहाँ हो रहा है, यह सप्तमी बताती है
+        en: the locative says where it happens
+  examples:
+    - sa: आन्दोलिकाया अवतीर्य
+      hi: झूले से उतरकर
+      en: having got down from the swing
+      source: speijer §94
+  sources: [speijer §94, apte §30, kashika 2.3.36]
+
+- id: pra-viS.v6
+  means:
+    hi: प्रवेश करना, भीतर जाना
+    en: to enter
+  frames:
+    - role: place
+      cases: [2, 7]
+      ask: where_to
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: गेहं प्रविशति
+      hi: घर में जाता है
+      en: enters the house
+      source: kaumudi 1.4.49
+    - sa: वह्नौ प्रविशामि
+      hi: आग में प्रवेश करता हूँ
+      en: I enter the fire
+      source: speijer §134
+  sources: [kaumudi 1.4.49, speijer §134]
+
+- id: upa-viS.v6
+  means:
+    hi: बैठना
+    en: to sit down
+  frames:
+    - role: place
+      cases: [7]
+      ask: on_what
+      required: true
+      status: rule
+  examples:
+    - sa: आसने ऽस्मिन्न् उपविश
+      hi: इस आसन पर बैठो
+      en: sit on this seat
+      source: kale §802
+  sources: [kale §802]
+
+- id: aBi-ni-viS.v6
+  means:
+    hi: लगे रहना, मन जमाना
+    en: to be intent on, to keep to
+  pada: A
+  rules: ["1.4.47"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: on_what
+      required: true
+      status: rule
+    - role: object
+      cases: [7]
+      ask: on_what
+      status: attested
+      note:
+        hi: कम मिलता है
+        en: rare
+  passive: [0]
+  examples:
+    - sa: सन्मार्गम् अभिनिविशते
+      hi: अच्छे रास्ते पर टिका रहता है
+      en: keeps to the good path
+      source: kashika 1.4.47
+  sources: [kashika 1.4.47, kale §802]
+
+- id: vi-car.v1
+  means:
+    hi: घूमना
+    en: to roam over
+  frames:
+    - role: place
+      cases: [2]
+      ask: where
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: attested
+  passive: [0]
+  examples:
+    - sa: विचचार दावम्
+      hi: जंगल में घूमा
+      en: roamed the forest
+      source: apte §30
+  sources: [apte §30, speijer §42, dcs locative in 48 of 144 short lines]
+
+- id: aw.v1
+  means:
+    hi: भटकना, घूमना
+    en: to wander
+  frames:
+    - role: place
+      cases: [2]
+      ask: where
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+      note:
+        hi: काम कहाँ हो रहा है, यह सप्तमी बताती है
+        en: the locative says where it happens
+  passive: [0]
+  examples:
+    - sa: महीम् अटन्
+      hi: धरती पर घूमता हुआ
+      en: wandering over the earth
+      source: apte §30
+  sources: [apte §30, speijer §42, kashika 2.3.36]
+
+- id: Bram.v1
+  same: [Bram.v4]
+  means:
+    hi: घूमना
+    en: to roam
+  frames:
+    - role: place
+      cases: [2]
+      ask: where
+      status: rule
+      note:
+        hi: जब पूरे प्रदेश में घूमना कहना हो
+        en: when the whole region is walked over
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+      note:
+        hi: काम कहाँ हो रहा है, यह सप्तमी बताती है
+        en: the locative says where it happens
+  passive: [0]
+  sources: [speijer §42, kashika 2.3.36]
+
+- id: anu-DAv.v1
+  means:
+    hi: पीछे दौड़ना
+    en: to run after
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: ऋषीणां वाचम् अर्थो ऽनुधावति
+      hi: ऋषियों की वाणी के पीछे अर्थ दौड़ता है
+      en: meaning runs after the words of seers
+      source: apte §30
+  sources: [apte §30, speijer §42]
+
+- id: BraMS.v4
+  means:
+    hi: गिर जाना, खो देना
+    en: to fall from, to lose
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      required: true
+      status: rule
+  examples:
+    - sa: सदाचाराद् भ्रंशते
+      hi: सदाचार से गिर जाता है
+      en: falls away from good conduct
+      source: kale §833
+  sources: [kale §833, speijer §62]
+
+- id: cal.v1
+  means:
+    hi: डिगना, हिलना
+    en: to waver, to move from
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      status: rule
+  examples:
+    - sa: निश्चयान् न चचाल
+      hi: निश्चय से नहीं डिगा
+      en: did not swerve from the resolve
+      source: speijer §95
+  sources: [speijer §95]
+
+- id: ati-kram.v1
+  means:
+    hi: लाँघना, उल्लंघन करना
+    en: to go beyond, to transgress
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [speijer §43]
+
+- id: prati-ud-gam.v1
+  means:
+    hi: आगे बढ़कर मिलना
+    en: to go to meet
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  sources: [speijer §43]
+
+- id: ni-vft.v1
+  means:
+    hi: लौटना, रुक जाना
+    en: to turn back, to abstain
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      required: true
+      status: rule
+  examples:
+    - sa: निवर्तेत सर्वमांसस्य भक्षणात्
+      hi: हर तरह का मांस खाने से बचे
+      en: one should abstain from eating any meat
+      source: kale §833
+  sources: [kale §833, speijer §94]
+
+- id: ni-vft.v1#cause
+  means:
+    hi: रोकना, लौटाना
+    en: to turn someone back from
+  derived: causative
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      required: true
+      status: rule
+  passive: [0]
+  sources: [kale §833]
+
+- id: anu-vft.v1
+  means:
+    hi: पीछे चलना, मन रखना
+    en: to follow, to comply with
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: प्रभुचित्तम् एव हि जनो ऽनुवर्तते
+      hi: लोग स्वामी के मन के अनुसार ही चलते हैं
+      en: people follow their lord's mind
+      source: apte §30
+  sources: [apte §30]
+
+- id: sTA.v1
+  means:
+    hi: ठहरना, खड़ा रहना; (आज्ञा) मानना
+    en: to stand, to stay; to abide by
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      required: true
+      status: rule
+  examples:
+    - sa: न मे शासने तिष्ठसि
+      hi: मेरी आज्ञा नहीं मानते
+      en: you do not obey my order
+      source: speijer §138
+  sources: [speijer §138, kashika 1.3.23]
+
+- id: sTA.v1#reveal
+  means:
+    hi: (किसी पर) मन का भाव प्रकट करना
+    en: to reveal one's feeling to
+  pada: A
+  rules: ["1.4.34", "1.3.23"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: to_whom
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस पर निर्णय छोड़कर?
+        en: leaving it to whom?
+      status: rule
+  examples:
+    - sa: गोपी कृष्णाय तिष्ठते
+      hi: गोपी कृष्ण पर अपना भाव प्रकट करती है
+      en: the cowherd girl shows Krishna her feeling
+      source: kaumudi 1.4.34
+  sources: [kaumudi 1.4.34, kashika 1.3.23]
+
+- id: aDi-sTA.v1
+  means:
+    hi: (किसी जगह) रहना, ऊपर खड़ा होना
+    en: to stand on, to occupy
+  rules: ["1.4.46"]
+  frames:
+    - role: place
+      cases: [2]
+      ask: where
+      required: true
+      status: rule
+      note:
+        hi: अधि के कारण सप्तमी की जगह द्वितीया
+        en: because of adhi the place is accusative, not locative
+  passive: [0]
+  examples:
+    - sa: ग्रामम् अधितिष्ठति
+      hi: गाँव में रहता है
+      en: occupies the village
+      source: kashika 1.4.46
+  sources: [kashika 1.4.46, prayoga Raghuvamsha 1.80]
+
+- id: As.v2
+  means:
+    hi: बैठना, रहना
+    en: to sit, to stay
+  rules: ["1.4.45", "2.3.36"]
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      required: true
+      status: rule
+    - role: other
+      cases: [2]
+      ask: how_long
+      status: rule
+  examples:
+    - sa: कटे आस्ते
+      hi: चटाई पर बैठता है
+      en: sits on the mat
+      source: kashika 1.4.45
+    - sa: मासम् आस्ते
+      hi: महीने भर रहता है
+      en: stays for a month
+      source: kaumudi 1.4.51
+  sources: [kashika 1.4.45, kaumudi 1.4.51]
+
+- id: aDi-As.v2
+  means:
+    hi: (किसी पर) बैठना, बसना
+    en: to sit on, to inhabit
+  rules: ["1.4.46"]
+  frames:
+    - role: place
+      cases: [2]
+      ask: where
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: पर्वतम् अध्यास्ते
+      hi: पहाड़ पर बैठता है
+      en: sits on the mountain
+      source: kashika 1.4.46
+  sources: [kashika 1.4.46, prayoga Raghuvamsha 1.95]
+
+- id: SI.v2
+  means:
+    hi: लेटना, सोना
+    en: to lie, to sleep
+  rules: ["2.3.36"]
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask: for_whom
+      status: rule
+  examples:
+    - sa: पत्ये शेते
+      hi: पति के लिए लेटती है
+      en: lies down for her husband
+      source: kashika 1.4.32
+    - sa: रात्रौ शेते
+      hi: रात को सोता है
+      en: sleeps at night
+      source: kashika 2.3.64
+  sources: [kashika 1.4.32, kashika 2.3.64]
+
+- id: aDi-SI.v2
+  means:
+    hi: (किसी पर) लेटना
+    en: to lie on
+  rules: ["1.4.46"]
+  frames:
+    - role: place
+      cases: [2]
+      ask: on_what
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: ग्रामम् अधिशेते
+      hi: गाँव में सोता है
+      en: lies in the village
+      source: kashika 1.4.46
+  sources: [kashika 1.4.46, kale §801]
+
+- id: svap.v2
+  means:
+    hi: सोना
+    en: to sleep
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+    - role: place
+      cases: [2]
+      ask: where
+      status: rule
+      note:
+        hi: पूरे देश या पूरे समय की बात हो तो द्वितीया
+        en: the accusative for a whole region or stretch of time
+  examples:
+    - sa: स्वपिति गिरिगर्भे
+      hi: पहाड़ की गुफा में सोता है
+      en: sleeps in a mountain cave
+      source: kale §864
+  sources: [kaumudi 1.4.51, kale §864]
+
+- id: vas.v1
+  means:
+    hi: रहना
+    en: to live, to dwell
+  rules: ["2.3.36", "2.3.23"]
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      required: true
+      status: rule
+      note:
+        hi: जिस व्यक्ति के यहाँ रहे, वह भी सप्तमी में
+        en: a person one lives with is also in the locative
+    - role: other
+      cases: [3, 4]
+      ask: for_what
+      status: rule
+    - role: other
+      cases: [2]
+      ask: how_long
+      status: rule
+  examples:
+    - sa: गुरौ वसति
+      hi: गुरु के यहाँ रहता है
+      en: lives with the teacher
+      source: speijer §137
+    - sa: अध्ययनेन वसति
+      hi: पढ़ने के लिए रहता है
+      en: lives there in order to study
+      source: kaumudi 2.3.23
+  sources: [speijer §137, kaumudi 2.3.23, kashika 2.3.26]
+
+- id: upa-vas.v1
+  means:
+    hi: (किसी जगह) रहना, बसना
+    en: to dwell in
+  rules: ["1.4.48"]
+  frames:
+    - role: place
+      cases: [2]
+      ask: where
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: ग्रामम् उपवसति सेना
+      hi: सेना गाँव में डेरा डाले है
+      en: the army is quartered in the village
+      source: kashika 1.4.48
+  sources: [kashika 1.4.48, kale §803]
+
+- id: upa-vas.v1#fast
+  means:
+    hi: उपवास करना
+    en: to fast
+  rules: ["1.4.48"]
+  frames:
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+  examples:
+    - sa: वने उपवसति
+      hi: वन में उपवास करता है
+      en: fasts in the forest
+      source: kashika 1.4.48
+  sources: [kashika 1.4.48, kale §803]
+
+- id: anu-vas.v1
+  same: [aDi-vas.v1, A-vas.v1]
+  means:
+    hi: (किसी जगह) रहना, बसना
+    en: to dwell in
+  rules: ["1.4.48"]
+  frames:
+    - role: place
+      cases: [2]
+      ask: where
+      required: true
+      status: rule
+  passive: [0]
+  sources: [kashika 1.4.48, kale §803]
+
+- id: ni-majj.v6
+  means:
+    hi: डूबना
+    en: to sink into
+  frames:
+    - role: place
+      cases: [7]
+      ask: in_what
+      required: true
+      status: rule
+  sources: [speijer §134]
+
+- id: as.v2
+  means:
+    hi: होना; (किसी के पास) होना
+    en: to be; with the genitive, to have
+  rules: ["2.3.50"]
+  frames:
+    - role: content
+      cases: [1]
+      ask:
+        hi: क्या?
+        en: what?
+      status: rule
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसके पास, किसका?
+        en: who has it?
+      status: rule
+    - role: other
+      cases: [4]
+      ask: for_what
+      status: attested
+      note:
+        hi: काव्यं यशसे = काव्य यश के लिए
+        en: kāvyaṃ yaśase, poetry is for fame
+  examples:
+    - sa: कति भवतः पुत्राः
+      hi: आपके कितने पुत्र हैं?
+      en: how many sons have you?
+      source: speijer §130
+  sources: [speijer §130, kale §827]
+
+- id: BU.v1
+  means:
+    hi: होना, बन जाना
+    en: to be, to become
+  rules: ["2.3.50"]
+  frames:
+    - role: content
+      cases: [1]
+      ask:
+        hi: क्या?
+        en: what?
+      status: rule
+    - role: relation
+      cases: [6]
+      ask:
+        hi: किसके पास, किसका?
+        en: who has it?
+      status: rule
+    - role: other
+      cases: [4]
+      ask: for_what
+      status: attested
+  sources: [speijer §130, kale §827]
+
+- id: pra-BU.v1
+  means:
+    hi: निकलना, उत्पन्न होना
+    en: to arise, to have its source in
+  rules: ["1.4.31"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: where_from
+      required: true
+      status: rule
+  examples:
+    - sa: हिमवतो गङ्गा प्रभवति
+      hi: गंगा हिमालय से निकलती है
+      en: the Ganga rises from the Himalaya
+      source: kashika 1.4.31
+  sources: [kashika 1.4.31]
+
+- id: pra-BU.v1#master
+  means:
+    hi: (किसी पर) वश चलना
+    en: to have power over
+  frames:
+    - role: object
+      cases: [6]
+      ask: over_whom
+      required: true
+      status: rule
+  examples:
+    - sa: प्रभवति निजस्य कन्यकाजनस्य महाराजः
+      hi: महाराज का अपनी कन्याओं पर अधिकार है
+      en: the king has power over his own daughters
+      source: apte §113
+  sources: [apte §113, kale §850]
+
+- id: pra-BU.v1#match
+  means:
+    hi: (किसी के) बराबर होना, काफ़ी होना
+    en: to be a match for, to suffice
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: for_whom
+      required: true
+      status: rule
+  examples:
+    - sa: प्रभवति मल्लो मल्लाय
+      hi: पहलवान पहलवान की टक्कर का है
+      en: one wrestler is a match for another
+      source: apte §67
+  sources: [apte §67, speijer §85]
+
+- id: anu-BU.v1
+  means:
+    hi: अनुभव करना, भोगना
+    en: to experience, to enjoy
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+  passive: [0]
+  sources: [speijer §43]
+
+- id: jan.v4
+  means:
+    hi: जन्म लेना, पैदा होना
+    en: to be born
+  rules: ["1.4.30"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस माता से?
+        en: of which mother?
+      status: rule
+    - role: other
+      cases: [4]
+      ask: into_what
+      status: attested
+  examples:
+    - sa: गोमयाद् वृश्चिको जायते
+      hi: गोबर से बिच्छू पैदा होता है
+      en: a scorpion is born from dung
+      source: kashika 1.4.30
+  sources: [kashika 1.4.30, apte §77, kale §827]
+
+- id: ud-pad.v4
+  means:
+    hi: उत्पन्न होना
+    en: to arise, to be born
+  rules: ["1.4.30"]
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस माता से?
+        en: of which mother?
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  examples:
+    - sa: सा तस्याम् उदपादि
+      hi: वह उससे जन्मी
+      en: she was born of her
+      source: speijer §136
+  sources: [speijer §136, apte §77, kashika 1.4.30, dcs ablative in 56 of 168 short lines]
+
+- id: sam-pad.v4
+  means:
+    hi: (किसी फल में) बदलना
+    en: to turn into, to lead to
+  rules: ["2.3.13"]
+  frames:
+    - role: content
+      cases: [4]
+      ask: into_what
+      required: true
+      status: rule
+  examples:
+    - sa: भक्तिर् ज्ञानाय संपद्यते
+      hi: भक्ति से ज्ञान मिलता है
+      en: devotion leads to knowledge
+      source: kale §827
+  sources: [kale §827, speijer §85]
+
+- id: kxp.v1
+  means:
+    hi: (किसी फल) के योग्य होना, फल देना
+    en: to result in, to be fit for
+  rules: ["2.3.13"]
+  frames:
+    - role: content
+      cases: [4]
+      ask: into_what
+      required: true
+      status: rule
+  examples:
+    - sa: भक्तिर् ज्ञानाय कल्पते
+      hi: भक्ति से ज्ञान मिलता है
+      en: devotion leads to knowledge
+      source: kaumudi 1.4.44
+    - sa: कल्पसे रक्षणाय
+      hi: तुम रक्षा करने योग्य हो
+      en: you are able to protect
+      source: apte §66
+  sources: [kashika 2.3.13, apte §66]
+
+- id: yuj.v7#befit
+  means:
+    hi: शोभा देना, उचित होना
+    en: to befit, to be proper for
+  voice: passive
+  frames:
+    - role: other
+      cases: [7, 6]
+      ask:
+        hi: किसको शोभा देता है?
+        en: whom does it befit?
+      required: true
+      status: rule
+  examples:
+    - sa: न युज्यते तव प्राणपरित्यागः
+      hi: तुम्हारा प्राण छोड़ना उचित नहीं
+      en: it is not right for you to give up your life
+      source: speijer §129
+  sources: [apte §96, speijer §129]
+
+- id: yuj.v4#befit
+  means:
+    hi: शोभा देना, उचित होना
+    en: to befit, to be proper for
+  frames:
+    - role: other
+      cases: [7, 6]
+      ask:
+        hi: किसको शोभा देता है?
+        en: whom does it befit?
+      required: true
+      status: rule
+  examples:
+    - sa: न युज्यते तव प्राणपरित्यागः
+      hi: तुम्हारा प्राण छोड़ना उचित नहीं
+      en: it is not right for you to give up your life
+      source: speijer §129
+  sources: [apte §96, speijer §129]
+
+- id: upa-pad.v4
+  means:
+    hi: ठीक बैठना, उचित होना
+    en: to suit, to be proper for
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किसको, किसमें?
+        en: whom or what does it suit?
+      required: true
+      status: rule
+    - role: other
+      cases: [6]
+      ask:
+        hi: किसको?
+        en: whom does it suit?
+      status: attested
+  sources: [apte §96]
+
+- id: gaR.v10#reckon
+  means:
+    hi: (किनमें) गिना जाना
+    en: to be counted among
+  voice: passive
+  frames:
+    - role: other
+      cases: [7]
+      ask: of_which
+      required: true
+      status: attested
+    - role: other
+      cases: [5]
+      ask: by_what
+      status: attested
+  examples:
+    - sa: अगण्यतामरेषु
+      hi: देवताओं में गिना गया
+      en: was counted among the gods
+      source: speijer §136
+  sources: [speijer §136, kale §843]
+
+- id: gaR.v10
+  means:
+    hi: गिनना; मानना
+    en: to count; to regard
+  rules: ["2.3.2"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  sources: [kaumudi 2.3.2]
+
+- id: upa-sTA.v1
+  means:
+    hi: (मन्त्र से) उपासना करना; पास आना, मौजूद होना
+    en: to worship with a hymn; to come near, to be present
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      status: rule
+      note:
+        hi: उपासना के अर्थ में द्वितीया; “मौजूद होना” के अर्थ में कोई कर्म नहीं
+        en: accusative in the sense “worship”; no object in the sense “be present”
+  sources: [sutrapatha 1.3.25, sutrapatha 1.3.26]

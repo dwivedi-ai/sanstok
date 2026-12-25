@@ -1,0 +1,743 @@
+about: {hi: 'होना, बदलना, बढ़ना, चमकना, जीना, मरना', en: 'Being, changing, growing, shining, living, dying'}
+entries:
+
+- id: as.v2
+  lemma: as
+  pos: v
+  verb: {root: as, gana: 2, prefixes: [], upadesha: asa~, padas: [P]}
+  present: asti
+  level: 1
+  topics: [being]
+  near:
+    - {id: BU.v1, hi: 'भू में "बनना, हो जाना" का भाव है; भूत, भविष्य आदि में अस् की जगह भी भू', en: 'bhū also means "to become", and replaces as in the future and other forms'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: as.v2#1
+      hi: होना, है
+      en: to be, is
+      usage: classical
+      note: {hi: 'सीधे वाक्य में "है" छोड़ा भी जा सकता है: रामः बालकः।', en: 'In a plain sentence it can be left out: rāmaḥ bālakaḥ.'}
+      examples:
+        - {sa: rAmaH bAlakaH asti, hi: राम लड़का है।, en: Rama is a boy., composed: true}
+        - {sa: aham CAtraH asmi, hi: मैं छात्र हूँ।, en: I am a student., composed: true}
+      source: {id: vaidya, where: 'as, p. 84'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BU.v1
+  lemma: BU
+  pos: v
+  verb: {root: BU, gana: 1, prefixes: [], upadesha: BU, padas: [P]}
+  present: Bavati
+  level: 1
+  topics: [being]
+  related: [BAva.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: BU.v1#1
+      hi: होना, बनना
+      en: to be, to become
+      usage: classical
+      examples:
+        - {sa: saH paRqitaH Bavati, hi: वह विद्वान बनता है।, en: He becomes a scholar., composed: true}
+        - {sa: SuBam Bavatu, hi: शुभ हो।, en: May it be well., composed: true}
+      source: {id: vaidya, where: 'BU, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-BU.v1
+  lemma: praBU
+  pos: v
+  verb: {root: BU, gana: 1, prefixes: [pra], upadesha: BU, padas: [P]}
+  present: praBavati
+  level: 3
+  topics: [being, work]
+  related: [praBu.n, praBAva.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-BU.v1#1
+      hi: उत्पन्न होना, निकलना
+      en: to arise, to originate
+      usage: classical
+      cases: {hi: 'जहाँ से निकले, वह पंचमी (रामात्) में।', en: The source is in the ablative (rāmāt).}
+      examples:
+        - {sa: gaNgA himavataH praBavati, hi: गंगा हिमालय से निकलती है।, en: The Ganga rises in the Himalaya., composed: true}
+      source: {id: vaidya, where: 'BU, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pra-BU.v1#2
+      hi: समर्थ होना, वश चलना
+      en: to be able, to have power over
+      usage: classical
+      cases: {hi: 'जिस पर वश हो, वह षष्ठी (रामस्य) में; "कर सकना" हो तो -तुम्।', en: The one controlled is in the genitive (rāmasya); "be able to" takes the form in -tum.}
+      source: {id: vaidya, where: 'BU, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sam-BU.v1
+  lemma: samBU
+  pos: v
+  verb: {root: BU, gana: 1, prefixes: [sam], upadesha: BU, padas: [P]}
+  present: samBavati
+  level: 3
+  topics: [being]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sam-BU.v1#1
+      hi: संभव होना, पैदा होना
+      en: to be possible, to arise, to be born
+      usage: classical
+      examples:
+        - {sa: satyAt eva jayaH samBavati, hi: सच से ही जीत होती है।, en: Victory comes only from truth., composed: true}
+      source: {id: vaidya, where: 'BU, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-BU.v1
+  lemma: udBU
+  pos: v
+  verb: {root: BU, gana: 1, prefixes: [ud], upadesha: BU, padas: [P]}
+  present: udBavati
+  level: 4
+  topics: [being]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-BU.v1#1
+      hi: पैदा होना, उत्पन्न होना
+      en: to arise, to spring up
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: kroDAt mohaH udBavati, hi: क्रोध से मोह पैदा होता है।, en: From anger arises delusion., composed: true}
+      source: {id: vaidya, where: 'BU, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jan.v4
+  lemma: jan
+  pos: v
+  verb: {root: jan, gana: 4, prefixes: [], upadesha: janI~\, padas: [A]}
+  present: jAyate
+  level: 2
+  topics: [being, life]
+  related: [janman.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: jan.v4#1
+      hi: जन्म लेना, पैदा होना
+      en: to be born, to arise
+      usage: classical
+      cases: {hi: 'जिससे उत्पन्न हो, वह पंचमी (रामात्) में; माँ सप्तमी (रामे) में।', en: 'The origin is in the ablative (rāmāt), the mother in the locative (rāme).'}
+      examples:
+        - {sa: bIjAt vfkzaH jAyate, hi: बीज से पेड़ पैदा होता है।, en: From a seed a tree is born., composed: true}
+      source: {id: vaidya, where: 'jan, p. 283'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-pad.v4
+  lemma: utpad
+  pos: v
+  verb: {root: pad, gana: 4, prefixes: [ud], upadesha: pa\da~\, padas: [A]}
+  present: utpadyate
+  level: 3
+  topics: [being]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-pad.v4#1
+      hi: पैदा होना, उत्पन्न होना
+      en: to arise, to be produced
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: dugDAt daDi utpadyate, hi: दूध से दही बनता है।, en: Curd is made from milk., composed: true}
+      source: {id: vaidya, where: 'pad, p. 408'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sam-pad.v4
+  lemma: sampad
+  pos: v
+  verb: {root: pad, gana: 4, prefixes: [sam], upadesha: pa\da~\, padas: [A]}
+  present: sampadyate
+  level: 5
+  topics: [being, giving]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sam-pad.v4#1
+      hi: पूरा होना, बन जाना
+      en: to succeed, to turn into
+      usage: classical
+      cases: {hi: 'जो बन जाए, वह चतुर्थी (रामाय) में।', en: What it turns into is in the dative (rāmāya).}
+      examples:
+        - {sa: udyamaH suKAya sampadyate, hi: मेहनत सुख बन जाती है।, en: Effort turns into happiness., composed: true}
+      source: {id: vaidya, where: 'pad, p. 408'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-pad.v4
+  lemma: prapad
+  pos: v
+  verb: {root: pad, gana: 4, prefixes: [pra], upadesha: pa\da~\, padas: [A]}
+  present: prapadyate
+  level: 4
+  topics: [trust, motion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-pad.v4#1
+      hi: शरण लेना, पास जाना
+      en: to take refuge with, to resort to
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: aham tvAm prapadye, hi: मैं तुम्हारी शरण में आता हूँ।, en: I take refuge in you., composed: true}
+      source: {id: vaidya, where: 'pad, p. 408'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-pad.v4
+  lemma: upapad
+  pos: v
+  verb: {root: pad, gana: 4, prefixes: [upa], upadesha: pa\da~\, padas: [A]}
+  present: upapadyate
+  level: 5
+  topics: [thinking, virtue]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-pad.v4#1
+      hi: उचित होना, ठीक बैठना
+      en: to be fitting, to be proper
+      usage: classical
+      cases: {hi: 'जिसे शोभा दे, वह सप्तमी (रामे) में, कभी षष्ठी (रामस्य) में।', en: 'The person it befits is in the locative (rāme), sometimes in the genitive (rāmasya).'}
+      examples:
+        - {sa: na etat tvayi upapadyate, hi: यह तुम्हें शोभा नहीं देता।, en: This is not worthy of you., composed: false, source: {id: dcs, where: Bhagavadgītā 2.3}}
+      source: {id: vaidya, where: 'pad, p. 408'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jIv.v1
+  lemma: jIv
+  pos: v
+  verb: {root: jIv, gana: 1, prefixes: [], upadesha: jIva~, padas: [P]}
+  present: jIvati
+  level: 2
+  topics: [life]
+  related: [jIvana.n, jIva.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: jIv.v1#1
+      hi: जीना, ज़िंदा रहना
+      en: to live, to be alive
+      usage: classical
+      cases: {hi: 'जिसके सहारे जिएँ, वह तृतीया (रामेण) में।', en: What one lives by is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: matsyaH jale jIvati, hi: मछली पानी में जीती है।, en: A fish lives in water., composed: true}
+      source: {id: vaidya, where: 'jIv, p. 291'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mf.v6
+  lemma: mf
+  pos: v
+  verb: {root: mf, gana: 6, prefixes: [], upadesha: mf\N, padas: [A]}
+  present: mriyate
+  level: 2
+  topics: [death]
+  related: [mfta.adj, mftyu.n, maraRa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: mf.v6#1
+      hi: मरना
+      en: to die
+      usage: classical
+      examples:
+        - {sa: vfkzaH jalam vinA mriyate, hi: पेड़ पानी के बिना मर जाता है।, en: Without water a tree dies., composed: true}
+      source: {id: vaidya, where: 'mf, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: naS.v4
+  lemma: naS
+  pos: v
+  verb: {root: naS, gana: 4, prefixes: [], upadesha: Ra\Sa~, padas: [P]}
+  present: naSyati
+  level: 3
+  topics: [death, change]
+  false_friend: {hi: नाशयति (प्रेरणार्थक) = नष्ट करता है; नश्यति = नष्ट होता है।, en: nāśayati means "destroys"; naśyati means "perishes".}
+  related: [nASa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: naS.v4#1
+      hi: नष्ट होना, मिट जाना
+      en: to perish, to be lost
+      usage: classical
+      examples:
+        - {sa: loBena mEtrI naSyati, hi: लालच से दोस्ती नष्ट हो जाती है।, en: Greed destroys friendship., composed: true}
+      source: {id: vaidya, where: 'naS, p. 372'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: naS.v4.2
+  lemma: nASay
+  pos: v
+  verb: {root: naS, gana: 4, prefixes: [], upadesha: Ra\Sa~, padas: [P], derived: causative}
+  present: nASayati
+  level: 3
+  topics: [conflict, change]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: naS.v4.2#1
+      hi: नष्ट करना, मिटाना
+      en: to destroy
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kroDaH budDim nASayati, hi: क्रोध बुद्धि को नष्ट कर देता है।, en: Anger destroys the mind., composed: true}
+      source: {id: dcs_lookup, where: '161226'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfD.v1
+  lemma: vfD
+  pos: v
+  verb: {root: vfD, gana: 1, prefixes: [], upadesha: vfDu~\, padas: [A]}
+  present: varDate
+  level: 2
+  topics: [nature, change]
+  related: [vfdDi.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vfD.v1#1
+      hi: बढ़ना
+      en: to grow, to increase
+      usage: classical
+      note: {hi: हिंदी "बढ़ना" जैसी ही अकर्मक; "बढ़ाना" के लिए वर्धयति।, en: Like Hindi baṛhnā it takes no object; "to make grow" is vardhayati.}
+      examples:
+        - {sa: bAlaH varDate, hi: बच्चा बढ़ता है।, en: The child grows., composed: true}
+      source: {id: vaidya, where: 'vfD, p. 688'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfD.v1.2
+  lemma: varDay
+  pos: v
+  verb: {root: vfD, gana: 1, prefixes: [], upadesha: vfDu~\, padas: [P], derived: causative}
+  present: varDayati
+  level: 3
+  topics: [nature, change]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vfD.v1.2#1
+      hi: बढ़ाना
+      en: to increase, to make grow
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: dAnam kIrtim varDayati, hi: दान यश बढ़ाता है।, en: Giving increases one's fame., composed: true}
+      source: {id: dcs_lookup, where: '158829'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzi.v5
+  lemma: kzi
+  pos: v
+  verb: {root: kzi, gana: 5, prefixes: [], upadesha: kzi\, padas: [P]}
+  present: kziRoti
+  level: 4
+  topics: [change, death]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kzi.v5#1
+      hi: घटाना, नष्ट करना
+      en: to diminish, to destroy
+      usage: classical
+      source: {id: vaidya, where: 'kzi, p. 220'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kzi.v5#2
+      hi: घटना, क्षीण होना
+      en: to waste away, to decrease
+      usage: classical
+      note: {hi: 'यह अर्थ कर्मवाच्य रूप का है: क्षीयते, "घटता है"।', en: 'This is the sense of the passive form: kṣīyate, "wanes, wastes away".'}
+      examples:
+        - {sa: candraH kfzRapakze kzIyate, hi: चाँद कृष्णपक्ष में घटता है।, en: In the dark fortnight the moon wanes., composed: true}
+      source: {id: vaidya, where: 'kzi, p. 220'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puz.v4
+  lemma: puz
+  pos: v
+  verb: {root: puz, gana: 4, prefixes: [], upadesha: pu\za~, padas: [P]}
+  present: puzyati
+  level: 4
+  topics: [nature, body]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: puz.v4#1
+      hi: पनपना, फलना-फूलना
+      en: to thrive, to flourish
+      usage: classical
+      examples:
+        - {sa: vfkzaH varzAsu puzyati, hi: पेड़ बरसात में पनपता है।, en: The tree thrives in the rains., composed: true}
+      source: {id: vaidya, where: 'puz, p. 446'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Suz.v4
+  lemma: Suz
+  pos: v
+  verb: {root: Suz, gana: 4, prefixes: [], upadesha: Su\za~, padas: [P]}
+  present: Suzyati
+  level: 3
+  topics: [nature]
+  related: [Suzka.adj]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Suz.v4#1
+      hi: सूखना
+      en: to dry up, to become dry
+      usage: classical
+      examples:
+        - {sa: sUryasya tApena jalam Suzyati, hi: सूरज की गर्मी से पानी सूख जाता है।, en: In the heat of the sun the water dries up., composed: true}
+      source: {id: vaidya, where: 'Suz, p. 725'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dah.v1
+  lemma: dah
+  pos: v
+  verb: {root: dah, gana: 1, prefixes: [], upadesha: da\ha~, padas: [P]}
+  present: dahati
+  level: 3
+  topics: [nature]
+  false_friend: {hi: 'हिंदी "जलना" और "जलाना" अलग हैं: दह् = जलाना, ज्वल् = जलना।', en: dah is "to burn something"; jval is "to be burning".}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: dah.v1#1
+      hi: जलाना
+      en: to burn (something)
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: agniH vanam dahati, hi: आग जंगल को जलाती है।, en: Fire burns the forest., composed: true}
+      source: {id: vaidya, where: 'dah, p. 328'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jval.v1
+  lemma: jval
+  pos: v
+  verb: {root: jval, gana: 1, prefixes: [], upadesha: jvala~, padas: [P]}
+  present: jvalati
+  level: 3
+  topics: [nature]
+  related: [jvAlA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: jval.v1#1
+      hi: जलना, धधकना
+      en: to burn, to blaze
+      usage: classical
+      examples:
+        - {sa: agniH jvalati, hi: आग जलती है।, en: The fire is burning., composed: true}
+      source: {id: vaidya, where: 'jval, p. 295'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dIp.v4
+  lemma: dIp
+  pos: v
+  verb: {root: dIp, gana: 4, prefixes: [], upadesha: dIpI~\, padas: [A]}
+  present: dIpyate
+  level: 4
+  topics: [nature, light]
+  related: [dIpa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: dIp.v4#1
+      hi: चमकना, जलना (दीपक)
+      en: to shine, to blaze
+      usage: classical
+      examples:
+        - {sa: dIpaH rAtrO dIpyate, hi: दीपक रात को चमकता है।, en: The lamp shines at night., composed: true}
+      source: {id: vaidya, where: 'dIp, p. 334'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BA.v2
+  lemma: BA
+  pos: v
+  verb: {root: BA, gana: 2, prefixes: [], upadesha: BA\, padas: [P]}
+  present: BAti
+  level: 4
+  topics: [nature, light]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: BA.v2#1
+      hi: चमकना
+      en: to shine
+      usage: classical
+      examples:
+        - {sa: divi sUryaH BAti, hi: आकाश में सूरज चमकता है।, en: The sun shines in the sky., composed: true}
+      source: {id: vaidya, where: 'BA, p. 522'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-BA.v2
+  lemma: viBA
+  pos: v
+  verb: {root: BA, gana: 2, prefixes: [vi], upadesha: BA\, padas: [P]}
+  present: viBAti
+  level: 5
+  topics: [nature, light]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-BA.v2#1
+      hi: चमकना, सुंदर लगना
+      en: to shine, to look beautiful
+      usage: classical
+      examples:
+        - {sa: candraH tArARAm maDye viBAti, hi: चाँद तारों के बीच चमकता है।, en: The moon shines among the stars., composed: true}
+      source: {id: vaidya, where: 'BA, p. 522'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-kAS.v1
+  lemma: prakAS
+  pos: v
+  verb: {root: kAS, gana: 1, prefixes: [pra], upadesha: kASf~\, padas: [A]}
+  present: prakASate
+  level: 3
+  topics: [light]
+  false_friend: {hi: हिंदी "प्रकाशित करना" (छापना) अलग है; क्रिया का पुराना अर्थ चमकना है।, en: Hindi prakāśit karnā means "to publish"; the verb means "to shine".}
+  related: [prakASa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-kAS.v1#1
+      hi: प्रकाशित होना, चमकना, दिखना
+      en: to shine, to become visible
+      usage: classical
+      examples:
+        - {sa: guhAyAm dIpaH prakASate, hi: गुफा में दीपक चमकता है।, en: A lamp shines in the cave., composed: true}
+      source: {id: vaidya, where: 'kAS, p. 187'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SuB.v1
+  lemma: SuB
+  pos: v
+  verb: {root: SuB, gana: 1, prefixes: [], upadesha: SuBa~\, padas: [A]}
+  present: SoBate
+  level: 4
+  topics: [light, virtue]
+  related: [SoBA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: SuB.v1#1
+      hi: शोभा देना, सुंदर लगना
+      en: to look beautiful, to shine, to befit
+      usage: classical
+      cases: {hi: 'जिस बात से शोभा हो, वह तृतीया (रामेण) में।', en: What it is beautiful by is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: naraH vinayena SoBate, hi: मनुष्य विनय से शोभा पाता है।, en: A man is adorned by modesty., composed: true}
+      source: {id: vaidya, where: 'SuB, p. 724'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sPur.v6
+  lemma: sPur
+  pos: v
+  verb: {root: sPur, gana: 6, prefixes: [], upadesha: sPura~, padas: [P]}
+  present: sPurati
+  level: 5
+  topics: [nature, feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sPur.v6#1
+      hi: फड़कना, चमकना
+      en: to quiver, to flash
+      usage: classical
+      examples:
+        - {sa: tasya akzi sPurati, hi: उसकी आँख फड़कती है।, en: His eye twitches., composed: true}
+      source: {id: vaidya, where: 'sPur, p. 815'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfz.v1
+  lemma: vfz
+  pos: v
+  verb: {root: vfz, gana: 1, prefixes: [], upadesha: vfzu~, padas: [P]}
+  present: varzati
+  level: 3
+  topics: [nature]
+  related: [vfzwi.n, varza.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vfz.v1#1
+      hi: बरसना, बरसाना
+      en: to rain, to pour down
+      usage: classical
+      cases: {hi: 'जो बरसे, वह द्वितीया (रामम्) या तृतीया (रामेण) में।', en: What rains down is in the accusative (rāmam) or the instrumental (rāmeṇa).}
+      examples:
+        - {sa: meGaH jalam varzati, hi: बादल पानी बरसाता है।, en: The cloud pours down rain., composed: true}
+      source: {id: vaidya, where: 'vfz, p. 689'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vA.v2
+  lemma: vA
+  pos: v
+  verb: {root: vA, gana: 2, prefixes: [], upadesha: vA\, padas: [P]}
+  present: vAti
+  level: 4
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vA.v2#1
+      hi: बहना, चलना (हवा)
+      en: to blow (of the wind)
+      usage: classical
+      examples:
+        - {sa: SItalaH vAyuH vAti, hi: ठंडी हवा चलती है।, en: A cool wind blows., composed: true}
+      source: {id: vaidya, where: 'vA, p. 649'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sru.v1
+  lemma: sru
+  pos: v
+  verb: {root: sru, gana: 1, prefixes: [], upadesha: sru\, padas: [P]}
+  present: sravati
+  level: 5
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sru.v1#1
+      hi: बहना, रिसना
+      en: to flow, to ooze
+      usage: classical
+      examples:
+        - {sa: vfkzAt rasaH sravati, hi: पेड़ से रस रिसता है।, en: Sap oozes from the tree., composed: true}
+      source: {id: vaidya, where: 'sru, p. 818'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-kas.v1
+  lemma: vikas
+  pos: v
+  verb: {root: kas, gana: 1, prefixes: [vi], upadesha: kasa~, padas: [P]}
+  present: vikasati
+  level: 4
+  topics: [nature]
+  false_friend: {hi: 'हिंदी "विकास" (उन्नति) नहीं, यहाँ पहला अर्थ फूल का खिलना है।', en: 'Hindi vikās "development" comes from here, but the verb first of all means "to bloom".'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-kas.v1#1
+      hi: खिलना
+      en: to bloom, to open (of a flower)
+      usage: classical
+      examples:
+        - {sa: prAtaH kamalam vikasati, hi: सुबह कमल खिलता है।, en: In the morning the lotus opens., composed: true}
+      source: {id: vaidya, where: 'kas, p. 177'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-raYj.v4
+  lemma: anuraYj
+  pos: v
+  verb: {root: raYj, gana: 4, prefixes: [anu], upadesha: ra\nja~^, padas: [A, P]}
+  present: anurajyate
+  level: 4
+  topics: [feelings, color]
+  related: [anurAga.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-raYj.v4#1
+      hi: प्रेम में पड़ना, अनुरक्त होना
+      en: to become attached, to be fond of
+      usage: classical
+      cases: {hi: 'जिसमें मन लगे, वह सप्तमी (रामे) में।', en: The person or thing is in the locative (rāme).}
+      examples:
+        - {sa: prajAH rAjYi anurajyante, hi: प्रजा राजा से प्यार करती है।, en: The people are devoted to their king., composed: true}
+      source: {id: vaidya, where: 'raYj, p. 603'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Gaw.v1
+  lemma: Gaw
+  pos: v
+  verb: {root: Gaw, gana: 1, prefixes: [], upadesha: Gawa~\, padas: [A]}
+  present: Gawate
+  level: 4
+  topics: [being]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Gaw.v1#1
+      hi: होना, ठीक बैठना
+      en: to happen, to be possible, to suit
+      usage: classical
+      examples:
+        - {sa: tava vacanam na Gawate, hi: तुम्हारी बात ठीक नहीं बैठती।, en: What you say does not fit., composed: true}
+      source: {id: vaidya, where: 'Gaw, p. 257'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yuj.v4
+  lemma: yuj
+  pos: v
+  verb: {root: yuj, gana: 4, prefixes: [], upadesha: yu\ja~\, padas: [A]}
+  present: yujyate
+  level: 4
+  topics: [virtue]
+  related: [yukta.adj]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: yuj.v4#1
+      hi: उचित होना, ठीक होना
+      en: to be fitting, to be right
+      usage: classical
+      cases: {hi: 'जिसे उचित हो, वह सप्तमी (रामे) या षष्ठी (रामस्य) में।', en: The person it suits is in the locative (rāme) or the genitive (rāmasya).}
+      examples:
+        - {sa: etat tava na yujyate, hi: यह तुम्हें शोभा नहीं देता।, en: This does not become you., composed: true}
+      source: {id: dcs_lookup, where: '157298'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ava-sTA.v1
+  lemma: avasTA
+  pos: v
+  verb: {root: sTA, gana: 1, prefixes: [ava], upadesha: zWA\, padas: [A]}
+  present: avatizWate
+  level: 5
+  topics: [being]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ava-sTA.v1#1
+      hi: टिकना, ठहरना
+      en: to stay, to remain
+      usage: classical
+      examples:
+        - {sa: manaH ekasmin sTAne na avatizWate, hi: मन एक जगह नहीं टिकता।, en: The mind does not stay in one place., composed: true}
+      source: {id: vaidya, where: 'sTA, p. 807'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aS.v5
+  lemma: aS
+  pos: v
+  verb: {root: aS, gana: 5, prefixes: [], upadesha: aSU~\, padas: [A]}
+  present: aSnute
+  level: 5
+  topics: [knowing, giving]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aS.v5#1
+      hi: पाना, व्याप्त होना
+      en: to obtain, to reach
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: vidyayA amftam aSnute, hi: विद्या से अमरता मिलती है।, en: Through knowledge one attains immortality., composed: false, source: {id: dcs, where: Manusmṛti 12.104}}
+      source: {id: vaidya, where: 'aS, p. 80'}
+      hi_by: sanstok
+      reviewed: false

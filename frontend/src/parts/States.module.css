@@ -1,0 +1,17 @@
+.state { display: grid; justify-items: center; align-content: center; gap: 0.75rem; text-align: center; }
+.card { width: min(100%, 47.75rem); min-height: 26rem; margin: 4rem auto; padding: 3rem 2rem; border: 1px solid var(--card-border); border-radius: 1rem; background: var(--desk); box-shadow: var(--shadow-card); }
+.small { padding: 1.5rem 0.5rem; }
+.icon { display: grid; place-items: center; width: 4.25rem; height: 4.25rem; border-radius: 0.625rem; }
+.small .icon { width: 3rem; height: 3rem; }
+.accent { background: var(--soft); color: var(--accent); }
+.check { background: var(--check-soft); color: var(--check); }
+.rule { width: 8.25rem; }
+.title { font-size: 1.75rem; line-height: 2.625rem; font-weight: 600; }
+.small .title { font-size: 1.125rem; line-height: 1.875rem; }
+.text { max-width: 32rem; color: var(--secondary); }
+.buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1.25rem; }
+.small .buttons { margin-top: 0.25rem; }
+.loading { display: grid; justify-items: start; gap: 0.75rem; min-height: 6rem; padding: 0.5rem 0; }
+.bar { height: 0.75rem; border-radius: 0.375rem; background: linear-gradient(90deg, var(--border) 25%, var(--calm) 50%, var(--border) 75%) 0 0 / 200% 100%; opacity: 0.55; animation: shine 1.6s linear infinite; }
+@keyframes shine { to { background-position: -200% 0; } }
+@media (max-width: 899px) { .card { min-height: 0; margin: 1.5rem auto; padding: 2.25rem 1.25rem; } .title { font-size: 1.5rem; line-height: 2.25rem; } .card .buttons { width: 100%; } .card .buttons > * { flex: 1 1 100%; } }

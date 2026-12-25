@@ -1,0 +1,175 @@
+id: A11
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब एक से अधिक लोग। क्रिया के तीन नए अंत:
+
+        | कौन | क्रिया | अर्थ |
+        |---|---|---|
+        | **वयम्** = हम | **वयं पठामः** | हम पढ़ते हैं |
+        | **यूयम्** = तुम लोग | **यूयं पठथ** | तुम लोग पढ़ते हो |
+        | **ते** = वे | **ते पठन्ति** | वे पढ़ते हैं |
+
+        **ते** पुरुषों के लिए या मिले-जुले समूह के लिए है। केवल स्त्रियाँ हों तो **ताः** = वे (स्त्रियाँ)। क्रिया वही: **ताः पठन्ति**।
+
+        हिन्दी में आदर के लिए एक व्यक्ति को भी "वे" कहते हैं। संस्कृत के सादे लेखन में एक व्यक्ति के लिए एकवचन रखिए: **सः मम शिक्षकः**। आदर का बहुवचन पुस्तकों में मिलता है, पर वह बाद की बात है।
+      en: |
+        Now more than one person. The verb has three new endings:
+
+        | Who | Verb | Meaning |
+        |---|---|---|
+        | **वयम्** = we | **वयं पठामः** | we read |
+        | **यूयम्** = you all | **यूयं पठथ** | you all read |
+        | **ते** = they | **ते पठन्ति** | they read |
+
+        **ते** is for men or a mixed group. For women only, **ताः** = they (women). The verb stays the same: **ताः पठन्ति**.
+
+        Hindi uses "they" for one respected person. In plain Sanskrit keep the singular for one person: **सः मम शिक्षकः**. A plural of respect does exist in books; leave it for later.
+  - kind: explain
+    text:
+      hi: |
+        ### शब्दों का बहुवचन
+
+        | एक | कई | |
+        |---|---|---|
+        | **बालकः** | **बालकाः** | **-ः** की जगह **-आः** |
+        | **बालिका** | **बालिकाः** | आ के बाद **-ः** |
+
+        ध्यान दीजिए: **बालिकाः** में **ः** आते ही वह बहुवचन हो गया। अकेली लड़की **बालिका** है, बिना **ः** के।
+
+        ### नए शब्द
+
+        - **जनः** = व्यक्ति; **जनाः** = लोग
+        - **कृषकः** = किसान
+        - **सैनिकः** = सैनिक
+        - **गजः** = हाथी
+        - **खगः** = पक्षी
+        - **सर्वे** = सब; **सर्वाः** = सब (केवल स्त्रियाँ)
+        - **धावति** = दौड़ता है
+        - **चलति** = चलता है
+        - **नृत्यति** = नाचता है
+      en: |
+        ### The plural of nouns
+
+        | One | Several | |
+        |---|---|---|
+        | **बालकः** | **बालकाः** | **-आः** in place of **-ः** |
+        | **बालिका** | **बालिकाः** | **-ः** after ā |
+
+        Notice that **ः** makes **बालिकाः** a plural. One girl is **बालिका**, without **ः**.
+
+        ### New words
+
+        - **जनः** = person; **जनाः** = people
+        - **कृषकः** = farmer
+        - **सैनिकः** = soldier
+        - **गजः** = elephant
+        - **खगः** = bird
+        - **सर्वे** = all; **सर्वाः** = all (women only)
+        - **धावति** = runs
+        - **चलति** = walks, moves
+        - **नृत्यति** = dances
+  - {kind: example, example: {text: "कृषकाः प्रातः ग्रामं गच्छन्ति।", meaning: {hi: "किसान सुबह गाँव जाते हैं।", en: "The farmers go to the village in the morning."}, composed: true}}
+  - {kind: example, example: {text: "सर्वे जनाः हसन्ति, वयम् अपि हसामः।", meaning: {hi: "सब लोग हँसते हैं, हम भी हँसते हैं।", en: "Everyone laughs, and we laugh too."}, composed: true}}
+  - {kind: example, example: {text: "रम्याः बालिकाः नृत्यन्ति। श्वेताः गजाः चलन्ति।", meaning: {hi: "सुंदर लड़कियाँ नाचती हैं। सफ़ेद हाथी चलते हैं।", en: "Lovely girls dance. White elephants walk."}, composed: true}}
+  - kind: table
+    text: {hi: "एकवचन के तीन अंत आप जानते हैं। उनके सामने बहुवचन रखिए।", en: "You know the three singular endings. Set the plural beside them."}
+    table: {entry: cal.v1, table: lat.P.active, only: {person: [1, 2, 3], number: [1, 3]}}
+  - kind: exercise
+    exercise:
+      id: A11-1
+      kind: match
+      prompt: {hi: "कर्ता को उसकी क्रिया से जोड़िए।", en: "Match the subject with its verb."}
+      options: ["**वयम्**|**धावामः**", "**यूयम्**|**धावथ**", "**ते**|**धावन्ति**", "**त्वम्**|**धावसि**", "**अहम्**|**धावामि**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"मैं\" और \"हम\" दोनों के अंत में \"म\" की ध्वनि है।", en: "The endings for \"I\" and \"we\" both have an m."}]
+      skills: [tense.lat.1.p, tense.lat.2.p, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: A11-2
+      kind: type_form
+      prompt: {hi: "एक से कई: \"खेलता है\" से \"खेलते हैं\"।", en: "From one to many: \"plays\" to \"they play\"."}
+      show: "क्रीडति"
+      answers: ["क्रीडन्ति"]
+      hints: [{hi: "अंत से पहले एक \"न्\" की ध्वनि आ जाती है।", en: "An n slips in before the ending."}]
+      skills: [tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: A11-3
+      kind: type_form
+      prompt: {hi: "\"किसान\" का बहुवचन लिखिए।", en: "Write the plural of \"farmer\"."}
+      show: "कृषकः"
+      answers: ["कृषकाः"]
+      hints: [{hi: "**ः** से पहले वाला स्वर लंबा हो जाता है।", en: "The vowel before **ः** becomes long."}]
+      skills: [case.1.p]
+  - kind: exercise
+    exercise:
+      id: A11-4
+      kind: choose
+      prompt: {hi: "**बालिकाः नृत्यन्ति** में कितनी लड़कियाँ हैं?", en: "How many girls are there in **बालिकाः नृत्यन्ति**?"}
+      options: ["एक · one", "कई · several"]
+      answers: ["1"]
+      hints: [{hi: "शब्द और क्रिया, दोनों के अंत देखिए।", en: "Look at the endings of both the noun and the verb."}]
+      skills: [case.1.p, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: A11-5
+      kind: fill
+      prompt: {hi: "तुम लोग कहाँ जाते हो?", en: "Where are you all going?"}
+      show: "यूयं कुत्र ___?"
+      answers: ["गच्छथ"]
+      hints: [{hi: "इस अंत में \"थ\" है, और उसके बाद कुछ नहीं।", en: "This ending has th, with nothing after it."}]
+      skills: [tense.lat.2.p]
+  - kind: exercise
+    exercise:
+      id: A11-6
+      kind: fix
+      prompt: {hi: "कर्ता कई हैं, क्रिया एक के लिए है। सुधारिए: पक्षी वृक्ष पर बैठते हैं।", en: "There are many birds but the verb speaks of one. Repair: The birds sit in the tree."}
+      show: "खगाः वृक्षे उपविशति।"
+      answers: ["खगाः वृक्षे (उपविशन्ति/तिष्ठन्ति)"]
+      hints: [{hi: "**ते** के साथ कौन-सा अंत आता है?", en: "Which ending goes with **ते**?"}]
+      skills: [agree.verb, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: A11-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "ताः गीतं गायन्ति, सैनिकाः च मार्गे चलन्ति।"
+      answers: ["hi:वे गीत गाती हैं और सैनिक रास्ते पर चलते हैं", "hi:वे गीत गा रही हैं और सैनिक सड़क पर चल रहे हैं", "en:They sing a song and the soldiers walk on the road", "en:They are singing a song and the soldiers are walking on the road"]
+      hints: [{hi: "**ताः** स्त्रियों के लिए है। **च** दूसरे वाक्य को जोड़ता है।", en: "**ताः** refers to women. **च** joins the second sentence."}]
+      skills: [tense.lat.3.p, syntax.particles, case.7.s]
+  - kind: exercise
+    exercise:
+      id: A11-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: हम सब यहाँ रहते हैं।", en: "Build the sentence: We all live here."}
+      options: ["वसामः", "अत्र", "सर्वे", "वयम्"]
+      answers: ["वयं_सर्वे अत्र वसामः"]
+      hints: [{hi: "\"हम सब\" का क्रम हिन्दी जैसा ही है।", en: "\"We all\" keeps the same order as in English."}]
+      skills: ["word:sarva.pron", tense.lat.1.p]
+  - kind: exercise
+    exercise:
+      id: A11-9
+      kind: to_sanskrit
+      prompt: {hi: "लोग बाज़ार जाते हैं।", en: "People go to the market."}
+      answers: ["जनाः आपणं गच्छन्ति"]
+      hints: [{hi: "\"लोग\" बहुवचन है, \"बाज़ार\" एक ही है।", en: "\"People\" is plural; the market is one."}]
+      skills: [case.1.p, tense.lat.3.p, govern.gam]
+  - kind: exercise
+    exercise:
+      id: A11-10
+      kind: to_sanskrit
+      prompt: {hi: "हम पुस्तक पढ़ते हैं, लेकिन वे (पुरुष) नहीं पढ़ते।", en: "We read a book, but they do not."}
+      answers: ["[वयं] पुस्तकं पठामः। (किन्तु/परन्तु)_ते_न_पठन्ति", "[वयं] पुस्तकं पठामः। ते_तु_न_पठन्ति"]
+      hints: [{hi: "दो कर्ता, इसलिए एक ही धातु के दो अलग अंत।", en: "Two subjects, so the same verb with two different endings."}]
+      skills: [tense.lat.1.p, tense.lat.3.p, syntax.negation]
+  - kind: write
+    text:
+      hi: "अपने परिवार, मित्रों या साथ काम करने वालों को सोचिए। आप सब मिलकर क्या करते हैं? और वे क्या करते हैं जो आप नहीं करते?"
+      en: "Think of your family, friends or colleagues. What do you all do together? What do they do that you do not?"
+    exercise:
+      id: A11-11
+      kind: free_write
+      prompt: {hi: "चार वाक्य लिखिए: दो \"हम\" से, दो \"वे\" से।", en: "Write four sentences: two with \"we\", two with \"they\"."}
+      skills: [tense.lat.1.p, tense.lat.3.p, write.day]

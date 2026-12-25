@@ -1,0 +1,11 @@
+.sheet { display: flex; flex-direction: column; min-width: 0; min-height: 43.375rem; padding: 1rem 2.25rem 1.25rem; border: 1px solid var(--card-border); border-radius: 1rem; background: var(--desk); box-shadow: var(--shadow-desk); outline: none; }
+.plain { border-color: var(--border); background: var(--paper); }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 2.75rem; margin-bottom: 1.125rem; }
+.chip { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-width: min(9.625rem, 60%); min-height: 1.875rem; padding: 0.25rem 0.875rem; border-radius: 0.5rem; background: var(--soft); color: var(--accent); font-size: 0.875rem; font-weight: 600; line-height: 1.375rem; }
+.chip span { min-width: 0; }
+.copy { background: var(--soft); color: var(--accent); }
+@media (max-width: 899px) {
+  .sheet { min-height: 39.75rem; margin-inline: -0.25rem; padding: 1rem 1.25rem 1.25rem; }
+  .chip { min-height: 2.75rem; }
+  .top { margin-bottom: 0.875rem; }
+}

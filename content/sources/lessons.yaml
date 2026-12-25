@@ -1,0 +1,31 @@
+# What the lessons of stages A and B and the placement check rest on, beside the project's notes in docs/research_notes.
+# Their sentences were written for sanstok and are marked `composed: true`. The one quotation is the verse in placement.yaml.
+# "cited only": evidence for a fact; no wording is copied.
+hitopadesa:
+  label: "Nārāyaṇa, Hitopadeśa"
+  url: "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Hitopadeśa"
+  licence: "text in the public domain; Digital Corpus of Sanskrit, CC BY 4.0"
+kashika:
+  label: Kāśikāvṛtti of Jayāditya and Vāmana, by sūtra number
+  url: https://raw.githubusercontent.com/ashtadhyayi-com/data/master/sutraani/kashika.txt
+  licence: ancient text; read on ashtadhyayi.com (free to use with credit)
+whitney:
+  label: W. D. Whitney, Sanskrit Grammar, 2nd edition, 1889, by section
+  url: https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)
+  licence: out of copyright
+macdonell:
+  label: A. A. Macdonell, A Sanskrit Grammar for Students, by section
+  url: https://archive.org/details/sanskritgrammarf014425mbp
+  licence: cited only
+kale:
+  label: M. R. Kale, A Higher Sanskrit Grammar, by section
+  url: https://archive.org/details/HigherSanskritGrammarKale7thEdition
+  licence: cited only
+ncert-clock:
+  label: "NCERT, Sanskrit textbook for class 10, chapter 10: how the hours are named (lesson B19)"
+  url: http://ncert.nic.in/textbook/pdf/jsab110.pdf
+  licence: cited only
+vyavahara-sahasri:
+  label: "Vyavahārasāhasrī: set phrases of greeting and courtesy (lessons A07 and B24)"
+  url: https://sanskritdocuments.org/doc_z_misc_major_works/daily.html
+  licence: cited only; modern book, short set phrases

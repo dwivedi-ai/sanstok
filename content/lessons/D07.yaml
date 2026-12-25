@@ -1,0 +1,228 @@
+id: D07
+steps:
+  - kind: explain
+    text:
+      hi: |
+        समास बनाना आसान है, इसलिए रुकना सीखना पड़ता है। लंबा समास विद्वत्ता जैसा दिखता है, पर पढ़ने वाले को पहेली देता है।
+
+        - **स्पष्टः** = साफ़, **क्लिष्टः** = उलझा हुआ, कठिन
+        - **विशेष्यम्** = जिसकी बात हो रही है, **विशेषणम्** = जो उसके बारे में कुछ बताए
+        - **प्रतीतिः** = समझ में आना, प्रतीति
+
+        ### इतना याद रखिए
+
+        1. दो शब्दों का समास खुलकर बनाइए। तीन का तब, जब दो पहले से जाना-पहचाना जोड़ हों: **राजपुत्रकथा**। चार हों तो तोड़ दीजिए।
+        2. जो समास दो तरह से खुल सके, उसे मत जोड़िए।
+        3. वाक्य की नई, ज़रूरी बात समास के भीतर मत छिपाइए।
+
+        ये सीमाएँ हमारी सलाह हैं, व्याकरण का नियम नहीं।
+      en: |
+        Making compounds is easy, so the thing to learn is when to stop. A long compound looks learned, but it hands the reader a riddle.
+
+        - **स्पष्टः** = clear, **क्लिष्टः** = tangled, hard
+        - **विशेष्यम्** = the thing spoken of, **विशेषणम्** = what tells something about it
+        - **प्रतीतिः** = coming to be understood
+
+        ### Remember this much
+
+        1. Join two words freely. Join three when two of them are already a familiar pair: **राजपुत्रकथा**. At four, break it up.
+        2. If a compound can be opened in two ways, do not make it.
+        3. Never hide the new and important point of a sentence inside a compound.
+
+        These limits are our advice, not a rule of grammar.
+  - kind: explain
+    text:
+      hi: |
+        ### नियम यहाँ है: बाहर का विशेषण
+
+        “बूढ़े राजा का बेटा” लिखना है।
+
+        - **वृद्धस्य राज्ञः पुत्रः**: साफ़।
+        - ~~वृद्धस्य राजपुत्रः~~: अशुद्ध। **राज-** समास के भीतर जा चुका है, अब बाहर का **वृद्धस्य** उससे नहीं जुड़ सकता।
+
+        पिछला शब्द मुख्य है, इसलिए उसका विशेषण बाहर रह सकता है: **वृद्धः राजपुत्रः** = राजा का बूढ़ा बेटा।
+
+        रिश्ते के शब्द छूट पाते हैं, क्योंकि “गुरु” कहते ही प्रश्न उठता है, किसका: **रामस्य गुरुकुलम्** = राम के गुरु का घर, ठीक है। (**कुलम्** = घर, कुल)
+
+        ### नई बात बाहर
+
+        “उसका पिता बहुत विद्वान् है, यह सब जानते हैं।” यहाँ ख़बर विद्वत्ता है।
+
+        - कमज़ोर: **तस्य विद्वत्पितरं सर्वे जानन्ति।**
+        - साफ़: **तस्य पिता विद्वान् इति सर्वे जानन्ति।**
+      en: |
+        ### Here there is a rule: the modifier outside
+
+        You want to write “the old king's son”.
+
+        - **वृद्धस्य राज्ञः पुत्रः**: clear.
+        - ~~वृद्धस्य राजपुत्रः~~: wrong. **राज-** has gone inside the compound, and **वृद्धस्य** outside can no longer reach it.
+
+        The last word is the main one, so its own adjective may stand outside: **वृद्धः राजपुत्रः** = the king's old son.
+
+        Words of relationship are let off, because “teacher” at once raises the question whose: **रामस्य गुरुकुलम्** = the house of Rāma's teacher, is good. (**कुलम्** = house, family)
+
+        ### Keep the news outside
+
+        “His father is a man of learning, as everyone knows.” The news here is the learning.
+
+        - Weak: **तस्य विद्वत्पितरं सर्वे जानन्ति।**
+        - Clear: **तस्य पिता विद्वान् इति सर्वे जानन्ति।**
+  - kind: read
+    text:
+      hi: |
+        आठवीं सदी के आचार्य वामन इसे **चूर्णम्** कहते हैं: गद्य, जिसके पद लंबे समास में नहीं बँधे। (**चूर्णम्** = चूरा, पाउडर; **अभ्यासः** = बार-बार करना; **कौशलम्** = कुशलता; **आवहति** = लाता है; **सकृत्** = एक बार; **निपातः** = गिरना; **-मात्रम्** = केवल; **उदबिन्दुः** = पानी की बूँद; **ग्रावा** = पत्थर; **निम्नता** = गड्ढा; **आदधाति** = बनाती है)
+
+        एक सच, फिर एक चित्र। दूसरा वाक्य पहले को सिद्ध कर देता है। समास केवल दो हैं, और दोनों छोटे।
+      en: |
+        Vāmana, a critic of the eighth century, calls this **चूर्णम्**: prose whose words are not bound up in long compounds. (**चूर्णम्** = powder; **अभ्यासः** = doing again and again; **कौशलम्** = skill; **आवहति** = brings; **सकृत्** = once; **निपातः** = falling; **-मात्रम्** = mere; **उदबिन्दुः** = a drop of water; **ग्रावा** = stone; **निम्नता** = a hollow; **आदधाति** = makes)
+
+        One truth, then one picture. The second sentence proves the first. There are only two compounds, and both are short.
+    example:
+      text: "अभ्यासो हि कर्मणां कौशलमावहति। न हि सकृन्निपातमात्रेणोदबिन्दुरपि ग्रावणि निम्नतामादधाति।"
+      meaning: {hi: "अभ्यास ही कामों में कुशलता लाता है। पानी की बूँद भी एक बार गिरने भर से पत्थर में गड्ढा नहीं बनाती।", en: "It is practice that brings skill in what we do. Even a drop of water makes no hollow in a stone by falling only once."}
+      source: {id: vamana, where: "1.3.24"}
+  - kind: explain
+    text:
+      hi: |
+        अगले ही सूत्र में वामन उलटी शैली का नमूना देते हैं, शेर के मुँह का वर्णन। यह एक ही शब्द है। समझने की कोशिश मत कीजिए, केवल इसकी लंबाई देखिए:
+
+        “कुलिशशिखरखरनखरप्रचयप्रचण्डचपेटापाटितमत्तमातङ्गकुम्भस्थलगलन्मदच्छटाच्छुरितचारुकेसरभारभासुरमुखे”
+
+        ऐसा गद्य युद्ध और दरबार के वर्णन के लिए रचा जाता था, और रचने वाले इसमें निपुण थे। अपने विचार और अपने पत्र आप चूर्ण में लिखिए।
+      en: |
+        In the very next rule Vāmana gives a sample of the opposite style, on the face of a lion. It is a single word. Do not try to understand it; just look at its length:
+
+        “कुलिशशिखरखरनखरप्रचयप्रचण्डचपेटापाटितमत्तमातङ्गकुम्भस्थलगलन्मदच्छटाच्छुरितचारुकेसरभारभासुरमुखे”
+
+        Prose like this was made for battles and royal courts, by people who were masters of it. Write your thoughts and your letters in the powder style.
+  - kind: exercise
+    exercise:
+      id: D07-1
+      kind: match
+      prompt: {hi: "समास को उसके खुले रूप से जोड़िए।", en: "Match each compound with its opened form."}
+      options: ["**ग्रामजनाः**|**ग्रामस्य जनाः**", "**मधुरफलम्**|**मधुरं फलम्**", "**सुखदुःखे**|**सुखं च दुःखं च**", "**विशालनेत्रा**|**विशाले नेत्रे यस्याः सा**", "**अभयम्**|**भयस्य अभावः**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "पूछिए: किसका, कैसा, और क्या, या जिसका?", en: "Ask of each: whose, what kind, what and what, or “the one whose”?"}]
+      skills: [compound.choice, compound.dvandva, compound.bahuvrihi]
+  - kind: exercise
+    exercise:
+      id: D07-2
+      kind: choose
+      prompt: {hi: "“बूढ़े राजा का बेटा” शुद्ध रूप में चुनिए।", en: "Choose the correct way to say “the old king's son”."}
+      options: ["**वृद्धस्य राजपुत्रः**", "**वृद्धः राजपुत्रः**", "**वृद्धस्य राज्ञः पुत्रः**"]
+      answers: ["2"]
+      hints: [{hi: "बूढ़ा कौन है? उसका शब्द अपने विशेषण के साथ खुला खड़ा रहे।", en: "Who is old? That word must stand free, beside its adjective."}]
+      explain: {hi: "**वृद्धः राजपुत्रः** शुद्ध है, पर वहाँ बेटा बूढ़ा है।", en: "**वृद्धः राजपुत्रः** is correct Sanskrit, but there it is the son who is old."}
+      skills: [compound.choice]
+  - kind: exercise
+    exercise:
+      id: D07-3
+      kind: type_form
+      prompt: {hi: "समास खोलिए।", en: "Open out the compound."}
+      show: "नदीतीरे"
+      answers: ["नद्याः तीरे"]
+      hints: [{hi: "किसके किनारे पर? पहला शब्द षष्ठी में।", en: "On the bank of what? Put the first word in the genitive."}]
+      skills: [compound.tatpurusha, stem.ii-f]
+  - kind: exercise
+    exercise:
+      id: D07-4
+      kind: type_form
+      prompt: {hi: "अब जोड़िए। अर्थ वही रहे।", en: "Now join them, keeping the meaning."}
+      show: "जनानां हितम्"
+      answers: ["जनहितम्"]
+      hints: [{hi: "षष्ठी का अंत हटाइए; मूल रूप **जन-** है।", en: "Take the genitive ending away; the stem is **जन-**."}]
+      skills: [compound.tatpurusha]
+  - kind: exercise
+    exercise:
+      id: D07-5
+      kind: fix
+      prompt: {hi: "बाहर का विशेषण भीतर के शब्द तक नहीं पहुँचता। सुधारिए: मैं प्रिय मित्र के घर जाता/जाती हूँ।", en: "The adjective outside cannot reach the word inside. Repair: I go to the house of a dear friend."}
+      show: "अहं प्रियस्य मित्रगृहं गच्छामि।"
+      answers: ["अहं प्रियस्य_मित्रस्य_गृहं गच्छामि", "अहं प्रियमित्रस्य_गृहं गच्छामि"]
+      hints: [{hi: "**मित्र-** को समास से बाहर निकालिए और उसकी विभक्ति लौटाइए।", en: "Take **मित्र-** out of the compound and give it back its ending."}]
+      explain: {hi: "**प्रियमित्रस्य गृहम्** भी ठीक है: अब विशेषण अपने शब्द के साथ भीतर है।", en: "**प्रियमित्रस्य गृहम्** is fine too: now the adjective is inside with its own word."}
+      skills: [compound.choice, case.6.s]
+  - kind: exercise
+    exercise:
+      id: D07-6
+      kind: fix
+      prompt: {hi: "एक लंबा समास है। उसे दो या तीन पदों में खोल दीजिए: बच्चे नदी के किनारे पेड़ की छाया में बैठते हैं।", en: "Here is one long compound. Open it into two or three words: The children sit on the river bank in the shade of a tree."}
+      show: "बालकाः नदीतीरवृक्षच्छायायाम् उपविशन्ति।"
+      answers: ["बालकाः (नदीतीरे/नद्याः_तीरे) (वृक्षस्य_छायायाम्/वृक्षच्छायायाम्) उपविशन्ति"]
+      hints: [{hi: "दो जगहें हैं: कहाँ, और वहाँ भी किस चीज़ में। दोनों को अपनी सप्तमी दीजिए।", en: "There are two places: where, and in what. Give each its own locative."}]
+      skills: [compound.choice, style.clarity, case.7.s]
+  - kind: exercise
+    exercise:
+      id: D07-7
+      kind: choose
+      prompt: {hi: "ख़बर यह है कि कवि अंधा था। कौन-सा वाक्य यह ख़बर सामने रखता है? (**अन्धः** = अंधा)", en: "The news is that the poet was blind. Which sentence puts that news in front of us? (**अन्धः** = blind)"}
+      options: ["**अन्धकविः सभायां काव्यम् अपठत्।**", "**सः कविः अन्धः आसीत्। तथापि सभायां काव्यम् अपठत्।**", "**सभायाम् अन्धकवेः काव्यम् आसीत्।**"]
+      answers: ["1"]
+      hints: [{hi: "देखिए कि “अंधा” किस वाक्य में विधेय है, यानी उसके बारे में कहा गया है।", en: "Look for the sentence in which “blind” is what is being said, not a label."}]
+      explain: {hi: "बाकी वाक्य अशुद्ध नहीं हैं। उनमें अंधापन बस पहचान बनकर निकल जाता है। **सभायाम्** = सभा में।", en: "The others are not wrong; there the blindness slips by as a mere label. **सभायाम्** = in the assembly."}
+      skills: [compound.choice, style.clarity]
+  - kind: exercise
+    exercise:
+      id: D07-8
+      kind: fill
+      prompt: {hi: "लंबे समास से अर्थ उलझ जाता है, छोटे से साफ़ होता है।", en: "A long compound tangles the sense; a short one makes it clear."}
+      show: "दीर्घेण समासेन अर्थः क्लिष्टः भवति, लघुना तु ___।"
+      answers: ["स्पष्टः"]
+      hints: [{hi: "**क्लिष्टः** का उलटा, उसी लिंग और वचन में।", en: "The opposite of **क्लिष्टः**, in the same gender and number."}]
+      skills: ["word:spazwa.adj", "word:klizwa.adj", stem.u-m]
+  - kind: exercise
+    exercise:
+      id: D07-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: छोटे वाक्यों से अर्थ की प्रतीति जल्दी होती है।", en: "Build the sentence: From short sentences the meaning is quickly grasped."}
+      options: ["भवति", "वाक्यैः", "प्रतीतिः", "लघुभिः", "शीघ्रम्", "अर्थस्य"]
+      answers: ["लघुभिः_वाक्यैः अर्थस्य_प्रतीतिः शीघ्रं भवति", "लघुभिः_वाक्यैः शीघ्रम् अर्थस्य_प्रतीतिः भवति"]
+      hints: [{hi: "किससे, किसकी प्रतीति, कैसे, और अंत में क्रिया।", en: "By what, the grasping of what, how, and the verb at the end."}]
+      skills: ["word:pratIti.n", syntax.order, stem.u-n]
+  - kind: exercise
+    exercise:
+      id: D07-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "यः स्पष्टं लिखति तस्य वचनं चिरं तिष्ठति।"
+      answers: ["hi:जो साफ़ लिखता है उसकी बात देर तक टिकती है", "hi:जो स्पष्ट लिखता है, उसका वचन लंबे समय तक रहता है", "en:The words of one who writes clearly last a long time", "en:Whoever writes clearly, their words stay long"]
+      hints: [{hi: "**स्पष्टम्** यहाँ क्रिया का विशेषण है: कैसे लिखता है? **चिरम्** = देर तक।", en: "**स्पष्टम्** here says how the person writes. **चिरम्** = for a long time."}]
+      skills: [syntax.relative, "word:spazwa.adj"]
+  - kind: exercise
+    exercise:
+      id: D07-11
+      kind: to_sanskrit
+      prompt: {hi: "यहाँ विशेषण स्पष्ट नहीं है।", en: "The adjective is not clear here."}
+      answers: ["अत्र विशेषणं स्पष्टं न (अस्ति/वर्तते/भवति)", "अत्र विशेषणं न स्पष्टम् [अस्ति]"]
+      hints: [{hi: "**विशेषणम्** नपुंसक है।", en: "**विशेषणम्** is neuter."}]
+      skills: ["word:viSezaRa.n", "word:spazwa.adj", syntax.negation]
+  - kind: exercise
+    exercise:
+      id: D07-12
+      kind: to_sanskrit
+      prompt: {hi: "समास के बिना लिखिए: मैंने अपने गुरु की पुरानी पुस्तक पढ़ी। (**पुरातनः** = पुराना)", en: "Write without a compound: I read my teacher's old book. (**पुरातनः** = old)"}
+      answers: ["अहं [मम/स्वस्य/निजस्य/आत्मनः] गुरोः पुरातनं पुस्तकम् अपठम्", "अहं [मम/स्वस्य/निजस्य/आत्मनः] गुरोः पुरातनं पुस्तकं (पठितवान्/पठितवती) [अस्मि]", "मया [मम/स्वस्य/निजस्य/आत्मनः] गुरोः पुरातनं पुस्तकं पठितम्"]
+      hints: [{hi: "गुरु षष्ठी में; “पुराना” पुस्तक का विशेषण है।", en: "The teacher in the genitive; “old” belongs to the book."}]
+      skills: [case.6.s, stem.u-m, agree.adj]
+  - kind: write
+    text:
+      hi: |
+        एक जगह का वर्णन लिखिए जहाँ आप लौटना चाहते हैं। वामन के नमूने की तरह: पहले एक सीधा सच, फिर वह चित्र जो उसे सिद्ध करे।
+
+        फिर जाँचिए:
+        - हर वाक्य में एक से अधिक समास तो नहीं? कोई समास तीन शब्दों से लंबा तो नहीं?
+        - किसी समास के पहले शब्द का विशेषण बाहर तो नहीं छूट गया?
+        - हर वाक्य की नई बात किस शब्द में है? वह खुला खड़ा है?
+      en: |
+        Describe a place you want to return to. Do as Vāmana's sample does: first a plain truth, then the picture that proves it.
+
+        Then check:
+        - No more than one compound in a sentence? None longer than three words?
+        - Has the first word of any compound left its adjective outside?
+        - Which word holds the news in each sentence? Does it stand free?
+    exercise:
+      id: D07-13
+      kind: free_write
+      prompt: {hi: "एक जगह, आठ वाक्यों में, छोटे समासों के साथ।", en: "One place, in eight sentences, with short compounds."}
+      skills: [compound.choice, style.clarity]

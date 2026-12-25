@@ -1,0 +1,59 @@
+title: {hi: "भाषण", en: "Speech"}
+what:
+  hi: "सुनने वालों के लिए, जो पन्ना पलटकर पीछे नहीं देख सकते। इसलिए छोटे वाक्य और दोहराव काम आते हैं।"
+  en: "For listeners, who cannot turn back a page. So short sentences and repetition help."
+parts:
+  - id: address
+    title: {hi: "संबोधन", en: "Address"}
+    what:
+      hi: "जो सामने बैठे हैं, उन्हें पुकारिए। सबसे पहले सबसे आदरणीय को, फिर बाकी सबको।"
+      en: "Speak to those in front of you, the most honoured first and then everyone."
+    questions:
+      - {hi: "सामने कौन बैठे हैं?", en: "Who is in front of you?"}
+      - {hi: "किसे धन्यवाद देना है?", en: "Whom should you thank?"}
+  - id: one-matter
+    title: {hi: "एक ही विषय", en: "One matter only"}
+    what:
+      hi: "साफ़ कहिए कि आज किस एक बात पर बोलेंगे।"
+      en: "Say plainly which single matter you will speak about."
+    questions:
+      - {hi: "घर जाकर वे कौन-सी एक बात दोहराएँ?", en: "What one thing should they repeat at home?"}
+  - id: examples
+    title: {hi: "उदाहरण और जानी हुई पंक्तियाँ", en: "Examples and lines they know"}
+    what:
+      hi: "हर बात के साथ एक दृश्य या कोई जानी-पहचानी पंक्ति दीजिए।"
+      en: "Give each point a picture or a line they already know."
+    questions:
+      - {hi: "कौन-सी छोटी कहानी इस बात को दिखाती है?", en: "Which short story shows this point?"}
+      - {hi: "कौन-सी पंक्ति वे आपके साथ बोल सकते हैं?", en: "Which line could they say along with you?"}
+  - id: call
+    title: {hi: "आग्रह और समाप्ति", en: "Call and close"}
+    what:
+      hi: "बताइए कि वे क्या करें, फिर साफ़ शब्दों में समाप्त कीजिए।"
+      en: "Say what they should do, then end clearly."
+    questions:
+      - {hi: "वे कल से क्या करें?", en: "What should they do from tomorrow?"}
+      - {hi: "अंतिम वाक्य क्या है? उसे ज़ोर से पढ़कर देखिए।", en: "What is your last sentence? Read it aloud."}
+tips:
+  - {hi: "पूरा भाषण ज़ोर से पढ़िए। जहाँ साँस टूटे, वहाँ वाक्य छोटा कीजिए।", en: "Read the whole speech aloud. Where you run out of breath, shorten the sentence."}
+  - hi: "तैत्तिरीय उपनिषद् का उपदेश देखिए: बहुत छोटे, एक जैसे वाक्य, फिर सलाह, फिर साफ़ समाप्ति।"
+    en: "Look at the address in the Taittirīya Upaniṣad: very short parallel sentences, then advice, then a clear close."
+formulas:
+  - part: address
+    text: "महानुभावाः !"
+    meaning: {hi: "हे सम्मानित जनो!", en: "Honoured people!"}
+    source: {id: kota-address}
+  - part: examples
+    text: "सत्यं वद । धर्मं चर ।"
+    meaning: {hi: "सच बोलो। धर्म पर चलो।", en: "Speak the truth. Practise dharma."}
+    note:
+      hi: "दो-दो शब्दों के एक जैसे वाक्य। सुनते ही याद हो जाते हैं।"
+      en: "Parallel sentences of two words each, remembered as soon as they are heard."
+    source: {id: taittiriya, where: "1.11"}
+  - part: call
+    text: "एष आदेशः । एष उपदेशः ।"
+    meaning: {hi: "यही आदेश है। यही उपदेश है।", en: "This is the command. This is the teaching."}
+    source: {id: taittiriya, where: "1.11"}
+sources:
+  - {id: taittiriya, where: "1.11"}
+  - {id: kota-address}

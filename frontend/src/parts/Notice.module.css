@@ -1,0 +1,9 @@
+.notice { display: flex; gap: 0.875rem; min-width: 0; padding: 0.875rem 1.125rem; border-radius: 0.625rem; }
+.titled { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+.title { display: flex; gap: 0.625rem; font-weight: 650; }
+.icon { margin-top: 0.1875rem; }
+.inside { display: grid; grid-template-columns: minmax(0, 1fr); flex: 1; gap: 0.75rem; min-width: 0; color: var(--ink); }
+.good { background: var(--good-soft); color: var(--good); }
+.check { background: var(--check-soft); color: var(--check); }
+.error { background: var(--error-soft); color: var(--error); }
+.calm { background: var(--calm); color: var(--accent); }

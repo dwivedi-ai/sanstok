@@ -1,0 +1,296 @@
+id: C24
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "इक्कीस, बाईस, तेईस" में इकाई पहले आती है, दहाई बाद में। संस्कृत में भी यही क्रम है, और हिन्दी की गिनती वहीं से घिसकर बनी है: **पञ्चविंशतिः** से "पच्चीस"।
+
+        ग्यारह से उन्नीस **दश** जैसे चलते हैं, लिंग से नहीं बदलते: **षोडश बालकाः**, **षोडश लताः**।
+
+        | | | | |
+        |---|---|---|---|
+        | ११ | **एकादश** | १६ | **षोडश** |
+        | १२ | **द्वादश** | १७ | **सप्तदश** |
+        | १३ | **त्रयोदश** | १८ | **अष्टादश** |
+        | १४ | **चतुर्दश** | १९ | **नवदश** |
+        | १५ | **पञ्चदश** | | |
+
+        दहाइयाँ:
+
+        | | | | |
+        |---|---|---|---|
+        | २० | **विंशतिः** | ६० | **षष्टिः** |
+        | ३० | **त्रिंशत्** | ७० | **सप्ततिः** |
+        | ४० | **चत्वारिंशत्** | ८० | **अशीतिः** |
+        | ५० | **पञ्चाशत्** | ९० | **नवतिः** |
+        | १०० | **शतम्** | १००० | **सहस्रम्** |
+
+        बीच की संख्याओं में दहाई के आगे इकाई जोड़िए:
+
+        | | | | |
+        |---|---|---|---|
+        | २१ | **एकविंशतिः** | २६ | **षड्विंशतिः** |
+        | २२ | **द्वाविंशतिः** | २७ | **सप्तविंशतिः** |
+        | २३ | **त्रयोविंशतिः** | २८ | **अष्टाविंशतिः** |
+        | २४ | **चतुर्विंशतिः** | २९ | **नवविंशतिः** |
+        | २५ | **पञ्चविंशतिः** | ३५ | **पञ्चत्रिंशत्** |
+
+        दो, तीन और आठ यहाँ **द्वा-**, **त्रयो-**, **अष्टा-** बन जाते हैं। ३२ में भी: **द्वात्रिंशत्** = बत्तीस। (४२ से आगे ये प्रायः दो ढंग से लिखे मिलते हैं।)
+
+        एक बात नई है। बीस और उससे आगे की संख्या स्वयं एकवचन की संज्ञा है: "एक बीसी", "एक सैकड़ा"। इसलिए वह बहुवचन में नहीं जाती, चाहे चीज़ें बहुत हों:
+
+        **विंशतिः छात्राः** या **छात्राणां विंशतिः** = बीस छात्र
+        **शतं जनाः** या **जनानां शतम्** = सौ लोग
+      en: |
+        In Hindi numbers the unit comes before the ten: "one-twenty, two-twenty". Sanskrit has the same order, like the old English "four-and-twenty".
+
+        Eleven to nineteen behave like **दश** and do not change with gender: **षोडश बालकाः**, **षोडश लताः**.
+
+        | | | | |
+        |---|---|---|---|
+        | 11 | **एकादश** | 16 | **षोडश** |
+        | 12 | **द्वादश** | 17 | **सप्तदश** |
+        | 13 | **त्रयोदश** | 18 | **अष्टादश** |
+        | 14 | **चतुर्दश** | 19 | **नवदश** |
+        | 15 | **पञ्चदश** | | |
+
+        The tens:
+
+        | | | | |
+        |---|---|---|---|
+        | 20 | **विंशतिः** | 60 | **षष्टिः** |
+        | 30 | **त्रिंशत्** | 70 | **सप्ततिः** |
+        | 40 | **चत्वारिंशत्** | 80 | **अशीतिः** |
+        | 50 | **पञ्चाशत्** | 90 | **नवतिः** |
+        | 100 | **शतम्** | 1000 | **सहस्रम्** |
+
+        For the numbers in between, put the unit in front of the ten:
+
+        | | | | |
+        |---|---|---|---|
+        | 21 | **एकविंशतिः** | 26 | **षड्विंशतिः** |
+        | 22 | **द्वाविंशतिः** | 27 | **सप्तविंशतिः** |
+        | 23 | **त्रयोविंशतिः** | 28 | **अष्टाविंशतिः** |
+        | 24 | **चतुर्विंशतिः** | 29 | **नवविंशतिः** |
+        | 25 | **पञ्चविंशतिः** | 35 | **पञ्चत्रिंशत्** |
+
+        Two, three and eight turn into **द्वा-**, **त्रयो-**, **अष्टा-** here. So too in 32: **द्वात्रिंशत्** = thirty-two. (From 42 on, most of these are found written in two ways.)
+
+        One thing is new. From twenty on, the number is itself a singular noun, like "a score" or "a hundred". So it does not go into the plural, however many things there are:
+
+        **विंशतिः छात्राः** or **छात्राणां विंशतिः** = twenty students
+        **शतं जनाः** or **जनानां शतम्** = a hundred people
+  - kind: explain
+    text:
+      hi: |
+        ### पहला, दूसरा, तीसरा
+        **प्रथमः**, **द्वितीयः**, **तृतीयः**, **चतुर्थः**, **पञ्चमः**, **षष्ठः**, **सप्तमः**, **अष्टमः**, **नवमः**, **दशमः**। स्त्रीलिंग में **प्रथमा**, **द्वितीया**, **तृतीया**, और फिर **चतुर्थी**, **पञ्चमी**...
+
+        ग्यारह के आगे **एकादशः**, **पञ्चदशः**; बीस के आगे **विंशः** या **विंशतितमः**।
+
+        ### तारीख और वर्ष
+        महीना षष्ठी में, दिन सप्तमी में:
+
+        **मई-मासस्य पञ्चमे दिनाङ्के** = पाँच मई को
+        **२०२४ तमे वर्षे** = सन् २०२४ में
+
+        यह आज के लेखन का ढंग है; पुरानी किताबें तिथि और पक्ष से दिन बताती हैं।
+
+        ### उम्र
+        संख्या के साथ **-वर्षः** या **-वर्षीयः** जोड़िए:
+
+        - **सः षोडशवर्षः**, **षोडशवर्षीयः** = वह सोलह साल का है
+        - **सा षोडशवर्षा**, **षोडशवर्षीया** = वह सोलह साल की है
+
+        **-वर्षः** पुराना रूप है, **-वर्षीयः** आज का।
+
+        "तीन साल पहले" = **त्रिभ्यः वर्षेभ्यः पूर्वम्**। पंचमी, क्योंकि वहाँ से गिन रहे हैं।
+
+        ### शब्द
+        - **दिनाङ्कः** = तारीख
+        - **मूल्यम्** = दाम
+        - **रूप्यकम्** = रुपया
+        - **अर्धम्** = आधा
+      en: |
+        ### First, second, third
+        **प्रथमः**, **द्वितीयः**, **तृतीयः**, **चतुर्थः**, **पञ्चमः**, **षष्ठः**, **सप्तमः**, **अष्टमः**, **नवमः**, **दशमः**. In the feminine **प्रथमा**, **द्वितीया**, **तृतीया**, and from there on **चतुर्थी**, **पञ्चमी**...
+
+        After ten, **एकादशः**, **पञ्चदशः**; from twenty, **विंशः** or **विंशतितमः**.
+
+        ### Dates and years
+        The month is in the genitive, the day in the locative:
+
+        **मई-मासस्य पञ्चमे दिनाङ्के** = on the fifth of May
+        **२०२४ तमे वर्षे** = in the year 2024
+
+        This is how people write today; old books count days by the moon.
+
+        ### Age
+        Add **-वर्षः** or **-वर्षीयः** to the number:
+
+        - **सः षोडशवर्षः**, **षोडशवर्षीयः** = he is sixteen
+        - **सा षोडशवर्षा**, **षोडशवर्षीया** = she is sixteen
+
+        **-वर्षः** is the old form, **-वर्षीयः** the modern one.
+
+        "Three years ago" = **त्रिभ्यः वर्षेभ्यः पूर्वम्**. The ablative, because that is where the counting starts.
+
+        ### Words
+        - **दिनाङ्कः** = date
+        - **मूल्यम्** = price
+        - **रूप्यकम्** = rupee
+        - **अर्धम्** = half
+  - {kind: rule, rule: num.agree}
+  - kind: read
+    text:
+      hi: |
+        **सहस्रं पुस्तकानि** में संख्या एकवचन है, पुस्तकें बहुवचन। **अर्धरूप्यकम्** समास है: आधा रुपया। (**लब्धानि** = पाए गए)
+      en: |
+        In **सहस्रं पुस्तकानि** the number is singular and the books are plural. **अर्धरूप्यकम्** is a compound: half a rupee. (**लब्धानि** = gained)
+    example:
+      text: "मम पितामहः अशीतिवर्षीयः अस्ति। सः मई-मासस्य प्रथमे दिनाङ्के अजायत। तस्य गृहे सहस्रं पुस्तकानि सन्ति। प्रथमं पुस्तकं सः दशमे वर्षे अक्रीणात्। तस्य मूल्यम् अर्धरूप्यकम् आसीत्। सः वदति, \"अर्धरूप्यकेण मया सहस्रं मित्राणि लब्धानि।\""
+      meaning: {hi: "मेरे दादाजी अस्सी साल के हैं। वे पहली मई को जन्मे। उनके घर में हज़ार पुस्तकें हैं। पहली पुस्तक उन्होंने दसवें साल में ख़रीदी। उसका दाम आधा रुपया था। वे कहते हैं, \"आधे रुपये से मुझे हज़ार मित्र मिले।\"", en: "My grandfather is eighty years old. He was born on the first of May. There are a thousand books in his house. He bought the first one in his tenth year. It cost half a rupee. He says, \"With half a rupee I gained a thousand friends.\""}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        तीन हज़ार साल पुरानी यह प्रार्थना आप पूरी पढ़ सकते हैं। **शतम्** एकवचन, **शरदः** बहुवचन द्वितीया में; **पश्येम** और **जीवेम** इच्छा बताते हैं।
+      en: |
+        This prayer is some three thousand years old, and you can read all of it. **शतम्** is singular, **शरदः** is accusative plural; **पश्येम** and **जीवेम** express a wish.
+    example:
+      text: "पश्येम शरदः शतं जीवेम शरदः शतम्।"
+      meaning: {hi: "हम सौ शरद देखें, हम सौ शरद जिएँ।", en: "May we see a hundred autumns, may we live a hundred autumns."}
+      source: {id: dcs, where: "Ṛgveda 7.66.16 (DCS: ṚV, 7, 66, 16.2)"}
+  - kind: exercise
+    exercise:
+      id: C24-1
+      kind: match
+      prompt: {hi: "संख्या को शब्द से जोड़िए।", en: "Match the number with the word."}
+      options: ["**विंशतिः**|२० · 20", "**त्रिंशत्**|३० · 30", "**पञ्चाशत्**|५० · 50", "**षष्टिः**|६० · 60", "**नवतिः**|९० · 90", "**शतम्**|१०० · 100"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "हर शब्द के आरंभ में इकाई का नाम छिपा है: द्वि, त्रि, पञ्च, षट्, नव।", en: "A small number hides at the start of most of them: tri, pañca, ṣaṣ, nava."}]
+      skills: [num.11-100]
+  - kind: exercise
+    exercise:
+      id: C24-2
+      kind: to_sanskrit
+      prompt: {hi: "संख्या शब्दों में: २५ छात्र", en: "The number in words: 25 students"}
+      answers: ["पञ्चविंशतिः छात्राः", "छात्राणां पञ्चविंशतिः"]
+      hints: [{hi: "पहले पाँच, फिर बीस। संख्या एकवचन में रहेगी।", en: "First five, then twenty. The number stays singular."}]
+      skills: [num.11-100, "word:viMSati.num"]
+  - kind: exercise
+    exercise:
+      id: C24-3
+      kind: to_sanskrit
+      prompt: {hi: "संख्या शब्दों में: ३२ दिन", en: "The number in words: 32 days"}
+      answers: ["द्वात्रिंशत् दिनानि", "दिनानां द्वात्रिंशत्"]
+      hints: [{hi: "२२ में \"दो\" जैसा दिखता है, ३२ में भी वैसा ही। दिन नपुंसक है।", en: "\"Two\" looks here just as it does in 22. Day is neuter."}]
+      skills: [num.11-100, "word:triMSat.num"]
+  - kind: exercise
+    exercise:
+      id: C24-4
+      kind: type_form
+      prompt: {hi: "\"पाँचवाँ\" लिखिए।", en: "Write \"fifth\" (masculine)."}
+      show: "पञ्च"
+      answers: ["पञ्चमः"]
+      hints: [{hi: "सातवें, आठवें, नौवें में जो अंत है, वही।", en: "The same ending as in seventh, eighth and ninth."}]
+      skills: [num.ordinal]
+  - kind: exercise
+    exercise:
+      id: C24-5
+      kind: choose
+      prompt: {hi: "\"बीस बच्चे खेलते हैं।\"", en: "\"Twenty children are playing.\""}
+      options: ["**विंशतिः बालकाः क्रीडन्ति**", "**विंशतयः बालकाः क्रीडन्ति**", "**विंशतिः बालकः क्रीडति**"]
+      answers: ["0"]
+      hints: [{hi: "संख्या एक \"बीसी\" है, पर बच्चे बहुत हैं।", en: "The number is one \"score\", but the children are many."}]
+      skills: [num.11-100, "word:viMSati.num"]
+  - kind: exercise
+    exercise:
+      id: C24-6
+      kind: choose
+      prompt: {hi: "\"तीसरी कहानी\" चुनिए।", en: "Choose \"the third story\"."}
+      options: ["**तिस्रः कथाः**", "**तृतीया कथा**", "**तृतीयः कथा**"]
+      answers: ["1"]
+      hints: [{hi: "कहानियाँ तीन नहीं, कहानी एक है। और कहानी स्त्रीलिंग है।", en: "There are not three stories but one. And story is feminine."}]
+      skills: [num.ordinal, agree.adj, "word:tftIya.adj"]
+  - kind: exercise
+    exercise:
+      id: C24-7
+      kind: fill
+      prompt: {hi: "दस मई को उत्सव है।", en: "The celebration is on the tenth of May."}
+      show: "मई-मासस्य ___ दिनाङ्के उत्सवः अस्ति।"
+      answers: ["दशमे"]
+      hints: [{hi: "\"दस\" नहीं, \"दसवें\"। विभक्ति **दिनाङ्के** वाली।", en: "Not \"ten\" but \"tenth\", in the same case as **दिनाङ्के**."}]
+      skills: [time.date, num.ordinal, "word:dinANka.n"]
+  - kind: exercise
+    exercise:
+      id: C24-8
+      kind: fill
+      prompt: {hi: "इस पुस्तक का दाम पचास रुपये है।", en: "The price of this book is fifty rupees."}
+      show: "अस्य पुस्तकस्य मूल्यं ___ रूप्यकाणि।"
+      answers: ["पञ्चाशत्"]
+      hints: [{hi: "५० की दहाई। अंत त् पर है, इसलिए रूप यहाँ नहीं बदलता।", en: "The ten for 50. It ends in t, so it does not change here."}]
+      skills: [num.11-100, "word:mUlya.n"]
+  - kind: exercise
+    exercise:
+      id: C24-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: उत्सव में सौ लोग थे।", en: "Build the sentence: There were a hundred people at the festival."}
+      options: ["आसन्", "शतम्", "उत्सवे", "जनाः"]
+      answers: ["उत्सवे शतं जनाः आसन्"]
+      hints: [{hi: "क्रिया लोगों से मिलती है।", en: "The verb agrees with the people."}]
+      skills: [num.11-100, "word:Sata.num"]
+  - kind: exercise
+    exercise:
+      id: C24-10
+      kind: fix
+      prompt: {hi: "संख्या बहुवचन में चली गई, इसलिए अर्थ \"सैकड़ों\" हो गया। सुधारिए: विद्यालय में सौ छात्र हैं।", en: "The number has gone into the plural and now says \"hundreds\". Repair: There are a hundred students in the school."}
+      show: "विद्यालये शतानि छात्राः सन्ति।"
+      answers: ["विद्यालये शतं_छात्राः सन्ति", "विद्यालये छात्राणां_शतम् अस्ति"]
+      hints: [{hi: "एक सैकड़ा: एकवचन।", en: "One hundred: singular."}]
+      skills: [num.11-100, "word:Sata.num"]
+  - kind: exercise
+    exercise:
+      id: C24-11
+      kind: fix
+      prompt: {hi: "तारीख में \"पाँच\" नहीं, \"पाँचवाँ\" चाहिए। सुधारिए: मैं पाँच मई को आऊँगा।", en: "A date needs \"fifth\", not \"five\". Repair: I shall come on the fifth of May."}
+      show: "अहं मई-मासस्य पञ्च दिनाङ्के आगमिष्यामि।"
+      answers: ["[अहं] मई-मासस्य (पञ्चमे_दिनाङ्के/पञ्चमदिनाङ्के) आगमिष्यामि"]
+      hints: [{hi: "और उसे **दिनाङ्के** की विभक्ति दीजिए।", en: "And give it the case of **दिनाङ्के**."}]
+      skills: [time.date, num.ordinal]
+  - kind: exercise
+    exercise:
+      id: C24-12
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मम भगिनी षोडशवर्षीया, सा द्वितीये वर्षे संस्कृतं पठति।"
+      answers: ["hi:मेरी बहन सोलह साल की है, वह दूसरे साल में संस्कृत पढ़ती है", "hi:मेरी बहन सोलह वर्ष की है, वह दूसरे वर्ष में संस्कृत पढ़ रही है", "en:My sister is sixteen years old, she is studying Sanskrit in the second year", "en:My sister is sixteen, she is in her second year of reading Sanskrit"]
+      hints: [{hi: "पहले टुकड़े में \"है\" छिपा हुआ है।", en: "In the first part the word \"is\" is left unsaid."}]
+      skills: [time.age, num.ordinal]
+  - kind: exercise
+    exercise:
+      id: C24-13
+      kind: to_sanskrit
+      prompt: {hi: "मेरे मित्र के पिता सत्तर साल के हैं।", en: "My friend's father is seventy years old."}
+      answers: ["मम_मित्रस्य पिता (सप्ततिवर्षीयः/सप्ततिवर्षः) [अस्ति]"]
+      hints: [{hi: "७० की दहाई लिखिए, विसर्ग हटाइए, \"साल का\" जोड़िए।", en: "Take the ten for 70, drop its visarga and add \"years old\"."}]
+      skills: [time.age, num.11-100]
+  - kind: exercise
+    exercise:
+      id: C24-14
+      kind: to_sanskrit
+      prompt: {hi: "दो साल पहले यह पेड़ यहाँ नहीं था।", en: "Two years ago this tree was not here."}
+      answers: ["(द्वाभ्यां_वर्षाभ्यां_पूर्वम्/वर्षद्वयात्_पूर्वम्) (अयं/एषः)_वृक्षः अत्र न आसीत्"]
+      hints: [{hi: "दो के साथ द्विवचन, \"पहले\" के साथ पंचमी।", en: "The dual with two, the ablative with \"ago\"."}]
+      skills: [num.1-10, case.5.d, "word:pUrvam.ind"]
+  - kind: write
+    text:
+      hi: |
+        अपने जीवन की संख्याएँ लिखिए: आप कितने साल के हैं, किस तारीख को जन्मे, कौन-सी पुस्तक या जगह आपकी पहली थी, घर में कितने लोग हैं, किसकी उम्र सबसे अधिक है?
+      en: |
+        Write the numbers of your own life: how old you are, on what date you were born, what your first book or first place was, how many people there are at home, who is the oldest.
+    exercise:
+      id: C24-15
+      kind: free_write
+      prompt: {hi: "सात वाक्य लिखिए। संख्याएँ शब्दों में हों: एक तारीख, एक वर्ष, एक उम्र, और बीस से बड़ी एक संख्या।", en: "Write seven sentences. Put the numbers in words: one date, one year, one age, and one number above twenty."}
+      skills: [num.11-100, num.ordinal, time.date, time.age]

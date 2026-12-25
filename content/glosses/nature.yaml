@@ -1,0 +1,2268 @@
+about: {hi: 'प्रकृति: आकाश, पानी, पेड़, रंग', en: 'Nature: sky, water, trees, colours'}
+entries:
+
+- id: prakfti.n
+  lemma: prakfti
+  pos: n
+  nominal: {stem: prakfti, genders: [f]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prakfti.n#1
+      hi: स्वभाव, मूल रूप
+      en: character, natural state
+      usage: classical
+      source: {id: vaidya, where: 'prakfti, p. 457'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prakfti.n#2
+      hi: प्रकृति
+      en: nature
+      usage: classical
+      source: {id: vaidya, where: 'prakfti, p. 457'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sUrya.n
+  lemma: sUrya
+  pos: n
+  nominal: {stem: sUrya, genders: [m]}
+  level: 1
+  topics: [nature, light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sUrya.n#1
+      hi: सूरज
+      en: sun
+      usage: classical
+      examples:
+        - {sa: sUryaH AkASe prakASate, hi: सूरज आकाश में चमकता है।, en: The sun shines in the sky., composed: true}
+      source: {id: vaidya, where: 'sUrya, p. 792'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ravi.n
+  lemma: ravi
+  pos: n
+  nominal: {stem: ravi, genders: [m]}
+  level: 3
+  topics: [nature, light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ravi.n#1
+      hi: सूरज
+      en: sun
+      usage: classical
+      source: {id: vaidya, where: 'ravi, p. 606'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: candra.n
+  lemma: candra
+  pos: n
+  nominal: {stem: candra, genders: [m]}
+  level: 1
+  topics: [nature, light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: candra.n#1
+      hi: चाँद
+      en: moon
+      usage: classical
+      source: {id: vaidya, where: 'candra, p. 265'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tArA.n
+  lemma: tArA
+  pos: n
+  nominal: {stem: tArA, genders: [f]}
+  level: 3
+  topics: [nature, light]
+  false_friend: {hi: 'स्त्रीलिंग: तारा, तारे, ताराः। हिंदी में पुल्लिंग है।', en: Feminine; Hindi tārā is masculine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tArA.n#1
+      hi: तारा
+      en: star
+      usage: classical
+      examples:
+        - {sa: AkASe tArAH santi, hi: आकाश में तारे हैं।, en: There are stars in the sky., composed: true}
+      source: {id: vaidya, where: 'tArA, p. 308'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nakzatra.n
+  lemma: nakzatra
+  pos: n
+  nominal: {stem: nakzatra, genders: [n]}
+  level: 3
+  topics: [nature, light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nakzatra.n#1
+      hi: तारा, नक्षत्र
+      en: star, constellation
+      usage: classical
+      source: {id: vaidya, where: 'nakzatra, p. 366'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AkASa.n
+  lemma: AkASa
+  pos: n
+  nominal: {stem: AkASa, genders: [n, m]}
+  level: 1
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AkASa.n#1
+      hi: आकाश, आसमान
+      en: sky, space
+      usage: classical
+      source: {id: vaidya, where: 'AkASa, p. 92'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gagana.n
+  lemma: gagana
+  pos: n
+  nominal: {stem: gagana, genders: [n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gagana.n#1
+      hi: आकाश
+      en: sky
+      usage: classical
+      source: {id: vaidya, where: 'gagana, p. 229'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: div.n
+  lemma: div
+  pos: n
+  nominal: {stem: div, genders: [f]}
+  level: 4
+  topics: [nature, religion]
+  checked: [vaidya, dcs_lookup]
+  senses:
+    - id: div.n#1
+      hi: आकाश, स्वर्ग
+      en: sky, heaven
+      usage: classical
+      note: {hi: 'रूप अनियमित: द्यौः, दिवम्, दिवि।', en: 'Irregular: dyauḥ, divam, divi.'}
+      source: {id: vaidya, where: 'div, p. 332'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pfTivI.n
+  lemma: pfTivI
+  pos: n
+  nominal: {stem: pfTivI, genders: [f]}
+  level: 2
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pfTivI.n#1
+      hi: पृथ्वी, धरती
+      en: earth
+      usage: classical
+      source: {id: vaidya, where: 'pfTivI, p. 451'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BUmi.n
+  lemma: BUmi
+  pos: n
+  nominal: {stem: BUmi, genders: [f]}
+  level: 1
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BUmi.n#1
+      hi: ज़मीन, भूमि
+      en: ground, earth, land
+      usage: classical
+      examples:
+        - {sa: bAlaH BUmO upaviSati, hi: बच्चा ज़मीन पर बैठता है।, en: The child sits on the ground., composed: true}
+      source: {id: vaidya, where: 'BUmi, p. 533'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kziti.n
+  lemma: kziti
+  pos: n
+  nominal: {stem: kziti, genders: [f]}
+  level: 5
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kziti.n#1
+      hi: पृथ्वी
+      en: earth
+      usage: classical
+      source: {id: vaidya, where: 'kziti, p. 220'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mfttikA.n
+  lemma: mfttikA
+  pos: n
+  nominal: {stem: mfttikA, genders: [f]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mfttikA.n#1
+      hi: मिट्टी
+      en: clay, earth
+      usage: classical
+      source: {id: vaidya, where: 'mfttikA, p. 583'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DUli.n
+  lemma: DUli
+  pos: n
+  nominal: {stem: DUli, genders: [f]}
+  level: 4
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DUli.n#1
+      hi: धूल
+      en: dust
+      usage: classical
+      source: {id: vaidya, where: 'DUli, p. 362'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAzARa.n
+  lemma: pAzARa
+  pos: n
+  nominal: {stem: pAzARa, genders: [m]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pAzARa.n#1
+      hi: पत्थर
+      en: stone
+      usage: classical
+      source: {id: vaidya, where: 'pAzARa, p. 435'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SilA.n
+  lemma: SilA
+  pos: n
+  nominal: {stem: SilA, genders: [f]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SilA.n#1
+      hi: चट्टान, शिला
+      en: rock, slab of stone
+      usage: classical
+      source: {id: vaidya, where: 'SilA, p. 719'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parvata.n
+  lemma: parvata
+  pos: n
+  nominal: {stem: parvata, genders: [m]}
+  level: 1
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: parvata.n#1
+      hi: पहाड़
+      en: mountain
+      usage: classical
+      examples:
+        - {sa: parvatasya upari himam asti, hi: पहाड़ पर बर्फ़ है।, en: There is snow on the mountain., composed: true}
+      source: {id: vaidya, where: 'parvata, p. 424'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: giri.n
+  lemma: giri
+  pos: n
+  nominal: {stem: giri, genders: [m]}
+  level: 3
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: giri.n#1
+      hi: पहाड़
+      en: mountain, hill
+      usage: classical
+      source: {id: vaidya, where: 'giri, p. 242'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nadI.n
+  lemma: nadI
+  pos: n
+  nominal: {stem: nadI, genders: [f]}
+  level: 1
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nadI.n#1
+      hi: नदी
+      en: river
+      usage: classical
+      examples:
+        - {sa: nadI samudram gacCati, hi: नदी समुद्र को जाती है।, en: The river goes to the sea., composed: true}
+      source: {id: vaidya, where: 'nadI, p. 367'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tIra.n
+  lemma: tIra
+  pos: n
+  nominal: {stem: tIra, genders: [n]}
+  level: 2
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tIra.n#1
+      hi: किनारा, तट
+      en: bank, shore
+      usage: classical
+      source: {id: vaidya, where: 'tIra, p. 311'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: taraNga.n
+  lemma: taraNga
+  pos: n
+  nominal: {stem: taraNga, genders: [m]}
+  level: 3
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: taraNga.n#1
+      hi: लहर
+      en: wave
+      usage: classical
+      source: {id: vaidya, where: 'taraNga, p. 304'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samudra.n
+  lemma: samudra
+  pos: n
+  nominal: {stem: samudra, genders: [m]}
+  level: 2
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: samudra.n#1
+      hi: समुद्र
+      en: sea, ocean
+      usage: classical
+      source: {id: vaidya, where: 'samudra, p. 762'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAgara.n
+  lemma: sAgara
+  pos: n
+  nominal: {stem: sAgara, genders: [m]}
+  level: 3
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAgara.n#1
+      hi: सागर, समुद्र
+      en: ocean, sea
+      usage: classical
+      source: {id: vaidya, where: 'sAgara, p. 770'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarovara.n
+  lemma: sarovara
+  pos: n
+  nominal: {stem: sarovara, genders: [n]}
+  level: 4
+  topics: [nature, water]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sarovara.n#1
+      hi: तालाब, झील
+      en: lake, large pond
+      usage: classical
+      source: {id: dcs_lookup, where: '104186'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saras.n
+  lemma: saras
+  pos: n
+  nominal: {stem: saras, genders: [n]}
+  level: 4
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saras.n#1
+      hi: तालाब, झील
+      en: lake, pond
+      usage: classical
+      source: {id: vaidya, where: 'saras, p. 765'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: taqAga.n
+  lemma: taqAga
+  pos: n
+  nominal: {stem: taqAga, genders: [n, m]}
+  level: 4
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: taqAga.n#1
+      hi: तालाब
+      en: pond, tank
+      usage: classical
+      source: {id: vaidya, where: 'taqAga, p. 299'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kUpa.n
+  lemma: kUpa
+  pos: n
+  nominal: {stem: kUpa, genders: [m]}
+  level: 3
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kUpa.n#1
+      hi: कुआँ
+      en: well
+      usage: classical
+      source: {id: vaidya, where: 'kUpa, p. 200'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvIpa.n
+  lemma: dvIpa
+  pos: n
+  nominal: {stem: dvIpa, genders: [m, n]}
+  level: 4
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dvIpa.n#1
+      hi: द्वीप, टापू
+      en: island
+      usage: classical
+      source: {id: vaidya, where: 'dvIpa, p. 351'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vana.n
+  lemma: vana
+  pos: n
+  nominal: {stem: vana, genders: [n]}
+  level: 1
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vana.n#1
+      hi: जंगल, वन
+      en: forest
+      usage: classical
+      examples:
+        - {sa: vane siMhaH vasati, hi: जंगल में शेर रहता है।, en: A lion lives in the forest., composed: true}
+      source: {id: vaidya, where: 'vana, p. 638'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: araRya.n
+  lemma: araRya
+  pos: n
+  nominal: {stem: araRya, genders: [n]}
+  level: 3
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: araRya.n#1
+      hi: जंगल
+      en: forest, wilderness
+      usage: classical
+      source: {id: vaidya, where: 'araRya, p. 61'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maru.n
+  lemma: maru
+  pos: n
+  nominal: {stem: maru, genders: [m]}
+  level: 4
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maru.n#1
+      hi: रेगिस्तान
+      en: desert
+      usage: classical
+      source: {id: vaidya, where: 'maru, p. 556'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfkza.n
+  lemma: vfkza
+  pos: n
+  nominal: {stem: vfkza, genders: [m]}
+  level: 1
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vfkza.n#1
+      hi: पेड़
+      en: tree
+      usage: classical
+      examples:
+        - {sa: vfkzasya CAyA SItalA, hi: पेड़ की छाया ठंडी है।, en: The shade of the tree is cool., composed: true}
+      source: {id: vaidya, where: 'vfkza, p. 686'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAdapa.n
+  lemma: pAdapa
+  pos: n
+  nominal: {stem: pAdapa, genders: [m]}
+  level: 4
+  topics: [nature]
+  false_friend: {hi: हिंदी में "पादप" हर पौधा है; संस्कृत में पेड़। पौधे के लिए ओषधि या क्षुप।, en: Hindi pādap is any plant; in Sanskrit it is a tree.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pAdapa.n#1
+      hi: पेड़
+      en: tree
+      usage: classical
+      source: {id: vaidya, where: 'pAdapa, p. 430'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: taru.n
+  lemma: taru
+  pos: n
+  nominal: {stem: taru, genders: [m]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: taru.n#1
+      hi: पेड़
+      en: tree
+      usage: classical
+      source: {id: vaidya, where: 'taru, p. 305'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: latA.n
+  lemma: latA
+  pos: n
+  nominal: {stem: latA, genders: [f]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: latA.n#1
+      hi: बेल, लता
+      en: creeper, vine
+      usage: classical
+      source: {id: vaidya, where: 'latA, p. 620'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ozaDi.n
+  lemma: ozaDi
+  pos: n
+  nominal: {stem: ozaDi, genders: [f]}
+  level: 4
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ozaDi.n#1
+      hi: पौधा, जड़ी-बूटी
+      en: plant, herb
+      usage: classical
+      source: {id: vaidya, where: 'ozaDi, p. 156'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tfRa.n
+  lemma: tfRa
+  pos: n
+  nominal: {stem: tfRa, genders: [n]}
+  level: 3
+  topics: [nature, animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tfRa.n#1
+      hi: घास, तिनका
+      en: grass, blade of grass
+      usage: classical
+      source: {id: vaidya, where: 'tfRa, p. 314'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mUla.n
+  lemma: mUla
+  pos: n
+  nominal: {stem: mUla, genders: [n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mUla.n#1
+      hi: जड़
+      en: root
+      usage: classical
+      source: {id: vaidya, where: 'mUla, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+    - id: mUla.n#2
+      hi: मूल, शुरुआत, आधार
+      en: origin, basis, source
+      usage: classical
+      examples:
+        - {sa: loBaH pApasya mUlam, hi: लालच पाप की जड़ है।, en: Greed is the root of sin., composed: true}
+      source: {id: vaidya, where: 'mUla, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SAKA.n
+  lemma: SAKA
+  pos: n
+  nominal: {stem: SAKA, genders: [f]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SAKA.n#1
+      hi: डाली, शाखा
+      en: branch
+      usage: classical
+      source: {id: vaidya, where: 'SAKA, p. 713'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: patra.n
+  lemma: patra
+  pos: n
+  nominal: {stem: patra, genders: [n]}
+  level: 1
+  topics: [nature, language]
+  checked: [vaidya, wiktionary]
+  senses:
+    - id: patra.n#1
+      hi: पत्ता
+      en: leaf
+      usage: classical
+      examples:
+        - {sa: patrARi haritAni santi, hi: पत्ते हरे हैं।, en: The leaves are green., composed: true}
+      source: {id: vaidya, where: 'patra, p. 407'}
+      hi_by: sanstok
+      reviewed: false
+    - id: patra.n#2
+      hi: चिट्ठी, पत्र
+      en: letter
+      usage: classical
+      source: {id: vaidya, where: 'patra, p. 407'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: parRa.n
+  lemma: parRa
+  pos: n
+  nominal: {stem: parRa, genders: [n]}
+  level: 4
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: parRa.n#1
+      hi: पत्ता
+      en: leaf
+      usage: classical
+      source: {id: vaidya, where: 'parRa, p. 422'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puzpa.n
+  lemma: puzpa
+  pos: n
+  nominal: {stem: puzpa, genders: [n]}
+  level: 1
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: puzpa.n#1
+      hi: फूल
+      en: flower
+      usage: classical
+      examples:
+        - {sa: udyAne puzpARi santi, hi: बाग़ में फूल हैं।, en: There are flowers in the garden., composed: true}
+      source: {id: vaidya, where: 'puzpa, p. 447'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kusuma.n
+  lemma: kusuma
+  pos: n
+  nominal: {stem: kusuma, genders: [n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: kusuma.n#1
+      hi: फूल
+      en: flower
+      usage: classical
+      source: {id: vaidya, where: 'kusuma, p. 199'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kamala.n
+  lemma: kamala
+  pos: n
+  nominal: {stem: kamala, genders: [n]}
+  level: 2
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: kamala.n#1
+      hi: कमल
+      en: lotus
+      usage: classical
+      source: {id: vaidya, where: 'kamala, p. 167'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: padma.n
+  lemma: padma
+  pos: n
+  nominal: {stem: padma, genders: [m, n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: padma.n#1
+      hi: कमल
+      en: lotus
+      usage: classical
+      source: {id: vaidya, where: 'padma, p. 410'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bIja.n
+  lemma: bIja
+  pos: n
+  nominal: {stem: bIja, genders: [n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bIja.n#1
+      hi: बीज
+      en: seed
+      usage: classical
+      source: {id: vaidya, where: 'bIja, p. 509'}
+      hi_by: sanstok
+      reviewed: false
+    - id: bIja.n#2
+      hi: कारण, मूल
+      en: cause, origin
+      usage: classical
+      source: {id: vaidya, where: 'bIja, p. 509'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aNkura.n
+  lemma: aNkura
+  pos: n
+  nominal: {stem: aNkura, genders: [m]}
+  level: 4
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: aNkura.n#1
+      hi: अंकुर
+      en: sprout, shoot
+      usage: classical
+      source: {id: vaidya, where: 'aNkura, p. 5'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kaRwaka.n
+  lemma: kaRwaka
+  pos: n
+  nominal: {stem: kaRwaka, genders: [m, n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kaRwaka.n#1
+      hi: काँटा
+      en: thorn
+      usage: classical
+      source: {id: vaidya, where: 'kaRwaka, p. 162'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udyAna.n
+  lemma: udyAna
+  pos: n
+  nominal: {stem: udyAna, genders: [n]}
+  level: 2
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: udyAna.n#1
+      hi: बाग़, बगीचा
+      en: garden, park
+      usage: classical
+      source: {id: vaidya, where: 'udyAna, p. 133'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzetra.n
+  lemma: kzetra
+  pos: n
+  nominal: {stem: kzetra, genders: [n]}
+  level: 2
+  topics: [nature, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kzetra.n#1
+      hi: खेत
+      en: field
+      usage: classical
+      examples:
+        - {sa: kfzakaH kzetram gacCati, hi: किसान खेत जाता है।, en: The farmer goes to the field., composed: true}
+      source: {id: vaidya, where: 'kzetra, p. 222'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kzetra.n#2
+      hi: क्षेत्र, जगह
+      en: place, sphere
+      usage: classical
+      source: {id: vaidya, where: 'kzetra, p. 222'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vAyu.n
+  lemma: vAyu
+  pos: n
+  nominal: {stem: vAyu, genders: [m]}
+  level: 1
+  topics: [nature]
+  false_friend: {hi: 'पुल्लिंग: शीतलः वायुः। हिंदी में स्त्रीलिंग है।', en: 'Masculine: śītalaḥ vāyuḥ. In Hindi it is feminine.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vAyu.n#1
+      hi: हवा
+      en: wind, air
+      usage: classical
+      examples:
+        - {sa: SItalaH vAyuH vahati, hi: ठंडी हवा चलती है।, en: A cool wind blows., composed: true}
+      source: {id: vaidya, where: 'vAyu, p. 653'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pavana.n
+  lemma: pavana
+  pos: n
+  nominal: {stem: pavana, genders: [m]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pavana.n#1
+      hi: हवा
+      en: wind
+      usage: classical
+      source: {id: vaidya, where: 'pavana, p. 425'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anila.n
+  lemma: anila
+  pos: n
+  nominal: {stem: anila, genders: [m]}
+  level: 4
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anila.n#1
+      hi: हवा
+      en: wind
+      usage: classical
+      source: {id: vaidya, where: 'anila, p. 21'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: meGa.n
+  lemma: meGa
+  pos: n
+  nominal: {stem: meGa, genders: [m]}
+  level: 2
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: meGa.n#1
+      hi: बादल
+      en: cloud
+      usage: classical
+      source: {id: vaidya, where: 'meGa, p. 584'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: varza.n
+  lemma: varza
+  pos: n
+  nominal: {stem: varza, genders: [m, n]}
+  level: 2
+  topics: [time, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: varza.n#1
+      hi: साल, वर्ष
+      en: year
+      usage: classical
+      examples:
+        - {sa: saH daSa varzARi atra avasat, hi: वह यहाँ दस साल रहा।, en: He lived here for ten years., composed: true}
+      source: {id: vaidya, where: 'varza, p. 644'}
+      hi_by: sanstok
+      reviewed: false
+    - id: varza.n#2
+      hi: बारिश
+      en: rain
+      usage: classical
+      source: {id: vaidya, where: 'varza, p. 644'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfzwi.n
+  lemma: vfzwi
+  pos: n
+  nominal: {stem: vfzwi, genders: [f]}
+  level: 3
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vfzwi.n#1
+      hi: बारिश
+      en: rain
+      usage: classical
+      source: {id: vaidya, where: 'vfzwi, p. 689'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: varzA.n
+  lemma: varzA
+  pos: n
+  nominal: {stem: varzA, genders: [f], only_number: 3}
+  level: 3
+  topics: [time, nature]
+  false_friend: {hi: हिंदी में "वर्षा" बारिश है; संस्कृत में प्रायः बहुवचन वर्षाः = बरसात का मौसम। बारिश के लिए वृष्टि लिखें।, en: 'Hindi varṣā is rain; in Sanskrit it is mostly the plural varṣāḥ, the rainy season. For rain write vṛṣṭi.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: varzA.n#1
+      hi: बरसात का मौसम, वर्षा ऋतु
+      en: the rainy season
+      usage: classical
+      note: {hi: 'सदा बहुवचन: वर्षाः, वर्षासु। एक बार की बारिश के लिए वृष्टि।', en: 'Always plural: varṣāḥ, varṣāsu. For a shower of rain use vṛṣṭi.'}
+      examples:
+        - {sa: varzAsu nadyaH pUrRAH Bavanti, hi: बरसात में नदियाँ भर जाती हैं।, en: In the rains the rivers are full., composed: true}
+      source: {id: vaidya, where: 'varzA, p. 644'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hima.n
+  lemma: hima
+  pos: n
+  nominal: {stem: hima, genders: [n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hima.n#1
+      hi: बर्फ़, पाला
+      en: snow, frost, ice
+      usage: classical
+      source: {id: vaidya, where: 'hima, p. 833'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vidyut.n
+  lemma: vidyut
+  pos: n
+  nominal: {stem: vidyut, genders: [f]}
+  level: 3
+  topics: [nature, modern]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vidyut.n#1
+      hi: बिजली (आसमान की)
+      en: lightning
+      usage: classical
+      examples:
+        - {sa: meGe vidyut dfSyate, hi: बादल में बिजली दिखती है।, en: Lightning is seen in the cloud., composed: true}
+      source: {id: vaidya, where: 'vidyut, p. 664'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vidyut.n#2
+      hi: बिजली (घर की)
+      en: electricity
+      usage: modern
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prakASa.n
+  lemma: prakASa
+  pos: n
+  nominal: {stem: prakASa, genders: [m]}
+  level: 2
+  topics: [light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prakASa.n#1
+      hi: रोशनी, प्रकाश
+      en: light, brightness
+      usage: classical
+      examples:
+        - {sa: sUryasya prakASaH tamaH nASayati, hi: सूरज की रोशनी अँधेरे को मिटाती है।, en: The light of the sun destroys darkness., composed: true}
+      source: {id: vaidya, where: 'prakASa, p. 456'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jyotis.n
+  lemma: jyotis
+  pos: n
+  nominal: {stem: jyotis, genders: [n]}
+  level: 3
+  topics: [light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jyotis.n#1
+      hi: ज्योति, प्रकाश
+      en: light
+      usage: classical
+      examples:
+        - {sa: tamasaH mA jyotiH gamaya, hi: मुझे अँधेरे से प्रकाश की ओर ले चलो।, en: Lead me from darkness to light., composed: false, source: {id: dcs, where: Bṛhadāraṇyakopaniṣad 1.3}}
+      source: {id: vaidya, where: 'jyotis, p. 295'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tejas.n
+  lemma: tejas
+  pos: n
+  nominal: {stem: tejas, genders: [n]}
+  level: 4
+  topics: [light, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tejas.n#1
+      hi: तेज, चमक
+      en: brilliance, splendour, light
+      usage: classical
+      source: {id: vaidya, where: 'tejas, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tejas.n#2
+      hi: प्रभाव, ओज
+      en: energy, vigour
+      usage: classical
+      source: {id: vaidya, where: 'tejas, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kiraRa.n
+  lemma: kiraRa
+  pos: n
+  nominal: {stem: kiraRa, genders: [m]}
+  level: 3
+  topics: [light]
+  false_friend: {hi: 'पुल्लिंग: किरणः। हिंदी में स्त्रीलिंग है।', en: Masculine; in Hindi it is feminine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kiraRa.n#1
+      hi: किरण
+      en: ray, beam of light
+      usage: classical
+      source: {id: vaidya, where: 'kiraRa, p. 189'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tamas.n
+  lemma: tamas
+  pos: n
+  nominal: {stem: tamas, genders: [n]}
+  level: 3
+  topics: [light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tamas.n#1
+      hi: अँधेरा
+      en: darkness
+      usage: classical
+      source: {id: vaidya, where: 'tamas, p. 304'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anDakAra.n
+  lemma: anDakAra
+  pos: n
+  nominal: {stem: anDakAra, genders: [m, n]}
+  level: 2
+  topics: [light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anDakAra.n#1
+      hi: अँधेरा
+      en: darkness
+      usage: classical
+      examples:
+        - {sa: dIpaH anDakAram nASayati, hi: दीपक अँधेरे को मिटाता है।, en: The lamp destroys the darkness., composed: true}
+      source: {id: vaidya, where: 'anDakAra, p. 32'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: CAyA.n
+  lemma: CAyA
+  pos: n
+  nominal: {stem: CAyA, genders: [f]}
+  level: 2
+  topics: [light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: CAyA.n#1
+      hi: छाया, परछाईं
+      en: shade, shadow
+      usage: classical
+      source: {id: vaidya, where: 'CAyA, p. 280'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Atapa.n
+  lemma: Atapa
+  pos: n
+  nominal: {stem: Atapa, genders: [m]}
+  level: 4
+  topics: [light, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Atapa.n#1
+      hi: धूप
+      en: sunshine, heat of the sun
+      usage: classical
+      source: {id: vaidya, where: 'Atapa, p. 97'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DUma.n
+  lemma: DUma
+  pos: n
+  nominal: {stem: DUma, genders: [m]}
+  level: 3
+  topics: [nature]
+  false_friend: {hi: 'हिंदी की "धूम" (धूमधाम) से अलग: संस्कृत में धुआँ।', en: 'Not Hindi dhūm "pomp, stir"; in Sanskrit it is smoke.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DUma.n#1
+      hi: धुआँ
+      en: smoke
+      usage: classical
+      examples:
+        - {sa: yatra DUmaH tatra agniH, hi: 'जहाँ धुआँ, वहाँ आग।', en: Where there is smoke there is fire., composed: false, source: {id: dcs, where: Tarkasaṃgraha 1.40}}
+      source: {id: vaidya, where: 'DUma, p. 362'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jvAlA.n
+  lemma: jvAlA
+  pos: n
+  nominal: {stem: jvAlA, genders: [f]}
+  level: 4
+  topics: [light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jvAlA.n#1
+      hi: लपट, ज्वाला
+      en: flame
+      usage: classical
+      source: {id: vaidya, where: 'jvAlA, p. 295'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: suvarRa.n
+  lemma: suvarRa
+  pos: n
+  nominal: {stem: suvarRa, genders: [n]}
+  level: 3
+  topics: [things, trade]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: suvarRa.n#1
+      hi: सोना (धातु)
+      en: gold
+      usage: classical
+      source: {id: vaidya, where: 'suvarRa, p. 788'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rajata.n
+  lemma: rajata
+  pos: n
+  nominal: {stem: rajata, genders: [n]}
+  level: 3
+  topics: [things, trade]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rajata.n#1
+      hi: चाँदी
+      en: silver
+      usage: classical
+      source: {id: vaidya, where: 'rajata, p. 603'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: loha.n
+  lemma: loha
+  pos: n
+  nominal: {stem: loha, genders: [n, m]}
+  level: 4
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: loha.n#1
+      hi: लोहा, धातु
+      en: iron, metal
+      usage: classical
+      source: {id: vaidya, where: 'loha, p. 632'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ratna.n
+  lemma: ratna
+  pos: n
+  nominal: {stem: ratna, genders: [n]}
+  level: 3
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ratna.n#1
+      hi: रत्न, मणि
+      en: jewel, gem
+      usage: classical
+      source: {id: vaidya, where: 'ratna, p. 604'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maRi.n
+  lemma: maRi
+  pos: n
+  nominal: {stem: maRi, genders: [m]}
+  level: 4
+  topics: [things]
+  false_friend: {hi: 'पुल्लिंग: महान् मणिः। हिंदी में स्त्रीलिंग है।', en: 'Masculine, less often feminine; in Hindi it is feminine.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maRi.n#1
+      hi: मणि, रत्न
+      en: jewel, gem
+      usage: classical
+      source: {id: vaidya, where: 'maRi, p. 543'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Dvani.n
+  lemma: Dvani
+  pos: n
+  nominal: {stem: Dvani, genders: [m]}
+  level: 3
+  topics: [senses, language]
+  false_friend: {hi: 'पुल्लिंग: मधुरः ध्वनिः। हिंदी में स्त्रीलिंग है।', en: Masculine; in Hindi it is feminine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Dvani.n#1
+      hi: आवाज़, ध्वनि
+      en: sound
+      usage: classical
+      source: {id: vaidya, where: 'Dvani, p. 365'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nAda.n
+  lemma: nAda
+  pos: n
+  nominal: {stem: nAda, genders: [m]}
+  level: 4
+  topics: [senses, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nAda.n#1
+      hi: आवाज़, नाद
+      en: sound, roar
+      usage: classical
+      source: {id: vaidya, where: 'nAda, p. 374'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ganDa.n
+  lemma: ganDa
+  pos: n
+  nominal: {stem: ganDa, genders: [m]}
+  level: 3
+  topics: [senses]
+  false_friend: {hi: पुल्लिंग; हिंदी में स्त्रीलिंग है।, en: Masculine; in Hindi it is feminine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ganDa.n#1
+      hi: गंध, महक
+      en: smell, scent
+      usage: classical
+      source: {id: vaidya, where: 'ganDa, p. 233'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jagat.n
+  lemma: jagat
+  pos: n
+  nominal: {stem: jagat, genders: [n]}
+  level: 2
+  topics: [nature, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jagat.n#1
+      hi: संसार, दुनिया
+      en: world, universe
+      usage: classical
+      examples:
+        - {sa: jagat anityam, hi: संसार सदा रहने वाला नहीं है।, en: The world does not last for ever., composed: true}
+      source: {id: vaidya, where: 'jagat, p. 282'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: loka.n
+  lemma: loka
+  pos: n
+  nominal: {stem: loka, genders: [m]}
+  level: 2
+  topics: [nature, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: loka.n#1
+      hi: संसार, लोक
+      en: world
+      usage: classical
+      examples:
+        - {sa: loke kaH amaraH, hi: 'संसार में कौन अमर है?', en: 'Who in the world is immortal?', composed: true}
+      source: {id: vaidya, where: 'loka, p. 630'}
+      hi_by: sanstok
+      reviewed: false
+    - id: loka.n#2
+      hi: लोग
+      en: people
+      usage: classical
+      source: {id: dcs_lookup, where: '66869'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viSva.n
+  lemma: viSva
+  pos: n
+  nominal: {stem: viSva, genders: [n]}
+  level: 3
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viSva.n#1
+      hi: विश्व, सारा संसार
+      en: universe, the whole world
+      usage: classical
+      source: {id: vaidya, where: 'viSva, p. 679'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMsAra.n
+  lemma: saMsAra
+  pos: n
+  nominal: {stem: saMsAra, genders: [m]}
+  level: 3
+  topics: [nature, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saMsAra.n#1
+      hi: जन्म-मरण का चक्कर
+      en: the cycle of births and deaths, transmigration
+      usage: classical
+      source: {id: vaidya, where: 'saMsAra, p. 742'}
+      hi_by: sanstok
+      reviewed: false
+    - id: saMsAra.n#2
+      hi: दुनियादारी, संसार
+      en: worldly life, the world
+      usage: classical
+      source: {id: vaidya, where: 'saMsAra, p. 742'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: brahmARqa.n
+  lemma: brahmARqa
+  pos: n
+  nominal: {stem: brahmARqa, genders: [n]}
+  level: 4
+  topics: [nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: brahmARqa.n#1
+      hi: ब्रह्मांड
+      en: universe, the egg of Brahma
+      usage: classical
+      source: {id: vaidya, where: 'brahmARqa, p. 512'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: varRa.n
+  lemma: varRa
+  pos: n
+  nominal: {stem: varRa, genders: [m]}
+  level: 3
+  topics: [color, society, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: varRa.n#1
+      hi: रंग
+      en: colour
+      usage: classical
+      source: {id: vaidya, where: 'varRa, p. 642'}
+      hi_by: sanstok
+      reviewed: false
+    - id: varRa.n#2
+      hi: वर्ण (समाज का)
+      en: class of society
+      usage: classical
+      source: {id: vaidya, where: 'varRa, p. 642'}
+      hi_by: sanstok
+      reviewed: false
+    - id: varRa.n#3
+      hi: अक्षर, ध्वनि
+      en: letter, sound
+      usage: classical
+      source: {id: vaidya, where: 'varRa, p. 642'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: raNga.n
+  lemma: raNga
+  pos: n
+  nominal: {stem: raNga, genders: [m]}
+  level: 4
+  topics: [color, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: raNga.n#1
+      hi: रंग
+      en: colour, dye
+      usage: classical
+      source: {id: vaidya, where: 'raNga, p. 602'}
+      hi_by: sanstok
+      reviewed: false
+    - id: raNga.n#2
+      hi: रंगमंच
+      en: stage, theatre
+      usage: classical
+      source: {id: vaidya, where: 'raNga, p. 602'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: siMha.n
+  lemma: siMha
+  pos: n
+  nominal: {stem: siMha, genders: [m]}
+  level: 1
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: siMha.n#1
+      hi: शेर, सिंह
+      en: lion
+      usage: classical
+      source: {id: vaidya, where: 'siMha, p. 778'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyAGra.n
+  lemma: vyAGra
+  pos: n
+  nominal: {stem: vyAGra, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vyAGra.n#1
+      hi: बाघ
+      en: tiger
+      usage: classical
+      source: {id: vaidya, where: 'vyAGra, p. 699'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gaja.n
+  lemma: gaja
+  pos: n
+  nominal: {stem: gaja, genders: [m]}
+  level: 1
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gaja.n#1
+      hi: हाथी
+      en: elephant
+      usage: classical
+      examples:
+        - {sa: gajaH mahAn paSuH, hi: हाथी बड़ा जानवर है।, en: The elephant is a big animal., composed: true}
+      source: {id: vaidya, where: 'gaja, p. 229'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hastin.n
+  lemma: hastin
+  pos: n
+  nominal: {stem: hastin, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hastin.n#1
+      hi: हाथी
+      en: elephant
+      usage: classical
+      source: {id: vaidya, where: 'hastin, p. 830'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aSva.n
+  lemma: aSva
+  pos: n
+  nominal: {stem: aSva, genders: [m]}
+  level: 1
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aSva.n#1
+      hi: घोड़ा
+      en: horse
+      usage: classical
+      source: {id: vaidya, where: 'aSva, p. 82'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: go.n
+  lemma: go
+  pos: n
+  nominal: {stem: go, genders: [m, f]}
+  level: 1
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: go.n#1
+      hi: गाय
+      en: cow
+      usage: classical
+      examples:
+        - {sa: gOH tfRam KAdati, hi: गाय घास खाती है।, en: The cow eats grass., composed: true}
+      source: {id: vaidya, where: 'go, p. 250'}
+      hi_by: sanstok
+      reviewed: false
+    - id: go.n#2
+      hi: बैल
+      en: bull, ox
+      usage: classical
+      note: {hi: 'गाय के लिए स्त्रीलिंग, बैल के लिए पुल्लिंग; रूप: गौः, गाम्, गावः।', en: 'Feminine for a cow, masculine for a bull; forms gauḥ, gām, gāvaḥ.'}
+      source: {id: vaidya, where: 'go, p. 250'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Denu.n
+  lemma: Denu
+  pos: n
+  nominal: {stem: Denu, genders: [f]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Denu.n#1
+      hi: दुधारू गाय
+      en: milch cow
+      usage: classical
+      source: {id: vaidya, where: 'Denu, p. 363'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfzaBa.n
+  lemma: vfzaBa
+  pos: n
+  nominal: {stem: vfzaBa, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vfzaBa.n#1
+      hi: बैल, साँड़
+      en: bull
+      usage: classical
+      source: {id: vaidya, where: 'vfzaBa, p. 689'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vatsa.n
+  lemma: vatsa
+  pos: n
+  nominal: {stem: vatsa, genders: [m]}
+  level: 3
+  topics: [animals, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vatsa.n#1
+      hi: बछड़ा
+      en: calf
+      usage: classical
+      source: {id: vaidya, where: 'vatsa, p. 636'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vatsa.n#2
+      hi: बेटा (प्यार से)
+      en: dear child
+      usage: classical
+      examples:
+        - {sa: vatsa kutra gacCasi, hi: 'बेटा, कहाँ जा रहे हो?', en: 'Where are you going, dear child?', composed: true}
+      source: {id: vaidya, where: 'vatsa, p. 636'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aja.n
+  lemma: aja
+  pos: n
+  nominal: {stem: aja, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aja.n#1
+      hi: बकरा
+      en: goat
+      usage: classical
+      source: {id: vaidya, where: 'aja, p. 7'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: meza.n
+  lemma: meza
+  pos: n
+  nominal: {stem: meza, genders: [m]}
+  level: 4
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: meza.n#1
+      hi: भेड़, मेढ़ा
+      en: sheep, ram
+      usage: classical
+      source: {id: vaidya, where: 'meza, p. 586'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gardaBa.n
+  lemma: gardaBa
+  pos: n
+  nominal: {stem: gardaBa, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gardaBa.n#1
+      hi: गधा
+      en: donkey, ass
+      usage: classical
+      source: {id: vaidya, where: 'gardaBa, p. 237'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uzwra.n
+  lemma: uzwra
+  pos: n
+  nominal: {stem: uzwra, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: uzwra.n#1
+      hi: ऊँट
+      en: camel
+      usage: classical
+      source: {id: vaidya, where: 'uzwra, p. 148'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kukkura.n
+  lemma: kukkura
+  pos: n
+  nominal: {stem: kukkura, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kukkura.n#1
+      hi: कुत्ता
+      en: dog
+      usage: classical
+      source: {id: vaidya, where: 'kukkura, p. 192'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Svan.n
+  lemma: Svan
+  pos: n
+  nominal: {stem: Svan, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Svan.n#1
+      hi: कुत्ता
+      en: dog
+      usage: classical
+      note: {hi: 'रूप अनियमित: श्वा, श्वानम्, शुनः।', en: 'Irregular: śvā, śvānam, śunaḥ.'}
+      source: {id: vaidya, where: 'Svan, p. 735'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: biqAla.n
+  lemma: biqAla
+  pos: n
+  nominal: {stem: biqAla, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: biqAla.n#1
+      hi: बिल्ली
+      en: cat
+      usage: classical
+      source: {id: vaidya, where: 'biqAla, p. 508'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mArjAra.n
+  lemma: mArjAra
+  pos: n
+  nominal: {stem: mArjAra, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mArjAra.n#1
+      hi: बिल्ली, बिलाव
+      en: cat
+      usage: classical
+      source: {id: vaidya, where: 'mArjAra, p. 571'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mUzaka.n
+  lemma: mUzaka
+  pos: n
+  nominal: {stem: mUzaka, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mUzaka.n#1
+      hi: चूहा
+      en: mouse, rat
+      usage: classical
+      examples:
+        - {sa: mArjAraH mUzakam KAdati, hi: बिल्ली चूहे को खाती है।, en: The cat eats the mouse., composed: true}
+      source: {id: vaidya, where: 'mUzaka, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mfga.n
+  lemma: mfga
+  pos: n
+  nominal: {stem: mfga, genders: [m]}
+  level: 2
+  topics: [animals]
+  false_friend: {hi: हिंदी में "मृग" केवल हिरन है; पुराने संस्कृत में कोई भी जंगली जानवर।, en: In Hindi mṛg is only the deer; in old Sanskrit any wild animal.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mfga.n#1
+      hi: हिरन
+      en: deer
+      usage: classical
+      source: {id: vaidya, where: 'mfga, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+    - id: mfga.n#2
+      hi: जंगली जानवर
+      en: wild animal
+      usage: classical
+      source: {id: vaidya, where: 'mfga, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vAnara.n
+  lemma: vAnara
+  pos: n
+  nominal: {stem: vAnara, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vAnara.n#1
+      hi: बंदर
+      en: monkey
+      usage: classical
+      source: {id: vaidya, where: 'vAnara, p. 652'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kapi.n
+  lemma: kapi
+  pos: n
+  nominal: {stem: kapi, genders: [m]}
+  level: 4
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kapi.n#1
+      hi: बंदर
+      en: monkey, ape
+      usage: classical
+      source: {id: vaidya, where: 'kapi, p. 166'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SfgAla.n
+  lemma: SfgAla
+  pos: n
+  nominal: {stem: SfgAla, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SfgAla.n#1
+      hi: सियार, गीदड़
+      en: jackal
+      usage: classical
+      source: {id: vaidya, where: 'SfgAla, p. 726'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vfka.n
+  lemma: vfka
+  pos: n
+  nominal: {stem: vfka, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vfka.n#1
+      hi: भेड़िया
+      en: wolf
+      usage: classical
+      source: {id: vaidya, where: 'vfka, p. 685'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SaSaka.n
+  lemma: SaSaka
+  pos: n
+  nominal: {stem: SaSaka, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SaSaka.n#1
+      hi: ख़रगोश
+      en: hare, rabbit
+      usage: classical
+      source: {id: vaidya, where: 'SaSaka, p. 712'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarpa.n
+  lemma: sarpa
+  pos: n
+  nominal: {stem: sarpa, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sarpa.n#1
+      hi: साँप
+      en: snake
+      usage: classical
+      source: {id: vaidya, where: 'sarpa, p. 766'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: matsya.n
+  lemma: matsya
+  pos: n
+  nominal: {stem: matsya, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: matsya.n#1
+      hi: मछली
+      en: fish
+      usage: classical
+      note: {hi: पुल्लिंग; हिंदी "मछली" स्त्रीलिंग है।, en: Masculine.}
+      source: {id: vaidya, where: 'matsya, p. 546'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kUrma.n
+  lemma: kUrma
+  pos: n
+  nominal: {stem: kUrma, genders: [m]}
+  level: 4
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kUrma.n#1
+      hi: कछुआ
+      en: tortoise
+      usage: classical
+      source: {id: vaidya, where: 'kUrma, p. 201'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maRqUka.n
+  lemma: maRqUka
+  pos: n
+  nominal: {stem: maRqUka, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maRqUka.n#1
+      hi: मेंढक
+      en: frog
+      usage: classical
+      source: {id: vaidya, where: 'maRqUka, p. 545'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nakra.n
+  lemma: nakra
+  pos: n
+  nominal: {stem: nakra, genders: [m]}
+  level: 5
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nakra.n#1
+      hi: मगरमच्छ
+      en: crocodile
+      usage: classical
+      source: {id: vaidya, where: 'nakra, p. 366'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Kaga.n
+  lemma: Kaga
+  pos: n
+  nominal: {stem: Kaga, genders: [m]}
+  level: 1
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Kaga.n#1
+      hi: पक्षी, चिड़िया
+      en: bird
+      usage: classical
+      examples:
+        - {sa: KagAH gAyanti, hi: पक्षी गाते हैं।, en: The birds sing., composed: true}
+      source: {id: vaidya, where: 'Kaga, p. 224'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pakzin.n
+  lemma: pakzin
+  pos: n
+  nominal: {stem: pakzin, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pakzin.n#1
+      hi: पक्षी
+      en: bird
+      usage: classical
+      source: {id: vaidya, where: 'pakzin, p. 401'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAka.n
+  lemma: kAka
+  pos: n
+  nominal: {stem: kAka, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kAka.n#1
+      hi: कौआ
+      en: crow
+      usage: classical
+      source: {id: vaidya, where: 'kAka, p. 177'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Suka.n
+  lemma: Suka
+  pos: n
+  nominal: {stem: Suka, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Suka.n#1
+      hi: तोता
+      en: parrot
+      usage: classical
+      source: {id: vaidya, where: 'Suka, p. 722'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mayUra.n
+  lemma: mayUra
+  pos: n
+  nominal: {stem: mayUra, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mayUra.n#1
+      hi: मोर
+      en: peacock
+      usage: classical
+      source: {id: vaidya, where: 'mayUra, p. 556'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kokila.n
+  lemma: kokila
+  pos: n
+  nominal: {stem: kokila, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kokila.n#1
+      hi: कोयल
+      en: cuckoo
+      usage: classical
+      note: {hi: 'पुल्लिंग: कोकिलः। मादा के लिए कोकिला।', en: Masculine kokilaḥ; the female is kokilā.}
+      examples:
+        - {sa: vasante kokilaH gAyati, hi: वसंत में कोयल गाती है।, en: In spring the cuckoo sings., composed: true}
+      source: {id: vaidya, where: 'kokila, p. 209'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: haMsa.n
+  lemma: haMsa
+  pos: n
+  nominal: {stem: haMsa, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: haMsa.n#1
+      hi: हंस
+      en: goose, swan
+      usage: classical
+      source: {id: vaidya, where: 'haMsa, p. 824'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kapota.n
+  lemma: kapota
+  pos: n
+  nominal: {stem: kapota, genders: [m]}
+  level: 4
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kapota.n#1
+      hi: कबूतर
+      en: pigeon, dove
+      usage: classical
+      source: {id: vaidya, where: 'kapota, p. 167'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ulUka.n
+  lemma: ulUka
+  pos: n
+  nominal: {stem: ulUka, genders: [m]}
+  level: 4
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ulUka.n#1
+      hi: उल्लू
+      en: owl
+      usage: classical
+      source: {id: vaidya, where: 'ulUka, p. 147'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bramara.n
+  lemma: Bramara
+  pos: n
+  nominal: {stem: Bramara, genders: [m]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bramara.n#1
+      hi: भौंरा
+      en: bee, large black bee
+      usage: classical
+      source: {id: vaidya, where: 'Bramara, p. 539'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: makzikA.n
+  lemma: makzikA
+  pos: n
+  nominal: {stem: makzikA, genders: [f]}
+  level: 4
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: makzikA.n#1
+      hi: मक्खी
+      en: fly
+      usage: classical
+      source: {id: vaidya, where: 'makzikA, p. 541'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pipIlikA.n
+  lemma: pipIlikA
+  pos: n
+  nominal: {stem: pipIlikA, genders: [f]}
+  level: 3
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pipIlikA.n#1
+      hi: चींटी
+      en: ant
+      usage: classical
+      examples:
+        - {sa: pipIlikA api Sramam karoti, hi: चींटी भी मेहनत करती है।, en: Even an ant works hard., composed: true}
+      source: {id: vaidya, where: 'pipIlikA, p. 438'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kIwa.n
+  lemma: kIwa
+  pos: n
+  nominal: {stem: kIwa, genders: [m]}
+  level: 4
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kIwa.n#1
+      hi: कीड़ा
+      en: worm, insect
+      usage: classical
+      source: {id: vaidya, where: 'kIwa, p. 190'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paSu.n
+  lemma: paSu
+  pos: n
+  nominal: {stem: paSu, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paSu.n#1
+      hi: पशु, जानवर
+      en: animal, beast
+      usage: classical
+      examples:
+        - {sa: jYAnena hInAH paSuBiH samAnAH, hi: ज्ञान के बिना लोग पशु के समान हैं।, en: Without knowledge people are no better than beasts., composed: false, source: {id: dcs, where: 'Hitopadeśa, introduction, 25'}}
+      source: {id: vaidya, where: 'paSu, p. 425'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prARin.n
+  lemma: prARin
+  pos: n
+  nominal: {stem: prARin, genders: [m]}
+  level: 2
+  topics: [life, animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prARin.n#1
+      hi: प्राणी, जीव
+      en: living being, creature
+      usage: classical
+      examples:
+        - {sa: sarve prARinaH suKam icCanti, hi: सब प्राणी सुख चाहते हैं।, en: All living beings want happiness., composed: true}
+      source: {id: vaidya, where: 'prARin, p. 488'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pakza.n
+  lemma: pakza
+  pos: n
+  nominal: {stem: pakza, genders: [m]}
+  level: 3
+  topics: [animals, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pakza.n#1
+      hi: पंख
+      en: wing
+      usage: classical
+      source: {id: vaidya, where: 'pakza, p. 401'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pakza.n#2
+      hi: पखवाड़ा
+      en: fortnight, half of a lunar month
+      usage: classical
+      source: {id: vaidya, where: 'pakza, p. 401'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pakza.n#3
+      hi: पक्ष, तरफ़
+      en: side, party
+      usage: classical
+      source: {id: vaidya, where: 'pakza, p. 401'}
+      hi_by: sanstok
+      reviewed: false

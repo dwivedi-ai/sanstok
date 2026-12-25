@@ -1,0 +1,13 @@
+CREATE UNIQUE INDEX entry_id ON entry(id);
+CREATE INDEX entry_fold ON entry(fold, pop DESC);
+CREATE INDEX entry_skel ON entry(skel, pop DESC);
+CREATE INDEX spelled_skel ON spelled(skel);
+CREATE INDEX entry_rank ON entry(rank);
+CREATE INDEX entry_level ON entry(level, pop DESC);
+CREATE INDEX term_en_term ON term_en(term, score DESC, n);
+CREATE INDEX term_hi_term ON term_hi(term, score DESC, n);
+CREATE INDEX term_hi_skel ON term_hi(skel, score DESC, n);
+CREATE INDEX bridge_hindi ON bridge(hindi);
+CREATE INDEX bridge_skel ON bridge(skel);
+CREATE INDEX slip_key ON slip(key);
+CREATE INDEX form_skel_skel ON form_skel(skel, pop DESC);

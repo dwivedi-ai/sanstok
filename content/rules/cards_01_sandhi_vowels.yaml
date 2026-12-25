@@ -1,0 +1,998 @@
+# Rule cards: sandhi in general, word endings, vowel sandhi.
+# Source: docs/research_notes/How to write correct Sanskrit/02. In examples, "a + b = c" means: a and b are written together as c.
+- id: sandhi.when
+  level: 2
+  title:
+    hi: सन्धि कब ज़रूरी है
+    en: When joining sounds is required
+  say:
+    hi: 'दो आवाज़ें पास आकर बदल जाएँ, तो उसे “सन्धि” कहते हैं: न + अस्ति = नास्ति। शब्द के अन्दर, उपसर्ग और धातु
+      के बीच, और समास में सन्धि ज़रूरी है। गद्य में दो अलग शब्दों के बीच यह आपकी इच्छा पर है।'
+    en: 'When two sounds meet and change, that is sandhi: na + asti = nāsti. It is required inside a word, between
+      a prefix and its verb, and in a compound. Between separate words of prose it is your choice.'
+  detail:
+    hi: 'बिना सन्धि के लिखें तो हर शब्द का अन्त वैसा रखिए जैसा रुकने पर होता है: रामः, वाक्। एक ही वाक्य में कभी
+      सन्धि, कभी नहीं, ऐसा न कीजिए। श्लोक की आधी पंक्ति के अन्दर सन्धि छोड़ना दोष माना जाता है।'
+    en: 'If you leave words unjoined, give each word the form it has before a pause: rāmaḥ, vāk. Do not mix joined
+      and unjoined in one sentence. Inside a half-verse, leaving sandhi out counts as a fault.'
+  examples:
+    - sa: न + अस्ति = नास्ति
+      hi: न + है = नहीं है
+      en: not + is = is not
+      composed: true
+    - sa: रामः गच्छति
+      hi: राम जाता है (बिना सन्धि, ठीक है)
+      en: Rama goes (unjoined, correct)
+      composed: true
+    - sa: रामो गच्छति
+      hi: राम जाता है (सन्धि के साथ, यह भी ठीक है)
+      en: Rama goes (joined, also correct)
+      composed: true
+  disputed:
+    hi: किसी पुराने श्लोक में यह नियम चार हिस्सों में कहा गया है। उसका लेखक पक्का मालूम नहीं; यह पाणिनि का सूत्र
+      नहीं है।
+    en: The rule comes from an old verse whose author is not known for certain. It is not a sutra of Panini.
+  sources: [kaumudi 8.4.18, balamanorama 8.4.18, kashika 6.1.72, kale §18a, vamana 5.1.2, dandin 3.159]
+  see: [sandhi.compound, sandhi.verse, sandhi.pausa]
+
+- id: sandhi.pausa
+  level: 2
+  title:
+    hi: रुकने पर शब्द का अन्त
+    en: How a word ends before a pause
+  say:
+    hi: 'संस्कृत शब्द के अन्त में गिनी-चुनी आवाज़ें ही आती हैं: कोई स्वर, या क्, ट्, त्, प्, ङ्, न्, म् और विसर्ग
+      (ः)। बाक़ी हर अन्त इन्हीं में से किसी में बदल जाता है: वाच् से वाक्, सुहृद् से सुहृत्।'
+    en: 'A Sanskrit word may end only in a vowel or in k, ṭ, t, p, ṅ, n, m or ḥ. Any other ending changes into one
+      of these: vāc becomes vāk, suhṛd becomes suhṛt.'
+  examples:
+    - sa: वाच् = वाक्
+      hi: वाणी
+      en: speech
+      source: whitney §142
+    - sa: विश् = विट्
+      hi: प्रजा
+      en: people
+      source: whitney §145
+    - sa: रामस् = रामः
+      hi: राम
+      en: Rama
+      source: kaumudi 8.3.15
+  sources: [macdonell §27, whitney §149, whitney §150]
+  see: ["8.2.23", "8.2.30", "8.2.36", "8.2.39", "8.3.15", "8.4.56"]
+
+- id: sandhi.gap
+  level: 3
+  title:
+    hi: छूटी हुई जगह को मत भरिए
+    en: Do not close the gap
+  say:
+    hi: 'सन्धि में कभी एक आवाज़ गिर जाती है और दो स्वर आमने-सामने रह जाते हैं: ते आगताः से त आगताः। अब इन दोनों
+      को दोबारा मत जोड़िए। तागताः ग़लत है।'
+    en: 'Sandhi sometimes drops a sound and leaves two vowels facing each other: te āgatāḥ becomes ta āgatāḥ. Do
+      not join them a second time. tāgatāḥ is wrong.'
+  examples:
+    - sa: ते + आगताः = त आगताः
+      hi: वे आए
+      en: they came
+      source: kaumudi 8.3.19
+    - sa: कः + आस्ते = क आस्ते
+      hi: कौन बैठा है?
+      en: who is sitting?
+      source: kaumudi 8.3.19
+  wrong:
+    - sa: तागताः
+      hi: वे आए
+      en: they came
+      composed: true
+  sources: [kashika 8.2.1, whitney §132, whitney §175, macdonell §22]
+  see: ["8.3.19", "8.2.1", "6.1.134"]
+
+- id: sandhi.final-r
+  level: 3
+  title:
+    hi: पुनः का असली अन्त “र्” है
+    en: Some words really end in r
+  say:
+    hi: विसर्ग के पीछे असल में स् या र् छिपा होता है। ज़्यादातर शब्दों में स् है (रामः)। पर पुनर्, प्रातर्, अन्तर्,
+      स्वर् में र् है। इसलिए पुनः + अपि = पुनर् अपि, न कि पुनो ऽपि।
+    en: Behind a visarga hides either s or r. Most words have s (rāmaḥ). But punar, prātar, antar and svar have
+      r. So punaḥ + api = punar api, not puno 'pi.
+  detail:
+    hi: यही बात ऋ वाले शब्दों को पुकारने में है (मातः, पितः = माँ!, पिताजी!) और अजागर् जैसी कुछ क्रियाओं में।
+    en: The same holds when you call someone whose word ends in ṛ (mātaḥ, pitaḥ, “mother!”, “father!”), and for
+      a few verb forms such as ajāgar.
+  examples:
+    - sa: पुनर् + अपि = पुनर् अपि
+      hi: फिर भी
+      en: again
+      source: whitney §178
+    - sa: प्रातर् + अत्र = प्रातर् अत्र
+      hi: सुबह यहाँ
+      en: here in the morning
+      source: whitney §178
+  wrong:
+    - sa: पुनो ऽपि
+      hi: फिर भी
+      en: again
+      composed: true
+  sources: [macdonell §46, whitney §169, whitney §178]
+  see: ["8.2.66", "6.1.113", "6.1.114", "8.3.14"]
+
+- id: sandhi.optional
+  level: 4
+  title:
+    hi: जहाँ सन्धि के दो रूप ठीक हैं
+    en: Where two joined forms are both right
+  say:
+    hi: 'कुछ जगह व्याकरण दो रूप मानता है: हरिः शेते और हरिश् शेते, तच् शिव और तच् छिव। दोनों सही हैं। यह ऐप वह रूप
+      पहले दिखाता है जो किताबों में ज़्यादा चलता है।'
+    en: 'In some places grammar allows two forms: hariḥ śete and hariś śete, tac śiva and tac chiva. Both are right.
+      This app shows the one that is more common in books first.'
+  examples:
+    - sa: हरिः + शेते = हरिश् शेते
+      hi: हरि सोता है
+      en: Hari sleeps
+      composed: true
+  sources: [kaumudi 8.3.36, kaumudi 8.4.63, whitney §172, whitney §203]
+  see: ["8.3.36", "8.4.63", "8.4.45", "8.4.59", "8.3.19"]
+
+- id: sandhi.compound
+  level: 3
+  title:
+    hi: समास के अन्दर सन्धि
+    en: Sandhi inside a compound
+  say:
+    hi: 'कई शब्द मिलकर एक शब्द बनें, तो उसे “समास” कहते हैं। समास के अन्दर सन्धि हमेशा करनी पड़ती है। पहले शब्द
+      के अन्त का न् गिर जाता है: राजन् + पुरुष = राजपुरुष।'
+    en: 'When several words become one, that is a compound. Inside it sandhi must always be made. A final n of the
+      first word drops: rājan + puruṣa = rājapuruṣa.'
+  examples:
+    - sa: राजन् + पुरुष = राजपुरुष
+      hi: राजा का आदमी
+      en: the king's man
+      source: kaumudi 8.2.7
+    - sa: राजन् + अश्व = राजाश्व
+      hi: राजा का घोड़ा
+      en: the king's horse
+      source: kaumudi 8.2.7
+  sources: [kaumudi 8.4.18, kaumudi 8.2.7, varttika 6.1.127, whitney §109, macdonell §16]
+  see: ["8.2.7", "8.3.45", "8.4.3", sandhi.when]
+
+- id: sandhi.pragrhya
+  level: 3
+  title:
+    hi: वे स्वर जो कभी नहीं जुड़ते
+    en: Vowels that never join
+  say:
+    hi: दो चीज़ों वाले रूप (द्विवचन) के अन्त में ई, ऊ या ए हो, तो उसे अगले स्वर से कभी नहीं जोड़ते। हरी एतौ (ये
+      दो हरि) ऐसे ही रहता है। इन स्वरों को “प्रगृह्य” कहते हैं।
+    en: When a form for two (dual) ends in ī, ū or e, it never joins the next vowel. harī etau, these two Haris,
+      stays as it is. Such vowels are called pragṛhya.
+  detail:
+    hi: 'अहो, अमी और अकेले स्वर वाले अव्यय भी नहीं जुड़ते: अहो ईशाः, अमी ईशाः।'
+    en: 'aho, amī and particles of a single vowel do not join either: aho īśāḥ, amī īśāḥ.'
+  examples:
+    - sa: हरी एतौ
+      hi: ये दो हरि
+      en: these two Haris
+      source: kaumudi 1.1.11
+    - sa: गङ्गे अमू
+      hi: वे दो गंगाएँ
+      en: those two Gangas
+      source: kaumudi 1.1.11
+  wrong:
+    - sa: हर्येतौ
+      hi: ये दो हरि
+      en: these two Haris
+      composed: true
+  sources: [kaumudi 6.1.125, kaumudi 1.1.11, whitney §138]
+  see: ["1.1.11", "1.1.12", "1.1.14", "1.1.15", "6.1.125"]
+
+- id: sandhi.verse
+  level: 4
+  title:
+    hi: श्लोक में सन्धि
+    en: Sandhi in verse
+  say:
+    hi: श्लोक की आधी पंक्ति के अन्दर सब शब्द जोड़कर लिखे जाते हैं। आधे श्लोक के अन्त में रुकते हैं, वहाँ सन्धि नहीं
+      होती।
+    en: Inside a half-verse all words are joined. At the end of the half you pause, and there is no sandhi there.
+  detail:
+    hi: दण्डी कहते हैं कि “मैं जोड़ना नहीं चाहता था” कोई बहाना नहीं; पर प्रगृह्य स्वर अलग ही रहते हैं।
+    en: Dandin says “I did not mean to join them” is no excuse; but pragrhya vowels do stay apart.
+  examples:
+    - sa: धर्मः + एव = धर्म एव
+      hi: धर्म ही
+      en: dharma alone
+      composed: true
+  sources: [vamana 5.1.2, dandin 3.159, whitney §125, macdonell §26]
+  see: [sandhi.when, sandhi.pragrhya]
+
+- id: "1.1.1"
+  level: 3
+  title:
+    hi: 'वृद्धि: आ, ऐ, औ'
+    en: 'Vriddhi: ā, ai, au'
+  sutra: वृद्धिरादैच्
+  say:
+    hi: 'स्वर दो क़दम ऊपर चढ़ सकते हैं। दूसरा क़दम “वृद्धि” है: अ से आ, इ से ऐ, उ से औ, ऋ से आर्।'
+    en: 'Vowels can climb two steps. The second step is called vṛddhi: a to ā, i to ai, u to au, ṛ to ār.'
+  examples:
+    - sa: शिव = शैव
+      hi: शिव से शैव (शिव का भक्त)
+      en: from Shiva, a follower of Shiva
+      source: kaumudi 7.2.117
+  sources: [kaumudi 1.1.1, whitney §235, whitney §236]
+  see: ["1.1.2"]
+
+- id: "1.1.2"
+  level: 3
+  title:
+    hi: 'गुण: अ, ए, ओ'
+    en: 'Guna: a, e, o'
+  sutra: अदेङ् गुणः
+  say:
+    hi: 'स्वर का पहला क़दम ऊपर “गुण” है: इ से ए, उ से ओ, ऋ से अर्। इसी से नी (ले जाना) से नेतुम् और भू (होना) से
+      भवति बनता है।'
+    en: 'The first step up for a vowel is called guṇa: i to e, u to o, ṛ to ar. That is how nī, lead, gives netum
+      and bhū, be, gives bhavati.'
+  examples:
+    - sa: नी = नेतुम्
+      hi: ले जाना, ले जाने के लिए
+      en: lead, to lead
+      source: kaumudi 7.3.84
+  sources: [kaumudi 1.1.2, whitney §235]
+  see: ["1.1.1", "1.1.3", "7.3.84"]
+  covers: ["1.1.3", "1.1.51"]
+
+- id: "1.1.5"
+  level: 5
+  title:
+    hi: जहाँ स्वर ऊपर नहीं चढ़ता
+    en: Endings that keep the vowel low
+  sutra: क्ङिति च
+  say:
+    hi: 'प्रत्यय (शब्द के अन्त में जुड़ने वाला टुकड़ा) त जैसा हो, तो धातु का स्वर नहीं बदलता: भू से भूत, नी से नीत।'
+    en: 'Before an ending like ta the vowel of the root does not climb: bhū gives bhūta, nī gives nīta.'
+  examples:
+    - sa: भू + त = भूत
+      hi: हो चुका
+      en: having become
+      source: kaumudi 1.1.5
+  sources: [kaumudi 1.1.5]
+  see: ["1.1.2", "7.3.84"]
+
+- id: "1.1.11"
+  level: 3
+  title:
+    hi: द्विवचन के ई, ऊ, ए नहीं जुड़ते
+    en: Dual ī, ū, e do not join
+  sutra: ईदूदेद्द्विवचनं प्रगृह्यम्
+  say:
+    hi: द्विवचन (दो चीज़ों वाला रूप) ई, ऊ या ए पर ख़त्म हो, तो आगे स्वर आने पर भी दोनों अलग रहते हैं। यह संज्ञा
+      में भी है और क्रिया में भी।
+    en: If a dual form (the form for two) ends in ī, ū or e, it stays separate even before a vowel. This holds for
+      nouns and for verbs.
+  examples:
+    - sa: हरी एतौ
+      hi: ये दो हरि
+      en: these two Haris
+      source: kaumudi 1.1.11
+    - sa: विष्णू इमौ
+      hi: ये दो विष्णु
+      en: these two Vishnus
+      source: kaumudi 1.1.11
+    - sa: पचेते इमौ
+      hi: ये दोनों पकाते हैं
+      en: these two cook
+      source: kaumudi 1.1.11
+  wrong:
+    - sa: हरीमे
+      hi: ये दो हरि
+      en: these two Haris
+      composed: true
+  disputed:
+    hi: मणीव, दम्पतीव जैसे पुराने रूप मिलते हैं। काशिका इन्हें अपवाद कहती है, बाद के वैयाकरण यहाँ इव नहीं, व मानते
+      हैं।
+    en: Old forms like maṇīva and dampatīva exist. The Kashika calls them exceptions; later grammarians read va,
+      not iva, there.
+  sources: [kaumudi 1.1.11, kashika 1.1.11, whitney §138]
+  see: [sandhi.pragrhya, "6.1.125"]
+
+- id: "1.1.12"
+  level: 4
+  title:
+    hi: अमी और अमू नहीं जुड़ते
+    en: amī and amū do not join
+  sutra: अदसो मात्
+  say:
+    hi: अदस् (वह) के रूप अमी (वे सब) और अमू (वे दो) आगे के स्वर से नहीं जुड़ते।
+    en: amī, those, and amū, those two, from adas, do not join the next vowel.
+  examples:
+    - sa: अमी ईशाः
+      hi: वे स्वामी
+      en: those lords
+      source: kaumudi 1.1.12
+  sources: [kaumudi 1.1.12, whitney §138]
+  see: [sandhi.pragrhya]
+
+- id: "1.1.14"
+  level: 5
+  title:
+    hi: अकेले स्वर वाला अव्यय
+    en: A particle of one vowel
+  sutra: निपात एकाजनाङ्
+  say:
+    hi: इ, उ, आ जैसे एक स्वर के पुकार वाले शब्द आगे के स्वर से नहीं जुड़ते। पर उपसर्ग आ जुड़ता है।
+    en: Exclamations of a single vowel, like i, u, ā, do not join the next vowel. But the prefix ā does join.
+  examples:
+    - sa: इ इन्द्रः
+      hi: अरे, इन्द्र!
+      en: ah, Indra!
+      source: kaumudi 1.1.14
+  sources: [kaumudi 1.1.14, whitney §138]
+  see: [sandhi.pragrhya]
+  covers: ["1.1.13", "1.1.17", "1.1.18", "1.1.19"]
+
+- id: "1.1.15"
+  level: 4
+  title:
+    hi: अहो, अथो नहीं जुड़ते
+    en: aho and atho do not join
+  sutra: ओत्
+  say:
+    hi: 'ओ पर ख़त्म होने वाले अव्यय आगे के स्वर से नहीं जुड़ते: अहो ईशाः।'
+    en: 'Particles that end in o do not join the next vowel: aho īśāḥ.'
+  examples:
+    - sa: अहो ईशाः
+      hi: अहो, स्वामी लोग!
+      en: oh, lords!
+      source: kaumudi 1.1.15
+  sources: [kaumudi 1.1.15, whitney §138]
+  see: [sandhi.pragrhya, "1.1.16"]
+
+- id: "1.1.16"
+  level: 5
+  title:
+    hi: विष्णो इति
+    en: viṣṇo before iti
+  sutra: सम्बुद्धौ शाकल्यस्येतावनार्षे
+  say:
+    hi: 'ओ पर ख़त्म होने वाला सम्बोधन (पुकारने का रूप) इति से पहले अलग रह सकता है: विष्णो इति। विष्णव् इति और विष्ण
+      इति भी ठीक हैं।'
+    en: 'A form of address ending in o may stay apart before iti: viṣṇo iti. viṣṇav iti and viṣṇa iti are also right.'
+  examples:
+    - sa: विष्णो इति
+      hi: “हे विष्णु” ऐसा
+      en: “O Vishnu”, thus
+      source: kaumudi 1.1.16
+  sources: [kaumudi 1.1.16, whitney §134]
+  see: [sandhi.pragrhya, "6.1.78"]
+
+- id: "1.4.109"
+  level: 5
+  title:
+    hi: 'संहिता: आवाज़ों का बिल्कुल पास आना'
+    en: 'Saṃhitā: sounds in closest contact'
+  sutra: परः सन्निकर्षः संहिता
+  say:
+    hi: सन्धि के नियम तभी लगते हैं जब दो आवाज़ें बिना रुके एक के बाद एक बोली जाएँ। इस नज़दीकी को “संहिता” कहते हैं।
+      रुक गए तो सन्धि नहीं।
+    en: Sandhi rules work only when two sounds are spoken one after the other without a stop. This closeness is
+      called saṃhitā. If you pause, there is no sandhi.
+  examples:
+    - sa: दधि अत्र
+      hi: दही यहाँ है (बीच में रुककर)
+      en: curds here (with a pause)
+      source: kashika 6.1.72
+  sources: [kashika 1.4.109, kaumudi 1.4.110, kashika 6.1.72]
+  see: [sandhi.when]
+  covers: ["1.4.110", "6.1.72"]
+
+- id: "6.1.73"
+  level: 3
+  title:
+    hi: छ से पहले च्
+    en: A c before ch
+  sutra: छे च
+  say:
+    hi: 'छोटे स्वर के बाद छ् आए तो उससे पहले च् जुड़ जाता है: शिव + छाया = शिवच्छाया।'
+    en: 'After a short vowel, ch gets a c in front of it: śiva + chāyā = śivacchāyā.'
+  examples:
+    - sa: शिव + छाया = शिवच्छाया
+      hi: शिव की छाया
+      en: Shiva's shadow
+      source: kaumudi 6.1.73
+  sources: [kaumudi 6.1.73, whitney §227]
+  see: ["6.1.75", script.doubling]
+
+- id: "6.1.74"
+  level: 4
+  title:
+    hi: आ और मा के बाद छ
+    en: ch after ā and mā
+  sutra: आङ्माङोश्च
+  say:
+    hi: उपसर्ग आ और निषेध वाले मा के बाद भी छ् से पहले च् ज़रूर आता है।
+    en: After the prefix ā and the prohibiting mā, ch also always gets a c.
+  examples:
+    - sa: आ + छादयति = आच्छादयति
+      hi: ढकता है
+      en: covers
+      source: kaumudi 6.1.74
+  sources: [kaumudi 6.1.74, whitney §227]
+  see: ["6.1.73"]
+
+- id: "6.1.75"
+  level: 4
+  title:
+    hi: लम्बे स्वर के बाद छ
+    en: ch after a long vowel
+  sutra: दीर्घात्
+  say:
+    hi: 'लम्बे स्वर के बाद भी च् जुड़ता है। पर दो शब्दों के बीच यह इच्छा पर है: लक्ष्मीच्छाया या लक्ष्मीछाया।'
+    en: 'After a long vowel ch also takes a c. Between two words it is optional: lakṣmīcchāyā or lakṣmīchāyā.'
+  examples:
+    - sa: लक्ष्मी + छाया = लक्ष्मीच्छाया
+      hi: लक्ष्मी की छाया
+      en: Lakshmi's shadow
+      source: kaumudi 6.1.76
+  sources: [kaumudi 6.1.75, kaumudi 6.1.76, whitney §227]
+  see: ["6.1.73"]
+  covers: ["6.1.76"]
+
+- id: "6.1.77"
+  level: 2
+  title:
+    hi: इ, उ, ऋ का य्, व्, र् बनना
+    en: i, u, ṛ become y, v, r
+  sutra: इको यणचि
+  say:
+    hi: 'इ, उ, ऋ के बाद कोई दूसरी तरह का स्वर आए, तो वे य्, व्, र् बन जाते हैं: इति + आह = इत्य् आह। इसे “यण् सन्धि”
+      कहते हैं।'
+    en: 'When i, u or ṛ meets a different vowel, it turns into y, v or r: iti + āha = ity āha. This is called yaṇ
+      sandhi.'
+  examples:
+    - sa: इति + आह = इत्य् आह
+      hi: ऐसा कहा
+      en: thus he said
+      source: whitney §129
+    - sa: मधु + इव = मध्व् इव
+      hi: शहद जैसा
+      en: like honey
+      source: whitney §129
+  sources: [kaumudi 6.1.77, whitney §129]
+  see: ["6.1.101", "6.1.127"]
+
+- id: "6.1.78"
+  level: 3
+  title:
+    hi: ए, ओ, ऐ, औ का अय्, अव्, आय्, आव् बनना
+    en: e, o, ai, au become ay, av, āy, āv
+  sutra: एचोऽयवायावः
+  say:
+    hi: 'इन चार स्वरों के बाद स्वर आए, तो वे खुल जाते हैं: ए से अय्, ओ से अव्, ऐ से आय्, औ से आव्। शब्द के अन्दर
+      यही रहता है: नै + अक = नायक।'
+    en: 'Before a vowel these four open up: e to ay, o to av, ai to āy, au to āv. Inside a word it stays so: nai
+      + aka = nāyaka.'
+  detail:
+    hi: दो शब्दों के बीच य् प्रायः गिर जाता है (त आगताः), पर आव् का व् प्रायः रहता है (ताव् एव)।
+    en: Between two words the y usually drops (ta āgatāḥ), while the v of āv usually stays (tāv eva).
+  examples:
+    - sa: नै + अक = नायक
+      hi: ले जाने वाला, नेता
+      en: leader
+      source: kaumudi 6.1.78
+    - sa: तौ + एव = ताव् एव
+      hi: वे दोनों ही
+      en: just those two
+      source: whitney §134
+  sources: [kaumudi 6.1.78, whitney §131, whitney §134, macdonell §22]
+  see: ["8.3.19", "6.1.109"]
+  covers: ["6.1.79"]
+
+- id: "6.1.87"
+  level: 2
+  title:
+    hi: अ + इ = ए, अ + उ = ओ
+    en: a + i = e, a + u = o
+  sutra: आद्गुणः
+  say:
+    hi: 'अ या आ के बाद इ आए तो दोनों मिलकर ए, उ आए तो ओ, ऋ आए तो अर् बनते हैं: न + इति = नेति। इसे “गुण सन्धि” कहते
+      हैं।'
+    en: 'a or ā joins a following i into e, u into o, ṛ into ar: na + iti = neti. This is called guṇa sandhi.'
+  examples:
+    - sa: उप + इन्द्र = उपेन्द्र
+      hi: उपेन्द्र (विष्णु का नाम)
+      en: Upendra, a name of Vishnu
+      source: whitney §127
+    - sa: गङ्गा + उदक = गङ्गोदक
+      hi: गंगाजल
+      en: water of the Ganga
+      source: whitney §127
+    - sa: महा + ऋषि = महर्षि
+      hi: महर्षि
+      en: great seer
+      source: kaumudi 6.1.87
+  sources: [kaumudi 6.1.87, whitney §127]
+  see: ["6.1.88", "6.1.101", "1.1.2"]
+
+- id: "6.1.88"
+  level: 2
+  title:
+    hi: अ + ए = ऐ, अ + ओ = औ
+    en: a + e = ai, a + o = au
+  sutra: वृद्धिरेचि
+  say:
+    hi: 'अ या आ के बाद ए या ऐ आए तो ऐ बनता है, ओ या औ आए तो औ: तव + एव = तवैव। इसे “वृद्धि सन्धि” कहते हैं।'
+    en: 'a or ā joins a following e or ai into ai, and o or au into au: tava + eva = tavaiva. This is called vṛddhi
+      sandhi.'
+  examples:
+    - sa: कृष्ण + एकत्व = कृष्णैकत्व
+      hi: कृष्ण के साथ एक होना
+      en: oneness with Krishna
+      source: kaumudi 6.1.88
+    - sa: तव + एव = तवैव
+      hi: तुम्हारा ही
+      en: yours alone
+      source: varttika 6.1.94
+  sources: [kaumudi 6.1.88, whitney §127]
+  see: ["6.1.87", "6.1.94"]
+
+- id: "6.1.89"
+  level: 5
+  title:
+    hi: उप + एति = उपैति
+    en: upa + eti = upaiti
+  sutra: एत्येधत्यूठ्सु
+  say:
+    hi: 'आम तौर पर उपसर्ग के अ के बाद धातु का ए वैसा ही रहता है (प्रेजते)। पर एति (जाता है) और एधते (बढ़ता है) में
+      ऐ बनता है: उपैति।'
+    en: 'Normally a root''s e stays e after a prefix in a (prejate). But with eti, goes, and edhate, grows, it becomes
+      ai: upaiti.'
+  examples:
+    - sa: उप + एति = उपैति
+      hi: पास जाता है
+      en: approaches
+      source: kaumudi 6.1.89
+  sources: [kaumudi 6.1.89, whitney §137]
+  see: ["6.1.94", "6.1.88"]
+
+- id: "6.1.90"
+  level: 4
+  title:
+    hi: बीते समय के अ- के बाद
+    en: After the past-tense a-
+  sutra: आटश्च
+  say:
+    hi: 'बीते समय की क्रिया के आगे अ लगता है। धातु स्वर से शुरू हो, तो दोनों मिलकर वृद्धि बनते हैं, गुण नहीं: इच्छति
+      (चाहता है) से ऐच्छत्, न कि एच्छत्।'
+    en: 'The past tense puts an a in front of the verb. If the verb starts with a vowel, the two give vṛddhi, not
+      guṇa: icchati, wants, gives aicchat, not ecchat.'
+  examples:
+    - sa: अ + इच्छत् = ऐच्छत्
+      hi: चाहा
+      en: wanted
+      composed: true
+  sources: [kaumudi 6.1.90, whitney §136]
+  see: [tense.augment, "6.4.72"]
+
+- id: "6.1.91"
+  level: 5
+  title:
+    hi: प्र + ऋच्छति = प्रार्च्छति
+    en: pra + ṛcchati = prārcchati
+  sutra: उपसर्गादृति धातौ
+  say:
+    hi: उपसर्ग के अ के बाद ऋ से शुरू होने वाली धातु आए, तो अर् नहीं, आर् बनता है।
+    en: When a prefix in a meets a root that starts with ṛ, the result is ār, not ar.
+  examples:
+    - sa: प्र + ऋच्छति = प्रार्च्छति
+      hi: आगे जाता है
+      en: goes forth
+      source: kaumudi 6.1.91
+  sources: [kaumudi 6.1.91, whitney §137]
+  see: ["6.1.87"]
+  covers: ["6.1.92"]
+
+- id: "6.1.94"
+  level: 4
+  title:
+    hi: प्र + एजते = प्रेजते
+    en: pra + ejate = prejate
+  sutra: एङि पररूपम्
+  say:
+    hi: उपसर्ग के अ के बाद धातु ए या ओ से शुरू हो, तो ऐ/औ नहीं बनता; धातु का ए/ओ वैसा ही रहता है।
+    en: 'When a prefix in a meets a root starting with e or o, no ai or au arises: the e or o of the root simply
+      stays.'
+  examples:
+    - sa: प्र + एजते = प्रेजते
+      hi: काँपता है
+      en: trembles
+      source: kaumudi 6.1.94
+    - sa: उप + ओषति = उपोषति
+      hi: जलाता है
+      en: burns
+      source: kaumudi 6.1.94
+  sources: [kaumudi 6.1.94, whitney §137]
+  see: ["6.1.88", "6.1.89"]
+  covers: ["6.1.98"]
+
+- id: "6.1.95"
+  level: 4
+  title:
+    hi: ओम् से पहले का अ
+    en: a before om
+  sutra: ओमाङोश्च
+  say:
+    hi: 'अ या आ के बाद ओम् आए, तो औम् नहीं, ओम् ही रहता है: शिवाय + ओम् = शिवायोम्।'
+    en: 'Before om, a or ā simply disappears: śivāya + om = śivāyom, not aum.'
+  examples:
+    - sa: शिवाय + ओम् = शिवायोम्
+      hi: शिव को, ओम्
+      en: to Shiva, om
+      source: kaumudi 6.1.95
+    - sa: शिव + एहि = शिवेहि
+      hi: हे शिव, आओ
+      en: come, Shiva
+      source: kaumudi 6.1.95
+  sources: [kaumudi 6.1.95]
+  see: ["6.1.88"]
+
+- id: "6.1.97"
+  level: 5
+  title:
+    hi: पच + अन्ति = पचन्ति
+    en: paca + anti = pacanti
+  sutra: अतो गुणे
+  say:
+    hi: शब्द के अन्दर प्रत्यय अ, ए या ओ से शुरू हो, तो पहले का अ हट जाता है। इसलिए पचान्ति नहीं, पचन्ति।
+    en: Inside a word, an a drops before an ending that starts with a, e or o. So it is pacanti, not pacānti.
+  examples:
+    - sa: पच + अन्ति = पचन्ति
+      hi: वे पकाते हैं
+      en: they cook
+      source: kaumudi 6.1.97
+  wrong:
+    - sa: पचान्ति
+      hi: वे पकाते हैं
+      en: they cook
+      composed: true
+  sources: [kaumudi 6.1.97]
+  see: ["6.1.101"]
+
+- id: "6.1.101"
+  level: 1
+  title:
+    hi: एक जैसे दो स्वर = एक लम्बा स्वर
+    en: Two like vowels = one long vowel
+  sutra: अकः सवर्णे दीर्घः
+  say:
+    hi: 'एक ही तरह के दो स्वर मिलें, तो एक लम्बा स्वर बनता है: न + अस्ति = नास्ति। इसे “दीर्घ सन्धि” कहते हैं। हिन्दी
+      के विद्यालय, हिमालय ऐसे ही बने हैं।'
+    en: 'Two vowels of the same kind make one long vowel: na + asti = nāsti. Hindi words like vidyālaya and himālaya
+      were made this way.'
+  examples:
+    - sa: विद्या + आलय = विद्यालय
+      hi: विद्यालय
+      en: school
+      composed: true
+    - sa: श्री + ईश = श्रीश
+      hi: लक्ष्मी के स्वामी
+      en: lord of Lakshmi
+      source: whitney §126
+    - sa: दैत्य + अरि = दैत्यारि
+      hi: दैत्यों का शत्रु
+      en: enemy of the demons
+      source: whitney §126
+  sources: [kaumudi 6.1.101, whitney §126]
+  see: ["6.1.87", "6.1.77"]
+  covers: ["1.1.9", "1.1.10", "1.1.69", "1.1.70", "1.1.71"]
+
+- id: "6.1.109"
+  level: 2
+  title:
+    hi: ए, ओ के बाद का अ
+    en: a after e and o
+  sutra: एङः पदान्तादति
+  say:
+    hi: 'शब्द के अन्त में ए या ओ हो और अगला शब्द अ से शुरू हो, तो वह अ बोला नहीं जाता। उसकी जगह ऽ लिखते हैं: ते
+      + अपि = ते ऽपि। ऽ को “अवग्रह” कहते हैं।'
+    en: 'If a word ends in e or o and the next begins with a, that a is not spoken. We write ऽ (an apostrophe) in
+      its place: te + api = te ''pi. The sign is called avagraha.'
+  examples:
+    - sa: ते + अपि = ते ऽपि
+      hi: वे भी
+      en: they too
+      source: whitney §135
+    - sa: हरे + अव = हरे ऽव
+      hi: हे हरि, बचाओ
+      en: protect, O Hari
+      source: kaumudi 6.1.109
+  sources: [kaumudi 6.1.109, whitney §135]
+  see: [script.avagraha, "6.1.113"]
+  covers: ["6.1.115", "6.1.116", "6.1.117", "6.1.118", "6.1.119", "6.1.120", "6.1.121"]
+
+- id: "6.1.113"
+  level: 2
+  title:
+    hi: रामः + अत्र = रामोऽत्र
+    en: rāmaḥ + atra = rāmo 'tra
+  sutra: अतो रोरप्लुतादप्लुते
+  say:
+    hi: 'शब्द के अन्त में अः हो और आगे अ आए, तो अः का ओ बन जाता है और अगला अ छिप जाता है: रामः + अत्र = रामो ऽत्र।'
+    en: 'When a word ends in aḥ and the next starts with a, aḥ becomes o and the next a is hidden: rāmaḥ + atra
+      = rāmo ''tra.'
+  detail:
+    hi: यह केवल स् वाले विसर्ग में होता है। पुनः में असल में र् है, इसलिए पुनर् अपि।
+    en: This happens only where the visarga stands for s. punaḥ really ends in r, so it gives punar api.
+  examples:
+    - sa: शिवः + अर्च्यः = शिवो ऽर्च्यः
+      hi: शिव पूजने योग्य हैं
+      en: Shiva is to be worshipped
+      source: kaumudi 6.1.113
+    - sa: रामः + अत्र = रामो ऽत्र
+      hi: राम यहाँ है
+      en: Rama is here
+      composed: true
+  sources: [kaumudi 6.1.113, whitney §175]
+  see: ["6.1.114", "6.1.109", sandhi.final-r]
+
+- id: "6.1.114"
+  level: 2
+  title:
+    hi: रामः + गच्छति = रामो गच्छति
+    en: rāmaḥ + gacchati = rāmo gacchati
+  sutra: हशि च
+  say:
+    hi: 'अः के बाद गूँजने वाला व्यंजन आए, तो अः का ओ बन जाता है। गूँजने वाले व्यंजन हैं: हर वर्ग के आख़िरी तीन (ग
+      घ ङ, ज झ ञ, द ध न…) और य र ल व ह।'
+    en: Before a voiced consonant, aḥ becomes o. Voiced consonants are the last three of each row (g gh ṅ, j jh
+      ñ, d dh n …) and y r l v h.
+  detail:
+    hi: 'प्, त्, क्, स् जैसे बिना गूँज वाले व्यंजन से पहले ओ नहीं बनता: रामः पठति।'
+    en: 'Before an unvoiced consonant such as p, t, k or s there is no o: rāmaḥ paṭhati.'
+  examples:
+    - sa: शिवः + वन्द्यः = शिवो वन्द्यः
+      hi: शिव प्रणाम के योग्य हैं
+      en: Shiva is to be saluted
+      source: kaumudi 6.1.114
+    - sa: रामः + गच्छति = रामो गच्छति
+      hi: राम जाता है
+      en: Rama goes
+      composed: true
+  wrong:
+    - sa: रामो पठति
+      hi: राम पढ़ता है
+      en: Rama reads
+      composed: true
+  sources: [kaumudi 6.1.114, whitney §175]
+  see: ["6.1.113", "8.3.22", "6.1.132"]
+
+- id: "6.1.122"
+  level: 5
+  title:
+    hi: गो (गाय) के बाद स्वर
+    en: go “cow” before a vowel
+  sutra: सर्वत्र विभाषा गोः
+  say:
+    hi: 'समास में गो के बाद अ आए तो तीन रूप मिलते हैं: गवाग्र, गोऽग्र, गो अग्र। गवाक्ष (खिड़की) और गवेन्द्र में
+      गव ही रहता है।'
+    en: 'In a compound, go before a has three forms: gavāgra, go''gra, go agra. gavākṣa, window, and gavendra always
+      have gava.'
+  examples:
+    - sa: गो + अग्र = गवाग्र
+      hi: गायों में आगे
+      en: foremost of cows
+      source: kaumudi 6.1.123
+  sources: [kaumudi 6.1.122, kashika 6.1.123, kaumudi 6.1.124]
+  see: [sandhi.compound]
+  covers: ["6.1.123", "6.1.124"]
+
+- id: "6.1.125"
+  level: 3
+  title:
+    hi: प्रगृह्य स्वर अलग रहते हैं
+    en: Pragrhya vowels stay apart
+  sutra: प्लुतप्रगृह्या अचि नित्यम्
+  say:
+    hi: जिन स्वरों को “प्रगृह्य” कहा गया है, जैसे द्विवचन का ई, ऊ, ए, उनकी आगे के स्वर से सन्धि करना ग़लत है।
+    en: Vowels called pragṛhya, such as the ī, ū, e of a dual, must not be joined to a following vowel. Joining
+      them is a mistake.
+  examples:
+    - sa: गङ्गे अमू
+      hi: वे दो गंगाएँ
+      en: those two Gangas
+      source: kaumudi 1.1.11
+  sources: [kaumudi 6.1.125, kashika 6.1.125, whitney §138]
+  see: [sandhi.pragrhya, "1.1.11"]
+  covers: ["6.1.129"]
+
+- id: "6.1.127"
+  level: 5
+  title:
+    hi: चक्रि अत्र
+    en: cakri atra
+  sutra: इकोऽसवर्णे शाकल्यस्य ह्रस्वश्च
+  say:
+    hi: 'इ, उ, ऋ के बाद दूसरी तरह का स्वर आए, तो एक दूसरा रास्ता भी है: जोड़िए मत, बस लम्बे स्वर को छोटा कर दीजिए:
+      चक्री + अत्र = चक्रि अत्र। समास में यह छूट नहीं है।'
+    en: 'When i, u or ṛ meets a different vowel there is a second way: leave them apart and shorten the first vowel:
+      cakrī + atra = cakri atra. This is not allowed in compounds.'
+  examples:
+    - sa: चक्री + अत्र = चक्रि अत्र
+      hi: चक्र वाले (विष्णु) यहाँ हैं
+      en: the discus-bearer is here
+      source: kaumudi 6.1.127
+  sources: [kaumudi 6.1.127, varttika 6.1.127]
+  see: ["6.1.77"]
+
+- id: "6.1.128"
+  level: 4
+  title:
+    hi: ऋ से पहले अ, इ, उ
+    en: a, i, u before ṛ
+  sutra: ऋत्यकः
+  say:
+    hi: 'ऋ से पहले का स्वर जुड़ भी सकता है और छोटा होकर अलग भी रह सकता है: ब्रह्मर्षि या ब्रह्म ऋषिः, सप्तर्षि या
+      सप्तऋषि।'
+    en: 'A vowel before ṛ may join, or it may stay apart and be shortened: brahmarṣi or brahma ṛṣiḥ, saptarṣi or
+      saptaṛṣi.'
+  examples:
+    - sa: सप्त + ऋषि = सप्तर्षि
+      hi: सात ऋषि
+      en: the seven seers
+      source: kaumudi 6.1.128
+  sources: [kaumudi 6.1.128, whitney §127]
+  see: ["6.1.87"]
+
+- id: "6.1.132"
+  level: 2
+  title:
+    hi: सः और एषः का विसर्ग
+    en: The ḥ of saḥ and eṣaḥ
+  sutra: एतत्तदोः सुलोपोऽकोरनञ्समासे हलि
+  say:
+    hi: 'सः (वह) और एषः (यह) के बाद कोई भी व्यंजन आए, तो विसर्ग गिर जाता है: स गच्छति। इसलिए सो गच्छति ग़लत है।'
+    en: 'saḥ, he, and eṣaḥ, this, lose their ḥ before any consonant: sa gacchati. So so gacchati is wrong.'
+  detail:
+    hi: अ से पहले सो ऽहम्; दूसरे स्वरों से पहले स इन्द्रः; वाक्य के अन्त में सः।
+    en: Before a it is so 'ham; before other vowels sa indraḥ; at a pause saḥ.
+  examples:
+    - sa: सः + शम्भुः = स शम्भुः
+      hi: वह शम्भु
+      en: that Shambhu
+      source: kaumudi 6.1.132
+    - sa: एषः + विष्णुः = एष विष्णुः
+      hi: यह विष्णु
+      en: this Vishnu
+      source: kaumudi 6.1.132
+  wrong:
+    - sa: सो गच्छति
+      hi: वह जाता है
+      en: he goes
+      composed: true
+  sources: [kaumudi 6.1.132, whitney §176, macdonell §48]
+  see: ["6.1.114", "6.1.113", "6.1.134"]
+  covers: ["6.1.133"]
+
+- id: "6.1.134"
+  level: 5
+  title:
+    hi: 'सैष: छन्द के लिए'
+    en: 'saiṣa: for the metre'
+  sutra: सोऽचि लोपे चेत् पादपूरणम्
+  say:
+    hi: 'श्लोक में मात्रा ठीक बैठानी हो, तो स अगले स्वर से जुड़ सकता है: स + एषः = सैषः। गद्य में स एषः लिखिए।'
+    en: 'In verse, to fit the metre, sa may join the next vowel: sa + eṣaḥ = saiṣaḥ. In prose write sa eṣaḥ.'
+  examples:
+    - sa: सैष दाशरथी रामः
+      hi: यह वही दशरथ के पुत्र राम हैं
+      en: this is that Rama, son of Dasharatha
+      source: kaumudi 6.1.134
+  disputed:
+    hi: कुछ लोग इसे केवल वैदिक मन्त्रों के लिए मानते हैं, कुछ हर श्लोक के लिए।
+    en: Some allow this only in Vedic verse, others in any verse.
+  sources: [kaumudi 6.1.134]
+  see: ["6.1.132", sandhi.gap]
+
+- id: "6.1.137"
+  level: 4
+  title:
+    hi: सम् + कृत = संस्कृत
+    en: sam + kṛta = saṃskṛta
+  sutra: सम्पर्युपेभ्यः करोतौ भूषणे
+  say:
+    hi: 'सम्, परि और उप के बाद कृ (करना) में एक स् जुड़ जाता है, जब मतलब सजाना या सँवारना हो: संस्करोति, परिष्करोति।
+      “संस्कृत” शब्द ऐसे ही बना है।'
+    en: 'After sam, pari and upa the root kṛ, do, gets an extra s when it means to refine or adorn: saṃskaroti,
+      pariṣkaroti. That is how the word saṃskṛta was made.'
+  examples:
+    - sa: सम् + कृतम् = संस्कृतम्
+      hi: सँवारा हुआ, संस्कृत
+      en: refined; Sanskrit
+      composed: true
+  sources: [kaumudi 8.3.5, sutrapatha 6.1.137, sutrapatha 6.1.138, sutrapatha 6.1.139]
+  see: ["8.3.23"]
+  covers: ["6.1.138", "6.1.139", "8.3.5", "6.1.140"]
+
+- id: "6.1.157"
+  level: 5
+  title:
+    hi: बीच में आया हुआ स्
+    en: An s that is simply inserted
+  sutra: पारस्करप्रभृतीनि च संज्ञायाम्
+  say:
+    hi: 'कुछ बने-बनाए शब्दों में बीच में स् आता है जो सन्धि से नहीं समझाया जा सकता: बृहस्पति, वनस्पति, तस्कर (चोर)।
+      इन्हें वैसे ही याद कर लीजिए।'
+    en: 'A few ready-made words have an s in the middle that no sandhi rule explains: bṛhaspati, vanaspati, taskara,
+      thief. Just learn them.'
+  examples:
+    - sa: बृहस्पति
+      hi: बृहस्पति
+      en: Brihaspati
+      source: kaumudi 6.1.157
+  sources: [kaumudi 6.1.157, varttika 6.1.157]
+  see: ["8.3.48"]
+  covers: ["6.1.145", "6.1.146", "6.1.147", "6.1.148", "6.1.149", "6.1.150", "6.1.151", "6.1.152", "6.1.153", "6.1.154",
+    "6.1.155", "6.1.156"]
+
+- id: "6.3.109"
+  level: 5
+  title:
+    hi: 'सोलह: षोडश'
+    en: Ready-made irregular words
+  sutra: पृषोदरादीनि यथोपदिष्टम्
+  say:
+    hi: षोडश (सोलह) जैसे कुछ शब्द नियम से नहीं बनते। बड़े लोग जैसा बोलते आए हैं, वैसा ही ठीक माना जाता है।
+    en: Some words, like ṣoḍaśa, sixteen, do not follow the rules. The form that educated speakers have always used
+      is the right one.
+  examples:
+    - sa: षोडश
+      hi: सोलह
+      en: sixteen
+      source: kaumudi 6.3.109
+  sources: [kaumudi 6.3.109, whitney §199]
+  see: [num.build]
+  covers: ["6.3.129", "6.3.117"]
+
+- id: "6.3.111"
+  level: 4
+  title:
+    hi: गिरे हुए ढ् या र् से पहले स्वर लम्बा
+    en: A vowel lengthens when ḍh or r drops after it
+  sutra: ढ्रलोपे पूर्वस्य दीर्घोऽणः
+  say:
+    hi: 'र् के सामने र् आए तो पहला र् गिर जाता है, और उससे पहले का छोटा स्वर लम्बा हो जाता है: पुनर् + रमते = पुना
+      रमते।'
+    en: 'When r meets r the first one drops, and the short vowel before it becomes long: punar + ramate = punā ramate.'
+  examples:
+    - sa: पुनर् + रमते = पुना रमते
+      hi: फिर रमता है
+      en: delights again
+      source: kaumudi 8.3.14
+    - sa: हरिः + रम्यः = हरी रम्यः
+      hi: हरि सुन्दर हैं
+      en: Hari is lovely
+      source: kaumudi 8.3.14
+  sources: [kaumudi 6.3.111, whitney §179]
+  see: ["8.3.14", "6.3.112"]
+
+- id: "6.3.112"
+  level: 5
+  title:
+    hi: वोढुम्, सोढुम्
+    en: voḍhum, soḍhum
+  sutra: सहिवहोरोदवर्णस्य
+  say:
+    hi: 'वह् (ढोना) और सह् (सहना) में आ नहीं, ओ बनता है: वोढुम् (ढोने के लिए), सोढुम् (सहने के लिए)।'
+    en: 'vah, carry, and sah, bear, take o instead of ā: voḍhum, to carry, soḍhum, to bear.'
+  examples:
+    - sa: वह् + तुम् = वोढुम्
+      hi: ढोने के लिए
+      en: to carry
+      source: kaumudi 6.3.112
+  sources: [kaumudi 6.3.112, whitney §224]
+  see: ["6.3.111", "8.2.31"]
+  covers: ["8.3.13"]

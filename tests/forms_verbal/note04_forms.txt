@@ -1,0 +1,290 @@
+# Finite verb forms printed in docs/research_notes/How to write correct Sanskrit/04_finite_verb.md, in IAST.
+# <prefixes-><root>.<class>[+<derived>] <pada> <lakara>[.<voice>] <person> <singular> <dual> <plural> | <person> ...
+# "/" separates forms that are all permitted, "-" marks a box the note leaves empty.
+# The first part was converted from the tables by script, the rest typed from the text and read back against it.
+# Class 1 *bhū*
+BU.1 P lat 3 bhavati bhavataḥ bhavanti | 2 bhavasi bhavathaḥ bhavatha | 1 bhavāmi bhavāvaḥ bhavāmaḥ
+BU.1 P lan 3 abhavat abhavatām abhavan | 2 abhavaḥ abhavatam abhavata | 1 abhavam abhavāva abhavāma
+BU.1 P lot 3 bhavatu bhavatām bhavantu | 2 bhava bhavatam bhavata | 1 bhavāni bhavāva bhavāma
+BU.1 P vidhilin 3 bhavet bhavetām bhaveyuḥ | 2 bhaveḥ bhavetam bhaveta | 1 bhaveyam bhaveva bhavema
+# Thematic middle
+laB.1 A lat 3 labhate labhete labhante | 2 labhase labhethe labhadhve | 1 labhe labhāvahe labhāmahe
+laB.1 A lan 3 alabhata alabhetām alabhanta | 2 alabhathāḥ alabhethām alabhadhvam | 1 alabhe alabhāvahi alabhāmahi
+laB.1 A lot 3 labhatām labhetām labhantām | 2 labhasva labhethām labhadhvam | 1 labhai labhāvahai labhāmahai
+laB.1 A vidhilin 3 labheta labheyātām labheran | 2 labhethāḥ labheyāthām labhedhvam | 1 labheya labhevahi labhemahi
+# Class 2 *dviṣ*
+dviz.2 P lat 3 dveṣṭi dviṣṭaḥ dviṣanti | 2 dvekṣi dviṣṭhaḥ dviṣṭha | 1 dveṣmi dviṣvaḥ dviṣmaḥ
+dviz.2 A lat 3 dviṣṭe dviṣāte dviṣate | 2 dvikṣe dviṣāthe dviḍḍhve | 1 dviṣe dviṣvahe dviṣmahe
+dviz.2 P lan 3 adveṭ adviṣṭām adviṣan/adviṣuḥ | 2 adveṭ adviṣṭam adviṣṭa | 1 adveṣam adviṣva adviṣma
+dviz.2 A lan 3 adviṣṭa adviṣātām adviṣata | 2 adviṣṭhāḥ adviṣāthām adviḍḍhvam | 1 adviṣi adviṣvahi adviṣmahi
+dviz.2 P lot 3 dveṣṭu dviṣṭām dviṣantu | 2 dviḍḍhi dviṣṭam dviṣṭa | 1 dveṣāṇi dveṣāva dveṣāma
+dviz.2 A lot 3 dviṣṭām dviṣātām dviṣatām | 2 dvikṣva dviṣāthām dviḍḍhvam | 1 dveṣai dveṣāvahai dveṣāmahai
+dviz.2 P vidhilin 3 dviṣyāt dviṣyātām dviṣyuḥ | 2 dviṣyāḥ - - | 1 dviṣyām - -
+dviz.2 A vidhilin 3 dviṣīta dviṣīyātām dviṣīran | 2 dviṣīthāḥ - - | 1 dviṣīya - -
+# Class 3 *hu*
+hu.3 P lat 3 juhoti juhutaḥ juhvati | 2 juhoṣi juhuthaḥ juhutha | 1 juhomi juhuvaḥ juhumaḥ
+hu.3 P lan 3 ajuhot ajuhutām ajuhavuḥ | 2 ajuhoḥ ajuhutam ajuhuta | 1 ajuhavam ajuhuva ajuhuma
+hu.3 P lot 3 juhotu juhutām juhvatu | 2 juhudhi juhutam juhuta | 1 juhavāni juhavāva juhavāma
+hu.3 P vidhilin 3 juhuyāt juhuyātām juhuyuḥ | 2 juhuyāḥ juhuyātam juhuyāta | 1 juhuyām juhuyāva juhuyāma
+# Class 5 *su*
+su.5 P lat 3 sunoti sunutaḥ sunvanti | 2 sunoṣi sunuthaḥ sunutha | 1 sunomi sunuvaḥ/sunvaḥ sunumaḥ/sunmaḥ
+su.5 A lat 3 sunute sunvāte sunvate | 2 sunuṣe sunvāthe sunudhve | 1 sunve sunuvahe/sunvahe sunumahe/sunmahe
+su.5 P lan 3 asunot asunutām asunvan | 2 asunoḥ asunutam asunuta | 1 asunavam asunuva/asunva asunuma/asunma
+su.5 P lot 3 sunotu sunutām sunvantu | 2 sunu sunutam sunuta | 1 sunavāni sunavāva sunavāma
+su.5 P vidhilin 3 sunuyāt sunuyātām sunuyuḥ
+su.5 A vidhilin 3 sunvīta sunvīyātām sunvīran
+# Class 7 *yuj*
+yuj.7 P lat 3 yunakti yuṅktaḥ yuñjanti | 2 yunakṣi yuṅkthaḥ yuṅktha | 1 yunajmi yuñjvaḥ yuñjmaḥ
+yuj.7 A lat 3 yuṅkte yuñjāte yuñjate | 2 yuṅkṣe yuñjāthe yuṅgdhve | 1 yuñje yuñjvahe yuñjmahe
+yuj.7 P lan 3 ayunak ayuṅktām ayuñjan | 2 ayunak ayuṅktam ayuṅkta | 1 ayunajam ayuñjva ayuñjma
+yuj.7 P lot 3 yunaktu yuṅktām yuñjantu | 2 yuṅgdhi yuṅktam yuṅkta | 1 yunajāni yunajāva yunajāma
+yuj.7 P vidhilin 3 yuñjyāt yuñjyātām yuñjyuḥ
+yuj.7 A vidhilin 3 yuñjīta yuñjīyātām yuñjīran
+ruD.7 P lat 3 ruṇaddhi runddhaḥ rundhanti | 2 ruṇatsi runddhaḥ runddha | 1 ruṇadhmi rundhvaḥ rundhmaḥ
+# Class 8 *kṛ*
+kf.8 P lat 3 karoti kurutaḥ kurvanti | 2 karoṣi kuruthaḥ kurutha | 1 karomi kurvaḥ kurmaḥ
+kf.8 A lat 3 kurute kurvāte kurvate | 2 kuruṣe kurvāthe kurudhve | 1 kurve kurvahe kurmahe
+kf.8 P lan 3 akarot akurutām akurvan | 2 akaroḥ akurutam akuruta | 1 akaravam akurva akurma
+kf.8 A lan 3 akuruta akurvātām akurvata | 2 akuruthāḥ akurvāthām akurudhvam | 1 akurvi akurvahi akurmahi
+kf.8 P lot 3 karotu kurutām kurvantu | 2 kuru kurutam kuruta | 1 karavāṇi karavāva karavāma
+kf.8 A lot 3 kurutām kurvātām kurvatām | 2 kuruṣva kurvāthām kurudhvam | 1 karavai karavāvahai karavāmahai
+kf.8 P vidhilin 3 kuryāt kuryātām kuryuḥ | 2 kuryāḥ kuryātam kuryāta | 1 kuryām kuryāva kuryāma
+kf.8 A vidhilin 3 kurvīta - -
+# Class 9 *krī*
+krI.9 P lat 3 krīṇāti krīṇītaḥ krīṇanti | 2 krīṇāsi krīṇīthaḥ krīṇītha | 1 krīṇāmi krīṇīvaḥ krīṇīmaḥ
+krI.9 A lat 3 krīṇīte krīṇāte krīṇate | 2 krīṇīṣe krīṇāthe krīṇīdhve | 1 krīṇe krīṇīvahe krīṇīmahe
+krI.9 P lan 3 akrīṇāt akrīṇītām akrīṇan | 2 akrīṇāḥ akrīṇītam akrīṇīta | 1 akrīṇām akrīṇīva akrīṇīma
+krI.9 P lot 3 krīṇātu krīṇītām krīṇantu | 2 krīṇīhi krīṇītam krīṇīta | 1 krīṇāni krīṇāva krīṇāma
+krI.9 P vidhilin 3 krīṇīyāt krīṇīyātām krīṇīyuḥ
+krI.9 A vidhilin 3 krīṇīta krīṇīyātām krīṇīran
+# §1 Class 3 middle, class 9 imperatives
+hu.3 A lat 3 juhute juhvāte juhvate
+grah.9 P lot 2 gṛhāṇa
+banD.9 P lot 2 badhāna
+aS.9 P lot 2 aśāna
+Ap.5 P lat 3 - - āpnuvanti | 1 - āpnuvaḥ -
+Sak.5 P lat 3 - - śaknuvanti
+Sru.5 P lat 3 - - śṛṇvanti
+# §1 Irregular roots, class 2
+as.2 P lat 3 asti staḥ santi | 2 asi sthaḥ stha | 1 asmi svaḥ smaḥ
+as.2 P lan 3 āsīt āstām āsan | 2 āsīḥ āstam āsta | 1 āsam āsva āsma
+as.2 P lot 3 astu stām santu | 2 edhi stam sta | 1 asāni asāva asāma
+as.2 P vidhilin 3 syāt syātām syuḥ
+i.2 P lat 3 eti itaḥ yanti | 2 eṣi
+i.2 P lan 3 ait aitām āyan
+i.2 P lot 2 ihi | 1 ayāni
+i.2 P vidhilin 3 iyāt
+aDi-i.2 A lat 3 adhīte adhīyāte adhīyate
+han.2 P lat 3 hanti hataḥ ghnanti | 2 haṃsi
+han.2 P lan 3 ahan ahatām aghnan
+han.2 P lot 2 jahi
+han.2 P vidhilin 3 hanyāt
+brU.2 P lat 3 bravīti brūtaḥ bruvanti | 2 bravīṣi | 1 - - brūmaḥ
+brU.2 P lan 3 abravīt abrūtām abruvan | 1 abravam
+brU.2 P lot 2 brūhi
+brU.2 P vidhilin 3 brūyāt
+brU.2 A lat 3 brūte bruvāte bruvate
+duh.2 P lat 3 dogdhi dugdhaḥ duhanti | 2 dhokṣi
+duh.2 P lan 3 adhok
+duh.2 P lot 2 dugdhi
+duh.2 A lat 3 dugdhe | 2 dhukṣe - dhugdhve
+lih.2 P lat 3 leḍhi līḍhaḥ lihanti | 2 lekṣi
+lih.2 P lan 3 aleṭ
+lih.2 P lot 2 līḍhi
+lih.2 A lat 3 līḍhe
+SI.2 A lat 3 śete śayāte śerate | 2 śeṣe
+SI.2 A lan 3 aśeta - aśerata
+SI.2 A lot 3 śetām - śeratām
+SI.2 A vidhilin 3 śayīta
+As.2 A lat 3 āste āsāte āsate | 2 āsse
+As.2 A lan 3 āsta
+As.2 A lot 2 āssva
+As.2 A vidhilin 3 āsīta
+rud.2 P lat 3 roditi ruditaḥ rudanti | 2 rodiṣi
+rud.2 P lan 3 arodīt/arodat
+rud.2 P lot 2 rudihi
+svap.2 P lat 3 svapiti
+svap.2 P lan 3 asvapīt/asvapat
+svap.2 P lot 2 svapihi
+jAgf.2 P lat 3 jāgarti jāgṛtaḥ jāgrati
+jAgf.2 P lan 3 ajāgaḥ - ajāgaruḥ | 2 ajāgaḥ
+jAgf.2 P lot 2 jāgṛhi
+SAs.2 P lat 3 śāsti śiṣṭaḥ śāsati
+SAs.2 P lan 3 aśāt - aśāsuḥ
+SAs.2 P lot 2 śādhi
+SAs.2 P vidhilin 3 śiṣyāt
+vid.2 P lat 3 vetti/veda vittaḥ/vidatuḥ vidanti/viduḥ
+vid.2 P lan 3 avet - aviduḥ
+vid.2 P lot 2 viddhi
+vid.2 P vidhilin 3 vidyāt
+stu.2 P lat 3 stauti stutaḥ stuvanti
+IS.2 A lat 3 īṣṭe | 2 īśiṣe - īśidhve
+vaS.2 P lat 3 vaṣṭi uṣṭaḥ uśanti
+vac.2 P lat 3 vakti | 2 vakṣi | 1 vacmi
+# §1 Irregular roots, class 3
+dA.3 P lat 3 dadāti dattaḥ dadati | 2 dadāsi
+dA.3 P lan 3 adadāt adattām adaduḥ
+dA.3 P lot 2 dehi
+dA.3 P vidhilin 3 dadyāt
+dA.3 A lat 3 datte dadāte dadate
+DA.3 P lat 3 dadhāti dhattaḥ dadhati
+DA.3 P lan 3 adadhāt adhattām adadhuḥ
+DA.3 P lot 2 dhehi
+DA.3 P vidhilin 3 dadhyāt
+DA.3 A lat 3 dhatte | 2 dhatse - dhaddhve
+hA.3 P lat 3 jahāti jahītaḥ/jahitaḥ jahati
+hA.3 P lan 3 ajahāt - ajahuḥ
+hA.3 P lot 2 jahīhi/jahihi/jahāhi
+hA.3 P vidhilin 3 jahyāt
+hA.3 A lat 3 jihīte jihāte jihate
+Bf.3 P lat 3 bibharti bibhṛtaḥ bibhrati
+Bf.3 P lan 3 abibhaḥ - abibharuḥ
+BI.3 P lat 3 bibheti bibhītaḥ/bibhitaḥ bibhyati
+# §1 Irregular stems of classes 1, 4, 5, 6, 9
+gam.1 P lat 3 gacchati
+yam.1 P lat 3 yacchati
+iz.6 P lat 3 icchati
+pA.1 P lat 3 pibati
+GrA.1 P lat 3 jighrati
+DmA.1 P lat 3 dhamati
+sTA.1 P lat 3 tiṣṭhati
+mnA.1 P lat 3 manati
+dA.1 P lat 3 yacchati
+dfS.1 P lat 3 paśyati
+f.1 P lat 3 ṛcchati
+sf.1 P lat 3 dhāvati
+Sad.1 A lat 3 śīyate
+sad.1 P lat 3 sīdati
+pA.2 P lat 3 pāti
+jYA.9 P lat 3 jānāti jānītaḥ jānanti
+jYA.9 P lot 2 jānīhi
+jan.4 A lat 3 jāyate
+grah.9 P lat 3 gṛhṇāti gṛhṇītaḥ gṛhṇanti
+grah.9 P lan 3 agṛhṇāt
+pU.9 P lat 3 punāti
+lU.9 P lat 3 lunāti
+DU.9 P lat 3 dhunāti
+Sru.5 P lat 3 śṛṇoti śṛṇutaḥ śṛṇvanti
+Sru.5 P lan 3 aśṛṇot
+Sru.5 P lot 2 śṛṇu
+Sam.4 P lat 3 śāmyati
+Bram.4 P lat 3 bhrāmyati
+Sram.4 P lat 3 śrāmyati
+mad.4 P lat 3 mādyati
+div.4 P lat 3 dīvyati
+vyaD.4 P lat 3 vidhyati
+kram.1 P lat 3 krāmati
+kram.1 A lat 3 kramate
+A-cam.1 P lat 3 ācāmati
+guh.1 P lat 3 gūhati
+daMS.1 P lat 3 daśati
+saYj.1 P lat 3 sajati
+muc.6 P lat 3 muñcati
+sic.6 P lat 3 siñcati
+vid.6 P lat 3 vindati
+lup.6 P lat 3 lumpati
+lip.6 P lat 3 limpati
+kft.6 P lat 3 kṛntati
+praC.6 P lat 3 pṛcchati
+kF.6 P lat 3 kirati
+gF.6 P lat 3 girati
+Bram.1 P lat 3 bhramati
+vac.2 P lat 3 - - vacanti
+iz.6 P lan 3 aicchat
+As.2 A lat 2 - - ādhve
+As.2 A lot 2 - - ādhvam
+kf.8 A lit 2 - - cakṛḍhve
+# §2 forms quoted in the text
+gam.1 P lrt 2 gamiṣyasi
+kf.8 P lun 3 akārṣīt
+gam.1 P lit 3 jagāma
+gam.1 P vidhilin 3 gacchet
+jIv.1 P lot 3 jīvatu
+jIv.1 P ashirlin 3 jīvyāt
+BU.1 P lrn 3 abhaviṣyat abhaviṣyatām abhaviṣyan
+rakz.1 P vidhilin 3 rakṣet
+nam.1 P vidhilin 3 namet
+yA.2 P vidhilin 3 yāyāt
+vah.1 P vidhilin 2 vaheḥ
+Buj.7 A vidhilin 3 bhuñjīta
+vi-lap.1 P lit 1 vilalāpa
+vas.1 P lrt 1 - - vatsyāmaḥ
+smf.1 P lat 2 smarasi
+ruD.7 P lan 3 aruṇat
+yaj.1 P lat 3 yajati
+# §3 iṭ
+iz.6 P lut 3 eṣṭā/eṣitā
+kf.8 P lrt 3 kariṣyati
+hf.1 P lrt 3 hariṣyati
+han.2 P lrt 3 haniṣyati
+kf.8 P lut 3 kartā
+hf.1 P lut 3 hartā
+han.2 P lut 3 hantā
+gam.1 P lrt 3 gamiṣyati
+gam.1 P lut 3 gantā
+gam.1 A lrt.passive 3 gaṃsyate
+vft.1 P lrt 3 vartsyati
+vft.1 A lrt 3 vartiṣyate
+grah.9 P lrt 3 grahīṣyati
+vid.2 P lrt 3 vediṣyati
+# §3 perfect
+kf.8 P lit 3 cakāra cakratuḥ cakruḥ | 2 cakartha cakrathuḥ cakra | 1 cakāra/cakara cakṛva cakṛma
+BU.1 P lit 3 babhūva babhūvatuḥ babhūvuḥ | 2 babhūvitha babhūvathuḥ babhūva | 1 babhūva babhūviva babhūvima
+pac.1 P lit 3 papāca - pecuḥ | 2 papaktha/pecitha
+tan.8 A lit 3 tene
+gam.1 P lit 3 jagāma - jagmuḥ
+han.2 P lit 3 - - jaghnuḥ
+jan.4 A lit 3 jajñe
+dA.3 P lit 3 dadau | 2 dadātha/daditha | 1 dadau
+sTA.1 P lit 3 tasthau
+jYA.9 P lit 3 jajñau
+vac.2 P lit 3 uvāca - ūcuḥ
+yaj.1 P lit 3 iyāja - ījuḥ
+svap.2 P lit 3 suṣvāpa - suṣupuḥ
+cint.10 P lit 3 cintayāmāsa
+kaT.10 P lit 3 kathayāṃcakāra
+Ikz.1 A lit 3 īkṣāṃcakre
+eD.1 A lit 3 edhāṃcakre
+# §3 aorist
+dA.3 P lun 3 adāt adātām aduḥ
+BU.1 P lun 3 abhūt abhūtām abhūvan
+sic.6 P lun 3 asicat asicatām asican
+sic.6 A lun 3 asicata
+gam.1 P lun 3 agamat
+vac.2 P lun 3 avocat
+jan.4+causative P lun 3 ajījanat ajījanatām ajījanan
+jan.4+causative A lun 3 ajījanata
+kf.8+causative P lun 3 acīkarat
+nI.1 P lun 3 anaiṣīt anaiṣṭām anaiṣuḥ
+nI.1 A lun 3 aneṣṭa aneṣātām aneṣata
+kf.8 A lun 3 akṛta
+pU.9 P lun 3 apāvīt apāviṣṭām apāviṣuḥ
+pU.9 A lun 3 apaviṣṭa
+vad.1 P lun 3 avādīt
+yA.2 P lun 3 ayāsīt ayāsiṣṭām ayāsiṣuḥ
+diS.6 P lun 3 adikṣat adikṣatām adikṣan
+diS.6 A lun 3 adikṣata
+Bid.7 P lun 3 abhidat/abhaitsīt
+Cid.7 P lun 3 acchidat/acchaitsīt
+Bid.7 A lun 3 abhitta
+Cid.7 A lun 3 acchitta
+gad.1 P lun 3 agadīt/agādīt
+grah.9 P lun 3 agrahīt
+dfS.1 P lun 3 adarśat/adrākṣīt
+han.2 P lun 3 avadhīt
+i.2 P lun 3 agāt
+# §3 future, periphrastic future, precative
+dA.3 P lrt 3 dāsyati
+nI.1 P lrt 3 neṣyati
+BU.1 P lrt 3 bhaviṣyati
+dfS.1 P lrt 3 drakṣyati
+sfj.6 P lrt 3 srakṣyati
+dA.3 P lut 3 dātā dātārau dātāraḥ | 2 dātāsi dātāsthaḥ dātāstha | 1 dātāsmi dātāsvaḥ dātāsmaḥ
+dA.3 A lut 2 dātāse | 1 dātāhe
+BU.1 P ashirlin 3 bhūyāt bhūyāstām bhūyāsuḥ | 2 bhūyāḥ bhūyāstam bhūyāsta | 1 bhūyāsam bhūyāsva bhūyāsma
+kf.8 P ashirlin 3 kriyāt
+vac.2 P ashirlin 3 ucyāt
+dA.3 P ashirlin 3 deyāt
+sTA.1 P ashirlin 3 stheyāt
+BU.1 A ashirlin.impersonal 3 bhaviṣīṣṭa
+kf.8 A ashirlin 3 kṛṣīṣṭa kṛṣīyāstām kṛṣīran

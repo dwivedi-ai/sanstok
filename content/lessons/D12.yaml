@@ -1,0 +1,220 @@
+id: D12
+steps:
+  - kind: explain
+    text:
+      hi: |
+        आपकी हिन्दी आपकी सबसे बड़ी पूँजी है, और वही सबसे चालाक जाल भी। वाक्य का हर रूप शुद्ध हो सकता है, फिर भी वाक्य हिन्दी का रहे, केवल संस्कृत के कपड़े पहने हुए। विद्वान् चारुदेव शास्त्री ऐसे सैकड़ों वाक्य सुधार गए हैं। कुछ यहाँ हैं।
+
+        | मन में हिन्दी | मत लिखिए | लिखिए |
+        |---|---|---|
+        | भारी वर्षा | ~~महती वर्षा~~ | **महती वृष्टिः** |
+        | आपकी शरण में आया हूँ | ~~तव शरणं गतः~~ | **त्वां शरणं गतः अस्मि** |
+        | पूर्णिमा की रात है | ~~पूर्णिमायाः एषा रजनी~~ | **अद्य पूर्णिमा** |
+        | जीवन से शिक्षा मिलती है | ~~जीवने बह्व्यः शिक्षाः मिलन्ति~~ | **जीवने बहु शिक्षणीयम् अस्ति** |
+        | सुबह के समय | ~~प्रातस्तने काले~~ | **प्रातः** |
+
+        - **शरणम्** = आसरा, शरण
+        - **पूर्णिमा** = पूर्णिमा
+        - **शिक्षणीयम्** = सीखने योग्य
+
+        पहचान आसान है: वाक्य को शब्द-शब्द हिन्दी में लौटाइए। अगर वह ज्यों का त्यों हिन्दी बन जाए, तो ठहरिए और पूछिए कि संस्कृत यह बात किस क्रिया से कहती है।
+      en: |
+        Your Hindi is your greatest capital, and also the cleverest trap. Every form in a sentence may be correct and the sentence still be Hindi, only dressed in Sanskrit. The scholar Charudeva Shastri corrected hundreds of such sentences. Here are a few.
+
+        | The Hindi in mind | Do not write | Write |
+        |---|---|---|
+        | “heavy rain” | ~~महती वर्षा~~ | **महती वृष्टिः** |
+        | “I have come into your refuge” | ~~तव शरणं गतः~~ | **त्वां शरणं गतः अस्मि** |
+        | “it is the night of the full moon” | ~~पूर्णिमायाः एषा रजनी~~ | **अद्य पूर्णिमा** |
+        | “from life one gets lessons” | ~~जीवने बह्व्यः शिक्षाः मिलन्ति~~ | **जीवने बहु शिक्षणीयम् अस्ति** |
+        | “at morning time” | ~~प्रातस्तने काले~~ | **प्रातः** |
+
+        - **शरणम्** = shelter, refuge
+        - **पूर्णिमा** = full-moon day
+        - **शिक्षणीयम्** = worth learning
+
+        The test is easy: turn the sentence back into Hindi word by word. If it becomes perfect Hindi, stop, and ask which verb Sanskrit uses for this.
+  - kind: explain
+    text:
+      hi: |
+        ### वही शब्द, दूसरा अर्थ
+
+        | शब्द | हिन्दी में | पुरानी संस्कृत में | हिन्दी वाली बात के लिए |
+        |---|---|---|---|
+        | **निर्भरः** | आश्रित | भरा हुआ, गहरा | **अधीनः** |
+        | **साहसम्** | हिम्मत | उतावलापन, ज़बरदस्ती; कभी हिम्मत भी | **धैर्यम्** |
+        | **घृणा** | नफ़रत | दया; कभी अरुचि भी | **द्वेषः** |
+        | **समाचारः** | ख़बर | आचरण; बाद में ख़बर भी | **वार्ता**, **वृत्तान्तः** |
+        | **उपन्यासः** | नॉवेल | कथन, सुझाव | **कथा** |
+        | **शोधः** | रिसर्च | शुद्ध करना | **अन्वेषणम्** |
+        | **विज्ञापनम्** | इश्तहार | आदर से बताना, विनती | |
+        | **अवकाशः** | छुट्टी | जगह, अवसर | |
+        | **व्यवसायः** | धंधा | पक्का इरादा, लगन | |
+
+        आज के लेखक इनमें से कई को हिन्दी वाले अर्थ में लिखते हैं, और अख़बार के लिए वह चल जाता है। पर आप ऐसा लिखना चाहते हैं जो सौ बरस बाद भी पढ़ा जाए। वहाँ पुराना अर्थ लीजिए, या वाक्य को ऐसा बनाइए कि अर्थ अपने-आप खुल जाए।
+
+        **अधीनः** = वश में, सहारे पर। यह षष्ठी के साथ आता है: **फलं परिश्रमस्य अधीनम्।**
+      en: |
+        ### The same word, another meaning
+
+        | Word | In Hindi | In older Sanskrit | For the Hindi sense |
+        |---|---|---|---|
+        | **निर्भरः** | dependent | full of, deep | **अधीनः** |
+        | **साहसम्** | courage | rashness, violence; sometimes daring | **धैर्यम्** |
+        | **घृणा** | hatred | pity; sometimes aversion | **द्वेषः** |
+        | **समाचारः** | news | conduct; later also news | **वार्ता**, **वृत्तान्तः** |
+        | **उपन्यासः** | novel | statement, suggestion | **कथा** |
+        | **शोधः** | research | purifying | **अन्वेषणम्** |
+        | **विज्ञापनम्** | advertisement | respectful statement, request | |
+        | **अवकाशः** | holiday | space, opportunity | |
+        | **व्यवसायः** | business | firm resolve | |
+
+        Present-day writers use several of these in the Hindi sense, and for a newspaper that will do. But you want to write what can still be read in a hundred years. There, take the older sense, or build the sentence so that the meaning opens by itself.
+
+        **अधीनः** = in the power of, depending on. It takes the genitive: **फलं परिश्रमस्य अधीनम्।**
+  - kind: read
+    text:
+      hi: |
+        रामायण में हनुमान् रावण के पुत्र से, जो एक असहाय स्त्री पर हाथ उठा रहा है, यह कहते हैं। (**अनार्यः** = नीच, **ईदृशम्** = ऐसा, **निर्घृणः** = निर्दयी)
+
+        हिन्दी से पढ़ें तो अर्थ उलटा निकलेगा: “तुझमें घृणा नहीं है”। दो पंक्ति पहले वे उसे **पापसमाचारः** कहते हैं: बुरे आचरण वाला। वहाँ भी कोई ख़बर नहीं है।
+      en: |
+        In the Rāmāyaṇa Hanumān says this to Rāvaṇa's son, who is raising his hand against a helpless woman. (**अनार्यः** = ignoble, **ईदृशम्** = such, **निर्घृणः** = pitiless)
+
+        Read through Hindi, it says the reverse: “there is no hatred in you”. Two lines earlier he calls him **पापसमाचारः**: one of evil conduct. There is no news in that either.
+    example:
+      text: "अनार्यस्येदृशं कर्म घृणा ते नास्ति निर्घृण।"
+      meaning: {hi: "ऐसा काम नीच का होता है। निर्दयी, तुझमें दया नहीं है।", en: "Such a deed belongs to the ignoble. There is no pity in you, pitiless one."}
+      source: {id: dcs, where: "Rāmāyaṇa 6.68.18"}
+  - kind: read
+    text:
+      hi: |
+        अब हितोपदेश का एक श्लोक, जिसमें **व्यवसायी** का पुराना अर्थ चमकता है। (**अतिभारः** = भारी बोझ, **व्यवसायी** = पक्के इरादे वाला, **विदेशः** = परदेस, **सविद्यः** = विद्या वाला, **परः** = पराया, **प्रियवादी** = मीठा बोलने वाला)
+      en: |
+        Now a verse from the Hitopadeśa in which the old sense of **व्यवसायी** shines. (**अतिभारः** = too heavy a load, **व्यवसायी** = resolute, **विदेशः** = foreign land, **सविद्यः** = one with learning, **परः** = stranger, **प्रियवादी** = one who speaks kindly)
+    example:
+      text: "कोऽतिभारः समर्थानां किं दूरं व्यवसायिनाम्। को विदेशः सविद्यानां कः परः प्रियवादिनाम्॥"
+      meaning: {hi: "समर्थ के लिए कौन-सा बोझ भारी है? दृढ़ निश्चय वाले के लिए क्या दूर है? विद्वान् के लिए कौन-सा देश परदेस है? मीठा बोलने वाले के लिए कौन पराया है?", en: "What load is too heavy for the able? What is far for the resolute? What land is foreign to the learned? Who is a stranger to those who speak kindly?"}
+      source: {id: dcs, where: "Hitopadeśa 2.13"}
+  - kind: exercise
+    exercise:
+      id: D12-1
+      kind: match
+      prompt: {hi: "शब्द को उसके पुराने अर्थ से जोड़िए।", en: "Match each word with its older meaning."}
+      options: ["**निर्भरः**|भरा हुआ · full of", "**घृणा**|दया · pity", "**उपन्यासः**|कथन, सुझाव · statement", "**अवकाशः**|जगह, अवसर · space, opportunity", "**व्यवसायः**|पक्का इरादा · firm resolve", "**शोधः**|शुद्ध करना · purifying"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "हर बार पहला अर्थ जो मन में आए, वह हिन्दी का है। दूसरा सोचिए।", en: "The first meaning that comes to mind is the Hindi one. Think of the other."}]
+      skills: [hindi.friends]
+  - kind: exercise
+    exercise:
+      id: D12-2
+      kind: choose
+      prompt: {hi: "एक पुरानी पुस्तक में लिखा है **हर्षनिर्भरः बालकः**। अर्थ क्या है? (**हर्षः** = खुशी)", en: "An old book has **हर्षनिर्भरः बालकः**. What does it mean? (**हर्षः** = joy)"}
+      options: ["खुशी पर निर्भर बालक · a child dependent on joy", "खुशी से भरा हुआ बालक · a child full of joy", "बिना खुशी का बालक · a child without joy"]
+      answers: ["1"]
+      hints: [{hi: "ऊपर की तालिका की पहली पंक्ति, बीच वाला खाना।", en: "The first row of the table above, the middle column."}]
+      skills: ["word:nirBara.adj", hindi.friends]
+  - kind: exercise
+    exercise:
+      id: D12-3
+      kind: choose
+      prompt: {hi: "आप लिखना चाहते हैं “मुझे उसकी हिम्मत अच्छी लगी”, ताकि किसी समय का पाठक गलत न समझे।", en: "You want to write “I liked her courage” so that no reader of any age will mistake it."}
+      options: ["**मह्यं तस्याः साहसम् अरोचत।**", "**मह्यं तस्याः धैर्यम् अरोचत।**", "**मह्यं तस्याः घृणा अरोचत।**"]
+      answers: ["1"]
+      hints: [{hi: "कौन-सा शब्द हर काल में एक ही अर्थ देता है?", en: "Which word means the same in every age?"}]
+      explain: {hi: "**साहसम्** भी मिलता है, पर पुराना पाठक “उतावलापन” भी समझ सकता है।", en: "**साहसम्** is found too, but an older reader might take it as “rashness”."}
+      skills: ["word:sAhasa.n", hindi.friends, govern.ruc]
+  - kind: exercise
+    exercise:
+      id: D12-4
+      kind: fix
+      prompt: {hi: "हिन्दी का “वर्षा” यहाँ नहीं बैठता। सुधारिए: कल रात भारी वर्षा हुई।", en: "Hindi's word for rain does not fit here. Repair: There was heavy rain last night."}
+      show: "ह्यः रात्रौ महती वर्षा अभवत्।"
+      answers: ["ह्यः रात्रौ महती वृष्टिः (अभवत्/आसीत्/जाता)", "ह्यः रात्रौ मेघाः भृशम् अवर्षन्"]
+      hints: [{hi: "पाठ B14 में एक स्त्रीलिंग शब्द था जो **-ष्टिः** पर समाप्त होता है।", en: "Lesson B14 had a feminine word ending in **-ष्टिः**."}]
+      explain: {hi: "संस्कृत में **वर्षाः** (बहुवचन) = बरसात का मौसम।", en: "In Sanskrit **वर्षाः** (plural) = the rainy season."}
+      skills: [hindi.idiom, agree.adj]
+  - kind: exercise
+    exercise:
+      id: D12-5
+      kind: fix
+      prompt: {hi: "“की शरण में” षष्ठी माँगता है, पर संस्कृत नहीं। सुधारिए: हम देव की शरण में जाते हैं।", en: "Hindi says “into the refuge of”; Sanskrit does not. Repair: We go to God for refuge."}
+      show: "वयं देवस्य शरणे गच्छामः।"
+      answers: ["वयं देवं शरणं (गच्छामः/व्रजामः/यामः/प्रपद्यामहे)"]
+      hints: [{hi: "दोनों शब्द द्वितीया में: जिसके पास जाते हैं, और आसरा।", en: "Both words go in the accusative: the one you go to, and the shelter."}]
+      skills: [hindi.idiom, case.2.s]
+  - kind: exercise
+    exercise:
+      id: D12-6
+      kind: fix
+      prompt: {hi: "“डर करना” हिन्दी से भी बुरा है। एक सटीक क्रिया लगाइए: बालक अंधेरे से डरता है। (**अन्धकारः** = अंधेरा)", en: "“Does fear” is a phrase without a real verb. Use the exact one: The child is afraid of the dark. (**अन्धकारः** = darkness)"}
+      show: "बालकः अन्धकारात् भयं करोति।"
+      answers: ["बालकः अन्धकारात् (बिभेति/त्रस्यति)"]
+      hints: [{hi: "पाठ B03 की क्रिया, जो पंचमी लेती है।", en: "The verb of lesson B03 that takes the ablative."}]
+      skills: [hindi.idiom, hindi.karna, case.5.s]
+  - kind: exercise
+    exercise:
+      id: D12-7
+      kind: fill
+      prompt: {hi: "फल परिश्रम पर निर्भर है।", en: "The result depends on hard work."}
+      show: "फलं परिश्रमस्य ___ अस्ति।"
+      answers: ["अधीनम्"]
+      hints: [{hi: "“वश में, सहारे पर” वाला विशेषण; **फलम्** का लिंग देखिए।", en: "The adjective for “in the power of”; mind the gender of **फलम्**."}]
+      skills: [hindi.friends, agree.adj]
+  - kind: exercise
+    exercise:
+      id: D12-8
+      kind: from_sanskrit
+      prompt: {hi: "पुराने अर्थ में पढ़िए और लिखिए।", en: "Read it in the older sense and write the meaning."}
+      show: "तस्य हृदये घृणा अस्ति, अतः सः दुःखितान् सेवते।"
+      answers: ["hi:उसके हृदय में दया है, इसलिए वह दुखियों की सेवा करता है", "hi:उसके दिल में करुणा है, इसलिए वह दुखी लोगों की सेवा करता है", "en:There is compassion in his heart, therefore he serves the unhappy", "en:He has pity in his heart, so he serves those who suffer"]
+      hints: [{hi: "**दुःखितः** = दुखी। दूसरा आधा पहले का अर्थ तय कर देता है।", en: "**दुःखितः** = unhappy. The second half settles the meaning of the first."}]
+      skills: ["word:GfRA.n", hindi.friends]
+  - kind: exercise
+    exercise:
+      id: D12-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: पक्के इरादे से बड़ा काम भी सिद्ध होता है। (**सिध्यति** = सिद्ध होता है)", en: "Build the sentence: By firm resolve even a great task succeeds. (**सिध्यति** = succeeds)"}
+      options: ["कार्यम्", "व्यवसायेन", "अपि", "सिध्यति", "महत्"]
+      answers: ["व्यवसायेन महत् कार्यम् अपि सिध्यति", "व्यवसायेन महत् अपि कार्यं सिध्यति"]
+      hints: [{hi: "साधन पहले, क्रिया अंत में।", en: "The means first, the verb last."}]
+      skills: ["word:vyavasAya.n", stem.vat, case.3.s]
+  - kind: exercise
+    exercise:
+      id: D12-10
+      kind: to_sanskrit
+      prompt: {hi: "मुझे बोलने का अवसर दीजिए। (**अवकाशः** के साथ, आदर से)", en: "Please give me an opportunity to speak. (with **अवकाशः**, respectfully)"}
+      answers: ["[कृपया] मह्यं (वक्तुम्/वदितुं/भाषितुम्) अवकाशं (यच्छतु/ददातु) [भवान्/भवती]", "[कृपया] मह्यं (वचनाय/भाषणाय) अवकाशं (यच्छतु/ददातु) [भवान्/भवती]"]
+      hints: [{hi: "जिसे दिया जाए, वह चतुर्थी में; “बोलने” के लिए **-तुम्**।", en: "The receiver is in the dative; “to speak” takes **-तुम्**."}]
+      skills: ["word:avakASa.n", govern.dA, krt.tum]
+  - kind: exercise
+    exercise:
+      id: D12-11
+      kind: to_sanskrit
+      prompt: {hi: "घर से एक शुभ ख़बर आई है। (ऐसा शब्द लीजिए जो दोनों कालों में साफ़ हो)", en: "Good news has come from home. (choose a word that is clear in any age)"}
+      answers: ["गृहात् शुभा_वार्ता आगच्छत्", "गृहात् शुभा_वार्ता (आगता/प्राप्ता) [अस्ति]", "गृहात् (शुभः/प्रियः)_वृत्तान्तः (आगतः/प्राप्तः) [अस्ति]", "गृहात् प्रिया_वार्ता (आगता/प्राप्ता) [अस्ति]"]
+      hints: [{hi: "पाठ B02 का स्त्रीलिंग शब्द। विशेषण और भूतकाल, दोनों उसके पीछे।", en: "The feminine word from lesson B02. The adjective and the past form both follow it."}]
+      skills: [hindi.friends, agree.ta, "word:samAcAra.n"]
+  - kind: write
+    text:
+      hi: |
+        अपना कोई पुराना लेख निकालिए, पाठ D03 से D11 तक का। दस वाक्य चुनिए और एक-एक को हिन्दी में शब्द-शब्द लौटाकर देखिए। जो बहुत आसानी से लौट जाए, उस पर निशान लगाइए। फिर उन वाक्यों को दोबारा लिखिए।
+
+        हर वाक्य से ये प्रश्न पूछिए:
+        - इसमें **करोति**, **भवति**, **अस्ति** के पीछे कौन-सी असली क्रिया छिपी है?
+        - क्या इसमें ऊपर की तालिका का कोई शब्द है? सौ बरस बाद का पाठक क्या समझेगा?
+        - “का, को, से, में” की जगह सही विभक्ति आई, या हिन्दी वाली?
+        - **स्व-**, **अतीव** या दोहरा पर्याय कहीं फालतू तो नहीं?
+      en: |
+        Take out something you wrote earlier, between D03 and D11. Choose ten sentences and turn each back into Hindi, word by word. Mark those that go back too easily. Then write those sentences again.
+
+        Ask each sentence:
+        - Which real verb is hiding behind **करोति**, **भवति** or **अस्ति**?
+        - Does it hold a word from the table above? What will a reader understand in a hundred years?
+        - Did the right case come where Hindi has its postposition, or only the Hindi one?
+        - Is any **स्व-**, **अतीव** or doubled synonym there for nothing?
+    exercise:
+      id: D12-12
+      kind: free_write
+      prompt: {hi: "दस पुराने वाक्य और उनके नए रूप। हर बदलाव का कारण आधी पंक्ति में।", en: "Ten old sentences and their new forms, with the reason for each change in half a line."}
+      skills: [hindi.idiom, hindi.friends]

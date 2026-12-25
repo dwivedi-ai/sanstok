@@ -1,0 +1,1786 @@
+# Glossed passages. One entry of `words` for every word of the text, in order; see ../README.md for the short form codes.
+
+- id: mama-grham
+  level: 1
+  kind: reader
+  title:
+    hi: मेरा घर
+    en: My home
+  text: एतत् मम गृहम् । अत्र मम माता वसति । अहम् अपि अत्र वसामि ।
+  words:
+    - word: एतत्
+      lemma: एतद्
+      form: pron.n.1.1
+      hi: यह
+      en: this
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरा
+      en: my
+    - word: गृहम्
+      lemma: गृह
+      form: n.n.1.1
+      hi: घर
+      en: house, home
+    - word: अत्र
+      lemma: अत्र
+      form: ind
+      hi: यहाँ
+      en: here
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरा
+      en: my
+    - word: माता
+      lemma: मातृ
+      form: n.f.1.1
+      hi: माँ
+      en: mother
+    - word: वसति
+      lemma: वस्
+      form: v.lat.3.1
+      hi: रहती है
+      en: lives
+    - word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: अपि
+      lemma: अपि
+      form: ind
+      hi: भी
+      en: also
+    - word: अत्र
+      lemma: अत्र
+      form: ind
+      hi: यहाँ
+      en: here
+    - word: वसामि
+      lemma: वस्
+      form: v.lat.1.1
+      hi: रहता हूँ
+      en: I live
+  translation:
+    hi: यह मेरा घर है। यहाँ मेरी माँ रहती हैं। मैं भी यहीं रहता हूँ।
+    en: This is my home. My mother lives here. I live here too.
+  works:
+    - hi: पहले वाक्य में क्रिया है ही नहीं; "है" अपने आप समझ लिया जाता है
+      en: The first sentence has no verb at all; "is" is understood
+    - hi: तीनों वाक्य तीन-चार शब्दों के हैं और हर एक में एक ही बात है
+      en: Each sentence has three or four words and one thought
+  exercise:
+    hi: '"माता" की जगह अपने घर के किसी और का नाम रखकर दूसरा वाक्य फिर लिखिए'
+    en: Write the second sentence again with someone else from your home in place of mātā
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [home, beginner]
+  check: unchecked
+
+- id: pratah
+  level: 1
+  kind: reader
+  title:
+    hi: सवेरा
+    en: Morning
+  text: प्रभातं भवति । सूर्यः उदेति । खगाः कूजन्ति । बालः उत्तिष्ठति । सः मातरं नमति ।
+  words:
+    - at: प्रभातं
+      word: प्रभातम्
+      lemma: प्रभात
+      form: n.n.1.1
+      hi: सवेरा
+      en: daybreak
+    - word: भवति
+      lemma: भू
+      form: v.lat.3.1
+      hi: होता है
+      en: comes to be
+    - word: सूर्यः
+      lemma: सूर्य
+      form: n.m.1.1
+      hi: सूरज
+      en: the sun
+    - word: उदेति
+      lemma: उद्-इ
+      form: v.lat.3.1
+      hi: निकलता है
+      en: rises
+    - word: खगाः
+      lemma: खग
+      form: n.m.1.3
+      hi: पंछी
+      en: birds
+    - word: कूजन्ति
+      lemma: कूज्
+      form: v.lat.3.3
+      hi: चहकते हैं
+      en: sing, chirp
+    - word: बालः
+      lemma: बाल
+      form: n.m.1.1
+      hi: लड़का
+      en: the boy
+    - word: उत्तिष्ठति
+      lemma: उत्-स्था
+      form: v.lat.3.1
+      hi: उठता है
+      en: gets up
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - at: मातरं
+      word: मातरम्
+      lemma: मातृ
+      form: n.f.2.1
+      hi: माँ को
+      en: his mother
+    - word: नमति
+      lemma: नम्
+      form: v.lat.3.1
+      hi: प्रणाम करता है
+      en: bows to
+  translation:
+    hi: सवेरा होता है। सूरज निकलता है। पंछी चहकते हैं। लड़का उठता है। वह माँ को प्रणाम करता है।
+    en: Day breaks. The sun rises. Birds sing. The boy gets up. He bows to his mother.
+  works:
+    - hi: 'दो-दो शब्दों के वाक्य: कौन, और क्या करता है। दृश्य एक-एक करके खुलता है'
+      en: 'Two-word sentences: who, and what they do. The scene opens one thing at a time'
+    - hi: 'कर्ता बदलता है तो क्रिया का अंत भी बदलता है: बालः उत्तिष्ठति, पर खगाः कूजन्ति'
+      en: 'When the subject is many, the verb ending changes: bālaḥ uttiṣṭhati, but khagāḥ kūjanti'
+  exercise:
+    hi: 'अपनी सुबह के तीन वाक्य ऐसे ही लिखिए: कौन, और क्या करता है'
+    en: 'Write three sentences like these about your own morning: who, and what they do'
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [nature, beginner, time]
+  check: unchecked
+
+- id: vidyalayah
+  level: 1
+  kind: reader
+  title:
+    hi: पाठशाला जाता बालक
+    en: A boy goes to school
+  text: बालकः विद्यालयं गच्छति । तस्य हस्ते पुस्तकम् अस्ति । मार्गे सः मित्रं पश्यति । तौ मिलित्वा गच्छतः ।
+  words:
+    - word: बालकः
+      lemma: बालक
+      form: n.m.1.1
+      hi: लड़का
+      en: a boy
+    - at: विद्यालयं
+      word: विद्यालयम्
+      lemma: विद्यालय
+      form: n.m.2.1
+      parts:
+        - विद्या
+        - आलय
+      hi: पाठशाला को
+      en: to school
+    - word: गच्छति
+      lemma: गम्
+      form: v.lat.3.1
+      hi: जाता है
+      en: goes
+    - word: तस्य
+      lemma: तद्
+      form: pron.m.6.1
+      hi: उसके
+      en: his
+    - word: हस्ते
+      lemma: हस्त
+      form: n.m.7.1
+      hi: हाथ में
+      en: in the hand
+    - word: पुस्तकम्
+      lemma: पुस्तक
+      form: n.n.1.1
+      hi: किताब
+      en: a book
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है
+      en: is
+    - word: मार्गे
+      lemma: मार्ग
+      form: n.m.7.1
+      hi: रास्ते में
+      en: on the way
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - at: मित्रं
+      word: मित्रम्
+      lemma: मित्र
+      form: n.n.2.1
+      hi: मित्र को
+      en: a friend
+    - word: पश्यति
+      lemma: दृश्
+      form: v.lat.3.1
+      hi: देखता है
+      en: sees
+    - word: तौ
+      lemma: तद्
+      form: pron.m.1.2
+      hi: वे दोनों
+      en: the two of them
+    - word: मिलित्वा
+      lemma: मिल्
+      form: v.tva
+      hi: मिलकर
+      en: together, having met
+    - word: गच्छतः
+      lemma: गम्
+      form: v.lat.3.2
+      hi: जाते हैं (दो)
+      en: go (two people)
+  translation:
+    hi: लड़का पाठशाला जाता है। उसके हाथ में किताब है। रास्ते में उसे मित्र दिखता है। दोनों मिलकर जाते हैं।
+    en: A boy goes to school. There is a book in his hand. On the way he sees a friend. The two go together.
+  works:
+    - hi: '"में" के लिए सप्तमी: हस्ते, मार्गे। "को, की ओर" के लिए द्वितीया: विद्यालयम्, मित्रम्'
+      en: '"In, on" is the locative: haste, mārge. "To" and the thing seen are the accusative: vidyālayam, mitram'
+    - hi: 'दो के लिए संस्कृत में अलग रूप है: तौ गच्छतः, "वे दोनों जाते हैं"'
+      en: 'Sanskrit has a special form for two: tau gacchataḥ, "the two of them go"'
+  exercise:
+    hi: आप कहाँ जाते हैं और आपके हाथ में क्या होता है? दो वाक्य लिखिए
+    en: Where do you go, and what is in your hand? Write two sentences
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [learning, beginner]
+  check: unchecked
+
+- id: mata-putrah
+  level: 1
+  kind: reader
+  title:
+    hi: माँ और बेटा
+    en: Mother and son
+  text: पुत्रः रोदिति । माता पृच्छति । वत्स, किम् अभवत् । पुत्रः वदति । मम क्रीडनकं भग्नम् । माता हसति । सा पुत्रम् अङ्के स्थापयति ।
+  words:
+    - word: पुत्रः
+      lemma: पुत्र
+      form: n.m.1.1
+      hi: बेटा
+      en: the son
+    - word: रोदिति
+      lemma: रुद्
+      form: v.lat.3.1
+      hi: रोता है
+      en: cries
+    - word: माता
+      lemma: मातृ
+      form: n.f.1.1
+      hi: माँ
+      en: the mother
+    - word: पृच्छति
+      lemma: प्रच्छ्
+      form: v.lat.3.1
+      hi: पूछती है
+      en: asks
+    - at: वत्स,
+      word: वत्स
+      lemma: वत्स
+      form: n.m.8.1
+      hi: बेटा, प्यारे (पुकारकर)
+      en: dear child
+    - word: किम्
+      lemma: किम्
+      form: pron.n.1.1
+      hi: क्या
+      en: what
+    - word: अभवत्
+      lemma: भू
+      form: v.lan.3.1
+      hi: हुआ
+      en: happened
+    - word: पुत्रः
+      lemma: पुत्र
+      form: n.m.1.1
+      hi: बेटा
+      en: the son
+    - word: वदति
+      lemma: वद्
+      form: v.lat.3.1
+      hi: कहता है
+      en: says
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरा
+      en: my
+    - at: क्रीडनकं
+      word: क्रीडनकम्
+      lemma: क्रीडनक
+      form: n.n.1.1
+      hi: खिलौना
+      en: toy
+    - word: भग्नम्
+      lemma: भञ्ज्
+      form: v.ta.n.1.1
+      hi: टूट गया
+      en: is broken
+    - word: माता
+      lemma: मातृ
+      form: n.f.1.1
+      hi: माँ
+      en: the mother
+    - word: हसति
+      lemma: हस्
+      form: v.lat.3.1
+      hi: हँसती है
+      en: laughs, smiles
+    - word: सा
+      lemma: तद्
+      form: pron.f.1.1
+      hi: वह
+      en: she
+    - word: पुत्रम्
+      lemma: पुत्र
+      form: n.m.2.1
+      hi: बेटे को
+      en: her son
+    - word: अङ्के
+      lemma: अङ्क
+      form: n.m.7.1
+      hi: गोद में
+      en: on her lap
+    - word: स्थापयति
+      lemma: स्था
+      form: v.lat.3.1.caus
+      hi: बिठाती है
+      en: sets, makes sit
+  translation:
+    hi: बेटा रो रहा है। माँ पूछती है, "बेटा, क्या हुआ?" बेटा कहता है, "मेरा खिलौना टूट गया।" माँ हँसती है। वह बेटे को गोद में बिठा लेती है।
+    en: The son is crying. His mother asks, "Child, what happened?" The son says, "My toy is broken." The mother smiles. She sets him on her lap.
+  works:
+    - hi: माँ का प्रेम कहीं लिखा नहीं है; आख़िरी वाक्य में वह दिख जाता है
+      en: Nowhere does it say that the mother loves him; the last sentence shows it
+    - hi: बोली हुई बात अलग छोटे वाक्य में है, इसलिए आवाज़ सुनाई देती है
+      en: What is said stands in its own short sentence, so one hears the voice
+  exercise:
+    hi: '"क्रीडनकम्" की जगह कोई और चीज़ रखिए जो टूट सकती है'
+    en: Put something else that can break in place of krīḍanakam
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [home, beginner, story, relations]
+  check: unchecked
+
+- id: vrshtih
+  level: 1
+  kind: reader
+  title:
+    hi: बारिश
+    en: Rain
+  text: आकाशे मेघाः सन्ति । जलं पतति । वृक्षाः नृत्यन्ति इव । बालाः गृहात् बहिः धावन्ति । वृद्धः वातायनात् पश्यति हसति च ।
+  words:
+    - word: आकाशे
+      lemma: आकाश
+      form: n.m.7.1
+      hi: आकाश में
+      en: in the sky
+    - word: मेघाः
+      lemma: मेघ
+      form: n.m.1.3
+      hi: बादल
+      en: clouds
+    - word: सन्ति
+      lemma: अस्
+      form: v.lat.3.3
+      hi: हैं
+      en: are
+    - at: जलं
+      word: जलम्
+      lemma: जल
+      form: n.n.1.1
+      hi: पानी
+      en: water
+    - word: पतति
+      lemma: पत्
+      form: v.lat.3.1
+      hi: गिरता है
+      en: falls
+    - word: वृक्षाः
+      lemma: वृक्ष
+      form: n.m.1.3
+      hi: पेड़
+      en: trees
+    - word: नृत्यन्ति
+      lemma: नृत्
+      form: v.lat.3.3
+      hi: नाचते हैं
+      en: dance
+    - word: इव
+      lemma: इव
+      form: ind
+      hi: मानो, जैसे
+      en: as if, like
+    - word: बालाः
+      lemma: बाल
+      form: n.m.1.3
+      hi: बच्चे
+      en: children
+    - word: गृहात्
+      lemma: गृह
+      form: n.n.5.1
+      hi: घर से
+      en: from the house
+    - word: बहिः
+      lemma: बहिस्
+      form: ind
+      hi: बाहर
+      en: outside
+    - word: धावन्ति
+      lemma: धाव्
+      form: v.lat.3.3
+      hi: दौड़ते हैं
+      en: run
+    - word: वृद्धः
+      lemma: वृद्ध
+      form: n.m.1.1
+      hi: बूढ़ा
+      en: an old man
+    - word: वातायनात्
+      lemma: वातायन
+      form: n.n.5.1
+      hi: खिड़की से
+      en: from the window
+    - word: पश्यति
+      lemma: दृश्
+      form: v.lat.3.1
+      hi: देखता है
+      en: looks
+    - word: हसति
+      lemma: हस्
+      form: v.lat.3.1
+      hi: हँसता है
+      en: laughs, smiles
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+  translation:
+    hi: आकाश में बादल हैं। पानी गिर रहा है। पेड़ मानो नाच रहे हैं। बच्चे घर से बाहर दौड़ते हैं। बूढ़ा खिड़की से देखता है और मुस्कुराता है।
+    en: There are clouds in the sky. Water is falling. The trees seem to dance. Children run out of the house. An old man looks from the window and smiles.
+  works:
+    - hi: '"इव" (मानो, जैसा) एक छोटे शब्द से पेड़ों को जीवित कर देता है'
+      en: One small word, iva, "as if", brings the trees to life
+    - hi: अंत में नज़र बच्चों से हटकर बूढ़े पर जाती है; पाठक सोचता है कि उसे अपना बचपन याद आया होगा
+      en: At the end the eye moves from the children to the old man, and the reader guesses that he remembers being young
+  exercise:
+    hi: आज के मौसम पर दो वाक्य लिखिए और उनमें से एक में "इव" लगाइए
+    en: Write two sentences about today's weather and use iva in one of them
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [nature, beginner, joy]
+  check: unchecked
+
+- id: trshitah-kakah
+  level: 1
+  kind: reader
+  title:
+    hi: प्यासा कौआ
+    en: The thirsty crow
+  text: एकः काकः तृषितः आसीत् । सः घटम् अपश्यत् । घटे जलम् अल्पम् आसीत् । काकः शिलाखण्डान् अक्षिपत् । जलम् उपरि आगच्छत् । काकः जलम् अपिबत् ।
+  words:
+    - word: एकः
+      lemma: एक
+      form: num.m.1.1
+      hi: एक
+      en: one, a
+    - word: काकः
+      lemma: काक
+      form: n.m.1.1
+      hi: कौआ
+      en: crow
+    - word: तृषितः
+      lemma: तृषित
+      form: adj.m.1.1
+      hi: प्यासा
+      en: thirsty
+    - word: आसीत्
+      lemma: अस्
+      form: v.lan.3.1
+      hi: था
+      en: was
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह, उसने
+      en: it, he
+    - word: घटम्
+      lemma: घट
+      form: n.m.2.1
+      hi: घड़े को
+      en: a pot
+    - word: अपश्यत्
+      lemma: दृश्
+      form: v.lan.3.1
+      hi: देखा
+      en: saw
+    - word: घटे
+      lemma: घट
+      form: n.m.7.1
+      hi: घड़े में
+      en: in the pot
+    - word: जलम्
+      lemma: जल
+      form: n.n.1.1
+      hi: पानी
+      en: water
+    - word: अल्पम्
+      lemma: अल्प
+      form: adj.n.1.1
+      hi: थोड़ा
+      en: little
+    - word: आसीत्
+      lemma: अस्
+      form: v.lan.3.1
+      hi: था
+      en: was
+    - word: काकः
+      lemma: काक
+      form: n.m.1.1
+      hi: कौआ
+      en: crow
+    - word: शिलाखण्डान्
+      lemma: शिलाखण्ड
+      form: n.m.2.3
+      parts:
+        - शिला
+        - खण्ड
+      hi: पत्थर के टुकड़े, कंकड़
+      en: bits of stone, pebbles
+    - word: अक्षिपत्
+      lemma: क्षिप्
+      form: v.lan.3.1
+      hi: डाले, फेंके
+      en: threw
+    - word: जलम्
+      lemma: जल
+      form: n.n.1.1
+      hi: पानी
+      en: water
+    - word: उपरि
+      lemma: उपरि
+      form: ind
+      hi: ऊपर
+      en: up, above
+    - word: आगच्छत्
+      lemma: आ-गम्
+      form: v.lan.3.1
+      hi: आया
+      en: came
+    - word: काकः
+      lemma: काक
+      form: n.m.1.1
+      hi: कौआ
+      en: crow
+    - word: जलम्
+      lemma: जल
+      form: n.n.2.1
+      hi: पानी को
+      en: the water
+    - word: अपिबत्
+      lemma: पा
+      form: v.lan.3.1
+      hi: पिया
+      en: drank
+  translation:
+    hi: एक कौआ प्यासा था। उसने एक घड़ा देखा। घड़े में पानी थोड़ा था। कौए ने कंकड़ डाले। पानी ऊपर आ गया। कौए ने पानी पिया।
+    en: A crow was thirsty. It saw a pot. There was little water in the pot. The crow dropped in pebbles. The water came up. The crow drank the water.
+  works:
+    - hi: 'बीती बात के लिए क्रिया के आगे "अ" लग जाता है: अपश्यत्, अक्षिपत्, अपिबत्'
+      en: 'For what is past, a- is put before the verb: apaśyat, akṣipat, apibat'
+    - hi: '"जलम्" हर दूसरे वाक्य में लौटता है, क्योंकि कहानी उसी की है'
+      en: jalam keeps coming back, because the story is about it
+    - hi: सीख अंत में लिखी नहीं गई; कौए ने पानी पी लिया, यही सीख है
+      en: No moral is added; the crow drinks, and that is the moral
+  exercise:
+    hi: 'कहानी को आज की बात बनाकर लिखिए: आसीत् की जगह अस्ति, अपश्यत् की जगह पश्यति'
+    en: 'Tell it as if it were happening now: asti for āsīt, paśyati for apaśyat'
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, story, effort, animals]
+  check: unchecked
+
+- id: mama-mitram
+  level: 1
+  kind: reader
+  title:
+    hi: मेरा मित्र
+    en: My friend
+  text: सोहनः मम मित्रम् अस्ति । सः सदा सत्यं वदति । यदा अहं दुःखितः भवामि तदा सः मम समीपे उपविशति । सः किमपि न वदति । तत् एव पर्याप्तम् ।
+  words:
+    - word: सोहनः
+      lemma: सोहन
+      form: name.m.1.1
+      hi: सोहन (नाम)
+      en: Sohan, a name
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरा
+      en: my
+    - word: मित्रम्
+      lemma: मित्र
+      form: n.n.1.1
+      hi: मित्र
+      en: friend
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है
+      en: is
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - word: सदा
+      lemma: सदा
+      form: ind
+      hi: हमेशा
+      en: always
+    - at: सत्यं
+      word: सत्यम्
+      lemma: सत्य
+      form: n.n.2.1
+      hi: सच
+      en: the truth
+    - word: वदति
+      lemma: वद्
+      form: v.lat.3.1
+      hi: बोलता है
+      en: speaks, says
+    - word: यदा
+      lemma: यदा
+      form: ind
+      hi: जब
+      en: when
+    - at: अहं
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: दुःखितः
+      lemma: दुःखित
+      form: adj.m.1.1
+      hi: दुखी
+      en: sad
+    - word: भवामि
+      lemma: भू
+      form: v.lat.1.1
+      hi: होता हूँ
+      en: I am, become
+    - word: तदा
+      lemma: तदा
+      form: ind
+      hi: तब
+      en: then
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरा
+      en: my
+    - word: समीपे
+      lemma: समीप
+      form: n.n.7.1
+      hi: पास में
+      en: near
+    - word: उपविशति
+      lemma: उप-विश्
+      form: v.lat.3.1
+      hi: बैठता है
+      en: sits down
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - word: किमपि
+      lemma: किमपि
+      form: ind
+      hi: कुछ भी
+      en: anything
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: वदति
+      lemma: वद्
+      form: v.lat.3.1
+      hi: बोलता है
+      en: speaks, says
+    - word: तत्
+      lemma: तद्
+      form: pron.n.1.1
+      hi: वह
+      en: that
+    - word: एव
+      lemma: एव
+      form: ind
+      hi: ही
+      en: just, itself
+    - word: पर्याप्तम्
+      lemma: पर्याप्त
+      form: adj.n.1.1
+      hi: काफ़ी
+      en: enough
+  translation:
+    hi: सोहन मेरा मित्र है। वह सदा सच बोलता है। जब मैं दुखी होता हूँ, तब वह मेरे पास बैठता है। वह कुछ नहीं कहता। वही काफ़ी है।
+    en: Sohan is my friend. He always tells the truth. When I am sad, he sits near me. He says nothing. That is enough.
+  works:
+    - hi: 'यदा … तदा: "जब … तब"। हिंदी की ही चाल है, इसलिए इसे जल्दी अपनाइए'
+      en: 'yadā … tadā: "when … then". A frame worth learning early'
+    - hi: मित्र "अच्छा" है, यह नहीं लिखा; वह क्या करता है, यह लिखा है
+      en: It does not say that the friend is good; it says what he does
+    - hi: लंबे वाक्य के बाद तीन शब्दों का वाक्य सबसे ज़्यादा सुनाई देता है
+      en: After the long sentence, the shortest one is heard best
+  exercise:
+    hi: 'अपने मित्र पर लिखिए: यदा अहं … तदा सः/सा …'
+    en: 'Write about your own friend: yadā ahaṃ … tadā saḥ/sā …'
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, friendship, relations]
+  check: unchecked
+
+- id: hyah
+  level: 1
+  kind: reader
+  title:
+    hi: कल का दिन
+    en: Yesterday
+  text: ह्यः रविवासरः आसीत् । अहं पितामहस्य गृहम् अगच्छम् । सः मह्यं पुरातनं चित्रम् अदर्शयत् । चित्रे मम पिता बालः आसीत् । अहं चिरं तत् अपश्यम् ।
+  words:
+    - word: ह्यः
+      lemma: ह्यस्
+      form: ind
+      hi: बीता हुआ कल
+      en: yesterday
+    - word: रविवासरः
+      lemma: रविवासर
+      form: n.m.1.1
+      parts:
+        - रवि
+        - वासर
+      hi: रविवार
+      en: Sunday
+    - word: आसीत्
+      lemma: अस्
+      form: v.lan.3.1
+      hi: था
+      en: was
+    - at: अहं
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: पितामहस्य
+      lemma: पितामह
+      form: n.m.6.1
+      hi: दादाजी के
+      en: grandfather's
+    - word: गृहम्
+      lemma: गृह
+      form: n.n.2.1
+      hi: घर को
+      en: to the house
+    - word: अगच्छम्
+      lemma: गम्
+      form: v.lan.1.1
+      hi: गया
+      en: I went
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: उन्होंने, वह
+      en: he
+    - at: मह्यं
+      word: मह्यम्
+      lemma: अस्मद्
+      form: pron.-.4.1
+      hi: मुझे
+      en: to me
+    - at: पुरातनं
+      word: पुरातनम्
+      lemma: पुरातन
+      form: adj.n.2.1
+      hi: पुराना
+      en: old
+    - word: चित्रम्
+      lemma: चित्र
+      form: n.n.2.1
+      hi: तस्वीर
+      en: picture
+    - word: अदर्शयत्
+      lemma: दृश्
+      form: v.lan.3.1.caus
+      hi: दिखाया
+      en: showed
+    - word: चित्रे
+      lemma: चित्र
+      form: n.n.7.1
+      hi: तस्वीर में
+      en: in the picture
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरे
+      en: my
+    - word: पिता
+      lemma: पितृ
+      form: n.m.1.1
+      hi: पिता
+      en: father
+    - word: बालः
+      lemma: बाल
+      form: n.m.1.1
+      hi: बच्चा
+      en: a child
+    - word: आसीत्
+      lemma: अस्
+      form: v.lan.3.1
+      hi: था
+      en: was
+    - at: अहं
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - at: चिरं
+      word: चिरम्
+      lemma: चिरम्
+      form: ind
+      hi: देर तक
+      en: for a long time
+    - word: तत्
+      lemma: तद्
+      form: pron.n.2.1
+      hi: उसे
+      en: it, that
+    - word: अपश्यम्
+      lemma: दृश्
+      form: v.lan.1.1
+      hi: देखा
+      en: I looked at, saw
+  translation:
+    hi: कल रविवार था। मैं दादाजी के घर गया। उन्होंने मुझे एक पुरानी तस्वीर दिखाई। तस्वीर में मेरे पिता बच्चे थे। मैं देर तक उसे देखता रहा।
+    en: Yesterday was Sunday. I went to my grandfather's house. He showed me an old picture. In it my father was a child. I looked at it for a long time.
+  works:
+    - hi: 'डायरी के लिए बहुत अच्छा ढाँचा: दिन, जगह, एक चीज़, और एक चुप पल'
+      en: 'A good shape for a diary: the day, the place, one thing, and one quiet moment'
+    - hi: '"मैं भावुक हो गया" नहीं लिखा; "चिरम् अपश्यम्" वही बात कह देता है'
+      en: It does not say "I was moved"; ciram apaśyam, "I looked for a long time", says it
+  exercise:
+    hi: '"ह्यः … आसीत्" से शुरू करके कल के तीन वाक्य लिखिए'
+    en: Begin with hyaḥ … āsīt and write three sentences about yesterday
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, memoir, journal]
+  check: unchecked
+
+- id: nadi
+  level: 1
+  kind: reader
+  title:
+    hi: नदी
+    en: The river
+  text: नदी पर्वतात् निर्गच्छति । सा ग्रामान् नगराणि च सिञ्चति । सा कम् अपि न पृच्छति त्वं कः इति । सर्वे तस्याः जलं पिबन्ति । अन्ते सा समुद्रं प्रविशति ।
+  words:
+    - word: नदी
+      lemma: नदी
+      form: n.f.1.1
+      hi: नदी
+      en: a river
+    - word: पर्वतात्
+      lemma: पर्वत
+      form: n.m.5.1
+      hi: पहाड़ से
+      en: from the mountain
+    - word: निर्गच्छति
+      lemma: निर्-गम्
+      form: v.lat.3.1
+      hi: निकलती है
+      en: comes out
+    - word: सा
+      lemma: तद्
+      form: pron.f.1.1
+      hi: वह
+      en: it, she
+    - word: ग्रामान्
+      lemma: ग्राम
+      form: n.m.2.3
+      hi: गाँवों को
+      en: villages
+    - word: नगराणि
+      lemma: नगर
+      form: n.n.2.3
+      hi: नगरों को
+      en: towns
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - word: सिञ्चति
+      lemma: सिच्
+      form: v.lat.3.1
+      hi: सींचती है
+      en: waters
+    - word: सा
+      lemma: तद्
+      form: pron.f.1.1
+      hi: वह
+      en: it, she
+    - word: कम्
+      lemma: किम्
+      form: pron.m.2.1
+      hi: किससे
+      en: whom
+    - word: अपि
+      lemma: अपि
+      form: ind
+      hi: भी (कम् अपि न = किसी से नहीं)
+      en: even (kam api na = no one)
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: पृच्छति
+      lemma: प्रच्छ्
+      form: v.lat.3.1
+      hi: पूछती है
+      en: asks
+    - at: त्वं
+      word: त्वम्
+      lemma: युष्मद्
+      form: pron.-.1.1
+      hi: तू
+      en: you
+    - word: कः
+      lemma: किम्
+      form: pron.m.1.1
+      hi: कौन
+      en: who
+    - word: इति
+      lemma: इति
+      form: ind
+      hi: ऐसा, कि (बात यहाँ ख़त्म)
+      en: marks the end of the words spoken
+    - word: सर्वे
+      lemma: सर्व
+      form: pron.m.1.3
+      hi: सब
+      en: all
+    - word: तस्याः
+      lemma: तद्
+      form: pron.f.6.1
+      hi: उसका
+      en: its, her
+    - at: जलं
+      word: जलम्
+      lemma: जल
+      form: n.n.2.1
+      hi: पानी
+      en: water
+    - word: पिबन्ति
+      lemma: पा
+      form: v.lat.3.3
+      hi: पीते हैं
+      en: drink
+    - word: अन्ते
+      lemma: अन्त
+      form: n.m.7.1
+      hi: अंत में
+      en: at the end
+    - word: सा
+      lemma: तद्
+      form: pron.f.1.1
+      hi: वह
+      en: it, she
+    - at: समुद्रं
+      word: समुद्रम्
+      lemma: समुद्र
+      form: n.m.2.1
+      hi: समुद्र में
+      en: the sea
+    - word: प्रविशति
+      lemma: प्र-विश्
+      form: v.lat.3.1
+      hi: प्रवेश करती है
+      en: enters
+  translation:
+    hi: नदी पहाड़ से निकलती है। वह गाँवों और नगरों को सींचती है। वह किसी से नहीं पूछती कि तू कौन है। सब उसका पानी पीते हैं। अंत में वह समुद्र में मिल जाती है।
+    en: The river comes out of the mountain. It waters villages and towns. It asks no one, "Who are you?" All drink its water. At last it enters the sea.
+  works:
+    - hi: 'नदी के बहाने एक विचार कहा गया है: देने में भेद नहीं। विचार का नाम कहीं नहीं आता'
+      en: 'A thought is told through the river: give without distinction. The thought is never named'
+    - hi: 'वाक्यों का क्रम वही है जो नदी का रास्ता है: पहाड़, गाँव, समुद्र'
+      en: 'The order of the sentences is the river''s own course: mountain, village, sea'
+  exercise:
+    hi: 'ऐसे ही पाँच वाक्य किसी पेड़ पर लिखिए: वह कहाँ है, क्या देता है, किससे नहीं पूछता'
+    en: 'Write five such sentences about a tree: where it stands, what it gives, whom it does not ask'
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, nature, reflection]
+  check: unchecked
+
+- id: patram
+  level: 2
+  kind: reader
+  title:
+    hi: दादी को चिट्ठी
+    en: A letter to grandmother
+  text: पूज्ये पितामहि, सादरं प्रणमामि । अहं कुशली अस्मि । अत्र शीतं वर्धते । भवत्या दत्तः कम्बलः मम समीपे अस्ति । यदा तं धारयामि तदा भवत्याः स्वरं शृणोमि इव । शीघ्रम् आगमिष्यामि । भवत्याः पौत्रः ।
+  words:
+    - word: पूज्ये
+      lemma: पूज्य
+      form: adj.f.8.1
+      hi: हे पूज्य
+      en: respected
+    - at: पितामहि,
+      word: पितामहि
+      lemma: पितामही
+      form: n.f.8.1
+      hi: हे दादी
+      en: grandmother
+    - at: सादरं
+      word: सादरम्
+      lemma: सादरम्
+      form: ind
+      hi: आदर के साथ
+      en: with respect
+    - word: प्रणमामि
+      lemma: प्रणम्
+      form: v.lat.1.1
+      hi: प्रणाम करता हूँ
+      en: I bow
+    - at: अहं
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैं
+      en: I
+    - word: कुशली
+      lemma: कुशलिन्
+      form: adj.m.1.1
+      hi: कुशल से, ठीक
+      en: well
+    - word: अस्मि
+      lemma: अस्
+      form: v.lat.1.1
+      hi: हूँ
+      en: am
+    - word: अत्र
+      lemma: अत्र
+      form: ind
+      hi: यहाँ
+      en: here
+    - at: शीतं
+      word: शीतम्
+      lemma: शीत
+      form: n.n.1.1
+      hi: ठंड
+      en: the cold
+    - word: वर्धते
+      lemma: वृध्
+      form: v.lat.3.1
+      hi: बढ़ती है
+      en: grows
+    - word: भवत्या
+      lemma: भवती
+      form: pron.f.3.1
+      hi: आपके द्वारा
+      en: by you (with respect)
+    - word: दत्तः
+      lemma: दा
+      form: v.ta.m.1.1
+      hi: दिया हुआ
+      en: given
+    - word: कम्बलः
+      lemma: कम्बल
+      form: n.m.1.1
+      hi: कंबल
+      en: blanket
+    - word: मम
+      lemma: अस्मद्
+      form: pron.-.6.1
+      hi: मेरे
+      en: my
+    - word: समीपे
+      lemma: समीप
+      form: n.n.7.1
+      hi: पास में
+      en: near
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है
+      en: is
+    - word: यदा
+      lemma: यदा
+      form: ind
+      hi: जब
+      en: when
+    - at: तं
+      word: तम्
+      lemma: तद्
+      form: pron.m.2.1
+      hi: उसे
+      en: it
+    - word: धारयामि
+      lemma: धृ
+      form: v.lat.1.1.caus
+      hi: ओढ़ता हूँ, धारण करता हूँ
+      en: I put on, wear
+    - word: तदा
+      lemma: तदा
+      form: ind
+      hi: तब
+      en: then
+    - word: भवत्याः
+      lemma: भवती
+      form: pron.f.6.1
+      hi: आपकी
+      en: your (with respect)
+    - at: स्वरं
+      word: स्वरम्
+      lemma: स्वर
+      form: n.m.2.1
+      hi: आवाज़
+      en: voice
+    - word: शृणोमि
+      lemma: श्रु
+      form: v.lat.1.1
+      hi: सुनता हूँ
+      en: I hear
+    - word: इव
+      lemma: इव
+      form: ind
+      hi: मानो
+      en: as if
+    - word: शीघ्रम्
+      lemma: शीघ्रम्
+      form: ind
+      hi: जल्दी
+      en: soon
+    - word: आगमिष्यामि
+      lemma: आ-गम्
+      form: v.lrt.1.1
+      hi: आऊँगा
+      en: I shall come
+    - word: भवत्याः
+      lemma: भवती
+      form: pron.f.6.1
+      hi: आपकी
+      en: your (with respect)
+    - word: पौत्रः
+      lemma: पौत्र
+      form: n.m.1.1
+      hi: पोता
+      en: grandson
+  translation:
+    hi: पूज्य दादीजी, सादर प्रणाम। मैं कुशल से हूँ। यहाँ ठंड बढ़ रही है। आपका दिया कंबल मेरे पास है। जब उसे ओढ़ता हूँ, तब मानो आपकी आवाज़ सुनता हूँ। जल्दी आऊँगा। आपका पोता।
+    en: Dear Grandmother, respectful greetings. I am well. Here the cold is growing. The blanket you gave is with me. When I put it on, it is as if I hear your voice. I shall come soon. Your grandson.
+  works:
+    - hi: याद का सीधा नाम नहीं लिया; एक कंबल और एक आवाज़ वह काम करते हैं
+      en: It does not say "I miss you"; a blanket and a voice do that work
+    - hi: बड़ों के लिए भवती/भवान् (आप), और उसके साथ क्रिया प्रथम पुरुष में रहती है
+      en: For elders use bhavatī or bhavān, "you" with respect; its verb is in the he/she form
+  exercise:
+    hi: जिन्हें आप पत्र लिखना चाहते हैं, उनकी दी हुई किसी चीज़ पर दो वाक्य लिखिए
+    en: Write two sentences about something given to you by the person you want to write to
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, letter, relations, memoir]
+  check: unchecked
+
+- id: dipah
+  level: 2
+  kind: reader
+  title:
+    hi: छोटा दीया
+    en: A small lamp
+  text: रात्रिः अस्ति । गृहे एकः लघुः दीपः ज्वलति । सः सूर्यः न अस्ति । सः चन्द्रः अपि न अस्ति । तथापि तस्य प्रकाशे माता पचति बालः च पठति । यत् अस्ति तत् ददाति । दीपः महान् ।
+  words:
+    - word: रात्रिः
+      lemma: रात्रि
+      form: n.f.1.1
+      hi: रात
+      en: night
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है
+      en: is
+    - word: गृहे
+      lemma: गृह
+      form: n.n.7.1
+      hi: घर में
+      en: in the house
+    - word: एकः
+      lemma: एक
+      form: num.m.1.1
+      hi: एक
+      en: one
+    - word: लघुः
+      lemma: लघु
+      form: adj.m.1.1
+      hi: छोटा
+      en: small
+    - word: दीपः
+      lemma: दीप
+      form: n.m.1.1
+      hi: दीया
+      en: lamp
+    - word: ज्वलति
+      lemma: ज्वल्
+      form: v.lat.3.1
+      hi: जलता है
+      en: burns
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: it
+    - word: सूर्यः
+      lemma: सूर्य
+      form: n.m.1.1
+      hi: सूरज
+      en: the sun
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है
+      en: is
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: it
+    - word: चन्द्रः
+      lemma: चन्द्र
+      form: n.m.1.1
+      hi: चाँद
+      en: the moon
+    - word: अपि
+      lemma: अपि
+      form: ind
+      hi: भी
+      en: also, either
+    - word: न
+      lemma: न
+      form: ind
+      hi: नहीं
+      en: not
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है
+      en: is
+    - word: तथापि
+      lemma: तथापि
+      form: ind
+      hi: फिर भी
+      en: even so
+    - word: तस्य
+      lemma: तद्
+      form: pron.m.6.1
+      hi: उसके
+      en: its
+    - word: प्रकाशे
+      lemma: प्रकाश
+      form: n.m.7.1
+      hi: उजाले में
+      en: in the light
+    - word: माता
+      lemma: मातृ
+      form: n.f.1.1
+      hi: माँ
+      en: the mother
+    - word: पचति
+      lemma: पच्
+      form: v.lat.3.1
+      hi: पकाती है
+      en: cooks
+    - word: बालः
+      lemma: बाल
+      form: n.m.1.1
+      hi: लड़का
+      en: the boy
+    - word: च
+      lemma: च
+      form: ind
+      hi: और
+      en: and
+    - word: पठति
+      lemma: पठ्
+      form: v.lat.3.1
+      hi: पढ़ता है
+      en: reads
+    - word: यत्
+      lemma: यद्
+      form: pron.n.1.1
+      hi: जो
+      en: what
+    - word: अस्ति
+      lemma: अस्
+      form: v.lat.3.1
+      hi: है
+      en: is
+    - word: तत्
+      lemma: तद्
+      form: pron.n.2.1
+      hi: वह
+      en: that
+    - word: ददाति
+      lemma: दा
+      form: v.lat.3.1
+      hi: देता है
+      en: gives
+    - word: दीपः
+      lemma: दीप
+      form: n.m.1.1
+      hi: दीया
+      en: lamp
+    - word: महान्
+      lemma: महत्
+      form: adj.m.1.1
+      hi: बड़ा, महान
+      en: great
+  translation:
+    hi: रात है। घर में एक छोटा दीया जल रहा है। वह सूरज नहीं है। वह चाँद भी नहीं है। फिर भी उसके उजाले में माँ खाना बनाती है और लड़का पढ़ता है। जो है, वह देता है। दीया महान है।
+    en: It is night. In the house one small lamp burns. It is not the sun. It is not the moon either. Even so, by its light the mother cooks and the boy reads. What it has, it gives. The lamp is great.
+  works:
+    - hi: पहले कहा कि दीया क्या नहीं है, फिर "तथापि" (फिर भी) से बात पलटती है
+      en: First what the lamp is not; then tathāpi, "even so", turns the thought
+    - hi: 'यत् … तत् …: "जो … वह …"। चार शब्दों में पूरी बात'
+      en: 'yat … tat …: "what … that …". The whole thought in four words'
+    - hi: आख़िरी वाक्य दो शब्द का है, और उसका शब्द "महान्" पहले के "लघुः" को उत्तर देता है
+      en: The last sentence has two words, and its mahān, "great", answers the earlier laghuḥ, "small"
+  exercise:
+    hi: 'किसी छोटी चीज़ पर ऐसे ही लिखिए: वह क्या नहीं है, तथापि क्या करती है'
+    en: 'Write the same way about some small thing: what it is not, and what it does even so'
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, reflection, essay, courage]
+  check: unchecked
+
+- id: vrddhah-vrkshah
+  level: 2
+  kind: reader
+  title:
+    hi: बूढ़ा और आम का पौधा
+    en: The old man and the mango tree
+  text: एकः वृद्धः आम्रवृक्षं रोपयति स्म । कश्चित् युवकः अवदत् । पितामह, त्वं फलानि कदा खादिष्यसि । वृद्धः अहसत् । सः अवदत् । पुत्र, यानि फलानि अहम् अखादं तेषां वृक्षान् अन्ये अरोपयन् । अहम् अपि अन्येषां कृते रोपयामि ।
+  words:
+    - word: एकः
+      lemma: एक
+      form: num.m.1.1
+      hi: एक
+      en: one, a
+    - word: वृद्धः
+      lemma: वृद्ध
+      form: n.m.1.1
+      hi: बूढ़ा
+      en: old man
+    - at: आम्रवृक्षं
+      word: आम्रवृक्षम्
+      lemma: आम्रवृक्ष
+      form: n.m.2.1
+      parts:
+        - आम्र
+        - वृक्ष
+      hi: आम का पेड़
+      en: mango tree
+    - word: रोपयति
+      lemma: रुह्
+      form: v.lat.3.1.caus
+      hi: लगाता है
+      en: plants, makes grow
+    - word: स्म
+      lemma: स्म
+      form: ind
+      hi: था (वर्तमान को भूत बनाता है)
+      en: turns the present into the past
+    - word: कश्चित्
+      lemma: किम्+चित्
+      form: pron.m.1.1
+      hi: कोई
+      en: someone, a certain
+    - word: युवकः
+      lemma: युवक
+      form: n.m.1.1
+      hi: जवान
+      en: young man
+    - word: अवदत्
+      lemma: वद्
+      form: v.lan.3.1
+      hi: बोला
+      en: said
+    - at: पितामह,
+      word: पितामह
+      lemma: पितामह
+      form: n.m.8.1
+      hi: बाबा
+      en: grandfather
+    - at: त्वं
+      word: त्वम्
+      lemma: युष्मद्
+      form: pron.-.1.1
+      hi: तुम, आप
+      en: you
+    - word: फलानि
+      lemma: फल
+      form: n.n.2.3
+      hi: फल
+      en: fruits
+    - word: कदा
+      lemma: कदा
+      form: ind
+      hi: कब
+      en: when
+    - word: खादिष्यसि
+      lemma: खाद्
+      form: v.lrt.2.1
+      hi: खाओगे
+      en: will you eat
+    - word: वृद्धः
+      lemma: वृद्ध
+      form: n.m.1.1
+      hi: बूढ़ा
+      en: old man
+    - word: अहसत्
+      lemma: हस्
+      form: v.lan.3.1
+      hi: हँसा
+      en: laughed
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: उसने, वह
+      en: he
+    - word: अवदत्
+      lemma: वद्
+      form: v.lan.3.1
+      hi: बोला
+      en: said
+    - at: पुत्र,
+      word: पुत्र
+      lemma: पुत्र
+      form: n.m.8.1
+      hi: बेटा
+      en: son
+    - word: यानि
+      lemma: यद्
+      form: pron.n.2.3
+      hi: जो
+      en: which
+    - word: फलानि
+      lemma: फल
+      form: n.n.2.3
+      hi: फल
+      en: fruits
+    - word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैंने, मैं
+      en: I
+    - at: अखादं
+      word: अखादम्
+      lemma: खाद्
+      form: v.lan.1.1
+      hi: खाए
+      en: I ate
+    - at: तेषां
+      word: तेषाम्
+      lemma: तद्
+      form: pron.n.6.3
+      hi: उनके
+      en: of those
+    - word: वृक्षान्
+      lemma: वृक्ष
+      form: n.m.2.3
+      hi: पेड़
+      en: trees
+    - word: अन्ये
+      lemma: अन्य
+      form: pron.m.1.3
+      hi: दूसरों ने
+      en: others
+    - word: अरोपयन्
+      lemma: रुह्
+      form: v.lan.3.3.caus
+      hi: लगाए
+      en: planted
+    - word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैंने, मैं
+      en: I
+    - word: अपि
+      lemma: अपि
+      form: ind
+      hi: भी
+      en: too
+    - at: अन्येषां
+      word: अन्येषाम्
+      lemma: अन्य
+      form: pron.m.6.3
+      hi: दूसरों के
+      en: of others
+    - word: कृते
+      lemma: कृते
+      form: ind
+      hi: लिए
+      en: for the sake
+    - word: रोपयामि
+      lemma: रुह्
+      form: v.lat.1.1.caus
+      hi: लगाता हूँ
+      en: I plant
+  translation:
+    hi: एक बूढ़ा आम का पेड़ लगा रहा था। किसी जवान ने कहा, "बाबा, आप फल कब खाएँगे?" बूढ़ा हँसा। उसने कहा, "बेटा, जो फल मैंने खाए, उनके पेड़ दूसरों ने लगाए थे। मैं भी दूसरों के लिए लगा रहा हूँ।"
+    en: An old man was planting a mango tree. A young man said, "Grandfather, when will you eat the fruit?" The old man laughed. He said, "Son, the fruits I have eaten came from trees that others planted. I too plant for others."
+  works:
+    - hi: एक प्रश्न, एक हँसी, एक उत्तर। कहानी संवाद से चलती है
+      en: One question, one laugh, one answer. The dialogue carries the story
+    - hi: 'उत्तर दो वाक्यों में है: पहले जो मिला, फिर जो देना है। "अन्ये" और "अन्येषाम्" दोनों को बाँधते हैं'
+      en: 'The answer has two halves: what I received, what I give. anye and anyeṣām, "others", tie them together'
+    - hi: पीढ़ियों की बात है, पर "पीढ़ी" शब्द नहीं आता
+      en: It is about generations, and the word never comes
+  exercise:
+    hi: आपको किसका लगाया हुआ फल मिला? "यत् अहं प्राप्नवं तत् … अददात्" जैसा एक वाक्य लिखिए
+    en: 'Whose planting do you enjoy? Write one sentence: what I received, … gave'
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, story, posterity]
+  check: unchecked
+
+- id: prayatnah
+  level: 2
+  kind: reader
+  title:
+    hi: आज मैंने क्या सीखा
+    en: What I learnt today
+  text: अद्य अहं पञ्च शब्दान् अपठम् । त्रीन् अस्मरं द्वौ व्यस्मरम् । श्वः पुनः पठिष्यामि । यः प्रतिदिनं पठति सः क्रमेण जानाति । घटः अपि बिन्दुभिः पूर्यते ।
+  words:
+    - word: अद्य
+      lemma: अद्य
+      form: ind
+      hi: आज
+      en: today
+    - at: अहं
+      word: अहम्
+      lemma: अस्मद्
+      form: pron.-.1.1
+      hi: मैंने
+      en: I
+    - word: पञ्च
+      lemma: पञ्चन्
+      form: num.m.2.3
+      hi: पाँच
+      en: five
+    - word: शब्दान्
+      lemma: शब्द
+      form: n.m.2.3
+      hi: शब्द
+      en: words
+    - word: अपठम्
+      lemma: पठ्
+      form: v.lan.1.1
+      hi: पढ़े
+      en: I read
+    - word: त्रीन्
+      lemma: त्रि
+      form: num.m.2.3
+      hi: तीन
+      en: three
+    - at: अस्मरं
+      word: अस्मरम्
+      lemma: स्मृ
+      form: v.lan.1.1
+      hi: याद रखे
+      en: I remembered
+    - word: द्वौ
+      lemma: द्वि
+      form: num.m.2.2
+      hi: दो
+      en: two
+    - word: व्यस्मरम्
+      lemma: वि-स्मृ
+      form: v.lan.1.1
+      hi: भूल गया
+      en: I forgot
+    - word: श्वः
+      lemma: श्वस्
+      form: ind
+      hi: आनेवाला कल
+      en: tomorrow
+    - word: पुनः
+      lemma: पुनर्
+      form: ind
+      hi: फिर
+      en: again
+    - word: पठिष्यामि
+      lemma: पठ्
+      form: v.lrt.1.1
+      hi: पढ़ूँगा
+      en: I shall read
+    - word: यः
+      lemma: यद्
+      form: pron.m.1.1
+      hi: जो
+      en: whoever
+    - at: प्रतिदिनं
+      word: प्रतिदिनम्
+      lemma: प्रतिदिनम्
+      form: ind
+      hi: रोज़
+      en: every day
+    - word: पठति
+      lemma: पठ्
+      form: v.lat.3.1
+      hi: पढ़ता है
+      en: reads
+    - word: सः
+      lemma: तद्
+      form: pron.m.1.1
+      hi: वह
+      en: he
+    - word: क्रमेण
+      lemma: क्रमेण
+      form: ind
+      hi: धीरे-धीरे, क्रम से
+      en: step by step
+    - word: जानाति
+      lemma: ज्ञा
+      form: v.lat.3.1
+      hi: जान लेता है
+      en: knows
+    - word: घटः
+      lemma: घट
+      form: n.m.1.1
+      hi: घड़ा
+      en: a pot
+    - word: अपि
+      lemma: अपि
+      form: ind
+      hi: भी
+      en: too
+    - word: बिन्दुभिः
+      lemma: बिन्दु
+      form: n.m.3.3
+      hi: बूँदों से
+      en: by drops
+    - word: पूर्यते
+      lemma: पॄ
+      form: v.lat.3.1.pass
+      hi: भरा जाता है
+      en: is filled
+  translation:
+    hi: आज मैंने पाँच शब्द पढ़े। तीन याद रहे, दो भूल गया। कल फिर पढ़ूँगा। जो रोज़ पढ़ता है, वह धीरे-धीरे जान लेता है। घड़ा भी बूँदों से भरता है।
+    en: Today I read five words. I remembered three and forgot two. Tomorrow I shall read again. Whoever reads every day comes to know step by step. A pot too is filled by drops.
+  works:
+    - hi: हार और जीत दोनों की गिनती सच-सच दी है; यही डायरी को जीवित करता है
+      en: It counts both gain and loss honestly, which is what makes a diary alive
+    - hi: 'अपनी छोटी बात के बाद एक चित्र रखा जो सब पर लागू होता है: घड़ा और बूँदें'
+      en: 'After the small personal fact comes a picture that fits everyone: the pot and the drops'
+  exercise:
+    hi: आज आपने जो सीखा, उसे गिनकर लिखिए और अंत में एक चित्र दीजिए
+    en: Write what you learnt today, with numbers, and end with a picture
+  author:
+    hi: sanstok
+    en: sanstok
+  work:
+    hi: sanstok के लिए लिखा गया
+    en: Written for sanstok
+  composed: true
+  tags: [beginner, learning, effort, journal]
+  check: unchecked

@@ -1,0 +1,35 @@
+# Sources used by sanstok.learn: how practice and review are arranged, and which mistakes are expected.
+# The studies were read as described in docs/research_notes/Writing powerful Sanskrit/03_learning_to_write.md, most of
+# them only as abstracts. The numbers in schedule.py and record.py are sensible choices, not findings of these studies.
+kim_webb_2022:
+  label: "Kim & Webb 2022, The effects of spaced practice on second language learning: spacing helps; growing and equal gaps did not differ"
+  url: "https://doi.org/10.1111/lang.12479"
+  licence: "Used for facts only"
+adesope_2017:
+  label: "Adesope et al. 2017, practice tests compared with re-reading"
+  url: "https://doi.org/10.3102/0034654316689306"
+  licence: "Used for facts only"
+shintani_2013:
+  label: "Shintani, Li & Ellis 2013, comprehension-based and production-based practice"
+  url: "https://doi.org/10.1111/lang.12001"
+  licence: "Used for facts only"
+liu_tang_2025:
+  label: "Liu & Tang 2025, repeating a writing task: a one-week gap worked best"
+  url: "https://doi.org/10.1177/13621688251381268"
+  licence: "Used for facts only"
+dwivedi_1:
+  label: "Kapildev Dwivedi, Prārambhika Racanānuvāda-kaumudī: pairs of wrong and right phrases"
+  url: "https://archive.org/details/AnuvaadaPrarambhikaRachananuvadaKaumudi"
+  licence: "In copyright; single short phrases used as facts, no exercises copied"
+dwivedi_2:
+  label: "Kapildev Dwivedi, Racanānuvāda-kaumudī: pairs of wrong and right phrases"
+  url: "https://archive.org/details/RachnanuvadKaumudiKapildevDwivedi"
+  licence: "In copyright; single short phrases used as facts, no exercises copied"
+kashika:
+  label: "Kāśikāvṛtti on 3.4.72: तेन गतम् is correct"
+  url: "https://ashtadhyayi.com/sutraani/3/4/72"
+  licence: "Old work, out of copyright; used for facts and single examples"
+sutras:
+  label: "Aṣṭādhyāyī, sūtra texts and numbers"
+  url: "https://github.com/ashtadhyayi-com/data"
+  licence: "Old work, out of copyright; see the repository for the e-text"

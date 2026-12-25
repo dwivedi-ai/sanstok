@@ -1,0 +1,13 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.875rem; padding: 0.5rem 1.125rem; border: 1px solid transparent; border-radius: 0.625rem; font-weight: 600; line-height: 1.625rem; text-align: center; transition: background-color 120ms, border-color 120ms, color 120ms; }
+.label { min-width: 0; }
+.wide { display: flex; width: 100%; }
+.main { min-height: 3rem; background: var(--action); color: var(--on-action); }
+.main:hover:not(:disabled) { background: var(--action-hover); }
+.plain { min-height: 3rem; background: var(--paper); border-color: var(--border); }
+.plain:hover:not(:disabled) { background: var(--calm); border-color: var(--card-border); }
+.soft { background: var(--soft); color: var(--accent); }
+.soft:hover:not(:disabled) { border-color: var(--card-border); }
+.quiet { padding-inline: 0.75rem; color: var(--secondary); }
+.quiet:hover:not(:disabled) { background: var(--calm); color: var(--ink); }
+.icon { display: inline-grid; place-items: center; flex-shrink: 0; width: 2.75rem; height: 2.75rem; border-radius: 0.625rem; color: var(--secondary); }
+.icon:hover:not(:disabled) { background: var(--calm); color: var(--ink); }

@@ -1,0 +1,3 @@
+dcs_small.zip holds six chapters and the matching dictionary rows cut, unchanged, from the Digital Corpus of Sanskrit
+(Oliver Hellwig, 2010-2024), https://github.com/OliverHellwig/sanskrit, folder dcs/data/conllu, commit 8aeed5a.
+Licence: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/

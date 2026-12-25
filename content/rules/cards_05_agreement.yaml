@@ -1,0 +1,628 @@
+# Rule cards: agreement, person, number and gender.
+# Source: docs/research_notes/How to write correct Sanskrit/07 section 1, 03 sections 6 and 7.
+- id: agree.verb-subject
+  level: 1
+  title:
+    hi: क्रिया करने वाले से मिलती है
+    en: The verb matches the doer
+  say:
+    hi: 'करने वाला एक हो तो क्रिया एकवचन में, दो हों तो द्विवचन में, तीन या ज़्यादा हों तो बहुवचन में। पुरुष भी
+      मिलता है: अहं गच्छामि (मैं), त्वं गच्छसि (तुम), सः गच्छति (वह)। लिंग से फ़र्क़ नहीं पड़ता: सा गच्छति भी वही
+      क्रिया है।'
+    en: 'One doer takes a singular verb, two take a dual, three or more take a plural. The person matches too: ahaṃ
+      gacchāmi, I go; tvaṃ gacchasi, you go; saḥ gacchati, he goes. Gender makes no difference: sā gacchati, she
+      goes, has the same verb.'
+  detail:
+    hi: हिन्दी में “लड़का जाता है, लड़की जाती है” में क्रिया लिंग से बदलती है। संस्कृत की साधारण क्रिया नहीं बदलती।
+    en: In Hindi the verb changes for a girl and a boy. The ordinary Sanskrit verb does not.
+  examples:
+    - sa: बालकौ गच्छतः
+      hi: दो लड़के जाते हैं।
+      en: Two boys go.
+      composed: true
+    - sa: बालकाः गच्छन्ति
+      hi: लड़के जाते हैं।
+      en: The boys go.
+      composed: true
+  wrong:
+    - sa: बालकाः गच्छति
+      hi: लड़के जाते हैं (ग़लत)
+      en: the boys go (wrong)
+      composed: true
+  sources: [apte §10, kale §782]
+  see: ["1.4.105", "1.4.22", agree.and, agree.bhavat, hindi.gender]
+
+- id: agree.adj-noun
+  level: 1
+  title:
+    hi: विशेषण अपने नाम जैसा रूप लेता है
+    en: An adjective copies its noun
+  say:
+    hi: 'विशेषण वह शब्द है जो किसी नाम के बारे में बताता है: सुन्दर, बड़ा। उसका लिंग, वचन और विभक्ति तीनों नाम के
+      जैसे होते हैं: सुन्दरः बालकः, सुन्दरी बालिका, सुन्दरं पुष्पम्।'
+    en: 'An adjective tells you about a noun: pretty, big. It takes the same gender, number and case as its noun:
+      sundaraḥ bālakaḥ, a pretty boy; sundarī bālikā, a pretty girl; sundaraṃ puṣpam, a pretty flower.'
+  detail:
+    hi: 'विभक्ति बदले तो दोनों साथ बदलते हैं: सुन्दरेण बालकेन। अन्त का अक्षर एक जैसा होना ज़रूरी नहीं, रूप एक जैसा
+      होना चाहिए।'
+    en: 'When the case changes, both change: sundareṇa bālakena. The last letters need not look alike; the gender,
+      number and case must agree.'
+  examples:
+    - sa: सुन्दरं पुष्पम्
+      hi: सुन्दर फूल
+      en: a pretty flower
+      composed: true
+  wrong:
+    - sa: सुन्दरः पुष्पम्
+      hi: सुन्दर फूल (ग़लत)
+      en: a pretty flower (wrong)
+      composed: true
+  sources: [apte §18, kale §785, kale §788]
+  see: [gender.dictionary, agree.participle, agree.mixed-gender, agree.numeral]
+
+- id: agree.pred-noun
+  level: 2
+  title:
+    hi: '“बालक मित्र है”: नाम अपना लिंग रखता है'
+    en: '“The boy is a friend”: a noun keeps its own gender'
+  say:
+    hi: '“वह मेरा मित्र है” में “मित्र” भी नाम है, विशेषण नहीं। ऐसा नाम अपना लिंग नहीं बदलता, बस विभक्ति मिलती है:
+      रामः मित्रम्। क्रिया करने वाले से मिलती है, इस दूसरे नाम से नहीं: त्वं सखा असि।'
+    en: 'In “he is my friend”, friend is a noun, not an adjective. Such a noun keeps its own gender and matches
+      only in case: rāmaḥ mitram. The verb agrees with the subject, not with this second noun: tvaṃ sakhā asi, you
+      are a friend.'
+  examples:
+    - sa: तस्मात् सखा त्वम् असि
+      hi: इसलिए तुम मित्र हो।
+      en: So you are a friend.
+      source: apte §11
+    - sa: मित्रं रामः
+      hi: राम मित्र है।
+      en: Rama is a friend.
+      source: tubb_boose §2.21.1
+  wrong:
+    - sa: मित्रः रामः
+      hi: राम मित्र है (ग़लत)
+      en: Rama is a friend (wrong)
+      composed: true
+  disputed:
+    hi: आप्टे और काले कहते हैं कि क्रिया पास के दूसरे नाम से कभी नहीं मिलती। स्पेयर साहित्य से कुछ उदाहरण देते हैं
+      जहाँ मिलती है।
+    en: Apte and Kale say the verb never agrees with the predicate noun. Speijer records a few places in literature
+      where it does.
+  sources: [apte §11, kale §785, tubb_boose §2.21.1, speijer §27]
+  see: [agree.neuter-pred, gender.dictionary, be.copula]
+
+- id: agree.neuter-pred
+  level: 3
+  title:
+    hi: 'पात्र, स्थान, प्रमाण: हमेशा नपुंसक एकवचन'
+    en: 'pātra, sthāna, pramāṇa: always neuter singular'
+  say:
+    hi: पात्र (योग्य), स्थान, पद, आस्पद (जगह), प्रमाण (प्रमाण), भाजन (पात्र) जब किसी के बारे में कहे जाएँ, तो हमेशा
+      नपुंसक एकवचन में रहते हैं, चाहे कहने की बात बहुत लोगों की हो।
+    en: When pātra, worthy person, sthāna, pada and āspada, place, pramāṇa, authority, and bhājana, vessel, say
+      what someone is, they stay neuter singular, even about many people.
+  examples:
+    - sa: गुणाः पूजास्थानं गुणिषु
+      hi: गुणी लोगों में गुण ही पूजा के योग्य हैं।
+      en: In people of merit, the merits are what deserves honour.
+      source: apte §11
+    - sa: सम्पदः पदम् आपदाम्
+      hi: सम्पत्ति विपत्ति की जगह है।
+      en: Riches are the home of troubles.
+      source: apte §11
+  sources: [apte §11]
+  see: [agree.pred-noun]
+
+- id: agree.pronoun
+  level: 2
+  title:
+    hi: 'वह, यह: जिसकी बात, उसी का लिंग'
+    en: 'He, she, it: the gender of what you speak of'
+  say:
+    hi: सः, सा, तत् जिस नाम की जगह आएँ, उसी का लिंग और वचन लेते हैं; विभक्ति अपने वाक्य से मिलती है। लता (बेल) के
+      लिए सा, पुष्पम् के लिए तत्।
+    en: saḥ, sā and tat take the gender and number of the noun they stand for; their case comes from their own sentence.
+      For latā, a creeper, use sā; for puṣpam, a flower, use tat.
+  detail:
+    hi: '“वह मित्र है” में सर्वनाम आगे वाले नाम का लिंग भी ले सकता है: तन् मित्रम्।'
+    en: 'In “he is a friend” the pronoun may also take the gender of the noun that follows: tan mitram.'
+  examples:
+    - sa: तन् मित्रम्
+      hi: वह मित्र है।
+      en: He is a friend.
+      source: tubb_boose §2.21.2
+  sources: [apte §18, speijer §27, tubb_boose §2.21.2]
+  see: [agree.adj-noun, agree.relative]
+
+- id: agree.relative
+  level: 2
+  title:
+    hi: 'जो … वह: लिंग नाम से, विभक्ति अपने वाक्य से'
+    en: 'Who … he: gender from the noun, case from its own clause'
+  say:
+    hi: 'यः (जो) का लिंग और वचन उस नाम का होता है जिसकी बात है। विभक्ति अपने हिस्से के काम से आती है: “जिसकी बुद्धि
+      है, उसका बल है” में दोनों षष्ठी में हैं: बुद्धिर् यस्य बलं तस्य।'
+    en: 'yaḥ, who, takes the gender and number of the noun it refers to. Its case comes from its job in its own
+      clause. In “whose is the wit, his is the strength” both are genitive: buddhir yasya balaṃ tasya.'
+  detail:
+    hi: पूरी बात की ओर इशारा हो तो यत् (नपुंसक एकवचन) लिखिए।
+    en: When it refers to a whole statement, use yat, neuter singular.
+  examples:
+    - sa: बुद्धिर् यस्य बलं तस्य
+      hi: जिसकी बुद्धि, उसका बल।
+      en: He who has wit has strength.
+      source: apte §23
+    - sa: यः बालकः पठति सः मम मित्रम्
+      hi: जो लड़का पढ़ता है, वह मेरा मित्र है।
+      en: The boy who is reading is my friend.
+      composed: true
+  sources: [apte §23, apte §25, kale §791]
+  see: [clause.relative, agree.pronoun]
+
+- id: agree.bhavat
+  level: 1
+  title:
+    hi: भवान् (आप) के साथ “वह” वाली क्रिया
+    en: bhavān, polite you, takes the he-form of the verb
+  say:
+    hi: 'भवान् (आप, पुरुष के लिए) और भवती (स्त्री के लिए) आदर के शब्द हैं। इनके साथ क्रिया “वह” वाली आती है: भवान्
+      गच्छति, गच्छसि नहीं।'
+    en: 'bhavān, to a man, and bhavatī, to a woman, are polite words for “you”. The verb takes the he-form: bhavān
+      gacchati, you go; not gacchasi.'
+  detail:
+    hi: बहुत आदर के लिए बहुवचन भवन्तः भी एक ही व्यक्ति के लिए चलता है। सामने वाले के लिए अत्रभवान्, जो सामने नहीं
+      उसके लिए तत्रभवान्।
+    en: The plural bhavantaḥ is also used politely to one person. atrabhavān is used of someone present, tatrabhavān
+      of someone absent.
+  examples:
+    - sa: भवान् गच्छतु
+      hi: आप जाइए।
+      en: Please go.
+      source: kale §883
+  wrong:
+    - sa: भवान् गच्छसि
+      hi: आप जाते हैं (ग़लत)
+      en: you go (wrong)
+      composed: true
+  sources: [kale §883, apte §128, apte §129, macdonell §195]
+  see: ["1.4.105", agree.verb-subject, verb.polite]
+
+- id: agree.and
+  level: 2
+  title:
+    hi: राम और सीता जाते हैं
+    en: Rama and Sita go
+  say:
+    hi: 'करने वाले च (और) से जुड़े हों, तो सबको गिनिए: दो हों तो द्विवचन, ज़्यादा हों तो बहुवचन। “मैं” साथ हो तो
+      क्रिया “हम” वाली; “मैं” न हो और “तुम” हो तो “तुम” वाली।'
+    en: 'When doers are joined with ca, and, count them all: two take the dual, more take the plural. If “I” is
+      among them, use the we-form; if not, but “you” is, use the you-form.'
+  detail:
+    hi: क्रिया सबसे पास वाले से भी मिल सकती है और बाक़ी के साथ समझ ली जाती है; यह भी अच्छे लेखकों में मिलता है।
+    en: The verb may also agree with the nearest doer and be understood with the rest; good writers do this too.
+  examples:
+    - sa: अहं च देवदत्तश् च पचावः
+      hi: मैं और देवदत्त पकाते हैं।
+      en: Devadatta and I cook.
+      source: speijer §28
+    - sa: त्वं च देवदत्तश् च पचथः
+      hi: तुम और देवदत्त पकाते हो।
+      en: You and Devadatta cook.
+      source: speijer §28
+  wrong:
+    - sa: अहं च देवदत्तश् च पचतः
+      hi: मैं और देवदत्त पकाते हैं (ग़लत)
+      en: Devadatta and I cook (wrong)
+      composed: true
+  sources: [apte §13, apte §15, kale §783, speijer §28]
+  see: [agree.verb-subject, order.ca, agree.or]
+
+- id: agree.or
+  level: 3
+  title:
+    hi: राम या सीता जाए
+    en: Rama or Sita may go
+  say:
+    hi: करने वाले वा (या) से जुड़े हों, तो क्रिया सबसे पास वाले से मिलती है। सब एकवचन हों तो क्रिया भी एकवचन में।
+    en: When doers are joined with vā, or, the verb agrees with the nearest one. If all are singular, the verb is
+      singular.
+  examples:
+    - sa: रामो गोविन्दः कृष्णो वा गच्छतु
+      hi: राम, गोविन्द या कृष्ण जाए।
+      en: Let Rama, Govinda or Krishna go.
+      source: apte §14
+    - sa: ते वायं वा पारितोषिकं गृह्णातु
+      hi: वे लोग या यह, पुरस्कार ले।
+      en: Let them or him take the prize.
+      source: apte §14
+  sources: [apte §14, kale §783, kale §784]
+  see: [agree.and, order.ca]
+
+- id: agree.mixed-gender
+  level: 3
+  title:
+    hi: पुरुष और स्त्री साथ हों तो पुँल्लिङ्ग
+    en: 'Men and women together: masculine'
+  say:
+    hi: 'पिता और माता जैसे लोग साथ हों, तो उनका विशेषण पुँल्लिङ्ग में आता है: द्वौ। साथ में कोई नपुंसक शब्द हो,
+      तो विशेषण नपुंसक में।'
+    en: 'For a mixed group of men and women the adjective is masculine: dvau. If any word in the group is neuter,
+      the adjective is neuter.'
+  examples:
+    - sa: पिता माता च द्वाव् अपि
+      hi: पिता और माता, दोनों
+      en: father and mother, both
+      source: speijer §28
+  disputed:
+    hi: चीज़ों में (एक पुँल्लिङ्ग, एक स्त्रीलिंग) मतभेद है। आप्टे और काले पुँल्लिङ्ग कहते हैं, स्पेयर नपुंसक। उलझन
+      से बचने के लिए हर नाम के साथ विशेषण अलग लिख दीजिए।
+    en: 'For things, one masculine and one feminine, authorities disagree: Apte and Kale say masculine, Speijer
+      neuter. To avoid the problem, repeat the adjective with each noun.'
+  sources: [speijer §28, apte §21, apte §22, kale §789]
+  see: [agree.adj-noun, "1.2.67", "1.2.69", "1.2.72"]
+
+- id: agree.participle
+  level: 2
+  title:
+    hi: 'गतः, गता, गतम्: क्रिया से बना विशेषण'
+    en: 'gataḥ, gatā, gatam: an adjective made from a verb'
+  say:
+    hi: 'गत (गया हुआ), कृत (किया हुआ) जैसे शब्द क्रिया से बनते हैं, पर विशेषण की तरह चलते हैं। इसलिए इनमें लिंग
+      और वचन मिलाइए: बालकः गतः, बालिका गता। हिन्दी का “गया, गई” भी यही करता है।'
+    en: 'Words like gata, gone, and kṛta, done, are made from verbs but behave like adjectives, so match gender
+      and number: bālakaḥ gataḥ, the boy went; bālikā gatā, the girl went.'
+  detail:
+    hi: 'करने वाला तृतीया में हो तो शब्द कर्म से मिलता है: बालकेन लता दृष्टा (लड़के ने बेल देखी)।'
+    en: 'When the doer is in the instrumental, the word agrees with the object: bālakena latā dṛṣṭā, the boy saw
+      the creeper.'
+  examples:
+    - sa: बालिका गता
+      hi: लड़की गई।
+      en: The girl went.
+      composed: true
+  wrong:
+    - sa: बालिका गतः
+      hi: लड़की गई (ग़लत)
+      en: the girl went (wrong)
+      composed: true
+  sources: [apte §18, apte §20, kale §785, kale §790]
+  see: [agree.adj-noun, voice.ta, hindi.ne]
+
+- id: agree.numeral
+  level: 2
+  title:
+    hi: एक, दो, तीन, चार लिंग से बदलते हैं
+    en: One, two, three and four change with gender
+  say:
+    hi: 'गिनती के शब्द भी विशेषण हैं। १ से ४ तक तीनों लिंगों में अलग रूप होते हैं: त्रयः बालकाः, तिस्रः बालिकाः,
+      त्रीणि फलानि। ५ से १९ तक तीनों लिंगों में एक ही रूप है, पर विभक्ति मिलती है।'
+    en: 'Number words are adjectives. One to four differ by gender: trayaḥ bālakāḥ, three boys; tisraḥ bālikāḥ,
+      three girls; trīṇi phalāni, three fruits. Five to nineteen have one form for all genders, but still match
+      the case.'
+  detail:
+    hi: '२० से आगे की संख्या ख़ुद एकवचन का नाम है: विंशतिः बालकाः (बीस लड़के), या षष्ठी के साथ विंशतिः बालकानाम्।'
+    en: 'From twenty on the number is itself a singular noun: viṃśatiḥ bālakāḥ, twenty boys, or with the genitive
+      viṃśatiḥ bālakānām.'
+  examples:
+    - sa: त्रीणि फलानि
+      hi: तीन फल
+      en: three fruits
+      composed: true
+  wrong:
+    - sa: त्रयः फलानि
+      hi: तीन फल (ग़लत)
+      en: three fruits (wrong)
+      composed: true
+  sources: [speijer §294, kale §788]
+  see: [num.agree, agree.adj-noun]
+
+- id: agree.dual
+  level: 1
+  title:
+    hi: दो हों तो द्विवचन
+    en: For two, use the dual
+  say:
+    hi: 'संस्कृत में एक और बहुत के बीच “दो” का अलग रूप है: बालकः (एक), बालकौ (दो), बालकाः (तीन या ज़्यादा)। दो के
+      लिए बहुवचन लिखना ग़लत है।'
+    en: 'Between one and many Sanskrit has a form for exactly two: bālakaḥ, one boy; bālakau, two boys; bālakāḥ,
+      three or more. Using the plural for two is wrong.'
+  detail:
+    hi: नाम, विशेषण, सर्वनाम और क्रिया, सब द्विवचन में जाते हैं। आँख, हाथ, पैर जैसी जोड़ी की चीज़ें अक्सर द्विवचन
+      में आती हैं। “जोड़ा” वाले शब्द (युगल, द्वय) एकवचन में रहते हैं।
+    en: Noun, adjective, pronoun and verb all go into the dual. Things that come in pairs, like eyes and hands,
+      are often dual. Words that mean “pair” (yugala, dvaya) stay singular.
+  examples:
+    - sa: द्वौ बालकौ गच्छतः
+      hi: दो लड़के जाते हैं।
+      en: Two boys go.
+      composed: true
+  wrong:
+    - sa: द्वौ बालकाः गच्छन्ति
+      hi: दो लड़के जाते हैं (ग़लत)
+      en: two boys go (wrong)
+      composed: true
+  sources: [speijer §26, apte §4, kale §780, sutrapatha 1.4.22]
+  see: ["1.4.22", hindi.dual, agree.verb-subject]
+
+- id: agree.plural-only
+  level: 3
+  title:
+    hi: जो हमेशा बहुवचन में आते हैं
+    en: Words always in the plural
+  say:
+    hi: 'कुछ शब्द एक चीज़ के लिए भी बहुवचन में आते हैं: आपः (पानी, स्त्रीलिंग), दाराः (पत्नी, पुँल्लिङ्ग), प्राणाः
+      (प्राण), वर्षाः (बरसात), सिकताः (रेत)। क्रिया और विशेषण भी बहुवचन में रखिए।'
+    en: 'Some words stand in the plural even for one thing: āpaḥ, water (feminine); dārāḥ, wife (masculine!); prāṇāḥ,
+      life; varṣāḥ, the rains; sikatāḥ, sand. Put the verb and adjective in the plural too.'
+  examples:
+    - sa: आपः वहन्ति
+      hi: पानी बहता है।
+      en: Water flows.
+      composed: true
+  wrong:
+    - sa: आपः वहति
+      hi: पानी बहता है (ग़लत)
+      en: water flows (wrong)
+      composed: true
+  sources: [linganushasana 29, linganushasana 106, speijer §19, apte §6]
+  see: [gender.dictionary, agree.dual]
+
+- id: gender.dictionary
+  level: 1
+  title:
+    hi: लिंग शब्द के साथ याद कीजिए
+    en: Learn the gender with the word
+  say:
+    hi: 'संस्कृत के तीन लिंग हैं: पुँल्लिङ्ग, स्त्रीलिंग और नपुंसक। लिंग शब्द का होता है, चीज़ का नहीं। “मित्र”
+      पुरुष हो तब भी मित्रम् नपुंसक है। शब्द सीखते समय उसका लिंग भी शब्दकोश से देखिए।'
+    en: 'Sanskrit has three genders: masculine, feminine and neuter. Gender belongs to the word, not to the thing.
+      mitram, friend, is neuter even when the friend is a man. Look up the gender when you learn a word.'
+  detail:
+    hi: 'अन्त से अन्दाज़ा लगता है: -आ और -ई वाले ज़्यादातर स्त्रीलिंग, -ति वाले (कृतिः) स्त्रीलिंग, -अन और -त्व
+      वाले (हसनम्, शुक्लत्वम्) नपुंसक। -अ वाले पुँल्लिङ्ग या नपुंसक होते हैं; उन्हें देखना ही पड़ता है।'
+    en: 'The ending gives a clue: most words in -ā and -ī are feminine, and so are those in -ti (kṛtiḥ); words in
+      -ana and -tva (hasanam, śuklatvam) are neuter. Words in -a are masculine or neuter, and you must look them
+      up.'
+  examples:
+    - sa: मित्रम्
+      hi: मित्र (नपुंसक)
+      en: friend (neuter)
+      source: linganushasana 90
+  sources: [linganushasana 9, linganushasana 11, linganushasana 60, linganushasana 90, linganushasana 119, linganushasana
+      121]
+  see: [hindi.gender, agree.adj-noun, agree.pred-noun]
+
+- id: gender.surprise
+  level: 3
+  title:
+    hi: चौंकाने वाले लिंग
+    en: Genders that surprise
+  say:
+    hi: मित्रम् (मित्र) नपुंसक है, पर अमित्रः (शत्रु) पुँल्लिङ्ग। दाराः (पत्नी) पुँल्लिङ्ग बहुवचन है, कलत्रम् (पत्नी)
+      नपुंसक। देवता (देवता) स्त्रीलिंग है। आत्मा किसी के लिए भी हो, पुँल्लिङ्ग ही है।
+    en: mitram, friend, is neuter, but amitraḥ, enemy, is masculine. dārāḥ, wife, is masculine plural and kalatram,
+      wife, is neuter. devatā, deity, is feminine. ātmā, self, is masculine whoever is meant.
+  examples:
+    - sa: इयं देवता
+      hi: यह देवता
+      en: this deity
+      composed: true
+  wrong:
+    - sa: अयं देवता
+      hi: यह देवता (ग़लत)
+      en: this deity (wrong)
+      composed: true
+  sources: [linganushasana 17, linganushasana 90, linganushasana 106, linganushasana 156, kale §140]
+  see: [gender.dictionary, hindi.gender]
+
+- id: gender.hindi
+  level: 1
+  title:
+    hi: हिन्दी का लिंग संस्कृत में मत ले जाइए
+    en: Do not carry Hindi gender into Sanskrit
+  say:
+    hi: 'हिन्दी में दो लिंग हैं, संस्कृत में तीन। कई शब्दों का लिंग बदल जाता है: आत्मा हिन्दी में स्त्रीलिंग है,
+      संस्कृत में आत्मा पुँल्लिङ्ग; पुस्तक हिन्दी में स्त्रीलिंग है, संस्कृत में पुस्तकम् नपुंसक।'
+    en: Hindi has two genders, Sanskrit three, and many shared words differ. ātmā, soul, is feminine in Hindi but
+      masculine in Sanskrit; pustakam, book, is feminine in Hindi but neuter in Sanskrit.
+  detail:
+    hi: देवता हिन्दी में पुँल्लिङ्ग है, संस्कृत में देवता स्त्रीलिंग। शक हो तो शब्दकोश देखिए।
+    en: devatā, deity, is masculine in Hindi but feminine in Sanskrit. When in doubt, look it up.
+  examples:
+    - sa: मम पुस्तकम्
+      hi: मेरी पुस्तक
+      en: my book
+      composed: true
+  sources: [hindi_dicts, linganushasana 17, linganushasana 177, kale §140]
+  see: [gender.dictionary, gender.surprise, hindi.neuter]
+  covers: [hindi.gender]
+
+- id: "1.4.22"
+  level: 1
+  title:
+    hi: 'एक, दो, बहुत: तीन वचन'
+    en: 'One, two, many: three numbers'
+  sutra: द्व्येकयोर्द्विवचनैकवचने
+  say:
+    hi: 'एक के लिए एकवचन, दो के लिए द्विवचन, तीन या ज़्यादा के लिए बहुवचन। नाम और क्रिया दोनों में यही बँटवारा है:
+      बालकः गच्छति, बालकौ गच्छतः, बालकाः गच्छन्ति।'
+    en: 'Singular for one, dual for two, plural for three or more. Nouns and verbs both work this way: bālakaḥ gacchati,
+      bālakau gacchataḥ, bālakāḥ gacchanti: one boy goes, two boys go, boys go.'
+  examples:
+    - sa: बालकौ गच्छतः
+      hi: दो लड़के जाते हैं।
+      en: Two boys go.
+      composed: true
+  sources: [sutrapatha 1.4.22, sutrapatha 1.4.21, apte §10]
+  see: [agree.dual, agree.verb-subject]
+  covers: ["1.4.21"]
+
+- id: "1.4.105"
+  level: 1
+  title:
+    hi: तुम, मैं, और बाक़ी सब
+    en: You, I, and everyone else
+  sutra: युष्मद्युपपदे समानाधिकरणे स्थानिन्यपि मध्यमः
+  say:
+    hi: 'क्रिया का रूप बताता है कि बात किसकी है। त्वम् (तुम) के साथ “-सि” वाला: गच्छसि। अहम् (मैं) के साथ “-मि”
+      वाला: गच्छामि। बाक़ी सबके साथ “-ति” वाला: गच्छति।'
+    en: 'The verb form shows who is meant. tvam, you, takes the -si form: gacchasi. aham, I, takes the -mi form:
+      gacchāmi. Everyone and everything else takes the -ti form: gacchati.'
+  detail:
+    hi: रूप ही “मैं” या “तुम” बता देता है, इसलिए अहम् और त्वम् छोड़े जा सकते हैं।
+    en: Because the form already says I or you, aham and tvam can be left out.
+  examples:
+    - sa: अहं गच्छामि
+      hi: मैं जाता हूँ।
+      en: I go.
+      composed: true
+  wrong:
+    - sa: अहं गच्छति
+      hi: मैं जाता हूँ (ग़लत)
+      en: I go (wrong)
+      composed: true
+  sources: [sutrapatha 1.4.105, sutrapatha 1.4.107, sutrapatha 1.4.108, apte §10]
+  see: [agree.verb-subject, agree.bhavat, agree.and]
+  covers: ["1.4.107", "1.4.108"]
+
+- id: "1.2.58"
+  level: 3
+  title:
+    hi: पूरी जाति के लिए एकवचन या बहुवचन
+    en: 'A whole class: singular or plural'
+  sutra: जात्याख्यायामेकस्मिन् बहुवचनमन्यतरस्याम्
+  say:
+    hi: “ब्राह्मण पूज्य है” कहकर सभी ब्राह्मणों की बात हो, तो एकवचन और बहुवचन दोनों ठीक हैं।
+    en: When you speak of a whole class, as in “the brahmin deserves honour”, both singular and plural are right.
+  examples:
+    - sa: ब्राह्मणः पूज्यः
+      hi: ब्राह्मण पूज्य है।
+      en: The brahmin deserves honour.
+      composed: true
+    - sa: ब्राह्मणाः पूज्याः
+      hi: ब्राह्मण पूज्य हैं।
+      en: Brahmins deserve honour.
+      composed: true
+  sources: [sutrapatha 1.2.58, speijer §20, apte §3, kale §780]
+  see: ["1.4.22"]
+
+- id: "1.2.59"
+  level: 3
+  title:
+    hi: अपने लिए “हम”
+    en: “We” for oneself
+  sutra: अस्मदो द्वयोश्च
+  say:
+    hi: 'वयम् (हम) अकेले “मैं” के लिए भी आ सकता है: वयं ब्रूमः, मैं कहता हूँ। पर साथ में विशेषण हो तो एकवचन ही लिखिए:
+      पटुर् अहं ब्रवीमि।'
+    en: 'vayam, we, may stand for “I”: vayaṃ brūmaḥ, I say. With an adjective attached, keep the singular: paṭur
+      ahaṃ bravīmi, I, being clever, say.'
+  examples:
+    - sa: वयं ब्रूमः
+      hi: हम कहते हैं (मैं कहता हूँ)।
+      en: We say (I say).
+      source: kaumudi 1.2.59
+  sources: [kaumudi 1.2.59, speijer §23, apte §6]
+  see: ["1.4.105", verb.polite]
+
+- id: "1.2.64"
+  level: 4
+  title:
+    hi: एक शब्द से सबकी बात
+    en: One word for the whole group
+  sutra: सरूपाणामेकशेष एकविभक्तौ
+  say:
+    hi: 'एक ही शब्द बार-बार कहने की जगह एक बार बहुवचन या द्विवचन में कह देते हैं: रामः च रामः च की जगह रामौ।'
+    en: 'Instead of repeating the same word, say it once in the dual or plural: rāmau, two Ramas, instead of rāmaḥ
+      ca rāmaḥ ca.'
+  examples:
+    - sa: रामौ
+      hi: दो राम
+      en: two Ramas
+      composed: true
+  sources: [sutrapatha 1.2.64, tubb_boose §1.73]
+  see: ["1.2.67", "1.4.22"]
+
+- id: "1.2.67"
+  level: 3
+  title:
+    hi: माता-पिता के लिए पितरौ, बेटे-बेटी के लिए पुत्राः
+    en: pitarau for parents, putrāḥ for children
+  sutra: पुमान् स्त्रिया
+  say:
+    hi: 'स्त्री और पुरुष की जोड़ी को अक्सर पुरुष वाले शब्द से कह देते हैं: पितरौ (माता-पिता), पुत्राः (बेटे-बेटियाँ)।'
+    en: 'A pair or group of males and females is often named with the male word: pitarau, parents; putrāḥ, children.'
+  examples:
+    - sa: जगतः पितरौ वन्दे
+      hi: जगत के माता-पिता को प्रणाम करता हूँ।
+      en: I salute the parents of the world.
+      source: apte §405
+  sources: [sutrapatha 1.2.67, sutrapatha 1.2.68, sutrapatha 1.2.70, tubb_boose §1.73]
+  see: [agree.mixed-gender, "1.2.64"]
+  covers: ["1.2.65", "1.2.66", "1.2.68", "1.2.70", "1.2.71"]
+
+- id: "1.2.69"
+  level: 4
+  title:
+    hi: साथ में नपुंसक हो तो नपुंसक
+    en: 'With a neuter in the group: neuter'
+  sutra: नपुंसकमनपुंसकेनैकवच्चास्यान्यतरस्याम्
+  say:
+    hi: समूह में एक भी नपुंसक शब्द हो, तो सबके लिए नपुंसक आता है; वह एकवचन में भी आ सकता है।
+    en: If even one word in the group is neuter, the shared word is neuter, and it may even be singular.
+  examples:
+    - sa: मृगयाक्षास् तथा पानं गर्हितानि महीभुजाम्
+      hi: शिकार, पासा और मदिरा राजाओं के लिए निन्दित हैं।
+      en: Hunting, dice and drink are blamed in kings.
+      source: speijer §28
+  sources: [sutrapatha 1.2.69, speijer §28, apte §21]
+  see: [agree.mixed-gender, "1.2.72"]
+
+- id: "1.2.72"
+  level: 4
+  title:
+    hi: 'वह और देवदत्त: तौ'
+    en: 'He or she and Devadatta: tau'
+  sutra: त्यदादीनि सर्वैर्नित्यम्
+  say:
+    hi: 'तद् (वह) जैसे सर्वनाम के साथ कोई नाम हो, तो सर्वनाम ही सबके लिए बचता है: सा च देवदत्तश् च की जगह तौ (वे
+      दोनों)। लिंग में पुरुष स्त्री से, और नपुंसक दोनों से आगे रहता है।'
+    en: 'When a pronoun like tad is joined with a name, the pronoun stands for all: tau, those two, for sā ca devadattaś
+      ca, she and Devadatta. Masculine wins over feminine, and neuter wins over both.'
+  examples:
+    - sa: तौ
+      hi: वे दोनों
+      en: those two
+      source: apte §21
+  sources: [sutrapatha 1.2.72, varttika 1.2.72, apte §21]
+  see: [agree.mixed-gender, "1.2.69"]
+
+- id: "3.4.78"
+  level: 2
+  title:
+    hi: क्रिया के अठारह अन्त
+    en: The eighteen verb endings
+  sutra: तिप्तस्झिसिप्थस्थमिब्वस्मस् तातांझथासाथांध्वमिड्वहिमहिङ्
+  say:
+    hi: 'क्रिया के अन्त में एक टुकड़ा लगता है जो पुरुष और वचन बताता है: -ति, -तः, -अन्ति (वह, वे दो, वे सब), -सि,
+      -थः, -थ (तुम), -मि, -वः, -मः (मैं)। नौ टुकड़े एक ढंग के और नौ दूसरे ढंग के हैं।'
+    en: 'A verb ends in a piece that tells person and number: -ti, -taḥ, -anti (he, those two, they), -si, -thaḥ,
+      -tha (you), -mi, -vaḥ, -maḥ (I). There are nine of one kind and nine of another.'
+  detail:
+    hi: 'पहले नौ को परस्मैपद और दूसरे नौ को आत्मनेपद कहते हैं: गच्छति, पर लभते। धातु के साथ यह भी सीखना पड़ता है।'
+    en: 'The first nine are called parasmaipada and the other nine ātmanepada: gacchati, but labhate. You learn
+      which one a root takes along with the root.'
+  examples:
+    - sa: गच्छति
+      hi: जाता है
+      en: goes
+      composed: true
+    - sa: लभते
+      hi: पाता है
+      en: gets
+      composed: true
+  sources: [sutrapatha 3.4.78, sutrapatha 1.4.99, sutrapatha 1.4.100, sutrapatha 1.4.101]
+  see: [verb.pada, "1.4.105", "1.4.22"]
+  covers: ["1.4.99", "1.4.100", "1.4.101"]

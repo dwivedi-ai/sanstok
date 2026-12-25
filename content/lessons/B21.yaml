@@ -1,0 +1,151 @@
+id: B21
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "जब … तब", "जहाँ … वहाँ", "यदि … तो", "जैसे … वैसे"। संस्कृत में भी यही ढाँचा है। हिन्दी का पहला शब्द "ज" से शुरू होता है, संस्कृत का "य" से; दूसरा दोनों में प्रायः "त" से।
+
+        | हिन्दी | पहला वाक्य | दूसरा वाक्य |
+        |---|---|---|
+        | जब … तब | **यदा** | **तदा** |
+        | जहाँ … वहाँ | **यत्र** | **तत्र** |
+        | यदि … तो | **यदि** | **तर्हि** |
+        | जैसे … वैसे | **यथा** | **तथा** |
+
+        **यदा सः आगच्छति तदा अहं गच्छामि** = जब वह आता है तब मैं जाता/जाती हूँ।
+
+        "य" वाला वाक्य पहले आता है, "त" वाला उत्तर देता है। हर वाक्य की अपनी पूरी क्रिया होती है।
+      en: |
+        "When … then", "where … there", "if … then", "as … so". English often drops the second word; Sanskrit keeps both. The first begins with y-, the second with t-.
+
+        | Meaning | First clause | Second clause |
+        |---|---|---|
+        | when … then | **यदा** | **तदा** |
+        | where … there | **यत्र** | **तत्र** |
+        | if … then | **यदि** | **तर्हि** |
+        | as … so | **यथा** | **तथा** |
+
+        **यदा सः आगच्छति तदा अहं गच्छामि** = when he comes, I go.
+
+        The y- clause goes first and the t- clause answers it. Each has a full verb of its own.
+  - kind: explain
+    text:
+      hi: |
+        ### छोटी-छोटी बातें
+
+        - **यदि त्वम् आगच्छसि तर्हि वयं मोदामहे।** दूसरा शब्द छोड़ भी सकते हैं, पर सीखते समय दोनों लिखिए।
+        - **यत्र** और **कुत्र** को न मिलाइए। **कुत्र** प्रश्न है, **यत्र** जोड़ने वाला: "जहाँ"।
+        - **-त्वा** वहीं चलता है जहाँ करने वाला एक हो। करने वाले दो हों तो **यदा … तदा** लिखिए: **यदा रामः आगतः तदा अहं गतः**।
+        - **तथा** का अर्थ "वैसा ही, हाँ" भी है: **तथा करोमि** = वैसा ही करता/करती हूँ।
+
+        - **सूर्यः** = सूर्य, **चन्द्रः** = चंद्रमा
+      en: |
+        ### Small points
+
+        - **यदि त्वम् आगच्छसि तर्हि वयं मोदामहे।** The second word may be left out, but write both while you are learning.
+        - Do not mix up **यत्र** and **कुत्र**. **कुत्र** asks a question; **यत्र** joins: "the place where".
+        - **-त्वा** works only when there is one doer. With two, write **यदा … तदा**: **यदा रामः आगतः तदा अहं गतः**.
+        - **तथा** can also mean "just so, yes": **तथा करोमि** = I shall do so.
+
+        - **सूर्यः** = sun, **चन्द्रः** = moon
+  - {kind: example, example: {text: "यदा चन्द्रः आकाशे शोभते तदा बालकाः मोदन्ते।", meaning: {hi: "जब चंद्रमा आकाश में शोभा देता है, तब बच्चे प्रसन्न होते हैं। (**आकाशः** = आकाश)", en: "When the moon shines in the sky, the children are happy. (**आकाशः** = sky)"}, composed: true}}
+  - {kind: example, example: {text: "यत्र वृक्षाः तत्र शीतलः वायुः।", meaning: {hi: "जहाँ पेड़, वहाँ ठंडी हवा।", en: "Where there are trees, the breeze is cool."}, composed: true}}
+  - {kind: example, example: {text: "यथा माता वदति तथा कुरु।", meaning: {hi: "जैसा माँ कहती है, वैसा करो।", en: "Do as your mother says."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B21-1
+      kind: match
+      prompt: {hi: "जोड़ियाँ मिलाइए।", en: "Match the pairs."}
+      options: ["**यदा**|**तदा**", "**यत्र**|**तत्र**", "**यदि**|**तर्हि**", "**यथा**|**तथा**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "तीन जोड़ियों में केवल पहला अक्षर बदलता है।", en: "In three of the pairs only the first letter changes."}]
+      skills: [syntax.pairs]
+  - kind: exercise
+    exercise:
+      id: B21-2
+      kind: choose
+      prompt: {hi: "\"राम के आने पर मैं गया\" को दो वाक्यों में कैसे कहेंगे?", en: "How would you say \"I left when Rāma came\"?"}
+      options: ["**रामः आगत्य अहं गतः**", "**यदा रामः आगतः तदा अहं गतः**", "**यत्र रामः आगतः तत्र अहं गतः**"]
+      answers: ["1"]
+      hints: [{hi: "करने वाले दो हैं, और बात समय की है।", en: "There are two doers, and the link is one of time."}]
+      skills: [syntax.pairs, krt.tva]
+  - kind: exercise
+    exercise:
+      id: B21-3
+      kind: fill
+      prompt: {hi: "यदि तुम पढ़ोगे तो ज्ञान पाओगे।", en: "If you study, you will gain knowledge."}
+      show: "यदि त्वं पठिष्यसि ___ ज्ञानं प्राप्स्यसि।"
+      answers: ["तर्हि", "तदा", "ततः"]
+      hints: [{hi: "**यदि** का उत्तर देने वाला शब्द।", en: "The word that answers **यदि**."}]
+      explain: {hi: "**प्राप्स्यसि** = पाओगे।", en: "**प्राप्स्यसि** = you will get."}
+      skills: [syntax.pairs, "word:tarhi.ind"]
+  - kind: exercise
+    exercise:
+      id: B21-4
+      kind: fill
+      prompt: {hi: "जहाँ नदी है, वहाँ गाँव है।", en: "Where there is a river, there is a village."}
+      show: "___ नदी अस्ति तत्र ग्रामः अस्ति।"
+      answers: ["यत्र"]
+      hints: [{hi: "**तत्र** का साथी, प्रश्न वाला शब्द नहीं।", en: "The partner of **तत्र**, not the question word."}]
+      skills: [syntax.pairs, "word:yatra.ind"]
+  - kind: exercise
+    exercise:
+      id: B21-5
+      kind: fix
+      prompt: {hi: "जोड़ी गलत है। सुधारिए: जब सूर्य निकलता है तब पक्षी गाते हैं।", en: "The pair is wrong. Repair: When the sun comes out, the birds sing."}
+      show: "कदा सूर्यः निर्गच्छति तदा पक्षिणः गायन्ति।"
+      answers: ["यदा_सूर्यः_निर्गच्छति तदा_(पक्षिणः/खगाः)_गायन्ति"]
+      hints: [{hi: "यह प्रश्न नहीं है।", en: "This is not a question."}]
+      skills: [syntax.pairs, "word:yadA.ind", "word:sUrya.n"]
+  - kind: exercise
+    exercise:
+      id: B21-6
+      kind: fix
+      prompt: {hi: "यहाँ करने वाले दो हैं, इसलिए \"करके\" वाला रूप नहीं चलेगा। **यदा** से सुधारिए: जब गुरु बोला तब शिष्य ने लिखा।", en: "There are two doers, so the \"having done\" form will not do. Repair it with **यदा**: When the guru spoke, the pupil wrote."}
+      show: "गुरुः उक्त्वा शिष्यः लिखितवान्।"
+      answers: ["यदा_गुरुः_(उक्तवान्/अवदत्) तदा_शिष्यः_(लिखितवान्/अलिखत्)", "यदा_गुरुणा_उक्तं तदा_शिष्येण_लिखितम्"]
+      hints: [{hi: "दोनों वाक्यों को भूतकाल की पूरी क्रिया दीजिए।", en: "Give each clause a full verb in the past."}]
+      skills: [syntax.pairs, krt.tavat]
+  - kind: exercise
+    exercise:
+      id: B21-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: जैसे पिता बोलते हैं वैसे ही पुत्र बोलता है।", en: "Build the sentence: As the father speaks, so speaks the son."}
+      options: ["वदति", "पुत्रः", "तथा", "वदति", "पिता", "यथा"]
+      answers: ["यथा_पिता_वदति तथा_पुत्रः_वदति"]
+      hints: [{hi: "\"य\" वाला वाक्य पहले पूरा कीजिए।", en: "Finish the y- clause first."}]
+      skills: [syntax.pairs, "word:yaTA.ind", stem.f]
+  - kind: exercise
+    exercise:
+      id: B21-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "यदि श्वः वृष्टिः भविष्यति तर्हि वयं गृहे एव स्थास्यामः।"
+      answers: ["hi:यदि कल बारिश होगी तो हम घर में ही रहेंगे", "hi:अगर कल बारिश हुई तो हम घर पर ही रहेंगे", "en:If it rains tomorrow, we shall stay at home", "en:If there is rain tomorrow we will just stay at home"]
+      hints: [{hi: "**स्थास्यामः** = (हम) ठहरेंगे।", en: "**स्थास्यामः** = we shall stay."}]
+      skills: [syntax.pairs, tense.lrt, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: B21-9
+      kind: to_sanskrit
+      prompt: {hi: "जब मैं पढ़ता/पढ़ती हूँ तब तुम खेलते हो।", en: "When I read, you play."}
+      answers: ["यदा_[अहं]_पठामि तदा_[त्वं]_क्रीडसि"]
+      hints: [{hi: "दो कर्ता, दो क्रियाएँ, और समय की जोड़ी।", en: "Two subjects, two verbs, and the pair for time."}]
+      skills: [syntax.pairs, tense.lat.1.s, tense.lat.2.s]
+  - kind: exercise
+    exercise:
+      id: B21-10
+      kind: to_sanskrit
+      prompt: {hi: "यदि आपको (पुरुष) यह पुस्तक अच्छी लगती है तो इसे पढ़िए।", en: "If you like this book, sir, please read it."}
+      answers: ["यदि_(भवते_एतत्_पुस्तकं/एतत्_पुस्तकं_भवते)_रोचते तर्हि_[भवान्]_[एतत्/तत्]_पठतु"]
+      hints: [{hi: "जिसे अच्छा लगता है, उसकी विभक्ति याद कीजिए। \"पढ़िए\" आदर की आज्ञा है।", en: "Recall the case of the one who is pleased. \"Please read\" is the polite request."}]
+      skills: [syntax.pairs, govern.ruc, tense.lot.3.s, use.bhavat]
+  - kind: write
+    text:
+      hi: "अपने अनुभव से दो-तीन बातें निकालिए जो हमेशा सच होती हैं: जब ऐसा होता है, तब वैसा होता है।"
+      en: "From your own life, find two or three things that always hold: when this happens, that happens."
+    exercise:
+      id: B21-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। चारों जोड़ियाँ कम से कम एक-एक बार आएँ।", en: "Write six sentences using each of the four pairs at least once."}
+      skills: [syntax.pairs, tense.lrt]

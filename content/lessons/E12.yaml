@@ -1,0 +1,217 @@
+id: E12
+steps:
+  - kind: explain
+    text:
+      hi: |
+        संस्कृत का सबसे प्यारा छन्द **अनुष्टुप्** = अनुष्टुप् है; उसी में रचे पद्य को आम तौर पर **श्लोकः** कहते हैं। रामायण, महाभारत और गीता का ज़्यादातर हिस्सा इसी में है।
+
+        **पद्यम्** = छन्द में रचा हुआ। उसमें चार **चरणः** = चौथाई पंक्ति होते हैं, हर एक में आठ अक्षर: कुल बत्तीस। पहले दो चरण मिलकर **पूर्वार्धः** = पहला आधा।
+
+        आठ में से केवल पाँचवाँ, छठा और सातवाँ तय हैं:
+
+        | चरण | 1–4 | 5 | 6 | 7 | 8 |
+        |---|---|---|---|---|---|
+        | पहला और तीसरा | लगभग खुले | ल | ग | ग | कोई भी |
+        | दूसरा और चौथा | लगभग खुले | ल | ग | ल | कोई भी |
+
+        “लगभग” का मतलब दो छोटे नियम:
+        - किसी भी चरण में दूसरा और तीसरा, दोनों लघु न हों।
+        - दूसरे और चौथे चरण में 2–3–4 का क्रम ग ल ग न हो।
+
+        इतना ही। शुरुआत में हाथ खुला है, अंत में झूला पक्का है।
+      en: |
+        The best-loved metre of Sanskrit is **अनुष्टुप्** = the anuṣṭubh; a verse in it is what is usually called a **श्लोकः**. Most of the Rāmāyaṇa, the Mahābhārata and the Gītā is in it.
+
+        **पद्यम्** = something composed in metre. It has four **चरणः** = quarter, each of eight syllables: thirty-two in all. The first two quarters together are the **पूर्वार्धः** = first half.
+
+        Of the eight only the fifth, sixth and seventh are fixed:
+
+        | Quarter | 1–4 | 5 | 6 | 7 | 8 |
+        |---|---|---|---|---|---|
+        | first and third | almost free | L | H | H | either |
+        | second and fourth | almost free | L | H | L | either |
+
+        “Almost” means two small rules:
+        - In no quarter are the second and third both light.
+        - In the second and fourth quarters 2–3–4 are not H L H.
+
+        That is all. At the beginning your hand is free; at the end the swing is fixed.
+  - kind: explain
+    text:
+      hi: |
+        ### एक पद्य नापिए
+
+        **सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं सुखम्** = सुख के बाद दुख, दुख के बाद सुख (महाभारत 3.247.45)। **अनन्तरम्** = ठीक बाद।
+
+        | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+        |---|---|---|---|---|---|---|---|---|
+        | पहला चरण | “सु” ल | “ख” ग | “स्या” ग | “न” ग | “न्त” ल | “रं” ग | “दुः” ग | “खं” ग |
+        | दूसरा चरण | “दुः” ग | “ख” ग | “स्या” ग | “न” ग | “न्त” ल | “रं” ग | “सु” ल | “खम्” ग |
+
+        सातवें पर कान लगाइए: “दुः” भारी, “सु” हल्का। वही एक जगह दोनों चरणों को अलग करती है: पहला सवाल की तरह खुला रहता है, दूसरा उतरकर बैठ जाता है।
+
+        ### जाँच का क्रम
+
+        1. शब्द जोड़कर लिखिए। 2. आठ-आठ गिनिए। 3. पाँचवाँ, छठा, सातवाँ देखिए। 4. दूसरा-तीसरा देखिए। 5. चरण का अंत किसी शब्द को बीच से तो नहीं काटता?
+
+        पुराने श्लोकों में पहले या तीसरे चरण का अंत कभी-कभी और तरह का भी मिलता है; उन्हें विपुला कहते हैं। वे भूल नहीं हैं। पर लिखते समय ऊपर वाला सीधा रूप ही लीजिए, जिसे पथ्या कहते हैं।
+      en: |
+        ### Measure one verse
+
+        **सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं सुखम्** = After joy sorrow, after sorrow joy (Mahābhārata 3.247.45). **अनन्तरम्** = directly after.
+
+        | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+        |---|---|---|---|---|---|---|---|---|
+        | first quarter | “सु” L | “ख” H | “स्या” H | “न” H | “न्त” L | “रं” H | “दुः” H | “खं” H |
+        | second quarter | “दुः” H | “ख” H | “स्या” H | “न” H | “न्त” L | “रं” H | “सु” L | “खम्” H |
+
+        Listen to the seventh: “दुः” is heavy, “सु” is light. That one place makes the two quarters different: the first stays open like a question, the second comes down and rests.
+
+        ### The order of checking
+
+        1. Write the words joined. 2. Count eight and eight. 3. Look at the fifth, sixth and seventh. 4. Look at the second and third. 5. Does the end of a quarter cut a word in two?
+
+        In old ślokas the first or third quarter sometimes ends in another way; these forms are called vipulā. They are not mistakes. But when you write, keep to the plain form above, which is called pathyā.
+  - kind: read
+    text:
+      hi: |
+        छन्द का नियम, उसी छन्द में। यह **श्रुतबोधः** से है, छन्दों की एक पुरानी छोटी पुस्तक, जिस पर परंपरा कालिदास का नाम लिखती है। (**षष्ठम्** = छठा, **ज्ञेयम्** = जानना चाहिए, **सर्वत्र** = सब जगह, **पञ्चमम्** = पाँचवाँ, **ह्रस्वम्** = छोटा, **सप्तमम्** = सातवाँ, **अन्ये** = बाकी)
+
+        अपना ही नियम मानता है या नहीं? चारों चरण नापिए। फिर इसे रट लीजिए; जाँचने की मशीन जेब में रहेगी।
+      en: |
+        The rule of the metre, in the metre itself. It is from the **श्रुतबोधः**, a small old book on metres on which tradition puts Kālidāsa's name. (**षष्ठम्** = sixth, **ज्ञेयम्** = is to be known, **सर्वत्र** = everywhere, **पञ्चमम्** = fifth, **ह्रस्वम्** = short, **सप्तमम्** = seventh, **अन्ये** = the others)
+
+        Does it obey its own rule? Measure all four quarters. Then learn it by heart, and you will carry the measuring tool in your pocket.
+    example:
+      text: "श्लोके षष्ठं गुरु ज्ञेयं सर्वत्र लघु पञ्चमम्। द्विचतुष्पादयोर्ह्रस्वं सप्तमं दीर्घमन्ययोः॥"
+      meaning: {hi: "श्लोक में छठा अक्षर भारी जानो और पाँचवाँ सब जगह हल्का। दूसरे और चौथे चरण में सातवाँ छोटा होता है, बाकी दो में लंबा।", en: "In the śloka know the sixth to be heavy and the fifth everywhere light. In the second and fourth quarters the seventh is short, in the other two long."}
+      source: {id: shrutabodha, where: "10"}
+  - kind: exercise
+    exercise:
+      id: E12-1
+      kind: match
+      prompt: {hi: "सही जोड़ी बनाइए।", en: "Make the right pairs."}
+      options: ["पहला और तीसरा चरण, अक्षर 5–7 · quarters 1 and 3, syllables 5–7|ल ग ग · L H H", "दूसरा और चौथा चरण, अक्षर 5–7 · quarters 2 and 4, syllables 5–7|ल ग ल · L H L", "**पूर्वार्धः**|सोलह अक्षर · sixteen syllables", "**चरणः**|आठ अक्षर · eight syllables"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "फ़र्क केवल सातवें में है।", en: "The only difference is in the seventh."}]
+      skills: [metre.anustubh]
+  - kind: exercise
+    exercise:
+      id: E12-2
+      kind: choose
+      prompt: {hi: "कौन-सी पंक्ति दूसरे चरण की जगह बैठ सकती है?", en: "Which line can stand as a second quarter?"}
+      options: ["**धर्मः वर्धते सत्येन**", "**धर्मः सत्येन वर्धते**", "**सत्येन धर्मः वर्धते सदा**"]
+      answers: ["1"]
+      hints: [{hi: "पहले आठ गिनिए, फिर अंत के चार बोलिए: ल ग ल ग।", en: "First count eight, then say the last four: L H L H."}]
+      skills: [metre.anustubh]
+  - kind: exercise
+    exercise:
+      id: E12-3
+      kind: type_form
+      prompt: {hi: "एक पद्य में कितने चरण होते हैं? संख्या संस्कृत में, **चरणाः** के साथ।", en: "How many quarters has a verse? Give the number in Sanskrit, to go with **चरणाः**."}
+      show: "___ चरणाः"
+      answers: ["चत्वारः", "चत्वारः चरणाः"]
+      hints: [{hi: "पुल्लिंग बहुवचन वाला रूप।", en: "The form for the masculine plural."}]
+      skills: [metre.anustubh, "word:caraRa.n"]
+  - kind: exercise
+    exercise:
+      id: E12-4
+      kind: fill
+      prompt: {hi: "महाभारत की पंक्ति पूरी कीजिए। दो अक्षर चाहिए: ल, फिर कोई भी।", en: "Complete the line of the Mahābhārata. Two syllables are wanted: L, then either."}
+      show: "सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं ___"
+      answers: ["सुखम्"]
+      hints: [{hi: "पहिया घूमकर वहीं आता है जहाँ से चला था।", en: "The wheel comes round to where it began."}]
+      skills: [metre.anustubh]
+  - kind: exercise
+    exercise:
+      id: E12-5
+      kind: choose
+      prompt: {hi: "**बालिका पठति गीतम्** पहले चरण में क्यों नहीं बैठता? (क्रम: ग ल ग ल ल ल ग ग)", en: "Why can **बालिका पठति गीतम्** not be a first quarter? (pattern: H L H L L L H H)"}
+      options: ["सात ही अक्षर हैं · it has only seven syllables", "छठा हल्का है · the sixth is light", "दूसरा और तीसरा हल्के हैं · the second and third are light"]
+      answers: ["1"]
+      hints: [{hi: "पहले गिनिए, फिर पाँचवाँ, छठा, सातवाँ।", en: "Count first, then look at the fifth, sixth and seventh."}]
+      skills: [metre.anustubh, metre.weight]
+  - kind: exercise
+    exercise:
+      id: E12-6
+      kind: fix
+      prompt: {hi: "शब्द सही हैं, झूला टूटा है। दूसरे चरण की तरह बैठाइए: वह सदा सच बोलती है।", en: "The words are right, but the swing is broken. Make it fit as a second quarter: She always speaks the truth."}
+      show: "सदा सत्यं सा वदति।"
+      answers: ["सत्यं_वदति_सा_सदा"]
+      hints: [{hi: "क्रिया का आखिरी अक्षर हल्का है। उसके बाद कौन-से दो छोटे शब्द ग, ल, ग देते हैं?", en: "The verb ends in a light syllable. Which two short words after it give H, L, H?"}]
+      skills: [metre.anustubh, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E12-7
+      kind: fix
+      prompt: {hi: "नौ अक्षर हो गए, क्योंकि एक जगह जोड़ा नहीं गया। जोड़िए: सुख के बाद दुख।", en: "There are nine syllables, because in one place the words were not joined. Join them: After joy sorrow."}
+      show: "सुखस्य अनन्तरं दुःखम्।"
+      answers: ["सुखस्यानन्तरं दुःखम्"]
+      hints: [{hi: "अ + अ।", en: "a + a."}]
+      skills: [metre.anustubh, sandhi.write.vowel]
+  - kind: exercise
+    exercise:
+      id: E12-8
+      kind: order
+      prompt: {hi: "मनुस्मृति 8.83 का **पूर्वार्धः** बनाइए: सत्य से साक्षी पवित्र होता है, धर्म सत्य से बढ़ता है। पहला चरण ल ग ग पर, दूसरा ल ग ल पर। (**साक्षी** = गवाह, **पूयते** = पवित्र होता है)", en: "Build the **पूर्वार्धः** of Manusmṛti 8.83: By truth a witness is made pure, by truth right grows. The first quarter runs on L H H, the second on L H L. (**साक्षी** = witness, **पूयते** = is made pure)"}
+      options: ["वर्धते", "साक्षी", "सत्येन", "धर्मः", "पूयते", "सत्येन"]
+      answers: ["सत्येन_पूयते_साक्षी_धर्मः_सत्येन_वर्धते"]
+      hints: [{hi: "दोनों चरणों में **सत्येन** है: एक में पहला शब्द, दूसरे में बीच का।", en: "Both quarters have **सत्येन**: in one it comes first, in the other in the middle."}]
+      skills: [metre.anustubh, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E12-9
+      kind: from_sanskrit
+      prompt: {hi: "नापिए, फिर अर्थ लिखिए। (**पचति** = पकाता है, **भूतानि** = प्राणी, **संहरति** = समेट लेता है, **प्रजाः** = संतानें, लोग)", en: "Measure it, then write the meaning. (**पचति** = cooks, **भूतानि** = living beings, **संहरति** = gathers in, **प्रजाः** = creatures, people)"}
+      show: "कालः पचति भूतानि कालः संहरति प्रजाः।"
+      answers: ["hi:काल प्राणियों को पकाता है, काल लोगों को समेट लेता है।", "hi:समय सब जीवों को पकाता है, समय ही प्रजा को समेटता है।", "en:Time cooks all beings, time gathers in all creatures.", "en:Time ripens living beings; time draws the people in."]
+      hints: [{hi: "एक ही शब्द दोनों चरणों का कर्ता है।", en: "One and the same word is the subject of both quarters."}]
+      source: {id: dcs, where: "Mahābhārata 1.1.190"}
+      skills: [metre.anustubh]
+  - kind: exercise
+    exercise:
+      id: E12-10
+      kind: to_sanskrit
+      prompt: {hi: "दूसरे चरण की तरह, आठ अक्षर: मेरे पिता गाँव जाते हैं। (**मम** की जगह **मे**)", en: "As a second quarter, eight syllables: My father goes to the village. (with **मे** in place of **मम**)"}
+      answers: ["ग्रामं_गच्छति_मे_पिता"]
+      hints: [{hi: "कर्ता को अंत में ले जाइए। **मे** नाम से पहले आए या बाद में? दोनों बोलकर सुनिए।", en: "Move the subject to the end. Does **मे** come before the noun or after it? Say both and listen."}]
+      skills: [metre.anustubh, govern.gam]
+  - kind: exercise
+    exercise:
+      id: E12-11
+      kind: to_sanskrit
+      prompt: {hi: "पहले चरण की तरह (ग ग ग ग, ल ग ग ग): माता उसे दूध देती है। तीन शब्द और एक जोड़: **दुग्धम्**, **ददाति**, **अस्मै** = इसे, उसे।", en: "As a first quarter (H H H H, L H H H): Mother gives him milk. Three words and one join: **दुग्धम्**, **ददाति**, **अस्मै** = to him."}
+      answers: ["(माता_दुग्धं/दुग्धं_माता)_ददात्यस्मै"]
+      hints: [{hi: "इ + अ: इ का य बन जाता है। बिना जोड़े नौ अक्षर होंगे।", en: "i + a: the i turns into y. Without the join there would be nine syllables."}]
+      skills: [metre.anustubh, sandhi.write.vowel, govern.dA]
+  - kind: write
+    text:
+      hi: |
+        अभी पूरा श्लोक नहीं, केवल चरण। हर एक आठ अक्षर का, रोज़ की बात पर:
+
+        1. तीन चरण जो दूसरे चरण की तरह खत्म हों: ल ग ल ग।
+        2. दो चरण जो पहले की तरह खत्म हों: ल ग ग ग।
+        3. अगर दो आपस में मिल जाएँ, तो उन्हें साथ रखिए: आपका पहला **पूर्वार्धः**।
+
+        फिर जाँचिए:
+        - जोड़ने के बाद गिना?
+        - पाँचवाँ, छठा, सातवाँ?
+        - दूसरा और तीसरा साथ-साथ हल्के तो नहीं?
+        - व्याकरण पर छन्द का दबाव तो नहीं पड़ा? पड़ा हो तो शब्द बदलिए, विभक्ति नहीं।
+      en: |
+        Not a whole śloka yet, only quarters. Eight syllables each, on everyday things:
+
+        1. Three quarters that end like a second quarter: L H L H.
+        2. Two that end like a first: L H H H.
+        3. If two of them go well together, set them side by side: your first **पूर्वार्धः**.
+
+        Then check:
+        - Did you count after joining?
+        - The fifth, sixth and seventh?
+        - Are the second and third ever light together?
+        - Did the metre press on the grammar? If so, change the word and not the case.
+    exercise:
+      id: E12-12
+      kind: free_write
+      prompt: {hi: "पाँच चरण, हर एक आठ अक्षर का।", en: "Five quarters of eight syllables each."}
+      skills: [metre.anustubh]

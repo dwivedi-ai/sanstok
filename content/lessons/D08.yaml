@@ -1,0 +1,209 @@
+id: D08
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब तक आपके वाक्य एक के बाद एक खड़े थे। चार जोड़ उन्हें तर्क में बदल देते हैं। हिन्दी में ये हैं: ताकि, इतना कि, क्योंकि, फिर भी।
+
+        | हिन्दी | संस्कृत | क्रिया |
+        |---|---|---|
+        | ताकि | **येन** … या **यथा … तथा** | वर्तमान या विधिलिङ् |
+        | इतना … कि | **तथा … यथा** | जो सच में हुआ, वह भूतकाल में |
+        | क्योंकि … इसलिए | **यस्मात् … तस्मात्** | जो काल बात का हो |
+        | हालाँकि … फिर भी | **यद्यपि … तथापि** | जो काल बात का हो |
+
+        - **यस्मात्** = जिस कारण से, **तस्मात्** = इस कारण से, इसलिए
+        - **यद्यपि** = हालाँकि
+        - **प्रयोजनम्** = उद्देश्य, मतलब
+      en: |
+        Until now your sentences stood one after another. Four links turn them into reasoning. In English they are: so that, so … that, because, although.
+
+        | English | Sanskrit | Verb |
+        |---|---|---|
+        | so that | **येन** … or **यथा … तथा** | present or optative |
+        | so … that | **तथा … यथा** | what really happened goes in the past |
+        | because … therefore | **यस्मात् … तस्मात्** | whatever tense the fact has |
+        | although … yet | **यद्यपि … तथापि** | whatever tense the fact has |
+
+        - **यस्मात्** = for which reason, because; **तस्मात्** = for that reason, therefore
+        - **यद्यपि** = although
+        - **प्रयोजनम्** = purpose, use
+  - kind: explain
+    text:
+      hi: |
+        ### ताकि: करने वाला एक है या दो?
+
+        - एक ही व्यक्ति दोनों काम करे तो **-तुम्** काफ़ी है: **पठितुं गच्छामि।**
+        - करने वाले अलग हों तो **येन** या **यथा**: **अहं पुस्तकं यच्छामि, येन त्वं पठेः।** = मैं पुस्तक देता हूँ ताकि तुम पढ़ो।
+        - “ताकि … न”: **यथा … न**। **मा** यहाँ नहीं आता, क्योंकि यह मनाही नहीं है।
+
+        ### इतना, ऐसा
+
+        **तथा** क्रिया के साथ बैठता है। संज्ञा के साथ विशेषण चाहिए, और वह संज्ञा के पीछे चलता है:
+
+        | | पुल्लिंग | स्त्रीलिंग | नपुंसक |
+        |---|---|---|---|
+        | ऐसा, वैसा | **तादृशः** | **तादृशी** | **तादृशम्** |
+        | इतना | **एतावान्** | **एतावती** | **एतावत्** |
+
+        **तादृशी वृष्टिः अभवत् यथा वृक्षाः अपतन्।** = ऐसी वर्षा हुई कि पेड़ गिर गए।
+
+        ### एक छोटी चेतावनी
+
+        **यथा** दोनों ओर काम करता है: “ताकि” भी, “कि” भी। पढ़ने वाला क्रिया से समझता है। इसलिए जो हो चुका, उसे भूतकाल में ही लिखिए।
+      en: |
+        ### So that: one doer or two?
+
+        - If the same person does both, **-तुम्** is enough: **पठितुं गच्छामि।**
+        - If the doers differ, use **येन** or **यथा**: **अहं पुस्तकं यच्छामि, येन त्वं पठेः।** = I give the book so that you may read.
+        - “So that … not” is **यथा … न**. **मा** has no place here, because nobody is being forbidden.
+
+        ### So much, such
+
+        **तथा** goes with a verb. With a noun you need an adjective, and it follows its noun:
+
+        | | masculine | feminine | neuter |
+        |---|---|---|---|
+        | such | **तादृशः** | **तादृशी** | **तादृशम्** |
+        | so much | **एतावान्** | **एतावती** | **एतावत्** |
+
+        **तादृशी वृष्टिः अभवत् यथा वृक्षाः अपतन्।** = There was such rain that the trees fell.
+
+        ### A small warning
+
+        **यथा** works both ways: “so that” and “so … that”. The reader tells them apart by the verb. So put what has already happened in the past tense, always.
+  - kind: read
+    text:
+      hi: |
+        राम वन जा रहे हैं। सारथि सुमन्त्र को लौटाते हुए वे पिता के लिए एक ही बात कहते हैं। (**शोचति** = शोक करता है)
+
+        यहाँ **यथा** वाला वाक्य पहले आया और **तथा कुरु** अंत में। आदेश छोटा है, चिंता लंबी।
+      en: |
+        Rāma is leaving for the forest. As he sends the charioteer Sumantra back, he says one thing about his father. (**शोचति** = grieves)
+
+        Here the **यथा** clause comes first and **तथा कुरु** last. The command is short; the care behind it is long.
+    example:
+      text: "यथा दशरथो राजा मां न शोचेत् तथा कुरु।"
+      meaning: {hi: "ऐसा करना कि राजा दशरथ मेरे लिए शोक न करें।", en: "Act so that King Daśaratha may not grieve for me."}
+      source: {id: dcs, where: "Rāmāyaṇa 2.46.15"}
+  - {kind: rule, rule: clause.purpose}
+  - kind: exercise
+    exercise:
+      id: D08-1
+      kind: match
+      prompt: {hi: "जोड़ी पूरी कीजिए।", en: "Complete the pairs."}
+      options: ["**यस्मात्**|**तस्मात्**", "**यद्यपि**|**तथापि**", "**यदा**|**तदा**", "**यत्र**|**तत्र**", "**यदि**|**तर्हि**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "य वाला शब्द प्रश्न खोलता है, त वाला उसे बंद करता है।", en: "The y- word opens, the t- word closes."}]
+      skills: [syntax.cause, syntax.concession, syntax.pairs]
+  - kind: exercise
+    exercise:
+      id: D08-2
+      kind: choose
+      prompt: {hi: "“मैं धीरे बोलता/बोलती हूँ ताकि सब सुन सकें।” (**मन्दम्** = धीरे)", en: "“I speak slowly so that everyone may hear.” (**मन्दम्** = slowly)"}
+      options: ["**अहं मन्दं वदामि सर्वे श्रोतुम्।**", "**अहं मन्दं वदामि येन सर्वे शृणुयुः।**", "**अहं मन्दं वदामि यद्यपि सर्वे शृण्वन्ति।**"]
+      answers: ["1"]
+      hints: [{hi: "बोलने वाला एक, सुनने वाले दूसरे।", en: "One person speaks; others do the hearing."}]
+      skills: [syntax.purpose, "word:yena.ind"]
+  - kind: exercise
+    exercise:
+      id: D08-3
+      kind: fill
+      prompt: {hi: "हालाँकि वह बूढ़ा है, फिर भी पहाड़ पर चढ़ता है।", en: "Although he is old, he still climbs the mountain."}
+      show: "यद्यपि सः वृद्धः अस्ति, ___ पर्वतम् आरोहति।"
+      answers: ["तथापि"]
+      hints: [{hi: "**यद्यपि** अपने साथी की प्रतीक्षा में है।", en: "**यद्यपि** is waiting for its partner."}]
+      explain: {hi: "साथी शब्द छूट भी सकता है, पर लिखने से वाक्य साफ़ रहता है।", en: "The partner may be left out, but the sentence is clearer with it."}
+      skills: [syntax.concession, "word:yadyapi.ind"]
+  - kind: exercise
+    exercise:
+      id: D08-4
+      kind: type_form
+      prompt: {hi: "“इतनी शक्ति” लिखिए।", en: "Write “so much strength”."}
+      show: "एतावत् + शक्तिः"
+      answers: ["एतावती शक्तिः"]
+      hints: [{hi: "**शक्तिः** स्त्रीलिंग है। **बलवत्** का स्त्रीलिंग याद कीजिए।", en: "**शक्तिः** is feminine. Recall the feminine of **बलवत्**."}]
+      skills: ["word:etAvat.adj", stem.vat, agree.adj]
+  - kind: exercise
+    exercise:
+      id: D08-5
+      kind: fill
+      prompt: {hi: "क्योंकि वर्षा हुई, इसलिए हम घर में रहे।", en: "Because it rained, we stayed at home."}
+      show: "यस्मात् वृष्टिः अभवत्, ___ वयं गृहे अतिष्ठाम।"
+      answers: ["(तस्मात्/ततः)"]
+      hints: [{hi: "उसी सर्वनाम का त वाला रूप।", en: "The t- form of the same pronoun."}]
+      skills: [syntax.cause, "word:tasmAt.ind", tense.lan]
+  - kind: exercise
+    exercise:
+      id: D08-6
+      kind: fix
+      prompt: {hi: "करने वाले दो हैं, इसलिए **-तुम्** ठीक नहीं बैठता। सुधारिए: मैंने उसे (लड़के को) पुस्तक दी ताकि वह पढ़े।", en: "There are two doers, so **-तुम्** does not fit. Repair: I gave him a book so that he might read."}
+      show: "अहं तस्मै पुस्तकम् अयच्छं सः पठितुम्।"
+      answers: ["अहं तस्मै पुस्तकम् (अयच्छम्/अददाम्/दत्तवान्/दत्तवती) (येन/यथा) सः (पठेत्/पठति)", "अहं तस्मै पठनाय पुस्तकम् (अयच्छम्/अददाम्/दत्तवान्/दत्तवती)"]
+      hints: [{hi: "दूसरा भाग **येन** से शुरू कीजिए और उसमें पूरी क्रिया दीजिए।", en: "Begin the second part with **येन** and give it a full verb."}]
+      explain: {hi: "छोटा रास्ता भी है: **पठनाय** = पढ़ने के लिए।", en: "There is a shorter way too: **पठनाय** = for reading."}
+      skills: [syntax.purpose, tense.vidhilin]
+  - kind: exercise
+    exercise:
+      id: D08-7
+      kind: fix
+      prompt: {hi: "जो हो चुका है, उसकी क्रिया गलत है। सुधारिए: उसने ऐसा गीत गाया कि सब रो पड़े।", en: "The verb for what has already happened is wrong. Repair: She sang such a song that everyone wept."}
+      show: "सा तादृशं गीतम् अगायत् यथा सर्वे रुद्युः।"
+      answers: ["सा तादृशं_गीतम् अगायत् यथा सर्वे (अरुदन्/रुदितवन्तः/रुदिताः)"]
+      hints: [{hi: "**रोदिति** का भूतकाल, बहुवचन। परिणाम सच है, इच्छा नहीं।", en: "The past of **रोदिति**, plural. The result is a fact, not a wish."}]
+      skills: [syntax.result, "word:tAdfSa.adj", tense.lan]
+  - kind: exercise
+    exercise:
+      id: D08-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह इतना थक गया था कि बोल भी न सका।", en: "Build the sentence: He was so tired that he could not even speak."}
+      options: ["अशक्नोत्", "यथा", "श्रान्तः", "न", "सः", "अपि", "तथा", "आसीत्", "वक्तुम्"]
+      answers: ["सः तथा श्रान्तः आसीत् यथा वक्तुम्_अपि_न अशक्नोत्"]
+      hints: [{hi: "पहला वाक्य **आसीत्** पर पूरा होता है। “भी” अपने शब्द के बाद।", en: "The first clause ends with **आसीत्**. “Even” follows its own word."}]
+      skills: [syntax.result, krt.tum]
+  - kind: exercise
+    exercise:
+      id: D08-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "यद्यपि मार्गः दीर्घः अस्ति, तथापि प्रयोजनं महत् अस्ति। तस्मात् वयं चलामः।"
+      answers: ["hi:हालाँकि रास्ता लंबा है, फिर भी उद्देश्य बड़ा है। इसलिए हम चलते हैं।", "hi:यद्यपि मार्ग लंबा है, तो भी प्रयोजन महान है, इसलिए हम चल रहे हैं।", "en:Although the road is long, the purpose is great. Therefore we walk on.", "en:The way is long, yet the aim is a great one. So we go."]
+      hints: [{hi: "तीन जोड़ हैं: हालाँकि, फिर भी, इसलिए।", en: "There are three links: although, yet, therefore."}]
+      skills: [syntax.concession, syntax.cause, "word:prayojana.n"]
+  - kind: exercise
+    exercise:
+      id: D08-10
+      kind: to_sanskrit
+      prompt: {hi: "ऐसा लिखो कि सब समझें।", en: "Write in such a way that everyone understands."}
+      answers: ["[त्वं] तथा लिख यथा सर्वे (अवगच्छेयुः/अवगच्छन्ति/जानीयुः/जानन्ति)", "(भवान्/भवती) तथा लिखतु यथा सर्वे (अवगच्छेयुः/अवगच्छन्ति/जानीयुः/जानन्ति)", "यथा सर्वे (अवगच्छेयुः/अवगच्छन्ति/जानीयुः/जानन्ति) तथा [त्वं] लिख", "यथा सर्वे (अवगच्छेयुः/अवगच्छन्ति/जानीयुः/जानन्ति) तथा (भवान्/भवती) लिखतु"]
+      hints: [{hi: "राम के वाक्य का ढाँचा लीजिए, केवल क्रियाएँ बदलिए।", en: "Take the frame of Rāma's sentence and change only the verbs."}]
+      skills: [syntax.purpose, tense.lot, "word:ava-gam.v1"]
+  - kind: exercise
+    exercise:
+      id: D08-11
+      kind: to_sanskrit
+      prompt: {hi: "हालाँकि तुम दूर हो, फिर भी मेरे मन में रहते हो।", en: "Although you are far away, you live in my mind."}
+      answers: ["यद्यपि त्वं (दूरे/दूरम्) असि तथापि [त्वं] मम (मनसि/हृदये/चेतसि) (वससि/असि/तिष्ठसि)", "यद्यपि त्वं (दूरे/दूरम्) असि तथापि [त्वं] मे (मनसि/हृदये/चेतसि) (वससि/असि/तिष्ठसि)"]
+      hints: [{hi: "दो शब्दों की जोड़ी, और “मन में” के लिए **मनस्** की सप्तमी।", en: "The pair of links, and the locative of **मनस्** for “in the mind”."}]
+      skills: [syntax.concession, stem.as]
+  - kind: write
+    text:
+      hi: |
+        “मैं क्यों लिखता हूँ” या “मैं क्यों लिखती हूँ”: इस प्रश्न का सच्चा उत्तर लिखिए। चारों जोड़ बरतिए: कारण क्या है, किस उद्देश्य से, कौन-सी कठिनाई है जो फिर भी रोकती नहीं, और किस घटना ने इतना असर किया कि आपने शुरू किया।
+
+        फिर जाँचिए:
+        - हर य वाले शब्द का त वाला साथी है?
+        - जो हो चुका है, वह भूतकाल में है? जो चाहते हैं, वह विधिलिङ् या वर्तमान में?
+        - **-तुम्** वहीं है जहाँ करने वाला एक है?
+      en: |
+        Write a true answer to the question “Why do I write?” Use all four links: the reason, the purpose, a difficulty that does not stop you, and one event that moved you so much that you began.
+
+        Then check:
+        - Does every y- word have its t- partner?
+        - Is what has happened in the past tense, and what you hope for in the optative or present?
+        - Is **-तुम्** used only where the doer is the same?
+    exercise:
+      id: D08-12
+      kind: free_write
+      prompt: {hi: "“मैं क्यों लिखता/लिखती हूँ”, आठ-दस वाक्यों में, चारों जोड़ों के साथ।", en: "“Why I write”, in eight to ten sentences, with all four links."}
+      skills: [syntax.purpose, syntax.result, syntax.cause, syntax.concession]

@@ -1,0 +1,2010 @@
+# Idioms: a noun and the verb that belongs to it, or a fixed turn of speech. Notation: see README.md.
+
+- id: manasi-nidha
+  phrase: मनसि निधा
+  present: मनसि निदधाति
+  literal:
+    hi: मन में रखना
+    en: set down in the mind
+  meaning:
+    hi: सोच-विचारकर; मन में रखकर
+    en: having thought it over; keeping in mind
+  use:
+    hi: 'कोई काम करने से पहले मन में जो विचार आया, उसे बताने के बाद लिखिए: इति मनसि निधाय…'
+    en: 'Put it after the thought that led to an action: iti manasi nidhāya …'
+  example:
+    sa: इति मनसि निधाय
+    hi: ऐसा मन में सोचकर
+    en: having thus reflected
+    source:
+      id: hitopadesa
+      where: '3.33'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  hindi: मन में रखना, मन में ठानना
+  readers: wide
+  tags: [thinking, story]
+  check: checked
+
+- id: hrdaye-nidha
+  phrase: हृदये निधा
+  present: हृदये निदधाति
+  literal:
+    hi: हृदय में रखना
+    en: set down in the heart
+  meaning:
+    hi: किसी भावना को बहुत दिनों तक दिल में सँजोए या दबाए रखना
+    en: to carry a feeling in the heart for a long time
+  use:
+    hi: 'दुख, क्रोध या प्रेम जैसी भावना को द्वितीया में रखिए: मन्युं हृदये निधाय'
+    en: 'Put the feeling in the accusative: manyuṃ hṛdaye nidhāya'
+  example:
+    sa: निधाय हृदये मन्युं प्रदीप्तमिव पावकम्
+    hi: धधकती आग जैसे क्रोध को हृदय में रखकर
+    en: keeping my anger in my heart like a blazing fire
+    source:
+      id: mahabharata
+      where: 5.80.40
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0743-MBh, 5, 80-8035.conllu
+  hindi: दिल में रखना, मन में दबाए रखना
+  readers: wide
+  tags: [thinking, feeling, memoir]
+  check: checked
+
+- id: manah-samadha
+  phrase: मनः समाधा
+  present: मनः समादधाति
+  literal:
+    hi: मन को एक जगह जमाना
+    en: set the mind together
+  meaning:
+    hi: मन लगाना, एकाग्र होना
+    en: to fix the mind on something
+  use:
+    hi: 'जिस चीज़ में मन लगाना हो उसे सप्तमी में रखिए: धर्मे, अध्ययने'
+    en: 'What the mind is fixed on goes in the locative: dharme, adhyayane'
+  example:
+    sa: धर्मे मनः समाधाय
+    hi: धर्म में मन लगाकर
+    en: fixing the mind on what is right
+    source:
+      id: pancatantra
+      where: '3.157'
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०४ग
+  hindi: मन लगाना
+  readers: wide
+  tags: [thinking, effort]
+  check: checked
+
+- id: samshayam-aruh
+  phrase: संशयमारुह्
+  present: संशयम् आरोहति
+  literal:
+    hi: संशय पर चढ़ना
+    en: climb upon a doubt
+  meaning:
+    hi: जोखिम उठाना
+    en: to take a risk
+  use:
+    hi: यहाँ संशय का अर्थ शक नहीं, जोखिम है। साहस की बात में अच्छा लगता है
+    en: Here saṃśaya is danger, not doubt. Good when you speak of courage
+  example:
+    sa: न संशयमनारुह्य नरो भद्राणि पश्यति
+    hi: जोखिम उठाए बिना मनुष्य भले दिन नहीं देखता
+    en: no one sees good things without mounting a risk
+    source:
+      id: hitopadesa
+      where: '1.7'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: जोखिम उठाना
+  readers: wide
+  tags: [thinking, courage]
+  check: checked
+
+- id: samshayam-gah
+  phrase: संशयं गाह्
+  present: संशयं गाहते
+  literal:
+    hi: संशय में डूबना
+    en: plunge into doubt
+  meaning:
+    hi: मन का दुविधा में पड़ जाना
+    en: to be full of doubt
+  use:
+    hi: 'कर्ता मन है: मनः संशयं गाहते। यह काव्य की भाषा है, सादे लेख में मम संशयः अस्ति काफ़ी है'
+    en: 'The mind is the subject: manaḥ saṃśayaṃ gāhate. This is the language of poetry; in plain prose mama saṃśayaḥ asti is enough'
+  example:
+    sa: मनस्तु मे संशयमेव गाहते
+    hi: पर मेरा मन तो संशय में ही डूबा जाता है
+    en: but my mind only sinks into doubt
+    source:
+      id: kumarasambhava
+      where: '5.46'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kumārasaṃbhava/Kumārasaṃbhava-0004-KumSaṃ, 5-7332.conllu
+  hindi: दुविधा में पड़ना
+  readers: learned
+  tags: [thinking, feeling]
+  check: checked
+
+- id: natra-samshayah
+  phrase: नात्र संशयः
+  literal:
+    hi: इसमें संशय नहीं
+    en: no doubt in this
+  meaning:
+    hi: निश्चय ही, बेशक
+    en: certainly, without doubt
+  use:
+    hi: बात कह चुकने के बाद उसे पक्का करने के लिए वाक्य के अंत में रखिए
+    en: Put it at the end of a statement to make it firm
+  example:
+    sa: नात्र संशयः
+    hi: इसमें कोई संशय नहीं
+    en: there is no doubt in this
+    source:
+      id: ramayana
+      where: 1.12.28
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0011-Rām, Bā, 12-1080.conllu
+  hindi: इसमें कोई शक नहीं
+  readers: wide
+  tags: [thinking, speech, essay]
+  check: checked
+
+- id: bhavantah-pramanam
+  phrase: भवन्तः प्रमाणम्
+  literal:
+    hi: आप ही प्रमाण हैं
+    en: you are the measure
+  meaning:
+    hi: निर्णय आपके हाथ में है, जैसा आप कहें
+    en: the decision is yours
+  use:
+    hi: किसी बड़े या जानकार पर बात छोड़ने का विनम्र ढंग। एक व्यक्ति हो तो भवान् प्रमाणम्
+    en: 'A courteous way to leave a matter to someone who knows more. To one person: bhavān pramāṇam'
+  example:
+    sa: नीतिशास्त्रोपदेशाय भवन्तः प्रमाणम्
+    hi: इन्हें नीतिशास्त्र सिखाने के विषय में आप ही प्रमाण हैं
+    en: you are the authority on teaching them statecraft
+    source:
+      id: hitopadesa
+      where: '0.47'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0000-Hitop, 0-2243.conllu
+  hindi: जैसा आप उचित समझें
+  readers: learned
+  tags: [thinking, courtesy, letter]
+  check: checked
+
+- id: manorathanam-abhumih
+  phrase: मनोरथानामभूमिः
+  literal:
+    hi: इच्छाओं की पहुँच से बाहर की जगह
+    en: no ground for wishes
+  meaning:
+    hi: इतना अच्छा कि सोचा भी न था
+    en: beyond anything one had hoped for
+  use:
+    hi: किसी ने आशा से बहुत अधिक सम्मान या स्नेह दिया हो, तब लिखिए
+    en: When someone has honoured you far more than you hoped
+  example:
+    sa: स खलु मनोरथानामप्यभूमिर्विसर्जनावसरसत्कारः
+    hi: विदाई के समय जो सत्कार मिला, वह तो मेरी कल्पना से भी परे था
+    en: the honour shown at my leave-taking was beyond even my wishes
+    source:
+      id: sakuntala
+      where: Act 7, before verse 2
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/सप्तमोऽङ्कः
+  hindi: जो सपने में भी न सोचा था
+  readers: learned
+  tags: [thinking, thanks, letter]
+  check: checked
+
+- id: dhairyam-avalamb
+  phrase: धैर्यमवलम्ब्
+  present: धैर्यम् अवलम्बते
+  literal:
+    hi: धैर्य का सहारा लेना
+    en: hang on to courage
+  meaning:
+    hi: हिम्मत रखना, धीरज धरना
+    en: to take courage
+  use:
+    hi: 'ढाढ़स बँधाने का सबसे सीधा वाक्य: धैर्यम् अवलम्बस्व'
+    en: 'The most direct way to hearten someone: dhairyam avalambasva'
+  example:
+    sa: तदत्र धैर्यमवलम्ब्य प्रतीकारश्चिन्त्यताम्
+    hi: इसलिए अब धीरज रखकर कोई उपाय सोचिए
+    en: so take courage here and think of a remedy
+    source:
+      id: hitopadesa
+      where: '1.32'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: धीरज धरना, हिम्मत रखना
+  readers: wide
+  tags: [feeling, courage, letter, speech]
+  check: checked
+
+- id: klaibyam-gam
+  phrase: क्लैब्यं गम्
+  present: क्लैब्यं गच्छति
+  literal:
+    hi: कायरता की ओर जाना
+    en: go to unmanliness
+  meaning:
+    hi: हिम्मत हार जाना
+    en: to lose heart
+  use:
+    hi: प्रायः मना करने के लिए आता है। मूल शब्द में "नपुंसकता" का भाव है, इसलिए आज धैर्यम् अवलम्बस्व कहना बेहतर है
+    en: Mostly used to say "do not". The word itself means unmanliness, so today dhairyam avalambasva is the better choice
+  example:
+    sa: क्लैब्यं मा स्म गमः पार्थ
+    hi: हे पार्थ, कायर मत बनो
+    en: do not give way to weakness, Pārtha
+    source:
+      id: gita
+      where: '2.3'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  hindi: हिम्मत हारना
+  readers: wide
+  tags: [feeling, courage]
+  check: checked
+
+- id: nirvedam-gam
+  phrase: निर्वेदं गम्
+  present: निर्वेदं गच्छति
+  literal:
+    hi: निर्वेद (मन का उचटना) पाना
+    en: go to indifference
+  meaning:
+    hi: मन का भर जाना, विरक्त हो जाना
+    en: to grow weary of a thing and let it go
+  use:
+    hi: चिंतन या संस्मरण में, जब किसी चीज़ की चाह अपने आप छूट जाए
+    en: In reflection or memoir, when the wish for something simply falls away
+  example:
+    sa: तदा गन्तासि निर्वेदं
+    hi: तब तुम उससे विरक्त हो जाओगे
+    en: then you will become indifferent
+    source:
+      id: gita
+      where: '2.52'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  hindi: मन उचट जाना
+  readers: learned
+  tags: [feeling, reflection]
+  check: checked
+
+- id: vismayam-agam
+  phrase: विस्मयमागम्
+  present: विस्मयम् आगच्छति
+  literal:
+    hi: विस्मय में आना
+    en: come to wonder
+  meaning:
+    hi: चकित रह जाना
+    en: to be astonished
+  use:
+    hi: 'कहानी में सबसे सहज: सर्वे विस्मयम् आगताः। "परम्" जोड़ने से आश्चर्य और गहरा होता है'
+    en: 'Natural in a story: sarve vismayam āgatāḥ. Add param for "utterly"'
+  example:
+    sa: परं विस्मयमागताः
+    hi: वे सब बहुत ही चकित रह गए
+    en: they were utterly amazed
+    source:
+      id: ramayana
+      where: 1.4.14
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0003-Rām, Bā, 4-1072.conllu
+  hindi: हैरान रह जाना, दंग रह जाना
+  readers: wide
+  tags: [feeling, story]
+  check: checked
+
+- id: vishadam-agam
+  phrase: विषादमागम्
+  present: विषादम् आगच्छति
+  literal:
+    hi: विषाद में आना
+    en: come to dejection
+  meaning:
+    hi: उदास हो जाना, मन बैठ जाना
+    en: to fall into sadness
+  use:
+    hi: कहानी या संस्मरण में मन के गिरने का क्षण बताने के लिए
+    en: For the moment when the heart sinks, in a story or memoir
+  example:
+    sa: परं विषादमागमत्
+    hi: वह गहरे विषाद में डूब गया
+    en: fell into deep dejection
+    source:
+      id: pancatantra
+      where: prose after 1.18
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०२
+  hindi: मन बैठ जाना
+  readers: wide
+  tags: [feeling, memoir, story]
+  check: checked
+
+- id: nirvrtim-gam
+  phrase: निर्वृतिं गम्
+  present: निर्वृतिं गच्छति
+  literal:
+    hi: निर्वृति (पूरा चैन) पाना
+    en: go to repose
+  meaning:
+    hi: मन को पूरा चैन मिलना
+    en: to come to complete ease of mind
+  use:
+    hi: चिंता मिटने के बाद की शांति के लिए। निवृत्ति (हटना) से इसे मत मिलाइए
+    en: For the peace that follows when a worry ends. Do not confuse it with nivṛtti, "turning away"
+  example:
+    sa: परां निर्वृतिमागतः
+    hi: उसे पूरा चैन मिल गया
+    en: he came to complete ease of mind
+    source:
+      id: mahabharata
+      where: 1.219.34
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0218-MBh, 1, 219-3341.conllu
+  hindi: चैन की साँस लेना
+  readers: learned
+  tags: [feeling, story]
+  check: checked
+
+- id: svasthyam-labh
+  phrase: स्वास्थ्यं लभ्
+  present: स्वास्थ्यं लभते
+  literal:
+    hi: अपनी सहज स्थिति पाना
+    en: gain one's own state
+  meaning:
+    hi: मन या शरीर का फिर से ठीक हो जाना
+    en: to be calm or well again
+  use:
+    hi: संस्कृत में स्वास्थ्य केवल सेहत नहीं, मन का अपने ठिकाने आना भी है
+    en: In Sanskrit svāsthya is not only bodily health; it is also a mind that has come home
+  example:
+    sa: लब्धमिदानीं स्वास्थ्यम्
+    hi: अब जाकर मन को चैन मिला
+    en: now peace of mind is won
+    source:
+      id: sakuntala
+      where: 4, prose before 4.22
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/चतुर्थोऽङ्कः
+  hindi: मन ठिकाने आना
+  readers: wide
+  tags: [feeling, letter]
+  check: checked
+
+- id: antaratma-vishadah
+  phrase: अन्तरात्मा विशदः
+  literal:
+    hi: भीतर का मन निर्मल हो गया
+    en: the inner self is clear
+  meaning:
+    hi: कर्तव्य पूरा करके मन हल्का हो जाना
+    en: a heart at rest because a duty is done
+  use:
+    hi: कोई ज़िम्मेदारी निभा देने के बाद, जैसे बेटी की विदाई या लिया हुआ काम पूरा होने पर
+    en: After a responsibility has been discharged
+  example:
+    sa: जातो ममायं विशदः प्रकामं प्रत्यर्पितन्यास इवान्तरात्मा
+    hi: मेरा मन आज ऐसा निर्मल हो गया है मानो किसी की धरोहर लौटा दी हो
+    en: my inmost self has become quite clear, as if I had returned a deposit
+    source:
+      id: sakuntala
+      where: '4.22'
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/चतुर्थोऽङ्कः
+  hindi: मन का बोझ उतर जाना
+  readers: learned
+  tags: [feeling, duty, memoir]
+  check: checked
+
+- id: praharsha-natmani
+  phrase: प्रहर्षः … नात्मनि
+  literal:
+    hi: आनंद अपने भीतर न समाना
+    en: joy does not fit in oneself
+  meaning:
+    hi: फूला न समाना
+    en: to overflow with joy
+  use:
+    hi: कालिदास की पंक्ति है। उद्धरण की तरह लिखिए; अपने वाक्य में सीधे अत्यन्तं हृष्टः कहा जा सकता है
+    en: Quote it as Kālidāsa's line; in your own sentence atyantaṃ hṛṣṭaḥ is simpler
+  example:
+    sa: गुरुः प्रहर्षः प्रबभूव नात्मनि
+    hi: वह महान आनंद उनके भीतर समा न सका
+    en: the great joy could not be held within
+    source:
+      id: raghuvamsa
+      where: '3.17'
+      url: https://sa.wikisource.org/wiki/रघुवंशम्/तृतीयः_सर्गः
+  hindi: फूला न समाना
+  readers: learned
+  tags: [feeling, joy]
+  check: checked
+
+- id: netranirvanam
+  phrase: नेत्रनिर्वाणम्
+  literal:
+    hi: आँखों का परम सुख
+    en: bliss of the eyes
+  meaning:
+    hi: जिसे देखने को आँखें तरस रही थीं
+    en: the sight one's eyes were longing for
+  use:
+    hi: प्रिय व्यक्ति या स्थान को देखने पर। हिंदी में निर्वाण मोक्ष या मृत्यु की याद दिलाता है, इसलिए पूरा शब्द नेत्रनिर्वाणम् ही लिखिए
+    en: On seeing a loved person or place. Hindi readers hear "liberation" or "death" in nirvāṇa, so keep the whole word netranirvāṇam
+  example:
+    sa: अये लब्धं नेत्रनिर्वाणम्
+    hi: अहा! आँखों को परम सुख मिल गया
+    en: ah, my eyes have found their bliss
+    source:
+      id: sakuntala
+      where: 3, prose after 3.6
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/तृतीयोऽङ्कः
+  hindi: आँखें तृप्त हो जाना
+  readers: learned
+  tags: [feeling, joy, letter]
+  check: checked
+
+- id: trnam-iva-laghu
+  phrase: तृणमिव लघु मन्
+  present: तृणमिव लघु मन्यते
+  literal:
+    hi: तिनके जैसा हल्का मानना
+    en: think as light as straw
+  meaning:
+    hi: तुच्छ समझना
+    en: to hold cheap
+  use:
+    hi: धन, पद या डर को तुच्छ बताने के लिए; मनुष्य के लिए कहना अपमान है
+    en: For wealth, rank or fear; said of a person it is an insult
+  example:
+    sa: तृणमिव लघु लक्ष्मीर्नैव तान्संरुणद्धि
+    hi: जिनके लिए लक्ष्मी तिनके जैसी हल्की है, उन्हें वह रोक नहीं सकती
+    en: wealth, light as straw to them, cannot hold them back
+    source:
+      id: satakatraya
+      where: '1.17'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0000-ŚTr, 1-9676.conllu
+  hindi: तिनके के बराबर समझना
+  readers: wide
+  tags: [feeling, courage, character]
+  check: checked
+
+- id: krtanishcayah
+  phrase: कृतनिश्चयः
+  literal:
+    hi: जिसने निश्चय कर लिया है
+    en: one whose decision is made
+  meaning:
+    hi: दृढ़ निश्चयवाला
+    en: resolved
+  use:
+    hi: जिस काम का निश्चय हो, उसे चतुर्थी या सप्तमी में रखिए। स्त्री लिखे तो कृतनिश्चया
+    en: The thing resolved on goes in the dative or locative. A woman writes kṛtaniścayā
+  example:
+    sa: युद्धाय कृतनिश्चयः
+    hi: युद्ध का निश्चय करके
+    en: resolved to fight
+    source:
+      id: gita
+      where: '2.37'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0884-MBh, 6, BhaGī 2-7243.conllu
+  hindi: ठान लेना, कमर कसना
+  readers: wide
+  tags: [deciding, courage]
+  check: checked
+
+- id: gatasandehah
+  phrase: गतसंदेहः
+  literal:
+    hi: जिसका संदेह चला गया
+    en: with doubt gone
+  meaning:
+    hi: जिसका मन अब साफ़ है
+    en: having settled one's mind
+  use:
+    hi: लंबे सोच-विचार के बाद निर्णय बताते समय। स्त्री लिखे तो गतसन्देहा
+    en: When you announce a decision after long thought. A woman writes gatasandehā
+  example:
+    sa: स्थितोऽस्मि गतसंदेहः करिष्ये वचनं तव
+    hi: मैं संदेह छोड़कर खड़ा हूँ; आपका कहा करूँगा
+    en: I stand with my doubts gone; I will do as you say
+    source:
+      id: mahabharata
+      where: '18.73'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0900-MBh, 6, BhaGī 18-7707.conllu
+  hindi: मन की दुविधा मिट जाना
+  readers: wide
+  tags: [deciding, thinking]
+  check: checked
+
+- id: matim-kr
+  phrase: मतिं कृ
+  present: मतिं करोति
+  literal:
+    hi: मन बनाना
+    en: make up the mind
+  meaning:
+    hi: इरादा करना, तय करना
+    en: to make up one's mind
+  use:
+    hi: 'क्रिया के नाम को चतुर्थी में रखिए: गमनाय, लेखनाय'
+    en: 'Put the action in the dative: gamanāya "to go", lekhanāya "to write"'
+  example:
+    sa: गमनाय मतिं चक्रे
+    hi: उसने जाने का मन बना लिया
+    en: made up his mind to go
+    source:
+      id: ramayana
+      where: 1.9.27
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0008-Rām, Bā, 9-1077.conllu
+  hindi: मन बनाना
+  readers: wide
+  tags: [deciding, story]
+  check: checked
+
+- id: pratijnam-palay
+  phrase: प्रतिज्ञां पालय्
+  present: प्रतिज्ञां पालयति
+  literal:
+    hi: प्रतिज्ञा की रक्षा करना
+    en: guard a promise
+  meaning:
+    hi: वचन निभाना
+    en: to keep one's word
+  use:
+    hi: 'प्रतिज्ञा करना और निभाना, दोनों के लिए अलग क्रिया है: प्रतिजानीते (वचन देता है), प्रतिज्ञां पालयति (निभाता है)'
+    en: 'Making and keeping a promise take different verbs: pratijānīte "promises", pratijñāṃ pālayati "keeps the promise"'
+  example:
+    sa: प्रतिज्ञां पालयिष्यामि
+    hi: मैं अपनी प्रतिज्ञा निभाऊँगा
+    en: I shall keep my vow
+    source:
+      id: mahabharata
+      where: 8.49.11
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1198-MBh, 8, 49-8616.conllu
+  hindi: वचन निभाना
+  readers: wide
+  tags: [deciding, duty]
+  check: checked
+
+- id: ka-gatih
+  phrase: का गतिः
+  literal:
+    hi: क्या रास्ता है?
+    en: what way is there?
+  meaning:
+    hi: अब कोई उपाय नहीं; और सहारा कौन है?
+    en: what recourse is there?
+  use:
+    hi: 'बेबसी या गहरे सहारे की बात में। "के बिना" के लिए ऋते के साथ द्वितीया: तम् ऋते'
+    en: 'For helplessness, or for deep reliance. "Without" is ṛte with the accusative: tam ṛte'
+  example:
+    sa: तमृते का गतिर्मम
+    hi: उनके बिना मेरा क्या सहारा है?
+    en: without him what refuge have I?
+    source:
+      id: ramayana
+      where: 6.23.31
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0412-Rām, Yu, 23-3500.conllu
+  hindi: और चारा ही क्या है
+  readers: wide
+  tags: [deciding, feeling]
+  check: checked
+
+- id: kim-vidheyam
+  phrase: किं विधेयम्
+  literal:
+    hi: क्या किया जाना चाहिए?
+    en: what is to be done?
+  meaning:
+    hi: अब क्या करें?
+    en: what is to be done now?
+  use:
+    hi: चर्चा या कहानी में निर्णय की घड़ी खोलने के लिए
+    en: To open the moment of decision in a talk or a story
+  example:
+    sa: तदधुना किं विधेयम्
+    hi: तो अब क्या किया जाए?
+    en: so what is to be done now?
+    source:
+      id: hitopadesa
+      where: '3.109'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  hindi: अब क्या किया जाए?
+  readers: wide
+  tags: [deciding, speech, story]
+  check: checked
+
+- id: baddhaparikarah
+  phrase: बद्धपरिकरः
+  literal:
+    hi: जिसने कमर-पट्टी बाँध ली है
+    en: with girdle tied
+  meaning:
+    hi: कमर कसकर तैयार
+    en: ready for hard work
+  use:
+    hi: काम शुरू करने के उत्साह में। बहुवचन बद्धपरिकराः
+    en: At the start of hard work. Plural baddhaparikarāḥ
+  example:
+    sa: सकृदुच्चरितं येन हरिरित्यक्षरद्वयम् । बद्धः परिकरस्तेन मोक्षाय गमनं प्रति
+    hi: जिसने एक बार भी "हरि" ये दो अक्षर कह दिए, उसने मोक्ष की यात्रा के लिए कमर कस ली
+    en: whoever has said the two syllables "Hari" even once has girded up for the road to freedom
+    source:
+      id: garudapurana
+      where: 1.114.3
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Garuḍapurāṇa/Garuḍapurāṇa-0111-GarPur, 1, 114-8374.conllu
+  hindi: कमर कसना
+  readers: wide
+  tags: [deciding, effort, speech]
+  check: checked
+
+- id: krtakshanah
+  phrase: कृतक्षणः
+  literal:
+    hi: जिसने समय निकाल रखा है
+    en: one who has made the moment
+  meaning:
+    hi: तैयार और प्रतीक्षा में
+    en: waiting and ready
+  use:
+    hi: किसी के बोलने या आने की राह देखते लोगों के लिए
+    en: For people who are waiting to listen or to begin
+  example:
+    sa: सर्वे वयमपि प्राप्तास्तत्र गन्तुं कृतक्षणाः
+    hi: हम सब भी वहाँ जाने को तैयार होकर आ पहुँचे हैं
+    en: we too have all come, eager to go there
+    source:
+      id: ramayana
+      where: 5.62.20
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0385-Rām, Su, 62-3406.conllu
+  hindi: राह देखना
+  readers: learned
+  tags: [deciding, courtesy]
+  check: checked
+
+- id: alam-trtiya
+  phrase: अलं
+  literal:
+    hi: बस, इतना काफ़ी है
+    en: enough of
+  meaning:
+    hi: 'किसी भाव या काम को रोकना: मत करो, रहने दो'
+    en: enough of …, stop …
+  use:
+    hi: 'जिसे रोकना हो उसे तृतीया में रखिए: अलं शोकेन (शोक मत करो), अलं विवादेन (झगड़ा रहने दो)'
+    en: 'What should stop goes in the instrumental: alaṃ śokena "do not grieve", alaṃ vivādena "enough quarrelling"'
+  example:
+    sa: अलमनया शङ्कया
+    hi: यह शंका रहने दो
+    en: enough of this fear
+    source:
+      id: hitopadesa
+      where: '2.87'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0002-Hitop, 2-2251.conllu
+  hindi: बस, रहने दो
+  readers: wide
+  tags: [deciding, courtesy, letter, speech]
+  check: checked
+
+- id: karnam-da
+  phrase: कर्णं दा
+  present: कर्णं ददाति
+  literal:
+    hi: कान देना
+    en: give ear
+  meaning:
+    hi: ध्यान से सुनना
+    en: to listen closely
+  use:
+    hi: 'जिसकी बात सुनी जाए वह सप्तमी में मिलता है: मयि भाषमाणे (जब मैं बोलता हूँ)'
+    en: 'The speaker can stand in the locative: mayi bhāṣamāṇe "when I speak"'
+  example:
+    sa: कर्णं ददात्यभिमुखं मयि भाषमाणे
+    hi: मेरे बोलते ही वह मेरी ओर कान लगा देती है
+    en: she lends her ear when I speak
+    source:
+      id: sakuntala
+      where: '1.28'
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/प्रथमोऽङ्कः
+  hindi: कान देना, कान लगाना
+  readers: wide
+  tags: [speaking, courtesy]
+  check: checked
+
+- id: prastutam-anusandha
+  phrase: प्रस्तुतमनुसन्धा
+  present: प्रस्तुतम् अनुसन्दधाति
+  literal:
+    hi: सामने की बात को फिर पकड़ना
+    en: take up the matter in hand
+  meaning:
+    hi: मूल बात पर लौटना
+    en: to return to the subject
+  use:
+    hi: 'विषय से भटकने के बाद: प्रस्तुतम् अनुसन्धीयताम्'
+    en: 'After a digression: prastutam anusandhīyatām'
+  example:
+    sa: अलमनेनातीतोपालम्भनेन । प्रस्तुतमनुसन्धीयताम्
+    hi: बीती बात का उलाहना रहने दें; जो बात सामने है, उस पर आएँ
+    en: enough of blaming the past; let us attend to the matter in hand
+    source:
+      id: hitopadesa
+      where: '3.34'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  hindi: मुद्दे पर आना
+  readers: wide
+  tags: [speaking, essay, speech]
+  check: checked
+
+- id: astam-tavat
+  phrase: आस्तां तावत्
+  literal:
+    hi: अभी बैठी रहे
+    en: let it sit for now
+  meaning:
+    hi: यह बात अभी रहने दीजिए
+    en: let that be for now
+  use:
+    hi: एक बात छोड़कर उससे बड़ी बात कहने के लिए
+    en: To set one point aside and go on to a weightier one
+  example:
+    sa: आस्तां तावत्किमन्येन
+    hi: यह बात रहने दीजिए, और कहने से क्या
+    en: let that be; why say more?
+    source:
+      id: pancatantra
+      where: '4.67'
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०५क
+  hindi: ख़ैर, छोड़िए
+  readers: learned
+  tags: [speaking, essay]
+  check: checked
+
+- id: tushnim-bhu
+  phrase: तूष्णीं भू; तूष्णीमास्
+  present: तूष्णीं भवति
+  literal:
+    hi: चुप होना
+    en: become, sit, silent
+  meaning:
+    hi: चुप हो जाना; चुप रहना (तूष्णीम् आस्ते)
+    en: to fall silent; to keep silent (tūṣṇīm āste)
+  use:
+    hi: तूष्णीम् कभी नहीं बदलता। "वह चुप हो गया" = सः तूष्णीम् अभवत्
+    en: The word tūṣṇīm never changes. "He fell silent" is saḥ tūṣṇīm abhavat
+  example:
+    sa: तूष्णीमास्यताम्
+    hi: और वह चुप हो गया
+    en: please keep quiet
+    source:
+      id: hitopadesa
+      where: '2.83'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0002-Hitop, 2-2251.conllu
+  hindi: चुप्पी साध लेना
+  readers: wide
+  tags: [speaking, story]
+  check: checked
+
+- id: shrutipatham-upagam
+  phrase: श्रुतिपथं गम्
+  present: श्रुतिपथं गच्छति
+  literal:
+    hi: कानों की राह तक पहुँचना
+    en: come to the path of hearing
+  meaning:
+    hi: ख़बर कानों तक पहुँचना
+    en: to come to one's ears
+  use:
+    hi: 'समाचार कर्ता होता है: वार्ता श्रुतिपथं गता'
+    en: 'The news is the subject: vārtā śrutipathaṃ gatā'
+  example:
+    sa: ब्रह्मचर्येण कृत्स्नो मे वेदः श्रुतिपथं गतः
+    hi: विद्यार्थी जीवन में सारा वेद मेरे कानों तक पहुँचा
+    en: in my student years the whole Veda reached my ears
+    source:
+      id: mahabharata
+      where: 1.76.13
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0075-MBh, 1, 76-2987.conllu
+  hindi: कानों तक पहुँचना
+  readers: learned
+  tags: [speaking, letter]
+  check: checked
+
+- id: kimvadanti-shruyate
+  phrase: किंवदन्ती श्रूयते
+  literal:
+    hi: एक अफ़वाह सुनाई देती है
+    en: a "what do they say" is heard
+  meaning:
+    hi: ऐसी चर्चा है, लोग कहते हैं
+    en: rumour has it
+  use:
+    hi: जिस बात का पक्का स्रोत न हो, उसे ईमानदारी से बताने के लिए
+    en: An honest way to report what has no certain source
+  example:
+    sa: व्याधानां मुखात्किंवदन्ती श्रूयते
+    hi: शिकारियों के मुँह से ऐसी चर्चा सुनने में आई है
+    en: a rumour is heard from the hunters
+    source:
+      id: hitopadesa
+      where: '1.186'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: सुनने में आया है
+  readers: wide
+  tags: [speaking, story]
+  check: checked
+
+- id: karnaparamparaya-shru
+  phrase: कर्णपरम्परया श्रु
+  present: कर्णपरम्परया शृणोति
+  literal:
+    hi: कानों की कड़ी से सुनना
+    en: hear by a chain of ears
+  meaning:
+    hi: एक से दूसरे के मुँह होते हुए सुनना
+    en: to hear by word of mouth
+  use:
+    hi: पुरानी पारिवारिक बातें या लोककथा सुनाते समय
+    en: When you tell family stories or folklore
+  example:
+    sa: कर्णपरम्परया श्रुत्वा
+    hi: लोगों से सुनते-सुनाते जानकर
+    en: having heard it from mouth to mouth
+    source:
+      id: pancatantra
+      where: prose after 2.113
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०३ख
+  hindi: कानोंकान सुनना
+  readers: wide
+  tags: [speaking, story, memoir]
+  check: checked
+
+- id: kathaprasangena
+  phrase: कथाप्रसङ्गेन
+  literal:
+    hi: बात के सिलसिले में
+    en: by the drift of talk
+  meaning:
+    hi: बातों-बातों में
+    en: in the course of talk
+  use:
+    hi: पूरा शब्द क्रिया-विशेषण की तरह आता है, बदलता नहीं
+    en: Used whole, like an adverb; it does not change
+  example:
+    sa: कथाप्रसङ्गेन जनैरुदाहृताद्
+    hi: लोगों ने बातों-बातों में जो कहा, उससे
+    en: mentioned by people in the course of talk
+    source:
+      id: kiratarjuniya
+      where: '1.24'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kirātārjunīya/Kirātārjunīya-0000-Kir, 1-2265.conllu
+  hindi: बातों-बातों में
+  readers: wide
+  tags: [speaking, story]
+  check: checked
+
+- id: vacyatam-gam
+  phrase: वाच्यतां गम्
+  present: वाच्यतां गच्छति
+  literal:
+    hi: कहे-सुने जाने की स्थिति में जाना
+    en: go to being spoken of
+  meaning:
+    hi: बदनामी मोल लेना, दोष का भागी होना
+    en: to incur blame
+  use:
+    hi: हिंदी में वाच्य सुनकर दोष का भाव नहीं आता, इसलिए आम पाठक के लिए निन्दां लभते ज़्यादा साफ़ है
+    en: Hindi readers do not hear "blame" in vācya; for a wide public nindāṃ labhate is clearer
+  example:
+    sa: गच्छन्त्युन्मार्गयातस्य नेतारः खलु वाच्यताम्
+    hi: जो रास्ते से भटके, उसे चलानेवाले ही दोष पाते हैं
+    en: the guides of one who strays earn the blame
+    source:
+      id: hitopadesa
+      where: '4.22'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0004-Hitop, 4-8311.conllu
+  hindi: बदनाम होना
+  readers: learned
+  tags: [speaking, failure]
+  check: checked
+
+- id: shantam-papam
+  phrase: शान्तं पापम्
+  literal:
+    hi: पाप शांत हो
+    en: the evil is stilled
+  meaning:
+    hi: भगवान न करे! ऐसा मत कहिए
+    en: heaven forbid!
+  use:
+    hi: कोई अशुभ बात सुनते ही; नाटक के संवाद की भाषा है
+    en: On hearing something ill-omened; it belongs to the dialogue of plays
+  example:
+    sa: शान्तं पापम्
+    hi: राम-राम! ऐसा मत कहो
+    en: perish the thought!
+    source:
+      id: sakuntala
+      where: 5, prose before 5.21
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/पञ्चमोऽङ्कः
+  hindi: राम-राम! भगवान न करे
+  readers: learned
+  tags: [speaking, feeling]
+  check: checked
+
+- id: kalam-ni
+  phrase: कालं नी
+  present: कालं नयति
+  literal:
+    hi: समय को ले चलना
+    en: lead time
+  meaning:
+    hi: समय बिताना
+    en: to spend time
+  use:
+    hi: 'जैसे समय बीता, उसे तृतीया में रखिए: अध्ययनेन कालं नयामि'
+    en: 'How you spend it goes in the instrumental: adhyayanena kālaṃ nayāmi'
+  example:
+    sa: विश्रम्भालापैर्मयैव सहात्र कालो नीयताम्
+    hi: यहीं मेरे साथ अपनेपन की बातों में समय बिताइए
+    en: pass the time here with me in trusting talk
+    source:
+      id: hitopadesa
+      where: '1.181'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: समय बिताना
+  readers: wide
+  tags: [time, memoir, letter]
+  check: checked
+
+- id: gacchata-kalena
+  phrase: गच्छता कालेन
+  literal:
+    hi: बीतते समय के साथ
+    en: with time going
+  meaning:
+    hi: समय बीतने पर
+    en: in course of time
+  use:
+    hi: कहानी में दिनों या वर्षों को लाँघने के लिए; दोनों शब्द तृतीया में हैं
+    en: To leap over days or years in a story; both words are in the instrumental
+  example:
+    sa: अथ गच्छता कालेन
+    hi: फिर समय बीतने पर
+    en: then, as time passed
+    source:
+      id: pancatantra
+      where: prose after 1.224
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०५
+  hindi: समय के साथ
+  readers: wide
+  tags: [time, story, memoir]
+  check: checked
+
+- id: evam-gacchati-kale
+  phrase: एवं गच्छति काले
+  literal:
+    hi: इस तरह समय के चलते हुए
+    en: while time went thus
+  meaning:
+    hi: दिन यों ही बीत रहे थे कि…
+    en: while the days went by like this
+  use:
+    hi: कहानी के दो हिस्सों का पुल; दोनों शब्द सप्तमी में हैं (भाव-सप्तमी)
+    en: A bridge between two parts of a story; both words are in the locative
+  example:
+    sa: अथैवं गच्छति काले
+    hi: इस तरह दिन बीतते गए, तब
+    en: then, as time went on like this
+    source:
+      id: pancatantra
+      where: prose after 1.142
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०२ग
+  hindi: दिन बीतते गए
+  readers: wide
+  tags: [time, story]
+  check: checked
+
+- id: adyaprabhrti
+  phrase: अद्यप्रभृति
+  literal:
+    hi: आज से आरंभ करके
+    en: beginning today
+  meaning:
+    hi: आज से, अब से
+    en: from today on
+  use:
+    hi: नया संकल्प लेते समय वाक्य के आरंभ में; बदलता नहीं
+    en: At the start of a sentence, for a new resolve; it does not change
+  example:
+    sa: अद्यप्रभृति भूतानामधिगम्योऽस्मि शुद्धये
+    hi: आज से प्राणी अपनी शुद्धि के लिए मेरे पास आ सकेंगे
+    en: from today beings may come to me to be purified
+    source:
+      id: kumarasambhava
+      where: '6.56'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kumārasaṃbhava/Kumārasaṃbhava-0005-KumSaṃ, 6-7343.conllu
+  hindi: आज से
+  readers: wide
+  tags: [time, deciding]
+  check: checked
+
+- id: kalaharanam
+  phrase: कालहरणम्; कालक्षेपः
+  literal:
+    hi: समय का हरण; समय को फेंकना
+    en: carrying off, throwing away time
+  meaning:
+    hi: देर करना, टालमटोल
+    en: delay
+  use:
+    hi: 'रोकने के दो ढंग: अलं कालहरणेन और मा कालक्षेपं कुरु'
+    en: 'Two ways to stop it: alaṃ kālaharaṇena and mā kālakṣepaṃ kuru'
+  example:
+    sa: अलं कालहरणेन
+    hi: अब देर मत करो
+    en: enough delay
+    source:
+      id: dasakumaracarita
+      where: 2.7.15
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Daśakumāracarita/Daśakumāracarita-0011-DKCar, 2, 7-9094.conllu
+  hindi: टालमटोल करना
+  readers: wide
+  tags: [time, speech]
+  check: checked
+
+- id: kalam-pratiksh
+  phrase: कालं प्रतीक्ष्
+  present: कालं प्रतीक्षते
+  literal:
+    hi: समय की राह देखना
+    en: look towards time
+  meaning:
+    hi: सही समय का इंतज़ार करना
+    en: to bide one's time
+  use:
+    hi: 'धीरज की सलाह में: कालं प्रतीक्षस्व'
+    en: 'In counsel of patience: kālaṃ pratīkṣasva'
+  example:
+    sa: कालं प्रतीक्षस्व
+    hi: समय की प्रतीक्षा करो
+    en: wait for the time
+    source:
+      id: ramayana
+      where: 2.21.22
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0096-Rām, Ay, 21-1187.conllu
+  hindi: सही समय का इंतज़ार करना
+  readers: wide
+  tags: [time, courage]
+  check: checked
+
+- id: pashcime-vayasi
+  phrase: पश्चिमे वयसि
+  literal:
+    hi: आख़िरी उम्र में
+    en: in the last age
+  meaning:
+    hi: बुढ़ापे में
+    en: in old age
+  use:
+    hi: संस्मरण और जीवनी में। पश्चिम यहाँ दिशा नहीं, "बाद का" है
+    en: In memoir and biography. Here paścima is "last", not "west"
+  example:
+    sa: पश्चिमे वयसि
+    hi: बुढ़ापे में
+    en: in the last part of life
+    source:
+      id: raghuvamsa
+      where: '19.1'
+      url: https://sa.wikisource.org/wiki/रघुवंशम्/एकोनविंशः_सर्गः
+  hindi: ढलती उम्र में
+  readers: wide
+  tags: [time, memoir]
+  check: checked
+
+- id: mahati-pratyushe
+  phrase: महत्येव प्रत्यूषे
+  literal:
+    hi: बड़ी भोर में
+    en: at great dawn
+  meaning:
+    hi: बहुत तड़के
+    en: very early in the morning
+  use:
+    hi: दिनचर्या या यात्रा के आरंभ में
+    en: To begin the account of a day or a journey
+  example:
+    sa: ततो महत्येव प्रत्यूषे
+    hi: फिर एकदम तड़के ही
+    en: then, at the very crack of dawn
+    source:
+      id: sakuntala
+      where: Act 2, opening
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/द्वितीयोऽङ्कः
+  hindi: मुँह-अँधेरे
+  readers: learned
+  tags: [time, story, memoir]
+  check: checked
+
+- id: dashantaram
+  phrase: दशान्तरम्
+  literal:
+    hi: दूसरी दशा
+    en: another condition
+  meaning:
+    hi: जीवन का बदला हुआ दौर
+    en: a turn of life
+  use:
+    hi: बहुवचन दशान्तराणि = जीवन के उतार-चढ़ाव
+    en: The plural daśāntarāṇi is "the ups and downs of life"
+  example:
+    sa: जन्मान्तराणीव दशान्तराणि
+    hi: जीवन के बदलते दौर, जो मानो दूसरे जन्म ही हों
+    en: changes of fortune that are like other births
+    source:
+      id: hitopadesa
+      where: '1.196'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: जीवन के उतार-चढ़ाव
+  readers: learned
+  tags: [time, memoir, reflection]
+  check: checked
+
+- id: kalantarakshama
+  phrase: कालान्तरक्षमा
+  literal:
+    hi: दूसरे समय को भी सह सकनेवाला
+    en: able to bear another time
+  meaning:
+    hi: टिकाऊ, जो बहुत दिन चले
+    en: able to last
+  use:
+    hi: 'टिकनेवाली चीज़ या रचना के लिए; विशेषण है, इसलिए संज्ञा के साथ बदलता है: कालान्तरक्षमः ग्रन्थः'
+    en: 'For a thing or a work that will last. It is an adjective and agrees with its noun: kālāntarakṣamaḥ granthaḥ'
+  example:
+    sa: कालान्तरक्षमा निक्षिप्ता मया केसरमालिका
+    hi: मैंने बकुल के फूलों की एक माला रख छोड़ी है जो कई दिन टिकेगी
+    en: I have put by a garland of kesara flowers that will keep
+    source:
+      id: sakuntala
+      where: 4, prose after 4.4
+      url: ''
+  hindi: टिकाऊ
+  readers: learned
+  tags: [time, writing]
+  check: unchecked
+
+- id: parinataprayo-divasah
+  phrase: परिणतप्रायो दिवसः
+  literal:
+    hi: दिन लगभग पक चुका है
+    en: the day is nearly ripe
+  meaning:
+    hi: दिन ढलने को है
+    en: the day is almost over
+  use:
+    hi: भाषण या बातचीत को सहज ढंग से समाप्त करने के लिए
+    en: A graceful way to close a talk
+  example:
+    sa: अद्य तु परिणतप्रायो दिवसः
+    hi: पर आज तो दिन ढल चला
+    en: but today the day is nearly done
+    source:
+      id: harsacarita
+      where: '3.65'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Harṣacarita/Harṣacarita-0002-Harṣacarita, 3-17468.conllu
+  hindi: दिन ढलना
+  readers: learned
+  tags: [time, speech]
+  check: checked
+
+- id: yatnah-kriyatam
+  phrase: यत्नः क्रियताम्
+  literal:
+    hi: यत्न किया जाए
+    en: let effort be made
+  meaning:
+    hi: कोशिश की जाए, आइए कोशिश करें
+    en: let us try
+  use:
+    hi: 'काम को तुमुन् रूप में रखिए: मोचयितुम्, लेखितुम्। आदेश नहीं, विनम्र प्रस्ताव है'
+    en: 'Put the task in the infinitive: mocayitum, lekhitum. It is a polite proposal, not an order'
+  example:
+    sa: मन्थरं मोचयितुं यत्नः क्रियताम्
+    hi: मंथर को छुड़ाने का यत्न किया जाए
+    en: let an effort be made to free Manthara
+    source:
+      id: hitopadesa
+      where: '1.200'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: कोशिश की जाए
+  readers: wide
+  tags: [effort, speech]
+  check: checked
+
+- id: yatnam-astha
+  phrase: यत्नमास्था
+  present: यत्नम् आतिष्ठति
+  literal:
+    hi: यत्न पर टिक जाना
+    en: mount an effort
+  meaning:
+    hi: जमकर कोशिश करना
+    en: to apply oneself steadily
+  use:
+    hi: 'आस्थितः (लगा हुआ) रूप सबसे काम का है: यत्नम् आस्थितः'
+    en: 'The form āsthitaḥ is the most useful: yatnam āsthitaḥ "hard at work"'
+  example:
+    sa: पालयेद्यत्नमास्थितः
+    hi: यत्नपूर्वक रक्षा करे
+    en: should protect with steady effort
+    source:
+      id: pancatantra
+      where: '1.243'
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०२ज
+  hindi: जी-जान से जुटना
+  readers: learned
+  tags: [effort, duty]
+  check: checked
+
+- id: yathashakti-yat
+  phrase: यथाशक्ति यत्
+  present: यथाशक्ति यतते
+  literal:
+    hi: शक्ति के अनुसार यत्न करना
+    en: strive as far as one can
+  meaning:
+    hi: जितना बन पड़े, उतना करना
+    en: to do as much as one can
+  use:
+    hi: 'बिना डींग हाँके वादा करने का ढंग। जिसके लिए यत्न हो, वह चतुर्थी में: श्रेयसे'
+    en: 'A way to promise without boasting. The aim goes in the dative: śreyase'
+  example:
+    sa: यथाशक्ति श्रेयसे यतिष्ये
+    hi: भलाई के लिए यथाशक्ति यत्न करूँगा
+    en: I shall strive for the good as far as I am able
+    source:
+      id: sakuntala
+      where: 7, prose after 7.34
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/सप्तमोऽङ्कः
+  hindi: भरसक कोशिश करना
+  readers: wide
+  tags: [effort, letter, speech]
+  check: checked
+
+- id: hastavalambah
+  phrase: हस्तावलम्बः
+  literal:
+    hi: हाथ का सहारा
+    en: support of the hand
+  meaning:
+    hi: मदद, सहारा
+    en: a helping hand
+  use:
+    hi: दत्तहस्तावलम्बः = जिसने हाथ बढ़ाकर सहारा दिया
+    en: dattahastāvalambaḥ is one who has held out a helping hand
+  example:
+    sa: निजप्रतिमास्वपि हस्तावलम्बनलोभेन प्रसारयामास करकमलम्
+    hi: हाथ का सहारा पाने के लोभ में उसने अपनी परछाइयों की ओर भी कमल जैसा हाथ बढ़ा दिया
+    en: longing for a hand to hold, she stretched out her lotus hand even to her own reflections
+    source:
+      id: harsacarita
+      where: '4.55'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Harṣacarita/Harṣacarita-0003-Harṣacarita, 4-17496.conllu
+  hindi: हाथ बँटाना, सहारा देना
+  readers: wide
+  tags: [effort, thanks]
+  check: checked
+
+- id: bhagnotsahah
+  phrase: भग्नोत्साहः
+  literal:
+    hi: जिसका उत्साह टूट गया
+    en: with broken energy
+  meaning:
+    hi: हताश, हिम्मत हारा हुआ
+    en: discouraged
+  use:
+    hi: अपनी हार ईमानदारी से बताने के लिए। स्त्री लिखे तो भग्नोत्साहा
+    en: To own up to discouragement. A woman writes bhagnotsāhā
+  example:
+    sa: एवं विलप्याहं भग्नोत्साहस्
+    hi: इस तरह विलाप करके, टूटे मन से मैं…
+    en: having lamented thus, I, my spirit broken …
+    source:
+      id: pancatantra
+      where: prose after 2.98
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०३क
+  hindi: हौसला टूट जाना
+  readers: wide
+  tags: [effort, failure, memoir]
+  check: checked
+
+- id: pranasamshayah
+  phrase: प्राणसंशयः
+  literal:
+    hi: प्राणों का संशय
+    en: doubt of life
+  meaning:
+    hi: जान का ख़तरा
+    en: danger to life
+  use:
+    hi: यहाँ भी संशय का अर्थ ख़तरा है
+    en: Here too saṃśaya means danger
+  example:
+    sa: प्रतिदिनं प्राणसंशयः
+    hi: हर दिन जान का ख़तरा है
+    en: every day our lives are at risk
+    source:
+      id: pancatantra
+      where: prose after 1.230
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०२घ
+  hindi: जान पर बन आना
+  readers: wide
+  tags: [effort, story]
+  check: checked
+
+- id: padam-anuvidha
+  phrase: पदमनुविधा
+  present: पदम् अनुविदधाति
+  literal:
+    hi: पाँव के निशान पर चलना
+    en: follow the footstep
+  meaning:
+    hi: बड़ों के दिखाए रास्ते पर चलना
+    en: to follow the example of the great
+  use:
+    hi: 'जिनके पीछे चलना हो वे षष्ठी में: महताम्'
+    en: 'Those you follow go in the genitive: mahatām'
+  example:
+    sa: विपद्युच्चैः स्थेयं पदमनुविधेयं च महतां
+    hi: विपत्ति में भी सिर ऊँचा रखो और बड़ों के क़दमों पर चलो
+    en: stand tall in trouble, and follow in the steps of the great
+    source:
+      id: satakatraya
+      where: '1.28'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Śatakatraya/Śatakatraya-0000-ŚTr, 1-9676.conllu
+  hindi: पदचिह्नों पर चलना
+  readers: learned
+  tags: [effort, character, speech]
+  check: checked
+
+- id: purushakarah
+  phrase: पुरुषकारः
+  literal:
+    hi: मनुष्य का अपना किया
+    en: a person's doing
+  meaning:
+    hi: पुरुषार्थ, अपनी मेहनत
+    en: human effort, as against fate
+  use:
+    hi: दैव (भाग्य) के साथ जोड़ी बनाकर लिखिए
+    en: Best set against daiva, "fate"
+  example:
+    sa: एवं पुरुषकारेण विना दैवं न सिध्यति
+    hi: इसी तरह पुरुषार्थ के बिना भाग्य भी सफल नहीं होता
+    en: so, without human effort, fate does not succeed
+    source:
+      id: yajnavalkya
+      where: '1.352'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Yājñavalkyasmṛti/Yājñavalkyasmṛti-0000-YāSmṛ, 1-7249.conllu
+  hindi: हिम्मत-ए-मर्दाँ मदद-ए-ख़ुदा
+  readers: wide
+  tags: [effort, essay]
+  check: checked
+
+- id: siddhim-ya
+  phrase: सिद्धिं या
+  present: सिद्धिं याति
+  literal:
+    hi: सिद्धि तक पहुँचना
+    en: go to fulfilment
+  meaning:
+    hi: सफल होना, पूरा होना
+    en: to succeed, to be fulfilled
+  use:
+    hi: 'काम या इच्छा कर्ता होती है: कार्यं सिद्धिं याति'
+    en: 'The work or the wish is the subject: kāryaṃ siddhiṃ yāti'
+  example:
+    sa: यथा मम मनोरथाः सिद्धिं यान्ति
+    hi: जिससे मेरी इच्छाएँ पूरी हों
+    en: so that my wishes are fulfilled
+    source:
+      id: pancatantra
+      where: preface, prose after 0.5
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०१
+  hindi: सफल होना
+  readers: wide
+  tags: [success, effort]
+  check: checked
+
+- id: saphalikr
+  phrase: सफलीकृ
+  present: सफलीकरोति
+  literal:
+    hi: फलवाला बनाना
+    en: make fruitful
+  meaning:
+    hi: पूरा करना, सार्थक करना
+    en: to fulfil, to make worthwhile
+  use:
+    hi: 'आशा, जीवन, परिश्रम जैसे शब्द द्वितीया में: जन्म सफलीकरोति'
+    en: 'Hope, life or toil goes in the accusative: janma saphalīkaroti'
+  example:
+    sa: मनोरथान्नः सफलीकुरुष्व
+    hi: हमारी आशाएँ पूरी कीजिए
+    en: fulfil our hopes
+    source:
+      id: kiratarjuniya
+      where: '3.54'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Kirātārjunīya/Kirātārjunīya-0002-Kir, 3-9675.conllu
+  hindi: सार्थक करना
+  readers: wide
+  tags: [success, letter]
+  check: checked
+
+- id: saphalam-janma
+  phrase: सफलं जन्म
+  literal:
+    hi: जन्म फलवाला हुआ
+    en: a fruitful birth
+  meaning:
+    hi: जीवन धन्य हो गया
+    en: my life has been worthwhile
+  use:
+    hi: किसी बड़े से मिलने या बड़ा सम्मान पाने पर; रोज़ की बात में अतिशयोक्ति लगेगा
+    en: On meeting someone great or receiving a high honour; in daily matters it sounds overdone
+  example:
+    sa: अद्य मे सफलं जन्म
+    hi: आज मेरा जन्म सफल हुआ
+    en: today my birth has borne fruit
+    source:
+      id: ramayana
+      where: 1.17.34
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0016-Rām, Bā, 17-1085.conllu
+  hindi: जीवन धन्य हो गया
+  readers: wide
+  tags: [success, thanks, letter]
+  check: checked
+
+- id: krtakrtyah
+  phrase: कृतकृत्यः
+  literal:
+    hi: जिसका काम पूरा हो चुका
+    en: one whose task is done
+  meaning:
+    hi: कर्तव्य पूरा करके संतुष्ट
+    en: having done one's duty; fulfilled
+  use:
+    hi: जीवन या काम के अंत में। स्त्री लिखे तो कृतकृत्या
+    en: At the end of a work or a life. A woman writes kṛtakṛtyā
+  example:
+    sa: कृतकृत्यस्य भृत्यस्य कृतं नैव प्रणाशयेत्
+    hi: जिस सेवक ने काम पूरा किया, उसका किया भुलाना नहीं चाहिए
+    en: do not let the deed of a servant who has done the task go to waste
+    source:
+      id: hitopadesa
+      where: '4.13'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0004-Hitop, 4-8311.conllu
+  hindi: कृतार्थ होना
+  readers: wide
+  tags: [success, duty, memoir]
+  check: checked
+
+- id: hastagatah
+  phrase: हस्तगतः
+  literal:
+    hi: हाथ में आया हुआ
+    en: come into the hand
+  meaning:
+    hi: बस में, मुट्ठी में
+    en: within one's grasp
+  use:
+    hi: 'चीज़ के अनुसार बदलता है: हस्तगता सिद्धिः, हस्तगतं फलम्'
+    en: 'It agrees with the thing: hastagatā siddhiḥ, hastagataṃ phalam'
+  example:
+    sa: मम हस्तगतो ह्यसि
+    hi: तुम तो मेरे हाथ में आ चुके हो
+    en: you are in my hands
+    source:
+      id: ramayana
+      where: 6.68.20
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0457-Rām, Yu, 68-3593.conllu
+  hindi: हाथ में आना
+  readers: wide
+  tags: [success, story]
+  check: checked
+
+- id: upahasyatam-gam
+  phrase: उपहास्यतां गम्
+  present: उपहास्यतां गच्छति
+  literal:
+    hi: हँसी का पात्र बनना
+    en: go to being laughed at
+  meaning:
+    hi: लोगों की हँसी का कारण बनना
+    en: to become a laughing stock
+  use:
+    hi: भूमिका में अपनी सीमा मानने का विनम्र ढंग, जैसे कालिदास ने किया
+    en: A modest way to admit one's limits in a preface, as Kālidāsa does
+  example:
+    sa: गमिष्याम्युपहास्यताम्
+    hi: मैं हँसी का पात्र बनूँगा
+    en: I shall be laughed at
+    source:
+      id: raghuvamsa
+      where: '1.3'
+      url: https://sa.wikisource.org/wiki/रघुवंशम्/प्रथमः_सर्गः
+  hindi: हँसी का पात्र बनना
+  readers: wide
+  tags: [failure, preface, writing]
+  check: checked
+
+- id: param-kotim
+  phrase: परां कोटिमधिरुह्
+  present: परां कोटिम् अधिरोहति
+  literal:
+    hi: आख़िरी सिरे पर चढ़ना
+    en: climb to the far tip
+  meaning:
+    hi: चरम पर पहुँचना
+    en: to reach the highest point
+  use:
+    hi: 'गुण या भाव कर्ता होता है: प्रीतिः परां कोटिम् अधिरोहति'
+    en: 'The quality or feeling is the subject: prītiḥ parāṃ koṭim adhirohati'
+  example:
+    sa: परां कोटिमारोपयति विस्रम्भः
+    hi: विश्वास उसे सबसे ऊँचे शिखर तक पहुँचा देता है
+    en: trust raises it to its highest point
+    source:
+      id: harsacarita
+      where: '1.119'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Harṣacarita/Harṣacarita-0000-Harṣacarita, 1-10428.conllu
+  hindi: चरम पर पहुँचना
+  readers: learned
+  tags: [success, feeling]
+  check: checked
+
+- id: bhasmasat-kr
+  phrase: भस्मसात्कृ
+  present: भस्मसात् करोति
+  literal:
+    hi: राख बना देना
+    en: turn to ash
+  meaning:
+    hi: पूरी तरह नष्ट कर देना
+    en: to destroy wholly
+  use:
+    hi: आग, ज्ञान या क्रोध कर्ता हो सकता है
+    en: Fire, knowledge or anger can be the subject
+  example:
+    sa: सर्वकर्माणि भस्मसात्कुरुते तथा
+    hi: वैसे ही यह सब कर्मों को राख कर देती है
+    en: so it burns all deeds to ash
+    source:
+      id: gita
+      where: '4.37'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0886-MBh, 6, BhaGī 4-7245.conllu
+  hindi: जलाकर राख कर देना
+  readers: wide
+  tags: [failure, teaching]
+  check: checked
+
+- id: pancatvam-gam
+  phrase: पञ्चत्वं गम्
+  present: पञ्चत्वं गच्छति
+  literal:
+    hi: पाँच तत्त्वों में मिल जाना
+    en: go to five-ness (the five elements)
+  meaning:
+    hi: मर जाना
+    en: to die
+  use:
+    hi: मृत्यु का शालीन कथन। अपनों के लिए दिवं गतः (स्वर्ग सिधारे) ज़्यादा कोमल है
+    en: A restrained way to state a death. For one's own people divaṃ gataḥ, "went to heaven", is gentler
+  example:
+    sa: स दीर्घरावः पञ्चत्वं गतः
+    hi: वह दीर्घराव मर गया
+    en: Dīrgharāva died
+    source:
+      id: hitopadesa
+      where: '1.161'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: पंचतत्व में विलीन होना
+  readers: learned
+  tags: [failure, story]
+  check: checked
+
+- id: vishvasam-gam
+  phrase: विश्वासं गम्
+  present: विश्वासं गच्छति
+  literal:
+    hi: विश्वास तक पहुँचना
+    en: go to trust
+  meaning:
+    hi: भरोसा कर बैठना
+    en: to come to trust someone
+  use:
+    hi: 'जिस पर भरोसा हो वह यहाँ षष्ठी में है: तस्य विश्वासं गतः'
+    en: 'The person trusted stands in the genitive here: tasya viśvāsaṃ gataḥ'
+  example:
+    sa: यत्तस्य विश्वासं गत्वात्माभिप्रायो निवेदितः
+    hi: कि मैंने उस पर भरोसा करके अपने मन की बात कह दी
+    en: that I trusted him and told him my mind
+    source:
+      id: pancatantra
+      where: prose after 1.121
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०२ख
+  hindi: भरोसा करना
+  readers: wide
+  tags: [relations, story]
+  check: checked
+
+- id: vishvasabhumih
+  phrase: विश्वासभूमिः
+  literal:
+    hi: विश्वास की जगह
+    en: ground of trust
+  meaning:
+    hi: भरोसे का आदमी
+    en: a person one can trust
+  use:
+    hi: 'भूमिः स्त्रीलिंग ही रहता है, चाहे पुरुष के लिए हो: सः मम विश्वासभूमिः'
+    en: 'bhūmiḥ stays feminine even of a man: saḥ mama viśvāsabhūmiḥ'
+  example:
+    sa: न कथं विश्वासभूमिः
+    hi: मैं भरोसे के लायक़ क्यों नहीं?
+    en: how am I not worthy of trust?
+    source:
+      id: hitopadesa
+      where: '1.8'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: भरोसे का आदमी
+  readers: wide
+  tags: [relations, letter]
+  check: checked
+  note:
+    hi: हितोपदेश में यह बात वही बाघ कहता है जो आगे पथिक को खा जाता है
+    en: In the Hitopadeśa the speaker is the tiger who goes on to eat the traveller
+
+- id: maitrim-kr
+  phrase: मैत्रीं कृ
+  present: मैत्रीं करोति
+  literal:
+    hi: मित्रता करना
+    en: make friendship
+  meaning:
+    hi: दोस्ती करना
+    en: to make friends
+  use:
+    hi: 'जिससे दोस्ती हो वह तृतीया में, सह के साथ: त्वया सह'
+    en: 'The friend goes in the instrumental with saha: tvayā saha'
+  example:
+    sa: त्वया सह मैत्रीं कर्तुमिच्छामि
+    hi: मैं तुमसे दोस्ती करना चाहता हूँ
+    en: I wish to be friends with you
+    source:
+      id: hitopadesa
+      where: '1.54'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0001-Hitop, 1-2247.conllu
+  hindi: दोस्ती करना
+  readers: wide
+  tags: [relations, story, letter]
+  check: checked
+
+- id: dvitiyam-hrdayam
+  phrase: द्वितीयं हृदयम्
+  literal:
+    hi: दूसरा हृदय
+    en: a second heart
+  meaning:
+    hi: जिगरी दोस्त
+    en: a very close friend
+  use:
+    hi: 'मित्र पुरुष हो या स्त्री, हृदयम् नपुंसकलिंग ही रहेगा: सा मम द्वितीयं हृदयम्'
+    en: 'Man or woman, hṛdayam stays neuter: sā mama dvitīyaṃ hṛdayam'
+  example:
+    sa: विश्वास्यतरं द्वितीयं हृदयमासीत्
+    hi: वह सबसे भरोसेमंद, मानो दूसरा हृदय था
+    en: was most trusted, a second heart
+    source:
+      id: dasakumaracarita
+      where: 2.2.106
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Daśakumāracarita/Daśakumāracarita-0006-DKCar, 2, 2-7409.conllu
+  hindi: जिगरी दोस्त
+  readers: wide
+  tags: [relations, letter, memoir]
+  check: checked
+
+- id: samaduhkhasukhah
+  phrase: समदुःखसुखः
+  literal:
+    hi: जिसके सुख-दुख समान हैं
+    en: with equal joy and sorrow
+  meaning:
+    hi: सुख-दुख का साथी
+    en: one who shares joy and sorrow
+  use:
+    hi: 'इसका दूसरा अर्थ भी है: जो सुख-दुख में एक-सा रहे। वाक्य से साफ़ होना चाहिए'
+    en: It also means "even-minded in joy and sorrow", so let the sentence show which
+  example:
+    sa: समदुःखसुखा यस्य सहायाः सत्यकारिणः
+    hi: जिसके साथी उसके सुख-दुख बाँटते हैं और सच्चाई से काम करते हैं
+    en: whose helpers share his sorrow and joy and act truly
+    source:
+      id: mahabharata
+      where: 12.116.17
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-1443-MBh, 12, 116-6111.conllu
+  hindi: सुख-दुख का साथी
+  readers: wide
+  tags: [relations, character]
+  check: checked
+
+- id: nishkaranabandhuh
+  phrase: निष्कारणबन्धुः
+  literal:
+    hi: बिना कारण का अपना
+    en: kin without a cause
+  meaning:
+    hi: निःस्वार्थ मित्र
+    en: one who helps without a motive
+  use:
+    hi: 'धन्यवाद में बहुत सुंदर लगता है: भवान् मम निष्कारणबन्धुः'
+    en: 'Beautiful in a letter of thanks: bhavān mama niṣkāraṇabandhuḥ'
+  example:
+    sa: स्यान्निष्कारणबन्धुर्वा किं वा विश्वासघातकः
+    hi: हो सकता है वह निःस्वार्थ मित्र हो, या फिर विश्वासघाती
+    en: he may be a selfless friend, or else a traitor
+    source:
+      id: hitopadesa
+      where: '3.108'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0003-Hitop, 3-8303.conllu
+  hindi: निःस्वार्थ मित्र
+  readers: wide
+  tags: [relations, thanks, letter]
+  check: checked
+
+- id: anrnyam-gam
+  phrase: आनृण्यं गम्
+  present: आनृण्यं गच्छति
+  literal:
+    hi: ऋण से मुक्त होना
+    en: go to debtlessness
+  meaning:
+    hi: किसी का उपकार चुका देना
+    en: to repay what one owes
+  use:
+    hi: 'जिसका ऋण हो वह षष्ठी में: पितुः आनृण्यं गच्छति। "मैं उऋण नहीं हो सकता" कहना कृतज्ञता का गहरा ढंग है'
+    en: 'The person owed goes in the genitive: pituḥ ānṛṇyaṃ gacchati. To say one can never do it is deep thanks'
+  example:
+    sa: गतं च आनृण्यं भर्तृपिण्डस्य
+    hi: और स्वामी के अन्न का ऋण चुक गया
+    en: and the debt of my lord's bread is repaid
+    source:
+      id: pancatantra
+      where: 1, prose
+      url: https://sa.wikisource.org/wiki/पञ्चतन्त्रम्_०२छ
+  hindi: उऋण होना
+  readers: learned
+  tags: [relations, thanks, duty]
+  check: checked
+
+- id: haste-samarp
+  phrase: हस्ते निक्षिप्
+  present: हस्ते समर्पयति
+  literal:
+    hi: किसी के हाथ में सौंपना
+    en: lay in the hand of
+  meaning:
+    hi: किसी के भरोसे छोड़ना
+    en: to entrust to someone
+  use:
+    hi: 'जिसे सौंपा वह षष्ठी में: कस्य हस्ते'
+    en: 'The person entrusted goes in the genitive: kasya haste'
+  example:
+    sa: अयं जनः कस्य हस्ते समर्पितः
+    hi: और हमें किसके हाथ सौंप चली हो?
+    en: and to whom are we entrusted?
+    source:
+      id: sakuntala
+      where: 4, prose after 4.13
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/चतुर्थोऽङ्कः
+  hindi: हाथ में सौंपना
+  readers: wide
+  tags: [relations, farewell]
+  check: checked
+
+- id: anugrhito-smi
+  phrase: अनुगृहीतोऽस्मि
+  literal:
+    hi: मुझ पर अनुग्रह हुआ
+    en: I am favoured
+  meaning:
+    hi: आपका आभारी हूँ, धन्यवाद
+    en: I am obliged to you
+  use:
+    hi: स्त्री लिखे तो अनुगृहीता अस्मि। धन्यवादः आज चलता है, पर यह पुराना और अधिक शालीन है
+    en: A woman writes anugṛhītā asmi. dhanyavādaḥ is common today; this is the older and more graceful form
+  example:
+    sa: अनुगृहीतोऽस्मि
+    hi: मैं अनुगृहीत हूँ
+    en: I am favoured by you
+    source:
+      id: sakuntala
+      where: 2, prose after 2.15
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/द्वितीयोऽङ्कः
+  hindi: आभारी हूँ
+  readers: wide
+  tags: [relations, thanks, letter, courtesy]
+  check: checked
+
+- id: kshantum-arhasi
+  phrase: क्षन्तुमर्हसि
+  literal:
+    hi: आप क्षमा कर सकते हैं
+    en: you should forgive
+  meaning:
+    hi: कृपया क्षमा कीजिए
+    en: please forgive me
+  use:
+    hi: आदर से कहना हो तो भवान् क्षन्तुम् अर्हति
+    en: 'More respectfully: bhavān kṣantum arhati'
+  example:
+    sa: क्षन्तुमर्हसि
+    hi: आप क्षमा करें
+    en: please forgive
+    source:
+      id: ramayana
+      where: 1.45.22
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Rāmāyaṇa/Rāmāyaṇa-0044-Rām, Bā, 45-1114.conllu
+  hindi: क्षमा कीजिए
+  readers: wide
+  tags: [relations, apology, letter, courtesy]
+  check: checked
+
+- id: kushalam-prach
+  phrase: कुशलं प्रछ्
+  present: कुशलं पृच्छति
+  literal:
+    hi: कुशल पूछना
+    en: ask after well-being
+  meaning:
+    hi: हाल-चाल पूछना
+    en: to ask after someone's well-being
+  use:
+    hi: 'पत्र के आरंभ में: भवतः कुशलं पृच्छामि'
+    en: 'At the head of a letter: bhavataḥ kuśalaṃ pṛcchāmi'
+  example:
+    sa: इहापि सर्वगतं कुशलं पृच्छति
+    hi: यहाँ भी सबका कुशल पूछते हैं
+    en: he asks whether all is well here too
+    source:
+      id: svapnavasavadatta
+      where: prose after 6.6
+      url: https://sa.wikisource.org/wiki/स्वप्नवासवदत्तम्/षष्ठोऽङ्कः
+  hindi: हाल-चाल पूछना
+  readers: wide
+  tags: [relations, greeting, letter]
+  check: checked
+
+- id: cirad-drshto-si
+  phrase: चिराद्दृष्टोऽसि
+  literal:
+    hi: बहुत दिन बाद दिखे हो
+    en: seen after long
+  meaning:
+    hi: बहुत दिनों बाद मिले!
+    en: it has been a long time!
+  use:
+    hi: मिलने पर पुरुष से दृष्टः असि, स्त्री से दृष्टा असि
+    en: To a man dṛṣṭaḥ asi, to a woman dṛṣṭā asi
+  example:
+    sa: चिराद्दृष्टोऽसि
+    hi: बहुत दिनों बाद दिखे
+    en: it is long since I saw you
+    source:
+      id: hitopadesa
+      where: '2.66'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Hitopadeśa/Hitopadeśa-0002-Hitop, 2-2251.conllu
+  hindi: बहुत दिनों बाद मिले
+  readers: wide
+  tags: [relations, greeting]
+  check: checked
+
+- id: shivas-te-panthanah
+  phrase: शिवास्ते पन्थानः सन्तु
+  literal:
+    hi: तुम्हारे रास्ते मंगलमय हों
+    en: may your paths be kind
+  meaning:
+    hi: तुम्हारी यात्रा शुभ हो
+    en: have a safe and happy journey
+  use:
+    hi: 'विदाई पर। आदर से: शिवाः भवतः पन्थानः सन्तु'
+    en: 'At parting. More respectfully: śivāḥ bhavataḥ panthānaḥ santu'
+  example:
+    sa: शिवास्ते पन्थानः सन्तु
+    hi: तुम्हारे रास्ते मंगलमय हों
+    en: may your paths be kind
+    source:
+      id: sakuntala
+      where: 4, prose after 4.21
+      url: https://sa.wikisource.org/wiki/अभिज्ञानशाकुन्तलम्/चतुर्थोऽङ्कः
+  hindi: शुभ यात्रा
+  readers: wide
+  tags: [relations, farewell, letter]
+  check: checked
+
+- id: dishtya-vardhase
+  phrase: दिष्ट्या वर्धसे
+  literal:
+    hi: सौभाग्य से तुम बढ़ रहे हो
+    en: by good luck you grow
+  meaning:
+    hi: बधाई हो!
+    en: congratulations
+  use:
+    hi: 'जिस बात की बधाई हो वह तृतीया में: पुत्रजन्मना, विजयेन। आदर से: दिष्ट्या भवान् वर्धते'
+    en: 'What you congratulate goes in the instrumental: putrajanmanā, vijayena. Respectfully: diṣṭyā bhavān vardhate'
+  example:
+    sa: दिष्ट्या वर्धसे द्वितीयसुतजन्मना
+    hi: दूसरे पुत्र के जन्म की बधाई हो
+    en: congratulations on the birth of a second son
+    source:
+      id: harsacarita
+      where: '4.92'
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Harṣacarita/Harṣacarita-0003-Harṣacarita, 4-17496.conllu
+  hindi: बधाई हो
+  readers: learned
+  tags: [relations, joy, letter]
+  check: checked
+
+- id: saptapadam-mitram
+  phrase: सप्तपदं मित्रम्
+  literal:
+    hi: सात क़दम का मित्र
+    en: a friend of seven steps
+  meaning:
+    hi: थोड़ा साथ चलने से बनी दोस्ती
+    en: friendship made by a short walk or talk together
+  use:
+    hi: कहा जाता है कि सज्जनों के साथ सात क़दम चलने से ही मित्रता हो जाती है। विवाह की सप्तपदी से भी जुड़ता है
+    en: With good people, it is said, seven steps together make a friend. It also recalls the seven steps of a wedding
+  example:
+    sa: सतां सप्तपदं मित्रमाहुः सन्तः कुलोचिताः
+    hi: कुलीन सज्जन कहते हैं कि भले लोगों से सात क़दम में मित्रता हो जाती है
+    en: good people say that with the good, seven steps make a friend
+    source:
+      id: mahabharata
+      where: 3.246.35
+      url: https://github.com/OliverHellwig/sanskrit/blob/master/dcs/data/conllu/files/Mahābhārata/Mahābhārata-0543-MBh, 3, 246-2818.conllu
+  hindi: ''
+  readers: learned
+  tags: [relations]
+  check: checked
+
+- id: dhuri-kirt
+  phrase: धुरि कीर्त्
+  present: धुरि कीर्तयति
+  literal:
+    hi: जुए के अगले सिरे पर नाम लेना
+    en: name at the yoke-pole
+  meaning:
+    hi: सबसे पहले नाम लेना
+    en: to name first among others
+  use:
+    hi: 'जिनमें पहला हो वे षष्ठी बहुवचन में: कवीनां धुरि कीर्तनीयः'
+    en: 'The group goes in the genitive plural: kavīnāṃ dhuri kīrtanīyaḥ'
+  example:
+    sa: अपांसुलानां धुरि कीर्तनीया
+    hi: निर्दोष स्त्रियों में सबसे पहले गिनी जाने योग्य
+    en: to be named first among the spotless
+    source:
+      id: raghuvamsa
+      where: '2.2'
+      url: https://sa.wikisource.org/wiki/रघुवंशम्/द्वितीयः_सर्गः
+  hindi: गिनती में सबसे पहले आना
+  readers: learned
+  tags: [relations, praise]
+  check: checked

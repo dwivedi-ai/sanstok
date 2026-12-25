@@ -1,0 +1,52 @@
+title: {hi: "दैनन्दिनी (डायरी)", en: "Journal page"}
+what:
+  hi: "रोज़ थोड़ा लिखने के लिए। छोटे वाक्य काफ़ी हैं; यही सबसे आसान शुरुआत है।"
+  en: "For writing a little every day. Short sentences are enough; this is the easiest way to begin."
+parts:
+  - id: day
+    title: {hi: "दिन और जगह", en: "Day and place"}
+    what:
+      hi: "तिथि और स्थान पूरा लिखिए। सौ साल बाद पढ़ने वाले को 'आज' और 'यहाँ' से कुछ पता नहीं चलेगा।"
+      en: "Write the date and place in full. In a hundred years, 'today' and 'here' will tell a reader nothing."
+    questions:
+      - {hi: "आज कौन-सा दिन है? आप कहाँ हैं?", en: "What day is it? Where are you?"}
+      - {hi: "मौसम कैसा है? बाहर क्या दिखता या सुनाई देता है?", en: "What is the weather like? What can you see or hear outside?"}
+  - id: event
+    title: {hi: "एक बात", en: "One thing"}
+    what:
+      hi: "दिन भर की पूरी सूची मत बनाइए। एक घटना, एक व्यक्ति या एक विचार चुनिए।"
+      en: "Do not list the whole day. Choose one event, one person or one thought."
+    questions:
+      - {hi: "आज की कौन-सी बात आप भूलना नहीं चाहते?", en: "What from today do you not want to forget?"}
+      - {hi: "वहाँ कौन था? किसने क्या किया? किसने क्या कहा?", en: "Who was there? Who did what? Who said what?"}
+  - id: thought
+    title: {hi: "मन में क्या आया", en: "What you thought"}
+    what:
+      hi: "घटना के बाद अपना मन लिखिए। यही हिस्सा बाद के लोगों को आपसे मिलाता है।"
+      en: "After the event, write your own mind. This is the part through which later people meet you."
+    questions:
+      - {hi: "उस समय आपको कैसा लगा? अब कैसा लगता है?", en: "How did you feel then? How do you feel now?"}
+      - {hi: "क्या इससे आपकी कोई राय बदली?", en: "Did it change your mind about anything?"}
+  - id: close
+    title: {hi: "अंतिम वाक्य", en: "Last sentence"}
+    optional: true
+    what:
+      hi: "एक छोटा वाक्य: कल क्या करना है, या आज से क्या सीखा।"
+      en: "One short sentence: what to do tomorrow, or what today taught you."
+    questions:
+      - {hi: "कल के लिए एक बात क्या है?", en: "What is one thing for tomorrow?"}
+tips:
+  - {hi: "पहले सप्ताह में दिन के तीन वाक्य बहुत हैं।", en: "In the first week, three sentences a day are plenty."}
+  - hi: "नए ज़माने की चीज़ों के नाम लिखें तो एक शब्द में समझा भी दीजिए कि वह चीज़ क्या है।"
+    en: "When you name something modern, add a word or two saying what it is."
+  - {hi: "जीवित लोगों के बारे में लिखा हो तो किसी को देने से पहले सोच लीजिए।", en: "If you wrote about living people, think before you share it."}
+formulas:
+  - part: thought
+    text: "श्लाघ्यः स एव गुणवान् रागद्वेषबहिष्कृता । भूतार्थकथने यस्य स्थेयस्येव सरस्वती ॥"
+    meaning:
+      hi: "वही गुणी प्रशंसा के योग्य है जिसकी वाणी बीती बात कहते समय न्यायाधीश की तरह राग और द्वेष से दूर रहती है।"
+      en: "Only that person of merit deserves praise whose speech, like a judge's, keeps out love and hate when telling what happened."
+    note: {hi: "याद रखने की बात, नकल करने का वाक्य नहीं।", en: "Something to keep in mind, not a line to copy."}
+    source: {id: rajatarangini, where: "1.7"}
+sources:
+  - {id: samagra-itihas-4, where: "p. 2200"}

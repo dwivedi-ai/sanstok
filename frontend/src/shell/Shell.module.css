@@ -1,0 +1,49 @@
+.shell { display: grid; grid-template-columns: var(--side-width) minmax(0, 1fr); min-height: 100dvh; }
+.bare { grid-template-columns: minmax(0, 1fr); --tabs-height: 0rem; }
+.page { display: flex; flex-direction: column; min-width: 0; min-height: 100dvh; }
+.skip { position: fixed; z-index: 70; top: 0.75rem; left: 0.75rem; padding: 0.75rem 1.25rem; border-radius: 0.625rem; background: var(--action); color: var(--on-action); font-weight: 600; transform: translateY(-200%); }
+.skip:focus { transform: none; }
+/* A page that wants the whole window says so with data-bare: writing alone, and the full screen, which has no header either. */
+.shell:has([data-bare]) { grid-template-columns: minmax(0, 1fr); --tabs-height: 0rem; }
+.shell:has([data-bare]) > :is(.side, .tabs) { display: none; }
+.shell:has([data-bare="all"]) { --head-height: 0rem; }
+.shell:has([data-bare="all"]) header:not(main *) { display: none; }
+
+.side { position: sticky; top: 0; display: flex; flex-direction: column; height: 100dvh; overflow-y: auto; scrollbar-width: none; background: var(--side); color: var(--side-ink); box-shadow: inset -2px 0 0 #cb9655b8; }
+.side :focus-visible { outline-color: var(--side-icon); outline-offset: -2px; }
+.brand { display: block; padding: 1.3125rem 0 0 1.6875rem; }
+.brandRule { width: 10.875rem; margin: 0 0 0 1.8125rem; color: var(--side-gold); }
+.group { display: grid; gap: 0.375rem; padding: 0.5rem 1rem 0.9375rem; }
+.group + .group { position: relative; padding-top: 0.875rem; }
+.group + .group::before { content: ""; position: absolute; top: 0; left: 1.875rem; right: 1.875rem; height: 1px; background: #e7b56655; }
+.item { display: flex; align-items: center; gap: 1rem; min-height: 3rem; padding: 0.375rem 0.875rem 0.375rem 1.0625rem; border: 1px solid transparent; border-radius: 0.5rem; font-size: 1.0625rem; line-height: 1.75rem; font-weight: 500; }
+.item > svg:first-child { color: var(--side-icon); }
+.item:hover:not(.active) { background: #ffffff12; }
+.itemName { flex: 1; min-width: 0; }
+.active { border-color: #ffdc91; background: var(--side-active); color: var(--side-active-ink); font-weight: 700; }
+.active > svg:first-child { color: #711922; }
+.itemMark { color: #ad632c; }
+.due { min-width: 1.75rem; padding: 0.125rem 0.375rem; border-radius: 0.8125rem; background: #f7d7a6; color: #6d1923; font-size: 0.875rem; font-weight: 600; line-height: 1.375rem; text-align: center; }
+.peacock { flex-shrink: 0; width: 100%; height: auto; aspect-ratio: 1; margin-top: auto; mask: linear-gradient(transparent, #000 13%); }
+@media (max-height: 820px) { .peacock { display: none; } }
+
+@media (min-width: 900px) and (max-width: 1179px) {
+  .shell { --side-width: 4.75rem; }
+  .brand { padding: 1.3125rem 0 0 1.125rem; width: 3.75rem; overflow: hidden; }
+  .brandRule, .itemName, .peacock, .itemMark { display: none; }
+  .group { padding-inline: 0.75rem; }
+  .group + .group::before { left: 1rem; right: 1rem; }
+  .item { position: relative; justify-content: center; padding: 0.375rem; }
+  .due { position: absolute; top: 0; right: 0; min-width: 1.25rem; padding: 0 0.25rem; font-size: 0.75rem; line-height: 1.25rem; }
+}
+
+.tabs { position: fixed; z-index: 30; inset: auto 0 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); min-height: var(--tabs-height); padding-bottom: env(safe-area-inset-bottom); border-top: 1px solid var(--border); background: var(--paper); }
+.tab { position: relative; display: grid; justify-items: center; align-content: center; gap: 0.25rem; color: var(--secondary); font-size: 0.8125rem; font-weight: 500; line-height: 1.375rem; }
+.tab[aria-current] { color: var(--accent); font-weight: 700; }
+.tab[aria-current]::before { content: ""; position: absolute; top: 0; width: 2.75rem; height: 3px; border-radius: 2px; background: currentColor; }
+.dot { position: absolute; top: 0.75rem; left: calc(50% + 0.5rem); width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+@media (max-width: 899px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .page { padding-bottom: calc(var(--tabs-height) + env(safe-area-inset-bottom)); }
+}
+@media print { .side, .tabs, .skip { display: none; } .shell { display: block; } }

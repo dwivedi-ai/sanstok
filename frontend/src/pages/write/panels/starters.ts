@@ -1,0 +1,9 @@
+/** Words to begin a sentence with, before anything is searched for. Meanings as the dictionary has them. */
+import type { Bi } from "@/api/shapes";
+
+export interface Known { id: string; deva: string; meaning: Bi }
+const known = (id: string, deva: string, hi: string, en: string): Known => ({ id, deva, meaning: { hi, en } });
+export const VERBS = [known("gam.v1", "गम्", "जाना", "to go"), known("paW.v1", "पठ्", "पढ़ना", "to read"), known("KAd.v1", "खाद्", "खाना", "to eat"), known("dfS.v1", "दृश्", "देखना", "to see"), known("liK.v6", "लिख्", "लिखना", "to write"), known("vad.v1", "वद्", "बोलना, कहना", "to speak"), known("as.v2", "अस्", "होना, है", "to be, is"), known("sTA.v1", "स्था", "खड़ा होना, रहना", "to stand, to stay")];
+export const DOERS = [known("asmad.pron", "अस्मद्", "मैं, हम", "I, we"), known("yuzmad.pron", "युष्मद्", "तुम, आप", "you"), known("tad.pron", "तद्", "वह, वे", "he, she, it, they"), known("bAlaka.n", "बालक", "लड़का", "boy"), known("bAlikA.n", "बालिका", "लड़की", "girl"), known("mAtf.n", "मातृ", "माँ", "mother"), known("guru.n", "गुरु", "गुरु, शिक्षक", "teacher"), known("sItA.name", "सीता", "सीता", "Sita")];
+export const THINGS = [known("gfha.n", "गृह", "घर", "house, home"), known("vana.n", "वन", "जंगल, वन", "forest"), known("grAma.n", "ग्राम", "गाँव", "village"), known("nadI.n", "नदी", "नदी", "river"), known("pustaka.n", "पुस्तक", "किताब", "book"), known("Pala.n", "फल", "फल", "fruit"), known("jala.n", "जल", "पानी", "water"), known("mitra.n", "मित्र", "मित्र, दोस्त", "friend")];
+export const ADVERBS = [known("adya.ind", "अद्य", "आज", "today"), known("hyas.ind", "ह्यस्", "कल (बीता हुआ)", "yesterday"), known("SvaH.ind", "श्वस्", "कल (आने वाला)", "tomorrow"), known("prAtar.ind", "प्रातर्", "सवेरे", "in the morning"), known("SIGram.ind", "शीघ्रम्", "जल्दी", "quickly"), known("tatra.ind", "तत्र", "वहाँ", "there"), known("atra.ind", "अत्र", "यहाँ", "here"), known("sadA.ind", "सदा", "हमेशा", "always")];

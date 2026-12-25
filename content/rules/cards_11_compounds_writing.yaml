@@ -1,0 +1,728 @@
+# Rule cards: compounds, writing, numbers and metre.
+# Source: docs/research_notes/How to write correct Sanskrit/05 sections 7 and 8, 01 sections 1 to 6, 08 parts A and B.
+- id: compound.general
+  level: 2
+  title:
+    hi: 'समास: दो शब्द मिलकर एक'
+    en: 'Compounds: two words in one'
+  sutra: समर्थः पदविधिः
+  say:
+    hi: 'संस्कृत में दो या ज़्यादा नाम जुड़कर एक शब्द बन जाते हैं; इसे समास कहते हैं: राजन् (राजा) और पुरुष (आदमी)
+      से राजपुरुषः (राजा का आदमी)। भीतर वाले शब्द की विभक्ति हट जाती है, रूप सिर्फ़ अन्त में बदलता है।'
+    en: 'Sanskrit joins two or more nouns into one word, a compound: rājan, king, and puruṣa, man, give rājapuruṣaḥ,
+      king''s man. The inner word loses its case ending; only the end of the whole word changes.'
+  detail:
+    hi: 'समास ज़रूरी नहीं है: राज्ञः पुरुषः भी उतना ही ठीक है। वही शब्द जुड़ते हैं जिनका आपस में सीधा सम्बन्ध हो।'
+    en: 'You are free not to use one: rājñaḥ puruṣaḥ is just as right. Only words that belong directly together
+      may be joined.'
+  examples:
+    - sa: राजपुरुषः
+      hi: राजा का आदमी
+      en: king's man
+      source: sutrapatha 2.2.8
+  wrong:
+    - sa: राजन्पुरुषः
+      hi: राजा का आदमी (ग़लत)
+      en: king's man (wrong)
+      composed: true
+  sources: [kashika 2.1.1, sutrapatha 2.4.71, sutrapatha 2.1.11, sutrapatha 8.2.7, whitney §1249, speijer §230]
+  see: [compound.tatpurusha, compound.length, sandhi.compound]
+  covers: ["2.1.1", "2.1.11", "2.4.71", "1.2.43", "1.2.46", "2.2.30"]
+
+- id: compound.tatpurusha
+  level: 2
+  title:
+    hi: 'तत्पुरुष: राजा का आदमी'
+    en: 'Tatpuruṣa: the king''s man'
+  sutra: षष्ठी
+  say:
+    hi: 'इसमें दूसरा शब्द मुख्य है और पहला उसके बारे में बताता है: राजा का, गाँव को, चोर से। राजपुरुषः में बात आदमी
+      की है। लिंग दूसरे शब्द का होता है।'
+    en: 'Here the second word is the main one and the first tells about it: of the king, to the village, from a
+      thief. In rājapuruṣaḥ we speak of a man. The gender is that of the second word.'
+  detail:
+    hi: हर जोड़ी नहीं बनती। “सबमें सबसे वीर” जैसी षष्ठी, “पाँचवाँ” जैसे क्रम वाले शब्द, और -तृ, -अक वाले कर्ता के
+      साथ षष्ठी का समास मना है; वहाँ अलग शब्द लिखिए।
+    en: Not every pair is allowed. Do not compound the genitive in “bravest of all”, with ordinals like “fifth”,
+      or with agent words in -tṛ and -aka; write separate words there.
+  examples:
+    - sa: वृकभयम्
+      hi: भेड़िये का डर
+      en: fear of wolves
+      source: kashika 2.1.37
+    - sa: यूपदारु
+      hi: खम्भे की लकड़ी
+      en: wood for a post
+      source: kashika 2.1.36
+  disputed:
+    hi: -तृ और -अक वाली रोक साहित्य में कई बार टूटती है। व्याकरण इसे रोकता है, स्पेयर उदाहरण देते हैं।
+    en: The ban on -tṛ and -aka is often broken in literature. The grammar forbids it; Speijer records examples.
+  sources: [sutrapatha 2.2.8, kashika 2.1.24, kashika 2.1.30, kashika 2.1.32, kashika 2.1.36, kashika 2.1.37, kashika
+      2.1.40, kashika 2.2.10, kashika 2.2.11, kashika 2.2.15, sutrapatha 2.4.26]
+  see: [compound.general, compound.karmadharaya, compound.upapada, "2.2.10"]
+  covers: ["2.2.8", "2.1.24", "2.1.28", "2.1.29", "2.1.30", "2.1.31", "2.1.32", "2.1.33", "2.1.36", "2.1.37", "2.1.38",
+    "2.1.39", "2.1.40", "2.1.41", "2.2.1", "2.2.2", "2.4.26", "2.4.22", "2.4.23", "2.4.29", "2.2.3", "6.3.1", "6.3.2",
+    "6.3.3", "6.3.7", "6.3.8", "6.3.9", "6.3.21", "6.3.23"]
+
+- id: "2.2.10"
+  level: 4
+  title:
+    hi: जहाँ षष्ठी का समास मना है
+    en: Where a genitive must not be compounded
+  sutra: न निर्धारणे
+  say:
+    hi: “मनुष्यों में सबसे वीर” को एक शब्द में नहीं जोड़ते; मनुष्याणां शूरतमः लिखते हैं। “छात्रों में पाँचवाँ”,
+      “राजाओं को मान्य” और “रोटी का पकाने वाला” जैसे जोड़ भी अलग रहते हैं।
+    en: “Bravest of men” is not joined into one word; write manuṣyāṇāṃ śūratamaḥ. “Fifth of the pupils”, “approved
+      by kings” and “cooker of rice” also stay apart.
+  detail:
+    hi: 'कुछ नाम छूट में हैं: याजक, पूजक, अध्यापक, होतृ, भर्तृ (पति)।'
+    en: 'Some words are free of the ban: yājaka, pūjaka, adhyāpaka, hotṛ, bhartṛ (husband).'
+  examples:
+    - sa: मनुष्याणां शूरतमः
+      hi: मनुष्यों में सबसे वीर
+      en: the bravest of men
+      source: kashika 2.2.10
+  sources: [kashika 2.2.10, kashika 2.2.11, kashika 2.2.12, kashika 2.2.14, kashika 2.2.15, kashika 2.2.16, kashika
+      2.2.9, kaumudi 2.2.11]
+  see: [compound.tatpurusha]
+  covers: ["2.2.9", "2.2.11", "2.2.12", "2.2.14", "2.2.15", "2.2.16", "2.2.17", "2.2.13"]
+
+- id: compound.karmadharaya
+  level: 2
+  title:
+    hi: 'कर्मधारय: नीला कमल'
+    en: 'Karmadhāraya: blue lotus'
+  sutra: विशेषणं विशेष्येण बहुलम्
+  say:
+    hi: 'विशेषण और नाम को जोड़ दें तो कर्मधारय: नील और उत्पल से नीलोत्पलम् (नीला कमल)। दोनों एक ही चीज़ की बात करते
+      हैं। महत् (बड़ा) आगे हो तो महा- बनता है: महाराजः।'
+    en: 'Join an adjective and its noun: nīla and utpala give nīlotpalam, blue lotus. Both speak of the same thing.
+      mahat, great, becomes mahā- in front: mahārājaḥ.'
+  examples:
+    - sa: नीलोत्पलम्
+      hi: नीला कमल
+      en: blue lotus
+      source: kashika 2.1.57
+    - sa: महाराजः
+      hi: बड़ा राजा
+      en: great king
+      source: kashika 6.3.46
+  wrong:
+    - sa: महत्राजः
+      hi: बड़ा राजा (ग़लत)
+      en: great king (wrong)
+      composed: true
+  sources: [kashika 2.1.57, kashika 2.1.61, kashika 2.1.55, kashika 2.1.56, kashika 6.3.46, kashika 6.3.42]
+  see: [compound.tatpurusha, compound.bahuvrihi, "5.4.91"]
+  covers: ["2.1.57", "2.1.49", "2.1.55", "2.1.56", "2.1.60", "2.1.61", "2.1.62", "6.3.42", "6.3.46", "6.3.101",
+    "6.3.104", "6.3.105", "6.3.75"]
+
+- id: "5.4.91"
+  level: 4
+  title:
+    hi: 'समास के अन्त में शब्द बदलता है: महाराजः'
+    en: 'The last word changes: mahārājaḥ'
+  sutra: राजाहस्सखिभ्यष्टच्
+  say:
+    hi: समास के अन्त में राजन् की जगह राज, सखि (मित्र) की जगह सख, अहन् (दिन) की जगह अह या अह्न आता है। इसलिए अकेले
+      राज्ञा, पर समास में महाराजेन।
+    en: At the end of a compound rājan becomes rāja, sakhi, friend, becomes sakha, and ahan, day, becomes aha or
+      ahna. So alone it is rājñā, but in the compound mahārājena.
+  examples:
+    - sa: महाराजेन
+      hi: महाराज ने, महाराज से
+      en: by the great king
+      source: kashika 5.4.91
+  wrong:
+    - sa: महाराज्ञा
+      hi: महाराज ने (ग़लत)
+      en: by the great king (wrong)
+      composed: true
+  sources: [kashika 5.4.91, kashika 5.4.87, kashika 5.4.88, kashika 5.4.74, kashika 5.4.92]
+  see: [compound.karmadharaya]
+  covers: ["5.4.69", "5.4.71", "5.4.72", "5.4.74", "5.4.76", "5.4.87", "5.4.88", "5.4.89", "5.4.90", "5.4.92"]
+
+- id: compound.dvigu
+  level: 3
+  title:
+    hi: 'द्विगु: गिनती वाला समास'
+    en: 'Dvigu: a compound with a number'
+  sutra: संख्यापूर्वो द्विगुः
+  say:
+    hi: 'पहला शब्द गिनती का हो और पूरा शब्द एक समूह बताए, तो वह एकवचन में रहता है, अक्सर नपुंसक या -ई वाला स्त्रीलिंग:
+      त्रिभुवनम् (तीनों लोक), पञ्चपूली (पाँच पूलियाँ)।'
+    en: 'When the first word is a number and the whole names a set, it stays singular, either neuter or feminine
+      in -ī: tribhuvanam, the three worlds; pañcapūlī, a set of five bundles.'
+  examples:
+    - sa: त्रिभुवनम्
+      hi: तीनों लोक
+      en: the three worlds
+      source: kashika 2.4.17
+  sources: [sutrapatha 2.1.51, sutrapatha 2.1.52, sutrapatha 2.4.1, kashika 2.4.17]
+  see: [num.agree, compound.general]
+  covers: ["2.1.52", "2.1.51", "2.4.1", "2.4.17"]
+
+- id: compound.bahuvrihi
+  level: 3
+  title:
+    hi: 'बहुव्रीहि: बड़ी आँखों वाला'
+    en: 'Bahuvrīhi: one with large eyes'
+  sutra: अनेकमन्यपदार्थे
+  say:
+    hi: 'इसमें दोनों शब्द मिलकर किसी तीसरे के बारे में बताते हैं: विशालाक्षः (जिसकी आँखें बड़ी हैं)। यह विशेषण है,
+      इसलिए लिंग, वचन और विभक्ति उसी से मिलती है जिसकी बात है।'
+    en: 'Here the two words together describe something else: viśālākṣaḥ, one whose eyes are large. It is an adjective,
+      so it copies the gender, number and case of the one described.'
+  detail:
+    hi: 'पीताम्बरम् कर्मधारय हो तो “पीला कपड़ा”, पर पीताम्बरः बहुव्रीहि: पीले कपड़े वाला। शब्द दो तरह से पढ़ा जा
+      सके, तो अलग शब्द लिखना बेहतर है।'
+    en: pītāmbaram as a karmadhāraya is “yellow cloth”, but pītāmbaraḥ as a bahuvrīhi is “he who wears yellow”.
+      If a word could be read both ways, separate words are better.
+  examples:
+    - sa: विशालाक्षः
+      hi: बड़ी आँखों वाला
+      en: large-eyed
+      source: kashika 5.4.113
+    - sa: प्राप्तोदको ग्रामः
+      hi: जिस गाँव में पानी पहुँच गया
+      en: a village the water has reached
+      source: kashika 2.2.24
+  sources: [kashika 2.2.24, kashika 2.2.35, kashika 2.2.36, kashika 5.4.113, kashika 6.3.34, speijer §222, speijer
+      §224]
+  see: [compound.karmadharaya, agree.adj-noun, "5.4.113"]
+  covers: ["2.2.24", "2.2.25", "2.2.26", "2.2.28", "2.2.35", "2.2.36", "6.3.34", "6.3.35", "6.3.36", "6.3.37", "6.3.38",
+    "6.3.39", "6.3.82"]
+
+- id: "5.4.113"
+  level: 5
+  title:
+    hi: बहुव्रीहि के अन्त में बदलने वाले शब्द
+    en: Words that change at the end of a bahuvrīhi
+  sutra: बहुव्रीहौ सक्थ्यक्ष्णोः स्वाङ्गात् षच्
+  say:
+    hi: अक्षि (आँख) से अक्ष, धर्म से धर्मन्, गन्ध से गन्धि (सुगन्ध वाले शब्द), हृदय से हृद् (सुहृद्, मित्र)। कई
+      शब्दों के बाद -क जुड़ता है।
+    en: akṣi, eye, becomes akṣa; dharma becomes dharman; gandha, smell, becomes gandhi in words like fragrant; hṛdaya,
+      heart, becomes hṛd (suhṛd, friend). Many others take -ka.
+  examples:
+    - sa: सुगन्धिः
+      hi: अच्छी गन्ध वाला
+      en: fragrant
+      source: kashika 5.4.135
+  sources: [kashika 5.4.113, kashika 5.4.122, kashika 5.4.124, kashika 5.4.135, kashika 5.4.150, kashika 5.4.151,
+    kashika 5.4.153, sutrapatha 5.4.154]
+  see: [compound.bahuvrihi]
+  covers: ["5.4.122", "5.4.124", "5.4.135", "5.4.138", "5.4.140", "5.4.141", "5.4.150", "5.4.151", "5.4.152", "5.4.153",
+    "5.4.154"]
+
+- id: compound.dvandva
+  level: 2
+  title:
+    hi: 'द्वन्द्व: राम और लक्ष्मण'
+    en: 'Dvandva: Rama and Lakshmana'
+  sutra: चार्थे द्वन्द्वः
+  say:
+    hi: '“और” से जुड़े नाम एक शब्द बन जाते हैं: रामलक्ष्मणौ (राम और लक्ष्मण)। दो हों तो द्विवचन, ज़्यादा हों तो
+      बहुवचन; लिंग आख़िरी शब्द का। च नहीं लिखते।'
+    en: 'Names joined by “and” become one word: rāmalakṣmaṇau, Rama and Lakshmana. Two take the dual, more the plural;
+      the gender is that of the last word. Do not write ca.'
+  detail:
+    hi: 'समूह माना जाए तो नपुंसक एकवचन: शरीर के अंग और सेना के हिस्से ऐसे ही जुड़ते हैं: पाणिपादम् (हाथ-पैर)। छोटा
+      शब्द और आदर वाला शब्द पहले आता है।'
+    en: 'Taken as one set, it is neuter singular; parts of the body and of an army always are: pāṇipādam, hands
+      and feet. The shorter word and the more honoured one come first.'
+  examples:
+    - sa: मातापितरौ
+      hi: माता और पिता
+      en: mother and father
+      source: kashika 6.3.25
+  sources: [kaumudi 2.2.29, sutrapatha 2.4.2, sutrapatha 2.4.6, sutrapatha 2.4.12, sutrapatha 2.2.32, sutrapatha
+      2.2.33, kashika 2.2.34, kashika 6.3.25]
+  see: [agree.and, compound.general]
+  covers: ["2.2.29", "2.2.32", "2.2.33", "2.2.34", "2.4.2", "2.4.6", "2.4.8", "2.4.9", "2.4.12", "2.4.15", "5.4.106",
+    "6.3.25", "2.4.3", "2.4.4"]
+
+- id: compound.avyayibhava
+  level: 3
+  title:
+    hi: 'अव्ययीभाव: यथाशक्ति'
+    en: 'Avyayībhāva: as far as one can'
+  sutra: अव्ययं विभक्तिसमीपसमृद्धिव्यृद्ध्यर्थाभावात्ययासम्प्रतिशब्दप्रादुर्भावपश्चाद्यथानुपूर्व्ययौगपद्यसादृश्यसम्पत्तिसाकल्यान्तवचनेषु
+  say:
+    hi: 'पहला शब्द अव्यय (न बदलने वाला) हो और पूरा शब्द क्रिया के बारे में बताए: यथाशक्ति (शक्ति के अनुसार), प्रतिदिनम्
+      (हर दिन)। ये शब्द नहीं बदलते।'
+    en: 'The first part is a word that never changes and the whole tells how or when: yathāśakti, as far as one
+      can; pratidinam, every day. These words do not change.'
+  examples:
+    - sa: उपकुम्भम्
+      hi: घड़े के पास
+      en: near the pot
+      source: sutrapatha 2.4.83
+    - sa: यथाशक्ति
+      hi: शक्ति के अनुसार
+      en: as far as one can
+      composed: true
+  sources: [sutrapatha 2.1.6, sutrapatha 1.1.41, kashika 2.4.18, sutrapatha 2.4.83, sutrapatha 2.4.84, whitney §1313,
+    kashika 5.4.107]
+  see: [compound.general]
+  covers: ["2.1.6", "1.1.41", "1.2.47", "2.1.7", "2.1.8", "2.1.12", "2.1.13", "2.1.14", "2.1.18", "2.4.18", "2.4.83",
+    "2.4.84", "5.4.107", "5.4.108", "5.4.109", "6.3.81", "2.1.5", "2.1.9", "2.1.10"]
+
+- id: compound.upapada
+  level: 4
+  title:
+    hi: 'कुम्भकारः: काम करने वाला'
+    en: 'kumbhakāraḥ: one who makes'
+  sutra: उपपदमतिङ्
+  say:
+    hi: 'कुछ शब्द सिर्फ़ समास के अन्त में आते हैं: कुम्भकारः (घड़ा बनाने वाला, कुम्हार)। कारः अकेला “बनाने वाला”
+      नहीं होता।'
+    en: 'Some words live only at the end of a compound: kumbhakāraḥ, pot-maker. kāraḥ does not stand alone for “maker”.'
+  examples:
+    - sa: कुम्भकारः
+      hi: कुम्हार
+      en: potter
+      source: kashika 2.2.19
+  sources: [kashika 2.2.19, sutrapatha 3.1.92, kashika 3.2.1, kashika 3.2.78, kashika 6.3.66]
+  see: [voice.agent-noun, compound.tatpurusha]
+  covers: ["2.2.19", "2.2.18", "3.1.92", "3.2.1", "6.3.66", "6.3.67", "2.2.20", "6.3.14"]
+
+- id: compound.length
+  level: 3
+  title:
+    hi: कितना लम्बा समास लिखें
+    en: How long may a compound be
+  say:
+    hi: साफ़ लिखने के लिए दो शब्द काफ़ी हैं; तीन तभी, जब उनमें से दो पहले से एक जाने-पहचाने शब्द हों। लम्बे समास
+      ग़लत नहीं, पर पढ़ने में कठिन होते हैं।
+    en: For clear writing two words are enough; use three only when two of them already form a well-known word.
+      Long compounds are not wrong, but they are hard to read.
+  detail:
+    hi: 'पहले शब्द का अपना विशेषण हो, तो समास मत बनाइए: “धनी राजा का नौकर” के लिए ऋद्धस्य राज्ञः पुरुषः।'
+    en: 'If the first word has its own adjective, do not compound it: “servant of a rich king” is ṛddhasya rājñaḥ
+      puruṣaḥ.'
+  examples:
+    - sa: ऋद्धस्य राज्ञः पुरुषः
+      hi: धनी राजा का नौकर
+      en: servant of a rich king
+      composed: true
+  wrong:
+    - sa: ऋद्धस्य राजपुरुषः
+      hi: धनी राजा का नौकर (ग़लत)
+      en: servant of a rich king (wrong)
+      source: balamanorama 2.1.1
+  sources: [balamanorama 2.1.1, kashika 2.1.1, speijer §220, speijer §224, speijer §231, whitney §1246, whitney
+      §1316, apte §356]
+  see: [compound.general, compound.bahuvrihi]
+
+- id: script.letters
+  level: 1
+  title:
+    hi: 'अक्षर: हिन्दी जैसे, थोड़े अलग'
+    en: 'The letters: like Hindi, with a few differences'
+  say:
+    hi: संस्कृत की लिपि हिन्दी वाली ही है। पर नुक़्ते वाले अक्षर (क़, ज़, ड़, ढ़) संस्कृत में नहीं होते। ड़ की जगह
+      ड लिखते हैं।
+    en: Sanskrit uses the same script as Hindi. It has no letters with a dot below, such as those for q, z and the
+      flapped r.
+  detail:
+    hi: स्वर अ, आ, इ, ई, उ, ऊ, ऋ, ॠ, ऌ, ए, ऐ, ओ, औ हैं; व्यंजन क् से ह् तक तैंतीस। ऌ बहुत कम आता है।
+    en: The vowels are a, ā, i, ī, u, ū, ṛ, ṝ, ḷ, e, ai, o, au; there are thirty-three consonants from k to h. ḷ
+      is very rare.
+  examples:
+    - sa: कमलम्
+      hi: कमल
+      en: lotus
+      composed: true
+  sources: [unicode, whitney §5, whitney §10, macdonell §4]
+  see: [script.halanta, script.final-a, script.visarga]
+  covers: ["1.2.27", "8.4.68"]
+
+- id: script.final-a
+  level: 1
+  title:
+    hi: 'अन्त का अ पूरा बोलिए: राम'
+    en: 'Say the final a: rāma'
+  say:
+    hi: 'हिन्दी में “राम” बोलते समय अन्त का अ छूट जाता है। संस्कृत में नहीं छूटता: राम यानी “रा-म-अ”। अन्त का अ
+      न हो, तो नीचे हलन्त लगता है: रामम्।'
+    en: 'In Hindi the last a of rām is not spoken. In Sanskrit it is: rāma has two full syllables. If a consonant
+      ends the word without a, a stroke below shows it: rāmam.'
+  examples:
+    - sa: राम
+      hi: हे राम (अन्त का अ पूरा बोलिए)
+      en: O Rama (say the final a)
+      composed: true
+  sources: [unicode, whitney §10, macdonell §9]
+  see: [script.halanta, script.letters, case.1]
+
+- id: script.halanta
+  level: 1
+  title:
+    hi: 'हलन्त: व्यंजन पर शब्द ख़त्म'
+    en: 'Halanta: when a word ends in a consonant'
+  say:
+    hi: 'व्यंजन के बाद अ न हो, तो उसके नीचे एक तिरछी लकीर (हलन्त) लगती है: रामम् में म्। संस्कृत के बहुत से शब्द
+      ऐसे ही ख़त्म होते हैं; हलन्त छोड़ दें तो शब्द बदल जाता है: भवेत् “वह हो”, पर भवेत “तुम सब हो”।'
+    en: 'When no a follows a consonant, a small slanting stroke (halanta) goes below it: the m of rāmam. Many Sanskrit
+      words end this way, and leaving the stroke out makes another word: bhavet, he may be, but bhaveta, you all
+      may be.'
+  examples:
+    - sa: सः भवेत्
+      hi: वह हो।
+      en: He may be.
+      composed: true
+  wrong:
+    - sa: सः भवेत
+      hi: वह हो (ग़लत)
+      en: he may be (wrong)
+      composed: true
+  sources: [unicode, whitney §11, macdonell §9, sutrapatha 3.3.161]
+  see: [script.final-a, sandhi.gap, tense.vidhilin]
+
+- id: script.visarga
+  level: 1
+  title:
+    hi: 'विसर्ग (ः): अन्त की हल्की ह'
+    en: 'Visarga (ḥ): a light h at the end'
+  say:
+    hi: 'शब्द के अन्त के दो बिन्दु विसर्ग हैं: रामः। बोलने में हल्की “ह” निकलती है, जैसे “रामह”। बहुत से प्रथमा
+      एकवचन इसी से बनते हैं, इसलिए इसे छोड़िए मत।'
+    en: 'The two dots at the end of a word are the visarga: rāmaḥ. It sounds like a light h, almost rāmaha. Many
+      nominative singulars end in it, so do not leave it out.'
+  detail:
+    hi: कीबोर्ड का कोलन (:) मत लिखिए; विसर्ग का अपना अक्षर है। आगे के शब्द से मिलकर विसर्ग बदल जाता है।
+    en: Do not type a colon (:); the visarga has its own character. Before the next word it often changes.
+  examples:
+    - sa: रामः
+      hi: राम
+      en: Rama
+      composed: true
+  wrong:
+    - sa: राम गच्छति
+      hi: राम जाता है (ग़लत)
+      en: Rama goes (wrong)
+      composed: true
+  sources: [unicode, whitney §67, whitney §16, macdonell §9]
+  see: ["8.3.15", sandhi.when, script.letters]
+
+- id: script.anusvara
+  level: 1
+  title:
+    hi: 'अनुस्वार (ं): कब बिन्दु, कब म्'
+    en: 'Anusvāra (ṃ): the dot or m'
+  say:
+    hi: 'वाक्य के अन्त में और स्वर के पहले म् लिखिए: फलम् अत्ति। व्यंजन के पहले शब्द के अन्त का म् बिन्दु बन जाता
+      है: फलं खादामि।'
+    en: 'At the end of a sentence and before a vowel write m: phalam atti. Before a consonant a final m becomes
+      the dot: phalaṃ khādāmi.'
+  detail:
+    hi: 'शब्द के भीतर वर्ग का अपना नाक वाला अक्षर लिखिए: अङ्कित (“अंकित” नहीं), कम्पित। “अंकित” हर जगह मिलता है,
+      पर व्याकरण इसे अशुद्ध मानता है। श, ष, स, ह के पहले बिन्दु ही आता है: सिंह।'
+    en: 'Inside a word write the nasal of the following letter''s row: aṅkita, kampita. The dot there is common
+      in print, but the grammar calls it wrong. Before ś, ṣ, s, h the dot stays: siṃha.'
+  examples:
+    - sa: फलं खादामि
+      hi: मैं फल खाता हूँ।
+      en: I eat a fruit.
+      composed: true
+    - sa: फलम् अत्ति
+      hi: वह फल खाता है।
+      en: He eats a fruit.
+      composed: true
+  wrong:
+    - sa: अहं
+      hi: मैं (वाक्य के अन्त में)
+      en: I (at the end of a sentence)
+      source: macdonell §10
+  disputed:
+    hi: वाक्य के अन्त में “अहं” लिखना कुछ किताबों में मिलता है। मैकडॉनल इसे ग़लत कहते हैं; मैक्स म्यूलर बताते हैं
+      कि कुछ पुराने वैयाकरण इसकी छूट देते हैं।
+    en: Some books print a dot at the end of a sentence. Macdonell calls that wrong; Max Müller reports that some
+      old grammarians allow it.
+  sources: [kashika 8.3.23, kashika 8.3.24, kashika 8.4.58, kashika 8.4.59, macdonell §10, whitney §73, max_muller
+      §78]
+  see: ["8.3.23", "8.4.58", "8.4.59", script.halanta]
+
+- id: script.avagraha
+  level: 2
+  title:
+    hi: 'ऽ: छिपा हुआ अ'
+    en: 'ऽ: a swallowed a'
+  say:
+    hi: 'ए या ओ पर ख़त्म शब्द के बाद अ आए, तो वह अ नहीं बोला जाता और उसकी जगह ऽ लिखते हैं: सः अपि से सो ऽपि (वह
+      भी)। हिन्दी में भी लम्बा खींचने के लिए ऽ आता है, पर यहाँ काम अलग है।'
+    en: 'When a word ends in e or o and the next begins with a, that a is not spoken, and the sign ऽ takes its place:
+      saḥ api becomes so ''pi, he too.'
+  examples:
+    - sa: सो ऽपि
+      hi: वह भी
+      en: he too
+      composed: true
+  sources: [kashika 6.1.109, whitney §16, whitney §135]
+  see: ["6.1.109", sandhi.gap]
+
+- id: script.danda
+  level: 1
+  title:
+    hi: वाक्य के अन्त में । और श्लोक के अन्त में ॥
+    en: । at the end of a sentence, ॥ at the end of a verse
+  say:
+    hi: गद्य में वाक्य के अन्त में एक खड़ी लकीर (।) आती है। श्लोक की आधी पंक्ति के बाद ।, पूरे श्लोक के बाद ॥। अल्पविराम
+      और प्रश्न-चिह्न आजकल चलते हैं, पर ज़रूरी नहीं।
+    en: A single bar (।) ends a sentence in prose. In verse, । ends the first half and ॥ the whole verse. Commas
+      and question marks are used today but not needed.
+  examples:
+    - sa: रामः गच्छति।
+      hi: राम जाता है।
+      en: Rama goes.
+      composed: true
+  sources: [macdonell §9, whitney §16, unicode]
+  see: [script.letters, metre.shloka]
+
+- id: script.spaces
+  level: 2
+  title:
+    hi: जगह कहाँ छोड़ें
+    en: Where to leave a space
+  say:
+    hi: 'शब्द मिलाकर लिखते समय जगह वहीं छूटती है जहाँ पहला शब्द स्वर, बिन्दु या विसर्ग पर ख़त्म हो: रामो गच्छति।
+      व्यंजन पर ख़त्म हो तो अगले शब्द से जोड़ दीजिए: रामश्च (राम और), वनमस्ति। समास हमेशा एक साथ लिखा जाता है।'
+    en: 'When you write words joined, leave a space only where the first word ends in a vowel, the dot or visarga:
+      rāmo gacchati. If it ends in a consonant, join it to the next word: rāmaśca, vanamasti. Compounds are always
+      written solid.'
+  detail:
+    hi: 'सीखने के लिए हर शब्द अलग और बिना सन्धि के लिखना भी ठीक है: रामः च।'
+    en: 'While learning you may write every word apart and without sandhi: rāmaḥ ca.'
+  examples:
+    - sa: रामश्च
+      hi: राम और
+      en: and Rama
+      composed: true
+  wrong:
+    - sa: राज पुरुषः
+      hi: राजा का आदमी (ग़लत)
+      en: king's man (wrong)
+      composed: true
+  sources: [whitney §9, macdonell §16]
+  see: [sandhi.gap, compound.general, sandhi.when]
+
+- id: script.doubling
+  level: 3
+  title:
+    hi: 'तत्त्व, सत्त्व: दो त'
+    en: 'tattva, sattva: two t''s'
+  say:
+    hi: 'तत्त्व (सच, तत्त्व), सत्त्व, महत्त्व, दत्त्वा (देकर) में दो त् होते हैं; हिन्दी में अक्सर एक लिखते हैं।
+      र के बाद अक्षर दोहराना ज़रूरी नहीं: कर्म, अर्थ।'
+    en: 'tattva, truth, sattva, mahattva, dattvā, having given, have two t''s; Hindi often writes one. After r there
+      is no need to double a letter: karma, artha.'
+  examples:
+    - sa: तत्त्वम्
+      hi: सच, असली बात
+      en: truth
+      composed: true
+  wrong:
+    - sa: तत्वम्
+      hi: सच (ग़लत)
+      en: truth (wrong)
+      source: whitney §232
+  sources: [whitney §232, whitney §228, kashika 8.4.46]
+  see: ["8.4.46", script.letters]
+
+- id: script.digits
+  level: 2
+  title:
+    hi: अंक
+    en: Digits
+  say:
+    hi: 'संस्कृत में ० से ९ तक के अंक लिखे जाते हैं, और दाएँ से बाएँ इकाई, दहाई, सैकड़ा: २५ यानी पच्चीस। हिन्दी
+      जैसा ही।'
+    en: 'Sanskrit has the digits ० to ९, used exactly as in English: २५ is twenty-five.'
+  examples:
+    - sa: "२५"
+      hi: पच्चीस
+      en: twenty-five
+      composed: true
+  sources: [whitney §17, unicode]
+  see: [num.build, script.danda]
+
+- id: script.foreign
+  level: 3
+  title:
+    hi: अंग्रेज़ी के नाम कैसे लिखें
+    en: How to write foreign names
+  say:
+    hi: 'विदेशी नाम को जैसा सुनाई दे वैसा लिखिए। व्यंजन पर ख़त्म हो तो अन्त में -अ जोड़कर राम की तरह चलाइए: लिङ्कनः।
+      या साथ में कोई संस्कृत शब्द जोड़िए: लन्दननगरम् (लन्दन शहर), लन्दननगरे (लन्दन में)।'
+    en: 'Write a foreign name as it sounds. If it ends in a consonant, add -a and decline it like rāma: liṅkanaḥ,
+      Lincoln. Or put a Sanskrit word after it: landananagaram, London city; landananagare, in London.'
+  detail:
+    hi: यह सिर्फ़ नामों के लिए है। कॉलेज, टेबल जैसे अंग्रेज़ी के साधारण शब्दों में संस्कृत की विभक्ति मत लगाइए;
+      उनके लिए संस्कृत शब्द चुनिए।
+    en: This is for names only. Do not put Sanskrit endings on ordinary English words such as college or table;
+      choose a Sanskrit word instead.
+  examples:
+    - sa: लन्दननगरे
+      hi: लन्दन में
+      en: in London
+      composed: true
+  sources: [csu p. 66, csu pp. 74–75]
+  see: [script.letters, num.date]
+
+- id: num.agree
+  level: 2
+  title:
+    hi: तीन लड़के, तीन लड़कियाँ, तीन फल
+    en: Three boys, three girls, three fruits
+  say:
+    hi: 'एक (एक) से चतुर् (चार) तक लिंग बदलता है: त्रयः बालकाः, तिस्रः बालिकाः, त्रीणि फलानि। पञ्चन् (पाँच) से नवदशन्
+      (उन्नीस) तक एक ही रूप, और हमेशा बहुवचन।'
+    en: 'From eka, one, to catur, four, the gender changes: trayaḥ bālakāḥ, tisraḥ bālikāḥ, trīṇi phalāni. From
+      pañcan, five, to navadaśan, nineteen, there is one form, always plural.'
+  detail:
+    hi: 'बीस से आगे संख्या ख़ुद एकवचन का नाम है: विंशतिः बालकाः या विंशतिः बालकानाम् (बीस लड़के); शतं गवाम् (सौ
+      गायें)।'
+    en: 'From twenty on the number is a singular noun: viṃśatiḥ bālakāḥ or viṃśatiḥ bālakānām, twenty boys; śataṃ
+      gavām, a hundred cows.'
+  examples:
+    - sa: चतस्रः बालिकाः
+      hi: चार लड़कियाँ
+      en: four girls
+      composed: true
+    - sa: पञ्च फलानि
+      hi: पाँच फल
+      en: five fruits
+      composed: true
+  wrong:
+    - sa: विंशतयः बालकाः
+      hi: बीस लड़के (ग़लत)
+      en: twenty boys (wrong)
+      composed: true
+  sources: [kale §164, kale §166, kale §167, whitney §486, macdonell §106, sutrapatha 7.2.99]
+  see: [agree.numeral, num.build, agree.dual]
+  covers: ["7.2.99", "7.2.100", "7.1.21", "7.1.22", "7.1.53", "7.1.55", "7.2.84", "4.1.10"]
+
+- id: num.build
+  level: 3
+  title:
+    hi: '१०५, २५६: बड़ी संख्या कैसे कहें'
+    en: '105, 256: saying larger numbers'
+  say:
+    hi: 'इकाई पहले और दहाई बाद में: एक-विंशति (इक्कीस)। सौ से आगे अधिक (से ज़्यादा) लगाइए: पञ्चाधिकं शतम् (एक सौ
+      पाँच)।'
+    en: 'The unit comes before the ten: eka-viṃśati, twenty-one. Above a hundred use adhika, more by: pañcādhikaṃ
+      śatam, a hundred and five.'
+  detail:
+    hi: '१२, २२, ३२ में द्वा-; १३ में त्रयो-: द्वादश, त्रयोदश। च से भी कह सकते हैं: शतं पञ्च च।'
+    en: '12, 22 and 32 take dvā-, and 13 trayo-: dvādaśa, trayodaśa. You can also use ca: śataṃ pañca ca.'
+  examples:
+    - sa: पञ्चाधिकं शतम्
+      hi: एक सौ पाँच
+      en: a hundred and five
+      source: whitney §478
+    - sa: त्रयोदश
+      hi: तेरह
+      en: thirteen
+      composed: true
+  wrong:
+    - sa: त्रिदश
+      hi: तेरह (ग़लत)
+      en: thirteen (wrong)
+      composed: true
+  sources: [kale §159, kale §161, whitney §478, whitney §476, sutrapatha 6.3.47, sutrapatha 6.3.48, sutrapatha 6.3.49]
+  see: [num.agree, num.ordinal, num.date]
+  covers: ["6.3.47", "6.3.48", "6.3.49", "6.3.76", "5.2.45", "5.2.46", "7.3.17", "5.4.73"]
+
+- id: num.ordinal
+  level: 3
+  title:
+    hi: पहला, दूसरा, तीसरा
+    en: First, second, third
+  sutra: तस्य पूरणे डट्
+  say:
+    hi: 'प्रथम, द्वितीय, तृतीय, चतुर्थ, पञ्चम, षष्ठ, सप्तम, अष्टम, नवम, दशम: ये दसों याद कीजिए। ग्यारहवाँ एकादश,
+      बीसवाँ विंश या विंशतितम, सौवाँ शततम।'
+    en: 'Learn the first ten by heart: prathama, dvitīya, tṛtīya, caturtha, pañcama, ṣaṣṭha, saptama, aṣṭama, navama,
+      daśama. Eleventh is ekādaśa, twentieth viṃśa or viṃśatitama, hundredth śatatama.'
+  detail:
+    hi: 'स्त्रीलिंग में प्रथमा, द्वितीया, तृतीया, बाक़ी में -ई: चतुर्थी।'
+    en: 'Feminine: prathamā, dvitīyā, tṛtīyā, the rest in -ī: caturthī.'
+  examples:
+    - sa: तृतीयः दिवसः
+      hi: तीसरा दिन
+      en: the third day
+      composed: true
+  sources: [kale §163, macdonell §107, whitney §487, sutrapatha 5.2.54, sutrapatha 5.2.55, sutrapatha 5.2.49, sutrapatha
+      5.2.56, sutrapatha 5.2.57, sutrapatha 5.2.58]
+  see: [num.build, num.date, num.agree]
+  covers: ["5.2.48", "5.2.49", "5.2.51", "5.2.54", "5.2.55", "5.2.56", "5.2.57", "5.2.58", "5.2.50", "5.2.52", "5.2.53",
+    "5.3.48", "5.3.49", "5.3.50"]
+
+- id: num.date
+  level: 4
+  title:
+    hi: १५ अगस्त को, सन् १९४७ में
+    en: On 15 August, in 1947
+  say:
+    hi: 'तारीख़ में महीना षष्ठी में और दिन सप्तमी में: “अगस्तमासस्य पञ्चदशे दिनाङ्के” (पन्द्रह अगस्त को)। साल के
+      लिए तमे वर्षे: १९४७ तमे वर्षे। घड़ी का समय वादने से: दशवादने (दस बजे)।'
+    en: 'In a date the month is genitive and the day locative: “agastamāsasya pañcadaśe dināṅke”, on 15 August.
+      For the year use tame varṣe: 1947 tame varṣe. Clock time uses vādane: daśavādane, at ten o''clock.'
+  detail:
+    hi: '“सवा” के लिए सपाद-, “साढ़े” के लिए सार्ध-, “पौने” के लिए पादोन-: सार्धनववादने (साढ़े नौ बजे)। ये आज के
+      लिखने का ढंग है, पुराने ग्रन्थों का नहीं।'
+    en: 'Quarter past is sapāda-, half past sārdha-, quarter to pādona-: sārdhanavavādane, at half past nine. This
+      is today''s usage, not that of old books.'
+  examples:
+    - sa: सार्धनववादने
+      hi: साढ़े नौ बजे
+      en: at half past nine
+      composed: true
+  sources: [sa_wikipedia, air_news, cbse, kashika 2.3.64]
+  see: [num.ordinal, num.build, case.time]
+  covers: ["4.2.21", "4.2.22", "4.2.3", "5.1.81", "5.1.88", "5.1.89"]
+
+- id: metre.weight
+  level: 3
+  title:
+    hi: लघु और गुरु
+    en: Light and heavy syllables
+  say:
+    hi: 'छन्द में हर अक्षर हल्का (लघु) या भारी (गुरु) होता है। लम्बा स्वर भारी है: रा। छोटा स्वर भी भारी हो जाता
+      है अगर उसके बाद बिन्दु, विसर्ग या दो व्यंजन हों: तं, तः, तस्य का त।'
+    en: 'In verse every syllable is light or heavy. A long vowel is heavy: rā. A short vowel is heavy too if the
+      dot, visarga or two consonants follow: taṃ, taḥ, the ta of tasya.'
+  detail:
+    hi: गिनती सन्धि के बाद और शब्दों की सीमा के पार होती है। पंक्ति का आख़िरी अक्षर दोनों में गिना जा सकता है।
+    en: Count after sandhi and across word breaks. The last syllable of a line may count as either.
+  examples:
+    - sa: तस्य
+      hi: उसका (त गुरु, स्य लघु)
+      en: his (ta heavy, sya light)
+      composed: true
+  sources: [sutrapatha 1.4.10, sutrapatha 1.4.11, sutrapatha 1.4.12, whitney §79, apte App. I, kale App.]
+  see: [metre.shloka]
+  covers: ["1.4.10", "1.4.11", "1.4.12"]
+
+- id: metre.shloka
+  level: 3
+  title:
+    hi: 'श्लोक: आठ-आठ अक्षर की चार पंक्तियाँ'
+    en: 'The śloka: four lines of eight syllables'
+  say:
+    hi: श्लोक में चार हिस्से होते हैं, हर हिस्से में आठ अक्षर। पाँचवाँ अक्षर हल्का और छठा भारी होता है। सातवाँ पहले
+      और तीसरे हिस्से में भारी, दूसरे और चौथे में हल्का।
+    en: A śloka has four quarters of eight syllables. The fifth is light and the sixth heavy. The seventh is heavy
+      in quarters one and three and light in two and four.
+  detail:
+    hi: पुराने कवि पहले-तीसरे हिस्से में कुछ और ढंग भी लेते हैं (विपुला)। शुरू में साधारण ढंग ही लिखिए।
+    en: Old poets also use other patterns in quarters one and three, called vipulā. Begin with the plain pattern.
+  examples:
+    - sa: धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः
+      hi: धर्म के क्षेत्र कुरुक्षेत्र में लड़ने की इच्छा से इकट्ठे हुए
+      en: gathered on the field of dharma, on Kurukshetra, wanting to fight
+      source: dcs Bhagavadgita 1.1
+  sources: [apte App. I, macdonell App. II, kale App.]
+  see: [metre.weight, script.danda]

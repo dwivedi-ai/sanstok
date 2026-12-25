@@ -1,0 +1,173 @@
+id: B10
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **गच्छति** = जाता है, **आगच्छति** = आता है। आगे जुड़ने वाले छोटे टुकड़े को **उपसर्गः** = उपसर्ग कहते हैं। वह धातु का अर्थ मोड़ देता है।
+
+        उपसर्ग लगते ही "करके" का रूप बदल जाता है: **-त्वा** नहीं, **-य**।
+
+        | बिना उपसर्ग | उपसर्ग के साथ |
+        |---|---|
+        | **गत्वा** = जाकर | **आगत्य** = आकर |
+        | **नीत्वा** = ले जाकर | **आनीय** = लाकर |
+        | **स्थित्वा** = ठहरकर | **उत्थाय** = उठकर |
+        | **स्मृत्वा** = याद करके | **विस्मृत्य** = भूलकर |
+
+        धातु छोटे स्वर पर समाप्त हो तो बीच में त भी आता है: **विस्मृत्य**। **आगत्य** में भी यही त है।
+
+        अर्थ और शर्त वही हैं: करने वाला एक, रूप कभी नहीं बदलता।
+      en: |
+        **गच्छति** = goes, **आगच्छति** = comes. The small piece added in front is called a prefix, **उपसर्गः** = prefix. It bends the meaning of the root.
+
+        As soon as there is a prefix, "having done" changes its form: not **-त्वा** but **-य**.
+
+        | Without a prefix | With a prefix |
+        |---|---|
+        | **गत्वा** = having gone | **आगत्य** = having come |
+        | **नीत्वा** = having led | **आनीय** = having brought |
+        | **स्थित्वा** = having stood | **उत्थाय** = having got up |
+        | **स्मृत्वा** = having remembered | **विस्मृत्य** = having forgotten |
+
+        If the root ends in a short vowel, a t comes in as well: **विस्मृत्य**. **आगत्य** has the same t.
+
+        The meaning and the condition are as before: one doer, and the form never changes.
+  - kind: explain
+    text:
+      hi: |
+        ### रोज़ काम आने वाले रूप
+
+        | वर्तमान | करके | |
+        |---|---|---|
+        | **उपविशति** | **उपविश्य** | बैठकर |
+        | **प्रविशति** | **प्रविश्य** | भीतर जाकर |
+        | **प्रक्षालयति** | **प्रक्षाल्य** | धोकर |
+        | **निर्गच्छति** | **निर्गत्य** | निकलकर (**निर्गतः** = निकला) |
+        | **प्रणमति** = प्रणाम करता है | **प्रणम्य** | प्रणाम करके |
+        | **परित्यजति** = पूरी तरह छोड़ता है | **परित्यज्य** | छोड़कर |
+        | **अनुभवति** = अनुभव करता है | **अनुभूय** | अनुभव करके |
+        | **विचिन्तयति** = विचार करता है | **विचिन्त्य** | सोच-विचारकर |
+
+        दो रूप अलग से याद रखिए। वे हर पुस्तक में मिलते हैं:
+
+        - **आदाय** = लेकर: **पुस्तकम् आदाय गच्छति** = पुस्तक लेकर जाता है
+        - **विहाय** = छोड़कर: **सर्वं विहाय** = सब कुछ छोड़कर (**सर्वम्** = सब कुछ)
+      en: |
+        ### Forms for every day
+
+        | Present | Having done | |
+        |---|---|---|
+        | **उपविशति** | **उपविश्य** | having sat down |
+        | **प्रविशति** | **प्रविश्य** | having entered |
+        | **प्रक्षालयति** | **प्रक्षाल्य** | having washed |
+        | **निर्गच्छति** | **निर्गत्य** | having gone out (**निर्गतः** = went out) |
+        | **प्रणमति** = bows to | **प्रणम्य** | having bowed |
+        | **परित्यजति** = gives up altogether | **परित्यज्य** | having given up |
+        | **अनुभवति** = experiences | **अनुभूय** | having experienced |
+        | **विचिन्तयति** = considers | **विचिन्त्य** | having thought it over |
+
+        Learn two forms by themselves. You will meet them in every book:
+
+        - **आदाय** = having taken, with: **पुस्तकम् आदाय गच्छति** = goes, taking the book along
+        - **विहाय** = having left: **सर्वं विहाय** = leaving everything (**सर्वम्** = everything)
+  - {kind: example, example: {text: "छात्रः गृहम् आगत्य मुखं प्रक्षाल्य भोजनं खादति।", meaning: {hi: "छात्र घर आकर, मुँह धोकर भोजन खाता है।", en: "The student comes home, washes his face and eats."}, composed: true}}
+  - {kind: example, example: {text: "गुरुं प्रणम्य सः उपविष्टः।", meaning: {hi: "गुरु को प्रणाम करके वह बैठा। (**गुरुम्** = गुरु को, **उपविष्टः** = बैठा)", en: "Having bowed to the guru, he sat down. (**गुरुम्** = the guru, **उपविष्टः** = sat down)"}, composed: true}}
+  - {kind: example, example: {text: "विचिन्त्य वद।", meaning: {hi: "सोच-विचारकर बोलो।", en: "Think before you speak."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B10-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**आगत्य**|आकर · having come", "**आदाय**|लेकर · having taken", "**उत्थाय**|उठकर · having got up", "**विहाय**|छोड़कर · having left", "**प्रणम्य**|प्रणाम करके · having bowed"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"आगमन\", \"उत्थान\", \"प्रणाम\" में इनकी झलक है।", en: "You can hear three of them in the Hindi words “आगमन”, “उत्थान” and “प्रणाम”."}]
+      skills: [krt.ya, "word:vi-hA.v3", "word:A-dA.v3"]
+  - kind: exercise
+    exercise:
+      id: B10-2
+      kind: choose
+      prompt: {hi: "\"घर आकर\" के लिए सही रूप चुनिए।", en: "Choose the right form for \"having come home\"."}
+      options: ["**गृहम् आनीय**", "**गृहम् आगत्य**", "**गृहं गत्वा**"]
+      answers: ["1"]
+      hints: [{hi: "आना है, जाना है या लाना है?", en: "Is it coming, going or bringing?"}]
+      skills: [krt.ya, verb.prefix]
+  - kind: exercise
+    exercise:
+      id: B10-3
+      kind: type_form
+      prompt: {hi: "\"बैठकर\" लिखिए।", en: "Write \"having sat down\"."}
+      show: "उपविशति"
+      answers: ["उपविश्य"]
+      hints: [{hi: "**-ति** और उससे पहले का अ हटाइए, फिर **-य** जोड़िए।", en: "Drop **-ति** and the a before it, then add **-य**."}]
+      skills: [krt.ya, "word:upa-viS.v6"]
+  - kind: exercise
+    exercise:
+      id: B10-4
+      kind: type_form
+      prompt: {hi: "\"निकलकर\" लिखिए।", en: "Write \"having gone out\"."}
+      show: "निर्गच्छति"
+      answers: ["निर्गत्य", "निर्गम्य"]
+      hints: [{hi: "**आगच्छति** से जो बना, वही ढंग।", en: "Do as with **आगच्छति**."}]
+      explain: {hi: "**गम्** से दोनों बनते हैं: **निर्गत्य** और **निर्गम्य**, **आगत्य** और **आगम्य**।", en: "The root **गम्** allows both: **निर्गत्य** and **निर्गम्य**, **आगत्य** and **आगम्य**."}
+      skills: [krt.ya, "word:nis-gam.v1"]
+  - kind: exercise
+    exercise:
+      id: B10-5
+      kind: fix
+      prompt: {hi: "उपसर्ग है, पर अंत बिना उपसर्ग वाला है। सुधारिए: वह पुस्तक लाकर पढ़ता है।", en: "There is a prefix, but the ending is the one for a bare root. Repair: He fetches the book and reads."}
+      show: "सः पुस्तकम् आनीत्वा पठति।"
+      answers: ["सः पुस्तकम्_आनीय पठति"]
+      hints: [{hi: "**-त्वा** और उपसर्ग साथ नहीं रहते।", en: "**-त्वा** and a prefix do not go together."}]
+      skills: [krt.ya, "word:A-nI.v1"]
+  - kind: exercise
+    exercise:
+      id: B10-6
+      kind: fill
+      prompt: {hi: "सैनिक घोड़े को छोड़कर वन में गया।", en: "Leaving his horse, the soldier went into the forest."}
+      show: "सैनिकः अश्वं ___ वनं गतः।"
+      answers: ["विहाय", "परित्यज्य", "त्यक्त्वा"]
+      hints: [{hi: "छोटा वाला रूप, जिसे अलग से याद करने को कहा था।", en: "One of the two forms you were asked to learn by themselves."}]
+      skills: ["word:vi-hA.v3", krt.ya]
+  - kind: exercise
+    exercise:
+      id: B10-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: प्रातः उठकर वह गुरु को प्रणाम करता है।", en: "Build the sentence: Getting up in the morning, he bows to the guru."}
+      options: ["नमति", "गुरुम्", "सः", "उत्थाय", "प्रातः"]
+      answers: ["प्रातः_उत्थाय सः गुरुं नमति"]
+      hints: [{hi: "पहला काम समय के साथ आगे।", en: "The first action, with its time, goes in front."}]
+      skills: [krt.ya, "word:ud-sTA.v1"]
+  - kind: exercise
+    exercise:
+      id: B10-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "धनं परित्यज्य सः ज्ञानं प्राप्तवान्।"
+      answers: ["hi:धन छोड़कर उसने ज्ञान पाया", "hi:धन त्यागकर उसने ज्ञान प्राप्त किया", "en:Having given up wealth, he gained knowledge", "en:He gave up his wealth and gained knowledge"]
+      hints: [{hi: "पहले छोड़ा, फिर पाया।", en: "First he gave something up, then he got something."}]
+      skills: [krt.ya, "word:pari-tyaj.v1", krt.tavat]
+  - kind: exercise
+    exercise:
+      id: B10-9
+      kind: to_sanskrit
+      prompt: {hi: "यहाँ बैठकर पत्र लिखो। (मित्र से)", en: "Sit here and write the letter. (to a friend)"}
+      answers: ["अत्र_उपविश्य पत्रं लिख"]
+      hints: [{hi: "पहला काम **-य** से, दूसरा आज्ञा में।", en: "The first action with **-य**, the second as a request."}]
+      skills: [krt.ya, tense.lot.2.s]
+  - kind: exercise
+    exercise:
+      id: B10-10
+      kind: to_sanskrit
+      prompt: {hi: "फल लेकर लड़की बगीचे से निकली।", en: "Taking the fruit, the girl went out of the garden."}
+      answers: ["(फलम्/फलानि)_(आदाय/गृहीत्वा/नीत्वा) (बालिका/बाला/कन्या) उद्यानात् (निर्गता/निर्गतवती)"]
+      hints: [{hi: "\"लेकर\" अलग से याद किया था। \"बगीचे से\": वह पीछे छूट रहा है।", en: "\"Taking\" is one of the two special forms. The garden is being left behind."}]
+      skills: ["word:A-dA.v3", case.5.s, krt.ta-motion]
+  - kind: write
+    text:
+      hi: "घर लौटने का दृश्य: दरवाज़े से भीतर आने से लेकर सोने तक।"
+      en: "Coming home: from stepping through the door to falling asleep."
+    exercise:
+      id: B10-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **-य** वाले चार रूप और **-त्वा** वाले दो रूप आएँ।", en: "Write six sentences with four forms in **-य** and two in **-त्वा**."}
+      skills: [krt.ya, krt.tva, verb.prefix]

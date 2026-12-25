@@ -1,0 +1,180 @@
+id: B12
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अब तक के स्त्रीलिंग शब्द आ पर समाप्त होते थे। दूसरा बड़ा परिवार ई का है: **नदी** = नदी, **भगिनी** = बहन, **पत्नी** = पत्नी। हिन्दी में ये शब्द ऐसे ही हैं; संस्कृत में इनके रूप सीखने हैं।
+
+        | हिन्दी | **नदी** | **माला** से तुलना |
+        |---|---|---|
+        | कर्ता | **नदी** | **माला** |
+        | नदी को | **नदीम्** | **मालाम्** |
+        | नदी से (साधन), के साथ | **नद्या** | **मालया** |
+        | नदी के लिए | **नद्यै** | **मालायै** |
+        | नदी से (अलग), नदी का | **नद्याः** | **मालायाः** |
+        | नदी में | **नद्याम्** | **मालायाम्** |
+        | हे नदी | **नदि** | **माले** |
+
+        अंत वही हैं: **-ऐ**, **-आः**, **-आम्**। केवल ई स्वर से पहले य् बन जाती है: नदी + आः = **नद्याः**।
+      en: |
+        Until now your feminine words ended in ā. The second large family ends in ī: **नदी** = river, **भगिनी** = sister, **पत्नी** = wife. Hindi has the same words; what you need are their Sanskrit forms.
+
+        | Meaning | **नदी** | Compare **माला** |
+        |---|---|---|
+        | subject | **नदी** | **माला** |
+        | object | **नदीम्** | **मालाम्** |
+        | by, with | **नद्या** | **मालया** |
+        | for, to | **नद्यै** | **मालायै** |
+        | from, of | **नद्याः** | **मालायाः** |
+        | in | **नद्याम्** | **मालायाम्** |
+        | O river | **नदि** | **माले** |
+
+        The endings are the same: **-ऐ**, **-आः**, **-आम्**. Only the ī turns into y before a vowel: nadī + āḥ = **नद्याः**.
+  - kind: explain
+    text:
+      hi: |
+        ### कई और दो
+
+        | हिन्दी | कई |
+        |---|---|
+        | नदियाँ | **नद्यः** |
+        | नदियों को | **नदीः** |
+        | नदियों से, के साथ | **नदीभिः** |
+        | नदियों के लिए, से | **नदीभ्यः** |
+        | नदियों का | **नदीनाम्** |
+        | नदियों में | **नदीषु** |
+
+        दो नदियाँ: **नद्यौ**।
+
+        **नद्यः** (कर्ता) और **नदीः** (कर्म) अलग हैं। **मालाः** में दोनों एक थे, इसलिए यहाँ ध्यान रखिए।
+
+        ### परिवार के और शब्द
+
+        - **जननी** = माँ, **नारी** = स्त्री, **देवी** = देवी
+        - **पृथिवी** = पृथ्वी, **लेखनी** = कलम
+        - **तीरम्** = किनारा, **वहति** = बहता है; ढोता है
+
+        विशेषण भी ई ले सकते हैं: **सुन्दरः**, पर **सुन्दरी कथा**। **गतवती** और **भवती** भी इसी परिवार के हैं: **भवत्याः गृहम्** = आपका (स्त्री का) घर।
+      en: |
+        ### Several, and two
+
+        | Meaning | Several |
+        |---|---|
+        | rivers (subject) | **नद्यः** |
+        | rivers (object) | **नदीः** |
+        | by, with rivers | **नदीभिः** |
+        | for, from rivers | **नदीभ्यः** |
+        | of rivers | **नदीनाम्** |
+        | in rivers | **नदीषु** |
+
+        Two rivers: **नद्यौ**.
+
+        **नद्यः** (subject) and **नदीः** (object) differ. With **मालाः** they were the same, so take care here.
+
+        ### More words of this family
+
+        - **जननी** = mother, **नारी** = woman, **देवी** = goddess
+        - **पृथिवी** = earth, **लेखनी** = pen
+        - **तीरम्** = bank, shore, **वहति** = flows; carries
+
+        Adjectives may take ī too: **सुन्दरः**, but **सुन्दरी कथा**. **गतवती** and **भवती** belong here as well: **भवत्याः गृहम्** = your house (to a woman).
+  - {kind: example, example: {text: "नद्याः तीरे वृक्षाः सन्ति।", meaning: {hi: "नदी के किनारे पेड़ हैं।", en: "There are trees on the bank of the river."}, composed: true}}
+  - {kind: example, example: {text: "मम भगिन्यै मोदकाः रोचन्ते।", meaning: {hi: "मेरी बहन को लड्डू अच्छे लगते हैं।", en: "My sister likes laddus."}, composed: true}}
+  - {kind: example, example: {text: "भारते विशालाः नद्यः वहन्ति।", meaning: {hi: "भारत में विशाल नदियाँ बहती हैं।", en: "Great rivers flow in India."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B12-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**नद्याम्**|नदी में · in the river", "**नदीम्**|नदी को · the river (object)", "**नद्याः**|नदी का · of the river", "**नद्यः**|नदियाँ · rivers", "**नदीनाम्**|नदियों का · of rivers"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**मालायाम्**, **मालाम्**, **मालायाः** के अंत सुनिए।", en: "Listen for the endings of **मालायाम्**, **मालाम्**, **मालायाः**."}]
+      skills: [stem.ii-f]
+  - kind: exercise
+    exercise:
+      id: B12-2
+      kind: type_form
+      prompt: {hi: "\"बहन के साथ\" में पहला शब्द लिखिए (**सह** से पहले)।", en: "Write the word that stands before **सह** in \"with my sister\"."}
+      show: "भगिनी"
+      answers: ["भगिन्या"]
+      hints: [{hi: "ई की जगह य्, फिर एक लंबा स्वर।", en: "y in place of ī, then one long vowel."}]
+      skills: [stem.ii-f, govern.saha]
+  - kind: exercise
+    exercise:
+      id: B12-3
+      kind: type_form
+      prompt: {hi: "\"स्त्रियाँ\" (कर्ता, कई) लिखिए।", en: "Write \"women\" as the subject."}
+      show: "नारी"
+      answers: ["नार्यः"]
+      hints: [{hi: "**नद्यः** के ढंग पर।", en: "Made like **नद्यः**."}]
+      skills: [stem.ii-f, "word:nArI.n"]
+  - kind: exercise
+    exercise:
+      id: B12-4
+      kind: fill
+      prompt: {hi: "माँ को प्रणाम।", en: "Homage to the mother."}
+      show: "___ नमः।"
+      answers: ["जनन्यै", "मात्रे"]
+      hints: [{hi: "**शिवाय नमः** वाली विभक्ति, ई वाले शब्द में।", en: "The case of **शिवाय नमः**, in a word ending in ī."}]
+      skills: [stem.ii-f, govern.namas]
+  - kind: exercise
+    exercise:
+      id: B12-5
+      kind: fix
+      prompt: {hi: "दूसरे परिवार का अंत ज्यों का त्यों लगा दिया गया। सुधारिए: नदी में पानी है।", en: "The wrong pattern was followed. Repair: There is water in the river."}
+      show: "नदीयां जलम् अस्ति।"
+      answers: ["नद्यां जलम् अस्ति"]
+      hints: [{hi: "स्वर से पहले ई नहीं टिकती।", en: "ī does not survive before a vowel."}]
+      skills: [stem.ii-f, "word:nadI.n"]
+  - kind: exercise
+    exercise:
+      id: B12-6
+      kind: choose
+      prompt: {hi: "\"मोहन नदियों को देखता है\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"Mohana looks at the rivers\"."}
+      options: ["**मोहनः नद्यः पश्यति**", "**मोहनः नदीः पश्यति**", "**मोहनः नदीं पश्यति**"]
+      answers: ["1"]
+      hints: [{hi: "नदियाँ कई हैं और देखी जा रही हैं।", en: "The rivers are several, and they are being looked at."}]
+      skills: [stem.ii-f, case.2.p]
+  - kind: exercise
+    exercise:
+      id: B12-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मैं कलम से बहन को पत्र लिखता/लिखती हूँ।", en: "Build the sentence: I write a letter to my sister with a pen."}
+      options: ["लिखामि", "पत्रम्", "भगिन्यै", "लेखन्या", "अहम्"]
+      answers: ["अहं लेखन्या भगिन्यै पत्रं लिखामि"]
+      hints: [{hi: "एक साधन है, एक पाने वाली।", en: "One is a tool, the other the receiver."}]
+      skills: [stem.ii-f, case.3.s, case.4.s]
+  - kind: exercise
+    exercise:
+      id: B12-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "रामस्य पत्नी नद्याः जलम् आनीय भोजनं पक्तुम् आरभते।"
+      answers: ["hi:राम की पत्नी नदी से पानी लाकर भोजन पकाना शुरू करती है", "hi:राम की पत्नी नदी का पानी लाकर खाना पकाना आरंभ करती है", "en:Rama's wife brings water from the river and begins to cook the meal", "en:Having brought water from the river, Rama's wife begins to cook"]
+      hints: [{hi: "**पक्तुम्** = पकाना। **नद्याः** \"नदी से\" भी हो सकता है और \"नदी का\" भी।", en: "**पक्तुम्** = to cook. **नद्याः** can be \"from the river\" or \"of the river\"."}]
+      skills: [stem.ii-f, krt.ya, krt.tum]
+  - kind: exercise
+    exercise:
+      id: B12-9
+      kind: to_sanskrit
+      prompt: {hi: "मेरी बहन नगर में रहती है।", en: "My sister lives in the city."}
+      answers: ["मम_भगिनी (नगरे/नगर्यां) (वसति/निवसति)"]
+      hints: [{hi: "बहन कर्ता है। कर्ता के रूप में ई के बाद कुछ नहीं लगता।", en: "The sister is the subject, and as subject she adds nothing after ī."}]
+      skills: [stem.ii-f, "word:BaginI.n", case.7.s]
+  - kind: exercise
+    exercise:
+      id: B12-10
+      kind: to_sanskrit
+      prompt: {hi: "स्त्रियाँ नदी से पानी लाईं।", en: "The women brought water from the river."}
+      answers: ["(नारीभिः/महिलाभिः) नद्याः जलम् आनीतम्", "(नार्यः/महिलाः) नद्याः जलम् आनीतवत्यः"]
+      hints: [{hi: "\"से\" यहाँ अलग होने वाला है। हिन्दी में \"ने\" नहीं है, पर संस्कृत में \"उनके द्वारा\" कह सकते हैं।", en: "The river is the point of departure. You may say \"by the women it was brought\"."}]
+      skills: [stem.ii-f, case.5.s, krt.ta]
+  - kind: write
+    text:
+      hi: "आपके पास कौन-सी नदी, झील या समुद्र है? वहाँ किसके साथ गए, क्या देखा?"
+      en: "Which river, lake or sea is near you? With whom did you go there, and what did you see?"
+    exercise:
+      id: B12-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **नदी** या किसी और ई वाले शब्द के चार अलग रूप आएँ।", en: "Write six sentences with four different forms of **नदी** or another word in ī."}
+      skills: [stem.ii-f, krt.ta-motion]

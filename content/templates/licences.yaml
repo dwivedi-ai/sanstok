@@ -1,0 +1,36 @@
+# The program shows these and never picks one. Facts from https://creativecommons.org/faq/
+- id: "CC BY-SA 4.0"
+  name: {hi: "नाम रखें, इसी लाइसेंस में बाँटें", en: "Keep my name, share alike"}
+  allows:
+    hi: "कोई भी इसकी नकल कर सकता है, इसे छाप, बेच, बदल और अनुवाद कर सकता है। उसे आपका नाम देना होगा और अपने नए रूप को भी इसी लाइसेंस में देना होगा।"
+    en: "Anyone may copy, print, sell, change and translate it. They must keep your name and give their new version the same licence."
+  url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  good_for_lasting: true
+- id: "CC BY 4.0"
+  name: {hi: "केवल नाम रखें", en: "Keep my name"}
+  allows:
+    hi: "कोई भी इसकी नकल कर सकता है, इसे छाप, बेच, बदल और अनुवाद कर सकता है। उसे बस आपका नाम देना होगा।"
+    en: "Anyone may copy, print, sell, change and translate it. They only have to keep your name."
+  url: "https://creativecommons.org/licenses/by/4.0/"
+  good_for_lasting: true
+- id: "CC0 1.0"
+  name: {hi: "सबके लिए पूरी तरह मुक्त", en: "Free of all conditions"}
+  allows:
+    hi: "कोई भी इसके साथ कुछ भी कर सकता है। उसे आपका नाम देना भी ज़रूरी नहीं।"
+    en: "Anyone may do anything with it. They do not even have to name you."
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  good_for_lasting: true
+- id: "CC BY-NC-SA 4.0"
+  name: {hi: "नाम रखें, बेचें नहीं", en: "Keep my name, do not sell"}
+  allows:
+    hi: "लोग इसे बाँट और बदल सकते हैं, पर बेच नहीं सकते। इससे छोटे प्रकाशक भी इसे दोबारा नहीं छाप पाते।"
+    en: "People may share and change it but not sell it. This can also stop a small press from reprinting it."
+  url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  good_for_lasting: false
+- id: "CC BY-ND 4.0"
+  name: {hi: "नाम रखें, बदलें नहीं", en: "Keep my name, do not change"}
+  allows:
+    hi: "लोग इसे जैसा है वैसा ही बाँट सकते हैं। अनुवाद, टीका या संक्षेप बाँटने की अनुमति नहीं मिलती, जबकि पुरानी रचनाएँ इन्हीं से बची हैं।"
+    en: "People may share it only as it is. They may not share a translation, commentary or shortened version, and those are what kept old works alive."
+  url: "https://creativecommons.org/licenses/by-nd/4.0/"
+  good_for_lasting: false

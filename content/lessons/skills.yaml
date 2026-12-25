@@ -1,0 +1,203 @@
+# Everything a learner can get better at. Exercises name these ids; the progress page shows the titles.
+# Besides these there is one skill per word: "word:<entry id>", for example word:gam.v1.
+skills:
+  script.final-a: {hi: "शब्द के अंत का अ बोलना", en: "speaking the final a"}
+  script.visarga: {hi: "विसर्ग ः", en: "the sign ः (visarga)"}
+  script.anusvara: {hi: "अंत का म् और ं", en: "final m and ं"}
+  script.natva: {hi: "न का ण बनना", en: "when n becomes ṇ"}
+  script.punctuation: {hi: "दण्ड और दूसरे चिह्न", en: "daṇḍa and other marks"}
+  tense.lat.1.s: {hi: "मैं: -आमि", en: "I: -āmi"}
+  tense.lat.2.s: {hi: "तू: -सि", en: "you, one person: -si"}
+  tense.lat.3.s: {hi: "वह: -ति", en: "he, she, it: -ti"}
+  tense.lat.1.d: {hi: "हम दो: -आवः", en: "we two: -āvaḥ"}
+  tense.lat.2.d: {hi: "तुम दो: -थः", en: "you two: -thaḥ"}
+  tense.lat.3.d: {hi: "वे दो: -तः", en: "the two of them: -taḥ"}
+  tense.lat.1.p: {hi: "हम: -आमः", en: "we: -āmaḥ"}
+  tense.lat.2.p: {hi: "तुम सब: -थ", en: "you all: -tha"}
+  tense.lat.3.p: {hi: "वे: -न्ति", en: "they: -nti"}
+  tense.lot.2.s: {hi: "आज्ञा: तुम जाओ", en: "command: go"}
+  tense.lot.3.s: {hi: "आज्ञा: आप जाइए, वह जाए", en: "command: please go, let him go"}
+  tense.lot.3.p: {hi: "आज्ञा: आप सब जाइए, वे जाएँ", en: "command to many"}
+  tense.lot: {hi: "आज्ञा और प्रार्थना (लोट्)", en: "commands and requests"}
+  tense.lrt: {hi: "भविष्य (लृट्)", en: "the future"}
+  tense.lan: {hi: "कहानी का भूतकाल (लङ्)", en: "the storytelling past"}
+  tense.vidhilin: {hi: "चाहिए, हो सकता है (विधिलिङ्)", en: "should, may, would"}
+  tense.lit: {hi: "लिट् लकार: उवाच, बभूव", en: "the perfect of old books"}
+  tense.lun: {hi: "लुङ् लकार", en: "the aorist"}
+  tense.lut: {hi: "लुट् लकार", en: "the second future"}
+  tense.lrn: {hi: "ऐसा होता तो (लृङ्)", en: "the unreal condition"}
+  tense.ashirlin: {hi: "आशीर्वाद (आशीर्लिङ्)", en: "the blessing form"}
+  case.1.s: {hi: "कर्ता, एक", en: "the doer, one"}
+  case.1.d: {hi: "कर्ता, दो", en: "the doer, two"}
+  case.1.p: {hi: "कर्ता, बहुत", en: "the doer, many"}
+  case.2.s: {hi: "कर्म, एक", en: "the object, one"}
+  case.2.d: {hi: "कर्म, दो", en: "the object, two"}
+  case.2.p: {hi: "कर्म, बहुत", en: "the object, many"}
+  case.3.s: {hi: "साधन और साथ, एक", en: "with, by: one"}
+  case.3.d: {hi: "साधन और साथ, दो", en: "with, by: two"}
+  case.3.p: {hi: "साधन और साथ, बहुत", en: "with, by: many"}
+  case.4.s: {hi: "के लिए, एक", en: "for, to: one"}
+  case.4.d: {hi: "के लिए, दो", en: "for, to: two"}
+  case.4.p: {hi: "के लिए, बहुत", en: "for, to: many"}
+  case.5.s: {hi: "अलग होने वाला से, एक", en: "from: one"}
+  case.5.d: {hi: "अलग होने वाला से, दो", en: "from: two"}
+  case.5.p: {hi: "अलग होने वाला से, बहुत", en: "from: many"}
+  case.6.s: {hi: "का, के, की: एक", en: "of: one"}
+  case.6.d: {hi: "का, के, की: दो", en: "of: two"}
+  case.6.p: {hi: "का, के, की: बहुत", en: "of: many"}
+  case.6.objective: {hi: "क्रिया से बनी संज्ञा के साथ षष्ठी", en: "the genitive with action nouns"}
+  case.7.s: {hi: "में, पर: एक", en: "in, on, at: one"}
+  case.7.d: {hi: "में, पर: दो", en: "in, on, at: two"}
+  case.7.p: {hi: "में, पर: बहुत", en: "in, on, among: many"}
+  case.8.s: {hi: "पुकारना, एक को", en: "calling one person"}
+  case.8.p: {hi: "पुकारना, बहुतों को", en: "calling many"}
+  stem.a-m: {hi: "बालकः जैसे शब्द", en: "words like bālakaḥ"}
+  stem.a-n: {hi: "फलम् जैसे शब्द", en: "words like phalam"}
+  stem.aa-f: {hi: "लता जैसे शब्द", en: "words like latā"}
+  stem.ii-f: {hi: "नदी जैसे शब्द", en: "words like nadī"}
+  stem.i-m: {hi: "अग्निः जैसे शब्द", en: "words like agniḥ"}
+  stem.i-f: {hi: "मतिः जैसे शब्द", en: "words like matiḥ"}
+  stem.u-m: {hi: "गुरुः जैसे शब्द", en: "words like guruḥ"}
+  stem.u-f: {hi: "धेनुः जैसे शब्द", en: "words like dhenuḥ"}
+  stem.u-n: {hi: "वस्तु जैसे शब्द", en: "words like vastu"}
+  stem.f: {hi: "पिता, माता, कर्ता", en: "pitā, mātā, kartā"}
+  stem.an: {hi: "राजा, आत्मा, नाम", en: "rājā, ātmā, nāma"}
+  stem.in: {hi: "मन्त्री, विद्यार्थी", en: "mantrī, vidyārthī"}
+  stem.vat: {hi: "भवान्, बुद्धिमान्, महान्", en: "bhavān, buddhimān, mahān"}
+  stem.vas: {hi: "विद्वान्", en: "vidvān"}
+  stem.as: {hi: "मनः, यशः", en: "manaḥ, yaśaḥ"}
+  stem.is-us: {hi: "आयुः, चक्षुः, धनुः", en: "āyuḥ, cakṣuḥ, dhanuḥ"}
+  stem.consonant: {hi: "वाक्, विद्युत्, दिक्", en: "vāk, vidyut, dik"}
+  stem.irregular: {hi: "सखा, पतिः, स्त्री, गौः, पन्थाः", en: "sakhā, patiḥ, strī, gauḥ, panthāḥ"}
+  pron.asmad: {hi: "मैं, हम के सब रूप", en: "all forms of I, we"}
+  pron.yuzmad: {hi: "तू, तुम के सब रूप", en: "all forms of you"}
+  pron.tad: {hi: "वह, यह के सब रूप", en: "all forms of he, she, it, that, this"}
+  pron.kim: {hi: "कौन, क्या के सब रूप", en: "all forms of who, what"}
+  pron.yad: {hi: "जो के सब रूप", en: "all forms of the relative \"who, which\""}
+  pron.idam: {hi: "इदम् और अदस्", en: "idam and adas"}
+  pron.sarva: {hi: "सर्व, अन्य, एक जैसे शब्द", en: "sarva, anya, eka and their kind"}
+  pron.indefinite: {hi: "कोई, कुछ, कभी", en: "someone, something, ever"}
+  agree.verb: {hi: "क्रिया का कर्ता से मेल", en: "the verb agrees with the doer"}
+  agree.adj: {hi: "विशेषण का मेल", en: "the adjective agrees with its noun"}
+  agree.ta: {hi: "भूतकाल के शब्द का मेल", en: "agreement of the past participle"}
+  agree.mixed: {hi: "मिले-जुले कर्ता का मेल", en: "agreement with mixed subjects"}
+  use.bhavat: {hi: "भवान् के साथ वह वाली क्रिया", en: "bhavān with a \"he\" verb"}
+  use.have: {hi: "मेरे पास है", en: "\"I have\""}
+  number.fixed: {hi: "सदा बहुवचन वाले शब्द", en: "words that are always plural"}
+  govern.gam: {hi: "जाने के लक्ष्य की विभक्ति", en: "the case of the goal of going"}
+  govern.pracC: {hi: "जिससे पूछते हैं उसकी विभक्ति", en: "the case of the person asked"}
+  govern.saha: {hi: "सह के साथ तृतीया", en: "the instrumental with saha"}
+  govern.dA: {hi: "जिसे देते हैं उसकी विभक्ति", en: "the case of the person given to"}
+  govern.namas: {hi: "नमः के साथ चतुर्थी", en: "the dative with namaḥ"}
+  govern.ruc: {hi: "जिसे अच्छा लगता है उसकी विभक्ति", en: "the case of the person pleased"}
+  govern.kruD: {hi: "जिस पर क्रोध है उसकी विभक्ति", en: "the case of the person one is angry with"}
+  govern.words: {hi: "विना, प्रति, अलम् की विभक्ति", en: "the case after vinā, prati, alam"}
+  krt.ta: {hi: "-त वाला भूतकाल", en: "the past in -ta"}
+  krt.ta-motion: {hi: "गतः, सुप्तः: कर्ता से मेल", en: "gataḥ, suptaḥ: agreeing with the doer"}
+  krt.tavat: {hi: "-तवान् वाला भूतकाल", en: "the past in -tavān"}
+  krt.tva: {hi: "करके: -त्वा", en: "having done: -tvā"}
+  krt.ya: {hi: "करके, उपसर्ग के साथ: -य", en: "having done, after a prefix: -ya"}
+  krt.tum: {hi: "करने के लिए: -तुम्", en: "to do: -tum"}
+  krt.tavya: {hi: "करना चाहिए: -तव्य", en: "must be done: -tavya"}
+  krt.aniya: {hi: "करने योग्य: -अनीय", en: "worthy of being done: -anīya"}
+  krt.ya-gerundive: {hi: "करने योग्य: -य", en: "to be done: -ya"}
+  krt.at: {hi: "करते हुए: -अत्", en: "while doing: -at"}
+  krt.ana: {hi: "करते हुए: -मान", en: "while doing: -māna"}
+  krt.ya-passive: {hi: "किया जाता हुआ: -यमान", en: "being done: -yamāna"}
+  krt.nouns: {hi: "क्रिया से बनी संज्ञाएँ", en: "nouns made from verbs"}
+  verb.atmanepada: {hi: "-ते वाली क्रियाएँ", en: "verbs in -te"}
+  verb.kf: {hi: "करोति के रूप", en: "the forms of karoti"}
+  verb.prefix: {hi: "उपसर्ग", en: "prefixes"}
+  verb.pada-shift: {hi: "उपसर्ग से पद बदलना", en: "prefixes that change the voice"}
+  verb.gana2: {hi: "दूसरा गण: अस्ति, याति", en: "class 2: asti, yāti"}
+  verb.gana3: {hi: "तीसरा गण: ददाति", en: "class 3: dadāti"}
+  verb.gana5: {hi: "पाँचवाँ गण: शृणोति, शक्नोति", en: "class 5: śṛṇoti, śaknoti"}
+  verb.gana7: {hi: "सातवाँ गण: भुङ्क्ते", en: "class 7: bhuṅkte"}
+  verb.gana8: {hi: "आठवाँ गण: तनोति, करोति", en: "class 8: tanoti, karoti"}
+  verb.gana9: {hi: "नौवाँ गण: जानाति", en: "class 9: jānāti"}
+  verb.gana10: {hi: "दसवाँ गण: चिन्तयति", en: "class 10: cintayati"}
+  verb.causative: {hi: "करवाना: कारयति", en: "making someone do: kārayati"}
+  verb.desiderative: {hi: "करने की इच्छा: जिज्ञासा", en: "wishing to do: jijñāsā"}
+  verb.intensive: {hi: "बार-बार करना", en: "doing again and again"}
+  voice.passive: {hi: "कर्मवाच्य", en: "the passive"}
+  voice.impersonal: {hi: "भाववाच्य", en: "the impersonal"}
+  syntax.negation: {hi: "न और निषेध", en: "negation"}
+  syntax.copula: {hi: "है को कब छोड़ना", en: "when to leave out \"is\""}
+  syntax.exist: {hi: "है, हैं: अस्ति, सन्ति", en: "there is, there are"}
+  syntax.question: {hi: "प्रश्न", en: "questions"}
+  syntax.particles: {hi: "च, अपि, एव और दूसरे छोटे शब्द", en: "ca, api, eva and other small words"}
+  syntax.order: {hi: "शब्द-क्रम और ज़ोर", en: "word order and emphasis"}
+  syntax.sma: {hi: "करता था: स्म", en: "used to: sma"}
+  syntax.pairs: {hi: "जब–तब, यदि–तो", en: "when, where, if"}
+  syntax.relative: {hi: "जो … वह", en: "who, which"}
+  syntax.iti: {hi: "इति: कही और सोची बात", en: "iti: speech and thought"}
+  syntax.cause: {hi: "क्योंकि, इसलिए", en: "because, therefore"}
+  syntax.purpose: {hi: "ताकि", en: "so that"}
+  syntax.result: {hi: "इतना कि", en: "so much that"}
+  syntax.concession: {hi: "यद्यपि … फिर भी", en: "although"}
+  syntax.condition: {hi: "शर्त के तीन प्रकार", en: "three kinds of condition"}
+  syntax.prohibition: {hi: "मत करो", en: "do not"}
+  syntax.absolute: {hi: "सति सप्तमी", en: "the locative absolute"}
+  syntax.likeness: {hi: "इव, यथा … तथा", en: "like, as … so"}
+  syntax.linking: {hi: "वाक्यों को जोड़ना", en: "linking sentences"}
+  degree.comparative: {hi: "उससे अधिक", en: "more than"}
+  degree.superlative: {hi: "सबसे अधिक", en: "most of all"}
+  num.1-10: {hi: "एक से दस", en: "one to ten"}
+  num.11-100: {hi: "ग्यारह से सौ", en: "eleven to a hundred"}
+  num.ordinal: {hi: "पहला, दूसरा", en: "first, second"}
+  time.clock: {hi: "घड़ी का समय", en: "clock time"}
+  time.date: {hi: "तारीख और वर्ष", en: "dates and years"}
+  time.age: {hi: "उम्र", en: "age"}
+  sandhi.read.visarga: {hi: "जुड़ा विसर्ग पढ़ना", en: "reading joined visarga"}
+  sandhi.read.vowel: {hi: "जुड़े स्वर पढ़ना", en: "reading joined vowels"}
+  sandhi.read.consonant: {hi: "जुड़े व्यंजन पढ़ना", en: "reading joined consonants"}
+  sandhi.write.visarga: {hi: "विसर्ग जोड़ना", en: "joining visarga"}
+  sandhi.write.vowel: {hi: "स्वर जोड़ना", en: "joining vowels"}
+  sandhi.write.consonant: {hi: "व्यंजन जोड़ना", en: "joining consonants"}
+  sandhi.when: {hi: "कहाँ जोड़ें, कहाँ नहीं", en: "where to join and where not"}
+  compound.tatpurusha: {hi: "राजपुत्रः: तत्पुरुष", en: "king's son: tatpuruṣa"}
+  compound.karmadharaya: {hi: "नीलकमलम्: कर्मधारय", en: "blue lotus: karmadhāraya"}
+  compound.dvandva: {hi: "रामलक्ष्मणौ: द्वन्द्व", en: "Rāma and Lakṣmaṇa: dvandva"}
+  compound.bahuvrihi: {hi: "पीताम्बरः: बहुव्रीहि", en: "he of the yellow robe: bahuvrīhi"}
+  compound.avyayibhava: {hi: "यथाशक्ति: अव्ययीभाव", en: "as far as one can: avyayībhāva"}
+  compound.upapada: {hi: "कुम्भकारः: उपपद", en: "potter: compounds ending in a verb"}
+  compound.choice: {hi: "समास या अलग शब्द", en: "compound or separate words"}
+  derive.taddhita: {hi: "-त्व, -ता, -इक, -ईय", en: "-tva, -tā, -ika, -īya"}
+  derive.cvi: {hi: "सफ़ेद करना, अपना बनाना: -ई + कृ", en: "making something so: -ī + kṛ"}
+  vocab.modern: {hi: "आज की चीज़ों के नाम", en: "names of modern things"}
+  vocab.names: {hi: "विदेशी नाम", en: "foreign names"}
+  hindi.gender: {hi: "हिन्दी से अलग लिंग", en: "genders that differ from Hindi"}
+  hindi.ne: {hi: "ने और तृतीया", en: "Hindi ने and the instrumental"}
+  hindi.ko: {hi: "को: कर्म या पाने वाला", en: "Hindi को: object or receiver"}
+  hindi.se: {hi: "से के दो अर्थ", en: "the two meanings of Hindi से"}
+  hindi.postpositions: {hi: "को, से, में का नक्शा", en: "the map of Hindi postpositions"}
+  hindi.karna: {hi: "करना छोड़कर सटीक क्रिया", en: "an exact verb instead of \"do\""}
+  hindi.friends: {hi: "वही शब्द, दूसरा अर्थ", en: "same word, another meaning"}
+  hindi.idiom: {hi: "हिन्दी-ढंग के वाक्य", en: "Hindi habits in Sanskrit"}
+  write.day: {hi: "अपना दिन लिखना", en: "writing about your day"}
+  write.letter: {hi: "पत्र", en: "letters"}
+  write.story: {hi: "कहानी", en: "stories"}
+  write.explain: {hi: "समझाने वाला लेख", en: "explaining"}
+  write.essay: {hi: "निबंध", en: "essays"}
+  write.speech: {hi: "भाषण", en: "speeches"}
+  write.quote: {hi: "उद्धरण", en: "quotation"}
+  write.memoir: {hi: "संस्मरण", en: "memoir"}
+  write.verse: {hi: "श्लोक रचना", en: "composing verse"}
+  read.verse: {hi: "श्लोक का अन्वय", en: "the prose order of a verse"}
+  write.revise: {hi: "सुधारना", en: "revising"}
+  write.finish: {hi: "रचना पूरी करके रखना", en: "finishing and preserving"}
+  style.clarity: {hi: "स्पष्टता", en: "clarity"}
+  style.faults: {hi: "दोष पहचानना", en: "recognising faults"}
+  style.force: {hi: "बल", en: "force"}
+  style.rhythm: {hi: "गद्य की लय", en: "rhythm of prose"}
+  style.rasa: {hi: "भाव जगाना", en: "raising a feeling"}
+  style.dhvani: {hi: "अनकही बात", en: "suggestion"}
+  style.aucitya: {hi: "औचित्य", en: "fitness"}
+  style.imitation: {hi: "एक आचार्य का अनुकरण", en: "following one master"}
+  figure.simile: {hi: "उपमा", en: "simile"}
+  figure.metaphor: {hi: "रूपक", en: "metaphor"}
+  figure.argument: {hi: "तर्क के अलंकार", en: "figures that argue"}
+  figure.sound: {hi: "अनुप्रास", en: "alliteration"}
+  metre.weight: {hi: "लघु और गुरु", en: "light and heavy syllables"}
+  metre.anustubh: {hi: "अनुष्टुभ्", en: "anuṣṭubh"}
+  metre.others: {hi: "दूसरे छन्द", en: "other metres"}

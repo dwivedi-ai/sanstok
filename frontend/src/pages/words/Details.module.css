@@ -1,0 +1,23 @@
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 0.75rem; }
+.word { min-width: 0; font-weight: 700; line-height: 4.25rem; overflow-wrap: anywhere; }
+.meaning { margin-top: 0.5rem; font-size: 1.25rem; font-weight: 600; line-height: 2rem; overflow-wrap: anywhere; }
+.plain { color: var(--secondary); }
+.note { color: var(--secondary); font-size: 0.9375rem; line-height: 1.625rem; }
+.note [lang="sa"] { color: var(--ink); }
+.own { justify-self: start; }
+.formsHead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 0.75rem; }
+.others > .more { justify-self: start; }
+.more { min-height: 2.75rem; color: var(--accent); font-size: 0.9375rem; font-weight: 600; }
+.more:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+.splits { display: grid; gap: 0.5rem; }
+.others, .members, .usage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+.othersTitle { color: var(--secondary); font-size: 0.9375rem; font-weight: 600; }
+.other { display: grid; width: 100%; min-height: 2.75rem; align-content: center; padding: 0.375rem 0.5rem; margin-inline: -0.5rem; border-radius: 0.5rem; }
+.other:hover { background: var(--soft); }
+.otherTop { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.625rem; overflow-wrap: anywhere; }
+.otherTop [lang="sa"]:first-child { color: var(--accent); font: 700 1.25rem/2rem var(--sanskrit); }
+.other small { color: var(--secondary); font-size: 0.875rem; line-height: 1.375rem; }
+.members ul { display: grid; gap: 0.25rem; }
+.members li { min-height: 2.25rem; }
+.members li > [lang="sa"] { color: var(--accent); font: 700 1.25rem/2.25rem var(--sanskrit); }
+@media (max-width: 899px) { .word { line-height: 3.75rem; } }

@@ -1,0 +1,61 @@
+# Every tag used in this folder, with its name in both languages. The first group follows the kinds of piece a writer can choose.
+letter: {hi: पत्र, en: Letter}
+story: {hi: कहानी, en: Story}
+essay: {hi: निबंध, en: Essay}
+speech: {hi: भाषण, en: Speech}
+memoir: {hi: आत्मकथा, en: Memoir}
+teaching: {hi: "पढ़ाना, समझाना", en: Teaching and explaining}
+journal: {hi: डायरी, en: Journal}
+preface: {hi: भूमिका, en: Preface}
+dialogue: {hi: संवाद, en: Dialogue}
+argument: {hi: "तर्क, बहस", en: Argument}
+satire: {hi: व्यंग्य, en: Satire}
+
+greeting: {hi: अभिवादन, en: Greeting}
+farewell: {hi: विदाई, en: Farewell}
+thanks: {hi: धन्यवाद, en: Thanks}
+apology: {hi: क्षमा माँगना, en: Apology}
+blessing: {hi: आशीर्वाद, en: Blessing}
+prayer: {hi: प्रार्थना, en: Prayer}
+praise: {hi: प्रशंसा, en: Praise}
+consolation: {hi: सांत्वना, en: Consolation}
+advice: {hi: सलाह, en: Advice}
+courtesy: {hi: शिष्टाचार, en: Courtesy}
+posterity: {hi: "आगे आनेवालों के लिए", en: For those who come after}
+
+joy: {hi: आनंद, en: Joy}
+grief: {hi: शोक, en: Grief}
+love: {hi: प्रेम, en: Love}
+feeling: {hi: मन के भाव, en: Feelings}
+courage: {hi: साहस, en: Courage}
+family: {hi: परिवार, en: Family}
+friendship: {hi: मित्रता, en: Friendship}
+relations: {hi: "रिश्ते-नाते", en: Relationships}
+home: {hi: घर, en: Home}
+homeland: {hi: जन्मभूमि, en: Homeland}
+society: {hi: समाज, en: Society}
+
+writing: {hi: लिखना, en: Writing}
+speaking: {hi: बोलना, en: Speaking}
+thinking: {hi: सोचना, en: Thinking}
+deciding: {hi: निश्चय करना, en: Deciding}
+learning: {hi: "विद्या, सीखना", en: Learning}
+reflection: {hi: चिंतन, en: Reflection}
+effort: {hi: "मेहनत, जतन", en: Effort}
+success: {hi: सफलता, en: Success}
+failure: {hi: असफलता, en: Failure}
+chance: {hi: संयोग, en: Chance}
+
+wisdom: {hi: समझदारी, en: Wisdom}
+truth: {hi: सत्य, en: Truth}
+duty: {hi: "धर्म, कर्तव्य", en: Duty and right action}
+character: {hi: "स्वभाव, चरित्र", en: Character}
+time: {hi: समय, en: Time}
+mortality: {hi: "जीवन का अंत", en: Mortality}
+nature: {hi: प्रकृति, en: Nature}
+animals: {hi: "पशु-पक्षी", en: Animals}
+tradition: {hi: परंपरा, en: Tradition}
+grammar: {hi: व्याकरण, en: Grammar}
+
+beginner: {hi: शुरुआत करनेवालों के लिए, en: For beginners}
+misquoted: {hi: "अक्सर ग़लत बताई जानेवाली उक्तियाँ", en: Often misquoted}

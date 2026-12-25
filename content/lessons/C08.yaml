@@ -1,0 +1,220 @@
+id: C08
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "उसे पढ़ना चाहिए", "शायद वह आए", "अगर मैं वहाँ होता": हिन्दी में ये तीन अलग ढंग हैं। संस्कृत में तीनों एक ही रूप से बनते हैं, और निशान है **ए**:
+
+        | | एक | बहुत |
+        |---|---|---|
+        | वह, वे | **पठेत्** | **पठेयुः** |
+        | तुम | **पठेः** | **पठेत** |
+        | मैं, हम | **पठेयम्** | **पठेम** |
+
+        **पठेत्** = उसे पढ़ना चाहिए; वह पढ़े; वह पढ़ सकता है, सकती है। **मा** नहीं, यहाँ मना करने में भी **न** ही आता है: **न वदेत्** = नहीं बोलना चाहिए।
+
+        तीन क्रियाएँ थोड़ी अलग हैं, और ये ही सबसे अधिक आती हैं:
+
+        | | वह | वे | मैं |
+        |---|---|---|---|
+        | होना | **स्यात्** | **स्युः** | **स्याम्** |
+        | करना | **कुर्यात्** | **कुर्युः** | **कुर्याम्** |
+        | सुनना | **शृणुयात्** | **शृणुयुः** | **शृणुयाम्** |
+
+        **स्यात्** की जगह **भवेत्** भी लिख सकते हैं।
+
+        हिन्दी का धोखा: "मुझे जाना चाहिए" में "मुझे" है, पर संस्कृत में करने वाला सीधा कर्ता है:
+
+        **अहं गच्छेयम्** = मुझे जाना चाहिए। ~~मह्यं गच्छेत्~~ नहीं, **अहं गच्छेयम्**।
+      en: |
+        "He should read", "perhaps he may come", "if I were there": English needs should, may and were. Sanskrit makes all three with one form, and its mark is **ए**:
+
+        | | one | many |
+        |---|---|---|
+        | he, she, they | **पठेत्** | **पठेयुः** |
+        | you | **पठेः** | **पठेत** |
+        | I, we | **पठेयम्** | **पठेम** |
+
+        **पठेत्** = he, she should read; may read; might read. To deny it, use plain **न**, not **मा**: **न वदेत्** = should not speak.
+
+        Three verbs go a little differently, and they are the ones you will need most:
+
+        | | he, she | they | I |
+        |---|---|---|---|
+        | to be | **स्यात्** | **स्युः** | **स्याम्** |
+        | to do | **कुर्यात्** | **कुर्युः** | **कुर्याम्** |
+        | to hear | **शृणुयात्** | **शृणुयुः** | **शृणुयाम्** |
+
+        For **स्यात्** you may also write **भवेत्**.
+
+        Here Hindi misleads. It says "to me it is needful to go"; in Sanskrit the one who should act is simply the subject:
+
+        **अहं गच्छेयम्** = I should go. Not ~~मह्यं गच्छेत्~~ but **अहं गच्छेयम्**.
+  - kind: explain
+    text:
+      hi: |
+        ### तीन उपयोग
+
+        1. सलाह और नियम: **सज्जनः सत्यं वदेत्** = सज्जन को सच बोलना चाहिए। करने वाला न लिखें, तो बात सबके लिए नियम बन जाती है: **सत्यं वदेत्** = सच बोलना चाहिए।
+        2. संभावना: **कदाचित् सः श्वः आगच्छेत्** = शायद वह कल आए।
+        3. मानी हुई बात: "अगर ऐसा होता, तो..." दोनों भागों में यही रूप: **यदि अहं पक्षी स्याम्, तर्हि पर्वतान् पश्येयम्** = अगर मैं पक्षी होता, होती, तो पहाड़ देखता, देखती।
+
+        परंपरा में इस रूप का नाम विधिलिङ् है।
+
+        ### शब्द
+        - **आचरति** = व्यवहार में लाता है, करता है; **आचरणम्** = आचरण, बर्ताव
+        - **अनुसरति** = पीछे चलता है, मानकर चलता है
+        - **त्यागः** = त्याग, छोड़ना
+        - **उचितः**, **उचिता**, **उचितम्** = उचित, ठीक
+        - **हितकरः**, **हितकरी**, **हितकरम्** = भला करने वाला
+      en: |
+        ### Three uses
+
+        1. Advice and rules: **सज्जनः सत्यं वदेत्** = a good person should speak the truth. Leave out the doer, and it becomes a rule for everyone: **सत्यं वदेत्** = one should speak the truth.
+        2. Possibility: **कदाचित् सः श्वः आगच्छेत्** = perhaps he may come tomorrow.
+        3. Something supposed: "if it were so, then..." The same form in both halves: **यदि अहं पक्षी स्याम्, तर्हि पर्वतान् पश्येयम्** = if I were a bird, I would see the mountains.
+
+        The traditional name of this form is vidhiliṅ.
+
+        ### Words
+        - **आचरति** = practises, behaves; **आचरणम्** = conduct, behaviour
+        - **अनुसरति** = follows, goes by
+        - **त्यागः** = giving up, sacrifice
+        - **उचितः**, **उचिता**, **उचितम्** = proper, fitting
+        - **हितकरः**, **हितकरी**, **हितकरम्** = beneficial
+  - kind: example
+    example:
+      text: "बालकाः वृद्धानाम् उपदेशं शृणुयुः। वृद्धाः अपि बालकानां वचनानि शृणुयुः। इदम् आचरणं कुटुम्बाय हितकरं स्यात्।"
+      meaning: {hi: "बच्चों को बड़ों की सीख सुननी चाहिए। बड़ों को भी बच्चों की बातें सुननी चाहिए। यह आचरण परिवार के लिए भला होगा।", en: "Children should listen to the advice of their elders. The elders too should listen to what the children say. Such conduct would be good for the family."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        राजाओं को दी गई एक सीख। करने वाला लिखा नहीं है, इसलिए यह सबके लिए है। (**अपराधेन** = अपराध के कारण, **दण्डम् आचरेत्** = दंड दे)
+      en: |
+        Advice given to kings. No doer is named, so it holds for everyone. (**अपराधेन** = because of a fault, **दण्डम् आचरेत्** = should punish)
+    example:
+      text: "न परस्यापराधेन परेषां दण्डमाचरेत्।"
+      meaning: {hi: "एक के अपराध पर दूसरों को दंड नहीं देना चाहिए।", en: "One should not punish others for the fault of another."}
+      source: {id: dcs, where: "Hitopadeśa 2 (DCS: Hitop, 2, 143.2)"}
+  - kind: exercise
+    exercise:
+      id: C08-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**पठेत्**|उसे पढ़ना चाहिए · he should read", "**पठेयुः**|उन्हें पढ़ना चाहिए · they should read", "**पठेः**|तुम्हें पढ़ना चाहिए · you should read", "**पठेयम्**|मुझे पढ़ना चाहिए · I should read", "**पठेम**|हमें पढ़ना चाहिए · we should read"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**अपठत्**, **अपठः**, **अपठम्**, **अपठाम** के अंत याद कीजिए। केवल \"वे\" वाला अंत नया है।", en: "Think of the endings of **अपठत्**, **अपठः**, **अपठम्**, **अपठाम**. Only the one for \"they\" is new."}]
+      skills: [tense.vidhilin]
+  - kind: exercise
+    exercise:
+      id: C08-2
+      kind: type_form
+      prompt: {hi: "\"उसे जाना चाहिए\" एक शब्द में लिखिए।", en: "Write \"he, she should go\" in one word."}
+      show: "गच्छति"
+      answers: ["गच्छेत्"]
+      hints: [{hi: "बीच का भाग वही रहता है। अंत में ए आता है।", en: "The middle stays. An e enters the ending."}]
+      skills: [tense.vidhilin, "word:gam.v1"]
+  - kind: exercise
+    exercise:
+      id: C08-3
+      kind: type_form
+      prompt: {hi: "\"उन्हें बोलना चाहिए\" एक शब्द में लिखिए।", en: "Write \"they should speak\" in one word."}
+      show: "वदन्ति"
+      answers: ["वदेयुः"]
+      hints: [{hi: "\"वे\" का अंत विसर्ग पर समाप्त होता है।", en: "The ending for \"they\" finishes in a visarga."}]
+      skills: [tense.vidhilin, "word:vad.v1"]
+  - kind: exercise
+    exercise:
+      id: C08-4
+      kind: type_form
+      prompt: {hi: "\"शायद हो, हो सकता है\" एक शब्द में लिखिए।", en: "Write \"may be, might be\" in one word."}
+      show: "अस्ति"
+      answers: ["(स्यात्/भवेत्)"]
+      hints: [{hi: "यह उन तीन क्रियाओं में है जो अपने ढंग से चलती हैं।", en: "It is one of the three verbs that go their own way."}]
+      skills: [tense.vidhilin, "word:as.v2"]
+  - kind: exercise
+    exercise:
+      id: C08-5
+      kind: choose
+      prompt: {hi: "\"मुझे घर जाना चाहिए।\"", en: "\"I should go home.\""}
+      options: ["**मह्यं गृहं गच्छेत्**", "**अहं गृहं गच्छेयम्**", "**अहं गृहं गच्छेत्**"]
+      answers: ["1"]
+      hints: [{hi: "जाने वाला कौन है? वह कर्ता है, और क्रिया उसी से मिलेगी।", en: "Who is to go? That is the subject, and the verb must agree with it."}]
+      skills: [tense.vidhilin, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: C08-6
+      kind: fill
+      prompt: {hi: "शायद वह कल आए।", en: "Perhaps he may come tomorrow."}
+      show: "कदाचित् सः श्वः ___।"
+      answers: ["(आगच्छेत्/आगमिष्यति)"]
+      hints: [{hi: "पक्की बात नहीं, संभावना है। **आगच्छति** से चलिए।", en: "Not a certainty, only a possibility. Start from **आगच्छति**."}]
+      skills: [tense.vidhilin, "word:A-gam.v1"]
+  - kind: exercise
+    exercise:
+      id: C08-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: अगर समय हो, तो मैं पुस्तक पढ़ूँ।", en: "Build the sentence: If there were time, I would read a book."}
+      options: ["पठेयम्", "यदि", "तर्हि", "कालः", "पुस्तकम्", "स्यात्"]
+      answers: ["यदि_कालः_स्यात् तर्हि पुस्तकं पठेयम्"]
+      hints: [{hi: "शर्त पहले, फल बाद में।", en: "The condition first, the result after it."}]
+      skills: [tense.vidhilin, syntax.pairs]
+  - kind: exercise
+    exercise:
+      id: C08-8
+      kind: fix
+      prompt: {hi: "\"मुझे\" ने वाक्य बिगाड़ दिया। सुधारिए: मुझे रोज़ लिखना चाहिए।", en: "The Hindi \"to me\" has spoiled the sentence. Repair: I should write every day."}
+      show: "मह्यं प्रतिदिनं लिखेत्।"
+      answers: ["[अहं] प्रतिदिनं लिखेयम्", "मया प्रतिदिनं (लेखितव्यम्/लेखनीयम्)"]
+      hints: [{hi: "\"मुझे\" को \"मैं\" कीजिए, फिर क्रिया को \"मैं\" वाला अंत दीजिए।", en: "Turn \"to me\" into \"I\", then give the verb the ending for \"I\"."}]
+      skills: [tense.vidhilin, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: C08-9
+      kind: fix
+      prompt: {hi: "क्रिया कर्ता से नहीं मिलती। सुधारिए: हमें गुरु की सीख पर चलना चाहिए।", en: "The verb does not agree with the subject. Repair: We should follow the teacher's advice."}
+      show: "वयं गुरोः उपदेशम् अनुसरेत्।"
+      answers: ["[वयं] गुरोः उपदेशम् अनुसरेम"]
+      hints: [{hi: "अंत वही है जो **अपठाम** में है।", en: "The ending is the one you know from **अपठाम**."}]
+      skills: [tense.vidhilin, "word:anu-sf.v1"]
+  - kind: exercise
+    exercise:
+      id: C08-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "सज्जनः परस्य दोषं न वदेत्, स्वस्य दोषं पश्येत्।"
+      answers: ["hi:भले आदमी को दूसरे का दोष नहीं कहना चाहिए, अपना दोष देखना चाहिए", "hi:सज्जन को दूसरे की बुराई नहीं बतानी चाहिए, अपनी बुराई देखनी चाहिए", "en:A good person should not speak of another's fault but should see his own", "en:A good man should not talk about the faults of others, he should look at his own fault"]
+      hints: [{hi: "दो सलाहें हैं: एक \"नहीं\" वाली, एक \"हाँ\" वाली।", en: "Two pieces of advice: one says no, one says yes."}]
+      skills: [tense.vidhilin, "word:para.pron", "word:sva.pron"]
+  - kind: exercise
+    exercise:
+      id: C08-11
+      kind: to_sanskrit
+      prompt: {hi: "अगर बारिश हो, तो बच्चे घर में रहें।", en: "If it should rain, the children should stay at home."}
+      answers: ["यदि_वृष्टिः_स्यात् (तर्हि/तदा) बालकाः गृहे (तिष्ठेयुः/वसेयुः/निवसेयुः/स्युः/भवेयुः/तिष्ठन्तु)", "यदि_वृष्टिः_भवेत् (तर्हि/तदा) बालकाः गृहे (तिष्ठेयुः/वसेयुः/निवसेयुः/स्युः/भवेयुः/तिष्ठन्तु)"]
+      hints: [{hi: "दोनों भागों में **ए** वाला रूप। \"रहना\" यहाँ ठहरना है।", en: "The **ए** form in both halves. \"Stay\" here is the verb you use for standing."}]
+      skills: [tense.vidhilin, syntax.pairs, "word:vfzwi.n"]
+  - kind: exercise
+    exercise:
+      id: C08-12
+      kind: to_sanskrit
+      prompt: {hi: "यह आचरण उचित हो सकता है।", en: "This conduct may be proper."}
+      answers: ["(इदम्/एतत्) आचरणम् उचितं (स्यात्/भवेत्)"]
+      hints: [{hi: "आचरण नपुंसक है। \"हो सकता है\" एक ही शब्द में आता है।", en: "The word for conduct is neuter. \"May be\" is a single word."}]
+      skills: [tense.vidhilin, "word:AcaraRa.n", "word:ucita.adj"]
+  - kind: write
+    text:
+      hi: |
+        किसी छोटे को, या दस साल पहले के अपने आप को, क्या कहना चाहेंगे? उपदेश देने की ज़रूरत नहीं; जो आपने सचमुच सीखा है, वही लिखिए।
+
+        एक वाक्य ऐसा भी हो: **यदि ... स्यात्, तर्हि ...**
+      en: |
+        What would you say to someone younger, or to yourself ten years ago? No need to preach; write what life has really taught you.
+
+        Let one sentence run: **यदि ... स्यात्, तर्हि ...**
+    exercise:
+      id: C08-13
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए: तीन सलाहें, एक संभावना, एक मानी हुई बात।", en: "Write five sentences: three pieces of advice, one possibility, one supposed condition."}
+      skills: [tense.vidhilin, "word:A-car.v1"]

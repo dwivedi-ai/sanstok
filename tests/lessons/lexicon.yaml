@@ -1,0 +1,157 @@
+# Words of the lessons that content/glosses does not have yet: only what is needed to form them. Prune as glosses grows.
+AkASa.n: {nominal: {genders: [m], stem: AkASa}}
+AvaSyaka.adj: {nominal: {feminine: AvaSyakI, genders: [m, f, n], stem: AvaSyaka}}
+BAratIya.adj: {nominal: {feminine: BAratIyA, genders: [m, f, n], stem: BAratIya}}
+BavadIya.adj: {nominal: {feminine: BavadIyA, genders: [m, f, n], stem: BavadIya}}
+Bikzuka.n: {nominal: {genders: [m], stem: Bikzuka}}
+CAtrA.n: {nominal: {genders: [f], stem: CAtrA}}
+Danavat.adj: {nominal: {feminine: DanavatI, genders: [m, f, n], stem: Danavat}}
+SAka.n: {nominal: {genders: [n], stem: SAka}}
+SikzikA.n: {nominal: {genders: [f], stem: SikzikA}}
+Sru.v1: {verb: {gana: 1, padas: [P], prefixes: [], root: Sru, upadesha: Sru\}}
+SyAmA.name: {nominal: {genders: [f], stem: SyAmA}}
+catur.num: {nominal: {genders: [m, f, n], stem: catur, only_number: 3}}
+cikitsikA.n: {nominal: {genders: [f], stem: cikitsikA}}
+dA.v1: {verb: {gana: 1, padas: [P], prefixes: [], root: dA, upadesha: dA\R}}
+dUraBAza.n: {nominal: {genders: [m], stem: dUraBAza}}
+dvi.num: {nominal: {genders: [m, f, n], stem: dvi, only_number: 2}}
+anya.pron: {nominal: {genders: [m, f, n], stem: anya}}         # the engine knows a pronoun only by its bare stem
+sarva.pron: {nominal: {genders: [m, f, n], stem: sarva}}
+eka.num: {nominal: {genders: [m, f, n], stem: eka}}
+gItA.name: {nominal: {genders: [f], stem: gItA}}
+gaNgA.n: {nominal: {genders: [f], stem: gaNgA}}
+gopAla.name: {nominal: {genders: [m], stem: gopAla}}
+kalama.n: {nominal: {genders: [m], stem: kalama}}
+kamalA.name: {nominal: {genders: [f], stem: kamalA}}
+karRa.name: {nominal: {genders: [m], stem: karRa}}
+kati.pron: {nominal: {genders: [m, f, n], stem: kati}}
+kim.ind: {lemma: kim}
+kolAhala.n: {nominal: {genders: [m], stem: kolAhala}}
+kuSalin.adj: {nominal: {feminine: kuSalinI, genders: [m, f, n], stem: kuSalin}}
+lakzmaRa.name: {nominal: {genders: [m], stem: lakzmaRa}}
+leKikA.n: {nominal: {genders: [f], stem: leKikA}}
+mIrA.name: {nominal: {genders: [f], stem: mIrA}}
+modaka.n: {nominal: {genders: [m], stem: modaka}}
+mohana.name: {nominal: {genders: [m], stem: mohana}}
+pattra.n: {nominal: {genders: [n], stem: pattra}}
+rADA.name: {nominal: {genders: [f], stem: rADA}}
+rAmadAsa.name: {nominal: {genders: [m], stem: rAmadAsa}}
+ravivAsara.n: {nominal: {genders: [m], stem: ravivAsara}}
+saMskfta.name: {nominal: {genders: [n], stem: saMskfta}}
+saMskftaBAzA.name: {nominal: {genders: [f], stem: saMskftaBAzA}}
+samAcArapatra.n: {nominal: {genders: [n], stem: samAcArapatra}}
+sasneham.ind: {lemma: sasneham}
+somavAsara.n: {nominal: {genders: [m], stem: somavAsara}}
+tri.num: {nominal: {genders: [m, f, n], stem: tri, only_number: 3}}
+upavana.n: {nominal: {genders: [n], stem: upavana}}
+vAdana.n: {nominal: {genders: [n], stem: vAdana}}
+vAsara.n: {nominal: {genders: [m], stem: vAsara}}
+vihaga.n: {nominal: {genders: [m], stem: vihaga}}
+pArvatI.name: {nominal: {genders: [f], stem: pArvatI}}
+ravi.name: {nominal: {genders: [m], stem: ravi}}
+napuMsakaliNga.n: {nominal: {genders: [n], stem: napuMsakaliNga}}
+SizyA.n: {nominal: {genders: [f], stem: SizyA}}
+mAstu.ind: {lemma: mAstu}
+pAnIya.n: {nominal: {genders: [n], stem: pAnIya}}
+suta.n: {nominal: {genders: [m], stem: suta}}
+pustakadvaya.n: {nominal: {genders: [n], stem: pustakadvaya}}
+samam.ind: {lemma: samam}
+uBa.adj: {forms: [uBO, uBe]}
+SI.v2: {forms: [aSeta, SayitaH, Sayitam, SayitA]}
+aDi-i.v2: {forms: [aDIyAte]}
+paW.v1.passive: {forms: [paWyate]}
+kf.v8.2: {forms: [kArayati]}
+nis-gam.past: {forms: [niragacCat]}
+idam.pron.2: {forms: [imAni]}                     # the engine gives idAni
+aDyApikA.n: {nominal: {genders: [f], stem: aDyApikA}}
+ud-sTA.v1.2: {forms: [utTitaH, utTitA, utTitam, utTitAH, utTAya, utTAtum]}      # the engine keeps the s (8.4.61)
+asmad.pron.2: {forms: [mA, me, nO, naH]}
+yuzmad.pron.2: {forms: [tvA, te, vAm, vaH]}
+paWana.n: {nominal: {genders: [n], stem: paWana}}
+gAna.n: {nominal: {genders: [n], stem: gAna}}
+soma.name: {nominal: {genders: [m], stem: soma}}
+guRavat.adj: {nominal: {feminine: guRavatI, genders: [m, f, n], stem: guRavat}}
+eka.num.2: {forms: [ekasmE, ekasmAt, ekasmin, ekasyE, ekasyAH, ekasyAm, eke]}     # eka is declined like sarva (1.1.27)
+saptavAdana.n: {nominal: {genders: [n], stem: saptavAdana}}
+sapAdasaptavAdana.n: {nominal: {genders: [n], stem: sapAdasaptavAdana}}
+sArDasaptavAdana.n: {nominal: {genders: [n], stem: sArDasaptavAdana}}
+pAdonAzwavAdana.n: {nominal: {genders: [n], stem: pAdonAzwavAdana}}
+zaqvAdana.n: {nominal: {genders: [n], stem: zaqvAdana}}
+sArDanavavAdana.n: {nominal: {genders: [n], stem: sArDanavavAdana}}
+pAdonapaYcavAdana.n: {nominal: {genders: [n], stem: pAdonapaYcavAdana}}
+daSavAdana.n: {nominal: {genders: [n], stem: daSavAdana}}
+jYA.v9.2: {forms: [jAnAti, jAnAmi, jAnAsi, jAnanti]}
+gE.v1.2: {forms: [gItavatI, gItavAn]}
+Sam.ind: {lemma: Sam}
+nadItIra.n: {nominal: {genders: [n], stem: nadItIra}}
+as.v2.2: {forms: [Asam, AsIH, AsIt]}
+# ---- stage C
+# --- words with no entry yet (content/glosses)
+sEnya.n: {nominal: {genders: [n], stem: sEnya}}
+viDAna.n: {nominal: {genders: [n], stem: viDAna}}
+capala.adj.2: {nominal: {genders: [m, f, n], stem: capala}}
+cOra.n: {nominal: {genders: [m], stem: cOra}}
+rAkzasa.n: {nominal: {genders: [m], stem: rAkzasa}}
+vErin.n: {nominal: {genders: [m], stem: vErin}}
+apriya.adj: {nominal: {genders: [m, f, n], stem: apriya}}
+pAtratA.n: {nominal: {genders: [f], stem: pAtratA}}
+jAla.n: {nominal: {genders: [n], stem: jAla}}
+kaRa.n: {nominal: {genders: [m], stem: kaRa}}
+pAvaka.n: {nominal: {genders: [m], stem: pAvaka}}
+vyADa.n: {nominal: {genders: [m], stem: vyADa}}
+pfTak.ind: {lemma: pfTak}
+nakula.n: {nominal: {genders: [m], stem: nakula}}
+KaRqa.n: {nominal: {genders: [m, n], stem: KaRqa}}
+samIpa.n: {nominal: {genders: [n], stem: samIpa}}
+rUpyaka.n: {nominal: {genders: [n], stem: rUpyaka}}
+kuwumbaka.n: {nominal: {genders: [n], stem: kuwumbaka}}
+vasuDA.n: {nominal: {genders: [f], stem: vasuDA}}
+udAracarita.adj: {nominal: {genders: [m, f, n], stem: udAracarita}}
+upagama.n: {nominal: {genders: [m], stem: upagama}}
+aDama.adj: {nominal: {genders: [m, f, n], stem: aDama}}
+prARatyAga.n: {nominal: {genders: [m], stem: prARatyAga}}
+udyogin.adj: {nominal: {genders: [m, f, n], stem: udyogin, feminine: udyoginI}}
+durAtman.adj: {nominal: {genders: [m], stem: durAtman}}
+ujjayinI.name: {nominal: {genders: [f], stem: ujjayinI}}
+vyAGratA.n: {nominal: {genders: [f], stem: vyAGratA}}
+siD.v4: {verb: {gana: 4, padas: [P], prefixes: [], root: siD, upadesha: "zi\\Du~"}}
+Sru.v1.2: {verb: {derived: causative, gana: 1, padas: [P, A], prefixes: [], root: Sru, upadesha: "Sru\\"}}
+gam.v1.2: {verb: {derived: causative, gana: 1, padas: [P, A], prefixes: [], root: gam, upadesha: "ga\\mx~"}}
+prI.v9.2: {verb: {derived: causative, gana: 9, padas: [P, A], prefixes: [], root: prI, upadesha: "prI\\Y"}}
+DAv.v1.2: {forms: [DAvitavAn, DAvitavantaH, DAvitavatI]}
+vi-A-pad.v4.2: {forms: [vyApAdya]}
+# --- words that have an entry, but whose forms the generator of the tests does not make
+kaScana.pron: {forms: [kaScana, kecana, kenacana, kasyacana, kasmiMScana, kAcana, kayAcana, kiYcana, kadAcana]}
+BU.v1.aor: {forms: [BUt]}
+kf.v8.aor: {forms: [kArzIH]}
+rud.v2.aor: {forms: [rodIH]}
+jAgf.v2.lot: {forms: [jAgrata]}
+ni-buD.v1: {forms: [niboData]}
+jYA.v9.3: {forms: [jAnImahe]}
+idam.pron.3: {forms: [enam]}
+Sreyas.adj: {forms: [SreyAn, SreyaH, SreyasI]}
+garIyas.adj.2: {forms: [garIyAn, garIyaH, garIyasI]}
+garizWa.adj: {nominal: {genders: [m, f, n], stem: garizWa, feminine: garizWA}}
+laGIyas.adj: {forms: [laGIyAn, laGIyaH, laGizWaH, laGutaram]}
+preyas.adj: {forms: [prezWaH, priyatamam]}
+SrezWatama.adj: {forms: [SrezWatamam]}
+maDuratara.adj: {forms: [maDuratarA]}
+zazWa.adj: {nominal: {genders: [m, f, n], stem: zazWa, feminine: zazWI}}
+viMSa.adj: {nominal: {genders: [m, f, n], stem: viMSa, feminine: viMSI}}
+zoqaSan.num: {forms: [zoqaSa]}
+dvAviMSati.num: {forms: [dvAviMSatiH]}
+dvAtriMSat.num: {forms: [dvAtriMSat]}
+zoqaSavarza.adj: {nominal: {genders: [m, f, n], stem: zoqaSavarza}}
+zoqaSavarzIya.adj: {nominal: {genders: [m, f, n], stem: zoqaSavarzIya}}
+arDarUpyaka.n: {nominal: {genders: [n], stem: arDarUpyaka}}
+kfzRasarpa.n: {nominal: {genders: [m], stem: kfzRasarpa}}
+bAlakasamIpa.n: {nominal: {genders: [n], stem: bAlakasamIpa}}
+mahAkavi.n: {nominal: {genders: [m], stem: mahAkavi}}
+rAjagfha.n: {nominal: {genders: [n], stem: rAjagfha}}
+rAjakanyA.n: {nominal: {genders: [f], stem: rAjakanyA}}
+puruzasiMha.n: {nominal: {genders: [m], stem: puruzasiMha}}
+vidyArTiDarma.n: {nominal: {genders: [m], stem: vidyArTiDarma}}
+upa-i.v2: {forms: [upEti]}
+maI.name: {forms: [maI]}                         # May, in dates
+year.num: {forms: ["2024", tame]}                # २०२४ तमे वर्षे
+vyatIta.adj: {nominal: {genders: [m, f, n], stem: vyatIta}}

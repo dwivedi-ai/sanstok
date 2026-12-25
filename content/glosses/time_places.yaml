@@ -1,0 +1,1160 @@
+about: {hi: 'समय, ऋतुएँ, जगहें, दिशाएँ', en: 'Time, seasons, places, directions'}
+entries:
+
+- id: kAla.n
+  lemma: kAla
+  pos: n
+  nominal: {stem: kAla, genders: [m]}
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kAla.n#1
+      hi: समय, काल
+      en: time
+      usage: classical
+      examples:
+        - {sa: kAlaH na tizWati, hi: समय नहीं रुकता।, en: Time does not stand still., composed: true}
+      source: {id: vaidya, where: 'kAla, p. 185'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kAla.n#2
+      hi: मृत्यु, काल
+      en: death, as the end of time
+      usage: classical
+      source: {id: vaidya, where: 'kAla, p. 185'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samaya.n
+  lemma: samaya
+  pos: n
+  nominal: {stem: samaya, genders: [m]}
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: samaya.n#1
+      hi: समय, वक़्त
+      en: time, proper time
+      usage: classical
+      examples:
+        - {sa: ayam paWanasya samayaH, hi: यह पढ़ने का समय है।, en: This is the time for study., composed: true}
+      source: {id: vaidya, where: 'samaya, p. 758'}
+      hi_by: sanstok
+      reviewed: false
+    - id: samaya.n#2
+      hi: समझौता, शर्त
+      en: agreement, condition
+      usage: classical
+      source: {id: vaidya, where: 'samaya, p. 758'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzaRa.n
+  lemma: kzaRa
+  pos: n
+  nominal: {stem: kzaRa, genders: [m]}
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kzaRa.n#1
+      hi: पल, क्षण
+      en: moment, instant
+      usage: classical
+      examples:
+        - {sa: kzaRam pratIkzasva, hi: पल भर रुको।, en: Wait a moment., composed: true}
+      source: {id: vaidya, where: 'kzaRa, p. 218'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muhUrta.n
+  lemma: muhUrta
+  pos: n
+  nominal: {stem: muhUrta, genders: [n, m]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: muhUrta.n#1
+      hi: थोड़ी देर
+      en: a short while, a moment
+      usage: classical
+      source: {id: vaidya, where: 'muhUrta, p. 579'}
+      hi_by: sanstok
+      reviewed: false
+    - id: muhUrta.n#2
+      hi: दो घड़ी (48 मिनट)
+      en: a period of 48 minutes
+      usage: classical
+      source: {id: vaidya, where: 'muhUrta, p. 579'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dina.n
+  lemma: dina
+  pos: n
+  nominal: {stem: dina, genders: [n]}
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: dina.n#1
+      hi: दिन
+      en: day
+      usage: classical
+      examples:
+        - {sa: adya SuBam dinam, hi: आज अच्छा दिन है।, en: Today is a lucky day., composed: true}
+      source: {id: vaidya, where: 'dina, p. 331'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: divasa.n
+  lemma: divasa
+  pos: n
+  nominal: {stem: divasa, genders: [m, n]}
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: divasa.n#1
+      hi: दिन
+      en: day
+      usage: classical
+      source: {id: vaidya, where: 'divasa, p. 332'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ahan.n
+  lemma: ahan
+  pos: n
+  nominal: {stem: ahan, genders: [n]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ahan.n#1
+      hi: दिन
+      en: day
+      usage: classical
+      note: {hi: 'रूप अनियमित: अहः, अह्ना, अहनि।', en: 'Irregular: ahaḥ, ahnā, ahani.'}
+      source: {id: vaidya, where: 'ahan, p. 89'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rAtri.n
+  lemma: rAtri
+  pos: n
+  nominal: {stem: rAtri, genders: [f]}
+  level: 1
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAtri.n#1
+      hi: रात
+      en: night
+      usage: classical
+      note: {hi: '"रात को" = रात्रौ, सप्तमी में।', en: '"At night" is the locative rātrau.'}
+      examples:
+        - {sa: rAtrO candraH prakASate, hi: रात को चाँद चमकता है।, en: The moon shines at night., composed: true}
+      source: {id: vaidya, where: 'rAtri, p. 610'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: niSA.n
+  lemma: niSA
+  pos: n
+  nominal: {stem: niSA, genders: [f]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: niSA.n#1
+      hi: रात
+      en: night
+      usage: classical
+      source: {id: vaidya, where: 'niSA, p. 390'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: praBAta.n
+  lemma: praBAta
+  pos: n
+  nominal: {stem: praBAta, genders: [n]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: praBAta.n#1
+      hi: सवेरा, भोर
+      en: daybreak, morning
+      usage: classical
+      source: {id: vaidya, where: 'praBAta, p. 474'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uzas.n
+  lemma: uzas
+  pos: n
+  nominal: {stem: uzas, genders: [f]}
+  level: 5
+  topics: [time, light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: uzas.n#1
+      hi: भोर, उषा
+      en: dawn
+      usage: classical
+      source: {id: vaidya, where: 'uzas, p. 148'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sanDyA.n
+  lemma: sanDyA
+  pos: n
+  nominal: {stem: sanDyA, genders: [f]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sanDyA.n#1
+      hi: शाम, साँझ
+      en: evening, twilight
+      usage: classical
+      source: {id: vaidya, where: 'sanDyA, p. 754'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maDyAhna.n
+  lemma: maDyAhna
+  pos: n
+  nominal: {stem: maDyAhna, genders: [m]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maDyAhna.n#1
+      hi: दोपहर
+      en: midday, noon
+      usage: classical
+      source: {id: vaidya, where: 'maDyAhna, p. 549'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAyaNkAla.n
+  lemma: sAyaNkAla
+  pos: n
+  nominal: {stem: sAyaNkAla, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sAyaNkAla.n#1
+      hi: शाम
+      en: evening
+      usage: classical
+      source: {id: dcs_lookup, where: '112886'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAsa.n
+  lemma: mAsa
+  pos: n
+  nominal: {stem: mAsa, genders: [m]}
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAsa.n#1
+      hi: महीना
+      en: month
+      usage: classical
+      examples:
+        - {sa: ekasmin varze dvAdaSa mAsAH santi, hi: एक साल में बारह महीने होते हैं।, en: There are twelve months in a year., composed: true}
+      source: {id: vaidya, where: 'mAsa, p. 572'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saptAha.n
+  lemma: saptAha
+  pos: n
+  nominal: {stem: saptAha, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saptAha.n#1
+      hi: सप्ताह, हफ़्ता
+      en: week, seven days
+      usage: classical
+      source: {id: vaidya, where: 'saptAha, p. 756'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vatsara.n
+  lemma: vatsara
+  pos: n
+  nominal: {stem: vatsara, genders: [m]}
+  level: 5
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vatsara.n#1
+      hi: साल
+      en: year
+      usage: classical
+      source: {id: vaidya, where: 'vatsara, p. 637'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMvatsara.n
+  lemma: saMvatsara
+  pos: n
+  nominal: {stem: saMvatsara, genders: [m]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saMvatsara.n#1
+      hi: साल
+      en: year
+      usage: classical
+      source: {id: vaidya, where: 'saMvatsara, p. 740'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ftu.n
+  lemma: ftu
+  pos: n
+  nominal: {stem: ftu, genders: [m]}
+  level: 3
+  topics: [time, nature]
+  false_friend: {hi: 'पुल्लिंग: षट् ऋतवः। हिंदी में प्रायः स्त्रीलिंग है।', en: Masculine; in Hindi usually feminine.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ftu.n#1
+      hi: ऋतु, मौसम
+      en: season
+      usage: classical
+      source: {id: vaidya, where: 'ftu, p. 151'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vasanta.n
+  lemma: vasanta
+  pos: n
+  nominal: {stem: vasanta, genders: [m]}
+  level: 2
+  topics: [time, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vasanta.n#1
+      hi: वसंत
+      en: spring
+      usage: classical
+      source: {id: vaidya, where: 'vasanta, p. 647'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: grIzma.n
+  lemma: grIzma
+  pos: n
+  nominal: {stem: grIzma, genders: [m]}
+  level: 3
+  topics: [time, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: grIzma.n#1
+      hi: गर्मी, ग्रीष्म
+      en: summer
+      usage: classical
+      source: {id: vaidya, where: 'grIzma, p. 256'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sarad.n
+  lemma: Sarad
+  pos: n
+  nominal: {stem: Sarad, genders: [f]}
+  level: 4
+  topics: [time, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Sarad.n#1
+      hi: शरद ऋतु
+      en: autumn
+      usage: classical
+      source: {id: vaidya, where: 'Sarad, p. 710'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hemanta.n
+  lemma: hemanta
+  pos: n
+  nominal: {stem: hemanta, genders: [m]}
+  level: 4
+  topics: [time, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hemanta.n#1
+      hi: हेमंत, जाड़े की शुरुआत
+      en: early winter
+      usage: classical
+      source: {id: dcs_lookup, where: '110798'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SiSira.n
+  lemma: SiSira
+  pos: n
+  nominal: {stem: SiSira, genders: [m, n]}
+  level: 4
+  topics: [time, nature]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SiSira.n#1
+      hi: शिशिर, कड़ाके का जाड़ा
+      en: the cool season, late winter
+      usage: classical
+      source: {id: vaidya, where: 'SiSira, p. 720'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SIta.n
+  lemma: SIta
+  pos: n
+  nominal: {stem: SIta, genders: [n]}
+  level: 4
+  topics: [nature, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SIta.n#1
+      hi: ठंड
+      en: cold
+      usage: classical
+      source: {id: vaidya, where: 'SIta, p. 721'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yuga.n
+  lemma: yuga
+  pos: n
+  nominal: {stem: yuga, genders: [n]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yuga.n#1
+      hi: युग
+      en: age of the world, era
+      usage: classical
+      source: {id: vaidya, where: 'yuga, p. 598'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tiTi.n
+  lemma: tiTi
+  pos: n
+  nominal: {stem: tiTi, genders: [m, f]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tiTi.n#1
+      hi: तिथि, चांद्र दिन
+      en: lunar day, date
+      usage: classical
+      source: {id: vaidya, where: 'tiTi, p. 309'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: avasara.n
+  lemma: avasara
+  pos: n
+  nominal: {stem: avasara, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: avasara.n#1
+      hi: मौक़ा, अवसर
+      en: occasion, opportunity
+      usage: classical
+      examples:
+        - {sa: ayam uttamaH avasaraH, hi: यह अच्छा मौक़ा है।, en: This is a fine opportunity., composed: true}
+      source: {id: vaidya, where: 'avasara, p. 76'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: avakASa.n
+  lemma: avakASa
+  pos: n
+  nominal: {stem: avakASa, genders: [m]}
+  level: 4
+  topics: [time]
+  false_friend: {hi: 'हिंदी में "अवकाश" छुट्टी है; पुराना अर्थ "जगह, मौक़ा" है।', en: 'Hindi avkāś is "holiday, leave"; the old meaning is "space, opportunity".'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: avakASa.n#1
+      hi: जगह, ख़ाली स्थान
+      en: space, room
+      usage: classical
+      source: {id: vaidya, where: 'avakASa, p. 71'}
+      hi_by: sanstok
+      reviewed: false
+    - id: avakASa.n#2
+      hi: मौक़ा, फ़ुरसत
+      en: opportunity, leisure
+      usage: classical
+      source: {id: vaidya, where: 'avakASa, p. 71'}
+      hi_by: sanstok
+      reviewed: false
+    - id: avakASa.n#3
+      hi: छुट्टी
+      en: holiday, leave
+      usage: modern
+      source: {id: notes-learning, where: §10}
+      hi_by: sanstok
+      reviewed: false
+
+- id: virAma.n
+  lemma: virAma
+  pos: n
+  nominal: {stem: virAma, genders: [m]}
+  level: 4
+  topics: [time, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: virAma.n#1
+      hi: रुकना, अंत
+      en: stop, end, pause
+      usage: classical
+      source: {id: vaidya, where: 'virAma, p. 673'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Adi.n
+  lemma: Adi
+  pos: n
+  nominal: {stem: Adi, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Adi.n#1
+      hi: शुरुआत, आदि
+      en: beginning
+      usage: classical
+      source: {id: vaidya, where: 'Adi, p. 99'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Adi.n#2
+      hi: वग़ैरह (समास के अंत में)
+      en: and so on, etc. (at the end of a compound)
+      usage: classical
+      note: {hi: राम-आदि = "राम वग़ैरह"।, en: rāmādi means "Rama and others".}
+      source: {id: dcs_lookup, where: '57973'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anta.n
+  lemma: anta
+  pos: n
+  nominal: {stem: anta, genders: [m]}
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anta.n#1
+      hi: अंत, ख़ात्मा
+      en: end
+      usage: classical
+      examples:
+        - {sa: duHKasya antaH Bavati, hi: दुख का अंत होता है।, en: Sorrow has an end., composed: true}
+      source: {id: vaidya, where: 'anta, p. 28'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AramBa.n
+  lemma: AramBa
+  pos: n
+  nominal: {stem: AramBa, genders: [m]}
+  level: 3
+  topics: [time, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AramBa.n#1
+      hi: शुरुआत, आरंभ
+      en: beginning, undertaking
+      usage: classical
+      source: {id: vaidya, where: 'AramBa, p. 106'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BUta.n
+  lemma: BUta
+  pos: n
+  nominal: {stem: BUta, genders: [n]}
+  level: 4
+  topics: [time, life]
+  false_friend: {hi: हिंदी "भूत" (प्रेत) यहाँ मुख्य अर्थ नहीं; पहला अर्थ "जो हो चुका" और "प्राणी" है।, en: 'Hindi bhūt is a ghost. In Sanskrit it is chiefly "what has been" and "creature", though "ghost" is also found.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BUta.n#1
+      hi: बीता हुआ, अतीत
+      en: the past
+      usage: classical
+      source: {id: vaidya, where: 'BUta, p. 532'}
+      hi_by: sanstok
+      reviewed: false
+    - id: BUta.n#2
+      hi: प्राणी, जीव
+      en: living being, creature
+      usage: classical
+      examples:
+        - {sa: sarvezu BUtezu dayAm kuru, hi: सब प्राणियों पर दया करो।, en: Have compassion on all creatures., composed: true}
+      source: {id: vaidya, where: 'BUta, p. 532'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bavizyat.adj
+  lemma: Bavizyat
+  pos: adj
+  nominal: {stem: Bavizyat, genders: [m, f, n], feminine: BavizyantI}
+  level: 4
+  topics: [time, future]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Bavizyat.adj#1
+      hi: आने वाला, भविष्य का
+      en: future, coming
+      usage: classical
+      note: {hi: 'नपुंसक भविष्यत् अकेला "भविष्य, आने वाला समय" है।', en: The neuter bhaviṣyat by itself is "the future".}
+      examples:
+        - {sa: Bavizyat kaH jAnAti, hi: 'भविष्य कौन जानता है?', en: 'Who knows the future?', composed: true}
+      source: {id: dcs_lookup, where: '49299'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sTAna.n
+  lemma: sTAna
+  pos: n
+  nominal: {stem: sTAna, genders: [n]}
+  level: 1
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sTAna.n#1
+      hi: जगह, स्थान
+      en: place, spot
+      usage: classical
+      examples:
+        - {sa: etat ramaRIyam sTAnam, hi: यह सुंदर जगह है।, en: This is a lovely place., composed: true}
+      source: {id: vaidya, where: 'sTAna, p. 808'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pradeSa.n
+  lemma: pradeSa
+  pos: n
+  nominal: {stem: pradeSa, genders: [m]}
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pradeSa.n#1
+      hi: इलाक़ा, प्रदेश
+      en: region, place
+      usage: classical
+      source: {id: vaidya, where: 'pradeSa, p. 472'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: deSa.n
+  lemma: deSa
+  pos: n
+  nominal: {stem: deSa, genders: [m]}
+  level: 1
+  topics: [places, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: deSa.n#1
+      hi: देश
+      en: country, land
+      usage: classical
+      examples:
+        - {sa: BAratam mama deSaH, hi: भारत मेरा देश है।, en: India is my country., composed: true}
+      source: {id: vaidya, where: 'deSa, p. 344'}
+      hi_by: sanstok
+      reviewed: false
+    - id: deSa.n#2
+      hi: जगह
+      en: place, spot
+      usage: classical
+      source: {id: vaidya, where: 'deSa, p. 344'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: videSa.n
+  lemma: videSa
+  pos: n
+  nominal: {stem: videSa, genders: [m]}
+  level: 3
+  topics: [places, travel]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: videSa.n#1
+      hi: परदेस, विदेश
+      en: foreign country
+      usage: classical
+      source: {id: vaidya, where: 'videSa, p. 664'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rAzwra.n
+  lemma: rAzwra
+  pos: n
+  nominal: {stem: rAzwra, genders: [n]}
+  level: 3
+  topics: [places, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAzwra.n#1
+      hi: राष्ट्र, राज्य
+      en: country, kingdom, nation
+      usage: classical
+      source: {id: vaidya, where: 'rAzwra, p. 611'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: grAma.n
+  lemma: grAma
+  pos: n
+  nominal: {stem: grAma, genders: [m]}
+  level: 1
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: grAma.n#1
+      hi: गाँव
+      en: village
+      usage: classical
+      source: {id: vaidya, where: 'grAma, p. 255'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nagara.n
+  lemma: nagara
+  pos: n
+  nominal: {stem: nagara, genders: [n]}
+  level: 1
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nagara.n#1
+      hi: शहर, नगर
+      en: city, town
+      usage: classical
+      source: {id: vaidya, where: 'nagara, p. 366'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nagarI.n
+  lemma: nagarI
+  pos: n
+  nominal: {stem: nagarI, genders: [f]}
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: nagarI.n#1
+      hi: नगरी, शहर
+      en: city, town
+      usage: classical
+      source: {id: dcs_lookup, where: '169535'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pura.n
+  lemma: pura
+  pos: n
+  nominal: {stem: pura, genders: [n]}
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pura.n#1
+      hi: नगर
+      en: city, town
+      usage: classical
+      source: {id: vaidya, where: 'pura, p. 443'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rAjaDAnI.n
+  lemma: rAjaDAnI
+  pos: n
+  nominal: {stem: rAjaDAnI, genders: [f]}
+  level: 3
+  topics: [places, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAjaDAnI.n#1
+      hi: राजधानी
+      en: capital city
+      usage: classical
+      source: {id: vaidya, where: 'rAjaDAnI, p. 609'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: janmaBUmi.n
+  lemma: janmaBUmi
+  pos: n
+  nominal: {stem: janmaBUmi, genders: [f]}
+  level: 3
+  topics: [places, childhood]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: janmaBUmi.n#1
+      hi: जन्मभूमि
+      en: native land, birthplace
+      usage: classical
+      source: {id: vaidya, where: 'janmaBUmi, p. 284'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ApaRa.n
+  lemma: ApaRa
+  pos: n
+  nominal: {stem: ApaRa, genders: [m]}
+  level: 3
+  topics: [places, trade]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ApaRa.n#1
+      hi: दुकान, बाज़ार
+      en: shop, market
+      usage: classical
+      source: {id: vaidya, where: 'ApaRa, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mandira.n
+  lemma: mandira
+  pos: n
+  nominal: {stem: mandira, genders: [n]}
+  level: 2
+  topics: [places, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mandira.n#1
+      hi: मंदिर
+      en: temple
+      usage: classical
+      source: {id: vaidya, where: 'mandira, p. 555'}
+      hi_by: sanstok
+      reviewed: false
+    - id: mandira.n#2
+      hi: घर, भवन
+      en: house, dwelling
+      usage: classical
+      source: {id: vaidya, where: 'mandira, p. 555'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: devAlaya.n
+  lemma: devAlaya
+  pos: n
+  nominal: {stem: devAlaya, genders: [m]}
+  level: 3
+  topics: [places, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: devAlaya.n#1
+      hi: मंदिर
+      en: temple
+      usage: classical
+      source: {id: vaidya, where: 'devAlaya, p. 342'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ASrama.n
+  lemma: ASrama
+  pos: n
+  nominal: {stem: ASrama, genders: [m, n]}
+  level: 3
+  topics: [places, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ASrama.n#1
+      hi: आश्रम, ऋषि का निवास
+      en: hermitage
+      usage: classical
+      source: {id: vaidya, where: 'ASrama, p. 111'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ASrama.n#2
+      hi: जीवन का चरण (जैसे गृहस्थ)
+      en: one of the four stages of life
+      usage: classical
+      source: {id: vaidya, where: 'ASrama, p. 111'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAWaSAlA.n
+  lemma: pAWaSAlA
+  pos: n
+  nominal: {stem: pAWaSAlA, genders: [f]}
+  level: 2
+  topics: [places, learning]
+  checked: [vaidya]
+  senses:
+    - id: pAWaSAlA.n#1
+      hi: पाठशाला, स्कूल
+      en: school
+      usage: classical
+      source: {id: vaidya, where: 'pAWaSAlA, p. 428'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vidyAlaya.n
+  lemma: vidyAlaya
+  pos: n
+  nominal: {stem: vidyAlaya, genders: [m]}
+  level: 2
+  topics: [places, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vidyAlaya.n#1
+      hi: विद्यालय, स्कूल
+      en: school
+      usage: classical
+      examples:
+        - {sa: CAtrAH vidyAlayam gacCanti, hi: छात्र स्कूल जाते हैं।, en: The pupils go to school., composed: true}
+      source: {id: dcs_lookup, where: '122711'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sImA.n
+  lemma: sImA
+  pos: n
+  nominal: {stem: sImA, genders: [f]}
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sImA.n#1
+      hi: सीमा, हद
+      en: boundary, limit
+      usage: classical
+      source: {id: dcs_lookup, where: '106537'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maDya.n
+  lemma: maDya
+  pos: n
+  nominal: {stem: maDya, genders: [n, m]}
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maDya.n#1
+      hi: बीच, मध्य
+      en: middle
+      usage: classical
+      source: {id: vaidya, where: 'maDya, p. 549'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: agra.n
+  lemma: agra
+  pos: n
+  nominal: {stem: agra, genders: [n]}
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: agra.n#1
+      hi: नोक, सिरा, आगे का भाग
+      en: tip, front, foremost part
+      usage: classical
+      source: {id: vaidya, where: 'agra, p. 4'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pArSva.n
+  lemma: pArSva
+  pos: n
+  nominal: {stem: pArSva, genders: [m, n]}
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pArSva.n#1
+      hi: बग़ल, पास
+      en: side, flank
+      usage: classical
+      source: {id: vaidya, where: 'pArSva, p. 434'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: diS.n
+  lemma: diS
+  pos: n
+  nominal: {stem: diS, genders: [f]}
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: diS.n#1
+      hi: दिशा
+      en: direction, quarter of the sky
+      usage: classical
+      note: {hi: 'रूप: दिक्, दिशम्, दिक्षु।', en: 'Forms: dik, diśam, dikṣu.'}
+      source: {id: vaidya, where: 'diS, p. 332'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prAcI.n
+  lemma: prAcI
+  pos: n
+  nominal: {stem: prAcI, genders: [f]}
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prAcI.n#1
+      hi: पूरब
+      en: the east
+      usage: classical
+      source: {id: vaidya, where: 'prAcI, p. 486'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pratIcI.n
+  lemma: pratIcI
+  pos: n
+  nominal: {stem: pratIcI, genders: [f]}
+  level: 5
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pratIcI.n#1
+      hi: पश्चिम
+      en: the west
+      usage: classical
+      source: {id: vaidya, where: 'pratIcI, p. 468'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udIcI.n
+  lemma: udIcI
+  pos: n
+  nominal: {stem: udIcI, genders: [f]}
+  level: 5
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: udIcI.n#1
+      hi: उत्तर दिशा
+      en: the north
+      usage: classical
+      source: {id: vaidya, where: 'udIcI, p. 129'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tIrTa.n
+  lemma: tIrTa
+  pos: n
+  nominal: {stem: tIrTa, genders: [n]}
+  level: 4
+  topics: [places, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tIrTa.n#1
+      hi: तीर्थ
+      en: place of pilgrimage
+      usage: classical
+      source: {id: vaidya, where: 'tIrTa, p. 311'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tIrTa.n#2
+      hi: घाट
+      en: landing place, ford
+      usage: classical
+      source: {id: vaidya, where: 'tIrTa, p. 311'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svarga.n
+  lemma: svarga
+  pos: n
+  nominal: {stem: svarga, genders: [m]}
+  level: 3
+  topics: [places, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svarga.n#1
+      hi: स्वर्ग
+      en: heaven
+      usage: classical
+      source: {id: vaidya, where: 'svarga, p. 822'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: naraka.n
+  lemma: naraka
+  pos: n
+  nominal: {stem: naraka, genders: [m, n]}
+  level: 4
+  topics: [places, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: naraka.n#1
+      hi: नरक
+      en: hell
+      usage: classical
+      source: {id: vaidya, where: 'naraka, p. 370'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAra.n
+  lemma: pAra
+  pos: n
+  nominal: {stem: pAra, genders: [m, n]}
+  level: 5
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pAra.n#1
+      hi: दूसरा किनारा, पार
+      en: the further shore, the other side
+      usage: classical
+      source: {id: vaidya, where: 'pAra, p. 431'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: antara.n
+  lemma: antara
+  pos: n
+  nominal: {stem: antara, genders: [n]}
+  level: 5
+  topics: [places, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: antara.n#1
+      hi: भीतर का भाग, बीच
+      en: interior, interval, space between
+      usage: classical
+      source: {id: vaidya, where: 'antara, p. 30'}
+      hi_by: sanstok
+      reviewed: false
+    - id: antara.n#2
+      hi: फ़र्क़, भेद
+      en: difference
+      usage: classical
+      source: {id: vaidya, where: 'antara, p. 30'}
+      hi_by: sanstok
+      reviewed: false

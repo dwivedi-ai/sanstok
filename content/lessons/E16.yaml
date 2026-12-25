@@ -1,0 +1,225 @@
+id: E16
+steps:
+  - kind: explain
+    text:
+      hi: |
+        लिखा हुआ अपने आप नहीं टिकता। हाथ से बने भारतीय कागज़ की उम्र आम तौर पर दो-तीन सौ साल है; उसके बाद किसी को फिर से उतारना पड़ता है। टिकता वह है जिसे लोग समझ सकें और उतारना चाहें। इसलिए आखिरी काम: रचना को अजनबी के लिए तैयार करना।
+
+        | भाग | क्या लिखें |
+        |---|---|
+        | सिर | शीर्षक, नाम, जगह, तिथि; दो वाक्य: किसके लिए, किस बारे में |
+        | पाठ | छोटे वाक्य, खुले अनुच्छेद |
+        | **पदच्छेदः** = पद अलग करके लिखना | कठिन वाक्य और पद्य के शब्द अलग-अलग |
+        | **अन्वयः** = सीधा क्रम | पद्य के शब्द गद्य के क्रम में |
+        | **टीका** = टीका, व्याख्या | नए शब्द, नाम, चीज़ें; पहले संस्कृत में, फिर हिन्दी में |
+        | **पुष्पिका** = अंत की पहचान-पंक्ति | “इति …”: रचना, लेखक, समाप्ति |
+
+        व्याकरण को टीका नहीं चाहिए; वह बदलेगा नहीं। टीका चाहिए नए शब्दों, नामों और उन चीज़ों को जो तब नहीं रहेंगी।
+      en: |
+        What is written does not last by itself. Handmade Indian paper usually lives two or three hundred years; after that someone must copy the text again. What lasts is what people can understand and wish to copy. So here is the last work: making a piece ready for a stranger.
+
+        | Part | What to write |
+        |---|---|
+        | head | title, name, place, date; two sentences: for whom, about what |
+        | text | short sentences, open paragraphs |
+        | **पदच्छेदः** = writing the words apart | the words of hard sentences and verses separated |
+        | **अन्वयः** = the straight order | the words of a verse in the order of prose |
+        | **टीका** = commentary, explanation | new words, names, things; first in Sanskrit, then in Hindi or English |
+        | **पुष्पिका** = the closing line that names the work | “इति …”: the work, the author, the end |
+
+        The grammar needs no commentary; it will not change. What needs it are new words, names, and things that will no longer be there.
+  - kind: explain
+    text:
+      hi: |
+        ### एक पद्य, चारों कपड़ों में
+
+        पाठ E13 का श्लोक: **यद् दृष्टं यन्मया भुक्तं यत् पित्रा कथितं पुरा।**
+
+        - **पदच्छेदः**: **यत् दृष्टम् यत् मया भुक्तम् यत् पित्रा कथितम् पुरा**
+        - **अन्वयः**: **मया यत् दृष्टं यत् भुक्तं, पित्रा पुरा यत् कथितम्**
+        - **टीका**: **भुक्तम् इति अनुभूतम्। पुरा इति मम बाल्ये।**
+
+        **अनुभूतम्** = अनुभव किया हुआ। टीका का साँचा सीधा है: **X इति Y**।
+
+        ### तिथि
+
+        **संवत्** = साल, खास तौर पर विक्रम संवत्। दो गिनतियाँ साथ लिखिए, ताकि एक भूल जाए तो दूसरी बचे: ईसवी साल, और विक्रम संवत्। उत्तर भारत की गिनती में मई से दिसंबर तक ईसवी साल में 57 जोड़िए, जनवरी-फ़रवरी में 56; मार्च-अप्रैल में पंचांग देख लीजिए, क्योंकि नया साल तभी बदलता है। **२०२६ तमे वर्षे, विक्रमसंवत् २०८३**।
+
+        ### पुष्पिका का साँचा
+
+        **इति सरलया विरचितं संस्मरणं समाप्तम्।** = यहाँ सरला का रचा संस्मरण समाप्त हुआ। (**निबन्धः** = निबंध, **विरचितम्** = रचा हुआ, **समाप्तम्** = पूरा) रचना का लिंग देखिए: **कथा … समाप्ता**, **निबन्धः … समाप्तः**।
+
+        ### प्रतियाँ
+
+        **प्रतिलिपिः** = प्रति, नकल। कम से कम तीन, अलग-अलग जगह; एक छपी हुई, सिले हुए कागज़ पर; फ़ाइल यूनिकोड में, पुराने फ़ॉन्ट में नहीं। साथ में एक वाक्य: लोग इसे उतार सकते हैं या नहीं।
+      en: |
+        ### One verse in all four dresses
+
+        The śloka of lesson E13: **यद् दृष्टं यन्मया भुक्तं यत् पित्रा कथितं पुरा।**
+
+        - **पदच्छेदः**: **यत् दृष्टम् यत् मया भुक्तम् यत् पित्रा कथितम् पुरा**
+        - **अन्वयः**: **मया यत् दृष्टं यत् भुक्तं, पित्रा पुरा यत् कथितम्**
+        - **टीका**: **भुक्तम् इति अनुभूतम्। पुरा इति मम बाल्ये।**
+
+        **अनुभूतम्** = experienced. The frame of a commentary is simple: **X इति Y**.
+
+        ### The date
+
+        **संवत्** = a year, above all one of the Vikrama era. Write two reckonings together, so that if one is forgotten the other remains: the Common Era year, and the Vikrama year. In the North Indian count, add 57 to the Common Era year from May to December and 56 in January and February; in March and April look at an almanac, because the new year falls then. **२०२६ तमे वर्षे, विक्रमसंवत् २०८३**.
+
+        ### The frame of a colophon
+
+        **इति सरलया विरचितं संस्मरणं समाप्तम्।** = Here ends the memoir composed by Saralā. (**निबन्धः** = essay, **विरचितम्** = composed, **समाप्तम्** = finished) Mind the gender of the work: **कथा … समाप्ता**, **निबन्धः … समाप्तः**.
+
+        ### Copies
+
+        **प्रतिलिपिः** = a copy. At least three, in different places; one printed, on paper that is sewn; the file in Unicode and not in an old font. And one sentence with it: whether people may copy it.
+  - kind: read
+    text:
+      hi: |
+        राजशेखर, लगभग ग्यारह सौ साल पहले, कवि को सलाह देते हुए। (**सिद्धः** = पूरा तैयार, **प्रबन्धः** = रचना, **आदर्शः** = यहाँ, प्रति, **अनेकः** = कई, **गतः** = यहाँ, पहुँचा हुआ)
+
+        पाँच शब्द और एक आज्ञा। वे यह भी बताते हैं कि रचनाएँ मरती कैसे हैं: “बाद में पूरा करूँगा, बाद में चमकाऊँगा।” इसलिए आज।
+      en: |
+        Rājaśekhara, some eleven hundred years ago, giving advice to poets. (**सिद्धः** = finished, ready, **प्रबन्धः** = composition, **आदर्शः** = here, a copy, **अनेकः** = many, **गतः** = here, having gone into)
+
+        Four words and a command. He also tells how works die: “I will finish it later, I will polish it later.” And so: today.
+    example:
+      text: "सिद्धं च प्रबन्धमनेकादर्शगतं कुर्यात्।"
+      meaning: {hi: "और रचना पूरी हो जाए तो उसे कई प्रतियों में उतार दे।", en: "And when a composition is finished, one should put it into many copies."}
+      source: {id: kavyamimamsa, where: "10"}
+  - kind: exercise
+    exercise:
+      id: E16-1
+      kind: match
+      prompt: {hi: "नाम को काम से जोड़िए।", en: "Match each name with its work."}
+      options: ["**पदच्छेदः**|जुड़े शब्द अलग करना · taking joined words apart", "**अन्वयः**|पद्य को गद्य के क्रम में रखना · putting verse in prose order", "**टीका**|कठिन शब्द समझाना · explaining hard words", "**पुष्पिका**|अंत में नाम और समाप्ति · name and close at the end", "**प्रतिलिपिः**|दूसरी प्रति · a second copy"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "पहले में **छेदः** है: काटना।", en: "The first contains **छेदः**: cutting."}]
+      skills: [write.finish]
+  - kind: exercise
+    exercise:
+      id: E16-2
+      kind: choose
+      prompt: {hi: "तीन सौ साल बाद के पाठक के लिए **दूरवाणी** की कौन-सी टीका काम की है? (**यन्त्रम्** = यंत्र, **दूरस्थः** = दूर बैठा)", en: "Which note on **दूरवाणी** will help a reader three hundred years from now? (**यन्त्रम्** = machine, **दूरस्थः** = far away)"}
+      options: ["**दूरवाणी सर्वैः ज्ञाता।**", "**दूरवाणी इति मम यन्त्रम्।**", "**येन यन्त्रेण दूरस्थः जनः अपि श्रूयते, सा दूरवाणी।**"]
+      answers: ["2"]
+      hints: [{hi: "किसे पढ़कर वह चीज़ को बिना देखे समझ लेगा?", en: "From which one would they understand the thing without ever seeing it?"}]
+      skills: [write.finish, vocab.modern]
+  - kind: exercise
+    exercise:
+      id: E16-3
+      kind: type_form
+      prompt: {hi: "पुष्पिका के लिए: “सरला के द्वारा”।", en: "For a colophon: “by Saralā”."}
+      show: "सरला"
+      answers: ["सरलया"]
+      hints: [{hi: "**विद्या** की तरह, तृतीया एकवचन।", en: "Like **विद्या**, instrumental singular."}]
+      skills: [case.3.s, write.finish]
+  - kind: exercise
+    exercise:
+      id: E16-4
+      kind: fill
+      prompt: {hi: "इस प्रकार सरला की लिखी कथा समाप्त हुई।", en: "Here ends the story written by Saralā."}
+      show: "इति सरलया लिखिता कथा ___।"
+      answers: ["समाप्ता"]
+      hints: [{hi: "कथा का लिंग।", en: "The gender of the story."}]
+      skills: [write.finish, agree.ta]
+  - kind: exercise
+    exercise:
+      id: E16-5
+      kind: fill
+      prompt: {hi: "**पदच्छेदः** पूरा कीजिए: “यन्मया भुक्तम्”।", en: "Complete the **पदच्छेदः** of “यन्मया भुक्तम्”."}
+      show: "___ मया भुक्तम्"
+      answers: ["यत्"]
+      hints: [{hi: "म् के आगे आने पर कौन-सा अक्षर न् बन गया था?", en: "Which letter had turned into n before m?"}]
+      skills: [write.finish, sandhi.write.consonant]
+  - kind: exercise
+    exercise:
+      id: E16-6
+      kind: fix
+      prompt: {hi: "पुष्पिका में लिंग बिगड़ गया। सुधारिए: इस प्रकार मेरा लिखा निबंध समाप्त हुआ। (**निबन्धः** = निबंध)", en: "The gender in this colophon has gone wrong. Repair: Here ends the essay written by me. (**निबन्धः** = essay)"}
+      show: "इति मया लिखितं निबन्धः समाप्तम्।"
+      answers: ["इति मया लिखितः_निबन्धः समाप्तः [अस्ति]"]
+      hints: [{hi: "दोनों विशेषण निबंध के पीछे चलें।", en: "Both adjectives should follow the essay."}]
+      skills: [write.finish, agree.ta]
+  - kind: exercise
+    exercise:
+      id: E16-7
+      kind: fix
+      prompt: {hi: "तिथि में दो शब्द एक विभक्ति में होने चाहिए। सुधारिए: यह मई की तीसरी तारीख को लिखा गया।", en: "In this date two words should be in the same case. Repair: This was written on the third of May."}
+      show: "एतत् मई-मासस्य तृतीयः दिनाङ्के लिखितम्।"
+      answers: ["(एतत्/इदं) मई-मासस्य (तृतीये_दिनाङ्के/तृतीयदिनाङ्के) लिखितम्"]
+      hints: [{hi: "कब? सप्तमी, दोनों में।", en: "When? The locative, in both."}]
+      skills: [write.finish, case.7.s]
+  - kind: exercise
+    exercise:
+      id: E16-8
+      kind: order
+      prompt: {hi: "**अन्वयः** बनाइए। पद्य था: **गृहे नास्ति पिता वृद्धः**। कर्ता पहले, क्रिया अंत में।", en: "Make the **अन्वयः**. The verse was **गृहे नास्ति पिता वृद्धः**. Subject first, verb last."}
+      options: ["न", "पिता", "गृहे", "अस्ति", "वृद्धः"]
+      answers: ["वृद्धः_पिता_गृहे_न_अस्ति"]
+      hints: [{hi: "विशेषण अपने नाम के पास लौटेगा।", en: "The adjective goes back to its noun."}]
+      skills: [write.finish, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E16-9
+      kind: from_sanskrit
+      prompt: {hi: "एक असली अंत। अर्थ लिखिए। (**विद्वान्** = विद्वान, **रचितः** = रचा हुआ, **तर्कसंग्रहः** = पुस्तक का नाम)", en: "A real ending. Write the meaning. (**विद्वान्** = learned man, **रचितः** = composed, **तर्कसंग्रहः** = the name of the book)"}
+      show: "अन्नंभट्टेन विदुषा रचितस्तर्कसंग्रहः।"
+      answers: ["hi:विद्वान अन्नंभट्ट ने तर्कसंग्रह रचा।", "hi:तर्कसंग्रह विद्वान अन्नम्भट्ट के द्वारा रचा गया।", "en:The Tarkasaṃgraha was composed by the learned Annaṃbhaṭṭa.", "en:The learned Annambhatta composed the Tarkasangraha."]
+      hints: [{hi: "तृतीया वाले दोनों शब्द एक ही व्यक्ति के हैं।", en: "Both instrumental words belong to one person."}]
+      source: {id: dcs, where: "Tarkasaṃgraha 77.2"}
+      skills: [write.finish, stem.irregular]
+  - kind: exercise
+    exercise:
+      id: E16-10
+      kind: to_sanskrit
+      prompt: {hi: "मैंने यह आने वाले लोगों के लिए लिखा। (“मेरे द्वारा … लिखा गया”; **भाविभ्यः जनेभ्यः**)", en: "I wrote this for the people to come. (“by me … was written”; **भाविभ्यः जनेभ्यः**)"}
+      answers: ["मया (एतत्/इदं) (भाविभ्यः_जनेभ्यः/भाविजनेभ्यः) लिखितम्"]
+      hints: [{hi: "तृतीया में लेखक, नपुंसक में रचना।", en: "The writer in the instrumental, the thing written in the neuter."}]
+      skills: [write.finish, krt.ta]
+  - kind: exercise
+    exercise:
+      id: E16-11
+      kind: to_sanskrit
+      prompt: {hi: "जो इसे पढ़े, वह इसकी प्रतिलिपि करे। (“जो पढ़ता है … वह करे”; आज्ञा **-तु** में)", en: "Let whoever reads this make a copy of it. (“who reads … let him make”; the command in **-तु**)"}
+      answers: ["यः (एतत्/इदं) (पठति/पठेत्) सः [एतस्य/अस्य] प्रतिलिपिं करोतु"]
+      hints: [{hi: "**यः … सः**, और **प्रतिलिपिः** द्वितीया में।", en: "**यः … सः**, with **प्रतिलिपिः** in the accusative."}]
+      skills: [write.finish, syntax.relative, tense.lot.3.s]
+  - kind: write
+    text:
+      hi: |
+        यह पाठ्यक्रम का अंतिम लेखन है। नया मत लिखिए। अपने सारे टुकड़ों में से एक चुनिए जिसे आप रखना चाहते हैं, और उसे पूरा कीजिए:
+
+        1. सिर: शीर्षक, नाम, जगह, तिथि दोनों गिनतियों में। दो वाक्य: किसके लिए, किस बारे में।
+        2. पाठ, E02 के दस प्रश्नों से गुज़रा हुआ।
+        3. जो कठिन है उसका **पदच्छेदः**; पद्य हो तो **अन्वयः**।
+        4. **टीका**: पाँच से दस शब्द, पहले संस्कृत में।
+        5. **पुष्पिका**।
+
+        फिर जाँचिए:
+        - किसी जानकार को पढ़ाया? छपने से पहले एक शिक्षक की नज़र ज़रूर।
+        - तीन प्रतियाँ, तीन जगह?
+        - साल में एक बार इसे खोलकर देखने की तारीख तय की?
+
+        शुरू में आपके पास कुछ शब्द थे। अब एक रचना है जो आपके बिना भी बोल सकती है।
+      en: |
+        This is the last writing of the course. Do not write anything new. From all your pieces choose one you want to keep, and finish it:
+
+        1. The head: title, name, place, the date in both reckonings. Two sentences: for whom, about what.
+        2. The text, passed through the ten questions of E02.
+        3. The **पदच्छेदः** of what is hard; for a verse the **अन्वयः** too.
+        4. The **टीका**: five to ten words, first in Sanskrit.
+        5. The **पुष्पिका**.
+
+        Then check:
+        - Has someone who knows Sanskrit read it? Before it is printed, let a teacher see it.
+        - Three copies, in three places?
+        - Have you fixed a day each year to open it and look?
+
+        At the start you had a few words. Now you have a piece that can speak without you.
+    exercise:
+      id: E16-12
+      kind: free_write
+      prompt: {hi: "एक पूरी रचना: सिर, पाठ, पदच्छेद, टीका और पुष्पिका के साथ।", en: "One finished piece, with its head, text, separated words, notes and closing line."}
+      skills: [write.finish]

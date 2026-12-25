@@ -1,0 +1,1105 @@
+about: {hi: 'मन की क्रियाएँ: पसंद, प्रेम, डर, क्रोध, दुख', en: 'Verbs of feeling: liking, love, fear, anger, grief'}
+entries:
+
+- id: ruc.v1
+  lemma: ruc
+  pos: v
+  verb: {root: ruc, gana: 1, prefixes: [], upadesha: ruca~\, padas: [A]}
+  present: rocate
+  level: 1
+  topics: [feelings]
+  related: [ruci.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ruc.v1#1
+      hi: अच्छा लगना, पसंद आना
+      en: to please, to be liked
+      usage: classical
+      cases: {hi: 'जो चीज़ पसंद आए, वह प्रथमा (रामः) में; जिसे पसंद आए, वह चतुर्थी (रामाय) में।', en: The thing liked is in the nominative (rāmaḥ); the person who likes it is in the dative (rāmāya).}
+      note: {hi: 'वाक्य हिंदी जैसा ही बनता है: "मुझे ... अच्छा लगता है"।', en: 'The sentence is built like the Hindi one: the thing liked is the subject.'}
+      examples:
+        - {sa: bAlakAya modakaH rocate, hi: बच्चे को लड्डू अच्छा लगता है।, en: The boy likes the sweet., composed: true}
+        - {sa: mahyam saMskftam rocate, hi: मुझे संस्कृत अच्छी लगती है।, en: I like Sanskrit., composed: true}
+      source: {id: vaidya, where: 'ruc, p. 612'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ruc.v1#2
+      hi: चमकना
+      en: to shine
+      usage: classical
+      source: {id: vaidya, where: 'ruc, p. 612'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: snih.v4
+  lemma: snih
+  pos: v
+  verb: {root: snih, gana: 4, prefixes: [], upadesha: zRi\ha~, padas: [P]}
+  present: snihyati
+  level: 2
+  topics: [feelings]
+  near:
+    - {id: kam.v1, hi: 'चाहना, कामना करना; इसमें चाह या काम-भाव है', en: 'to desire, to be in love with'}
+  related: [sneha.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: snih.v4#1
+      hi: स्नेह करना, प्यार करना
+      en: to feel affection for, to love
+      usage: classical
+      cases: {hi: 'जिससे स्नेह हो, वह सप्तमी (रामे) में ("से" के लिए तृतीया नहीं)।', en: 'The person loved is in the locative (rāme), not the instrumental.'}
+      examples:
+        - {sa: mAtA putre snihyati, hi: माँ बेटे से प्यार करती है।, en: The mother loves her son., composed: true}
+      source: {id: vaidya, where: 'snih, p. 812'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kam.v1
+  lemma: kam
+  pos: v
+  verb: {root: kam, gana: 1, prefixes: [], upadesha: kamu~\, padas: [A]}
+  present: kAmayate
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kam.v1#1
+      hi: चाहना, कामना करना
+      en: to desire, to love
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH kIrtim kAmayate, hi: वह यश चाहता है।, en: He desires fame., composed: true}
+      source: {id: vaidya, where: 'kam, p. 167'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prI.v4
+  lemma: prI
+  pos: v
+  verb: {root: prI, gana: 4, prefixes: [], upadesha: prI\N, padas: [A]}
+  present: prIyate
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: prI.v4#1
+      hi: प्रसन्न होना, संतुष्ट होना
+      en: to be pleased, to be glad
+      usage: classical
+      cases: {hi: 'जिस बात से प्रसन्न हों, वह तृतीया (रामेण) में।', en: What pleases one is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: guruH Sizyasya vinayena prIyate, hi: गुरु शिष्य के विनय से प्रसन्न होते हैं।, en: The teacher is pleased by his pupil's modesty., composed: true}
+      source: {id: vaidya, where: 'prI, p. 493'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prI.v9
+  lemma: prI
+  pos: v
+  verb: {root: prI, gana: 9, prefixes: [], upadesha: prI\Y, padas: [P, A]}
+  present: prIRAti
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: prI.v9#1
+      hi: प्रसन्न करना
+      en: to please, to delight
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: suputraH pitaram prIRAti, hi: अच्छा बेटा पिता को प्रसन्न करता है।, en: A good son delights his father., composed: true}
+      source: {id: vaidya, where: 'prI, p. 493'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tuz.v4
+  lemma: tuz
+  pos: v
+  verb: {root: tuz, gana: 4, prefixes: [], upadesha: tu\za~, padas: [P]}
+  present: tuzyati
+  level: 2
+  topics: [feelings]
+  related: [santoza.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tuz.v4#1
+      hi: संतुष्ट होना, ख़ुश होना
+      en: to be satisfied, to be content
+      usage: classical
+      cases: {hi: 'जिस बात से संतोष हो, वह तृतीया (रामेण) में।', en: What satisfies one is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: sADuH alpena tuzyati, hi: भला आदमी थोड़े से संतुष्ट हो जाता है।, en: A good man is content with little., composed: true}
+      source: {id: vaidya, where: 'tuz, p. 313'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hfz.v4
+  lemma: hfz
+  pos: v
+  verb: {root: hfz, gana: 4, prefixes: [], upadesha: hfza~, padas: [P]}
+  present: hfzyati
+  level: 2
+  topics: [feelings]
+  related: [harza.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: hfz.v4#1
+      hi: ख़ुश होना, हर्षित होना
+      en: to rejoice, to be delighted
+      usage: classical
+      examples:
+        - {sa: mitram dfzwvA saH hfzyati, hi: मित्र को देखकर वह ख़ुश होता है।, en: 'Seeing his friend, he is delighted.', composed: true}
+      source: {id: vaidya, where: 'hfz, p. 836'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nand.v1
+  lemma: nand
+  pos: v
+  verb: {root: nand, gana: 1, prefixes: [], upadesha: wunadi~, padas: [P]}
+  present: nandati
+  level: 3
+  topics: [feelings]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nand.v1#1
+      hi: आनंदित होना, ख़ुश होना
+      en: to rejoice, to be glad
+      usage: classical
+      cases: {hi: 'जिस बात पर ख़ुशी हो, वह तृतीया (रामेण) या द्वितीया (रामम्) में।', en: What one rejoices at is in the instrumental (rāmeṇa) or the accusative (rāmam).}
+      examples:
+        - {sa: mAtA putrasya jayena nandati, hi: माँ बेटे की जीत से ख़ुश होती है।, en: The mother rejoices at her son's victory., composed: true}
+      source: {id: dcs_lookup, where: '157792'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBi-nand.v1
+  lemma: aBinand
+  pos: v
+  verb: {root: nand, gana: 1, prefixes: [aBi], upadesha: wunadi~, padas: [P]}
+  present: aBinandati
+  level: 4
+  topics: [speech, feelings]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aBi-nand.v1#1
+      hi: स्वागत करना, सराहना, बधाई देना
+      en: to welcome, to approve, to congratulate
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: janAH vIram aBinandanti, hi: लोग वीर का अभिनंदन करते हैं।, en: The people hail the hero., composed: true}
+      source: {id: dcs_lookup, where: '158690'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mud.v1
+  lemma: mud
+  pos: v
+  verb: {root: mud, gana: 1, prefixes: [], upadesha: muda~\, padas: [A]}
+  present: modate
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: mud.v1#1
+      hi: प्रसन्न होना
+      en: to be glad, to rejoice
+      usage: classical
+      examples:
+        - {sa: mitrARAm samAgame janAH modante, hi: मित्रों के मिलने पर लोग प्रसन्न होते हैं।, en: People are glad when friends meet., composed: true}
+      source: {id: vaidya, where: 'mud, p. 577'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ram.v1
+  lemma: ram
+  pos: v
+  verb: {root: ram, gana: 1, prefixes: [], upadesha: ra\mu~\, padas: [A]}
+  present: ramate
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ram.v1#1
+      hi: रमना, मन लगना, आनंद लेना
+      en: to enjoy oneself, to delight in
+      usage: classical
+      cases: {hi: 'जिसमें मन रमे, वह सप्तमी (रामे) में; जिसके साथ, वह तृतीया (रामेण) में।', en: 'What one delights in is in the locative (rāme), the companion in the instrumental (rāmeṇa).'}
+      examples:
+        - {sa: tasya manaH vidyAyAm ramate, hi: उसका मन विद्या में रमता है।, en: His mind delights in learning., composed: true}
+      source: {id: dcs_lookup, where: '157997'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-ram.v1
+  lemma: viram
+  pos: v
+  verb: {root: ram, gana: 1, prefixes: [vi], upadesha: ra\mu~\, padas: [P]}
+  present: viramati
+  level: 2
+  topics: [work, time]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-ram.v1#1
+      hi: रुकना, बंद करना, बाज़ आना
+      en: to stop, to cease
+      usage: classical
+      cases: {hi: 'जिस काम से रुकें, वह पंचमी (रामात्) में।', en: What one stops doing is in the ablative (rāmāt).}
+      note: {hi: 'वि के साथ परस्मैपद: विरमति, "विरमते" नहीं।', en: 'With vi the active voice is used: viramati, not viramate.'}
+      examples:
+        - {sa: saH pApAt viramati, hi: वह पाप से बाज़ आता है।, en: He desists from evil., composed: true}
+      source: {id: vaidya, where: 'ram, p. 606'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-ram.v1
+  lemma: uparam
+  pos: v
+  verb: {root: ram, gana: 1, prefixes: [upa], upadesha: ra\mu~\, padas: [A]}
+  present: uparamate
+  level: 5
+  topics: [death, time]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-ram.v1#1
+      hi: रुक जाना, थम जाना
+      en: to cease, to stop
+      usage: classical
+      cases: {hi: 'जिससे रुकें, वह पंचमी (रामात्) में।', en: What one ceases from is in the ablative (rāmāt).}
+      examples:
+        - {sa: cittam yogena uparamate, hi: योग से चित्त थम जाता है।, en: By yoga the mind comes to rest., composed: true}
+      source: {id: vaidya, where: 'ram, p. 606'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: has.v1
+  lemma: has
+  pos: v
+  verb: {root: has, gana: 1, prefixes: [], upadesha: hase~, padas: [P]}
+  present: hasati
+  level: 1
+  topics: [feelings]
+  related: [hAsa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: has.v1#1
+      hi: हँसना
+      en: to laugh
+      usage: classical
+      cases: {hi: 'जिस पर हँसें, वह द्वितीया (रामम्) या तृतीया (रामेण) में मिलता है।', en: The person laughed at is in the accusative (rāmam); the instrumental (rāmeṇa) is also found.}
+      examples:
+        - {sa: bAlAH hasanti, hi: बच्चे हँसते हैं।, en: The children laugh., composed: true}
+      source: {id: vaidya, where: 'has, p. 829'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: smi.v1
+  lemma: smi
+  pos: v
+  verb: {root: smi, gana: 1, prefixes: [], upadesha: zmi\N, padas: [A]}
+  present: smayate
+  level: 3
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: smi.v1#1
+      hi: मुस्कुराना
+      en: to smile
+      usage: classical
+      examples:
+        - {sa: SiSuH smayate, hi: शिशु मुस्कुराता है।, en: The baby smiles., composed: true}
+      source: {id: vaidya, where: 'smi, p. 817'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-smi.v1
+  lemma: vismi
+  pos: v
+  verb: {root: smi, gana: 1, prefixes: [vi], upadesha: zmi\N, padas: [A]}
+  present: vismayate
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-smi.v1#1
+      hi: हैरान होना, चकित होना
+      en: to be amazed, to wonder
+      usage: classical
+      cases: {hi: 'जिस बात पर अचरज हो, वह तृतीया (रामेण) में।', en: What one wonders at is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: janAH tasya sAhasena vismayante, hi: लोग उसके साहस पर चकित होते हैं।, en: People are amazed at his daring., composed: true}
+      source: {id: dcs_lookup, where: '164486'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rud.v2
+  lemma: rud
+  pos: v
+  verb: {root: rud, gana: 2, prefixes: [], upadesha: rudi~r, padas: [P]}
+  present: roditi
+  level: 1
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: rud.v2#1
+      hi: रोना
+      en: to weep, to cry
+      usage: classical
+      examples:
+        - {sa: SiSuH roditi, hi: शिशु रोता है।, en: The baby cries., composed: true}
+      source: {id: vaidya, where: 'rud, p. 613'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Suc.v1
+  lemma: Suc
+  pos: v
+  verb: {root: Suc, gana: 1, prefixes: [], upadesha: Suca~, padas: [P]}
+  present: Socati
+  level: 3
+  topics: [feelings, death]
+  related: [Soka.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Suc.v1#1
+      hi: शोक करना, दुखी होना
+      en: to grieve, to mourn
+      usage: classical
+      cases: {hi: 'जिसके लिए शोक करें, वह द्वितीया (रामम्) में।', en: The one mourned is in the accusative (rāmam).}
+      examples:
+        - {sa: mA Suca, hi: शोक मत करो।, en: Do not grieve., composed: true}
+      source: {id: vaidya, where: 'Suc, p. 723'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BI.v3
+  lemma: BI
+  pos: v
+  verb: {root: BI, gana: 3, prefixes: [], upadesha: YiBI\, padas: [P]}
+  present: biBeti
+  level: 2
+  topics: [feelings]
+  related: [Baya.n, BIta.adj]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: BI.v3#1
+      hi: डरना
+      en: to fear, to be afraid
+      usage: classical
+      cases: {hi: 'जिससे डरें, वह पंचमी (रामात्) में।', en: What is feared is in the ablative (rāmāt).}
+      examples:
+        - {sa: mfgaH siMhAt biBeti, hi: हिरन शेर से डरता है।, en: The deer is afraid of the lion., composed: true}
+      source: {id: vaidya, where: 'BI, p. 528'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tras.v4
+  lemma: tras
+  pos: v
+  verb: {root: tras, gana: 4, prefixes: [], upadesha: trasI~, padas: [P]}
+  present: trasyati
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tras.v4#1
+      hi: डर जाना, काँप उठना
+      en: to be frightened, to tremble with fear
+      usage: classical
+      cases: {hi: 'जिससे या जहाँ से, वह पंचमी (रामात्) में।', en: 'The source, or what one moves away from, is in the ablative (rāmāt).'}
+      examples:
+        - {sa: mfgaH SabdAt trasyati, hi: हिरन आवाज़ से डर जाता है।, en: The deer is frightened by the noise., composed: true}
+      source: {id: vaidya, where: 'tras, p. 317'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-vij.v6
+  lemma: udvij
+  pos: v
+  verb: {root: vij, gana: 6, prefixes: [ud], upadesha: o~vijI~\, padas: [A]}
+  present: udvijate
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ud-vij.v6#1
+      hi: घबराना, बेचैन होना, डरना
+      en: to be agitated, to shrink from
+      usage: classical
+      cases: {hi: 'जिससे घबराएँ, वह पंचमी (रामात्) में।', en: What one shrinks from is in the ablative (rāmāt).}
+      examples:
+        - {sa: DIraH duHKAt na udvijate, hi: धीर व्यक्ति दुख से नहीं घबराता।, en: A steady person is not shaken by sorrow., composed: true}
+      source: {id: dcs_lookup, where: '160289'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kruD.v4
+  lemma: kruD
+  pos: v
+  verb: {root: kruD, gana: 4, prefixes: [], upadesha: kru\Da~, padas: [P]}
+  present: kruDyati
+  level: 2
+  topics: [feelings, faults]
+  related: [kroDa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kruD.v4#1
+      hi: क्रोध करना, ग़ुस्सा होना
+      en: to be angry
+      usage: classical
+      cases: {hi: 'जिस पर क्रोध हो, वह चतुर्थी (रामाय) में ("पर" के लिए सप्तमी नहीं)।', en: 'The person one is angry with is in the dative (rāmāya), not the locative.'}
+      examples:
+        - {sa: pitA putrAya kruDyati, hi: पिता बेटे पर ग़ुस्सा होता है।, en: The father is angry with his son., composed: true}
+      source: {id: vaidya, where: 'kruD, p. 216'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kup.v4
+  lemma: kup
+  pos: v
+  verb: {root: kup, gana: 4, prefixes: [], upadesha: kupa~, padas: [P]}
+  present: kupyati
+  level: 3
+  topics: [feelings, faults]
+  near:
+    - {id: kruD.v4, hi: अर्थ लगभग एक; दोनों में चतुर्थी, en: nearly the same meaning; both take the dative}
+  related: [kopa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kup.v4#1
+      hi: कुपित होना, ग़ुस्सा होना
+      en: to be angry
+      usage: classical
+      cases: {hi: 'जिस पर कोप हो, वह चतुर्थी (रामाय) में।', en: The person one is angry with is in the dative (rāmāya).}
+      examples:
+        - {sa: rAjA duzwAya kupyati, hi: राजा दुष्ट पर कुपित होता है।, en: The king is angry with the wicked man., composed: true}
+      source: {id: vaidya, where: 'kup, p. 195'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: druh.v4
+  lemma: druh
+  pos: v
+  verb: {root: druh, gana: 4, prefixes: [], upadesha: dru\ha~, padas: [P]}
+  present: druhyati
+  level: 4
+  topics: [faults, conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: druh.v4#1
+      hi: द्रोह करना, बुरा चाहना
+      en: to bear malice, to seek to harm
+      usage: classical
+      cases: {hi: 'जिससे द्रोह करें, वह चतुर्थी (रामाय) में।', en: The person harmed is in the dative (rāmāya).}
+      examples:
+        - {sa: mitrAya na druhyet, hi: मित्र से द्रोह न करे।, en: One should not betray a friend., composed: true}
+      source: {id: vaidya, where: 'druh, p. 349'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Irzy.v1
+  lemma: Irzy
+  pos: v
+  verb: {root: Irzy, gana: 1, prefixes: [], upadesha: Irzya~, padas: [P]}
+  present: Irzyati
+  level: 4
+  topics: [faults]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Irzy.v1#1
+      hi: ईर्ष्या करना, जलना
+      en: to envy, to be jealous
+      usage: classical
+      cases: {hi: 'जिससे ईर्ष्या हो, वह चतुर्थी (रामाय) में।', en: The person envied is in the dative (rāmāya).}
+      examples:
+        - {sa: durjanaH guRine Irzyati, hi: दुष्ट गुणी से जलता है।, en: A bad man envies the virtuous., composed: true}
+      source: {id: vaidya, where: 'Irzy, p. 120'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dviz.v2
+  lemma: dviz
+  pos: v
+  verb: {root: dviz, gana: 2, prefixes: [], upadesha: dvi\za~^, padas: [P, A]}
+  present: dvezwi
+  level: 3
+  topics: [feelings, conflict]
+  related: [dveza.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: dviz.v2#1
+      hi: द्वेष करना, नफ़रत करना
+      en: to hate
+      usage: classical
+      cases: {hi: 'जिससे द्वेष हो, वह द्वितीया (रामम्) में ("से" के लिए तृतीया नहीं)।', en: The person hated is in the accusative (rāmam).}
+      examples:
+        - {sa: muniH kam api na dvezwi, hi: मुनि किसी से द्वेष नहीं करता।, en: The sage hates no one., composed: true}
+      source: {id: vaidya, where: 'dviz, p. 351'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lajj.v6
+  lemma: lajj
+  pos: v
+  verb: {root: lajj, gana: 6, prefixes: [], upadesha: o~lasjI~\, padas: [A]}
+  present: lajjate
+  level: 3
+  topics: [feelings]
+  related: [lajjA.n]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: lajj.v6#1
+      hi: शरमाना, लज्जित होना
+      en: to be ashamed, to be shy
+      usage: classical
+      cases: {hi: 'जिस बात से लज्जा हो, वह तृतीया (रामेण) में।', en: What one is ashamed of is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: saH svena karmaRA lajjate, hi: वह अपने काम से लज्जित होता है।, en: He is ashamed of what he did., composed: true}
+      source: {id: dcs_lookup, where: '159185'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: luB.v4
+  lemma: luB
+  pos: v
+  verb: {root: luB, gana: 4, prefixes: [], upadesha: luBa~, padas: [P]}
+  present: luByati
+  level: 4
+  topics: [faults, wish]
+  related: [loBa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: luB.v4#1
+      hi: लालच करना, ललचाना
+      en: to covet, to be greedy
+      usage: classical
+      cases: {hi: 'जिसका लालच हो, वह सप्तमी (रामे) या चतुर्थी (रामाय) में।', en: What is coveted is in the locative (rāme) or the dative (rāmāya).}
+      examples:
+        - {sa: kfpaRaH Dane luByati, hi: कंजूस धन का लालच करता है।, en: The miser is greedy for money., composed: true}
+      source: {id: ashtadhyayi, where: '04.0153'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: spfh.v10
+  lemma: spfh
+  pos: v
+  verb: {root: spfh, gana: 10, prefixes: [], upadesha: spfha, padas: [P]}
+  present: spfhayati
+  level: 4
+  topics: [wish]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: spfh.v10#1
+      hi: चाहना, तरसना
+      en: to long for, to desire eagerly
+      usage: classical
+      cases: {hi: 'जो चाहें, वह चतुर्थी (रामाय) में।', en: What is longed for is in the dative (rāmāya).}
+      examples:
+        - {sa: bAlikA puzpeByaH spfhayati, hi: लड़की फूलों के लिए तरसती है।, en: The girl longs for flowers., composed: true}
+      source: {id: vaidya, where: 'spfh, p. 814'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBi-laz.v1
+  lemma: aBilaz
+  pos: v
+  verb: {root: laz, gana: 1, prefixes: [aBi], upadesha: laza~^, padas: [P]}
+  present: aBilazati
+  level: 4
+  topics: [wish]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: aBi-laz.v1#1
+      hi: चाहना, इच्छा करना
+      en: to desire, to wish for
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH vidyAm aBilazati, hi: वह विद्या चाहता है।, en: He desires learning., composed: true}
+      source: {id: vaidya, where: 'laz, p. 623'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-SaMs.v1
+  lemma: ASaMs
+  pos: v
+  verb: {root: SaMs, gana: 1, prefixes: [A], upadesha: Sasi~\, padas: [A]}
+  present: ASaMsate
+  level: 4
+  topics: [wish, hope]
+  near:
+    - {id: A-SAs.v2, hi: आशीर्वाद या शुभकामना देना, en: to wish someone well}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-SaMs.v1#1
+      hi: आशा करना
+      en: to hope, to hope for
+      usage: classical
+      cases: {hi: 'जिसकी आशा हो, वह द्वितीया (रामम्) में।', en: What is hoped for is in the accusative (rāmam).}
+      examples:
+        - {sa: vayam jayam ASaMsAmahe, hi: हम जीत की आशा करते हैं।, en: We hope for victory., composed: true}
+      source: {id: vaidya, where: 'SaMs, p. 703'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-SAs.v2
+  lemma: ASAs
+  pos: v
+  verb: {root: SAs, gana: 2, prefixes: [A], upadesha: SAsu~\, padas: [A]}
+  present: ASAste
+  level: 4
+  topics: [wish, hope]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-SAs.v2#1
+      hi: शुभकामना करना, चाहना
+      en: to wish for, to pray for (a blessing)
+      usage: classical
+      cases: {hi: 'जो चाहें, वह द्वितीया (रामम्) में।', en: What is wished for is in the accusative (rāmam).}
+      examples:
+        - {sa: vayam tava kuSalam ASAsmahe, hi: हम तुम्हारी कुशल चाहते हैं।, en: We wish you well., composed: true}
+      source: {id: vaidya, where: 'SAs, p. 716'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-Svas.v2
+  lemma: viSvas
+  pos: v
+  verb: {root: Svas, gana: 2, prefixes: [vi], upadesha: Svasa~, padas: [P]}
+  present: viSvasiti
+  level: 2
+  topics: [trust]
+  related: [viSvAsa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-Svas.v2#1
+      hi: भरोसा करना, विश्वास करना
+      en: to trust, to have confidence in
+      usage: classical
+      cases: {hi: 'जिस पर भरोसा हो, वह सप्तमी (रामे) में।', en: The person trusted is in the locative (rāme).}
+      examples:
+        - {sa: aham tvayi viSvasimi, hi: मुझे तुम पर भरोसा है।, en: I trust you., composed: true}
+      source: {id: vaidya, where: 'Svas, p. 735'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-Svas.v2.2
+  lemma: ASvAsay
+  pos: v
+  verb: {root: Svas, gana: 2, prefixes: [A], upadesha: Svasa~, padas: [P], derived: causative}
+  present: ASvAsayati
+  level: 4
+  topics: [feelings]
+  false_friend: {hi: हिंदी "आश्वासन" = वादा; यहाँ मुख्य अर्थ ढाढ़स देना है।, en: 'Hindi āśvāsan is an "assurance"; the verb means "to console, to give courage".'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-Svas.v2.2#1
+      hi: दिलासा देना, ढाढ़स बँधाना
+      en: to console, to reassure
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: mitram mAm ASvAsayati, hi: मित्र मुझे दिलासा देता है।, en: My friend consoles me., composed: true}
+      source: {id: vaidya, where: 'Svas, p. 735'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Svas.v2
+  lemma: Svas
+  pos: v
+  verb: {root: Svas, gana: 2, prefixes: [], upadesha: Svasa~, padas: [P]}
+  present: Svasiti
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Svas.v2#1
+      hi: साँस लेना
+      en: to breathe
+      usage: classical
+      examples:
+        - {sa: saH SanEH Svasiti, hi: वह धीरे साँस लेता है।, en: He breathes softly., composed: true}
+      source: {id: vaidya, where: 'Svas, p. 735'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Srad-DA.v3
+  lemma: SradDA
+  pos: v
+  verb: {root: DA, gana: 3, prefixes: [Srad], upadesha: quDA\Y, padas: [P, A]}
+  present: SradDatte
+  level: 4
+  topics: [trust, religion]
+  related: [SradDA.n]
+  checked: [dcs_lookup, ashtadhyayi]
+  senses:
+    - id: Srad-DA.v3#1
+      hi: श्रद्धा रखना, सच मानना
+      en: to have faith in, to believe
+      usage: classical
+      cases: {hi: 'जो बात मानें, वह द्वितीया (रामम्) में; जिस व्यक्ति पर श्रद्धा हो, वह षष्ठी (रामस्य) या सप्तमी (रामे) में मिलता है।', en: What is believed is in the accusative (rāmam); the person trusted is found in the genitive (rāmasya) or locative (rāme).}
+      source: {id: dcs_lookup, where: '164686'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sah.v1
+  lemma: sah
+  pos: v
+  verb: {root: sah, gana: 1, prefixes: [], upadesha: zaha~\, padas: [A]}
+  present: sahate
+  level: 2
+  topics: [virtue, feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sah.v1#1
+      hi: सहना, बर्दाश्त करना
+      en: to endure, to bear
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: DIraH duHKam sahate, hi: धीर व्यक्ति दुख सहता है।, en: A steady person endures sorrow., composed: true}
+      source: {id: vaidya, where: 'sah, p. 768'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzam.v1
+  lemma: kzam
+  pos: v
+  verb: {root: kzam, gana: 1, prefixes: [], upadesha: kzamU~\z, padas: [A]}
+  present: kzamate
+  level: 3
+  topics: [virtue]
+  related: [kzamA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kzam.v1#1
+      hi: क्षमा करना, माफ़ करना
+      en: to forgive, to pardon
+      usage: classical
+      cases: {hi: 'जो अपराध क्षमा करें, वह द्वितीया (रामम्) में; जिसका, वह षष्ठी (रामस्य) में, कभी चतुर्थी (रामाय) में।', en: 'The offence is in the accusative (rāmam); the person forgiven in the genitive (rāmasya), sometimes the dative (rāmāya).'}
+      examples:
+        - {sa: mAtA putrasya aparADam kzamate, hi: माँ बेटे का अपराध क्षमा करती है।, en: The mother forgives her son's offence., composed: true}
+      source: {id: vaidya, where: 'kzam, p. 219'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muh.v4
+  lemma: muh
+  pos: v
+  verb: {root: muh, gana: 4, prefixes: [], upadesha: mu\ha~, padas: [P]}
+  present: muhyati
+  level: 4
+  topics: [thinking, faults]
+  related: [moha.n]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: muh.v4#1
+      hi: मोह में पड़ना, भ्रमित होना
+      en: to be bewildered, to be deluded
+      usage: classical
+      examples:
+        - {sa: naraH Danasya loBena muhyati, hi: धन के लालच में आदमी भटक जाता है।, en: Greed for money leads a man astray., composed: true}
+      source: {id: dcs_lookup, where: '157970'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-sad.v1
+  lemma: prasad
+  pos: v
+  verb: {root: sad, gana: 1, prefixes: [pra], upadesha: za\dx~, padas: [P]}
+  present: prasIdati
+  level: 4
+  topics: [feelings]
+  related: [prasanna.adj, prasAda.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-sad.v1#1
+      hi: प्रसन्न होना, कृपा करना
+      en: to be pleased, to be gracious
+      usage: classical
+      cases: {hi: 'जिस पर कृपा हो, वह षष्ठी (रामस्य) या सप्तमी (रामे) में।', en: The person favoured is in the genitive (rāmasya) or the locative (rāme).}
+      examples:
+        - {sa: devi prasIda, hi: 'देवी, प्रसन्न हो।', en: 'Goddess, be gracious.', composed: true}
+      source: {id: vaidya, where: 'sad, p. 751'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pra-sad.v1#2
+      hi: साफ़ होना, निर्मल होना (पानी, मन)
+      en: to become clear, to grow calm (water, the mind)
+      usage: classical
+      source: {id: vaidya, where: 'sad, p. 751'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-sad.v1
+  lemma: vizad
+  pos: v
+  verb: {root: sad, gana: 1, prefixes: [vi], upadesha: za\dx~, padas: [P]}
+  present: vizIdati
+  level: 4
+  topics: [feelings]
+  related: [vizAda.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: vi-sad.v1#1
+      hi: दुखी होना, हिम्मत हारना
+      en: to despair, to be dejected
+      usage: classical
+      note: {hi: 'सद् का स् यहाँ ष् हो जाता है: विषीदति।', en: 'The s of sad becomes ṣ here: viṣīdati.'}
+      examples:
+        - {sa: mA vizIda, hi: हिम्मत मत हारो।, en: Do not despair., composed: true}
+      source: {id: vaidya, where: 'sad, p. 751'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: day.v1
+  lemma: day
+  pos: v
+  verb: {root: day, gana: 1, prefixes: [], upadesha: daya~\, padas: [A]}
+  present: dayate
+  level: 4
+  topics: [virtue]
+  related: [dayA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: day.v1#1
+      hi: दया करना
+      en: to have pity on
+      usage: classical
+      cases: {hi: 'जिस पर दया हो, वह षष्ठी (रामस्य) में; द्वितीया (रामम्) भी मिलती है।', en: The person pitied is in the genitive (rāmasya); the accusative (rāmam) is also found.}
+      examples:
+        - {sa: sajjanaH dInAnAm dayate, hi: भला आदमी दीनों पर दया करता है।, en: A good man has pity on the poor., composed: true}
+      source: {id: vaidya, where: 'day, p. 325'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kamp.v1
+  lemma: kamp
+  pos: v
+  verb: {root: kamp, gana: 1, prefixes: [], upadesha: kapi~\, padas: [A]}
+  present: kampate
+  level: 3
+  topics: [body, feelings]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kamp.v1#1
+      hi: काँपना, हिलना
+      en: to tremble, to shake
+      usage: classical
+      examples:
+        - {sa: SItena vfdDaH kampate, hi: ठंड से बूढ़ा काँपता है।, en: The old man shivers with cold., composed: true}
+      source: {id: dcs_lookup, where: '156156'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-kamp.v1
+  lemma: anukamp
+  pos: v
+  verb: {root: kamp, gana: 1, prefixes: [anu], upadesha: kapi~\, padas: [A]}
+  present: anukampate
+  level: 5
+  topics: [virtue]
+  checked: [dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-kamp.v1#1
+      hi: दया करना, तरस खाना
+      en: to pity, to have compassion on
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: muniH prARinaH anukampate, hi: मुनि प्राणियों पर दया करता है।, en: The sage has compassion on living beings., composed: true}
+      source: {id: dcs_lookup, where: '157679'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyaT.v1
+  lemma: vyaT
+  pos: v
+  verb: {root: vyaT, gana: 1, prefixes: [], upadesha: vyaTa~\, padas: [A]}
+  present: vyaTate
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vyaT.v1#1
+      hi: दुखी होना, पीड़ा पाना
+      en: to be pained, to be distressed
+      usage: classical
+      examples:
+        - {sa: tava duHKena aham vyaTe, hi: तुम्हारे दुख से मुझे दुख होता है।, en: Your sorrow pains me., composed: true}
+      source: {id: vaidya, where: 'vyaT, p. 697'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kliS.v9
+  lemma: kliS
+  pos: v
+  verb: {root: kliS, gana: 9, prefixes: [], upadesha: kliSU~, padas: [P]}
+  present: kliSnAti
+  level: 5
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kliS.v9#1
+      hi: सताना, दुख देना
+      en: to torment, to trouble
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: cintA cittam kliSnAti, hi: चिंता मन को सताती है।, en: Worry torments the mind., composed: true}
+      source: {id: vaidya, where: 'kliS, p. 217'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pIq.v10
+  lemma: pIq
+  pos: v
+  verb: {root: pIq, gana: 10, prefixes: [], upadesha: pIqa~, padas: [P]}
+  present: pIqayati
+  level: 4
+  topics: [feelings, body]
+  related: [pIqA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pIq.v10#1
+      hi: पीड़ा देना, सताना
+      en: to hurt, to torment
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: rogaH dehinam pIqayati, hi: रोग शरीरधारी को सताता है।, en: Illness torments the embodied man., composed: true}
+      source: {id: vaidya, where: 'pIq, p. 439'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tap.v1
+  lemma: tap
+  pos: v
+  verb: {root: tap, gana: 1, prefixes: [], upadesha: ta\pa~, padas: [P]}
+  present: tapati
+  level: 4
+  topics: [feelings, nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tap.v1#1
+      hi: तपना, तपाना
+      en: to be hot, to heat, to shine (of the sun)
+      usage: classical
+      examples:
+        - {sa: sUryaH tapati, hi: सूरज तपता है।, en: The sun burns hot., composed: true}
+      source: {id: vaidya, where: 'tap, p. 303'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tap.v1#2
+      hi: तपाना, सताना
+      en: to torment, to pain
+      usage: classical
+      source: {id: vaidya, where: 'tap, p. 303'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-BU.v1
+  lemma: anuBU
+  pos: v
+  verb: {root: BU, gana: 1, prefixes: [anu], upadesha: BU, padas: [P]}
+  present: anuBavati
+  level: 2
+  topics: [feelings, knowing]
+  related: [anuBava.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: anu-BU.v1#1
+      hi: अनुभव करना, महसूस करना, भोगना
+      en: to experience, to feel
+      usage: classical
+      cases: {hi: 'जो महसूस हो, वह द्वितीया (रामम्) में।', en: What is felt is in the accusative (rāmam).}
+      note: {hi: '"अनुभवं करोमि" की ज़रूरत नहीं; क्रिया अपने आप काफ़ी है।', en: No need for anubhavaṃ karomi; the verb alone is enough.}
+      examples:
+        - {sa: aham Anandam anuBavAmi, hi: मैं आनंद महसूस करता हूँ।, en: I feel joy., composed: true}
+      source: {id: vaidya, where: 'BU, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sparD.v1
+  lemma: sparD
+  pos: v
+  verb: {root: sparD, gana: 1, prefixes: [], upadesha: sparDa~\, padas: [A]}
+  present: sparDate
+  level: 5
+  topics: [conflict]
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sparD.v1#1
+      hi: होड़ करना, मुक़ाबला करना
+      en: to compete, to rival
+      usage: classical
+      cases: {hi: 'जिससे होड़ हो, वह तृतीया (रामेण) में।', en: The rival is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: saH BrAtrA saha sparDate, hi: वह भाई से होड़ करता है।, en: He competes with his brother., composed: true}
+      source: {id: vaidya, where: 'sparD, p. 813'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SaNk.v1
+  lemma: SaNk
+  pos: v
+  verb: {root: SaNk, gana: 1, prefixes: [], upadesha: Saki~\, padas: [A]}
+  present: SaNkate
+  level: 4
+  topics: [thinking, feelings]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: SaNk.v1#1
+      hi: शक करना, आशंका करना
+      en: to suspect, to doubt, to fear
+      usage: classical
+      cases: {hi: 'जिससे आशंका हो, वह पंचमी (रामात्) में; जो आशंका हो, वह द्वितीया (रामम्) में।', en: 'The one mistrusted is in the ablative (rāmāt), what is suspected in the accusative (rāmam).'}
+      examples:
+        - {sa: saH pApam SaNkate, hi: उसे अनिष्ट की आशंका है।, en: He fears some evil., composed: true}
+      source: {id: vaidya, where: 'SaNk, p. 705'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: garj.v1
+  lemma: garj
+  pos: v
+  verb: {root: garj, gana: 1, prefixes: [], upadesha: garja~, padas: [P]}
+  present: garjati
+  level: 4
+  topics: [nature, animals]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: garj.v1#1
+      hi: गरजना, दहाड़ना
+      en: to roar, to thunder
+      usage: classical
+      examples:
+        - {sa: meGAH garjanti, hi: बादल गरजते हैं।, en: The clouds thunder., composed: true}
+      source: {id: vaidya, where: 'garj, p. 237'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-df.v6
+  lemma: Adf
+  pos: v
+  verb: {root: df, gana: 6, prefixes: [A], upadesha: df\N, padas: [A]}
+  present: Adriyate
+  level: 4
+  topics: [virtue]
+  related: [Adara.n]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-df.v6#1
+      hi: आदर करना
+      en: to respect, to honour
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      note: {hi: 'हिंदी "गुरु का आदर", संस्कृत में द्वितीया: गुरुम्।', en: Hindi says "respect of the teacher"; the Sanskrit verb takes the accusative.}
+      examples:
+        - {sa: CAtrAH gurum Adriyante, hi: छात्र गुरु का आदर करते हैं।, en: The students respect their teacher., composed: true}
+      source: {id: dcs_lookup, where: '159780'}
+      hi_by: sanstok
+      reviewed: false

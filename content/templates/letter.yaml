@@ -1,0 +1,68 @@
+title: {hi: "पत्र", en: "Letter"}
+what:
+  hi: "किसी एक व्यक्ति से बात करने के लिए, चाहे वह आज का मित्र हो या भविष्य का कोई अनजान पाठक।"
+  en: "For speaking to one person, a friend today or an unknown reader in the future."
+parts:
+  - id: greeting
+    title: {hi: "अभिवादन", en: "Greeting"}
+    what:
+      hi: "किसे लिख रहे हैं और कहाँ से, यह पहले ही बता दीजिए। शब्द उस व्यक्ति के अनुसार चुनिए।"
+      en: "Say first whom you are writing to and from where. Choose words that suit that person."
+    questions:
+      - {hi: "पत्र किसके लिए है? वह आपका कौन है?", en: "Who is the letter for? What are they to you?"}
+      - {hi: "आप कहाँ से और किस दिन लिख रहे हैं?", en: "Where and on what day are you writing?"}
+  - id: news
+    title: {hi: "कुशल-समाचार", en: "News and good wishes"}
+    what:
+      hi: "अपना हाल बताइए और उनका पूछिए। दो-तीन वाक्य काफ़ी हैं।"
+      en: "Say how you are and ask how they are. Two or three sentences are enough."
+    questions:
+      - {hi: "आप कैसे हैं? पिछली बार के बाद क्या बदला?", en: "How are you? What has changed since last time?"}
+  - id: matter
+    title: {hi: "मुख्य बात", en: "The matter"}
+    what:
+      hi: "सबसे ज़रूरी बात सबसे पहले। फिर कारण और उदाहरण। आगे की कोई बात पीछे कही बात को न काटे।"
+      en: "Put the most important thing first, then reasons and examples. Nothing later should contradict what came before."
+    questions:
+      - {hi: "आप यह पत्र क्यों लिख रहे हैं? एक वाक्य में कहिए।", en: "Why are you writing? Say it in one sentence."}
+      - {hi: "पढ़कर वे क्या जानें, सोचें या करें?", en: "What should they know, think or do after reading?"}
+      - {hi: "क्या कोई बात छूट गई है, या कोई बात दो बार आई है?", en: "Is anything missing, or said twice?"}
+  - id: close
+    title: {hi: "समाप्ति", en: "Close"}
+    what:
+      hi: "शुभकामना, फिर अपना नाम।"
+      en: "A good wish, then your name."
+    questions:
+      - {hi: "उनके लिए आपकी एक सच्ची शुभकामना क्या है?", en: "What is one thing you truly wish for them?"}
+tips:
+  - hi: "अच्छे पत्र के छह गुण, जो कौटिल्य ने गिनाए हैं: बातों का सही क्रम, आपसी मेल, पूरापन, मधुरता, गरिमा और स्पष्टता।"
+    en: "Six merits of a good letter, listed by Kauṭilya: right order, connection, completeness, sweetness, dignity and clarity."
+  - {hi: "जाने-पहचाने शब्द चुनिए; स्पष्टता उन्हीं से आती है।", en: "Choose well-known words; they are what makes a letter clear."}
+formulas:
+  - part: greeting
+    text: "स्वस्ति"
+    meaning: {hi: "कल्याण हो", en: "May it be well"}
+    note:
+      hi: "पारंपरिक पत्र इसी शब्द से शुरू होता है।"
+      en: "The traditional letter begins with this word."
+    source: {id: apte-guide, where: "§§427–437"}
+  - part: matter
+    text: "सप्रणामं प्रार्थयते"
+    meaning: {hi: "प्रणाम सहित निवेदन करता है", en: "with a bow, makes this request"}
+    note:
+      hi: "पुराने ढंग में लिखने वाला अपने बारे में अन्य पुरुष में लिखता है: 'अमुक ... निवेदन करता है'।"
+      en: "In the old manner the writer speaks of themselves in the third person: 'So-and-so requests ...'."
+    source: {id: pathak-7, where: "p. 530"}
+  - part: close
+    text: "इति शम्"
+    meaning: {hi: "बस, सब कल्याण हो", en: "That is all; may it be well"}
+    note: {hi: "छोटी और हर जगह ठीक बैठने वाली समाप्ति।", en: "A short close that suits any letter."}
+    source: {id: apte-guide, where: "§§427–437"}
+  - part: close
+    text: "सर्वं शिवम् ।"
+    meaning: {hi: "सब मंगल है।", en: "All is well."}
+    source: {id: pathak-7, where: "p. 530"}
+sources:
+  - {id: arthashastra, where: "2.10.5–12"}
+  - {id: apte-guide, where: "§§427–437"}
+  - {id: pathak-7, where: "p. 530"}

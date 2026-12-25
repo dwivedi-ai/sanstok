@@ -1,0 +1,180 @@
+id: B06
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मुझे संगीत अच्छा लगता है।" हिन्दी का यह ढंग संस्कृत में लगभग ज्यों का त्यों है:
+
+        **मह्यं सङ्गीतं रोचते** = मुझे संगीत अच्छा लगता है।
+
+        जो अच्छा लगे, वह कर्ता है। जिसे अच्छा लगे, वह चतुर्थी में। चीज़ें कई हों तो क्रिया बहुवचन में: **बालकाय मोदकाः रोचन्ते** = लड़के को लड्डू अच्छे लगते हैं।
+
+        ध्यान दीजिए: **रोचते**, **-ति** नहीं **-ते**। कुछ क्रियाएँ हमेशा यही अंत लेती हैं। इन अंतों को आत्मनेपद कहते हैं।
+
+        | | एक | कई |
+        |---|---|---|
+        | मैं, हम | **लभे** | **लभामहे** |
+        | तुम, तुम लोग | **लभसे** | **लभध्वे** |
+        | वह, वे | **लभते** | **लभन्ते** |
+
+        (**लभते** = पाता है)
+
+        अर्थ में कोई भेद नहीं है। **-ति** वाली क्रिया में **-ते** मत लगाइए, और **-ते** वाली में **-ति** नहीं।
+      en: |
+        "I like music." English makes the person who likes the subject. Sanskrit, like Hindi, says that music is pleasing to me:
+
+        **मह्यं सङ्गीतं रोचते** = I like music.
+
+        What pleases is the subject. The one who is pleased is in the dative. If several things please, the verb is plural: **बालकाय मोदकाः रोचन्ते** = the boy likes sweets.
+
+        Notice **रोचते**: not **-ति** but **-ते**. Some verbs always take these endings, which are called ātmanepada, the "middle" endings.
+
+        | | One | Several |
+        |---|---|---|
+        | I, we | **लभे** | **लभामहे** |
+        | you, you all | **लभसे** | **लभध्वे** |
+        | he, she, they | **लभते** | **लभन्ते** |
+
+        (**लभते** = gets, obtains)
+
+        There is no difference in meaning. Do not put **-ते** on a verb that takes **-ति**, or the other way round.
+  - kind: explain
+    text:
+      hi: |
+        ### -ते वाली क्रियाएँ
+
+        | | | |
+        |---|---|---|
+        | **लभते** | पाता है | **ज्ञानं लभते** |
+        | **सेवते** | सेवा करता है | **रुग्णं सेवते** |
+        | **वन्दते** | वंदना करता है | **देवं वन्दते** |
+        | **शोभते** | शोभा देता है, सुंदर लगता है | **पुष्पैः गृहं शोभते** |
+        | **मोदते** | प्रसन्न होता है | **बालिका मोदते** |
+        | **भाषते** | बोलता है | **सत्यं भाषते** |
+
+        "सेवा करता है" के लिए **सेवते** अकेला काफ़ी है। जिसकी सेवा हो, वह द्वितीया में।
+
+        ### क्रोध किस पर
+        **क्रुध्यति** = क्रोध करता है। इसका अंत **-ति** है, पर जिस पर क्रोध हो, वह चतुर्थी में: **जनकः पुत्राय क्रुध्यति** = पिता पुत्र पर क्रोध करता है। हिन्दी का "पर" देखकर सप्तमी मत लगाइए।
+
+        - **सङ्गीतम्** = संगीत, **मोदकः** = लड्डू
+        - **गुरोः** = गुरु से, गुरु का। **गुरोः ज्ञानं लभते** = गुरु से ज्ञान पाता है।
+      en: |
+        ### Verbs in -te
+
+        | | | |
+        |---|---|---|
+        | **लभते** | gets | **ज्ञानं लभते** |
+        | **सेवते** | serves, tends | **रुग्णं सेवते** |
+        | **वन्दते** | reveres, salutes | **देवं वन्दते** |
+        | **शोभते** | looks beautiful, is fitting | **पुष्पैः गृहं शोभते** |
+        | **मोदते** | rejoices | **बालिका मोदते** |
+        | **भाषते** | speaks | **सत्यं भाषते** |
+
+        The person served or revered is a plain object, in the accusative.
+
+        ### Angry with whom
+        **क्रुध्यति** = is angry. It ends in **-ति**, but the one it is aimed at stands in the dative: **जनकः पुत्राय क्रुध्यति** = the father is angry with his son.
+
+        - **सङ्गीतम्** = music, **मोदकः** = a sweet ball, laddu
+        - **गुरोः** = from the guru, of the guru. **गुरोः ज्ञानं लभते** = gets knowledge from the guru.
+  - {kind: example, example: {text: "तुभ्यं किं रोचते? मह्यं पुस्तकानि रोचन्ते।", meaning: {hi: "तुम्हें क्या अच्छा लगता है? मुझे पुस्तकें अच्छी लगती हैं।", en: "What do you like? I like books."}, composed: true}}
+  - {kind: example, example: {text: "यः सेवते सः मोदते।", meaning: {hi: "जो सेवा करता है, वह प्रसन्न रहता है। (**यः** = जो)", en: "Whoever serves is happy. (**यः** = whoever, the one who)"}, composed: true}}
+  - {kind: example, example: {text: "वयं परिश्रमेण धनं लभामहे।", meaning: {hi: "हम मेहनत से धन पाते हैं।", en: "We get money by hard work."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B06-1
+      kind: choose
+      prompt: {hi: "\"राम को फूल अच्छा लगता है\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"Rāma likes the flower\"."}
+      options: ["**रामः पुष्पं रोचते**", "**रामाय पुष्पं रोचते**", "**रामं पुष्पं रोचते**"]
+      answers: ["1"]
+      hints: [{hi: "यहाँ का \"को\" पाने वाले जैसा है, देखे जाने वाले जैसा नहीं।", en: "Rāma stands in the form of a receiver, not of an object."}]
+      skills: [govern.ruc, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: B06-2
+      kind: match
+      prompt: {hi: "क्रिया को अर्थ से जोड़िए।", en: "Match the verb with its meaning."}
+      options: ["**लभते**|पाता है · gets", "**शोभते**|सुंदर लगता है · looks beautiful", "**मोदते**|प्रसन्न होता है · rejoices", "**भाषते**|बोलता है · speaks", "**वन्दते**|वंदना करता है · reveres"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"लाभ\", \"शोभा\", \"आमोद\", \"भाषा\", \"वंदना\": हर क्रिया का हिन्दी में एक संबंधी है।", en: "Each has a relative in Hindi: “लाभ”, “शोभा”, “आमोद”, “भाषा”, “वंदना”."}]
+      skills: [verb.atmanepada]
+  - kind: exercise
+    exercise:
+      id: B06-3
+      kind: type_form
+      prompt: {hi: "\"वह पाता है\" से \"मैं पाता हूँ\"।", en: "From \"he gets\" to \"I get\"."}
+      show: "लभते"
+      answers: ["लभे"]
+      hints: [{hi: "\"मैं\" का यह अंत केवल एक स्वर है।", en: "The \"I\" ending here is a single vowel."}]
+      skills: [verb.atmanepada, "word:laB.v1"]
+  - kind: exercise
+    exercise:
+      id: B06-4
+      kind: type_form
+      prompt: {hi: "\"वह सेवा करता है\" से \"वे सेवा करते हैं\"।", en: "From \"he serves\" to \"they serve\"."}
+      show: "सेवते"
+      answers: ["सेवन्ते"]
+      hints: [{hi: "**लभन्ते** को देखिए।", en: "Look at **लभन्ते**."}]
+      skills: [verb.atmanepada, "word:sev.v1"]
+  - kind: exercise
+    exercise:
+      id: B06-5
+      kind: fill
+      prompt: {hi: "सीता को ये चित्र अच्छे लगते हैं।", en: "Sītā likes these pictures."}
+      show: "सीतायै एतानि चित्राणि ___।"
+      answers: ["रोचन्ते"]
+      hints: [{hi: "कर्ता चित्र हैं, और वे कई हैं।", en: "The pictures are the subject, and there are several."}]
+      skills: [govern.ruc, agree.verb]
+  - kind: exercise
+    exercise:
+      id: B06-6
+      kind: fix
+      prompt: {hi: "क्रिया का अंत दूसरे वर्ग का है। सुधारिए: फूल पेड़ पर सुंदर लगते हैं।", en: "The verb has the wrong set of endings. Repair: The flowers look beautiful on the tree."}
+      show: "वृक्षे पुष्पाणि शोभन्ति।"
+      answers: ["वृक्षे (पुष्पाणि/कुसुमानि) शोभन्ते"]
+      hints: [{hi: "यह क्रिया **रोचते** के परिवार की है।", en: "This verb belongs with **रोचते**."}]
+      skills: [verb.atmanepada, "word:SuB.v1"]
+  - kind: exercise
+    exercise:
+      id: B06-7
+      kind: fix
+      prompt: {hi: "हिन्दी का \"पर\" चला आया। सुधारिए: अध्यापक शिष्य पर क्रोध नहीं करता।", en: "The wrong case is used for the person. Repair: The teacher is not angry with the pupil."}
+      show: "अध्यापकः शिष्ये न क्रुध्यति।"
+      answers: ["(अध्यापकः/शिक्षकः) शिष्याय न_क्रुध्यति"]
+      hints: [{hi: "क्रोध भी किसी को \"मिलता\" है।", en: "Think of the anger as something the pupil receives."}]
+      skills: [govern.kruD]
+  - kind: exercise
+    exercise:
+      id: B06-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "सा वृद्धां सेवते, मधुरं च भाषते। तस्मात् सर्वे तां वन्दन्ते।"
+      answers: ["hi:वह बूढ़ी महिला की सेवा करती है और मीठा बोलती है। इसलिए सब उसकी वंदना करते हैं।", "hi:वह वृद्धा की सेवा करती है और मधुर बोलती है। इसलिए सब उसे प्रणाम करते हैं।", "en:She tends the old woman and speaks sweetly. So everyone reveres her.", "en:She serves the old lady and speaks sweetly. Therefore all honour her."]
+      hints: [{hi: "**तस्मात्** यहाँ \"इसलिए\" है: उस कारण से।", en: "**तस्मात्** here means \"for that reason\"."}]
+      skills: [verb.atmanepada, pron.tad]
+  - kind: exercise
+    exercise:
+      id: B06-9
+      kind: to_sanskrit
+      prompt: {hi: "मुझे संगीत बहुत अच्छा लगता है।", en: "I like music very much."}
+      answers: ["मह्यं सङ्गीतम् अतीव रोचते", "सङ्गीतं_मे अतीव रोचते"]
+      hints: [{hi: "\"मुझे\" देने वाला रूप है। \"बहुत\" के लिए पाठ A10 का शब्द।", en: "\"To me\" is the receiver form. For \"very much\" use the word from lesson A10."}]
+      skills: [govern.ruc, pron.asmad, "word:saNgIta.n"]
+  - kind: exercise
+    exercise:
+      id: B06-10
+      kind: to_sanskrit
+      prompt: {hi: "लोग गुरु से ज्ञान पाते हैं।", en: "People get knowledge from a guru."}
+      answers: ["जनाः गुरोः ज्ञानं (लभन्ते/प्राप्नुवन्ति)"]
+      hints: [{hi: "\"पाना\" **-ते** वाली क्रिया है। कर्ता बहुवचन में है।", en: "The verb \"to get\" takes the **-ते** set. The subject is plural."}]
+      skills: [verb.atmanepada, case.1.p]
+  - kind: write
+    text:
+      hi: "आपको क्या-क्या अच्छा लगता है? घर के लोगों को क्या अच्छा लगता है? किस बात पर आपको क्रोध आता है?"
+      en: "What do you like? What do the people at home like? Whom are you sometimes angry with?"
+    exercise:
+      id: B06-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **रोचते** या **रोचन्ते** तीन बार आए, और दो और **-ते** वाली क्रियाएँ आएँ।", en: "Write six sentences. Use **रोचते** or **रोचन्ते** three times, and two other verbs in **-ते**."}
+      skills: [govern.ruc, verb.atmanepada]

@@ -1,0 +1,1102 @@
+# Rule cards: how noun, pronoun, feminine and verb forms are built. The form engine cites these sutras.
+# Source: docs/research_notes/How to write correct Sanskrit/03 sections 1 to 7, 04 sections 1 to 6, 05 sections 1, 2 and 6, 08 part A.
+- id: noun.endings
+  level: 1
+  title:
+    hi: शब्द = मूल + अन्त
+    en: Word = stem + ending
+  sutra: स्वौजसमौट्छष्टाभ्याम्भिस्ङेभ्याम्भ्यस्ङसिभ्याम्भ्यस्ङसोसाङ्ङ्योस्सुप्
+  say:
+    hi: 'संस्कृत में नाम का एक मूल रूप होता है, जैसे राम। वाक्य में रखने के लिए उसके पीछे अन्त जुड़ता है: रामः (राम),
+      रामेण (राम से)। सात विभक्ति और तीन वचन, यानी इक्कीस अन्त। सम्बोधन प्रथमा से ही बनता है।'
+    en: 'A Sanskrit noun has a stem, such as rāma. To use it in a sentence you add an ending: rāmaḥ, Rama; rāmeṇa,
+      by Rama. Seven cases in three numbers make twenty-one endings. The form for calling someone is made from the
+      first case.'
+  detail:
+    hi: 'कुछ नाम अन्त के हिसाब से अपना मूल भी बदलते हैं: राजा, राजानम्, राज्ञा। शब्द का पूरा रूप-चार्ट देखकर लिखिए।'
+    en: 'Some nouns also change their stem from ending to ending: rājā, rājānam, rājñā. Look at the full table of
+      the word before you write.'
+  examples:
+    - sa: रामः रामौ रामाः
+      hi: राम, दो राम, कई राम
+      en: Rama, two Ramas, Ramas
+      composed: true
+  sources: [sutrapatha 4.1.2, whitney §310, whitney §311, sutrapatha 1.4.14]
+  see: [case.role, noun.a, noun.strong, "1.4.22"]
+  covers: ["4.1.2", "1.4.14"]
+
+- id: noun.strong
+  level: 4
+  title:
+    hi: 'एक शब्द, तीन मूल: राजान्, राज, राज्ञ्'
+    en: 'One word, three stems: rājān, rāja, rājñ'
+  sutra: सुडनपुंसकस्य
+  say:
+    hi: 'कुछ नामों का मूल जगह के साथ बदलता है। प्रथमा के तीनों रूपों और द्वितीया के पहले दो में लम्बा मूल: राजानम्।
+      भ्याम्, भिस्, भ्यस्, सु से पहले बीच वाला: राजभिः। बाक़ी में सबसे छोटा: राज्ञः।'
+    en: 'Some nouns change their stem by place. The long stem comes in the three nominatives and the first two accusatives:
+      rājānam. The middle one comes before bhyām, bhis, bhyas, su: rājabhiḥ. The shortest comes elsewhere: rājñaḥ.'
+  detail:
+    hi: नपुंसक में लम्बा मूल सिर्फ़ प्रथमा-द्वितीया के बहुवचन में आता है।
+    en: In the neuter the long stem comes only in the nominative and accusative plural.
+  examples:
+    - sa: राजा राजानम् राज्ञः
+      hi: राजा ने, राजा को, राजा का
+      en: the king; the king (object); of the king
+      composed: true
+  sources: [sutrapatha 1.1.42, sutrapatha 1.1.43, sutrapatha 1.4.17, sutrapatha 1.4.18, whitney §311]
+  see: [noun.an, noun.mat, noun.endings]
+  covers: ["1.1.43", "1.1.42", "1.4.17", "1.4.18"]
+
+- id: noun.a
+  level: 1
+  title:
+    hi: 'राम जैसे शब्द: सबसे ज़्यादा काम आने वाले'
+    en: 'Words like rāma: the most useful table'
+  sutra: टाङसिङसामिनात्स्याः
+  say:
+    hi: 'अ पर ख़त्म होने वाले पुँल्लिङ्ग नाम सब एक ही ढंग से चलते हैं: रामः (राम), रामम् (राम को), रामेण (राम से),
+      रामाय (राम के लिए), रामात् (राम से अलग), रामस्य (राम का), रामे (राम में), राम (हे राम)।'
+    en: 'Masculine nouns in a all follow one pattern: rāmaḥ, Rama; rāmam, Rama as object; rāmeṇa, by or with; rāmāya,
+      for; rāmāt, from; rāmasya, of; rāme, in or on; rāma, O Rama.'
+  detail:
+    hi: 'बहुवचन: रामाः, रामान्, रामैः, रामेभ्यः, रामेभ्यः, रामाणाम्, रामेषु।'
+    en: 'Plural: rāmāḥ, rāmān, rāmaiḥ, rāmebhyaḥ, rāmebhyaḥ, rāmāṇām, rāmeṣu.'
+  examples:
+    - sa: बालकेन बालकाय बालकात्
+      hi: बालक से, बालक के लिए, बालक से (अलग)
+      en: by the boy, for the boy, from the boy
+      composed: true
+  wrong:
+    - sa: रामेन
+      hi: 'राम से (ग़लत: न की जगह ण)'
+      en: 'by Rama (wrong: ṇ, not n)'
+      composed: true
+  sources: [sutrapatha 7.1.12, sutrapatha 7.1.13, sutrapatha 7.1.9, sutrapatha 7.3.102, sutrapatha 7.3.103, sutrapatha
+      7.3.104, sutrapatha 6.1.102, sutrapatha 6.1.103, sutrapatha 6.1.107, sutrapatha 6.1.69, whitney §332]
+  see: [noun.neuter, noun.genitive-plural, "8.4.1", "8.3.59"]
+  covers: ["7.1.12", "7.1.9", "7.1.13", "7.3.102", "7.3.103", "7.3.104", "6.1.69", "6.1.102", "6.1.103", "6.1.104",
+    "6.1.107"]
+
+- id: noun.neuter
+  level: 1
+  title:
+    hi: 'फल जैसे शब्द: प्रथमा और द्वितीया एक-सी'
+    en: 'Words like phala: first and second case alike'
+  sutra: अतोऽम्
+  say:
+    hi: 'नपुंसक नाम में “फल” और “फल को” का रूप एक ही होता है: फलम्, फले, फलानि। बाक़ी विभक्तियाँ राम जैसी ही हैं:
+      फलेन, फलाय।'
+    en: 'In a neuter noun the forms for “fruit” and “fruit” as object are the same: phalam, phale, phalāni. The
+      other cases follow rāma: phalena, phalāya.'
+  detail:
+    hi: 'वारि (पानी), मधु (शहद) जैसे शब्दों में एकवचन में मूल शब्द ही चलता है, और स्वर से पहले न् आ जाता है: वारि,
+      वारिणी, वारीणि; वारिणा।'
+    en: 'Words like vāri, water, and madhu, honey, use the bare stem in the singular and insert n before a vowel:
+      vāri, vāriṇī, vārīṇi; vāriṇā.'
+  examples:
+    - sa: फलानि पतन्ति
+      hi: फल गिरते हैं।
+      en: Fruits fall.
+      composed: true
+  wrong:
+    - sa: फलाः
+      hi: फल (बहुवचन, ग़लत)
+      en: fruits (wrong)
+      composed: true
+  sources: [sutrapatha 7.1.19, sutrapatha 7.1.20, sutrapatha 7.1.23, sutrapatha 7.1.24, sutrapatha 7.1.72, sutrapatha
+      7.1.73, sutrapatha 7.1.74, sutrapatha 6.4.8, whitney §332, macdonell §98]
+  see: [noun.a, hindi.neuter, agree.adj-noun]
+  covers: ["7.1.24", "7.1.19", "7.1.20", "7.1.23", "7.1.72", "7.1.73", "7.1.74"]
+
+- id: noun.aa
+  level: 1
+  title:
+    hi: 'माला, लता, सीता: आकारान्त स्त्रीलिंग'
+    en: 'mālā, latā, sītā: feminines in ā'
+  sutra: औङ आपः
+  say:
+    hi: 'आ पर ख़त्म होने वाले स्त्रीलिंग नाम: माला (माला), मालाम् (माला को), मालया (माला से), मालायै (माला के लिए),
+      मालायाः (माला से अलग, माला का), मालायाम् (माला में), माले (हे माला)।'
+    en: 'Feminine nouns in ā: mālā, garland; mālām, object; mālayā, by; mālāyai, for; mālāyāḥ, from, of; mālāyām,
+      in; māle, O garland.'
+  detail:
+    hi: 'बहुवचन: मालाः, मालाः, मालाभिः, मालाभ्यः, मालाभ्यः, मालानाम्, मालासु।'
+    en: 'Plural: mālāḥ, mālāḥ, mālābhiḥ, mālābhyaḥ, mālābhyaḥ, mālānām, mālāsu.'
+  examples:
+    - sa: सीतायाः माला
+      hi: सीता की माला
+      en: Sita's garland
+      composed: true
+  wrong:
+    - sa: मालस्य
+      hi: माला का (ग़लत)
+      en: of the garland (wrong)
+      composed: true
+  sources: [sutrapatha 6.1.68, sutrapatha 7.1.18, sutrapatha 7.3.105, sutrapatha 7.3.106, sutrapatha 7.3.113, sutrapatha
+      7.3.116, sutrapatha 7.1.54]
+  see: [noun.a, noun.ii]
+  covers: ["7.1.18", "7.3.105", "7.3.106", "7.3.113"]
+
+- id: noun.i-u
+  level: 2
+  title:
+    hi: 'कवि, गुरु, मति: इ और उ वाले शब्द'
+    en: 'kavi, guru, mati: words in i and u'
+  sutra: घेर्ङिति
+  say:
+    hi: कविः (कवि), गुरुम् (गुरु को), कविना (कवि से), गुरवे (गुरु के लिए), कवेः (कवि का), गुरौ (गुरु में), कवयः
+      (बहुत कवि)। “गुरु को नमस्कार” में गुरवे नमः, गुरुम् नहीं।
+    en: kaviḥ, poet; gurum, teacher (object); kavinā, by the poet; gurave, for the teacher; kaveḥ, of the poet;
+      gurau, in the teacher; kavayaḥ, poets. “Salute to the teacher” is gurave namaḥ, not gurum.
+  detail:
+    hi: 'स्त्रीलिंग मति (बुद्धि) में एकवचन के चार रूप दो ढंग से चलते हैं: मतये या मत्यै; और मत्या (मति से), मतिना
+      नहीं।'
+    en: 'Feminine mati, mind, allows two sets in four singular cases: mataye or matyai; and “by” is matyā, not matinā.'
+  examples:
+    - sa: गुरवे नमः
+      hi: गुरु को नमस्कार।
+      en: Salute to the teacher.
+      source: kashika 2.3.16
+  wrong:
+    - sa: कविस्य
+      hi: कवि का (ग़लत)
+      en: of the poet (wrong)
+      composed: true
+  sources: [sutrapatha 1.4.7, sutrapatha 7.3.108, sutrapatha 7.3.109, sutrapatha 7.3.111, sutrapatha 7.3.119, sutrapatha
+      7.3.120, sutrapatha 6.1.110, sutrapatha 1.4.6]
+  see: [noun.a, noun.ii, noun.pati]
+  covers: ["7.3.111", "1.4.7", "7.3.108", "7.3.109", "7.3.119", "7.3.120", "6.1.110"]
+
+- id: noun.ii
+  level: 2
+  title:
+    hi: 'नदी, वधू: ई और ऊ वाले स्त्रीलिंग'
+    en: 'nadī, vadhū: feminines in ī and ū'
+  sutra: यू स्त्र्याख्यौ नदी
+  say:
+    hi: नदी (नदी), नदीम् (नदी को), नद्या (नदी से), नद्यै (नदी के लिए), नद्याः (नदी का), नद्याम् (नदी में), नद्यः
+      (नदियाँ), नदि (हे नदी)।
+    en: nadī, river; nadīm, object; nadyā, by; nadyai, for; nadyāḥ, of; nadyām, in; nadyaḥ, rivers; nadi, O river.
+  detail:
+    hi: वधूः (बहू) में प्रथमा में विसर्ग है, नदी में नहीं। लक्ष्मीः में भी विसर्ग है।
+    en: vadhūḥ, bride, has visarga in the nominative and nadī does not. lakṣmīḥ has it too.
+  examples:
+    - sa: नद्यां जलम्
+      hi: नदी में पानी
+      en: water in the river
+      composed: true
+  wrong:
+    - sa: नदीयाम्
+      hi: नदी में (ग़लत)
+      en: in the river (wrong)
+      composed: true
+  sources: [sutrapatha 1.4.3, sutrapatha 6.1.68, sutrapatha 7.3.107, sutrapatha 7.3.112, sutrapatha 7.3.116, sutrapatha
+      7.3.117, whitney §363, whitney §364]
+  see: [noun.aa, noun.dhii]
+  covers: ["1.4.3", "1.4.4", "1.4.5", "1.4.6", "7.3.107", "7.3.112", "7.3.115", "7.3.116", "7.3.117"]
+
+- id: noun.dhii
+  level: 4
+  title:
+    hi: श्री, धी, भू, स्त्री
+    en: śrī, dhī, bhū, strī
+  sutra: अचि श्नुधातुभ्रुवां य्वोरियङुवङौ
+  say:
+    hi: 'एक स्वर वाले श्री (लक्ष्मी), धी (बुद्धि), भू (धरती) में स्वर से पहले इय् या उव् आता है: श्रियः, धिया, भुवः।
+      स्त्री (स्त्री) में भी: स्त्रियः।'
+    en: 'One-syllable words such as śrī, fortune, dhī, mind, and bhū, earth, take iy or uv before a vowel: śriyaḥ,
+      dhiyā, bhuvaḥ. So does strī, woman: striyaḥ.'
+  detail:
+    hi: समास में अन्त का -ई कभी सिर्फ़ य् बनता है, और स्त्री के द्वितीया में स्त्रीम्, स्त्रीः भी चलते हैं।
+    en: At the end of a compound -ī may become plain y, and strī also has the accusatives strīm, strīḥ.
+  examples:
+    - sa: स्त्रियः गच्छन्ति
+      hi: स्त्रियाँ जाती हैं।
+      en: The women go.
+      composed: true
+  sources: [sutrapatha 6.4.77, sutrapatha 6.4.79, sutrapatha 6.4.80, sutrapatha 6.4.82, sutrapatha 6.4.83, sutrapatha
+      6.4.85, whitney §366, kaumudi 6.4.82]
+  see: [noun.ii]
+  covers: ["6.4.77", "6.4.79", "6.4.80", "6.4.82", "6.4.83", "6.4.84", "6.4.85", "6.4.140"]
+
+- id: noun.genitive-plural
+  level: 2
+  title:
+    hi: 'रामाणाम्: “का” के बहुवचन में लम्बा स्वर'
+    en: 'rāmāṇām: long vowel in “of the …s”'
+  sutra: नामि
+  say:
+    hi: 'बहुत लोगों की बात हो तो “का” के लिए -नाम् आता है और उससे पहले का स्वर लम्बा होता है: रामाणाम्, कवीनाम्,
+      गुरूणाम्, मातॄणाम्।'
+    en: 'For “of” with many people the ending is -nām, and the vowel before it is long: rāmāṇām, kavīnām, gurūṇām,
+      mātṝṇām.'
+  detail:
+    hi: 'तिसृ और चतसृ (स्त्रीलिंग तीन, चार) में स्वर छोटा रहता है: तिसृणाम्। नृ (आदमी) में दोनों: नृणाम्, नॄणाम्।'
+    en: 'tisṛ and catasṛ, feminine three and four, keep the vowel short: tisṛṇām. nṛ, man, has both: nṛṇām, nṝṇām.'
+  examples:
+    - sa: कवीनां मित्रम्
+      hi: कवियों का मित्र
+      en: a friend of poets
+      composed: true
+  wrong:
+    - sa: बालकनाम्
+      hi: बालकों का (ग़लत)
+      en: of the boys (wrong)
+      composed: true
+  sources: [sutrapatha 7.1.54, sutrapatha 6.4.3, sutrapatha 6.4.4, sutrapatha 6.4.6, sutrapatha 6.4.7]
+  see: [noun.a, noun.i-u, "8.4.1"]
+  covers: ["6.4.3", "7.1.54", "6.4.4", "6.4.6", "6.4.7"]
+
+- id: noun.r
+  level: 3
+  title:
+    hi: 'पिता, माता, कर्ता: ऋ वाले शब्द'
+    en: 'pitā, mātā, kartā: words in ṛ'
+  sutra: ऋतो ङिसर्वनामस्थानयोः
+  say:
+    hi: मूल पितृ है, पर “पिता” के लिए पिता लिखते हैं। पितरम् (पिता को), पित्रा (पिता से), पितुः (पिता का), पितरि
+      (पिता में), पितरः (बहुत पिता)।
+    en: The stem is pitṛ, but “father” is written pitā. pitaram, object; pitrā, by; pituḥ, of; pitari, in; pitaraḥ,
+      fathers.
+  detail:
+    hi: 'करने वाले शब्दों और स्वसृ (बहन) में स्वर लम्बा: कर्तारम्, स्वसारम्; रिश्ते के ज़्यादातर शब्दों में छोटा:
+      पितरम्, मातरम्।'
+    en: 'Agent words and svasṛ, sister, have a long vowel: kartāram, svasāram; most words for relatives have a short
+      one: pitaram, mātaram.'
+  examples:
+    - sa: माता पितरं पश्यति
+      hi: माता पिता को देखती है।
+      en: The mother sees the father.
+      composed: true
+  wrong:
+    - sa: पितृम्
+      hi: पिता को (ग़लत)
+      en: the father (wrong)
+      composed: true
+  sources: [sutrapatha 7.1.94, sutrapatha 7.3.110, sutrapatha 6.1.111, sutrapatha 6.4.11, whitney §369]
+  see: [noun.genitive-plural, voice.agent-noun]
+  covers: ["7.3.110", "7.1.94", "6.1.111", "6.4.11"]
+
+- id: noun.an
+  level: 3
+  title:
+    hi: राजन्, आत्मन्, नामन्
+    en: rājan, ātman, nāman
+  sutra: सर्वनामस्थाने चासम्बुद्धौ
+  say:
+    hi: 'राजन् से राजा (राजा), राजानम् (राजा को), राज्ञा (राजा से)। आत्मन् (आत्मा) में दो व्यंजनों के बाद अ बचता
+      है: आत्मना, आत्मनः। नामन् (नाम) नपुंसक: नाम, नामानि।'
+    en: 'rājan gives rājā, king; rājānam, object; rājñā, by the king. ātman, self, keeps its a after two consonants:
+      ātmanā, ātmanaḥ. nāman, name, is neuter: nāma, nāmāni.'
+  detail:
+    hi: 'सप्तमी में दोनों रूप चलते हैं: राज्ञि या राजनि।'
+    en: 'In the locative both forms are right: rājñi or rājani.'
+  examples:
+    - sa: आत्मनः नाम
+      hi: अपना नाम
+      en: one's own name
+      composed: true
+  wrong:
+    - sa: राजेन
+      hi: राजा से (ग़लत)
+      en: by the king (wrong)
+      composed: true
+  sources: [sutrapatha 6.4.8, sutrapatha 6.4.134, sutrapatha 6.4.136, sutrapatha 6.4.137, sutrapatha 8.2.7]
+  see: [noun.strong, "8.2.7", "5.4.91", noun.shvan]
+  covers: ["6.4.8", "6.4.134", "6.4.136", "6.4.137"]
+
+- id: noun.in
+  level: 3
+  title:
+    hi: 'विद्यार्थी, पक्षी: -इन् वाले शब्द'
+    en: 'vidyārthī, pakṣī: words in -in'
+  sutra: सौ च
+  say:
+    hi: 'मूल विद्यार्थिन् है, पर अकेला विद्यार्थी (विद्यार्थी) प्रथमा का रूप है। बाक़ी: विद्यार्थिनम्, विद्यार्थिना,
+      विद्यार्थिनः; भ्याम्, भिस् से पहले न् हट जाता है: विद्यार्थिभिः।'
+    en: 'The stem is vidyārthin, and vidyārthī, student, is its nominative. Then vidyārthinam, vidyārthinā, vidyārthinaḥ;
+      before bhyām, bhis the n drops: vidyārthibhiḥ.'
+  examples:
+    - sa: विद्यार्थिनः पठन्ति
+      hi: विद्यार्थी पढ़ते हैं।
+      en: The students read.
+      composed: true
+  wrong:
+    - sa: विद्यार्थीः
+      hi: विद्यार्थी (बहुवचन, ग़लत)
+      en: students (wrong)
+      composed: true
+  sources: [sutrapatha 6.4.12, sutrapatha 6.4.13, sutrapatha 8.2.7, whitney §441]
+  see: [noun.strong, word.having]
+  covers: ["6.4.13", "6.4.12"]
+
+- id: noun.mat
+  level: 3
+  title:
+    hi: भगवान्, महान्, गच्छन्
+    en: bhagavān, mahān, gacchan
+  sutra: उगिदचां सर्वनामस्थानेऽधातोः
+  say:
+    hi: '-मत्, -वत् वाले शब्द: भगवान् (भगवान), भगवन्तम् (भगवान को), भगवता (भगवान से), भगवन्तः (बहुवचन)। महत् (बड़ा)
+      में स्वर हर मज़बूत रूप में लम्बा है: महान्तम्।'
+    en: 'Words in -mat, -vat: bhagavān, the Lord; bhagavantam, object; bhagavatā, by; bhagavantaḥ, plural. mahat,
+      great, has the long vowel in every strong form: mahāntam.'
+  detail:
+    hi: 'गच्छत् (जाता हुआ) में प्रथमा का स्वर छोटा: गच्छन्। ददत् (देता हुआ) में न् नहीं आता: ददत्।'
+    en: 'gacchat, going, has a short vowel in the nominative: gacchan. dadat, giving, takes no n: dadat.'
+  examples:
+    - sa: महान्तं वृक्षं पश्यति
+      hi: वह बड़ा पेड़ देखता है।
+      en: He sees a big tree.
+      composed: true
+  wrong:
+    - sa: भगवानम्
+      hi: भगवान को (ग़लत)
+      en: the Lord (wrong)
+      composed: true
+  sources: [sutrapatha 7.1.70, sutrapatha 6.4.14, sutrapatha 6.4.10, sutrapatha 7.1.78, whitney §450, whitney §452]
+  see: [noun.strong, voice.present-participle, word.having, fem.antii]
+  covers: ["7.1.70", "6.4.10", "6.4.14", "7.1.78", "7.1.79"]
+
+- id: noun.vas
+  level: 4
+  title:
+    hi: विद्वान्, श्रेयान्
+    en: vidvān, śreyān
+  sutra: वसोः सम्प्रसारणम्
+  say:
+    hi: विद्वस् (जानकार) से विद्वान्, विद्वांसम् (विद्वान को), विदुषा (विद्वान से), विद्वद्भिः (विद्वानों से), विद्वांसः
+      (बहुत विद्वान)।
+    en: vidvas, learned, gives vidvān; vidvāṃsam, object; viduṣā, by; vidvadbhiḥ, by many; vidvāṃsaḥ, learned people.
+  detail:
+    hi: '-ईयस् वाले तुलना के शब्दों में छोटा रूप नहीं बदलता: श्रेयान्, श्रेयांसम्, श्रेयसा।'
+    en: 'Comparatives in -īyas do not have the short change: śreyān, śreyāṃsam, śreyasā.'
+  examples:
+    - sa: विद्वांसः वदन्ति
+      hi: विद्वान कहते हैं।
+      en: The learned say.
+      composed: true
+  wrong:
+    - sa: विद्वानः
+      hi: विद्वान (बहुवचन, ग़लत)
+      en: learned people (wrong)
+      composed: true
+  sources: [sutrapatha 6.4.131, sutrapatha 8.2.72, sutrapatha 6.4.10, whitney §461, whitney §463]
+  see: [noun.strong, "8.2.72", "5.3.57"]
+  covers: ["6.4.131"]
+
+- id: noun.anc
+  level: 5
+  title:
+    hi: 'प्राङ्, प्रत्यङ्: दिशा वाले शब्द'
+    en: 'prāṅ, pratyaṅ: words of direction'
+  sutra: अचः
+  say:
+    hi: 'प्राच् (पूरब का), प्रत्यच् (पश्चिम का), उदच् (उत्तर का) के रूप: प्रत्यङ्, प्रत्यञ्चम्, प्रतीचा। स्त्रीलिंग
+      प्राची, प्रतीची, उदीची दिशाओं के नाम हैं।'
+    en: prāc, eastern, pratyac, western, and udac, northern, run pratyaṅ, pratyañcam, pratīcā. The feminines prācī,
+      pratīcī, udīcī name the directions.
+  examples:
+    - sa: प्रतीची
+      hi: पश्चिम दिशा
+      en: the west
+      source: kaumudi 4.1.6
+  sources: [sutrapatha 6.4.138, sutrapatha 6.4.139, sutrapatha 6.3.138, sutrapatha 8.2.62, whitney §409]
+  see: [noun.strong]
+  covers: ["6.4.138", "6.4.139", "6.3.138"]
+
+- id: noun.pati
+  level: 3
+  title:
+    hi: 'पति, सखि: दो अनोखे शब्द'
+    en: 'pati, sakhi: two odd words'
+  sutra: पतिः समास एव
+  say:
+    hi: 'सखि (मित्र) से सखा, सखायम् (मित्र को), सख्या (मित्र से), सख्युः (मित्र का)। पति (पति) अकेला हो तो पत्या,
+      पत्ये, पत्युः, पत्यौ; पर भूपति (राजा) जैसे समास में साधारण: भूपतिना।'
+    en: 'sakhi, friend, gives sakhā; sakhāyam, object; sakhyā, by; sakhyuḥ, of. pati on its own, husband, gives
+      patyā, patye, patyuḥ, patyau; in a compound such as bhūpati, king, it is regular: bhūpatinā.'
+  detail:
+    hi: साहित्य में अकेले पति के भी साधारण रूप (पतिना, पतये) बहुत मिलते हैं, ख़ासकर “स्वामी” के अर्थ में।
+    en: In literature pati on its own often has the regular forms (patinā, pataye) too, mostly in the sense “lord”.
+  examples:
+    - sa: सखा सख्या सह गच्छति
+      hi: मित्र मित्र के साथ जाता है।
+      en: A friend goes with a friend.
+      composed: true
+  sources: [sutrapatha 7.1.92, sutrapatha 7.1.93, sutrapatha 1.4.7, sutrapatha 1.4.8, sutrapatha 6.1.112, sutrapatha
+      7.3.118, whitney §343, kaumudi 1.4.8]
+  see: [noun.i-u, "2.3.19"]
+  covers: ["1.4.8", "7.1.92", "7.1.93", "6.1.112", "7.3.118"]
+
+- id: noun.go
+  level: 4
+  title:
+    hi: गौः, नौः, द्यौः
+    en: gauḥ, nauḥ, dyauḥ
+  sutra: गोतो णित्
+  say:
+    hi: 'गो (गाय, बैल): गौः, गाम् (गाय को), गवा (गाय से), गोः (गाय का), गावः (गायें), गाः (गायों को)। रै (धन) में
+      व्यंजन से पहले रा-: राः। दिव् (आकाश) का प्रथमा द्यौः है।'
+    en: 'go, cow or bull: gauḥ; gām, object; gavā, by; goḥ, of; gāvaḥ, cows; gāḥ, cows as object. rai, wealth, has
+      rā- before a consonant: rāḥ. The nominative of div, sky, is dyauḥ.'
+  examples:
+    - sa: गावः चरन्ति
+      hi: गायें चरती हैं।
+      en: The cows graze.
+      composed: true
+  wrong:
+    - sa: गवः चरन्ति
+      hi: गायें चरती हैं (ग़लत)
+      en: the cows graze (wrong)
+      composed: true
+  sources: [sutrapatha 7.1.90, sutrapatha 6.1.93, sutrapatha 7.2.85, sutrapatha 7.1.84, sutrapatha 6.1.131, whitney
+      §361]
+  see: ["6.1.122", noun.strong]
+  covers: ["7.1.90", "6.1.93", "7.2.85", "7.1.84", "6.1.131"]
+
+- id: noun.shvan
+  level: 5
+  title:
+    hi: पथिन्, पुंस्, अहन्, श्वन् और दूसरे अनोखे शब्द
+    en: pathin, puṃs, ahan, śvan and other odd words
+  sutra: पथिमथ्यृभुक्षामात्
+  say:
+    hi: 'कुछ नाम बहुत अनोखे हैं; उनका चार्ट देखिए। पथिन् (रास्ता): पन्थाः, पन्थानम्, पथा। पुंस् (आदमी): पुमान्,
+      पुमांसम्, पुंसा। श्वन् (कुत्ता): श्वा, श्वानम्, शुना। अक्षि (आँख): अक्षि, अक्ष्णा।'
+    en: 'Some nouns are quite irregular; use their tables. pathin, path: panthāḥ, panthānam, pathā. puṃs, man: pumān,
+      pumāṃsam, puṃsā. śvan, dog: śvā, śvānam, śunā. akṣi, eye: akṣi, akṣṇā.'
+  detail:
+    hi: हृदय (हृदय) का हृद्, मास (महीना) का मास्, निशा (रात) का निश् जैसे छोटे मूल भी द्वितीया बहुवचन से आगे चलते
+      हैं।
+    en: Short stems such as hṛd for hṛdaya, heart, mās for māsa, month, and niś for niśā, night, are allowed from
+      the accusative plural onward.
+  examples:
+    - sa: पन्थाः
+      hi: रास्ता
+      en: the path
+      composed: true
+  sources: [sutrapatha 7.1.75, sutrapatha 7.1.85, sutrapatha 7.1.86, sutrapatha 7.1.87, sutrapatha 7.1.88, sutrapatha
+      7.1.89, sutrapatha 6.4.133, sutrapatha 6.1.63, whitney §427]
+  see: [noun.strong, noun.an]
+  covers: ["7.1.85", "7.1.75", "7.1.82", "7.1.86", "7.1.87", "7.1.88", "7.1.89", "7.1.95", "7.1.96", "7.1.97", "7.1.98",
+    "7.1.99", "6.1.63", "6.3.110", "6.4.127", "6.4.128", "6.4.130", "6.4.133", "7.2.101", "7.3.54", "7.4.48"]
+
+- id: pron.tad
+  level: 1
+  title:
+    hi: 'सः, सा, तत्: वह'
+    en: 'saḥ, sā, tat: he, she, it'
+  sutra: सर्वनाम्नः स्मै
+  say:
+    hi: 'सः (वह, पुरुष), सा (वह, स्त्री), तत् (वह, वस्तु)। बाक़ी रूप त्- से: तम् (उसको), तेन (उससे), तस्मै (उसके
+      लिए), तस्य (उसका), तस्मिन् (उसमें), ते (वे)। नाम से अलग तीन रूप याद रखिए: तस्मै, तस्मात्, तस्मिन्।'
+    en: 'saḥ, he; sā, she; tat, it, that. The other forms start with t-: tam, him; tena, by him; tasmai, for him;
+      tasya, his; tasmin, in him; te, they. Three forms differ from nouns: tasmai, tasmāt, tasmin.'
+  detail:
+    hi: 'य (जो), किम् (कौन), एष (यह) भी ऐसे ही चलते हैं: यस्मै, कस्मै, एतस्मै।'
+    en: 'ya, who (relative), kim, who?, and eṣa, this, follow the same pattern: yasmai, kasmai, etasmai.'
+  examples:
+    - sa: तस्मै फलं ददाति
+      hi: वह उसे फल देता है।
+      en: He gives him a fruit.
+      composed: true
+  wrong:
+    - sa: ताय फलं ददाति
+      hi: वह उसे फल देता है (ग़लत)
+      en: he gives him a fruit (wrong)
+      composed: true
+  sources: [sutrapatha 7.1.14, sutrapatha 7.1.15, sutrapatha 7.1.17, sutrapatha 7.1.52, sutrapatha 7.2.102, sutrapatha
+      7.2.103, sutrapatha 7.2.106]
+  see: [pron.sarva, agree.pronoun, agree.relative]
+  covers: ["7.1.14", "7.1.15", "7.1.16", "7.1.17", "7.1.52", "7.2.102", "7.2.103", "7.2.106", "7.3.114"]
+
+- id: pron.aham
+  level: 1
+  title:
+    hi: 'अहम्, त्वम्: मैं, तुम'
+    en: 'aham, tvam: I, you'
+  sutra: त्वाहौ सौ
+  say:
+    hi: 'अहम् (मैं), माम् (मुझको), मया (मुझसे), मह्यम् (मेरे लिए), मम (मेरा), मयि (मुझमें)। त्वम् (तू, तुम), त्वाम्,
+      त्वया, तुभ्यम्, तव, त्वयि। दो: आवाम्, युवाम्; बहुत: वयम्, यूयम्।'
+    en: 'aham, I; mām, me; mayā, by me; mahyam, for me; mama, my; mayi, in me. tvam, you; tvām, tvayā, tubhyam,
+      tava, tvayi. Two: āvām, yuvām; many: vayam, yūyam.'
+  detail:
+    hi: इनमें लिंग नहीं होता। मे, ते, नः, वः छोटे रूप हैं; वे वाक्य के शुरू में नहीं आते।
+    en: These have no gender. me, te, naḥ, vaḥ are short forms and never begin a sentence.
+  examples:
+    - sa: तव नाम किम्
+      hi: तुम्हारा नाम क्या है?
+      en: What is your name?
+      composed: true
+  wrong:
+    - sa: अहस्य
+      hi: मेरा (ग़लत)
+      en: my (wrong)
+      composed: true
+  sources: [sutrapatha 7.2.94, sutrapatha 7.2.86, sutrapatha 7.2.87, sutrapatha 7.2.89, sutrapatha 7.2.92, sutrapatha
+      7.2.93, sutrapatha 7.2.95, sutrapatha 7.2.96, sutrapatha 7.1.30, sutrapatha 7.1.31, sutrapatha 7.1.32, sutrapatha
+      7.1.33, macdonell §195]
+  see: ["1.4.105", "8.1.17", "8.1.20", agree.bhavat]
+  covers: ["7.2.94", "7.1.30", "7.1.31", "7.1.32", "7.1.33", "7.2.86", "7.2.87", "7.2.88", "7.2.89", "7.2.92", "7.2.93",
+    "7.2.95", "7.2.96"]
+
+- id: pron.ayam
+  level: 3
+  title:
+    hi: 'अयम्, असौ: यह, वह दूर'
+    en: 'ayam, asau: this one, that one far off'
+  sutra: इदोऽय् पुंसि
+  say:
+    hi: अयम् (यह, पुरुष), इयम् (यह, स्त्री), इदम् (यह, वस्तु)। अस्य (इसका), अस्मै (इसके लिए), इमे (ये)। असौ (वह,
+      दूर वाला), अमुम् (उसको), अमी (वे)।
+    en: ayam, this man; iyam, this woman; idam, this thing. asya, of this one; asmai, for this one; ime, these.
+      asau, that one over there; amum, object; amī, those.
+  detail:
+    hi: जिसकी बात पहले हो चुकी हो, उसके लिए छोटे रूप एनम्, एनेन भी आते हैं।
+    en: For someone already mentioned the short forms enam, enena are also used.
+  examples:
+    - sa: अयं बालकः
+      hi: यह लड़का
+      en: this boy
+      composed: true
+    - sa: अमी बालकाः
+      hi: वे लड़के (दूर)
+      en: those boys over there
+      composed: true
+  sources: [sutrapatha 7.2.107, sutrapatha 7.2.108, sutrapatha 7.2.109, sutrapatha 7.2.110, sutrapatha 7.2.111,
+    sutrapatha 7.2.112, sutrapatha 7.2.113, sutrapatha 7.1.11, sutrapatha 8.2.80, sutrapatha 8.2.81, sutrapatha
+      2.4.34]
+  see: [pron.tad, "1.1.12"]
+  covers: ["7.2.111", "7.1.11", "7.2.107", "7.2.108", "7.2.109", "7.2.110", "7.2.112", "7.2.113", "8.2.80", "8.2.81",
+    "2.4.34"]
+
+- id: pron.sarva
+  level: 3
+  title:
+    hi: 'सर्व, अन्य, पूर्व: सर्वनाम की तरह'
+    en: 'sarva, anya, pūrva: like pronouns'
+  sutra: सर्वादीनि सर्वनामानि
+  say:
+    hi: 'सर्व (सब), अन्य (दूसरा), विश्व (सब) जैसे विशेषण तद् की तरह चलते हैं: सर्वे (सब लोग), सर्वस्मै (सबके लिए),
+      अन्यस्मिन् (दूसरे में)। अन्य का नपुंसक अन्यत् है, अन्यम् नहीं।'
+    en: 'Adjectives such as sarva, all, anya, other, and viśva, all, follow tad: sarve, all (people); sarvasmai,
+      for all; anyasmin, in another. The neuter of anya is anyat, not anyam.'
+  detail:
+    hi: 'पूर्व, पर, उत्तर, दक्षिण जैसे दिशा या क्रम के शब्दों में कुछ जगह दोनों ढंग ठीक हैं: पूर्वे या पूर्वाः,
+      पूर्वस्मिन् या पूर्वे। प्रथम का बहुवचन प्रथमे या प्रथमाः।'
+    en: 'Words of direction or order such as pūrva, para, uttara, dakṣiṇa may use either pattern in some places:
+      pūrve or pūrvāḥ, pūrvasmin or pūrve. The plural of prathama is prathame or prathamāḥ.'
+  examples:
+    - sa: सर्वे गच्छन्ति
+      hi: सब जाते हैं।
+      en: All go.
+      composed: true
+    - sa: अन्यत् फलम्
+      hi: दूसरा फल
+      en: another fruit
+      composed: true
+  wrong:
+    - sa: अन्यम् फलम्
+      hi: दूसरा फल (ग़लत)
+      en: another fruit (wrong)
+      composed: true
+  sources: [sutrapatha 1.1.27, sutrapatha 7.1.25, sutrapatha 1.1.33, sutrapatha 1.1.34, sutrapatha 1.1.35, sutrapatha
+      1.1.36, sutrapatha 7.1.16, kaumudi 1.1.33]
+  see: [pron.tad, agree.adj-noun]
+  covers: ["1.1.27", "1.1.29", "1.1.30", "1.1.31", "1.1.32", "1.1.33", "1.1.34", "1.1.35", "1.1.36", "7.1.25", "5.3.92",
+    "5.3.93"]
+
+- id: fem.aa
+  level: 2
+  title:
+    hi: बाल से बाला, नवीन से नवीना
+    en: bāla to bālā, navīna to navīnā
+  sutra: अजाद्यतष्टाप्
+  say:
+    hi: 'अ पर ख़त्म होने वाले ज़्यादातर विशेषण स्त्रीलिंग में आ लेते हैं: नवीनः (नया) से नवीना माला (नई माला)। कुछ
+      ख़ास शब्द ई लेते हैं: सुन्दरी, कुमारी। शक हो तो शब्दकोश देखिए।'
+    en: 'Most adjectives in a take ā for the feminine: navīnaḥ, new, gives navīnā mālā, a new garland. Some take
+      ī: sundarī, kumārī. If unsure, look it up.'
+  detail:
+    hi: '-अक पर ख़त्म होने वाले शब्द -इका बनाते हैं: बालकः (बालक) से बालिका (बालिका)।'
+    en: 'Words in -aka become -ikā: bālakaḥ, boy, gives bālikā, girl.'
+  examples:
+    - sa: बालिका गच्छति
+      hi: बालिका जाती है।
+      en: The girl goes.
+      composed: true
+  wrong:
+    - sa: बालका गच्छति
+      hi: बालिका जाती है (ग़लत)
+      en: the girl goes (wrong)
+      composed: true
+  sources: [sutrapatha 4.1.3, sutrapatha 4.1.4, sutrapatha 7.3.44, sutrapatha 7.3.45, whitney §332, kaumudi 4.1.4]
+  see: [fem.ii, agree.adj-noun]
+  covers: ["4.1.4", "4.1.3", "7.3.44", "7.3.45", "7.3.46", "7.3.47", "1.2.48"]
+
+- id: fem.ii
+  level: 3
+  title:
+    hi: 'कर्त्री, राज्ञी, सुन्दरी: ई वाला स्त्रीलिंग'
+    en: 'kartrī, rājñī, sundarī: feminines in ī'
+  sutra: ऋन्नेभ्यो ङीप्
+  say:
+    hi: 'ऋ और न् पर ख़त्म होने वाले शब्द ई लेते हैं: कर्तृ से कर्त्री (करने वाली), राजन् से राज्ञी (रानी)। -मत्,
+      -वत्, -ईयस्, -वस् वाले भी: भगवती, विदुषी। -इक, -मय, -दृश जैसे कुछ प्रत्ययों वाले अ शब्द भी ई लेते हैं: तादृशी।'
+    en: 'Words in ṛ and n take ī: kartṛ gives kartrī, doer; rājan gives rājñī, queen. So do words in -mat, -vat,
+      -īyas, -vas: bhagavatī, viduṣī. Words in a with certain suffixes such as -ika, -maya, -dṛśa do too: tādṛśī.'
+  detail:
+    hi: मातृ, स्वसृ, दुहितृ अपने आप स्त्रीलिंग हैं; उनमें ई नहीं जुड़ता। युवन् (जवान) से युवतिः।
+    en: mātṛ, svasṛ, duhitṛ are feminine already and add nothing. yuvan, young, gives yuvatiḥ.
+  examples:
+    - sa: राज्ञी कथां पठति
+      hi: रानी कहानी पढ़ती है।
+      en: The queen reads a story.
+      composed: true
+  wrong:
+    - sa: राजनी
+      hi: रानी (ग़लत)
+      en: queen (wrong)
+      composed: true
+  sources: [sutrapatha 4.1.5, sutrapatha 4.1.6, sutrapatha 4.1.15, sutrapatha 4.1.77, sutrapatha 4.1.41, kaumudi
+      4.1.6, ganapatha 4.1.41]
+  see: [fem.aa, fem.wife, fem.antii, noun.ii]
+  covers: ["4.1.5", "4.1.6", "4.1.7", "4.1.11", "4.1.12", "4.1.13", "4.1.15", "4.1.20", "4.1.21", "4.1.28", "4.1.29",
+    "4.1.30", "4.1.39", "4.1.40", "4.1.41", "4.1.42", "4.1.54", "4.1.55", "4.1.56", "4.1.57", "4.1.58", "4.1.62",
+    "4.1.63", "4.1.65", "4.1.73", "4.1.77"]
+
+- id: fem.wife
+  level: 4
+  title:
+    hi: आचार्या और आचार्यानी
+    en: ācāryā and ācāryānī
+  sutra: पुंयोगादाख्यायाम्
+  say:
+    hi: 'आचार्या वह स्त्री है जो ख़ुद पढ़ाती है; आचार्यानी आचार्य की पत्नी। “किसी की पत्नी” बताने के लिए कुछ शब्द
+      -ई या -आनी लेते हैं: गोपी, इन्द्राणी, भवानी।'
+    en: 'ācāryā is a woman who teaches; ācāryānī is a teacher''s wife. To say “wife of”, some words take -ī or -ānī:
+      gopī, indrāṇī, bhavānī.'
+  detail:
+    hi: पति से पत्नी। मातुल (मामा) से मातुलानी या मातुली (मामी)।
+    en: pati gives patnī, wife. mātula, mother's brother, gives mātulānī or mātulī, his wife.
+  examples:
+    - sa: आचार्या पठति
+      hi: आचार्या पढ़ती हैं।
+      en: The (woman) teacher reads.
+      composed: true
+  sources: [sutrapatha 4.1.48, sutrapatha 4.1.49, sutrapatha 4.1.33, kaumudi 4.1.49, kaumudi 4.1.48]
+  see: [fem.ii, gender.dictionary]
+  covers: ["4.1.48", "4.1.33", "4.1.34", "4.1.35", "4.1.49"]
+
+- id: fem.u
+  level: 4
+  title:
+    hi: मृदु से मृद्वी, बहु से बह्वी
+    en: mṛdu to mṛdvī, bahu to bahvī
+  sutra: वोतो गुणवचनात्
+  say:
+    hi: 'उ वाले गुण के शब्द स्त्रीलिंग में दोनों तरह चलते हैं: मृदुः या मृद्वी (कोमल), लघुः या लघ्वी (छोटी)। बहु
+      (बहुत) से बह्वी।'
+    en: 'Adjectives of quality in u have two feminine forms: mṛduḥ or mṛdvī, soft; laghuḥ or laghvī, light. bahu,
+      many, gives bahvī.'
+  detail:
+    hi: 'दो व्यंजनों के बाद उ हो तो ई नहीं: पाण्डुः। पङ्गु (लँगड़ा) से पङ्गूः।'
+    en: 'After two consonants there is no ī: pāṇḍuḥ, pale. paṅgu, lame, gives paṅgūḥ.'
+  examples:
+    - sa: मृद्वी लता
+      hi: कोमल बेल
+      en: a soft creeper
+      composed: true
+  sources: [sutrapatha 4.1.44, sutrapatha 4.1.45, sutrapatha 4.1.66, sutrapatha 4.1.68, kaumudi 4.1.44]
+  see: [fem.ii]
+  covers: ["4.1.44", "4.1.45", "4.1.66", "4.1.68", "4.1.69", "4.1.70"]
+
+- id: fem.antii
+  level: 4
+  title:
+    hi: गच्छन्ती या ददती
+    en: gacchantī or dadatī
+  sutra: शप्श्यनोर्नित्यम्
+  say:
+    hi: '-अत् वाले शब्द (जाता हुआ) स्त्रीलिंग में ई लेते हैं। गच्छति जैसी साधारण क्रियाओं में न् रहता है: गच्छन्ती
+      (जाती हुई)। ददाति जैसी दोहराव वाली क्रियाओं में नहीं: ददती।'
+    en: 'Words in -at, such as going, take ī in the feminine. With ordinary verbs like gacchati the n stays: gacchantī.
+      With reduplicating verbs like dadāti it does not: dadatī.'
+  detail:
+    hi: 'छठे गण (इच्छति, पृच्छति) में दोनों ठीक हैं: इच्छन्ती या इच्छती। नपुंसक द्विवचन भी इसी तरह बनता है।'
+    en: 'With class 6 verbs (icchati, pṛcchati) both are right: icchantī or icchatī. The neuter dual is made the
+      same way.'
+  examples:
+    - sa: गच्छन्ती बालिका
+      hi: जाती हुई बालिका
+      en: a girl walking
+      composed: true
+  sources: [sutrapatha 7.1.80, sutrapatha 7.1.81, sutrapatha 7.1.78, whitney §449]
+  see: [noun.mat, voice.present-participle]
+  covers: ["7.1.81", "7.1.80"]
+
+- id: word.tva
+  level: 2
+  title:
+    hi: 'सुन्दरत्वम्, सुन्दरता: गुण का नाम'
+    en: 'sundaratvam, sundaratā: naming a quality'
+  sutra: तस्य भावस्त्वतलौ
+  say:
+    hi: 'किसी नाम या विशेषण में -त्व या -ता जोड़ें तो उसका गुण बनता है: लघु (हल्का) से लघुत्वम् या लघुता (हल्कापन)।
+      -त्व नपुंसक है, -ता स्त्रीलिंग।'
+    en: 'Add -tva or -tā to a noun or adjective to name the quality: laghu, light, gives laghutvam or laghutā, lightness.
+      -tva is neuter and -tā feminine.'
+  detail:
+    hi: दूसरे रास्ते भी हैं, जैसे गुरुत्व के साथ गौरव (भारीपन, आदर), पृथु से प्रथिमन् (चौड़ाई)। ये शब्दकोश से लीजिए।
+    en: There are other ways too, such as gaurava, weight, respect, beside gurutva, and prathiman, breadth, from
+      pṛthu. Take these from the dictionary.
+  examples:
+    - sa: मम लघुत्वम्
+      hi: मेरा हल्कापन
+      en: my lightness
+      composed: true
+  wrong:
+    - sa: लघुत्वः
+      hi: हल्कापन (ग़लत)
+      en: lightness (wrong)
+      composed: true
+  sources: [sutrapatha 5.1.119, sutrapatha 5.1.122, sutrapatha 5.1.123, sutrapatha 5.1.124, linganushasana 17, linganushasana
+      121]
+  see: [hindi.abstract, word.vrddhi]
+  covers: ["5.1.119", "5.1.122", "5.1.123", "5.1.124"]
+
+- id: word.having
+  level: 3
+  title:
+    hi: 'धनवान्, बलवान्, धनी: “वाला”'
+    en: 'dhanavān, balavān, dhanī: “having”'
+  sutra: तदस्यास्त्यस्मिन्निति मतुप्
+  say:
+    hi: '“वाला” बताने के लिए -मत् या -वत् जोड़ते हैं: धन (धन) से धनवान् (धनवान), गो से गोमान् (गायों वाला)। अ वाले
+      शब्दों में -इन् भी: धनी (धनी)।'
+    en: 'To say “having”, add -mat or -vat: dhana, wealth, gives dhanavān, wealthy; go gives gomān, owning cows.
+      Words in a may also take -in: dhanī, rich.'
+  detail:
+    hi: 'अ, आ या म् के बाद -वत् आता है, नहीं तो -मत्: बलवत्, पर अग्निमत्।'
+    en: 'After a, ā or m use -vat, otherwise -mat: balavat, strong, but agnimat.'
+  examples:
+    - sa: बलवान् वीरः
+      hi: बलवान वीर
+      en: a strong hero
+      composed: true
+  wrong:
+    - sa: बलमान्
+      hi: बलवान (ग़लत)
+      en: strong (wrong)
+      composed: true
+  sources: [sutrapatha 5.2.94, sutrapatha 8.2.9, sutrapatha 8.2.10, kashika 8.2.9, sutrapatha 5.2.115, sutrapatha
+      5.2.121, whitney §1230, whitney §1233]
+  see: [noun.mat, noun.in]
+  covers: ["5.2.94", "8.2.9", "8.2.10", "5.2.115", "5.2.121"]
+
+- id: word.like
+  level: 3
+  title:
+    hi: 'ब्राह्मणवत्: “की तरह”'
+    en: 'brāhmaṇavat: “like”'
+  sutra: तेन तुल्यं क्रिया चेद्वतिः
+  say:
+    hi: '“की तरह” करने के लिए -वत् जोड़ते हैं; यह रूप कभी नहीं बदलता: ब्राह्मणवत् वर्तते (ब्राह्मण की तरह रहता है)।
+      काम की समानता के लिए ही; चीज़ की समानता के लिए इव: चन्द्र इव (चाँद जैसा)।'
+    en: 'To say “in the manner of”, add -vat; the word never changes: brāhmaṇavat vartate, behaves like a brahmin.
+      Use it for likeness of action; for likeness of a thing use iva: candra iva, like the moon.'
+  examples:
+    - sa: ब्राह्मणवत् वर्तते
+      hi: ब्राह्मण की तरह रहता है।
+      en: He behaves like a brahmin.
+      source: kashika 5.1.115
+  sources: [kashika 5.1.115, kashika 5.1.116, speijer §241]
+  see: [compare.like, order.clitic]
+  covers: ["5.1.115", "5.1.116"]
+
+- id: word.adverb
+  level: 2
+  title:
+    hi: 'ततः, तत्र, तदा: न बदलने वाले शब्द'
+    en: 'tataḥ, tatra, tadā: words that never change'
+  sutra: पञ्चम्यास्तसिल्
+  say:
+    hi: 'सर्वनाम से जगह और समय के शब्द बनते हैं: ततः (वहाँ से, फिर), तत्र (वहाँ), तदा (तब), कुत्र (कहाँ), कदा (कब),
+      सर्वत्र (हर जगह), सर्वदा (हमेशा), इह (यहाँ), इदानीम् (अब)। इनका रूप कभी नहीं बदलता।'
+    en: 'Pronouns make words of place and time: tataḥ, from there, then; tatra, there; tadā, then; kutra, where?;
+      kadā, when?; sarvatra, everywhere; sarvadā, always; iha, here; idānīm, now. They never change.'
+  detail:
+    hi: 'नाम से भी -तस्: आदितः (शुरू से)। -शः “-बार, अलग-अलग”: बहुशः (कई बार)। -त्वा, -य, -तुम् और -अम् वाले क्रिया
+      के शब्द भी कभी नहीं बदलते।'
+    en: 'Nouns take -tas too: āditaḥ, from the beginning. -śaḥ means “-wise, by”: bahuśaḥ, many times. Verb-words
+      in -tvā, -ya, -tum and -am never change either.'
+  examples:
+    - sa: कुत्र गच्छसि
+      hi: तुम कहाँ जाते हो?
+      en: Where are you going?
+      composed: true
+  wrong:
+    - sa: तत्रै
+      hi: वहाँ (ग़लत)
+      en: there (wrong)
+      composed: true
+  sources: [sutrapatha 1.1.37, sutrapatha 1.1.38, sutrapatha 1.1.39, sutrapatha 1.1.40, sutrapatha 2.4.82, sutrapatha
+      5.3.7, sutrapatha 5.3.10, sutrapatha 5.3.15, sutrapatha 5.3.17, sutrapatha 5.4.42, sutrapatha 5.4.44, kashika
+      5.3.7, kashika 5.4.44]
+  see: [order.clitic, num.times, voice.absolutive]
+  covers: ["5.3.7", "1.1.37", "1.1.38", "1.1.39", "1.1.40", "2.4.82", "5.3.10", "5.3.11", "5.3.12", "5.3.15", "5.3.17",
+    "5.3.18", "5.3.23", "5.3.24", "5.3.25", "5.3.56", "5.3.71", "5.3.73", "5.3.74", "5.3.76", "5.3.85", "5.4.11",
+    "5.4.21", "5.4.42", "5.4.44"]
+
+- id: num.times
+  level: 3
+  title:
+    hi: एक बार, दो बार, तीन तरह से
+    en: Once, twice, in three ways
+  sutra: संख्यायाः क्रियाभ्यावृत्तिगणने कृत्वसुच्
+  say:
+    hi: '“एक बार” सकृत्, “दो बार” द्विः, “तीन बार” त्रिः, “चार बार” चतुः; पाँच से आगे -कृत्वः: पञ्चकृत्वः (पाँच
+      बार)। “दो तरह से” द्विधा, “तीन तरह से” त्रिधा।'
+    en: 'Once is sakṛt, twice dviḥ, three times triḥ, four times catuḥ; from five on use -kṛtvaḥ: pañcakṛtvaḥ, five
+      times. In two ways is dvidhā, in three ways tridhā.'
+  detail:
+    hi: द्वय, त्रय “जोड़ी, तिकड़ी”; कति (कितने) हमेशा बहुवचन में।
+    en: dvaya and traya are “a pair, a triad”; kati, how many, is always plural.
+  examples:
+    - sa: द्विः खादति
+      hi: वह दो बार खाता है।
+      en: He eats twice.
+      composed: true
+  sources: [sutrapatha 5.4.17, sutrapatha 5.4.18, sutrapatha 5.4.19, sutrapatha 5.3.42, sutrapatha 5.2.42, sutrapatha
+      5.2.43, sutrapatha 1.1.25, kashika 2.3.64]
+  see: [num.build, num.agree, "2.3.64"]
+  covers: ["5.4.17", "5.4.18", "5.4.19", "5.4.43", "5.3.42", "5.3.43", "5.3.44", "5.3.45", "5.3.46", "5.2.41", "5.2.42",
+    "5.2.43", "1.1.25", "5.4.1", "5.1.58", "5.1.60", "5.1.22"]
+
+- id: word.vrddhi
+  level: 5
+  title:
+    hi: शिव से शैव, इतिहास से ऐतिहासिक
+    en: Shiva to Shaiva, itihāsa to aitihāsika
+  sutra: तस्येदम्
+  say:
+    hi: 'कुछ प्रत्यय जुड़ने पर शब्द का पहला स्वर बढ़ जाता है: इ से ऐ, उ से औ, अ से आ। इतिहास से ऐतिहासिक (इतिहास
+      का), धर्म से धार्मिक। हिन्दी में भी ऐतिहासिक, धार्मिक ऐसे ही बने हैं।'
+    en: 'With some suffixes the first vowel of the word grows: i to ai, u to au, a to ā. itihāsa, history, gives
+      aitihāsika, historical; dharma gives dhārmika, religious.'
+  detail:
+    hi: ऐसे नए शब्द ख़ुद मत बनाइए; शब्दकोश में देखिए, क्योंकि प्रत्यय (-अ, -य, -इक, -ईय) शब्द-शब्द पर बदलता है।
+    en: Do not coin such words yourself; look them up, because the suffix (-a, -ya, -ika, -īya) differs from word
+      to word.
+  examples:
+    - sa: धार्मिकः पुरुषः
+      hi: धार्मिक आदमी
+      en: a religious man
+      composed: true
+  sources: [sutrapatha 4.3.120, sutrapatha 6.4.146, sutrapatha 6.4.148, sutrapatha 4.2.59, sutrapatha 4.2.114, sutrapatha
+      4.3.23, sutrapatha 4.3.143, sutrapatha 4.4.2, sutrapatha 4.4.98, sutrapatha 5.1.5, whitney §1204]
+  see: ["7.2.117", word.tva, compound.general]
+  covers: ["4.3.120", "4.1.92", "4.2.59", "4.2.104", "4.2.114", "4.3.11", "4.3.23", "4.3.143", "4.4.2", "4.4.98",
+    "5.1.2", "5.1.5", "5.2.18", "5.2.36", "6.4.144", "6.4.146", "6.4.148", "7.3.3", "7.3.19", "7.3.20", "7.3.21",
+    "5.3.67"]
+
+- id: verb.changed-present
+  level: 2
+  title:
+    hi: 'गच्छति, पिबति, पश्यति: जहाँ धातु पहचान में नहीं आती'
+    en: 'gacchati, pibati, paśyati: where the root hides'
+  sutra: पाघ्राध्मास्थाम्नादाण्दृश्यर्त्तिसर्त्तिशदसदां पिबजिघ्रधमतिष्ठमनयच्छपश्यर्च्छधौशीयसीदाः
+  say:
+    hi: 'कुछ धातुएँ वर्तमान में शक्ल बदल लेती हैं: गम् से गच्छति (जाता है), पा से पिबति (पीता है), दृश् से पश्यति
+      (देखता है), स्था से तिष्ठति (खड़ा रहता है), इष् से इच्छति (चाहता है), सद् से सीदति (बैठता है)।'
+    en: 'Some roots change shape in the present: gam gives gacchati, goes; pā gives pibati, drinks; dṛś gives paśyati,
+      sees; sthā gives tiṣṭhati, stands; iṣ gives icchati, wants; sad gives sīdati, sits.'
+  detail:
+    hi: 'यही रूप वर्तमान, बीते हुए, आज्ञा और “चाहिए” वाले रूपों में रहता है: अगच्छत्, गच्छतु, गच्छेत्। भविष्य में
+      नहीं: गमिष्यति।'
+    en: 'The same shape stays in the present, past, command and should-forms: agacchat, gacchatu, gacchet. The future
+      does not have it: gamiṣyati.'
+  examples:
+    - sa: सः जलं पिबति
+      hi: वह पानी पीता है।
+      en: He drinks water.
+      composed: true
+  wrong:
+    - sa: सः गमति
+      hi: वह जाता है (ग़लत)
+      en: he goes (wrong)
+      composed: true
+  sources: [sutrapatha 7.3.77, sutrapatha 7.3.78, sutrapatha 7.3.79, sutrapatha 7.3.74, sutrapatha 7.3.75, sutrapatha
+      7.3.76, sutrapatha 7.3.80, whitney §608, whitney §745]
+  see: [tense.lat, verb.class, tense.lan]
+  covers: ["7.3.78", "7.3.74", "7.3.75", "7.3.76", "7.3.77", "7.3.79", "7.3.80", "3.1.29", "3.1.31", "3.1.70", "7.1.59",
+    "3.1.76", "3.1.82"]
+
+- id: verb.asti-forms
+  level: 2
+  title:
+    hi: 'अस्ति, सन्ति, आसीत्: होना'
+    en: 'asti, santi, āsīt: to be'
+  sutra: अस्तिसिचोऽपृक्ते
+  say:
+    hi: 'अस् (होना) के रूप याद कीजिए। वर्तमान: अस्ति, स्तः, सन्ति; असि, स्थः, स्थ; अस्मि, स्वः, स्मः। बीता हुआ:
+      आसीत् (था), आसन् (थे)। आज्ञा: अस्तु (हो)। चाहिए: स्यात्।'
+    en: 'Learn the forms of as, to be, by heart. Present: asti, staḥ, santi; asi, sthaḥ, stha; asmi, svaḥ, smaḥ.
+      Past: āsīt, was; āsan, were. Command: astu, let it be. Should: syāt.'
+  detail:
+    hi: 'दूसरे काल में भू के रूप आते हैं: भविष्यति (होगा)।'
+    en: 'Other tenses use bhū: bhaviṣyati, will be.'
+  examples:
+    - sa: वयं बालकाः स्मः
+      hi: हम लड़के हैं।
+      en: We are boys.
+      composed: true
+  wrong:
+    - sa: अहम् अस्ति
+      hi: मैं हूँ (ग़लत)
+      en: I am (wrong)
+      composed: true
+  sources: [sutrapatha 6.4.111, sutrapatha 7.3.96, sutrapatha 6.4.119, sutrapatha 2.4.52, whitney §636]
+  see: [be.copula, be.have, "3.4.78"]
+  covers: ["7.3.96", "6.4.119", "2.4.52"]
+
+- id: verb.irregular
+  level: 5
+  title:
+    hi: 'हन्ति, एति, ब्रवीति: अनोखे वर्तमान'
+    en: 'hanti, eti, bravīti: irregular presents'
+  sutra: अदभ्यस्तात्
+  say:
+    hi: 'दूसरे और तीसरे गण की क्रियाओं में हर रूप अलग से याद करना होता है: हन्ति, घ्नन्ति (मारता है, मारते हैं),
+      एति, यन्ति (जाता है, जाते हैं), ब्रवीति, ब्रुवन्ति (बोलता है, बोलते हैं), ददाति, ददति (देता है, देते हैं)।'
+    en: 'Verbs of classes 2 and 3 have forms you must learn one by one: hanti, ghnanti, kills, they kill; eti, yanti,
+      goes, they go; bravīti, bruvanti, speaks, they speak; dadāti, dadati, gives, they give.'
+  detail:
+    hi: 'दोहराव वाली क्रियाओं में “वे” के रूप में न् नहीं आता: ददति। वेत्ति की जगह वेद (जानता है) भी ठीक है।'
+    en: 'Reduplicating verbs have no n in the they-form: dadati. veda, knows, is as good as vetti.'
+  examples:
+    - sa: ते ददति
+      hi: वे देते हैं।
+      en: They give.
+      composed: true
+  wrong:
+    - sa: ते ददन्ति
+      hi: वे देते हैं (ग़लत)
+      en: they give (wrong)
+      composed: true
+  sources: [sutrapatha 7.1.4, sutrapatha 7.1.5, sutrapatha 7.1.6, sutrapatha 6.4.98, sutrapatha 7.3.54, sutrapatha
+      7.3.93, sutrapatha 6.4.108, sutrapatha 3.4.83, sutrapatha 3.4.84, whitney §637, whitney §790]
+  see: [verb.class, "3.1.73", verb.changed-present]
+  covers: ["7.1.4", "7.1.5", "7.1.6", "3.4.83", "3.4.84", "3.4.111", "3.4.112", "6.4.34", "6.4.35", "6.4.36", "6.4.87",
+    "6.4.89", "6.4.98", "6.4.101", "6.4.105", "6.4.106", "6.4.107", "6.4.108", "6.4.109", "6.4.115", "6.4.116",
+    "6.4.117", "6.4.118", "7.2.76", "7.2.77", "7.2.78", "7.3.83", "7.3.85", "7.3.89", "7.3.93", "7.3.95", "7.3.98",
+    "7.3.99", "7.4.21", "7.4.76", "6.1.5", "6.1.6", "6.1.10", "6.4.67", "7.1.35", "1.2.4", "3.1.74", "7.1.100",
+    "7.1.102", "7.2.114", "2.4.54", "3.1.41"]
+
+- id: verb.perfect-forms
+  level: 5
+  title:
+    hi: 'जगाम, चकार: दोहराव वाला भूत'
+    en: 'jagāma, cakāra: the reduplicated past'
+  sutra: कुहोश्चुः
+  say:
+    hi: 'लिट् में धातु का पहला अक्षर दोहराया जाता है: गम् से जगाम (गया), कृ से चकार (किया)। क् वर्ग का दोहराव च्
+      वर्ग से होता है, और महाप्राण का अल्पप्राण से: भू से बभूव (हुआ)।'
+    en: 'In the perfect the first sound of the root is doubled: gam gives jagāma, went; kṛ gives cakāra, did. A
+      k-row sound is doubled with the c row, and a breathy sound with the plain one: bhū gives babhūva, was.'
+  detail:
+    hi: '“वे” के रूप छोटे होते हैं: जग्मुः, चक्रुः। कुछ में ए: पेचुः (उन्होंने पकाया)।'
+    en: 'The they-forms are short: jagmuḥ, cakruḥ. Some have e: pecuḥ, they cooked.'
+  examples:
+    - sa: रामः वनं जगाम
+      hi: राम वन गए।
+      en: Rama went to the forest.
+      composed: true
+  sources: [sutrapatha 7.4.59, sutrapatha 7.4.60, sutrapatha 7.4.61, sutrapatha 7.4.62, sutrapatha 7.4.66, sutrapatha
+      6.4.120, sutrapatha 3.4.82, sutrapatha 1.2.5, whitney §783]
+  see: [tense.lit, tense.past-choice]
+  covers: ["7.4.62", "7.4.59", "7.4.60", "7.4.61", "7.4.66", "7.4.73", "6.4.120", "3.4.82", "1.2.5", "6.1.17", "7.1.34",
+    "7.1.91", "6.4.124"]
+
+- id: verb.aorist-forms
+  level: 5
+  title:
+    hi: 'अकार्षीत्, अगमत्: सातों ढंग का लुङ्'
+    en: 'akārṣīt, agamat: the aorist, made in seven ways'
+  sutra: सिचि वृद्धिः परस्मैपदेषु
+  say:
+    hi: 'लुङ् कई ढंग से बनता है। कुछ धातुओं में सीधा: अगमत् (गया)। बहुतों में बीच में स् आता है और स्वर बढ़ता है:
+      अकार्षीत् (किया)। कौन-सी धातु कौन-सा ढंग लेती है, यह चार्ट में देखिए।'
+    en: 'The aorist is made in several ways. Some roots take the ending directly: agamat, went. Many insert an s
+      and lengthen the vowel: akārṣīt, did. Use the table to see which way a root takes.'
+  examples:
+    - sa: अगमत्
+      hi: वह गया।
+      en: He went.
+      composed: true
+  sources: [sutrapatha 7.2.1, sutrapatha 7.2.3, sutrapatha 7.2.4, sutrapatha 7.2.5, sutrapatha 3.1.47, sutrapatha
+      7.4.16, sutrapatha 2.4.43, whitney §824, whitney §899]
+  see: [tense.lun, tense.past-choice]
+  covers: ["7.2.1", "7.2.3", "7.2.4", "7.2.5", "7.2.7", "7.2.73", "1.2.11", "1.2.12", "2.4.45", "3.1.47", "7.4.16",
+    "2.4.43", "2.4.53", "2.4.85", "3.4.109", "8.2.27", "6.1.58", "6.1.135", "3.1.61", "3.1.54"]
+
+- id: verb.causative-forms
+  level: 4
+  title:
+    hi: 'स्थापयति, पाययति: अनोखे कराने वाले रूप'
+    en: 'sthāpayati, pāyayati: irregular causatives'
+  sutra: हनस्तोऽचिण्णलोः
+  say:
+    hi: '“कराना” वाले रूप में आ पर ख़त्म धातुएँ अक्सर प् लेती हैं: स्था से स्थापयति (रखता है), दा से दापयति (दिलवाता
+      है)। हन् (मारना) से घातयति, जि (जीतना) से जापयति।'
+    en: 'In the causative, roots in ā often take a p: sthā gives sthāpayati, places; dā gives dāpayati, has given.
+      han, kill, gives ghātayati; ji, win, gives jāpayati.'
+  examples:
+    - sa: सः घटं भूमौ स्थापयति
+      hi: वह घड़ा ज़मीन पर रखता है।
+      en: He places the pot on the ground.
+      composed: true
+  sources: [sutrapatha 7.3.32, sutrapatha 7.3.37, sutrapatha 6.1.48, sutrapatha 7.3.36, whitney §1042]
+  see: [verb.causative]
+  covers: ["7.3.32", "2.4.46", "7.1.64", "7.3.40", "6.1.56", "7.3.37", "7.3.41", "7.3.42", "7.3.43", "6.1.48", "6.1.54",
+    "6.1.24", "7.3.39", "6.4.91", "6.1.51", "6.1.59", "7.1.58"]
+
+- id: voice.ta-shape
+  level: 4
+  title:
+    hi: 'गत, उक्त, दृष्ट, हित: -त जोड़ने पर बदलाव'
+    en: 'gata, ukta, dṛṣṭa, hita: changes before -ta'
+  sutra: अनुदात्तोपदेशवनतितनोत्यादीनामनुनासिक लोपो झलि क्ङिति
+  say:
+    hi: '“हो चुका” वाले -त से पहले धातु छोटी हो जाती है: गम् से गत (गया), वच् से उक्त (कहा हुआ), दृश् से दृष्ट (देखा
+      हुआ), धा से हित (रखा हुआ), दा से दत्त (दिया हुआ), स्था से स्थित।'
+    en: 'Before the done-ending -ta the root shrinks: gam gives gata, gone; vac gives ukta, said; dṛś gives dṛṣṭa,
+      seen; dhā gives hita, put; dā gives datta, given; sthā gives sthita.'
+  detail:
+    hi: 'कुछ में बीच में इ आता है: पठित (पढ़ा हुआ)। कौन-सी में आएगा, यह चार्ट में देखिए।'
+    en: 'Some insert an i: paṭhita, read. Use the table to see which ones.'
+  examples:
+    - sa: तेन उक्तम्
+      hi: उसने कहा।
+      en: He said.
+      composed: true
+    - sa: मया दृष्टम्
+      hi: मैंने देखा।
+      en: I saw.
+      composed: true
+  wrong:
+    - sa: गम्त
+      hi: गया हुआ (ग़लत)
+      en: gone (wrong)
+      composed: true
+  sources: [sutrapatha 6.4.37, sutrapatha 6.1.15, sutrapatha 6.1.16, sutrapatha 7.4.42, sutrapatha 7.4.46, sutrapatha
+      7.4.40, sutrapatha 7.2.35, sutrapatha 1.2.18, whitney §952, whitney §954]
+  see: [voice.ta, "7.2.35", "8.2.42"]
+  covers: ["6.4.37", "6.1.15", "6.1.16", "6.1.27", "6.4.15", "6.4.42", "6.4.52", "6.4.30", "6.4.32", "7.4.40", "7.4.42",
+    "7.4.46", "7.4.47", "7.2.17", "7.2.18", "7.2.19", "7.2.20", "7.2.21", "7.2.22", "7.2.23", "7.2.24", "7.2.25",
+    "7.2.26", "7.2.27", "7.2.28", "7.2.29", "7.2.30", "7.2.31", "7.2.32", "7.2.33", "7.2.34", "7.2.50", "7.2.51",
+    "7.2.53", "7.2.54", "7.2.55", "7.2.56", "7.2.57", "1.2.18", "1.2.19", "1.2.20", "1.2.21", "1.2.22", "1.2.23",
+    "1.2.24", "1.2.25", "1.2.26", "6.1.108", "8.2.21"]

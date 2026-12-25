@@ -1,0 +1,250 @@
+id: C19
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **शक्नोति**, **क्रीणाति**, **गृह्णाति**, **भुङ्क्ते** आप एक-एक करके सीख चुके हैं। अब उनका कुनबा एक साथ देखिए। इन सबमें कहीं न कहीं एक न जुड़ता है, और पिछले पाठ का नियम यहाँ भी चलता है: अकेले के साथ भारी, बहुतों के साथ हल्का।
+
+        ### 1. -नो- वाली (पाँचवाँ और आठवाँ गण)
+
+        | वह | वे | हम | |
+        |---|---|---|---|
+        | **शृणोति** | **शृण्वन्ति** | **शृणुमः** | सुनना |
+        | **शक्नोति** | **शक्नुवन्ति** | **शक्नुमः** | सकना |
+        | **आप्नोति** | **आप्नुवन्ति** | **आप्नुमः** | पाना, पहुँचना |
+        | **चिनोति** | **चिन्वन्ति** | **चिनुमः** | चुनना, इकट्ठा करना |
+        | **तनोति** | **तन्वन्ति** | **तनुमः** | फैलाना |
+
+        शब्दकोश में **शृणोति** के आगे "पहला गण" लिखा मिलेगा, क्योंकि पुरानी धातु-सूची में वह वहीं है। चलती वह इसी टोली की तरह है।
+
+        ### 2. -ना- वाली (नौवाँ गण)
+
+        | वह | वे | हम | |
+        |---|---|---|---|
+        | **जानाति** | **जानन्ति** | **जानीमः** | जानना |
+        | **क्रीणाति** | **क्रीणन्ति** | **क्रीणीमः** | ख़रीदना |
+        | **बध्नाति** | **बध्नन्ति** | **बध्नीमः** | बाँधना |
+        | **प्रीणाति** | **प्रीणन्ति** | **प्रीणीमः** | प्रसन्न करना |
+        | **पुनाति** | **पुनन्ति** | **पुनीमः** | पवित्र करना |
+
+        "हम" में **-ना-** की जगह **-नी-** आता है। इसलिए **जानीमः**, ~~जानामः~~ नहीं।
+      en: |
+        You have met **शक्नोति**, **क्रीणाति**, **गृह्णाति** and **भुङ्क्ते** one by one. Now see their families together. Somewhere in each of them an n comes in, and the rule of the last lesson holds: heavy with one person, light with many.
+
+        ### 1. With -no- (classes 5 and 8)
+
+        | he, she | they | we | |
+        |---|---|---|---|
+        | **शृणोति** | **शृण्वन्ति** | **शृणुमः** | hear |
+        | **शक्नोति** | **शक्नुवन्ति** | **शक्नुमः** | be able |
+        | **आप्नोति** | **आप्नुवन्ति** | **आप्नुमः** | obtain, reach |
+        | **चिनोति** | **चिन्वन्ति** | **चिनुमः** | gather, pick |
+        | **तनोति** | **तन्वन्ति** | **तनुमः** | spread |
+
+        The dictionary puts **शृणोति** in class 1, because the old list of roots has it there. It behaves like this family all the same.
+
+        ### 2. With -nā- (class 9)
+
+        | he, she | they | we | |
+        |---|---|---|---|
+        | **जानाति** | **जानन्ति** | **जानीमः** | know |
+        | **क्रीणाति** | **क्रीणन्ति** | **क्रीणीमः** | buy |
+        | **बध्नाति** | **बध्नन्ति** | **बध्नीमः** | tie, bind |
+        | **प्रीणाति** | **प्रीणन्ति** | **प्रीणीमः** | please |
+        | **पुनाति** | **पुनन्ति** | **पुनीमः** | purify |
+
+        In "we", **-ना-** gives way to **-नी-**. So it is **जानीमः**, not ~~जानामः~~.
+  - kind: explain
+    text:
+      hi: |
+        ### 3. बीच में न वाली (सातवाँ गण)
+
+        यहाँ न धातु के अंदर घुस जाता है: छिद् से **छिनत्ति**।
+
+        | वह | वे | |
+        |---|---|---|
+        | **छिनत्ति** | **छिन्दन्ति** | काटना |
+        | **भिनत्ति** | **भिन्दन्ति** | तोड़ना, फाड़ना |
+        | **युनक्ति** | **युञ्जन्ति** | जोड़ना |
+        | **रुणद्धि** | **रुन्धन्ति** | रोकना |
+        | **भुङ्क्ते** | **भुञ्जते** | खाना |
+
+        आज्ञा के जो रूप रोज़ काम आएँगे:
+
+        | | |
+        |---|---|
+        | **शृणु**, **चिनु** | सुनो, चुनो |
+        | **जानीहि**, **पुनीहि** | जानो, पवित्र करो |
+        | **गृहाण**, **बधान** | लो, बाँधो |
+        | **भुङ्क्ष्व** | खाओ |
+
+        भविष्य, **-त**, **-त्वा** और कर्मवाच्य में यह न नहीं आता: **छेत्स्यति** = काटेगा, **छिन्नः** = कटा हुआ, **छित्त्वा** = काटकर, **बद्धः** = बँधा हुआ, **भिद्यते** = टूटता है।
+      en: |
+        ### 3. With n in the middle (class 7)
+
+        Here the n slips inside the root: chid gives **छिनत्ति**.
+
+        | he, she | they | |
+        |---|---|---|
+        | **छिनत्ति** | **छिन्दन्ति** | cut |
+        | **भिनत्ति** | **भिन्दन्ति** | break, split |
+        | **युनक्ति** | **युञ्जन्ति** | join |
+        | **रुणद्धि** | **रुन्धन्ति** | block, stop |
+        | **भुङ्क्ते** | **भुञ्जते** | eat |
+
+        Commands you will need every day:
+
+        | | |
+        |---|---|
+        | **शृणु**, **चिनु** | listen, pick |
+        | **जानीहि**, **पुनीहि** | know, purify |
+        | **गृहाण**, **बधान** | take, tie |
+        | **भुङ्क्ष्व** | eat |
+
+        This n does not appear in the future, in **-त** and **-त्वा**, or in the passive: **छेत्स्यति** = will cut, **छिन्नः** = cut, **छित्त्वा** = having cut, **बद्धः** = bound, **भिद्यते** = breaks, is broken.
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश की एक पुरानी कथा, नए सरल शब्दों में। हर क्रिया के पास रुकिए और देखिए: एक की है या बहुतों की। (**व्याधः** = शिकारी, **जालम्** = जाल, **कणान्** = दाने, **पृथक्** = अलग, **मिलित्वा** = मिलकर, **उत्पतन्ति** = उड़ते हैं, **बन्धनम्** = बंधन)
+      en: |
+        An old story from the Hitopadeśa, newly told in simple words. Stop at each verb and ask whether it belongs to one or to many. (**व्याधः** = hunter, **जालम्** = net, **कणान्** = grains, **पृथक्** = separately, **मिलित्वा** = coming together, **उत्पतन्ति** = fly up, **बन्धनम्** = bond)
+    example:
+      text: "व्याधः वने जालं तनोति। कपोताः कणान् चिन्वन्ति, जालं न जानन्ति। जालं तान् बध्नाति। ते पृथक् पृथक् यतन्ते, किन्तु न शक्नुवन्ति। वृद्धः कपोतः ब्रवीति, \"एकः न शक्नोति, सर्वे मिलित्वा शक्नुवन्ति।\" तत् श्रुत्वा सर्वे सह उत्पतन्ति, जालम् अपि तैः सह गच्छति। ते मित्रस्य मूषिकस्य गृहम् आप्नुवन्ति। मूषिकः दन्तैः जालं छिनत्ति। मित्रम् एव बन्धनं छिनत्ति।"
+      meaning: {hi: "शिकारी वन में जाल फैलाता है। कबूतर दाने चुगते हैं, जाल को नहीं जानते। जाल उन्हें बाँध लेता है। वे अलग-अलग कोशिश करते हैं, पर कर नहीं पाते। बूढ़ा कबूतर कहता है, \"एक नहीं कर सकता, सब मिलकर कर सकते हैं।\" यह सुनकर सब साथ उड़ते हैं, जाल भी उनके साथ जाता है। वे अपने मित्र चूहे के घर पहुँचते हैं। चूहा दाँतों से जाल काटता है। मित्र ही बंधन काटता है।", en: "A hunter spreads a net in the forest. Pigeons are picking up grains and do not know of the net. The net binds them. Each one struggles by itself, but they cannot. An old pigeon says, \"One cannot do it; all together can.\" Hearing this they all fly up together, and the net goes with them. They reach the house of their friend the mouse. The mouse cuts the net with its teeth. It is a friend who cuts our bonds."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        यही पंक्ति भगवद्गीता में भी है। **नैनम्** = **न एनम्**। शस्त्र बहुत हैं, इसलिए **छिन्दन्ति**; आग एक है, इसलिए **दहति**। (**एनम्** = इसे, **शस्त्राणि** = शस्त्र, **पावकः** = आग)
+      en: |
+        The line is said of the self, and stands in the Bhagavadgītā too. **नैनम्** = **न एनम्**. The weapons are many, so **छिन्दन्ति**; the fire is one, so **दहति**. (**एनम्** = it, him, **शस्त्राणि** = weapons, **पावकः** = fire)
+    example:
+      text: "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।"
+      meaning: {hi: "इसे (आत्मा को) शस्त्र नहीं काटते, इसे आग नहीं जलाती।", en: "Weapons do not cut it, fire does not burn it."}
+      source: {id: dcs, where: "Viṣṇusmṛti 20.51 (DCS: ViSmṛ, 20, 51.1)"}
+  - kind: exercise
+    exercise:
+      id: C19-1
+      kind: match
+      prompt: {hi: "\"वह\" को \"वे\" से जोड़िए।", en: "Match \"he\" with \"they\"."}
+      options: ["**शृणोति**|**शृण्वन्ति**", "**आप्नोति**|**आप्नुवन्ति**", "**जानाति**|**जानन्ति**", "**बध्नाति**|**बध्नन्ति**", "**छिनत्ति**|**छिन्दन्ति**", "**भुङ्क्ते**|**भुञ्जते**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "पहले धातु पहचानिए, फिर देखिए कि न का साथी स्वर हल्का कैसे हुआ।", en: "Find the root first, then see how the vowel beside the n has grown light."}]
+      skills: [verb.gana5, verb.gana7, verb.gana9]
+  - kind: exercise
+    exercise:
+      id: C19-2
+      kind: type_form
+      prompt: {hi: "\"हम जानते हैं\" लिखिए।", en: "Write \"we know\"."}
+      show: "जानाति"
+      answers: ["(जानीमः/जानीमहे)"]
+      hints: [{hi: "बहुतों के साथ **-ना-** बदलता है।", en: "With many, **-ना-** changes."}]
+      skills: [verb.gana9, tense.lat.1.p, "word:jYA.v9"]
+  - kind: exercise
+    exercise:
+      id: C19-3
+      kind: type_form
+      prompt: {hi: "\"वे पाते हैं\" लिखिए।", en: "Write \"they obtain\"."}
+      show: "आप्नोति"
+      answers: ["आप्नुवन्ति"]
+      hints: [{hi: "**शक्नोति** का \"वे\" वाला रूप याद कीजिए।", en: "Think of the \"they\" form of **शक्नोति**."}]
+      skills: [verb.gana5, tense.lat.3.p, "word:Ap.v5"]
+  - kind: exercise
+    exercise:
+      id: C19-4
+      kind: type_form
+      prompt: {hi: "\"लो\" (एक व्यक्ति से) लिखिए।", en: "Write \"take\" (to one person)."}
+      show: "गृह्णाति"
+      answers: ["(गृहाण/गृह्णीष्व)"]
+      hints: [{hi: "**बधान** जैसा अंत।", en: "The ending of **बधान**."}]
+      skills: [verb.gana9, tense.lot.2.s, "word:grah.v9"]
+  - kind: exercise
+    exercise:
+      id: C19-5
+      kind: choose
+      prompt: {hi: "\"हम फूल चुनते हैं।\"", en: "\"We pick flowers.\""}
+      options: ["**वयं कुसुमानि चिनुमः**", "**वयं कुसुमानि चिन्वन्ति**", "**वयं कुसुमानि चिनोमि**"]
+      answers: ["0"]
+      hints: [{hi: "\"हम\" का अंत खोजिए।", en: "Look for the ending of \"we\"."}]
+      skills: [verb.gana5, agree.verb, "word:ci.v5"]
+  - kind: exercise
+    exercise:
+      id: C19-6
+      kind: fill
+      prompt: {hi: "लोग उसका नाम नहीं जानते।", en: "People do not know his name."}
+      show: "जनाः तस्य नाम न ___।"
+      answers: ["(जानन्ति/विदन्ति)"]
+      hints: [{hi: "\"वे\" वाले रूप में न के बाद का लंबा स्वर टिकता नहीं।", en: "In the \"they\" form the long vowel after n does not stay."}]
+      skills: [verb.gana9, tense.lat.3.p]
+  - kind: exercise
+    exercise:
+      id: C19-7
+      kind: fill
+      prompt: {hi: "पुत्र अपने काम से पिता को प्रसन्न करता है।", en: "The son pleases his father by his work."}
+      show: "पुत्रः कर्मणा पितरं ___।"
+      answers: ["(प्रीणाति/प्रीणीते/प्रीणयति)"]
+      hints: [{hi: "**-ना-** वाली टोली, और **पुनाति** जैसा रूप। न का ण होगा।", en: "The family with **-ना-**, a form like **पुनाति**. The n turns into ṇ."}]
+      skills: [verb.gana9, "word:prI.v9"]
+  - kind: exercise
+    exercise:
+      id: C19-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: किसान गाय को पेड़ से बाँधता है। (पेड़ सप्तमी में)", en: "Build the sentence: The farmer ties the cow to a tree. (The tree is in the locative.)"}
+      options: ["बध्नाति", "वृक्षे", "कृषकः", "धेनुम्"]
+      answers: ["कृषकः धेनुं वृक्षे बध्नाति"]
+      hints: [{hi: "हिन्दी \"से\" कहती है, संस्कृत यहाँ \"पेड़ पर\" कहती है।", en: "Where English says \"to\", Sanskrit here says \"on\"."}]
+      skills: [verb.gana9, "word:banD.v9", case.7.s]
+  - kind: exercise
+    exercise:
+      id: C19-9
+      kind: fix
+      prompt: {hi: "धातु भारी रह गई। सुधारिए: बच्चे गीत सुनते हैं।", en: "The verb has stayed heavy. Repair: The children listen to a song."}
+      show: "बालकाः गीतं शृणोन्ति।"
+      answers: ["बालकाः गीतं शृण्वन्ति"]
+      hints: [{hi: "बहुतों के साथ नो का ओ नहीं रहता।", en: "With many, the o of no goes."}]
+      skills: [verb.gana5, "word:Sru.v1"]
+  - kind: exercise
+    exercise:
+      id: C19-10
+      kind: fix
+      prompt: {hi: "एक स्वर बदलना है। सुधारिए: हम फल ख़रीदते हैं।", en: "One vowel must change. Repair: We buy fruit."}
+      show: "वयं फलानि क्रीणामः।"
+      answers: ["वयं फलानि (क्रीणीमः/क्रीणीमहे)"]
+      hints: [{hi: "**-ना-** और \"हम\" साथ नहीं रहते।", en: "**-ना-** and \"we\" do not go together."}]
+      skills: [verb.gana9, "word:krI.v9"]
+  - kind: exercise
+    exercise:
+      id: C19-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "नदी ग्रामस्य मार्गं रुणद्धि, अतः पथिकाः तीरे एव भुञ्जते।"
+      answers: ["hi:नदी गाँव का रास्ता रोकती है, इसलिए राही किनारे पर ही खाते हैं", "hi:नदी गाँव के रास्ते को रोक रही है, इसलिए यात्री तट पर ही भोजन करते हैं", "en:The river blocks the road to the village, so the travellers eat right there on the bank", "en:The river is blocking the way of the village, therefore the travellers take their meal on the bank itself"]
+      hints: [{hi: "पहली क्रिया एक की है, दूसरी बहुतों की।", en: "The first verb is for one, the second for many."}]
+      skills: [verb.gana7, "word:ruD.v7", "word:Buj.v7"]
+  - kind: exercise
+    exercise:
+      id: C19-12
+      kind: to_sanskrit
+      prompt: {hi: "ज्ञान मनुष्य को पवित्र करता है। (मनुष्य: **नरः**)", en: "Knowledge purifies a person. (Person: **नरः**)"}
+      answers: ["(ज्ञानं/विद्या) (नरं/पुरुषं/जनं/मनुष्यं) (पुनाति/पुनीते)"]
+      hints: [{hi: "**जानाति** जैसी क्रिया, धातु पू।", en: "A verb like **जानाति**, from the root pū."}]
+      skills: [verb.gana9, "word:pU.v9", "word:jYAna.n"]
+  - kind: exercise
+    exercise:
+      id: C19-13
+      kind: to_sanskrit
+      prompt: {hi: "वे जाल काटकर गाँव पहुँचते हैं। (पहुँचना: **आप्नोति**)", en: "Having cut the net, they reach the village. (Reach: **आप्नोति**)"}
+      answers: ["(ते/ताः) (जालं/जालानि) छित्त्वा ग्रामम् आप्नुवन्ति"]
+      hints: [{hi: "\"काटकर\" में बीच का न नहीं रहता। \"पहुँचते हैं\" बहुतों का है।", en: "In \"having cut\" the inner n is gone. \"Reach\" is for many."}]
+      skills: [verb.gana5, verb.gana7, krt.tva]
+  - kind: write
+    text:
+      hi: |
+        एक ऐसे काम के बारे में लिखिए जो आपने या आपके लोगों ने मिलकर किया, और जो अकेले नहीं हो सकता था। किसने क्या पकड़ा, क्या बाँधा, क्या जोड़ा, अंत में क्या पाया?
+      en: |
+        Write about something you and others did together that no one could have done alone. Who held what, tied what, joined what, and what did you gain in the end?
+    exercise:
+      id: C19-14
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। इस पाठ की कम से कम पाँच क्रियाएँ हों, और उनमें दो \"हम\" या \"वे\" के साथ।", en: "Write six sentences with at least five verbs from this lesson, two of them with \"we\" or \"they\"."}
+      skills: [verb.gana5, verb.gana7, verb.gana9]

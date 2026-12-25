@@ -1,0 +1,222 @@
+id: C14
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "बच्चा हँसते हुए आता है।" दो काम साथ-साथ: आना और हँसना। संस्कृत में "हँसते हुए" एक विशेषण है, और वह बच्चे से मिलता है:
+
+        - **बालकः हसन् आगच्छति** = बच्चा हँसते हुए आता है
+        - **बालिका हसन्ती आगच्छति** = बच्ची हँसते हुए आती है
+        - **बालकाः हसन्तः आगच्छन्ति** = बच्चे हँसते हुए आते हैं
+
+        बनाना सरल है। "वे" वाला रूप लीजिए और अंत का **-ति** हटा दीजिए:
+
+        | "वे" | "वह" पुरुष, करते हुए | "वह" स्त्री, करते हुए | |
+        |---|---|---|---|
+        | **गच्छन्ति** | **गच्छन्** | **गच्छन्ती** | जाते, जाती हुई |
+        | **पश्यन्ति** | **पश्यन्** | **पश्यन्ती** | देखते, देखती हुई |
+        | **पिबन्ति** | **पिबन्** | **पिबन्ती** | पीते, पीती हुई |
+        | **कुर्वन्ति** | **कुर्वन्** | **कुर्वती** | करते, करती हुई |
+        | **शृण्वन्ति** | **शृण्वन्** | **शृण्वती** | सुनते, सुनती हुई |
+        | **रुदन्ति** | **रुदन्** | **रुदती** | रोते, रोती हुई |
+
+        स्त्रीलिंग में अंत लंबी ई है। आम क्रियाओं में **-न्ती** रहता है, पर **कुर्वती**, **शृण्वती**, **रुदती** में न नहीं है। अभी इन तीन को याद कर लीजिए।
+
+        पुल्लिंग के बाकी रूप **बलवत्** जैसे चलते हैं: **गच्छन्तम्**, **गच्छता**, **गच्छतः**। केवल पहला रूप छोटा है: **बलवान्**, पर **गच्छन्**। स्त्रीलिंग **नदी** जैसा: **गच्छन्तीम्**, **गच्छन्त्या**।
+      en: |
+        "The boy comes laughing." Two things happen together: coming and laughing. In Sanskrit "laughing" is an adjective, and it agrees with the boy:
+
+        - **बालकः हसन् आगच्छति** = the boy comes laughing
+        - **बालिका हसन्ती आगच्छति** = the girl comes laughing
+        - **बालकाः हसन्तः आगच्छन्ति** = the boys come laughing
+
+        It is easy to make. Take the "they" form and drop the final **-ति**:
+
+        | "they" | "he", while doing | "she", while doing | |
+        |---|---|---|---|
+        | **गच्छन्ति** | **गच्छन्** | **गच्छन्ती** | going |
+        | **पश्यन्ति** | **पश्यन्** | **पश्यन्ती** | seeing |
+        | **पिबन्ति** | **पिबन्** | **पिबन्ती** | drinking |
+        | **कुर्वन्ति** | **कुर्वन्** | **कुर्वती** | doing |
+        | **शृण्वन्ति** | **शृण्वन्** | **शृण्वती** | hearing |
+        | **रुदन्ति** | **रुदन्** | **रुदती** | weeping |
+
+        The feminine ends in a long ī. Most verbs keep **-न्ती**, but **कुर्वती**, **शृण्वती** and **रुदती** have no n. For now simply learn these three.
+
+        The other masculine forms run like **बलवत्**: **गच्छन्तम्**, **गच्छता**, **गच्छतः**. Only the first is short: **बलवान्**, but **गच्छन्**. The feminine runs like **नदी**: **गच्छन्तीम्**, **गच्छन्त्या**.
+  - kind: explain
+    text:
+      hi: |
+        ### कब, और कब नहीं
+        1. यह रूप तभी, जब दोनों काम साथ चल रहे हों। पहले एक, फिर दूसरा हो तो **-त्वा**: **हसित्वा आगच्छति** = हँसकर आता है; **हसन् आगच्छति** = हँसते हुए आता है।
+
+        2. जिसे करते हुए देखा या सुना, वह द्वितीया में, और यह रूप भी: **अहं रुदन्तं शिशुम् अपश्यम्** = मैंने रोते हुए बच्चे को देखा।
+
+        3. हिन्दी से सावधान: "वह जा रहा है" के लिए ~~सः गच्छन्~~ नहीं; अकेला यह रूप वाक्य पूरा नहीं करता। केवल **सः गच्छति** लिखिए। **सः गच्छन् अस्ति** आजकल बहुत सुनाई देता है। विद्वानों में इस पर मतभेद है: कुछ इसे मानते हैं, कुछ नहीं। हम उसे ग़लत नहीं कहेंगे, पर आप **गच्छति** ही लिखें तो किसी को आपत्ति न होगी।
+
+        इसका पुराना नाम शतृ है, यानी वर्तमान कृदंत।
+
+        ### शब्द
+        - **पथिकः** = राही, यात्री
+        - **छाया** = छाया, छाँह
+        - **रुदन्** = रोता हुआ, **रुदित्वा** = रोकर; **क्रन्दनम्** = रोना, विलाप
+        - **अनुगच्छति** = पीछे-पीछे जाता है। जिसके पीछे, वह द्वितीया में: **सः गुरुम् अनुगच्छति**।
+        - **अवलोकयति** = देखता है, नज़र डालता है
+      en: |
+        ### When to use it, and when not
+        1. Only when both actions run side by side. If one comes first and then the other, use **-त्वा**: **हसित्वा आगच्छति** = he laughs and then comes; **हसन् आगच्छति** = he comes laughing.
+
+        2. The person you see or hear doing something is in the accusative, and so is this form: **अहं रुदन्तं शिशुम् अपश्यम्** = I saw a crying baby.
+
+        3. A warning: for "he is going" do not write ~~सः गच्छन्~~; this form alone does not finish a sentence. Just write **सः गच्छति**. You will often hear **सः गच्छन् अस्ति** today. Scholars disagree about it: some accept it, some do not. We shall not call it wrong, but if you write **गच्छति** no one can object.
+
+        Its old name is śatṛ, the present participle.
+
+        ### Words
+        - **पथिकः** = traveller, wayfarer
+        - **छाया** = shade, shadow
+        - **रुदन्** = weeping, **रुदित्वा** = having wept; **क्रन्दनम्** = crying, wailing
+        - **अनुगच्छति** = follows. The one followed is in the accusative: **सः गुरुम् अनुगच्छति**.
+        - **अवलोकयति** = looks at
+  - kind: table
+    text: {hi: "केवल पहला रूप छोटा है। बाकी जहाँ-जहाँ **बलवन्तम्** में न्त है, वहीं यहाँ भी है।", en: "Only the first form is short. Elsewhere nt stands exactly where it stands in **बलवन्तम्**."}
+    table: {entry: gam.v1, table: at.m, only: {case: [1, 2, 3, 6, 7], number: [1, 3]}}
+  - kind: read
+    text:
+      hi: |
+        ढूँढिए: कौन जा रहा है, कौन रो रही है, कौन बैठ रहा है, कौन हँस रहा है? हर रूप अपने नाम से मिला है। (**किमर्थम्** = किसलिए, **रोदिषि** = तुम रोती हो, **उत्पतितः** = उड़ गया)
+      en: |
+        Find out who is going, who is crying, who is settling, who is laughing. Each form agrees with its own noun. (**किमर्थम्** = what for, **रोदिषि** = you weep, **उत्पतितः** = has flown up)
+    example:
+      text: "एकः पथिकः मार्गेण गच्छन् रुदतीं बालिकाम् अपश्यत्। सा वृक्षस्य छायायाम् अतिष्ठत्। पथिकः अपृच्छत्, \"त्वं किमर्थं रोदिषि?\" सा रुदती एव अवदत्, \"मम कपोतः उत्पतितः।\" तदा वृक्षे उपविशन्तं कपोतं पथिकः अवालोकयत्। सः हसन् अवदत्, \"पश्य, तव कपोतः त्वाम् अवलोकयति।\""
+      meaning: {hi: "एक राही ने रास्ते से जाते हुए एक रोती हुई बच्ची को देखा। वह पेड़ की छाया में खड़ी थी। राही ने पूछा, \"तुम क्यों रो रही हो?\" उसने रोते-रोते ही कहा, \"मेरा कबूतर उड़ गया।\" तब राही ने पेड़ पर बैठते कबूतर को देखा। उसने हँसते हुए कहा, \"देखो, तुम्हारा कबूतर तुम्हें देख रहा है।\"", en: "A traveller, going along the road, saw a girl crying. She was standing in the shade of a tree. The traveller asked, \"Why are you crying?\" Still crying, she said, \"My pigeon has flown away.\" Then the traveller saw a pigeon settling on the tree. Laughing, the traveller said, \"Look, your pigeon is watching you.\""}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        यह वाक्य एक लंबे वाक्य का टुकड़ा है। पूरी कथा आप इसी स्तर के अंत में पढ़ेंगे। (**कृष्णसर्पः** = काला साँप)
+      en: |
+        This is a piece of a longer sentence. You will read the whole story at the end of this stage. (**कृष्णसर्पः** = black snake)
+    example:
+      text: "कृष्णसर्पः आगच्छन् दृष्टः।"
+      meaning: {hi: "काला साँप आता हुआ देखा गया।", en: "A black snake was seen coming."}
+      source: {id: dcs, where: "Hitopadeśa 4, नकुल की कथा से, शब्द अलग करके · from the story of the mongoose, words set apart (DCS: Hitop, 4, 103.4)"}
+  - kind: exercise
+    exercise:
+      id: C14-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**गच्छन्**|जाता हुआ · he, going", "**गच्छन्ती**|जाती हुई · she, going", "**गच्छन्तः**|जाते हुए (बहुत) · they, going", "**गत्वा**|जाकर · having gone", "**गन्तुम्**|जाने के लिए · in order to go"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "एक साथ चलता काम, पूरा हो चुका काम, और आगे का इरादा: तीनों के अंत अलग हैं।", en: "An action going on, an action finished, an action intended: each has its own ending."}]
+      skills: [krt.at, krt.tva, krt.tum]
+  - kind: exercise
+    exercise:
+      id: C14-2
+      kind: type_form
+      prompt: {hi: "\"पढ़ते हुए\" (पुरुष, एक) लिखिए।", en: "Write \"reading\" (a man, one)."}
+      show: "पठन्ति"
+      answers: ["पठन्"]
+      hints: [{hi: "अंत का **-ति** हटाइए। शब्द न् पर रुकेगा।", en: "Drop **-ति**. The word stops at n."}]
+      skills: [krt.at, "word:paW.v1"]
+  - kind: exercise
+    exercise:
+      id: C14-3
+      kind: type_form
+      prompt: {hi: "\"पकाती हुई\" (स्त्री, एक) लिखिए।", en: "Write \"cooking\" (a woman, one)."}
+      show: "पचन्ति"
+      answers: ["पचन्ती"]
+      hints: [{hi: "**नदी** जैसी लंबी ई पर समाप्त होगा।", en: "It ends in a long ī, like **नदी**."}]
+      skills: [krt.at, "word:pac.v1"]
+  - kind: exercise
+    exercise:
+      id: C14-4
+      kind: choose
+      prompt: {hi: "\"मैंने रोते हुए बच्चे को देखा।\"", en: "\"I saw a crying baby.\""}
+      options: ["**अहं रुदन् शिशुम् अपश्यम्**", "**अहं रुदन्तं शिशुम् अपश्यम्**", "**अहं शिशुं रुदित्वा अपश्यम्**"]
+      answers: ["1"]
+      hints: [{hi: "रो कौन रहा है, मैं या बच्चा? रूप उसी से मिलेगा।", en: "Who is crying, I or the baby? The form agrees with that one."}]
+      explain: {hi: "पहला वाक्य भी सही संस्कृत है, पर उसमें रोने वाले आप हैं।", en: "The first sentence is good Sanskrit too, but in it the one crying is you."}
+      skills: [krt.at, agree.adj, "word:rudat.adj"]
+  - kind: exercise
+    exercise:
+      id: C14-5
+      kind: fill
+      prompt: {hi: "माँ गाते हुए खाना पकाती है।", en: "Mother cooks, singing."}
+      show: "माता ___ भोजनं पचति।"
+      answers: ["गायन्ती"]
+      hints: [{hi: "\"वे गाते हैं\" **गायन्ति** है। माँ एक है, और स्त्रीलिंग।", en: "\"They sing\" is **गायन्ति**. Mother is one, and feminine."}]
+      skills: [krt.at, "word:gE.v1"]
+  - kind: exercise
+    exercise:
+      id: C14-6
+      kind: fill
+      prompt: {hi: "बच्चे दौड़ते हुए विद्यालय जाते हैं।", en: "The children go to school running."}
+      show: "बालकाः ___ विद्यालयं गच्छन्ति।"
+      answers: ["धावन्तः"]
+      hints: [{hi: "**बलवन्तः** जैसा रूप, दौड़ने की क्रिया से।", en: "A form like **बलवन्तः**, from the verb for running."}]
+      skills: [krt.at, "word:DAv.v1"]
+  - kind: exercise
+    exercise:
+      id: C14-7
+      kind: to_sanskrit
+      prompt: {hi: "दो वाक्यों को एक कीजिए: **सीता गच्छति। सीता गीतं गायति।** (सीता गीत गाते हुए जाती है।)", en: "Make one sentence of two: **सीता गच्छति। सीता गीतं गायति।** (Sītā goes along singing a song.)"}
+      answers: ["सीता गीतं गायन्ती गच्छति"]
+      hints: [{hi: "गाना साथ-साथ चलता है। \"गीत\" द्वितीया में ही रहता है।", en: "The singing goes on alongside. \"Song\" keeps its accusative."}]
+      skills: [krt.at, syntax.linking]
+  - kind: exercise
+    exercise:
+      id: C14-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: शिष्य गुरु के पीछे-पीछे जाता है।", en: "Build the sentence: The pupil follows the teacher."}
+      options: ["अनुगच्छति", "शिष्यः", "गुरुम्"]
+      answers: ["शिष्यः गुरुम् अनुगच्छति"]
+      hints: [{hi: "हिन्दी का \"के पीछे\" यहाँ क्रिया के अंदर है।", en: "\"After\" is already inside the verb."}]
+      skills: ["word:anu-gam.v1", case.2.s]
+  - kind: exercise
+    exercise:
+      id: C14-9
+      kind: fix
+      prompt: {hi: "रूप बोलने वाली से नहीं मिलता। सुधारिए: बच्ची ने हँसते हुए कहा।", en: "The form does not agree with the speaker. Repair: The girl said, laughing."}
+      show: "बालिका हसन् अवदत्।"
+      answers: ["बालिका हसन्ती अवदत्"]
+      hints: [{hi: "बच्ची स्त्रीलिंग है।", en: "The girl is feminine."}]
+      skills: [krt.at, agree.adj]
+  - kind: exercise
+    exercise:
+      id: C14-10
+      kind: fix
+      prompt: {hi: "वाक्य अधूरा है। सुधारिए: वह गाँव जा रहा है।", en: "The sentence is not complete. Repair: He is going to the village."}
+      show: "सः ग्रामं गच्छन्।"
+      answers: ["सः ग्रामं गच्छति", "सः ग्रामं गच्छन् अस्ति"]
+      hints: [{hi: "\"जा रहा है\" संस्कृत में एक ही सीधी क्रिया है।", en: "\"Is going\" is one plain verb in Sanskrit."}]
+      explain: {hi: "**सः ग्रामं गच्छति** सबसे सुरक्षित है। **गच्छन् अस्ति** पर विद्वानों में मतभेद है।", en: "**सः ग्रामं गच्छति** is safest. Scholars disagree about **गच्छन् अस्ति**."}
+      skills: [krt.at, tense.lat.3.s]
+  - kind: exercise
+    exercise:
+      id: C14-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "पथिकाः वृक्षस्य छायायाम् उपविश्य, जलं पिबन्तः मार्गम् अवलोकयन्ति।"
+      answers: ["hi:राही पेड़ की छाया में बैठकर, पानी पीते हुए रास्ता देखते हैं", "hi:यात्री पेड़ की छाँह में बैठकर पानी पीते हुए रास्ते को देख रहे हैं", "en:The travellers, having sat down in the shade of a tree, look at the road while drinking water", "en:Travellers sit down in the shade of a tree and watch the road, drinking water"]
+      hints: [{hi: "एक काम पहले पूरा हुआ, दूसरा देखने के साथ चल रहा है।", en: "One action is finished first, the other goes on together with the looking."}]
+      skills: [krt.at, krt.ya, "word:paTika.n", "word:CAyA.n"]
+  - kind: exercise
+    exercise:
+      id: C14-12
+      kind: to_sanskrit
+      prompt: {hi: "घर जाते हुए मैंने (पुरुष) एक पुराने मित्र को देखा। (\"पुराना\": **पुरातनः**)", en: "Going home, I (a man) saw an old friend. (\"Old\", of long standing: **पुरातनः**.)"}
+      answers: ["[अहं] गृहं गच्छन् [एकं] पुरातनं मित्रम् अपश्यम्", "[अहं] गृहं गच्छन् [एकं] पुरातनं मित्रं दृष्टवान्", "गृहं गच्छता मया एकं पुरातनं मित्रं दृष्टम्"]
+      hints: [{hi: "जाने वाला और देखने वाला एक ही है: \"मैं\"। रूप उसी से मिलेगा।", en: "The one going and the one seeing are the same: I. The form agrees with \"I\"."}]
+      skills: [krt.at, tense.lan, "word:dfS.v1"]
+  - kind: write
+    text:
+      hi: |
+        आज आपने रास्ते में, घर में या काम पर किसी को कुछ करते हुए देखा होगा। कौन था, क्या करते हुए? आपने स्वयं कौन-सा काम करते हुए दूसरा काम किया? एक छोटा-सा दृश्य लिखिए।
+      en: |
+        Somewhere today, on the road, at home or at work, you saw someone doing something. Who was it, and doing what? And what did you do while doing something else? Write one small scene.
+    exercise:
+      id: C14-13
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए। \"करते हुए\" वाले तीन रूप हों, और उनमें एक द्वितीया में: किसी को करते हुए देखा।", en: "Write five sentences with three \"while doing\" forms, one of them in the accusative: someone you saw doing something."}
+      skills: [krt.at, tense.lan]

@@ -1,0 +1,883 @@
+about: {hi: सर्वनाम और संख्याएँ, en: Pronouns and numbers}
+entries:
+
+- id: asmad.pron
+  lemma: asmad
+  pos: pron
+  nominal: {stem: asmad, genders: [m, f, n]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: asmad.pron#1
+      hi: मैं, हम
+      en: I, we
+      usage: classical
+      note: {hi: 'रूप: अहम्, माम्, मया, मम; आवाम्; वयम्। तीनों लिंगों में एक-से।', en: 'Forms aham, mām, mayā, mama; āvām; vayam. The same for all genders.'}
+      examples:
+        - {sa: aham CAtraH asmi, hi: मैं छात्र हूँ।, en: I am a student., composed: true}
+      source: {id: vaidya, where: 'asmad, p. 89'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yuzmad.pron
+  lemma: yuzmad
+  pos: pron
+  nominal: {stem: yuzmad, genders: [m, f, n]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yuzmad.pron#1
+      hi: तू, तुम
+      en: you
+      usage: classical
+      note: {hi: 'रूप: त्वम्, त्वाम्, त्वया, तव; युवाम्; यूयम्। आदर के लिए भवत्।', en: 'Forms tvam, tvām, tvayā, tava; yuvām; yūyam. To be polite use bhavat.'}
+      examples:
+        - {sa: tvam kutra gacCasi, hi: 'तुम कहाँ जा रहे हो?', en: 'Where are you going?', composed: true}
+      source: {id: vaidya, where: 'yuzmad, p. 599'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bavat.pron
+  lemma: Bavat
+  pos: pron
+  nominal: {stem: Bavat, genders: [m, f], feminine: BavatI}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bavat.pron#1
+      hi: आप
+      en: you (polite), your honour
+      usage: classical
+      note: {hi: 'क्रिया प्रथम पुरुष में: भवान् गच्छति, "गच्छसि" नहीं।', en: 'The verb is in the third person: bhavān gacchati, not gacchasi.'}
+      examples:
+        - {sa: BavAn kutra vasati, hi: 'आप (पुरुष) कहाँ रहते हैं?', en: 'Where do you live? (to a man)', composed: true}
+        - {sa: BavatI kim paWati, hi: 'आप (स्त्री) क्या पढ़ती हैं?', en: 'What do you read? (to a woman)', composed: true}
+      source: {id: vaidya, where: 'Bavat, p. 521'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tad.pron
+  lemma: tad
+  pos: pron
+  nominal: {stem: tad, genders: [m, f, n]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tad.pron#1
+      hi: वह, वे
+      en: that, he, she, it, they
+      usage: classical
+      note: {hi: 'पुं. सः तौ ते, स्त्री. सा ते ताः, नपुं. तत् ते तानि।', en: 'Masculine saḥ tau te, feminine sā te tāḥ, neuter tat te tāni.'}
+      examples:
+        - {sa: saH bAlakaH sA bAlikA tat pustakam, hi: 'वह लड़का, वह लड़की, वह किताब।', en: 'That boy, that girl, that book.', composed: true}
+      source: {id: vaidya, where: 'tad, p. 301'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: etad.pron
+  lemma: etad
+  pos: pron
+  nominal: {stem: etad, genders: [m, f, n]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: etad.pron#1
+      hi: यह, ये (पास का)
+      en: this (near the speaker)
+      usage: classical
+      note: {hi: 'पुं. एषः, स्त्री. एषा, नपुं. एतत्।', en: 'Masculine eṣaḥ, feminine eṣā, neuter etat.'}
+      examples:
+        - {sa: ezaH mama BrAtA, hi: यह मेरा भाई है।, en: This is my brother., composed: true}
+      source: {id: vaidya, where: 'etad, p. 153'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: idam.pron
+  lemma: idam
+  pos: pron
+  nominal: {stem: idam, genders: [m, f, n]}
+  level: 1
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: idam.pron#1
+      hi: यह, ये
+      en: this
+      usage: classical
+      note: {hi: 'पुं. अयम्, स्त्री. इयम्, नपुं. इदम्।', en: 'Masculine ayam, feminine iyam, neuter idam.'}
+      examples:
+        - {sa: idam mama gfham, hi: यह मेरा घर है।, en: This is my house., composed: true}
+      source: {id: vaidya, where: 'idam, p. 117'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: adas.pron
+  lemma: adas
+  pos: pron
+  nominal: {stem: adas, genders: [m, f, n]}
+  level: 4
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: adas.pron#1
+      hi: वह (दूर का)
+      en: that (over there)
+      usage: classical
+      note: {hi: 'पुं./स्त्री. असौ, नपुं. अदः।', en: 'Masculine and feminine asau, neuter adaḥ.'}
+      source: {id: vaidya, where: 'adas, p. 13'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kim.pron
+  lemma: kim
+  pos: pron
+  nominal: {stem: kim, genders: [m, f, n]}
+  level: 1
+  topics: [people, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kim.pron#1
+      hi: कौन, क्या, कौन-सा
+      en: who? what? which?
+      usage: classical
+      note: {hi: 'पुं. कः, स्त्री. का, नपुं. किम्।', en: 'Masculine kaḥ, feminine kā, neuter kim.'}
+      examples:
+        - {sa: kaH atra asti, hi: 'यहाँ कौन है?', en: 'Who is here?', composed: true}
+        - {sa: etat kim, hi: 'यह क्या है?', en: 'What is this?', composed: true}
+      source: {id: vaidya, where: 'kim, p. 188'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yad.pron
+  lemma: yad
+  pos: pron
+  nominal: {stem: yad, genders: [m, f, n]}
+  level: 2
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yad.pron#1
+      hi: जो
+      en: who, which, that (relative)
+      usage: classical
+      note: {hi: 'पुं. यः, स्त्री. या, नपुं. यत्।', en: 'Masculine yaḥ, feminine yā, neuter yat.'}
+      examples:
+        - {sa: yaH paWati saH jAnAti, hi: 'जो पढ़ता है, वह जानता है।', en: 'He who studies, knows.', composed: true}
+      source: {id: vaidya, where: 'yad, p. 592'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarva.pron
+  lemma: sarva
+  pos: pron
+  nominal: {stem: sarva, genders: [m, f, n], feminine: sarvA}
+  level: 1
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sarva.pron#1
+      hi: सब, सारा
+      en: all, every, whole
+      usage: classical
+      note: {hi: 'सर्वनाम जैसे रूप: सर्वे, सर्वस्मै, सर्वेषाम्।', en: 'Declined like a pronoun: sarve, sarvasmai, sarveṣām.'}
+      examples:
+        - {sa: sarve janAH suKam icCanti, hi: सब लोग सुख चाहते हैं।, en: All people want happiness., composed: true}
+      source: {id: vaidya, where: 'sarva, p. 766'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anya.pron
+  lemma: anya
+  pos: pron
+  nominal: {stem: anya, genders: [m, f, n], feminine: anyA}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anya.pron#1
+      hi: दूसरा, और कोई
+      en: other, another
+      usage: classical
+      note: {hi: '"से अलग" = पंचमी: रामात् अन्यः।', en: '"Other than" takes the ablative: rāmāt anyaḥ.'}
+      examples:
+        - {sa: anyaH kaH api AgacCati, hi: कोई और आता है।, en: Someone else is coming., composed: true}
+      source: {id: vaidya, where: 'anya, p. 32'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: itara.pron
+  lemma: itara
+  pos: pron
+  nominal: {stem: itara, genders: [m, f, n], feminine: itarA}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: itara.pron#1
+      hi: दूसरा, बाक़ी
+      en: other, the rest
+      usage: classical
+      source: {id: vaidya, where: 'itara, p. 116'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sva.pron
+  lemma: sva
+  pos: pron
+  nominal: {stem: sva, genders: [m, f, n], feminine: svA}
+  level: 2
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sva.pron#1
+      hi: अपना
+      en: one's own
+      usage: classical
+      note: {hi: हिंदी "अपना" जैसा; सब पुरुषों के लिए।, en: Like Hindi apnā; for all persons.}
+      examples:
+        - {sa: saH svam gfham gacCati, hi: वह अपने घर जाता है।, en: He goes to his own house., composed: true}
+      source: {id: vaidya, where: 'sva, p. 819'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kaScit.pron
+  lemma: kaScit
+  pos: pron
+  nominal: {stem: kaScit, genders: [m, f, n]}
+  level: 3
+  topics: [people]
+  checked: [dcs_lookup]
+  senses:
+    - id: kaScit.pron#1
+      hi: कोई, कोई एक
+      en: someone, a certain, anyone
+      usage: classical
+      source: {id: dcs_lookup, where: '164309'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uBa.num
+  lemma: uBa
+  pos: num
+  nominal: {stem: uBa, genders: [m, f, n], only_number: 2}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: uBa.num#1
+      hi: दोनों
+      en: both
+      usage: classical
+      note: {hi: 'सदा द्विवचन: उभौ, उभे।', en: 'Always dual: ubhau, ubhe.'}
+      examples:
+        - {sa: uBO bAlakO krIqataH, hi: दोनों लड़के खेलते हैं।, en: Both boys are playing., composed: true}
+      source: {id: vaidya, where: 'uBa, p. 146'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kati.pron
+  lemma: kati
+  pos: pron
+  nominal: {stem: kati, genders: [m, f, n], only_number: 3}
+  level: 2
+  topics: [number, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kati.pron#1
+      hi: कितने
+      en: how many?
+      usage: classical
+      note: {hi: 'सदा बहुवचन, तीनों लिंगों में एक-सा।', en: 'Always plural, the same in all genders.'}
+      examples:
+        - {sa: kati bAlakAH santi, hi: 'कितने लड़के हैं?', en: 'How many boys are there?', composed: true}
+      source: {id: vaidya, where: 'kati, p. 163'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kiyat.adj
+  lemma: kiyat
+  pos: adj
+  nominal: {stem: kiyat, genders: [m, f, n], feminine: kiyatI}
+  level: 3
+  topics: [number, question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: kiyat.adj#1
+      hi: कितना
+      en: how much? how great?
+      usage: classical
+      source: {id: vaidya, where: 'kiyat, p. 189'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: etAvat.adj
+  lemma: etAvat
+  pos: adj
+  nominal: {stem: etAvat, genders: [m, f, n], feminine: etAvatI}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: etAvat.adj#1
+      hi: इतना
+      en: so much, so great
+      usage: classical
+      source: {id: vaidya, where: 'etAvat, p. 153'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tAdfSa.adj
+  lemma: tAdfSa
+  pos: adj
+  nominal: {stem: tAdfSa, genders: [m, f, n], feminine: tAdfSI}
+  level: 3
+  topics: [number]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: tAdfSa.adj#1
+      hi: वैसा
+      en: such, like that
+      usage: classical
+      source: {id: dcs_lookup, where: '97060'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: IdfSa.adj
+  lemma: IdfSa
+  pos: adj
+  nominal: {stem: IdfSa, genders: [m, f, n], feminine: IdfSI}
+  level: 3
+  topics: [number]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: IdfSa.adj#1
+      hi: ऐसा
+      en: such, like this
+      usage: classical
+      source: {id: dcs_lookup, where: '64006'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kIdfSa.adj
+  lemma: kIdfSa
+  pos: adj
+  nominal: {stem: kIdfSa, genders: [m, f, n], feminine: kIdfSI}
+  level: 3
+  topics: [number, question]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kIdfSa.adj#1
+      hi: कैसा, किस तरह का
+      en: of what kind?
+      usage: classical
+      examples:
+        - {sa: tava grAmaH kIdfSaH asti, hi: 'तुम्हारा गाँव कैसा है?', en: 'What is your village like?', composed: true}
+      source: {id: dcs_lookup, where: '23592'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yAdfSa.adj
+  lemma: yAdfSa
+  pos: adj
+  nominal: {stem: yAdfSa, genders: [m, f, n], feminine: yAdfSI}
+  level: 4
+  topics: [number]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yAdfSa.adj#1
+      hi: जैसा
+      en: of which kind, as
+      usage: classical
+      source: {id: dcs_lookup, where: '64468'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: eka.num
+  lemma: eka
+  pos: num
+  nominal: {stem: eka, genders: [m, f, n], feminine: ekA, only_number: 1}
+  level: 1
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: eka.num#1
+      hi: एक
+      en: one
+      usage: classical
+      note: {hi: 'सर्वनाम जैसे रूप: एकस्मै, एकस्मिन्।', en: 'Declined like a pronoun: ekasmai, ekasmin.'}
+      examples:
+        - {sa: ekaH bAlakaH, hi: एक लड़का।, en: One boy., composed: true}
+      source: {id: vaidya, where: 'eka, p. 152'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvi.num
+  lemma: dvi
+  pos: num
+  nominal: {stem: dvi, genders: [m, f, n], feminine: dvA, only_number: 2}
+  level: 1
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: dvi.num#1
+      hi: दो
+      en: two
+      usage: classical
+      note: {hi: 'सदा द्विवचन; पुं. द्वौ, स्त्री./नपुं. द्वे।', en: 'Always dual; masculine dvau, feminine and neuter dve.'}
+      examples:
+        - {sa: dvO bAlakO dve bAlike dve pustake, hi: 'दो लड़के, दो लड़कियाँ, दो किताबें।', en: 'Two boys, two girls, two books.', composed: true}
+      source: {id: vaidya, where: 'dvi, p. 350'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tri.num
+  lemma: tri
+  pos: num
+  nominal: {stem: tri, genders: [m, f, n], feminine: tisf, only_number: 3}
+  level: 1
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tri.num#1
+      hi: तीन
+      en: three
+      usage: classical
+      note: {hi: 'लिंग के अनुसार बदलता है: त्रयः, तिस्रः, त्रीणि।', en: 'It changes with gender: trayaḥ, tisraḥ, trīṇi.'}
+      examples:
+        - {sa: trayaH bAlakAH tisraH bAlikAH trIRi PalAni, hi: 'तीन लड़के, तीन लड़कियाँ, तीन फल।', en: 'Three boys, three girls, three fruits.', composed: true}
+      source: {id: vaidya, where: 'tri, p. 318'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: catur.num
+  lemma: catur
+  pos: num
+  nominal: {stem: catur, genders: [m, f, n], feminine: catasf, only_number: 3}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: catur.num#1
+      hi: चार
+      en: four
+      usage: classical
+      note: {hi: 'लिंग के अनुसार बदलता है: चत्वारः, चतस्रः, चत्वारि।', en: 'It changes with gender: catvāraḥ, catasraḥ, catvāri.'}
+      examples:
+        - {sa: catvAraH bAlakAH, hi: चार लड़के।, en: Four boys., composed: true}
+      source: {id: vaidya, where: 'catur, p. 263'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paYcan.num
+  lemma: paYcan
+  pos: num
+  nominal: {stem: paYcan, genders: [m, f, n], only_number: 3}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: paYcan.num#1
+      hi: पाँच
+      en: five
+      usage: classical
+      note: {hi: पाँच से दस तक तीनों लिंगों में एक-से रूप।, en: From five to ten the forms are the same in all genders.}
+      examples:
+        - {sa: paYca PalAni, hi: पाँच फल।, en: Five fruits., composed: true}
+      source: {id: vaidya, where: 'paYcan, p. 402'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: zaz.num
+  lemma: zaz
+  pos: num
+  nominal: {stem: zaz, genders: [m, f, n], only_number: 3}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: zaz.num#1
+      hi: छह
+      en: six
+      usage: classical
+      source: {id: vaidya, where: 'zaz, p. 737'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saptan.num
+  lemma: saptan
+  pos: num
+  nominal: {stem: saptan, genders: [m, f, n], only_number: 3}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: saptan.num#1
+      hi: सात
+      en: seven
+      usage: classical
+      source: {id: vaidya, where: 'saptan, p. 756'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: azwan.num
+  lemma: azwan
+  pos: num
+  nominal: {stem: azwan, genders: [m, f, n], only_number: 3}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: azwan.num#1
+      hi: आठ
+      en: eight
+      usage: classical
+      source: {id: vaidya, where: 'azwan, p. 83'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: navan.num
+  lemma: navan
+  pos: num
+  nominal: {stem: navan, genders: [m, f, n], only_number: 3}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: navan.num#1
+      hi: नौ
+      en: nine
+      usage: classical
+      source: {id: vaidya, where: 'navan, p. 371'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: daSan.num
+  lemma: daSan
+  pos: num
+  nominal: {stem: daSan, genders: [m, f, n], only_number: 3}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: daSan.num#1
+      hi: दस
+      en: ten
+      usage: classical
+      source: {id: vaidya, where: 'daSan, p. 327'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ekAdaSan.num
+  lemma: ekAdaSan
+  pos: num
+  nominal: {stem: ekAdaSan, genders: [m, f, n], only_number: 3}
+  level: 3
+  topics: [number]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: ekAdaSan.num#1
+      hi: ग्यारह
+      en: eleven
+      usage: classical
+      source: {id: dcs_lookup, where: '39506'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvAdaSan.num
+  lemma: dvAdaSan
+  pos: num
+  nominal: {stem: dvAdaSan, genders: [m, f, n], only_number: 3}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: dvAdaSan.num#1
+      hi: बारह
+      en: twelve
+      usage: classical
+      source: {id: vaidya, where: 'dvAdaSan, p. 350'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viMSati.num
+  lemma: viMSati
+  pos: num
+  nominal: {stem: viMSati, genders: [f], only_number: 1}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viMSati.num#1
+      hi: बीस
+      en: twenty
+      usage: classical
+      note: {hi: 'स्त्रीलिंग एकवचन; साथ की संज्ञा बहुवचन में, उसी विभक्ति में: विंशतिः छात्राः, विंशत्या छात्रैः।', en: 'Feminine singular; the counted noun is plural, in the same case.'}
+      examples:
+        - {sa: viMSatiH CAtrAH santi, hi: बीस छात्र हैं।, en: There are twenty students., composed: true}
+      source: {id: vaidya, where: 'viMSati, p. 657'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: triMSat.num
+  lemma: triMSat
+  pos: num
+  nominal: {stem: triMSat, genders: [f], only_number: 1}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: triMSat.num#1
+      hi: तीस
+      en: thirty
+      usage: classical
+      source: {id: vaidya, where: 'triMSat, p. 320'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: catvAriMSat.num
+  lemma: catvAriMSat
+  pos: num
+  nominal: {stem: catvAriMSat, genders: [f], only_number: 1}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: catvAriMSat.num#1
+      hi: चालीस
+      en: forty
+      usage: classical
+      source: {id: vaidya, where: 'catvAriMSat, p. 265'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paYcASat.num
+  lemma: paYcASat
+  pos: num
+  nominal: {stem: paYcASat, genders: [f], only_number: 1}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paYcASat.num#1
+      hi: पचास
+      en: fifty
+      usage: classical
+      source: {id: vaidya, where: 'paYcASat, p. 404'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: zazwi.num
+  lemma: zazwi
+  pos: num
+  nominal: {stem: zazwi, genders: [f], only_number: 1}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: zazwi.num#1
+      hi: साठ
+      en: sixty
+      usage: classical
+      source: {id: vaidya, where: 'zazwi, p. 738'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saptati.num
+  lemma: saptati
+  pos: num
+  nominal: {stem: saptati, genders: [f], only_number: 1}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saptati.num#1
+      hi: सत्तर
+      en: seventy
+      usage: classical
+      source: {id: vaidya, where: 'saptati, p. 756'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aSIti.num
+  lemma: aSIti
+  pos: num
+  nominal: {stem: aSIti, genders: [f], only_number: 1}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aSIti.num#1
+      hi: अस्सी
+      en: eighty
+      usage: classical
+      source: {id: vaidya, where: 'aSIti, p. 80'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: navati.num
+  lemma: navati
+  pos: num
+  nominal: {stem: navati, genders: [f], only_number: 1}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: navati.num#1
+      hi: नब्बे
+      en: ninety
+      usage: classical
+      source: {id: vaidya, where: 'navati, p. 371'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sata.num
+  lemma: Sata
+  pos: num
+  nominal: {stem: Sata, genders: [n]}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Sata.num#1
+      hi: सौ
+      en: hundred
+      usage: classical
+      note: {hi: 'नपुंसक: शतं जनाः, या शतं जनानाम्।', en: 'Neuter: śataṃ janāḥ, or with the genitive plural.'}
+      examples:
+        - {sa: Satam janAH, hi: सौ लोग।, en: A hundred people., composed: true}
+      source: {id: vaidya, where: 'Sata, p. 706'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sahasra.num
+  lemma: sahasra
+  pos: num
+  nominal: {stem: sahasra, genders: [n]}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sahasra.num#1
+      hi: हज़ार
+      en: thousand
+      usage: classical
+      source: {id: vaidya, where: 'sahasra, p. 769'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lakza.num
+  lemma: lakza
+  pos: num
+  nominal: {stem: lakza, genders: [n]}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: lakza.num#1
+      hi: लाख
+      en: a hundred thousand, lakh
+      usage: classical
+      source: {id: vaidya, where: 'lakza, p. 617'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kowi.num
+  lemma: kowi
+  pos: num
+  nominal: {stem: kowi, genders: [f]}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kowi.num#1
+      hi: करोड़
+      en: ten million, crore
+      usage: classical
+      source: {id: vaidya, where: 'kowi, p. 210'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvitIya.adj
+  lemma: dvitIya
+  pos: adj
+  nominal: {stem: dvitIya, genders: [m, f, n], feminine: dvitIyA}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dvitIya.adj#1
+      hi: दूसरा
+      en: second
+      usage: classical
+      source: {id: vaidya, where: 'dvitIya, p. 351'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tftIya.adj
+  lemma: tftIya
+  pos: adj
+  nominal: {stem: tftIya, genders: [m, f, n], feminine: tftIyA}
+  level: 2
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tftIya.adj#1
+      hi: तीसरा
+      en: third
+      usage: classical
+      source: {id: vaidya, where: 'tftIya, p. 314'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: caturTa.adj
+  lemma: caturTa
+  pos: adj
+  nominal: {stem: caturTa, genders: [m, f, n], feminine: caturTI}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: caturTa.adj#1
+      hi: चौथा
+      en: fourth
+      usage: classical
+      source: {id: vaidya, where: 'caturTa, p. 264'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: paYcama.adj
+  lemma: paYcama
+  pos: adj
+  nominal: {stem: paYcama, genders: [m, f, n], feminine: paYcamI}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: paYcama.adj#1
+      hi: पाँचवाँ
+      en: fifth
+      usage: classical
+      source: {id: vaidya, where: 'paYcama, p. 404'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: arDa.n
+  lemma: arDa
+  pos: n
+  nominal: {stem: arDa, genders: [n, m]}
+  level: 3
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: arDa.n#1
+      hi: आधा
+      en: half
+      usage: classical
+      source: {id: vaidya, where: 'arDa, p. 67'}
+      hi_by: sanstok
+      reviewed: false

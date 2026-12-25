@@ -1,0 +1,72 @@
+# What is taken out of the sources before anybody reads it. Columns: where, row, piece, why.
+# 1. Abusive words. "hi" and "en" with "*": as a word anywhere in a translation. Plain names of parts of the body stay.
+hi	*	गांड	abusive
+hi	*	गाँड	abusive
+hi	*	चूत	abusive
+hi	*	चूतड़	abusive
+hi	*	बुर	abusive
+hi	*	लंड	abusive
+hi	*	लौड़ा	abusive
+hi	*	चुदाई	abusive
+hi	*	चूतर	abusive
+hi	*	चूतिया	abusive
+hi	*	चूची	abusive
+hi	*	लुंड	abusive
+hi	*	नूनी	abusive
+hi	*	चुदाना	abusive
+hi	*	चुदक्कड़	abusive
+hi	*	चोदमपट्टी	abusive
+hi	*	कुड़ुमचोदी	abusive
+hi	*	रण्डी	abusive
+hi	*	रखैल	abusive
+hi	*	पतुरिया	abusive
+hi	*	फ़ाहिशा	abusive
+hi	*	भड़ुआ	abusive
+hi	*	भड़वा	abusive
+hi	*	हरामज़ादा	abusive
+hi	*	झाँट	abusive
+hi	*	लौंडेबाज़ी	abusive
+hi	*	चोदना	abusive
+hi	*	चोदने	abusive
+hi	*	रंडी	abusive
+hi	*	कसबी	abusive
+hi	*	छिनाल	abusive
+hi	*	कुतिया	used to abuse
+hi	*	कुत्ती	used to abuse
+hi	*	हिजड़ा	used to abuse
+hi	*	मादर	in Hindi only heard in abuse
+hi	*	गू	coarse
+hi	*	गूह	coarse
+hi	*	गुह	coarse
+hi	*	टट्टी	coarse
+hi	*	हगना	coarse
+hi	*	पादना	coarse
+hi	*	लींड	coarse
+hi	*	लेंडी	coarse
+hi	*	मूत	coarse; मूत्र is there
+hi	*	मूतना	coarse; पेशाब करना is there
+en	*	fuckable	abusive
+en	*	cunt	abusive
+en	*	pussy	abusive
+en	*	clit	coarse
+en	*	slut	abusive
+en	*	bitch	used to abuse
+# 2. Pieces that do not translate the word, or say it abusively where another piece says it plainly.
+wiktionary	रण्डा	slut	Vaidya: "a widow"; "a term of abuse"
+ashtadhyayi	02.0043	जनजाति	"tribe", for gati, "going"
+ashtadhyayi	01.0979	अमानवी पराक्रम करना	"to do superhuman deeds", under "to go"
+box	clitoris	टना	slang
+box	clit	दाना सहलाना	slang
+box	cum	माल	slang
+box	cum	झड़ना	slang
+box	masturbate	मुठ मारना	slang
+box	masturbate	मूठ मारना	slang
+box	masturbate	हिलाना	slang
+box	son of a bitch	कुत्ते का बच्चा	abusive
+box	charm	मोह	"delusion", where charm is loveliness
+box	charm	अदा	"coquetry", where charm is loveliness
+wiktionary	नव	often in compounds with a substantive	no meaning
+wiktionary	नव	or with a past participle in the sense of "newly, just, lately"	no meaning
+dcs	157633	copulate	a slip in the tagged senses of "to study"
+dcs	11658	inside	that is antar
+dcs	11658	inner part	that is antar

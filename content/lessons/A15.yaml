@@ -1,0 +1,171 @@
+id: A15
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "राम का घर", "सीता की पुस्तक", "लड़के के हाथ"। हिन्दी में का, की, के उस चीज़ के साथ बदलते हैं जो बाद में आती है। संस्कृत में केवल मालिक का रूप बदलता है, और वह चीज़ के लिंग की परवाह नहीं करता।
+
+        | मालिक | का, की, के | |
+        |---|---|---|
+        | **रामः** | **रामस्य** | पुल्लिंग और नपुंसक: **-स्य** |
+        | **सीता** | **सीतायाः** | स्त्रीलिंग: **-आयाः** |
+
+        - **रामस्य गृहम्** = राम का घर
+        - **रामस्य माला** = राम की माला
+        - **सीतायाः पुस्तकानि** = सीता की पुस्तकें
+
+        सर्वनाम: **मम** = मेरा, **तव** = तेरा, तुम्हारा, **तस्य** = उसका (पुरुष), **तस्याः** = उसका (स्त्री), **एतस्य** = इसका, **कस्य** = किसका।
+
+        आदर से: **भवतः** = आपका (पुरुष), **भवत्याः** = आपका (स्त्री)।
+      en: |
+        In "Rāma's house" English changes the owner. So does Sanskrit. Hindi changes its little word to suit the thing that is owned; Sanskrit does not look at the thing at all.
+
+        | Owner | 's, of | |
+        |---|---|---|
+        | **रामः** | **रामस्य** | masculine and neuter: **-स्य** |
+        | **सीता** | **सीतायाः** | feminine: **-आयाः** |
+
+        - **रामस्य गृहम्** = Rāma's house
+        - **रामस्य माला** = Rāma's garland
+        - **सीतायाः पुस्तकानि** = Sītā's books
+
+        Pronouns: **मम** = my, **तव** = your, **तस्य** = his, **तस्याः** = her, **एतस्य** = of this, **कस्य** = whose.
+
+        Politely: **भवतः** = your (to a man), **भवत्याः** = your (to a woman).
+  - kind: explain
+    text:
+      hi: |
+        ### "मेरे पास है"
+        हिन्दी कहती है "मेरे पास पुस्तक है"। संस्कृत कहती है "मेरी पुस्तक है":
+
+        **मम पुस्तकम् अस्ति** = मेरे पास पुस्तक है।
+
+        चीज़ें दो हों तो **स्तः** = हैं (दो); कई हों तो **सन्ति** = हैं: **मम द्वौ पुत्रौ स्तः**, **मम बहूनि मित्राणि सन्ति**।
+
+        "है" यहाँ मत छोड़िए। **मम पुस्तकम्** अकेला केवल "मेरी पुस्तक" है।
+
+        ### नए शब्द
+
+        - **पुत्रः** = पुत्र, बेटा; **कन्या** = बेटी, कन्या
+        - **जनकः** = पिता
+        - **देशः** = देश; **भाषा** = भाषा
+        - **वर्णः** = रंग
+        - **भवनम्** = इमारत; **द्वारम्** = दरवाज़ा
+      en: |
+        ### "I have"
+        Sanskrit has no everyday verb "to have". It says "of me there is":
+
+        **मम पुस्तकम् अस्ति** = I have a book.
+
+        For two things use **स्तः** = are (two); for several, **सन्ति** = are: **मम द्वौ पुत्रौ स्तः**, **मम बहूनि मित्राणि सन्ति**.
+
+        Do not leave out "is" here. **मम पुस्तकम्** alone means only "my book".
+
+        ### New words
+
+        - **पुत्रः** = son; **कन्या** = daughter, girl
+        - **जनकः** = father
+        - **देशः** = country; **भाषा** = language
+        - **वर्णः** = colour
+        - **भवनम्** = building; **द्वारम्** = door
+  - {kind: example, example: {text: "तस्य जनकः कृषकः अस्ति।", meaning: {hi: "उसके पिता किसान हैं।", en: "His father is a farmer."}, composed: true}}
+  - {kind: example, example: {text: "राधायाः गृहस्य द्वारं श्वेतम्।", meaning: {hi: "राधा के घर का दरवाज़ा सफ़ेद है।", en: "The door of Rādhā's house is white."}, composed: true}}
+  - {kind: example, example: {text: "मम द्वे कन्ये स्तः।", meaning: {hi: "मेरी दो बेटियाँ हैं।", en: "I have two daughters."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A15-1
+      kind: type_form
+      prompt: {hi: "\"देश का\" लिखिए।", en: "Write \"of the country\"."}
+      show: "देशः"
+      answers: ["देशस्य"]
+      hints: [{hi: "**रामः** से जो बना, वही ढंग।", en: "Do as with **रामः**."}]
+      skills: [case.6.s, "word:deSa.n"]
+  - kind: exercise
+    exercise:
+      id: A15-2
+      kind: type_form
+      prompt: {hi: "\"भाषा का\" लिखिए।", en: "Write \"of the language\"."}
+      show: "भाषा"
+      answers: ["भाषायाः"]
+      hints: [{hi: "स्त्रीलिंग है: **सीता** की तरह।", en: "It is feminine: like **सीता**."}]
+      skills: [case.6.s, "word:BAzA.n"]
+  - kind: exercise
+    exercise:
+      id: A15-3
+      kind: match
+      prompt: {hi: "सर्वनाम को अर्थ से जोड़िए।", en: "Match the pronoun with its meaning."}
+      options: ["**तव**|तुम्हारा · your", "**तस्य**|उसका (पुरुष) · his", "**तस्याः**|उसका (स्त्री) · her", "**कस्य**|किसका · whose", "**भवतः**|आपका (पुरुष) · your (polite, to a man)"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**रामस्य** और **सीतायाः** के अंत सर्वनामों में भी सुनाई देते हैं।", en: "You can hear the endings of **रामस्य** and **सीतायाः** in the pronouns too."}]
+      skills: [case.6.s, "word:tad.pron"]
+  - kind: exercise
+    exercise:
+      id: A15-4
+      kind: choose
+      prompt: {hi: "\"मेरे पास फल हैं\" (कई फल) के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"I have fruits\"."}
+      options: ["**अहं फलानि अस्मि**", "**मम फलानि सन्ति**", "**मम फलानि अस्ति**"]
+      answers: ["1"]
+      hints: [{hi: "\"है\" का रूप चीज़ों की गिनती से चलता है।", en: "The form of \"is\" follows the number of the things."}]
+      skills: [use.have, agree.verb]
+  - kind: exercise
+    exercise:
+      id: A15-5
+      kind: fill
+      prompt: {hi: "यह किसका घर है?", en: "Whose house is this?"}
+      show: "एतत् ___ गृहम्?"
+      answers: ["कस्य", "कस्याः"]
+      hints: [{hi: "\"कौन\" के शब्द में \"का\" वाला अंत जोड़िए।", en: "Put the ending of \"of\" on the word for \"who\"."}]
+      explain: {hi: "मालिक स्त्री हो, यह पता हो, तो **कस्याः** = किसका (स्त्री)।", en: "If you know the owner is a woman, **कस्याः** = whose (a woman's)."}
+      skills: [case.6.s, syntax.question]
+  - kind: exercise
+    exercise:
+      id: A15-6
+      kind: fix
+      prompt: {hi: "सुधारिए: सीता के पिता यहाँ रहते हैं।", en: "Repair: Sītā's father lives here."}
+      show: "सीतास्य जनकः अत्र वसति।"
+      answers: ["सीतायाः (जनकः/पिता) अत्र (वसति/निवसति)"]
+      hints: [{hi: "**-स्य** स्त्रीलिंग शब्द में नहीं लगता।", en: "**-स्य** does not go on a feminine word."}]
+      skills: [case.6.s, "word:janaka.n"]
+  - kind: exercise
+    exercise:
+      id: A15-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मेरे मित्र के पास दो घोड़े हैं।", en: "Build the sentence: My friend has two horses."}
+      options: ["स्तः", "अश्वौ", "द्वौ", "मित्रस्य", "मम"]
+      answers: ["मम_मित्रस्य द्वौ अश्वौ स्तः"]
+      hints: [{hi: "जिसके पास है, वह पहले।", en: "Begin with the owner."}]
+      skills: [use.have, case.1.d]
+  - kind: exercise
+    exercise:
+      id: A15-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "तस्याः पुत्रः अस्माकं देशस्य सैनिकः।"
+      answers: ["hi:उसका बेटा हमारे देश का सैनिक है", "hi:उसका पुत्र हमारे देश का सैनिक है", "hi:उसका बेटा हमारे देश का फ़ौजी है", "en:Her son is a soldier of our country"]
+      hints: [{hi: "**अस्माकम्** = हमारा। **तस्याः** किसी स्त्री के लिए है।", en: "**अस्माकम्** = our. **तस्याः** refers to a woman."}]
+      skills: [case.6.s, "word:putra.n"]
+  - kind: exercise
+    exercise:
+      id: A15-9
+      kind: to_sanskrit
+      prompt: {hi: "इस फूल का रंग सुंदर है।", en: "The colour of this flower is beautiful."}
+      answers: ["एतस्य (पुष्पस्य/कुसुमस्य) वर्णः सुन्दरः [अस्ति]"]
+      hints: [{hi: "\"सुंदर\" रंग के बारे में है, फूल के बारे में नहीं। रंग का लिंग देखिए।", en: "It is the colour that is beautiful, not the flower. Check the gender of the word for colour."}]
+      skills: [case.6.s, agree.adj, "word:varRa.n"]
+  - kind: exercise
+    exercise:
+      id: A15-10
+      kind: to_sanskrit
+      prompt: {hi: "क्या तुम्हारे पास कलम है? हाँ, मेरे पास कलम है।", en: "Do you have a pen? Yes, I have a pen."}
+      answers: ["किं तव कलमः अस्ति। आम् मम कलमः अस्ति", "किं तव कलमः अस्ति। आम् अस्ति"]
+      hints: [{hi: "\"पास\" का अलग शब्द नहीं चाहिए। मालिक का रूप और \"है\" काफ़ी हैं।", en: "You need no verb \"have\": the owner's form and \"is\" are enough."}]
+      skills: [use.have, syntax.question, "word:kalama.n"]
+  - kind: write
+    text:
+      hi: "अपने परिवार या घर के बारे में बताइए।"
+      en: "Tell something about your family or your home."
+    exercise:
+      id: A15-11
+      kind: free_write
+      prompt: {hi: "पाँच वाक्य लिखिए। उनमें \"किसका\" और \"मेरे पास है\" दोनों ढंग आएँ।", en: "Write five sentences. Use both \"whose\" and \"I have\"."}
+      skills: [case.6.s, use.have, write.day]

@@ -1,0 +1,176 @@
+id: B16
+steps:
+  - kind: explain
+    text:
+      hi: |
+        हिन्दी के "राजा" और "आत्मा" भी कर्ता-रूप हैं। इनका मूल न् पर समाप्त होता है: **राजन्**, **आत्मन्**। इसलिए राजा का रूप "राम" जैसा नहीं चलता।
+
+        | हिन्दी | **राजा** | **आत्मा** |
+        |---|---|---|
+        | कर्ता | **राजा** | **आत्मा** |
+        | को (कर्म) | **राजानम्** | **आत्मानम्** |
+        | ने, से, के साथ | **राज्ञा** | **आत्मना** |
+        | को (देना), के लिए | **राज्ञे** | **आत्मने** |
+        | से (अलग), का | **राज्ञः** | **आत्मनः** |
+        | में, पर | **राज्ञि** | **आत्मनि** |
+        | कई: कर्ता | **राजानः** | **आत्मानः** |
+        | कई: का | **राज्ञाम्** | **आत्मनाम्** |
+
+        ~~राजेन~~ या ~~राजस्य~~ नहीं: **राज्ञा**, **राज्ञः**। बीच का अ गिरते ही ज् और न् मिलकर ज्ञ बन जाते हैं।
+
+        पर जुड़े हुए शब्द में बात अलग है: **महाराजः** = महाराज, **महाराजेन** = महाराज ने, **महाराजस्य** = महाराज का। वहाँ शब्द अ पर समाप्त होने लगता है।
+      en: |
+        The Hindi words “राजा” (king) and “आत्मा” (self) are subject forms too. Their stem ends in n: **राजन्**, **आत्मन्**. So the word for king does not go like Rāma.
+
+        | Meaning | **राजा** | **आत्मा** |
+        |---|---|---|
+        | subject | **राजा** | **आत्मा** |
+        | object | **राजानम्** | **आत्मानम्** |
+        | by, with | **राज्ञा** | **आत्मना** |
+        | to, for | **राज्ञे** | **आत्मने** |
+        | from, of | **राज्ञः** | **आत्मनः** |
+        | in, on | **राज्ञि** | **आत्मनि** |
+        | several: subject | **राजानः** | **आत्मानः** |
+        | several: of | **राज्ञाम्** | **आत्मनाम्** |
+
+        Not ~~राजेन~~ or ~~राजस्य~~ but **राज्ञा**, **राज्ञः**. When the a in the middle falls out, j and n meet and are written jñ.
+
+        A joined word is another matter: **महाराजः** = great king, **महाराजेन** = by the great king, **महाराजस्य** = of the great king. There the word has come to end in a.
+  - kind: explain
+    text:
+      hi: |
+        ### नाम, कर्म, जन्म: न् वाले नपुंसक
+
+        | हिन्दी | **नाम** | **कर्म** |
+        |---|---|---|
+        | कर्ता, कर्म | **नाम** | **कर्म** |
+        | से | **नाम्ना** | **कर्मणा** |
+        | का | **नाम्नः** | **कर्मणः** |
+        | में | **नाम्नि** | **कर्मणि** |
+        | कई | **नामानि** | **कर्माणि** |
+        | कई: का | **नाम्नाम्** | **कर्मणाम्** |
+
+        **नाम्ना** बहुत काम का है: **नाम्ना रामः** = राम नाम का।
+
+        "अपना" और "ख़ुद को" के लिए **आत्मन्** आता है, और वह पुल्लिंग एकवचन ही रहता है: **सा आत्मानं पश्यति** = वह अपने को देखती है। हिन्दी में "आत्मा" स्त्रीलिंग है, संस्कृत में पुल्लिंग: **शान्तः आत्मा** = शांत आत्मा (**शान्तः** = शांत)।
+
+        - **जन्म** = जन्म, **राज्ञी** = रानी, **आज्ञा** = आज्ञा
+        - **धैर्यम्** = धैर्य, **निन्दा** = निंदा
+      en: |
+        ### Name, deed, birth: neuters in n
+
+        | Meaning | **नाम** | **कर्म** |
+        |---|---|---|
+        | subject, object | **नाम** | **कर्म** |
+        | by, with | **नाम्ना** | **कर्मणा** |
+        | of | **नाम्नः** | **कर्मणः** |
+        | in | **नाम्नि** | **कर्मणि** |
+        | several | **नामानि** | **कर्माणि** |
+        | several: of | **नाम्नाम्** | **कर्मणाम्** |
+
+        **नाम्ना** is very handy: **नाम्ना रामः** = Rāma by name.
+
+        **आत्मन्** also serves for "oneself", and then it stays masculine singular: **सा आत्मानं पश्यति** = she looks at herself. In Hindi the word is feminine, in Sanskrit masculine: **शान्तः आत्मा** = a calm self (**शान्तः** = calm).
+
+        - **जन्म** = birth, **राज्ञी** = queen, **आज्ञा** = order, command
+        - **धैर्यम्** = patience, steadiness, **निन्दा** = blame, speaking ill
+  - {kind: example, example: {text: "राज्ञः आज्ञां श्रुत्वा सैनिकाः निर्गताः।", meaning: {hi: "राजा की आज्ञा सुनकर सैनिक निकल पड़े।", en: "Hearing the king's order, the soldiers set out."}, composed: true}}
+  - {kind: example, example: {text: "जनः कर्मणा महान् भवति, न जन्मना।", meaning: {hi: "मनुष्य कर्म से बड़ा होता है, जन्म से नहीं। (**महान्** = बड़ा, महान)", en: "A person becomes great by deeds, not by birth. (**महान्** = great)"}, composed: true}}
+  - {kind: example, example: {text: "यः आत्मानं जानाति सः पण्डितः।", meaning: {hi: "जो अपने को जानता है, वह विद्वान है। (**यः** = जो, **जानाति** = जानता है, **पण्डितः** = विद्वान)", en: "One who knows oneself is wise. (**यः** = who, **जानाति** = knows, **पण्डितः** = wise, learned)"}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B16-1
+      kind: choose
+      prompt: {hi: "\"राजा ने कहा\" में \"राजा ने\" के लिए सही रूप चुनिए।", en: "\"By the king it was said\": choose the right form."}
+      options: ["**राजानम्**", "**राज्ञा**", "**राज्ञः**"]
+      answers: ["1"]
+      hints: [{hi: "\"ने\" के लिए तीसरी पंक्ति।", en: "The doer stands in the third row."}]
+      skills: [stem.an, hindi.ne]
+  - kind: exercise
+    exercise:
+      id: B16-2
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**राज्ञः**|राजा का · the king's", "**राजानः**|राजा (कई) · kings", "**कर्मणा**|कर्म से · by deed", "**नाम्ना**|नाम से · by name", "**आत्मानम्**|अपने को · oneself (object)"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**-आ** साधन है, **-अः** \"का\", और लंबा आ कर्ता, कर्म का।", en: "**-आ** is the tool, **-अः** is \"of\", and the long ā before n belongs to subject and object."}]
+      skills: [stem.an]
+  - kind: exercise
+    exercise:
+      id: B16-3
+      kind: type_form
+      prompt: {hi: "\"राजा को\" (देखता है) लिखिए।", en: "Write \"the king\" as the object of seeing."}
+      show: "राजा"
+      answers: ["राजानम्"]
+      hints: [{hi: "मूल का न् यहाँ लौट आता है।", en: "The n of the stem comes back here."}]
+      skills: [stem.an, "word:rAjan.n"]
+  - kind: exercise
+    exercise:
+      id: B16-4
+      kind: type_form
+      prompt: {hi: "\"कर्म\" का बहुवचन लिखिए।", en: "Write the plural of \"deed\"."}
+      show: "कर्म"
+      answers: ["कर्माणि"]
+      hints: [{hi: "**नामानि** के ढंग पर, पर शब्द में र है।", en: "Made like **नामानि**, but the word has an r."}]
+      skills: [stem.an, script.natva]
+  - kind: exercise
+    exercise:
+      id: B16-5
+      kind: fix
+      prompt: {hi: "सुधारिए: रानी राजा के साथ आई।", en: "Repair: The queen came with the king."}
+      show: "राज्ञी राजेन सह आगता।"
+      answers: ["राज्ञी (राज्ञा/नृपेण)_सह (आगता/आगतवती)"]
+      hints: [{hi: "**राजन्** का यह रूप **रामेण** जैसा नहीं बनता।", en: "This form of **राजन्** is not made like **रामेण**."}]
+      skills: [stem.an, govern.saha]
+  - kind: exercise
+    exercise:
+      id: B16-6
+      kind: fix
+      prompt: {hi: "लिंग हिन्दी से आया है। सुधारिए: मेरी आत्मा शांत है।", en: "The gender is wrong. Repair: My self is at peace."}
+      show: "मम आत्मा शान्ता।"
+      answers: ["मम_आत्मा शान्तः [अस्ति]"]
+      hints: [{hi: "आ पर समाप्त होने से कोई शब्द स्त्रीलिंग नहीं हो जाता: **राजा** को देखिए।", en: "A word is not feminine just because it ends in ā: look at **राजा**."}]
+      skills: [stem.an, hindi.gender, "word:Atman.n"]
+  - kind: exercise
+    exercise:
+      id: B16-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: साधु निंदा सुनकर भी धैर्य नहीं छोड़ता।", en: "Build the sentence: Even on hearing ill of himself, a good man does not give up his patience."}
+      options: ["त्यजति", "न", "धैर्यम्", "अपि", "श्रुत्वा", "निन्दाम्", "साधुः"]
+      answers: ["साधुः निन्दां_श्रुत्वा_अपि धैर्यं न_त्यजति"]
+      hints: [{hi: "\"सुनकर भी\": **अपि** अपने शब्द के ठीक बाद।", en: "\"Even having heard\": **अपि** right after its word."}]
+      skills: ["word:DErya.n", "word:nindA.n", krt.tva, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: B16-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "तस्मिन् नगरे नाम्ना सोमः राजा अस्ति। प्रजाः तस्मिन् स्निह्यन्ति।"
+      answers: ["hi:उस नगर में सोम नाम का राजा है। प्रजा उससे स्नेह करती है।", "en:In that city there is a king named Soma. The people are fond of him.", "en:In that town there is a king, Soma by name. His subjects love him."]
+      hints: [{hi: "**सोमः** एक नाम है। दूसरा **तस्मिन्** राजा के लिए है।", en: "**सोमः** is a name. The second **तस्मिन्** refers to the king."}]
+      skills: [stem.an, "word:snih.v4", pron.tad]
+  - kind: exercise
+    exercise:
+      id: B16-9
+      kind: to_sanskrit
+      prompt: {hi: "राजा की आज्ञा से सैनिक आया।", en: "By the king's order the soldier came."}
+      answers: ["(राज्ञः/नृपस्य)_आज्ञया सैनिकः (आगतः/आगतवान्)"]
+      hints: [{hi: "\"राजा की\", फिर \"आज्ञा से\": दो विभक्तियाँ।", en: "First \"of the king\", then \"by order\": two cases."}]
+      skills: [stem.an, case.3.s, "word:AjYA.n"]
+  - kind: exercise
+    exercise:
+      id: B16-10
+      kind: to_sanskrit
+      prompt: {hi: "मेरा जन्म गाँव में हुआ।", en: "My birth took place in a village. (say it with the word for birth)"}
+      answers: ["मम_जन्म ग्रामे (भूतम्/अभवत्/आसीत्/जातम्)", "[अहं] ग्रामे (जातः/जाता)"]
+      hints: [{hi: "\"जन्म\" नपुंसक है। \"हुआ\" के लिए **भवति** का भूत।", en: "The word for birth is neuter. For \"took place\" use the past of **भवति**."}]
+      skills: [stem.an, agree.ta, "word:janman.n"]
+  - kind: write
+    text:
+      hi: "एक राजा या रानी की छोटी कहानी गढ़िए।"
+      en: "Make up a small story about a king or a queen."
+    exercise:
+      id: B16-11
+      kind: free_write
+      prompt: {hi: "**एकः राजा आसीत्** से शुरू करके सात या आठ वाक्य लिखिए। (**एकः** = एक) राजा के चार अलग रूप आएँ।", en: "Begin with **एकः राजा आसीत्** and write seven or eight sentences. (**एकः** = one, a) Use four different forms of the word for king."}
+      skills: [stem.an, krt.ta, krt.tva]

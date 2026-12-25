@@ -1,0 +1,1955 @@
+about: {hi: 'करना, बनाना, खाना-पीना, लेना-देना', en: 'Doing, making, eating, giving, everyday work'}
+entries:
+
+- id: kf.v8
+  lemma: kf
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [], upadesha: qukf\Y, padas: [P, A]}
+  present: karoti
+  level: 1
+  topics: [work]
+  related: [kArya.n, karman.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kf.v8#1
+      hi: करना
+      en: to do
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: aham kAryam karomi, hi: मैं काम करता हूँ।, en: I do the work., composed: true}
+      source: {id: vaidya, where: 'kf, p. 201'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kf.v8#2
+      hi: बनाना
+      en: to make
+      usage: classical
+      note: {hi: 'हर "नाम + करना" को कृ से न बनाएँ: "प्रतीक्षा करना" = प्रतीक्षते, "प्रयत्न करना" = यतते, "अनुभव करना" = अनुभवति।', en: 'Do not turn every Hindi "noun + karnā" into kṛ: "to wait" is pratīkṣate, "to try" yatate, "to experience" anubhavati.'}
+      examples:
+        - {sa: kumBakAraH Gawam karoti, hi: कुम्हार घड़ा बनाता है।, en: The potter makes a pot., composed: true}
+      source: {id: vaidya, where: 'kf, p. 201'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kf.v8.2
+  lemma: kAray
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [], upadesha: qukf\Y, padas: [P], derived: causative}
+  present: kArayati
+  level: 2
+  topics: [work]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kf.v8.2#1
+      hi: करवाना
+      en: to have (something) done, to make (someone) do
+      usage: classical
+      cases: {hi: 'जो करवाएँ, वह द्वितीया (रामम्) में; जिससे करवाएँ, वह तृतीया (रामेण) या द्वितीया (रामम्) में।', en: The work is in the accusative (rāmam); the person made to do it in the instrumental (rāmeṇa) or the accusative (rāmam).}
+      examples:
+        - {sa: pitA putreRa kAryam kArayati, hi: पिता बेटे से काम करवाता है।, en: The father has his son do the work., composed: true}
+      source: {id: dcs_lookup, where: '157688'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-kf.v8
+  lemma: upaskf
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [upa], upadesha: qukf\Y, padas: [P]}
+  present: upakaroti
+  level: 3
+  topics: [society, virtue]
+  related: [upakAra.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-kf.v8#1
+      hi: मदद करना, भला करना
+      en: to help, to do good to
+      usage: classical
+      cases: {hi: 'जिसकी मदद हो, वह षष्ठी (रामस्य) या सप्तमी (रामे) में।', en: The person helped is in the genitive (rāmasya) or the locative (rāme).}
+      examples:
+        - {sa: sajjanaH dInAnAm upakaroti, hi: भला आदमी दीनों की मदद करता है।, en: A good man helps the poor., composed: true}
+      source: {id: vaidya, where: 'kf, p. 201'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: apa-kf.v8
+  lemma: apakf
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [apa], upadesha: qukf\Y, padas: [P]}
+  present: apakaroti
+  level: 4
+  topics: [conflict, faults]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: apa-kf.v8#1
+      hi: नुक़सान पहुँचाना, बुरा करना
+      en: to harm, to injure
+      usage: classical
+      cases: {hi: 'जिसका बुरा करें, वह षष्ठी (रामस्य) या सप्तमी (रामे) में।', en: The person harmed is in the genitive (rāmasya) or the locative (rāme).}
+      examples:
+        - {sa: durjanaH sarvezAm apakaroti, hi: दुष्ट सबका बुरा करता है।, en: A wicked man harms everyone., composed: true}
+      source: {id: vaidya, where: 'kf, p. 201'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-kf.v8
+  lemma: anukf
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [anu], upadesha: qukf\Y, padas: [P]}
+  present: anukaroti
+  level: 4
+  topics: [art, society]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-kf.v8#1
+      hi: नक़ल करना, अनुकरण करना
+      en: to imitate
+      usage: classical
+      cases: {hi: 'जिसकी नक़ल हो, वह षष्ठी (रामस्य) या द्वितीया (रामम्) में।', en: The one imitated is in the genitive (rāmasya) or the accusative (rāmam).}
+      examples:
+        - {sa: putraH pituH anukaroti, hi: बेटा पिता की नक़ल करता है।, en: The son imitates his father., composed: true}
+      source: {id: vaidya, where: 'kf, p. 201'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aDi-kf.v8
+  lemma: aDikf
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [aDi], upadesha: qukf\Y, padas: [A]}
+  present: aDikurute
+  level: 4
+  topics: [society, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aDi-kf.v8#1
+      hi: अधिकार में करना, वश में करना
+      en: to have authority over, to overpower
+      usage: classical
+      source: {id: vaidya, where: 'kf, p. 201'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DA.v3
+  lemma: DA
+  pos: v
+  verb: {root: DA, gana: 3, prefixes: [], upadesha: quDA\Y, padas: [P, A]}
+  present: daDAti
+  level: 3
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: DA.v3#1
+      hi: धारण करना
+      en: to hold, to bear
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'DA, p. 356'}
+      hi_by: sanstok
+      reviewed: false
+    - id: DA.v3#2
+      hi: रखना
+      en: to put, to place
+      usage: classical
+      cases: {hi: 'जो रखें, वह द्वितीया (रामम्) में; जहाँ, वह सप्तमी (रामे) में।', en: 'The thing put is in the accusative (rāmam), the place in the locative (rāme).'}
+      source: {id: vaidya, where: 'DA, p. 356'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ni-DA.v3
+  lemma: niDA
+  pos: v
+  verb: {root: DA, gana: 3, prefixes: [ni], upadesha: quDA\Y, padas: [P, A]}
+  present: nidaDAti
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ni-DA.v3#1
+      hi: रखना, जमा करना
+      en: to put down, to lay, to deposit
+      usage: classical
+      cases: {hi: 'जो रखें, वह द्वितीया (रामम्) में; जहाँ, वह सप्तमी (रामे) में।', en: 'The thing put is in the accusative (rāmam), the place in the locative (rāme).'}
+      examples:
+        - {sa: saH pustakam Asane nidaDAti, hi: वह किताब आसन पर रखता है।, en: He puts the book down on the seat., composed: true}
+      source: {id: vaidya, where: 'DA, p. 356'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-DA.v3
+  lemma: viDA
+  pos: v
+  verb: {root: DA, gana: 3, prefixes: [vi], upadesha: quDA\Y, padas: [P, A]}
+  present: vidaDAti
+  level: 3
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-DA.v3#1
+      hi: करना, बनाना, (नियम) ठहराना
+      en: to do, to make, to ordain
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: sarvam DAtA vidaDAti, hi: सब कुछ विधाता करता है।, en: The Creator ordains everything., composed: true}
+      source: {id: dcs_lookup, where: '163351'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pari-DA.v3
+  lemma: pariDA
+  pos: v
+  verb: {root: DA, gana: 3, prefixes: [pari], upadesha: quDA\Y, padas: [A]}
+  present: pariDatte
+  level: 3
+  topics: [dress]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pari-DA.v3#1
+      hi: पहनना
+      en: to put on, to wear
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: bAlaH navam vastram pariDatte, hi: बच्चा नया कपड़ा पहनता है।, en: The child puts on new clothes., composed: true}
+      source: {id: vaidya, where: 'DA, p. 356'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Df.v1.2
+  lemma: DAray
+  pos: v
+  verb: {root: Df, gana: 1, prefixes: [], upadesha: Df\Y, padas: [P], derived: causative}
+  present: DArayati
+  level: 3
+  topics: [dress, work]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Df.v1.2#1
+      hi: पहनना, धारण करना
+      en: to wear, to hold
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: rAjA mukuwam DArayati, hi: राजा मुकुट पहनता है।, en: The king wears a crown., composed: true}
+      source: {id: dcs_lookup, where: '157617'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Df.v1.2#2
+      hi: क़र्ज़दार होना
+      en: to owe
+      usage: classical
+      cases: {hi: 'जो देना हो, वह द्वितीया (रामम्) में; जिसका क़र्ज़ हो, वह चतुर्थी (रामाय) में।', en: 'The debt is in the accusative (rāmam), the creditor in the dative (rāmāya).'}
+      source: {id: notes-cases, where: '§4, dhāraya'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dA.v3
+  lemma: dA
+  pos: v
+  verb: {root: dA, gana: 3, prefixes: [], upadesha: qudA\Y, padas: [P, A]}
+  present: dadAti
+  level: 1
+  topics: [giving]
+  related: [dAna.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: dA.v3#1
+      hi: देना
+      en: to give
+      usage: classical
+      cases: {hi: 'जो दें, वह द्वितीया (रामम्) में; जिसे दें, वह चतुर्थी (रामाय) में।', en: 'The gift is in the accusative (rāmam), the person who gets it in the dative (rāmāya).'}
+      examples:
+        - {sa: mAtA putrAya Palam dadAti, hi: माँ बेटे को फल देती है।, en: The mother gives her son a fruit., composed: true}
+        - {sa: mahyam jalam dehi, hi: मुझे पानी दो।, en: Give me water., composed: true}
+      source: {id: vaidya, where: 'dA, p. 328'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-dA.v3
+  lemma: AdA
+  pos: v
+  verb: {root: dA, gana: 3, prefixes: [A], upadesha: qudA\Y, padas: [A]}
+  present: Adatte
+  level: 3
+  topics: [giving]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-dA.v3#1
+      hi: लेना
+      en: to take, to accept
+      usage: classical
+      cases: {hi: 'जो लें, वह द्वितीया (रामम्) में; जिससे लें, वह पंचमी (रामात्) में।', en: 'What is taken is in the accusative (rāmam), the person it is taken from in the ablative (rāmāt).'}
+      note: {hi: 'दा = देना, पर आ-दा = लेना: उपसर्ग ने अर्थ उलट दिया।', en: 'dā is "give" but ā-dā is "take": the prefix reverses the meaning.'}
+      examples:
+        - {sa: bAlaH mAtuH Palam Adatte, hi: बच्चा माँ से फल लेता है।, en: The child takes a fruit from his mother., composed: true}
+      source: {id: vaidya, where: 'dA, p. 328'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-yam.v1
+  lemma: prayam
+  pos: v
+  verb: {root: yam, gana: 1, prefixes: [pra], upadesha: ya\ma~, padas: [P]}
+  present: prayacCati
+  level: 4
+  topics: [giving]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-yam.v1#1
+      hi: देना, सौंपना
+      en: to give, to hand over
+      usage: classical
+      cases: {hi: 'जो दें, वह द्वितीया (रामम्) में; जिसे दें, वह चतुर्थी (रामाय) में।', en: 'The gift is in the accusative (rāmam), the receiver in the dative (rāmāya).'}
+      examples:
+        - {sa: guruH SizyAya pustakam prayacCati, hi: गुरु शिष्य को किताब देते हैं।, en: The teacher hands his pupil a book., composed: true}
+      source: {id: dcs_lookup, where: '162975'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: grah.v9
+  lemma: grah
+  pos: v
+  verb: {root: grah, gana: 9, prefixes: [], upadesha: graha~^, padas: [P, A]}
+  present: gfhRAti
+  level: 2
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: grah.v9#1
+      hi: पकड़ना, लेना
+      en: to take, to seize, to hold
+      usage: classical
+      cases: {hi: 'जो लें, वह द्वितीया (रामम्) में; जिससे लें, वह पंचमी (रामात्) में; जिस अंग से पकड़ें, वह सप्तमी (रामे) में।', en: 'What is taken is in the accusative (rāmam), the giver in the ablative (rāmāt), the part grasped in the locative (rāme).'}
+      examples:
+        - {sa: bAlaH hastena puzpam gfhRAti, hi: बच्चा हाथ से फूल पकड़ता है।, en: The child takes the flower with his hand., composed: true}
+      source: {id: vaidya, where: 'grah, p. 254'}
+      hi_by: sanstok
+      reviewed: false
+    - id: grah.v9#2
+      hi: समझना
+      en: to understand, to grasp
+      usage: classical
+      source: {id: vaidya, where: 'grah, p. 254'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prati-grah.v9
+  lemma: pratigrah
+  pos: v
+  verb: {root: grah, gana: 9, prefixes: [prati], upadesha: graha~^, padas: [P, A]}
+  present: pratigfhRAti
+  level: 3
+  topics: [giving]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: prati-grah.v9#1
+      hi: स्वीकार करना, लेना (दान)
+      en: to accept, to receive
+      usage: classical
+      cases: {hi: 'जो लें, वह द्वितीया (रामम्) में; जिससे लें, वह पंचमी (रामात्) में।', en: 'What is accepted is in the accusative (rāmam), the giver in the ablative (rāmāt).'}
+      source: {id: vaidya, where: 'grah, p. 254'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-grah.v9
+  lemma: anugrah
+  pos: v
+  verb: {root: grah, gana: 9, prefixes: [anu], upadesha: graha~^, padas: [P, A]}
+  present: anugfhRAti
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-grah.v9#1
+      hi: कृपा करना, अनुग्रह करना
+      en: to favour, to be kind to
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: guruH SizyAn anugfhRAti, hi: गुरु शिष्यों पर कृपा करते हैं।, en: The teacher is kind to his pupils., composed: true}
+      source: {id: vaidya, where: 'grah, p. 254'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: laB.v1
+  lemma: laB
+  pos: v
+  verb: {root: laB, gana: 1, prefixes: [], upadesha: qula\Ba~\z, padas: [A]}
+  present: laBate
+  level: 2
+  topics: [giving]
+  false_friend: {hi: '"किसी से मिलना" के लिए नहीं; उसके लिए सम्-गम्।', en: Hindi milnā covers "to get" and "to meet". labh is only "to get"; for "to meet" use sam-gam.}
+  related: [lABa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: laB.v1#1
+      hi: पाना, मिलना
+      en: to get, to obtain
+      usage: classical
+      cases: {hi: 'जो पाएँ, वह द्वितीया (रामम्) में; जिससे, वह पंचमी (रामात्) में।', en: 'What one gets is in the accusative (rāmam), from whom in the ablative (rāmāt).'}
+      examples:
+        - {sa: udyamena naraH Danam laBate, hi: मेहनत से आदमी धन पाता है।, en: A man gets wealth by hard work., composed: true}
+      source: {id: ashtadhyayi, where: '01.1130'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-Ap.v5
+  lemma: prAp
+  pos: v
+  verb: {root: Ap, gana: 5, prefixes: [pra], upadesha: A\px~, padas: [P]}
+  present: prApnoti
+  level: 2
+  topics: [motion, giving]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-Ap.v5#1
+      hi: पाना, पहुँचना
+      en: to obtain, to reach
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: SrameRa vijayam prApnoti, hi: मेहनत से जीत मिलती है।, en: Through effort one wins victory., composed: true}
+      source: {id: vaidya, where: 'Ap, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-Ap.v5
+  lemma: vyAp
+  pos: v
+  verb: {root: Ap, gana: 5, prefixes: [vi], upadesha: A\px~, padas: [P]}
+  present: vyApnoti
+  level: 4
+  topics: [knowing, nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-Ap.v5#1
+      hi: फैलना, व्याप्त होना
+      en: to pervade, to fill
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: DUmaH gfham vyApnoti, hi: धुआँ घर में फैल जाता है।, en: Smoke fills the house., composed: true}
+      source: {id: vaidya, where: 'Ap, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sam-Ap.v5.2
+  lemma: samApay
+  pos: v
+  verb: {root: Ap, gana: 5, prefixes: [sam], upadesha: A\px~, padas: [P], derived: causative}
+  present: samApayati
+  level: 3
+  topics: [work, time]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sam-Ap.v5.2#1
+      hi: पूरा करना, समाप्त करना
+      en: to complete, to finish
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: CAtraH pAWam samApayati, hi: छात्र पाठ पूरा करता है।, en: The student finishes the lesson., composed: true}
+      source: {id: vaidya, where: 'Ap, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: krI.v9
+  lemma: krI
+  pos: v
+  verb: {root: krI, gana: 9, prefixes: [], upadesha: qukrI\Y, padas: [P, A]}
+  present: krIRAti
+  level: 2
+  topics: [trade]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: krI.v9#1
+      hi: ख़रीदना
+      en: to buy
+      usage: classical
+      cases: {hi: 'जो ख़रीदें, वह द्वितीया (रामम्) में; दाम तृतीया (रामेण) में; जिससे, वह पंचमी (रामात्) में।', en: 'The goods are in the accusative (rāmam), the price in the instrumental (rāmeṇa), the seller in the ablative (rāmāt).'}
+      examples:
+        - {sa: mAtA PalAni krIRAti, hi: माँ फल ख़रीदती है।, en: Mother buys fruit., composed: true}
+      source: {id: vaidya, where: 'krI, p. 215'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-krI.v9
+  lemma: vikrI
+  pos: v
+  verb: {root: krI, gana: 9, prefixes: [vi], upadesha: qukrI\Y, padas: [A]}
+  present: vikrIRIte
+  level: 3
+  topics: [trade]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-krI.v9#1
+      hi: बेचना
+      en: to sell
+      usage: classical
+      cases: {hi: 'जो बेचें, वह द्वितीया (रामम्) में; जिसे बेचें, वह सप्तमी (रामे) में। चतुर्थी से बचें।', en: 'The goods are in the accusative (rāmam), the buyer in the locative (rāme). Avoid the dative.'}
+      note: {hi: 'वि के साथ आत्मनेपद: विक्रीणीते।', en: 'With vi the middle voice: vikrīṇīte.'}
+      examples:
+        - {sa: vaRik vastrARi vikrIRIte, hi: व्यापारी कपड़े बेचता है।, en: The merchant sells clothes., composed: true}
+      source: {id: vaidya, where: 'krI, p. 215'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Buj.v7
+  lemma: Buj
+  pos: v
+  verb: {root: Buj, gana: 7, prefixes: [], upadesha: Bu\ja~, padas: [A]}
+  present: BuNkte
+  level: 2
+  topics: [food]
+  near:
+    - {id: KAd.v1, hi: चबाकर खाना; भुज् भोजन करना है, en: khād is to chew or eat; bhuj is to have a meal}
+  related: [Bojana.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Buj.v7#1
+      hi: खाना, भोजन करना
+      en: to eat, to have a meal
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: atiTiH annam BuNkte, hi: मेहमान भोजन करता है।, en: The guest eats his meal., composed: true}
+      source: {id: vaidya, where: 'Buj, p. 529'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Buj.v7#2
+      hi: भोगना
+      en: to enjoy, to experience (the fruit of deeds)
+      usage: classical
+      note: {hi: 'भोगने के अर्थ में भी आत्मनेपद; परस्मैपद में अर्थ "पालन करना, राज करना" है।', en: 'The active voice bhunakti means "to protect, to rule".'}
+      source: {id: vaidya, where: 'Buj, p. 529'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Buj.v7.2
+  lemma: Bojay
+  pos: v
+  verb: {root: Buj, gana: 7, prefixes: [], upadesha: Bu\ja~, padas: [P], derived: causative}
+  present: Bojayati
+  level: 3
+  topics: [food]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Buj.v7.2#1
+      hi: खिलाना
+      en: to feed
+      usage: classical
+      cases: {hi: 'जिसे खिलाएँ और जो खिलाएँ, दोनों द्वितीया (रामम्) में।', en: Both the person fed and the food are in the accusative (rāmam).}
+      examples:
+        - {sa: mAtA SiSum annam Bojayati, hi: माँ शिशु को खाना खिलाती है।, en: The mother feeds the baby., composed: true}
+      source: {id: dcs_lookup, where: '160497'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: KAd.v1
+  lemma: KAd
+  pos: v
+  verb: {root: KAd, gana: 1, prefixes: [], upadesha: KAdf~, padas: [P]}
+  present: KAdati
+  level: 1
+  topics: [food]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: KAd.v1#1
+      hi: खाना
+      en: to eat
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: bAlaH Palam KAdati, hi: बच्चा फल खाता है।, en: The child eats a fruit., composed: true}
+      source: {id: vaidya, where: 'KAd, p. 227'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bakz.v10
+  lemma: Bakz
+  pos: v
+  verb: {root: Bakz, gana: 10, prefixes: [], upadesha: Bakza~, padas: [P]}
+  present: Bakzayati
+  level: 3
+  topics: [food]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Bakz.v10#1
+      hi: खाना
+      en: to eat, to devour
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: siMhaH mfgam Bakzayati, hi: शेर हिरन को खाता है।, en: The lion eats the deer., composed: true}
+      source: {id: vaidya, where: 'Bakz, p. 517'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aS.v9
+  lemma: aS
+  pos: v
+  verb: {root: aS, gana: 9, prefixes: [], upadesha: aSa~, padas: [P]}
+  present: aSnAti
+  level: 5
+  topics: [food]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aS.v9#1
+      hi: खाना
+      en: to eat
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: patram puzpam Palam ca aSnAti, hi: 'वह पत्ता, फूल और फल खाता है।', en: 'He eats leaf, flower and fruit.', composed: true}
+      source: {id: vaidya, where: 'aS, p. 80'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ad.v2
+  lemma: ad
+  pos: v
+  verb: {root: ad, gana: 2, prefixes: [], upadesha: a\da~, padas: [P]}
+  present: atti
+  level: 5
+  topics: [food]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ad.v2#1
+      hi: खाना
+      en: to eat
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: yat atti tat Bavati, hi: 'मनुष्य जो खाता है, वही बनता है।', en: One becomes what one eats., composed: true}
+      source: {id: vaidya, where: 'ad, p. 12'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pA.v1
+  lemma: pA
+  pos: v
+  verb: {root: pA, gana: 1, prefixes: [], upadesha: pA\, padas: [P]}
+  present: pibati
+  level: 1
+  topics: [food, water]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pA.v1#1
+      hi: पीना
+      en: to drink
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: aham jalam pibAmi, hi: मैं पानी पीता हूँ।, en: I drink water., composed: true}
+      source: {id: vaidya, where: 'pA, p. 426'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pA.v2
+  lemma: pA
+  pos: v
+  verb: {root: pA, gana: 2, prefixes: [], upadesha: pA\, padas: [P]}
+  present: pAti
+  level: 4
+  topics: [virtue]
+  false_friend: {hi: 'पीना = पिबति, रक्षा करना = पाति।', en: 'pibati is "drinks", pāti is "protects": two different roots pā.'}
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pA.v2#1
+      hi: रक्षा करना, पालना
+      en: to protect, to guard
+      usage: classical
+      cases: {hi: 'जिसकी रक्षा हो, वह द्वितीया (रामम्) में; जिससे, वह पंचमी (रामात्) में।', en: 'The one protected is in the accusative (rāmam), the danger in the ablative (rāmāt).'}
+      examples:
+        - {sa: ISvaraH asmAn pAtu, hi: ईश्वर हमारी रक्षा करे।, en: May God protect us., composed: true}
+      source: {id: vaidya, where: 'pA, p. 426'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pac.v1
+  lemma: pac
+  pos: v
+  verb: {root: pac, gana: 1, prefixes: [], upadesha: qupa\ca~^z, padas: [P, A]}
+  present: pacati
+  level: 1
+  topics: [food, home]
+  related: [pAka.n]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pac.v1#1
+      hi: पकाना
+      en: to cook
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: mAtA odanam pacati, hi: माँ भात पकाती है।, en: Mother cooks rice., composed: true}
+      source: {id: dcs_lookup, where: '157815'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pac.v1#2
+      hi: पचाना
+      en: to digest
+      usage: classical
+      source: {id: dcs_lookup, where: '157815'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-kzal.v10
+  lemma: prakzAli
+  pos: v
+  verb: {root: kzal, gana: 10, prefixes: [pra], upadesha: kzala~, padas: [P]}
+  present: prakzAlayati
+  level: 3
+  topics: [home, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-kzal.v10#1
+      hi: धोना
+      en: to wash
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH hastO prakzAlayati, hi: वह हाथ धोता है।, en: He washes his hands., composed: true}
+      source: {id: vaidya, where: 'kzal, p. 219'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: snA.v2
+  lemma: snA
+  pos: v
+  verb: {root: snA, gana: 2, prefixes: [], upadesha: zRA\, padas: [P]}
+  present: snAti
+  level: 2
+  topics: [body, water]
+  related: [snAna.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: snA.v2#1
+      hi: नहाना
+      en: to bathe
+      usage: classical
+      examples:
+        - {sa: saH prAtaH nadyAm snAti, hi: वह सुबह नदी में नहाता है।, en: In the morning he bathes in the river., composed: true}
+      source: {id: vaidya, where: 'snA, p. 811'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mfj.v2
+  lemma: mfj
+  pos: v
+  verb: {root: mfj, gana: 2, prefixes: [], upadesha: mfjU~, padas: [P]}
+  present: mArzwi
+  level: 4
+  topics: [home, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: mfj.v2#1
+      hi: पोंछना, साफ़ करना
+      en: to wipe, to clean
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: dAsI pAtram mArzwi, hi: दासी बर्तन माँजती है।, en: The maid scrubs the pot., composed: true}
+      source: {id: vaidya, where: 'mfj, p. 582'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BUz.v10
+  lemma: BUz
+  pos: v
+  verb: {root: BUz, gana: 10, prefixes: [], upadesha: BUza~, padas: [P]}
+  present: BUzayati
+  level: 4
+  topics: [dress, art]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: BUz.v10#1
+      hi: सजाना
+      en: to adorn, to decorate
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: puzpARi gfham BUzayanti, hi: फूल घर को सजाते हैं।, en: Flowers adorn the house., composed: true}
+      source: {id: vaidya, where: 'BUz, p. 534'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: siv.v4
+  lemma: siv
+  pos: v
+  verb: {root: siv, gana: 4, prefixes: [], upadesha: zivu~, padas: [P]}
+  present: sIvyati
+  level: 4
+  topics: [dress, work]
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: siv.v4#1
+      hi: सिलना
+      en: to sew
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: sUcyA vastram sIvyati, hi: वह सुई से कपड़ा सिलता है।, en: He sews cloth with a needle., composed: true}
+      source: {id: vaidya, where: 'siv, p. 781'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ve.v1
+  lemma: ve
+  pos: v
+  verb: {root: ve, gana: 1, prefixes: [], upadesha: ve\Y, padas: [P, A]}
+  present: vayati
+  level: 4
+  topics: [dress, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ve.v1#1
+      hi: बुनना
+      en: to weave
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: tantuvAyaH vastram vayati, hi: जुलाहा कपड़ा बुनता है।, en: The weaver weaves cloth., composed: true}
+      source: {id: vaidya, where: 've, p. 690'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: banD.v9
+  lemma: banD
+  pos: v
+  verb: {root: banD, gana: 9, prefixes: [], upadesha: ba\nDa~, padas: [P]}
+  present: baDnAti
+  level: 3
+  topics: [work]
+  related: [banDana.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: banD.v9#1
+      hi: बाँधना
+      en: to tie, to bind
+      usage: classical
+      cases: {hi: 'जिसे बाँधें, वह द्वितीया (रामम्) में; जिससे, वह तृतीया (रामेण) में; जिसमें, वह सप्तमी (रामे) में।', en: 'What is tied is in the accusative (rāmam), with what in the instrumental (rāmeṇa), to what in the locative (rāme).'}
+      examples:
+        - {sa: kfzakaH gAm stamBe baDnAti, hi: किसान गाय को खंभे से बाँधता है।, en: The farmer ties the cow to a post., composed: true}
+      source: {id: vaidya, where: 'banD, p. 500'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muc.v6
+  lemma: muc
+  pos: v
+  verb: {root: muc, gana: 6, prefixes: [], upadesha: mu\cx~^, padas: [P, A]}
+  present: muYcati
+  level: 3
+  topics: [work, virtue]
+  related: [mokza.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: muc.v6#1
+      hi: छोड़ना, मुक्त करना
+      en: to release, to let go, to free
+      usage: classical
+      cases: {hi: 'जिसे छोड़ें, वह द्वितीया (रामम्) में; जिससे, वह पंचमी (रामात्) में।', en: 'What is released is in the accusative (rāmam), from what in the ablative (rāmāt).'}
+      examples:
+        - {sa: rAjA banDinam muYcati, hi: राजा क़ैदी को छोड़ता है।, en: The king frees the prisoner., composed: true}
+      source: {id: vaidya, where: 'muc, p. 576'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tyaj.v1
+  lemma: tyaj
+  pos: v
+  verb: {root: tyaj, gana: 1, prefixes: [], upadesha: tya\ja~, padas: [P]}
+  present: tyajati
+  level: 2
+  topics: [work, virtue]
+  related: [tyAga.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tyaj.v1#1
+      hi: छोड़ना, त्याग देना
+      en: to leave, to give up, to abandon
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: loBam tyaja, hi: लालच छोड़ो।, en: Give up greed., composed: true}
+      source: {id: vaidya, where: 'tyaj, p. 317'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hA.v3
+  lemma: hA
+  pos: v
+  verb: {root: hA, gana: 3, prefixes: [], upadesha: o~hA\k, padas: [P]}
+  present: jahAti
+  level: 4
+  topics: [work, virtue]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: hA.v3#1
+      hi: छोड़ना, त्यागना
+      en: to leave, to abandon
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: DIraH nyAyam na jahAti, hi: धीर व्यक्ति न्याय नहीं छोड़ता।, en: A steady person does not abandon justice., composed: true}
+      source: {id: vaidya, where: 'hA, p. 830'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sfj.v6
+  lemma: sfj
+  pos: v
+  verb: {root: sfj, gana: 6, prefixes: [], upadesha: sf\ja~, padas: [P]}
+  present: sfjati
+  level: 3
+  topics: [art, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sfj.v6#1
+      hi: रचना, सृष्टि करना
+      en: to create
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: brahmA jagat sfjati, hi: ब्रह्मा जगत रचता है।, en: Brahma creates the world., composed: true}
+      source: {id: vaidya, where: 'sfj, p. 794'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sfj.v6#2
+      hi: छोड़ना, बहाना
+      en: to let go, to emit
+      usage: classical
+      source: {id: vaidya, where: 'sfj, p. 794'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-sfj.v6
+  lemma: visfj
+  pos: v
+  verb: {root: sfj, gana: 6, prefixes: [vi], upadesha: sf\ja~, padas: [P]}
+  present: visfjati
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-sfj.v6#1
+      hi: छोड़ना, विदा करना
+      en: to send away, to let go
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: guruH SizyAn visfjati, hi: गुरु शिष्यों को विदा करते हैं।, en: The teacher sends his pupils off., composed: true}
+      source: {id: vaidya, where: 'sfj, p. 794'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzip.v6
+  lemma: kzip
+  pos: v
+  verb: {root: kzip, gana: 6, prefixes: [], upadesha: kzi\pa~^, padas: [P, A]}
+  present: kzipati
+  level: 3
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kzip.v6#1
+      hi: फेंकना
+      en: to throw
+      usage: classical
+      cases: {hi: 'जो फेंकें, वह द्वितीया (रामम्) में; जहाँ या जिस पर, वह सप्तमी (रामे) में।', en: 'What is thrown is in the accusative (rāmam), the target in the locative (rāme).'}
+      examples:
+        - {sa: bAlaH jale pAzARam kzipati, hi: बच्चा पानी में पत्थर फेंकता है।, en: The child throws a stone into the water., composed: true}
+      source: {id: vaidya, where: 'kzip, p. 220'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: as.v4
+  lemma: as
+  pos: v
+  verb: {root: as, gana: 4, prefixes: [], upadesha: asu~, padas: [P]}
+  present: asyati
+  level: 5
+  topics: [work, conflict]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: as.v4#1
+      hi: फेंकना
+      en: to throw, to hurl
+      usage: classical
+      cases: {hi: 'जो फेंकें, वह द्वितीया (रामम्) में; जिस पर, वह सप्तमी (रामे) में।', en: 'The missile is in the accusative (rāmam), the target in the locative (rāme).'}
+      source: {id: vaidya, where: 'as, p. 84'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBi-as.v4
+  lemma: aByas
+  pos: v
+  verb: {root: as, gana: 4, prefixes: [aBi], upadesha: asu~, padas: [P]}
+  present: aByasyati
+  level: 5
+  topics: [learning]
+  related: [aByAsa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aBi-as.v4#1
+      hi: अभ्यास करना, बार-बार दोहराना
+      en: to practise, to repeat
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: CAtraH pAWam aByasyati, hi: छात्र पाठ का अभ्यास करता है।, en: The student practises his lesson., composed: true}
+      source: {id: vaidya, where: 'as, p. 84'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nud.v6
+  lemma: nud
+  pos: v
+  verb: {root: nud, gana: 6, prefixes: [], upadesha: Ru\da~^, padas: [P, A]}
+  present: nudati
+  level: 5
+  topics: [motion, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nud.v6#1
+      hi: धकेलना, हाँकना
+      en: to push, to drive
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: vAyuH nOkAm nudati, hi: हवा नाव को धकेलती है।, en: The wind drives the boat., composed: true}
+      source: {id: vaidya, where: 'nud, p. 397'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kfz.v1
+  lemma: kfz
+  pos: v
+  verb: {root: kfz, gana: 1, prefixes: [], upadesha: kf\za~, padas: [P]}
+  present: karzati
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kfz.v1#1
+      hi: खींचना
+      en: to pull, to draw
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: aSvaH raTam karzati, hi: घोड़ा रथ खींचता है।, en: The horse draws the chariot., composed: true}
+      source: {id: vaidya, where: 'kfz, p. 205'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kfz.v6
+  lemma: kfz
+  pos: v
+  verb: {root: kfz, gana: 6, prefixes: [], upadesha: kf\za~^, padas: [P]}
+  present: kfzati
+  level: 4
+  topics: [work, nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kfz.v6#1
+      hi: जोतना, हल चलाना
+      en: to plough
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kfzakaH kzetram kfzati, hi: किसान खेत जोतता है।, en: The farmer ploughs the field., composed: true}
+      source: {id: vaidya, where: 'kfz, p. 205'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vap.v1
+  lemma: vap
+  pos: v
+  verb: {root: vap, gana: 1, prefixes: [], upadesha: quva\pa~^, padas: [P, A]}
+  present: vapati
+  level: 4
+  topics: [work, nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vap.v1#1
+      hi: बोना
+      en: to sow
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kfzakaH bIjAni vapati, hi: किसान बीज बोता है।, en: The farmer sows seeds., composed: true}
+      source: {id: vaidya, where: 'vap, p. 639'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sic.v6
+  lemma: sic
+  pos: v
+  verb: {root: sic, gana: 6, prefixes: [], upadesha: zi\ca~^, padas: [P, A]}
+  present: siYcati
+  level: 3
+  topics: [nature, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sic.v6#1
+      hi: सींचना
+      en: to sprinkle, to water
+      usage: classical
+      cases: {hi: 'जिसे सींचें, वह द्वितीया (रामम्) में; पानी तृतीया (रामेण) में।', en: 'What is watered is in the accusative (rāmam), the water in the instrumental (rāmeṇa).'}
+      examples:
+        - {sa: bAlikA vfkzAn siYcati, hi: लड़की पेड़ सींचती है।, en: The girl waters the trees., composed: true}
+      source: {id: vaidya, where: 'sic, p. 779'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ava-ci.v5
+  lemma: avaci
+  pos: v
+  verb: {root: ci, gana: 5, prefixes: [ava], upadesha: ci\Y, padas: [P, A]}
+  present: avacinoti
+  level: 4
+  topics: [work, nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ava-ci.v5#1
+      hi: चुनना, तोड़ना (फूल)
+      en: to pick, to gather
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: bAlikA puzpARi avacinoti, hi: लड़की फूल चुनती है।, en: The girl picks flowers., composed: true}
+      source: {id: vaidya, where: 'ci, p. 271'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sam-ci.v5
+  lemma: saYci
+  pos: v
+  verb: {root: ci, gana: 5, prefixes: [sam], upadesha: ci\Y, padas: [P, A]}
+  present: saYcinoti
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: sam-ci.v5#1
+      hi: इकट्ठा करना, जोड़ना
+      en: to collect, to accumulate
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: pipIlikA annam saYcinoti, hi: चींटी खाना इकट्ठा करती है।, en: The ant stores up food., composed: true}
+      source: {id: vaidya, where: 'ci, p. 271'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nis-ci.v5
+  lemma: niSci
+  pos: v
+  verb: {root: ci, gana: 5, prefixes: [nis], upadesha: ci\Y, padas: [P, A]}
+  present: niScinoti
+  level: 4
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nis-ci.v5#1
+      hi: निश्चय करना, तय करना
+      en: to determine, to decide
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'ci, p. 271'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vf.v9
+  lemma: vf
+  pos: v
+  verb: {root: vf, gana: 9, prefixes: [], upadesha: vfN, padas: [A]}
+  present: vfRIte
+  level: 5
+  topics: [thinking, society]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vf.v9#1
+      hi: चुनना, वरण करना
+      en: to choose
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'vf, p. 685'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-vf.v5
+  lemma: Avf
+  pos: v
+  verb: {root: vf, gana: 5, prefixes: [A], upadesha: vfY, padas: [P, A]}
+  present: AvfRoti
+  level: 4
+  topics: [home]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-vf.v5#1
+      hi: ढकना
+      en: to cover, to hide
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: meGaH sUryam AvfRoti, hi: बादल सूरज को ढक लेता है।, en: The cloud covers the sun., composed: true}
+      source: {id: dcs_lookup, where: '159952'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-Cad.v10
+  lemma: AcCAdi
+  pos: v
+  verb: {root: Cad, gana: 10, prefixes: [A], upadesha: Cada~, padas: [P]}
+  present: AcCAdayati
+  level: 4
+  topics: [home, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: A-Cad.v10#1
+      hi: ढकना
+      en: to cover
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: meGAH AkASam AcCAdayanti, hi: बादल आकाश को ढक लेते हैं।, en: Clouds cover the sky., composed: true}
+      source: {id: vaidya, where: 'Cad, p. 279'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ud-Gaw.v10
+  lemma: udGAwi
+  pos: v
+  verb: {root: Gaw, gana: 10, prefixes: [ud], upadesha: Gawa~, padas: [P]}
+  present: udGAwayati
+  level: 3
+  topics: [home, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: ud-Gaw.v10#1
+      hi: खोलना
+      en: to open
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: dvAram udGAwaya, hi: दरवाज़ा खोलो।, en: Open the door., composed: true}
+      source: {id: vaidya, where: 'Gaw, p. 257'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: api-DA.v3
+  lemma: apiDA
+  pos: v
+  verb: {root: DA, gana: 3, prefixes: [api], upadesha: quDA\Y, padas: [P, A]}
+  present: apidaDAti
+  level: 3
+  topics: [home, work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: api-DA.v3#1
+      hi: बंद करना, ढकना
+      en: to shut, to close, to cover
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: dvAram apiDehi, hi: दरवाज़ा बंद करो।, en: Shut the door., composed: true}
+      source: {id: vaidya, where: 'DA, p. 356'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nis-mA.v3
+  lemma: nirmA
+  pos: v
+  verb: {root: mA, gana: 3, prefixes: [nis], upadesha: mA\N, padas: [A]}
+  present: nirmimIte
+  level: 4
+  topics: [work]
+  related: [nirmARa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: nis-mA.v3#1
+      hi: बनाना, रचना
+      en: to build, to construct, to make
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: janAH setum nirmimate, hi: लोग पुल बनाते हैं।, en: The people build a bridge., composed: true}
+      source: {id: dcs_lookup, where: '161416'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mA.v2
+  lemma: mA
+  pos: v
+  verb: {root: mA, gana: 2, prefixes: [], upadesha: mA\, padas: [P]}
+  present: mAti
+  level: 5
+  topics: [work, knowing]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: mA.v2#1
+      hi: नापना
+      en: to measure
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'mA, p. 565'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tul.v10
+  lemma: tul
+  pos: v
+  verb: {root: tul, gana: 10, prefixes: [], upadesha: tula~, padas: [P]}
+  present: tolayati
+  level: 5
+  topics: [work, trade]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: tul.v10#1
+      hi: तौलना
+      en: to weigh
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: vaRik suvarRam tolayati, hi: व्यापारी सोना तौलता है।, en: The merchant weighs the gold., composed: true}
+      source: {id: vaidya, where: 'tul, p. 312'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yuj.v7
+  lemma: yuj
+  pos: v
+  verb: {root: yuj, gana: 7, prefixes: [], upadesha: yu\ji~^r, padas: [P, A]}
+  present: yunakti
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: yuj.v7#1
+      hi: जोड़ना, लगाना
+      en: to join, to yoke, to connect
+      usage: classical
+      cases: {hi: 'जिसे जोड़ें, वह द्वितीया (रामम्) में; जिससे, वह तृतीया (रामेण) में।', en: 'What is joined is in the accusative (rāmam), what it is joined to in the instrumental (rāmeṇa).'}
+      source: {id: vaidya, where: 'yuj, p. 598'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-yuj.v7
+  lemma: upayuj
+  pos: v
+  verb: {root: yuj, gana: 7, prefixes: [upa], upadesha: yu\ji~^r, padas: [A]}
+  present: upayuNkte
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-yuj.v7#1
+      hi: काम में लेना, इस्तेमाल करना
+      en: to use, to employ
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'yuj, p. 598'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ni-yuj.v7
+  lemma: niyuj
+  pos: v
+  verb: {root: yuj, gana: 7, prefixes: [ni], upadesha: yu\ji~^r, padas: [A]}
+  present: niyuNkte
+  level: 3
+  topics: [work, society]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ni-yuj.v7#1
+      hi: नियुक्त करना, काम पर लगाना
+      en: to appoint, to set to a task
+      usage: classical
+      cases: {hi: 'जिसे लगाएँ, वह द्वितीया (रामम्) में; जिस काम में, वह सप्तमी (रामे) में।', en: 'The person is in the accusative (rāmam), the task in the locative (rāme).'}
+      examples:
+        - {sa: rAjA mantriRam kArye niyuNkte, hi: राजा मंत्री को काम पर लगाता है।, en: The king appoints the minister to the task., composed: true}
+      source: {id: vaidya, where: 'yuj, p. 598'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-yuj.v7
+  lemma: prayuj
+  pos: v
+  verb: {root: yuj, gana: 7, prefixes: [pra], upadesha: yu\ji~^r, padas: [A]}
+  present: prayuNkte
+  level: 4
+  topics: [work, language]
+  related: [prayoga.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-yuj.v7#1
+      hi: प्रयोग करना, काम में लाना
+      en: to use, to employ
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: kaviH maDurAn SabdAn prayuNkte, hi: कवि मीठे शब्दों का प्रयोग करता है।, en: The poet uses sweet words., composed: true}
+      source: {id: vaidya, where: 'yuj, p. 598'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yat.v1
+  lemma: yat
+  pos: v
+  verb: {root: yat, gana: 1, prefixes: [], upadesha: yatI~\, padas: [A]}
+  present: yatate
+  level: 2
+  topics: [work, virtue]
+  related: [yatna.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: yat.v1#1
+      hi: कोशिश करना, यत्न करना
+      en: to try, to strive
+      usage: classical
+      cases: {hi: 'जिसके लिए यत्न हो, वह चतुर्थी (रामाय) या सप्तमी (रामे) में; "करने का यत्न" हो तो -तुम्।', en: The aim is in the dative (rāmāya) or the locative (rāme); "try to do" takes the form in -tum.}
+      examples:
+        - {sa: saH paWitum yatate, hi: वह पढ़ने की कोशिश करता है।, en: He tries to read., composed: true}
+      source: {id: vaidya, where: 'yat, p. 590'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-yat.v1
+  lemma: prayat
+  pos: v
+  verb: {root: yat, gana: 1, prefixes: [pra], upadesha: yatI~\, padas: [A]}
+  present: prayatate
+  level: 3
+  topics: [work, virtue]
+  related: [prayatna.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-yat.v1#1
+      hi: पूरी कोशिश करना, प्रयत्न करना
+      en: to strive, to make an effort
+      usage: classical
+      cases: {hi: 'जिसके लिए यत्न हो, वह चतुर्थी (रामाय) या सप्तमी (रामे) में।', en: The aim is in the dative (rāmāya) or the locative (rāme).}
+      source: {id: vaidya, where: 'yat, p. 590'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: A-raB.v1
+  lemma: AraB
+  pos: v
+  verb: {root: raB, gana: 1, prefixes: [A], upadesha: ra\Ba~\, padas: [A]}
+  present: AraBate
+  level: 3
+  topics: [work, time]
+  related: [AramBa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: A-raB.v1#1
+      hi: शुरू करना
+      en: to begin, to start
+      usage: classical
+      cases: {hi: 'जो शुरू करें, वह द्वितीया (रामम्) में, या -तुम्।', en: 'What is begun is in the accusative (rāmam), or a verb in -tum.'}
+      examples:
+        - {sa: CAtraH paWitum AraBate, hi: छात्र पढ़ना शुरू करता है।, en: The student begins to read., composed: true}
+      source: {id: vaidya, where: 'raB, p. 605'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upa-kram.v1
+  lemma: upakram
+  pos: v
+  verb: {root: kram, gana: 1, prefixes: [upa], upadesha: kramu~, padas: [A]}
+  present: upakramate
+  level: 4
+  topics: [work, time]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: upa-kram.v1#1
+      hi: शुरू करना
+      en: to begin
+      usage: classical
+      cases: {hi: प्रायः -तुम् के साथ।, en: Usually with a verb in -tum.}
+      examples:
+        - {sa: saH vaktum upakramate, hi: वह बोलना शुरू करता है।, en: He begins to speak., composed: true}
+      source: {id: vaidya, where: 'kram, p. 213'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-ava-so.v4
+  lemma: vyavaso
+  pos: v
+  verb: {root: so, gana: 4, prefixes: [vi, ava], upadesha: zo\, padas: [P]}
+  present: vyavasyati
+  level: 4
+  topics: [thinking, work]
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-ava-so.v4#1
+      hi: ठान लेना, निश्चय करना
+      en: to resolve, to determine
+      usage: classical
+      source: {id: vaidya, where: 'so, p. 797'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anu-sTA.v1
+  lemma: anuzWA
+  pos: v
+  verb: {root: sTA, gana: 1, prefixes: [anu], upadesha: zWA\, padas: [P]}
+  present: anutizWati
+  level: 4
+  topics: [work, virtue]
+  checked: [vaidya, dcs_lookup, ashtadhyayi]
+  senses:
+    - id: anu-sTA.v1#1
+      hi: करना, पूरा करना (कर्तव्य), पालन करना
+      en: to carry out, to perform, to practise
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH svaDarmam anutizWati, hi: वह अपना कर्तव्य निभाता है।, en: He carries out his own duty., composed: true}
+      source: {id: vaidya, where: 'sTA, p. 807'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sev.v1
+  lemma: sev
+  pos: v
+  verb: {root: sev, gana: 1, prefixes: [], upadesha: zevf~\, padas: [A]}
+  present: sevate
+  level: 3
+  topics: [society, virtue]
+  related: [sevA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: sev.v1#1
+      hi: सेवा करना
+      en: to serve, to attend on
+      usage: classical
+      cases: {hi: 'जिसकी सेवा करें, वह द्वितीया (रामम्) में ("की" के लिए षष्ठी नहीं)।', en: 'The person served is in the accusative (rāmam), not the genitive.'}
+      examples:
+        - {sa: SizyaH gurum sevate, hi: शिष्य गुरु की सेवा करता है।, en: The pupil serves his teacher., composed: true}
+      source: {id: vaidya, where: 'sev, p. 795'}
+      hi_by: sanstok
+      reviewed: false
+    - id: sev.v1#2
+      hi: सेवन करना, काम में लेना
+      en: to use, to resort to
+      usage: classical
+      source: {id: vaidya, where: 'sev, p. 795'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rakz.v1
+  lemma: rakz
+  pos: v
+  verb: {root: rakz, gana: 1, prefixes: [], upadesha: rakza~, padas: [P]}
+  present: rakzati
+  level: 2
+  topics: [virtue, society]
+  related: [rakzA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: rakz.v1#1
+      hi: रक्षा करना, बचाना
+      en: to protect, to guard, to save
+      usage: classical
+      cases: {hi: 'जिसे बचाएँ, वह द्वितीया (रामम्) में; जिससे, वह पंचमी (रामात्) में।', en: 'The one protected is in the accusative (rāmam), the danger in the ablative (rāmāt).'}
+      examples:
+        - {sa: rAjA prajAH SatroH rakzati, hi: राजा प्रजा को शत्रु से बचाता है।, en: The king protects his people from the enemy., composed: true}
+      source: {id: vaidya, where: 'rakz, p. 602'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAl.v10
+  lemma: pAl
+  pos: v
+  verb: {root: pAl, gana: 10, prefixes: [], upadesha: pAla~, padas: [P]}
+  present: pAlayati
+  level: 3
+  topics: [virtue, society]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pAl.v10#1
+      hi: पालना, रक्षा करना
+      en: to protect, to take care of
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: rAjA prajAH pAlayati, hi: राजा प्रजा का पालन करता है।, en: The king looks after his people., composed: true}
+      source: {id: dcs_lookup, where: '157847'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: trE.v1
+  lemma: trE
+  pos: v
+  verb: {root: trE, gana: 1, prefixes: [], upadesha: trE\N, padas: [A]}
+  present: trAyate
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: trE.v1#1
+      hi: बचाना, उबारना
+      en: to rescue, to save
+      usage: classical
+      cases: {hi: 'जिसे बचाएँ, वह द्वितीया (रामम्) में; जिससे, वह पंचमी (रामात्) में।', en: 'The one saved is in the accusative (rāmam), the danger in the ablative (rāmāt).'}
+      examples:
+        - {sa: svalpam api asya Darmasya trAyate mahataH BayAt, hi: धर्म का थोड़ा-सा पालन भी बड़े डर से बचाता है।, en: Even a little of this duty saves one from great fear., composed: false, source: {id: dcs, where: Bhagavadgītā 2.40}}
+      source: {id: vaidya, where: 'trE, p. 320'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puz.v9
+  lemma: puz
+  pos: v
+  verb: {root: puz, gana: 9, prefixes: [], upadesha: puza~, padas: [P]}
+  present: puzRAti
+  level: 4
+  topics: [body, nature]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: puz.v9#1
+      hi: पालना, पोसना
+      en: to nourish, to rear
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: pitA putram puzRAti, hi: पिता बेटे को पालता-पोसता है।, en: The father rears his son., composed: true}
+      source: {id: vaidya, where: 'puz, p. 446'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pUj.v10
+  lemma: pUj
+  pos: v
+  verb: {root: pUj, gana: 10, prefixes: [], upadesha: pUja~, padas: [P]}
+  present: pUjayati
+  level: 2
+  topics: [religion, virtue]
+  related: [pUjA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pUj.v10#1
+      hi: पूजना, आदर करना
+      en: to worship, to honour
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: BaktaH devam pUjayati, hi: भक्त देवता को पूजता है।, en: The devotee worships the god., composed: true}
+      source: {id: vaidya, where: 'pUj, p. 448'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: arc.v1
+  lemma: arc
+  pos: v
+  verb: {root: arc, gana: 1, prefixes: [], upadesha: arca~, padas: [P]}
+  present: arcati
+  level: 4
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: arc.v1#1
+      hi: पूजना, अर्चना करना
+      en: to worship, to honour
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: brAhmaRaH devAn arcati, hi: ब्राह्मण देवताओं की अर्चना करता है।, en: The brahmin worships the gods., composed: true}
+      source: {id: vaidya, where: 'arc, p. 64'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yaj.v1
+  lemma: yaj
+  pos: v
+  verb: {root: yaj, gana: 1, prefixes: [], upadesha: ya\ja~^, padas: [P, A]}
+  present: yajati
+  level: 4
+  topics: [religion]
+  related: [yajYa.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: yaj.v1#1
+      hi: यज्ञ करना
+      en: to sacrifice, to worship with a sacrifice
+      usage: classical
+      cases: {hi: 'जिस देवता के लिए यज्ञ हो, वह द्वितीया (रामम्) में; जो चढ़ाएँ, वह तृतीया (रामेण) में।', en: 'The god is in the accusative (rāmam), the offering in the instrumental (rāmeṇa).'}
+      examples:
+        - {sa: yajamAnaH indram yajate, hi: यजमान इंद्र के लिए यज्ञ करता है।, en: The patron sacrifices to Indra., composed: true}
+      source: {id: vaidya, where: 'yaj, p. 589'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hu.v3
+  lemma: hu
+  pos: v
+  verb: {root: hu, gana: 3, prefixes: [], upadesha: hu\, padas: [P]}
+  present: juhoti
+  level: 4
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: hu.v3#1
+      hi: हवन करना, आहुति देना
+      en: to offer in the fire
+      usage: classical
+      cases: {hi: 'जो आहुति दें, वह द्वितीया (रामम्) में; जहाँ, वह सप्तमी (रामे) में।', en: 'The offering is in the accusative (rāmam), the fire in the locative (rāme).'}
+      examples:
+        - {sa: saH agnO Gftam juhoti, hi: वह आग में घी की आहुति देता है।, en: He offers ghee in the fire., composed: true}
+      source: {id: vaidya, where: 'hu, p. 834'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nam.v1
+  lemma: nam
+  pos: v
+  verb: {root: nam, gana: 1, prefixes: [], upadesha: Ra\ma~, padas: [P]}
+  present: namati
+  level: 2
+  topics: [religion, society]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nam.v1#1
+      hi: झुकना, प्रणाम करना
+      en: to bow, to salute
+      usage: classical
+      cases: {hi: 'जिसे प्रणाम करें, वह द्वितीया (रामम्) में; चतुर्थी (रामाय) भी मिलती है।', en: The one bowed to is in the accusative (rāmam); the dative (rāmāya) is also found.}
+      examples:
+        - {sa: SizyaH gurum namati, hi: शिष्य गुरु को प्रणाम करता है।, en: The pupil bows to his teacher., composed: true}
+      source: {id: vaidya, where: 'nam, p. 369'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pra-nam.v1
+  lemma: praRam
+  pos: v
+  verb: {root: nam, gana: 1, prefixes: [pra], upadesha: Ra\ma~, padas: [P]}
+  present: praRamati
+  level: 3
+  topics: [religion, society]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pra-nam.v1#1
+      hi: प्रणाम करना
+      en: to bow before, to salute respectfully
+      usage: classical
+      cases: {hi: 'जिसे प्रणाम करें, वह द्वितीया (रामम्) या चतुर्थी (रामाय) में।', en: The one bowed to is in the accusative (rāmam) or the dative (rāmāya).}
+      examples:
+        - {sa: bAlAH mAtaram praRamanti, hi: बच्चे माँ को प्रणाम करते हैं।, en: The children bow to their mother., composed: true}
+      source: {id: vaidya, where: 'nam, p. 369'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vand.v1
+  lemma: vand
+  pos: v
+  verb: {root: vand, gana: 1, prefixes: [], upadesha: vadi~\, padas: [A]}
+  present: vandate
+  level: 3
+  topics: [religion, society]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vand.v1#1
+      hi: वंदना करना, प्रणाम करना
+      en: to salute, to praise, to revere
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: aham gurum vande, hi: मैं गुरु की वंदना करता हूँ।, en: I salute my teacher., composed: true}
+      source: {id: dcs_lookup, where: '158941'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: krIq.v1
+  lemma: krIq
+  pos: v
+  verb: {root: krIq, gana: 1, prefixes: [], upadesha: krIqf~, padas: [P]}
+  present: krIqati
+  level: 1
+  topics: [play]
+  related: [krIqA.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: krIq.v1#1
+      hi: खेलना
+      en: to play
+      usage: classical
+      cases: {hi: 'जिससे (गेंद या साथी) खेलें, वह तृतीया (रामेण) में।', en: The toy or the playmate is in the instrumental (rāmeṇa).}
+      examples:
+        - {sa: bAlAH kandukena krIqanti, hi: बच्चे गेंद से खेलते हैं।, en: The children play with a ball., composed: true}
+      source: {id: vaidya, where: 'krIq, p. 216'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nft.v4
+  lemma: nft
+  pos: v
+  verb: {root: nft, gana: 4, prefixes: [], upadesha: nftI~, padas: [P]}
+  present: nftyati
+  level: 2
+  topics: [art]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: nft.v4#1
+      hi: नाचना
+      en: to dance
+      usage: classical
+      examples:
+        - {sa: mayUraH nftyati, hi: मोर नाचता है।, en: The peacock dances., composed: true}
+      source: {id: vaidya, where: 'nft, p. 398'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vad.v1.2
+  lemma: vAday
+  pos: v
+  verb: {root: vad, gana: 1, prefixes: [], upadesha: vada~, padas: [P], derived: causative}
+  present: vAdayati
+  level: 4
+  topics: [art]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vad.v1.2#1
+      hi: बजाना (बाजा)
+      en: to play (a musical instrument)
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH vIRAm vAdayati, hi: वह वीणा बजाता है।, en: He plays the vina., composed: true}
+      source: {id: vaidya, where: 'vad, p. 637'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yA.v2.2
+  lemma: yApay
+  pos: v
+  verb: {root: yA, gana: 2, prefixes: [], upadesha: yA\, padas: [P], derived: causative}
+  present: yApayati
+  level: 5
+  topics: [time]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: yA.v2.2#1
+      hi: बिताना (समय)
+      en: to spend, to pass (time)
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: saH divasAn yApayati, hi: वह दिन बिताता है।, en: He passes the days., composed: true}
+      source: {id: vaidya, where: 'yA, p. 595'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sak.v5
+  lemma: Sak
+  pos: v
+  verb: {root: Sak, gana: 5, prefixes: [], upadesha: Sa\kx~, padas: [P]}
+  present: Saknoti
+  level: 1
+  topics: [work]
+  related: [Sakti.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Sak.v5#1
+      hi: सकना, कर पाना
+      en: to be able, can
+      usage: classical
+      cases: {hi: '"कर सकना" = -तुम् + शक्।', en: '"Can do" is the form in -tum plus śak.'}
+      examples:
+        - {sa: aham saMskftam paWitum Saknomi, hi: मैं संस्कृत पढ़ सकता हूँ।, en: I can read Sanskrit., composed: true}
+      source: {id: vaidya, where: 'Sak, p. 703'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: arh.v1
+  lemma: arh
+  pos: v
+  verb: {root: arh, gana: 1, prefixes: [], upadesha: arha~, padas: [P]}
+  present: arhati
+  level: 3
+  topics: [virtue, speech]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: arh.v1#1
+      hi: के योग्य होना
+      en: to deserve, to be worthy of
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'arh, p. 68'}
+      hi_by: sanstok
+      reviewed: false
+    - id: arh.v1#2
+      hi: कृपया (…तुम् अर्हसि)
+      en: should, please (with a verb in -tum)
+      usage: classical
+      note: {hi: पुराने ढंग की विनम्र विनती।, en: 'The old, polite way to make a request.'}
+      examples:
+        - {sa: BavAn atra upavezwum arhati, hi: आप कृपया यहाँ बैठिए।, en: Would you please sit here., composed: true}
+      source: {id: notes-modern, where: §5}
+      hi_by: sanstok
+      reviewed: false
+
+- id: daRq.v10
+  lemma: daRq
+  pos: v
+  verb: {root: daRq, gana: 10, prefixes: [], upadesha: danqa, padas: [P]}
+  present: daRqayati
+  level: 4
+  topics: [society]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: daRq.v10#1
+      hi: दंड देना, सज़ा देना
+      en: to punish, to fine
+      usage: classical
+      cases: {hi: 'जिसे दंड दें, वह द्वितीया (रामम्) में; जुर्माना भी द्वितीया (रामम्) में।', en: The person punished is in the accusative (rāmam); the fine too is in the accusative (rāmam).}
+      examples:
+        - {sa: rAjA coram daRqayati, hi: राजा चोर को दंड देता है।, en: The king punishes the thief., composed: true}
+      source: {id: vaidya, where: 'daRq, p. 322'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sam.v4
+  lemma: Sam
+  pos: v
+  verb: {root: Sam, gana: 4, prefixes: [], upadesha: Samu~, padas: [P]}
+  present: SAmyati
+  level: 3
+  topics: [feelings, nature]
+  related: [SAnti.n]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Sam.v4#1
+      hi: शांत होना, थमना
+      en: to become calm, to subside
+      usage: classical
+      examples:
+        - {sa: kroDaH kzamayA SAmyati, hi: क्षमा से क्रोध शांत होता है।, en: Anger is calmed by forgiveness., composed: true}
+      source: {id: vaidya, where: 'Sam, p. 708'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dam.v4
+  lemma: dam
+  pos: v
+  verb: {root: dam, gana: 4, prefixes: [], upadesha: damu~, padas: [P]}
+  present: dAmyati
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: dam.v4#1
+      hi: वश में करना
+      en: to tame, to subdue
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: muniH indriyARi dAmyati, hi: मुनि इंद्रियों को वश में करता है।, en: The sage subdues his senses., composed: true}
+      source: {id: vaidya, where: 'dam, p. 325'}
+      hi_by: sanstok
+      reviewed: false

@@ -1,0 +1,173 @@
+id: B05
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मित्र के साथ" आप लिख लेते हैं। और "मित्रों के साथ"? हिन्दी में हर जगह "ओं" लगता है। संस्कृत में हर विभक्ति का अपना बहुवचन है। चार नए अंत हैं; पुल्लिंग और नपुंसक एक साथ चलते हैं।
+
+        | हिन्दी | **बालकः** | **बालिका** |
+        |---|---|---|
+        | लड़कों ने, लड़कों के साथ | **बालकैः** | **बालिकाभिः** |
+        | लड़कों को (देना), के लिए | **बालकेभ्यः** | **बालिकाभ्यः** |
+        | लड़कों से (अलग) | **बालकेभ्यः** | **बालिकाभ्यः** |
+        | लड़कों का | **बालकानाम्** | **बालिकानाम्** |
+        | लड़कों में | **बालकेषु** | **बालिकासु** |
+
+        "के लिए" और "से अलग" का रूप एक ही है। अंत में **-नाम्** सुनें तो "का", **-षु** या **-सु** सुनें तो "में"।
+
+        र या ष के बाद यहाँ भी न का ण: **वृक्षाणाम्**, **पुत्राणाम्**।
+      en: |
+        You can say "with a friend". And with friends? English adds one -s for every job. Sanskrit has a plural for each case. There are four new endings, and masculine and neuter go together.
+
+        | Meaning | **बालकः** | **बालिका** |
+        |---|---|---|
+        | by the boys, with the boys | **बालकैः** | **बालिकाभिः** |
+        | to the boys, for the boys | **बालकेभ्यः** | **बालिकाभ्यः** |
+        | from the boys | **बालकेभ्यः** | **बालिकाभ्यः** |
+        | of the boys | **बालकानाम्** | **बालिकानाम्** |
+        | among the boys | **बालकेषु** | **बालिकासु** |
+
+        "For" and "from" share one form. When you hear **-नाम्**, think "of"; when you hear **-षु** or **-सु**, think "in, among".
+
+        After r or ṣ the n becomes ṇ here too: **वृक्षाणाम्**, **पुत्राणाम्**.
+  - kind: explain
+    text:
+      hi: |
+        ### दो के लिए केवल दो रूप
+
+        | हिन्दी | पुल्लिंग, नपुंसक | स्त्रीलिंग |
+        |---|---|---|
+        | दोनों से, दोनों के लिए, दोनों के साथ | **हस्ताभ्याम्** | **मालाभ्याम्** |
+        | दोनों का, दोनों में | **हस्तयोः** | **मालयोः** |
+
+        **हस्ताभ्यां नमति** = दोनों हाथों से प्रणाम करता है। **नेत्रयोः** = आँखों में, आँखों का।
+
+        ### बुलाना
+        कई लोगों को बुलाने में कर्ता वाला रूप ही आता है: **हे बालकाः**, **हे मित्राणि**।
+
+        ### नए शब्द
+
+        - **अध्यापकः** = अध्यापक, **विद्या** = विद्या
+        - **शाखा** = डाल, **गुणः** = गुण, **दोषः** = दोष
+        - **देवः** = देवता, **प्रजा** = प्रजा, संतान, **लोकः** = संसार, लोग
+      en: |
+        ### Only two forms for two
+
+        | Meaning | Masculine, neuter | Feminine |
+        |---|---|---|
+        | with, for, from the two | **हस्ताभ्याम्** | **मालाभ्याम्** |
+        | of the two, in the two | **हस्तयोः** | **मालयोः** |
+
+        **हस्ताभ्यां नमति** = bows with both hands joined. **नेत्रयोः** = in the eyes, of the eyes.
+
+        ### Calling
+        To call several people, use the subject form: **हे बालकाः**, **हे मित्राणि**.
+
+        ### New words
+
+        - **अध्यापकः** = teacher, **विद्या** = learning
+        - **शाखा** = branch, **गुणः** = good quality, **दोषः** = fault
+        - **देवः** = god, **प्रजा** = the people, subjects; offspring, **लोकः** = world, people
+  - {kind: example, example: {text: "वृक्षाणां शाखासु खगाः वसन्ति।", meaning: {hi: "पेड़ों की डालों पर पक्षी रहते हैं।", en: "Birds live on the branches of the trees."}, composed: true}}
+  - {kind: example, example: {text: "अध्यापकः छात्रेभ्यः विद्यां यच्छति।", meaning: {hi: "अध्यापक छात्रों को विद्या देता है।", en: "The teacher gives learning to the students."}, composed: true}}
+  - {kind: example, example: {text: "अहं मित्रैः सह उत्सवं गतः।", meaning: {hi: "मैं मित्रों के साथ उत्सव में गया।", en: "I went to the festival with friends."}, composed: true}}
+  - kind: table
+    text: {hi: "**बालकः** की पूरी तालिका अब आपकी है। हर खाने को आप देख चुके हैं।", en: "The full table of **बालकः** is yours now. You have met every box."}
+    table: {entry: bAlaka.n, table: m}
+  - kind: exercise
+    exercise:
+      id: B05-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**जनैः**|लोगों ने, लोगों के साथ · by or with people", "**जनेभ्यः**|लोगों के लिए, लोगों से · for or from people", "**जनानाम्**|लोगों का · of people", "**जनेषु**|लोगों में · among people"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "\"का\" और \"में\" के अंत पहले पहचानिए।", en: "Pick out the endings for \"of\" and \"among\" first."}]
+      skills: [case.3.p, case.4.p, case.6.p, case.7.p]
+  - kind: exercise
+    exercise:
+      id: B05-2
+      kind: type_form
+      prompt: {hi: "एक से कई: \"शिष्य के साथ\" से \"शिष्यों के साथ\"। केवल पहला शब्द लिखिए।", en: "From one to many: \"with the pupil\" to \"with the pupils\". Write only the noun."}
+      show: "शिष्येण"
+      answers: ["शिष्यैः"]
+      hints: [{hi: "यह अंत छोटा है और \"ऐ\" की ध्वनि रखता है।", en: "This ending is short and has the sound ai."}]
+      skills: [case.3.p]
+  - kind: exercise
+    exercise:
+      id: B05-3
+      kind: type_form
+      prompt: {hi: "\"डालों पर\" लिखिए।", en: "Write \"on the branches\"."}
+      show: "शाखा"
+      answers: ["शाखासु"]
+      hints: [{hi: "स्त्रीलिंग में आ बना रहता है और एक अक्षर जुड़ता है।", en: "The feminine keeps its ā and adds one syllable."}]
+      skills: [case.7.p, "word:SAKA.n"]
+  - kind: exercise
+    exercise:
+      id: B05-4
+      kind: fill
+      prompt: {hi: "यह बालिकाओं का विद्यालय है।", en: "This is a girls' school."}
+      show: "एषः ___ विद्यालयः।"
+      answers: ["बालिकानां"]
+      hints: [{hi: "\"का\" का बहुवचन। अगला अक्षर व्यंजन है।", en: "The plural of \"of\". The next letter is a consonant."}]
+      skills: [case.6.p]
+  - kind: exercise
+    exercise:
+      id: B05-5
+      kind: choose
+      prompt: {hi: "**मेघेभ्यः जलं पतति** में **मेघेभ्यः** का अर्थ क्या है?", en: "In **मेघेभ्यः जलं पतति**, what does **मेघेभ्यः** mean?"}
+      options: ["बादलों के लिए · for the clouds", "बादलों से · from the clouds", "बादलों का · of the clouds"]
+      answers: ["1"]
+      hints: [{hi: "रूप दो अर्थ दे सकता है। क्रिया देखिए: पानी का क्या हो रहा है?", en: "The form allows two meanings. Look at the verb: what is the water doing?"}]
+      skills: [case.5.p]
+  - kind: exercise
+    exercise:
+      id: B05-6
+      kind: fix
+      prompt: {hi: "दो हाथ हैं। सुधारिए: बच्ची ने दोनों हाथों से फल लिया।", en: "She has two hands. Repair: The girl took the fruit with both hands."}
+      show: "बालिकया हस्तैः फलं गृहीतम्।"
+      answers: ["(बालिकया/कन्यया) हस्ताभ्यां फलं गृहीतम्", "(बालिकया/कन्यया) द्वाभ्यां हस्ताभ्यां फलं गृहीतम्"]
+      hints: [{hi: "यह बहुवचन है, यानी तीन या अधिक हाथ।", en: "This is the plural: three hands or more."}]
+      skills: [case.3.d, "word:hasta.n"]
+  - kind: exercise
+    exercise:
+      id: B05-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मेरे मित्रों के घर दूर हैं।", en: "Build the sentence: My friends' houses are far away."}
+      options: ["सन्ति", "दूरे", "गृहाणि", "मित्राणाम्", "मम"]
+      answers: ["मम_मित्राणां_गृहाणि दूरे सन्ति"]
+      hints: [{hi: "मालिक पहले, फिर चीज़।", en: "The owner first, then the thing."}]
+      skills: [case.6.p, case.1.p]
+  - kind: exercise
+    exercise:
+      id: B05-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "सज्जनः लोकस्य गुणान् पश्यति, दोषेषु न तिष्ठति।"
+      answers: ["hi:सज्जन लोगों के गुण देखता है, दोषों पर नहीं ठहरता", "hi:भला व्यक्ति लोगों के गुण देखता है, दोषों में नहीं अटकता", "en:A good person sees people's virtues and does not dwell on faults", "en:A good man sees the good qualities of people and does not stay with their faults"]
+      hints: [{hi: "**सज्जनः** = भला व्यक्ति। **दोषेषु** में अंत \"में, पर\" का है।", en: "**सज्जनः** = a good person. The ending of **दोषेषु** means \"in, on\"."}]
+      skills: [case.7.p, case.2.p, "word:guRa.n", "word:doza.n"]
+  - kind: exercise
+    exercise:
+      id: B05-9
+      kind: to_sanskrit
+      prompt: {hi: "मैं फूलों से माला बनाती हूँ। (बनाना = करना)", en: "I make a garland with flowers. (use \"do\" for \"make\")"}
+      answers: ["[अहं] (पुष्पैः/कुसुमैः) मालां (करोमि/रचयामि)"]
+      hints: [{hi: "फूल यहाँ साधन हैं, और कई हैं।", en: "The flowers are what you make it with, and there are many."}]
+      skills: [case.3.p, "word:kf.v8"]
+  - kind: exercise
+    exercise:
+      id: B05-10
+      kind: to_sanskrit
+      prompt: {hi: "अध्यापिका ने छात्राओं को पुस्तकें दीं।", en: "The teacher (a woman) gave the students (girls) books."}
+      answers: ["(शिक्षिकया/अध्यापिकया) (छात्राभ्यः/शिष्याभ्यः) पुस्तकानि दत्तानि", "(शिक्षिका/अध्यापिका) (छात्राभ्यः/शिष्याभ्यः) पुस्तकानि दत्तवती"]
+      hints: [{hi: "\"ने\" का रूप, पाने वालियों का बहुवचन, और पुस्तकों के साथ मेल।", en: "The form of the doer, the plural of the receivers, and agreement with the books."}]
+      skills: [case.4.p, krt.ta, agree.ta]
+  - kind: write
+    text:
+      hi: "अपने मोहल्ले, दफ़्तर या विद्यालय के लोगों को सोचिए।"
+      en: "Think of the people in your street, office or school."
+    exercise:
+      id: B05-11
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। उनमें \"के साथ\", \"का\", \"में\" और \"के लिए\" के बहुवचन रूप कम से कम एक-एक बार आएँ।", en: "Write six sentences. Use the plural of \"with\", \"of\", \"in\" and \"for\" at least once each."}
+      skills: [case.3.p, case.4.p, case.6.p, case.7.p]

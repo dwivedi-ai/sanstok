@@ -1,0 +1,248 @@
+# query	language	acceptable first answers (lemmas, SLP1)
+water	en	jala udaka vAri ap
+fire	en	agni vahni
+sun	en	sUrya ravi
+moon	en	candra candramas indu SaSin
+star	en	tArA nakzatra tAraka
+sky	en	AkASa gagana naBas vyoman
+earth	en	BU pfTivI BUmi mahI
+wind	en	vAyu pavana vAta anila
+rain	en	varzA vfzwi varza
+cloud	en	meGa jalada
+river	en	nadI sarit
+sea	en	samudra sAgara
+ocean	en	samudra sAgara
+mountain	en	parvata giri
+forest	en	vana araRya
+tree	en	vfkza taru
+flower	en	puzpa kusuma
+fruit	en	Pala
+leaf	en	pattra patra parRa
+seed	en	bIja
+stone	en	SilA pAzARa prastara aSman
+gold	en	suvarRa kAYcana hiraRya kanaka
+silver	en	rajata rUpya
+house	en	gfha
+door	en	dvAra dvAr
+city	en	nagara pura nagarI
+village	en	grAma
+road	en	mArga paTin
+king	en	rAjan nfpa
+queen	en	rAjYI mahizI
+friend	en	mitra
+enemy	en	Satru ari ripu
+father	en	pitf janaka
+mother	en	mAtf jananI
+son	en	putra suta sUnu
+daughter	en	putrI duhitf kanyA sutA
+brother	en	BrAtf
+sister	en	BaginI svasf
+husband	en	pati Bartf
+wife	en	patnI BAryA
+man	en	nara puruza manuzya
+woman	en	nArI strI
+child	en	bAla SiSu bAlaka
+boy	en	bAla bAlaka
+girl	en	bAlikA kanyA bAlA
+teacher	en	guru AcArya aDyApaka Sikzaka
+student	en	CAtra Sizya vidyArTin
+book	en	pustaka granTa
+knowledge	en	jYAna vidyA
+truth	en	satya
+word	en	Sabda pada
+speech	en	vAc vARI vacana
+language	en	BAzA
+name	en	nAman
+question	en	praSna
+answer	en	uttara
+story	en	kaTA
+poet	en	kavi
+poem	en	kAvya kavitA
+song	en	gIta gAna gIti
+sleep	en	nidrA svap
+dream	en	svapna
+food	en	anna Bojana AhAra
+milk	en	kzIra dugDa payas
+rice	en	odana taRqula vrIhi SAli
+salt	en	lavaRa
+honey	en	maDu
+fish	en	matsya mIna
+bird	en	pakzin vihaga Kaga vihaMga SakunI
+cow	en	go Denu
+horse	en	aSva haya
+dog	en	Svan kukkura
+elephant	en	gaja hastin
+lion	en	siMha
+snake	en	sarpa nAga
+head	en	Siras SIrza mastaka
+eye	en	netra cakzus akzi nayana locana
+ear	en	karRa Srotra
+hand	en	hasta pARi kara
+foot	en	pAda caraRa pad
+mouth	en	muKa
+heart	en	hfdaya hfd
+body	en	SarIra deha
+mind	en	manas citta
+life	en	jIvana jIvita prARa
+death	en	mftyu maraRa
+love	en	sneha preman anurAga kAma
+anger	en	kroDa kopa
+fear	en	Baya BI
+joy	en	Ananda harza
+sorrow	en	Soka duHKa
+hope	en	ASA
+day	en	dina divasa ahan
+night	en	rAtri niSA
+time	en	kAla samaya
+year	en	varza saMvatsara
+today	en	adya
+tomorrow	en	Svas SvaH
+yesterday	en	hyas hyaH
+now	en	aDunA idAnIm
+here	en	atra iha
+there	en	tatra
+where	en	kutra kva
+when	en	kadA yadA
+always	en	sadA sarvadA nityam
+not	en	na
+and	en	ca
+but	en	kiMtu parantu paraMtu tu kintu
+good	en	sADu uttama SuBa Badra sat Sobana SoBana
+bad	en	duzwa asat pApa ku kutsita
+big	en	mahat bfhat viSAla
+small	en	alpa laGu kzudra
+new	en	nava nUtana navya navIna
+old	en	vfdDa purARa jIrRa purAtana
+beautiful	en	sundara SoBana manohara
+white	en	Sveta Sukla
+black	en	kfzRa kAla SyAma
+red	en	rakta lohita aruRa
+one	en	eka
+two	en	dvi dva
+three	en	tri
+hundred	en	Sata
+to go	en	gam yA
+to come	en	A-gam
+to eat	en	KAd Bakz Buj ad
+to drink	en	pA
+to see	en	dfS paS IkS
+to hear	en	Sru
+to speak	en	vad vac BAz brU
+to do	en	kf
+to give	en	dA
+to know	en	jYA vid
+to write	en	liK
+to read	en	paW
+to live	en	jIv vas
+to laugh	en	has
+to weep	en	rud
+to run	en	DAv dru
+to sit	en	upa-viS As sad ni-sad
+to stand	en	sTA
+to sleep	en	svap SI
+to conquer	en	ji vi-ji
+to ask	en	pracC
+पानी	hi	jala udaka vAri
+जल	hi	jala
+आग	hi	agni vahni
+सूरज	hi	sUrya ravi
+चाँद	hi	candra candramas indu
+आकाश	hi	AkASa gagana
+धरती	hi	BU pfTivI BUmi mahI DarA
+हवा	hi	vAyu pavana vAta anila
+नदी	hi	nadI
+पहाड़	hi	parvata giri
+जंगल	hi	vana araRya
+पेड़	hi	vfkza taru
+फूल	hi	puzpa kusuma
+फल	hi	Pala
+पत्ता	hi	pattra patra parRa
+घर	hi	gfha
+शहर	hi	nagara pura
+गाँव	hi	grAma
+रास्ता	hi	mArga paTin
+राजा	hi	rAjan nfpa
+दोस्त	hi	mitra saKi suhfd
+दुश्मन	hi	Satru ari ripu vErin
+पिता	hi	pitf janaka
+माता	hi	mAtf jananI
+बेटा	hi	putra suta sUnu
+बेटी	hi	putrI duhitf sutA
+भाई	hi	BrAtf
+बहन	hi	BaginI svasf
+पति	hi	pati Bartf
+पत्नी	hi	patnI BAryA
+औरत	hi	nArI strI
+बच्चा	hi	bAla SiSu bAlaka
+गुरु	hi	guru
+किताब	hi	pustaka granTa
+ज्ञान	hi	jYAna
+सच	hi	satya
+शब्द	hi	Sabda pada
+भाषा	hi	BAzA
+नाम	hi	nAman
+सवाल	hi	praSna
+उत्तर	hi	uttara
+कहानी	hi	kaTA
+कवि	hi	kavi
+गीत	hi	gIta gIti gAna
+नींद	hi	nidrA
+सपना	hi	svapna
+भोजन	hi	Bojana anna AhAra
+दूध	hi	kzIra dugDa payas
+मछली	hi	matsya mIna
+चिड़िया	hi	pakzin vihaga Kaga
+गाय	hi	go Denu
+घोड़ा	hi	aSva haya
+कुत्ता	hi	Svan kukkura
+हाथी	hi	gaja hastin
+शेर	hi	siMha vyAGra
+साँप	hi	sarpa nAga
+सिर	hi	Siras SIrza mastaka
+आँख	hi	netra cakzus akzi nayana locana
+कान	hi	karRa Srotra
+हाथ	hi	hasta pARi kara
+पैर	hi	pAda caraRa pad
+शरीर	hi	SarIra deha
+मन	hi	manas citta
+मृत्यु	hi	mftyu maraRa
+प्रेम	hi	preman sneha anurAga
+क्रोध	hi	kroDa kopa
+डर	hi	Baya BI
+दुख	hi	duHKa Soka
+दिन	hi	dina divasa ahan
+रात	hi	rAtri niSA
+समय	hi	samaya kAla
+आज	hi	adya
+कल	hi	Svas hyas SvaH hyaH
+अब	hi	aDunA idAnIm
+यहाँ	hi	atra iha
+वहाँ	hi	tatra
+कहाँ	hi	kutra kva
+हमेशा	hi	sadA sarvadA nityam
+नहीं	hi	na
+और	hi	ca
+अच्छा	hi	sADu uttama SuBa Badra sat SoBana
+बड़ा	hi	mahat bfhat viSAla
+छोटा	hi	alpa laGu kzudra
+नया	hi	nava nUtana navIna
+सुंदर	hi	sundara SoBana
+सुन्दर	hi	sundara SoBana
+जाना	hi	gam yA
+आना	hi	A-gam
+खाना	hi	KAd Bakz Buj anna Bojana
+पीना	hi	pA
+देखना	hi	dfS IkS
+सुनना	hi	Sru
+बोलना	hi	vad vac BAz brU
+करना	hi	kf
+देना	hi	dA
+जानना	hi	jYA vid
+लिखना	hi	liK
+पढ़ना	hi	paW
+हँसना	hi	has
+रोना	hi	rud
+दौड़ना	hi	DAv dru
+सोना	hi	svap SI suvarRa kAYcana
+जीतना	hi	ji vi-ji
+पूछना	hi	pracC

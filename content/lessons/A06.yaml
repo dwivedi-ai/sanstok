@@ -1,0 +1,162 @@
+id: A06
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "लड़का फल खाता है।" खाने वाला लड़का है, खाया जाता है फल। जिस पर काम हो, उसे व्याकरण में कर्म कहते हैं। संस्कृत में कर्म का अपना चिह्न है: **-म्**।
+
+        | कर्ता | कर्म | |
+        |---|---|---|
+        | **बालकः** | **बालकम्** | पुल्लिंग: **-ः** की जगह **-म्** |
+        | **कथा** = कहानी | **कथाम्** | स्त्रीलिंग: आ के बाद **-म्** |
+        | **फलम्** | **फलम्** | नपुंसक: कोई बदलाव नहीं |
+
+        हिन्दी में कर्म के साथ कभी "को" आता है, कभी नहीं: "फल खाता है", "लड़के को देखता है"। संस्कृत में चिह्न हमेशा लगता है। इस रूप को द्वितीया विभक्ति कहते हैं, यानी दूसरा रूप। विभक्ति का अर्थ है: वाक्य में शब्द का काम बताने वाला अंत।
+      en: |
+        "The boy eats the fruit." The boy does the eating; the fruit gets eaten. The thing the action is done to is called the object. Sanskrit gives it a mark of its own: **-म्**.
+
+        | Doer | Object | |
+        |---|---|---|
+        | **बालकः** | **बालकम्** | masculine: **-म्** in place of **-ः** |
+        | **कथा** = story | **कथाम्** | feminine: **-म्** after ā |
+        | **फलम्** | **फलम्** | neuter: no change |
+
+        Hindi sometimes puts “को” after the object and sometimes nothing. Sanskrit always marks it. This form is called the accusative, in Sanskrit the "second" case. A case is an ending that tells what a word does in the sentence.
+  - kind: explain
+    text:
+      hi: |
+        ### खाना, पीना, गाना, याद करना
+
+        - **भोजनम्** = भोजन
+        - **दुग्धम्** = दूध
+        - **पत्रम्** = चिट्ठी, पत्र
+        - **गीतम्** = गीत
+        - **गायति** = गाता है
+        - **पचति** = पकाता है
+        - **स्मरति** = याद करता है
+
+        ### बिंदी या **म्**?
+        अंत का **म्** अगले शब्द के व्यंजन से पहले **ं** लिखा जाता है: **फलं खादति**। स्वर से पहले और वाक्य के अंत में **म्** ही रहता है: **फलम् अत्र**, **एतत् फलम्**।
+      en: |
+        ### To eat, drink, sing, remember
+
+        - **भोजनम्** = food, a meal
+        - **दुग्धम्** = milk
+        - **पत्रम्** = letter
+        - **गीतम्** = song
+        - **गायति** = sings
+        - **पचति** = cooks
+        - **स्मरति** = remembers
+
+        ### The dot or **म्**?
+        A final **म्** is written **ं** before a consonant: **फलं खादति**. Before a vowel, and at the end of a sentence, it stays **म्**: **फलम् अत्र**, **एतत् फलम्**.
+  - {kind: example, example: {text: "बालकः फलं खादति।", meaning: {hi: "लड़का फल खाता है।", en: "The boy eats a fruit."}, composed: true}}
+  - {kind: example, example: {text: "सा गीतं गायति। अहं कथां लिखामि।", meaning: {hi: "वह गीत गाती है। मैं कहानी लिखता/लिखती हूँ।", en: "She sings a song. I write a story."}, composed: true}}
+  - kind: explain
+    text:
+      hi: |
+        ### चिह्न है, इसलिए क्रम खुला है
+        **बालकः वृक्षं पश्यति** और **वृक्षं बालकः पश्यति**: दोनों का अर्थ एक है। देखने वाला वही है जिस पर **-ः** है। हिन्दी में "लड़का पेड़ देखता है" का क्रम उलटें तो बात बिगड़ती है; संस्कृत में नहीं। फिर भी सादे वाक्य में क्रिया अंत में रखिए।
+      en: |
+        ### The mark is there, so the order is free
+        **बालकः वृक्षं पश्यति** and **वृक्षं बालकः पश्यति** mean the same. The one who sees is the one with **-ः**. English must keep "the boy" before "sees"; Sanskrit need not. In a plain sentence, still put the verb last.
+  - kind: table
+    text: {hi: "दो अंत साथ-साथ: कर्ता और कर्म।", en: "The two endings side by side: doer and object."}
+    table: {entry: bAlaka.n, table: m, only: {case: [1, 2], number: [1]}}
+  - kind: exercise
+    exercise:
+      id: A06-1
+      kind: choose
+      prompt: {hi: "**मोहनः बालकं पश्यति**: कौन देख रहा है?", en: "**मोहनः बालकं पश्यति**: who is looking?"}
+      options: ["मोहन · Mohana", "लड़का · the boy"]
+      answers: ["0"]
+      hints: [{hi: "कर्ता का चिह्न किस शब्द पर है?", en: "Which word carries the mark of the doer?"}]
+      skills: [case.2.s, case.1.s]
+  - kind: exercise
+    exercise:
+      id: A06-2
+      kind: match
+      prompt: {hi: "कर्ता के रूप को कर्म के रूप से जोड़िए।", en: "Pair the doer form with the object form."}
+      options: ["**कथा**|**कथाम्**", "**नरः**|**नरम्**", "**गीतम्**|**गीतम्**", "**बालिका**|**बालिकाम्**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "एक शब्द ऐसा है जो बदलता ही नहीं।", en: "One of the words does not change at all."}]
+      skills: [case.2.s]
+  - kind: exercise
+    exercise:
+      id: A06-3
+      kind: type_form
+      prompt: {hi: "**वृक्षः** को कर्म का रूप दीजिए, जैसे \"पेड़ को\" में।", en: "Put **वृक्षः** into the object form."}
+      show: "वृक्षः"
+      answers: ["वृक्षम्"]
+      hints: [{hi: "**बालकः** के साथ जो हुआ, वही यहाँ।", en: "Do what happened to **बालकः**."}]
+      skills: [case.2.s, "word:vfkza.n"]
+  - kind: exercise
+    exercise:
+      id: A06-4
+      kind: fill
+      prompt: {hi: "लड़की कहानी पढ़ती है।", en: "The girl reads a story."}
+      show: "बालिका ___ पठति।"
+      answers: ["कथां"]
+      hints: [{hi: "स्त्रीलिंग शब्द है: आ बना रहेगा, चिह्न जुड़ेगा।", en: "The word is feminine: ā stays, and the mark is added."}]
+      skills: [case.2.s, "word:kaTA.n"]
+  - kind: exercise
+    exercise:
+      id: A06-5
+      kind: choose
+      prompt: {hi: "\"मैं दूध पीता/पीती हूँ\" किस वाक्य में ठीक लिखा है?", en: "Which spelling of \"I drink milk\" is right?"}
+      options: ["**अहं दुग्धं पिबामि**", "**अहं दुग्ध पिबामि**", "**अहं दुग्धं पिबति**"]
+      answers: ["0"]
+      hints: [{hi: "\"दूध\" नपुंसक शब्द है, और अगला अक्षर व्यंजन है।", en: "The word for milk is neuter, and the next letter is a consonant."}]
+      skills: [script.anusvara, "word:dugDa.n"]
+  - kind: exercise
+    exercise:
+      id: A06-6
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह (स्त्री) यहाँ भोजन पकाती है।", en: "Build the sentence: She cooks food here."}
+      options: ["पचति", "सा", "भोजनम्", "अत्र"]
+      answers: ["सा अत्र भोजनं पचति"]
+      hints: [{hi: "कर्ता, जगह, कर्म, क्रिया।", en: "Doer, place, object, verb."}]
+      skills: [case.2.s, "word:pac.v1"]
+  - kind: exercise
+    exercise:
+      id: A06-7
+      kind: fix
+      prompt: {hi: "कर्म का चिह्न नहीं है: मोहन मित्र को याद करता है।", en: "The object has no mark: Mohana remembers his friend."}
+      show: "मोहनः मित्र स्मरति।"
+      answers: ["मोहनः [मम] मित्रं स्मरति"]
+      hints: [{hi: "संस्कृत में बिना अंत का शब्द वाक्य में नहीं रह सकता।", en: "No word stands in a Sanskrit sentence without an ending."}]
+      skills: [case.2.s, "word:smf.v1"]
+  - kind: exercise
+    exercise:
+      id: A06-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। क्रम से धोखा मत खाइए।", en: "Write the meaning. Do not be misled by the order."}
+      show: "बालिकां बालकः पश्यति।"
+      answers: ["hi:लड़का लड़की को देखता है", "hi:लड़का लड़की को देख रहा है", "en:The boy sees the girl", "en:The boy is looking at the girl"]
+      hints: [{hi: "**-ः** किस पर है और **-म्** किस पर?", en: "Which word has **-ः**, and which has **-म्**?"}]
+      skills: [case.2.s, case.1.s]
+  - kind: exercise
+    exercise:
+      id: A06-9
+      kind: to_sanskrit
+      prompt: {hi: "तुम क्या पढ़ रहे हो? मैं पत्र पढ़ रहा/रही हूँ।", en: "What are you reading? I am reading a letter."}
+      answers: ["[त्वं] किं पठसि। [अहं] पत्रं पठामि"]
+      hints: [{hi: "\"क्या\" भी यहाँ कर्म है। वह नपुंसक है, इसलिए रूप वही रहता है।", en: "\"What\" is an object here too. It is neuter, so it keeps its form."}]
+      skills: [case.2.s, tense.lat.2.s]
+  - kind: exercise
+    exercise:
+      id: A06-10
+      kind: to_sanskrit
+      prompt: {hi: "सीता आज गीत नहीं गाती।", en: "Sita does not sing a song today."}
+      answers: ["अद्य सीता गीतं न_गायति", "सीता अद्य गीतं न_गायति"]
+      hints: [{hi: "\"गीत\" नपुंसक है। **न** कहाँ बैठेगा?", en: "The word for song is neuter. Where does **न** go?"}]
+      skills: [case.2.s, syntax.negation, "word:gE.v1"]
+  - kind: write
+    text:
+      hi: "आज का कोई एक समय चुनिए: सुबह, दोपहर या अभी।"
+      en: "Choose one moment of today: morning, noon or now."
+    exercise:
+      id: A06-11
+      kind: free_write
+      prompt: {hi: "उस समय आप क्या खाते, पीते, पढ़ते या देखते हैं? तीन सच्चे वाक्य लिखिए, हर एक में कर्म हो।", en: "What do you eat, drink, read or see then? Write three true sentences, each with an object."}
+      skills: [case.2.s, write.day]

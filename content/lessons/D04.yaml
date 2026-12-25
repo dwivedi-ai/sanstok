@@ -1,0 +1,217 @@
+id: D04
+steps:
+  - kind: explain
+    text:
+      hi: |
+        “पढ़ता है” काम बताता है; “पढ़ना” और “पढ़ाई” उसी काम का नाम हैं; “पढ़ने वाला” उस काम को करने वाला है। संस्कृत तीनों एक ही धातु से बनाती है।
+
+        ### काम का नाम
+
+        | ढंग | उदाहरण | लिंग |
+        |---|---|---|
+        | **-अनम्** | **गमनम्** (जाना), **पठनम्** (पढ़ना), **लेखनम्** (लिखना), **श्रवणम्** (सुनना) | नपुंसक |
+        | **-तिः** | **गतिः** (चाल, दशा), **स्मृतिः** (याद) | स्त्रीलिंग |
+        | **-अः** | **पाकः** (पकना, पकाना), **त्यागः** (त्याग) | पुल्लिंग |
+        | **-ना** | **रचना** (रचना) | स्त्रीलिंग |
+
+        **-अनम्** लगभग हर धातु से बन जाता है। इ, उ, ऋ वाली धातु का स्वर बढ़ता है: **लिखति** से **लेखनम्**। बाकी ढंग हर धातु से नहीं चलते, इसलिए उन्हें कोश से लीजिए।
+      en: |
+        “Reads” tells the action, “reading” is its name, and “reader” is the one who does it. Sanskrit makes all three from one root.
+
+        ### The name of the action
+
+        | Pattern | Examples | Gender |
+        |---|---|---|
+        | **-अनम्** | **गमनम्** (going), **पठनम्** (reading), **लेखनम्** (writing), **श्रवणम्** (hearing) | neuter |
+        | **-तिः** | **गतिः** (pace, way, state), **स्मृतिः** (memory) | feminine |
+        | **-अः** | **पाकः** (cooking), **त्यागः** (giving up) | masculine |
+        | **-ना** | **रचना** (composing, composition) | feminine |
+
+        **-अनम्** can be made from almost any root. A root with i, u or ṛ strengthens its vowel: **लिखति** gives **लेखनम्**. The other patterns do not work for every root, so take those words from the dictionary.
+  - kind: explain
+    text:
+      hi: |
+        ### काम करने वाला
+
+        | ढंग | पुरुष | स्त्री |
+        |---|---|---|
+        | **-ता** | **कर्ता** (करने वाला), **वक्ता** (बोलने वाला), **श्रोता** (सुनने वाला) | **कर्त्री**, **वक्त्री**, **श्रोत्री** |
+        | **-अकः** | **पालकः** (पालने वाला), **पाठकः** (पढ़ने वाला) | **पालिका**, **पाठिका** |
+        | **-ई** | **त्यागी** (त्याग करने वाला) | **त्यागिनी** |
+
+        **वक्ता** के रूप **पिता** जैसे हैं, एक बड़े अंतर के साथ: यहाँ आ लंबा रहता है।
+
+        | | पिता | वक्ता |
+        |---|---|---|
+        | कर्म, एक | **पितरम्** | **वक्तारम्** |
+        | कर्ता, बहुत | **पितरः** | **वक्तारः** |
+        | कर्म, बहुत | **पितॄन्** | **वक्तॄन्** |
+
+        ### किसका?
+
+        इन संज्ञाओं के साथ कर्म षष्ठी में आता है, जैसे हिन्दी में “का, के, की”:
+
+        - **पुस्तकस्य पठनम्** = पुस्तक का पढ़ना
+        - **सत्यस्य वक्ता** = सच का बोलने वाला
+        - **पुत्रस्य आगमनम्** = बेटे का आना। यहाँ षष्ठी करने वाले की है।
+
+        पर **-तुम्**, **-त्वा** और क्रिया के साथ कर्म द्वितीया में ही रहता है: **पुस्तकं पठितुम्**, **पुस्तकं पठित्वा**।
+      en: |
+        ### The one who does it
+
+        | Pattern | Man | Woman |
+        |---|---|---|
+        | **-ता** | **कर्ता** (doer, maker), **वक्ता** (speaker), **श्रोता** (listener) | **कर्त्री**, **वक्त्री**, **श्रोत्री** |
+        | **-अकः** | **पालकः** (keeper, guardian), **पाठकः** (reader) | **पालिका**, **पाठिका** |
+        | **-ई** | **त्यागी** (one who gives up) | **त्यागिनी** |
+
+        **वक्ता** is declined like **पिता**, with one big difference: here the ā stays long.
+
+        | | father | speaker |
+        |---|---|---|
+        | object, one | **पितरम्** | **वक्तारम्** |
+        | doer, many | **पितरः** | **वक्तारः** |
+        | object, many | **पितॄन्** | **वक्तॄन्** |
+
+        ### Of what?
+
+        With these nouns the object stands in the genitive, as English says “of”:
+
+        - **पुस्तकस्य पठनम्** = the reading of the book
+        - **सत्यस्य वक्ता** = a speaker of truth
+        - **पुत्रस्य आगमनम्** = the son's coming. Here the genitive is the doer.
+
+        But with **-तुम्**, **-त्वा** and the verb itself the object stays in the accusative: **पुस्तकं पठितुम्**, **पुस्तकं पठित्वा**.
+  - kind: read
+    text:
+      hi: |
+        विदुर राजा धृतराष्ट्र से कहते हैं। (**पथ्यम्** = हितकर, **दुर्लभः** = मुश्किल से मिलने वाला, **तु** = लेकिन)
+
+        देखिए कि दो विशेषण बिना संज्ञा के षष्ठी में हैं, और एक ही शब्द **दुर्लभः** दोनों व्यक्तियों पर बैठता है।
+      en: |
+        Vidura speaks to King Dhṛtarāṣṭra. (**पथ्यम्** = wholesome, **दुर्लभः** = hard to find, **तु** = but)
+
+        Notice the two adjectives in the genitive with no noun, and how the single word **दुर्लभः** serves both persons.
+    example:
+      text: "अप्रियस्य तु पथ्यस्य वक्ता श्रोता च दुर्लभः।"
+      meaning: {hi: "जो बात अप्रिय है पर हितकर है, उसका कहने वाला भी दुर्लभ है और सुनने वाला भी।", en: "For a word that is unwelcome but wholesome, a speaker is hard to find, and so is a listener."}
+      source: {id: dcs, where: "Mahābhārata 5.37.14"}
+  - {kind: rule, rule: "2.3.65"}
+  - kind: exercise
+    exercise:
+      id: D04-1
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match each word with its meaning."}
+      options: ["**गमनम्**|जाना · going", "**गतिः**|चाल, दशा · pace, state", "**वक्ता**|बोलने वाला · speaker", "**श्रोता**|सुनने वाला · listener", "**पालकः**|पालने वाला · guardian"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**-अनम्** काम का नाम है, **-ता** करने वाला।", en: "**-अनम्** names an action, **-ता** a doer."}]
+      skills: [krt.nouns, "word:vaktf.n", "word:Srotf.n"]
+  - kind: exercise
+    exercise:
+      id: D04-2
+      kind: type_form
+      prompt: {hi: "काम का नाम बनाइए: “सोचना, चिंतन”।", en: "Make the name of the action: “thinking”."}
+      show: "चिन्तयति"
+      answers: ["चिन्तनम्"]
+      hints: [{hi: "बीच का **-अय-** हटाइए, फिर नपुंसक वाला ढंग लगाइए।", en: "Drop the **-अय-** in the middle, then use the neuter pattern."}]
+      skills: [krt.nouns]
+  - kind: exercise
+    exercise:
+      id: D04-3
+      kind: type_form
+      prompt: {hi: "“बहुत-से सुनने वाले” (कर्ता) लिखिए।", en: "Write “listeners” (as the doers)."}
+      show: "श्रोता"
+      answers: ["श्रोतारः"]
+      hints: [{hi: "**पितरः** जैसा, पर बीच का स्वर लंबा।", en: "Like **पितरः**, but the vowel in the middle is long."}]
+      skills: [krt.nouns, stem.f]
+  - kind: exercise
+    exercise:
+      id: D04-4
+      kind: choose
+      prompt: {hi: "“पत्र का लिखना” कौन-सा है?", en: "Which one is “the writing of a letter”?"}
+      options: ["**पत्रं लेखितुम्**", "**पत्रस्य लेखनम्**", "**पत्रेण लेखनम्**"]
+      answers: ["1"]
+      hints: [{hi: "काम के नाम के साथ “का” वाली विभक्ति।", en: "With the name of an action, use the case that says “of”."}]
+      explain: {hi: "**पत्रं लेखितुम्** भी शुद्ध है, पर उसका अर्थ है “पत्र लिखने के लिए”।", en: "**पत्रं लेखितुम्** is correct too, but it means “in order to write a letter”."}
+      skills: [case.6.objective]
+  - kind: exercise
+    exercise:
+      id: D04-5
+      kind: fill
+      prompt: {hi: "सच बोलने वाले से सब डरते हैं। (एक व्यक्ति)", en: "Everyone fears one who speaks the truth."}
+      show: "सत्यस्य ___ सर्वे बिभ्यति।"
+      answers: ["वक्तुः"]
+      hints: [{hi: "जिससे डरें, वह पंचमी में। **पिता** की पंचमी याद कीजिए।", en: "The one who is feared stands in the ablative. Recall the ablative of **पिता**."}]
+      skills: [stem.f, case.6.objective, case.5.s]
+  - kind: exercise
+    exercise:
+      id: D04-6
+      kind: fix
+      prompt: {hi: "एक रूप गलत है। सुधारिए: कवि श्रोताओं को देखता है।", en: "One form is wrong. Repair: The poet looks at the listeners."}
+      show: "कविः श्रोतारान् पश्यति।"
+      answers: ["कविः श्रोतॄन् (पश्यति/अवलोकयति)"]
+      hints: [{hi: "कर्म, बहुत। **पिता** की तालिका का आखिरी खाना देखिए।", en: "The object, many. Look at the last row of the table with **पिता**."}]
+      skills: [stem.f, case.2.p]
+  - kind: exercise
+    exercise:
+      id: D04-7
+      kind: fix
+      prompt: {hi: "यहाँ काम के नाम के साथ विभक्ति गलत है। सुधारिए: ग्रंथ पढ़ने से ज्ञान मिलता है। (**ग्रन्थः** = पुस्तक, ग्रंथ)", en: "The case beside the action noun is wrong. Repair: Knowledge comes from reading a book. (**ग्रन्थः** = a book)"}
+      show: "ग्रन्थं पठनेन ज्ञानं भवति।"
+      answers: ["ग्रन्थस्य_पठनेन ज्ञानं (भवति/लभ्यते/जायते)", "ग्रन्थानां_पठनेन ज्ञानं (भवति/लभ्यते/जायते)", "ग्रन्थं_पठित्वा ज्ञानं लभ्यते"]
+      hints: [{hi: "“ग्रंथ को पढ़ने से” नहीं, “ग्रंथ के पढ़ने से”।", en: "Not “reading a book” but “the reading of a book”."}]
+      skills: [case.6.objective, krt.nouns]
+  - kind: exercise
+    exercise:
+      id: D04-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: माता का त्याग पुत्रों की शक्ति बन गया।", en: "Build the sentence: The mother's sacrifice became the strength of her sons."}
+      options: ["अभवत्", "पुत्राणां", "मातुः", "शक्तिः", "त्यागः"]
+      answers: ["मातुः_त्यागः पुत्राणां_शक्तिः अभवत्"]
+      hints: [{hi: "दो जोड़ियाँ हैं: किसका क्या, किनकी क्या।", en: "There are two pairs: whose what, and whose what."}]
+      skills: [case.6.objective, "word:tyAga.n"]
+  - kind: exercise
+    exercise:
+      id: D04-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "बहवः वक्तारः सन्ति। श्रोता तु दुर्लभः।"
+      answers: ["hi:बोलने वाले बहुत हैं, पर सुनने वाला मुश्किल से मिलता है", "hi:वक्ता बहुत हैं। लेकिन श्रोता दुर्लभ है।", "en:There are many speakers, but a listener is hard to find", "en:Speakers are many. A listener, however, is rare."]
+      hints: [{hi: "**तु** पहले वाक्य की उलटी बात लाता है।", en: "**तु** brings the opposite of the first sentence."}]
+      skills: [krt.nouns, stem.f]
+  - kind: exercise
+    exercise:
+      id: D04-10
+      kind: to_sanskrit
+      prompt: {hi: "पुत्र के आने से माता प्रसन्न हुई। (**अमोदत** = प्रसन्न हुई)", en: "The mother was glad at her son's coming. (**अमोदत** = was glad)"}
+      answers: ["पुत्रस्य_आगमनेन (माता/जननी) (अमोदत/मुदिता)", "पुत्रस्य_आगमनात् (माता/जननी) (अमोदत/मुदिता)", "पुत्रे_आगते (माता/जननी) (अमोदत/मुदिता)"]
+      hints: [{hi: "“आना” का नाम **गमनम्** में उपसर्ग लगाकर बनता है। कारण तृतीया में।", en: "The word for “coming” is **गमनम्** with a prefix. The cause stands in the instrumental."}]
+      explain: {hi: "**पुत्रे आगते** भी शुद्ध है: यह पाठ C16 वाला ढंग है।", en: "**पुत्रे आगते** is right as well; you know it from lesson C16."}
+      skills: [krt.nouns, case.6.objective, case.3.s]
+  - kind: exercise
+    exercise:
+      id: D04-11
+      kind: to_sanskrit
+      prompt: {hi: "अपनी भाषा का पालक कौन है?", en: "Who is the guardian of our own language?"}
+      answers: ["कः (स्वभाषायाः/निजभाषायाः) पालकः [अस्ति]", "कः (अस्माकं_भाषायाः/निजायाः_भाषायाः/स्वस्याः_भाषायाः/आत्मनः_भाषायाः) पालकः [अस्ति]"]
+      hints: [{hi: "“किसका पालक?” भाषा षष्ठी में।", en: "Guardian of what? The language stands in the genitive."}]
+      skills: [case.6.objective, "word:pAlaka.n", pron.kim]
+  - kind: write
+    text:
+      hi: |
+        किसी एक व्यक्ति का चित्र उसके कामों से बनाइए। नाम आखिर में आए, या आए ही नहीं। वह किसका कर्ता है? किस बात का वक्ता, किसका श्रोता, किसका पालक? उसका कौन-सा त्याग आपको याद है?
+
+        फिर एक बार और पढ़िए:
+        - हर “करने वाले” के साथ षष्ठी है?
+        - दो जगह चुनिए जहाँ संज्ञा की जगह सीधी क्रिया अधिक जीवित लगेगी, और बदल दीजिए। ये संज्ञाएँ अच्छी सेवक हैं, पर हर वाक्य इन्हीं से भरा हो तो लेख दफ़्तर का कागज़ लगने लगता है।
+      en: |
+        Draw one person through what they do. Let the name come last, or not at all. What are they the maker of? What do they speak for, whom do they listen to, whom do they look after? Which thing that they gave up do you remember?
+
+        Then read it once more:
+        - Does every “doer” have its genitive?
+        - Choose two places where a plain verb would be more alive than the noun, and change them. These nouns are good servants, but a page full of them begins to sound like an office file.
+    exercise:
+      id: D04-12
+      kind: free_write
+      prompt: {hi: "छह से आठ वाक्यों में एक व्यक्ति का चित्र, कम-से-कम तीन “करने वाले” शब्दों और दो “काम के नाम” के साथ।", en: "A portrait in six to eight sentences, with at least three doer words and two action nouns."}
+      skills: [krt.nouns, case.6.objective]

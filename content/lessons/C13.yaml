@@ -1,0 +1,225 @@
+id: C13
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "कर्तव्य", "दर्शनीय", "स्मरणीय", "पूज्य", "पेय": ये सब आप बोलते हैं। ये संस्कृत के बने-बनाए रूप हैं, और तीनों का अर्थ एक है: जो किया जाना चाहिए, या किए जाने योग्य है।
+
+        | धातु | **-तव्य** | **-अनीय** | **-य** |
+        |---|---|---|---|
+        | कृ | **कर्तव्यम्** | **करणीयम्** | **कार्यम्** |
+        | श्रु | **श्रोतव्यम्** | **श्रवणीयम्** | **श्रव्यम्** |
+        | दृश् | **द्रष्टव्यम्** | **दर्शनीयम्** | **दृश्यम्** |
+        | पा | **पातव्यम्** | **पानीयम्** | **पेयम्** |
+        | दा | **दातव्यम्** | **दानीयम्** | **देयम्** |
+        | पठ् | **पठितव्यम्** | **पठनीयम्** | **पाठ्यम्** |
+
+        **-तव्य** बनाना सबसे सरल है: "जाने के लिए" वाला रूप लीजिए और **-तुम्** की जगह **-तव्यम्** रखिए। **गन्तुम्** से **गन्तव्यम्**।
+
+        - **वक्तुम्** = बोलने के लिए, **वक्तव्यम्** = बोलना चाहिए
+        - **भवितुम्** = होने के लिए, **भवितव्यम्** = होना चाहिए
+        - **खादितुम्** = खाने के लिए, **खादितव्यम्** = खाना चाहिए
+
+        वाक्य कर्मवाच्य जैसा बनता है। करने वाला तृतीया में, रूप चीज़ से मिलता है:
+
+        - **मया पत्रं लेखितव्यम्** = मुझे पत्र लिखना है
+        - **मया कथा पठितव्या** = मुझे कहानी पढ़नी है
+        - **मया नियमाः स्मर्तव्याः** = मुझे नियम याद रखने हैं
+        - **मया गन्तव्यम्** = मुझे जाना है (कोई चीज़ नहीं, इसलिए नपुंसक एकवचन)
+
+        हिन्दी का "मुझे" यहाँ फिर धोखा देता है: ~~अहं गन्तव्यः~~ नहीं, ~~मह्यं गन्तव्यम्~~ भी नहीं; **मया गन्तव्यम्**।
+      en: |
+        Hindi uses “कर्तव्य”, “दर्शनीय”, “स्मरणीय”, “पूज्य” and “पेय” every day. They are ready-made Sanskrit forms, and all say the same kind of thing: something that must be done, or is worth doing.
+
+        | Root | **-तव्य** | **-अनीय** | **-य** |
+        |---|---|---|---|
+        | kṛ, do | **कर्तव्यम्** | **करणीयम्** | **कार्यम्** |
+        | śru, hear | **श्रोतव्यम्** | **श्रवणीयम्** | **श्रव्यम्** |
+        | dṛś, see | **द्रष्टव्यम्** | **दर्शनीयम्** | **दृश्यम्** |
+        | pā, drink | **पातव्यम्** | **पानीयम्** | **पेयम्** |
+        | dā, give | **दातव्यम्** | **दानीयम्** | **देयम्** |
+        | paṭh, read | **पठितव्यम्** | **पठनीयम्** | **पाठ्यम्** |
+
+        **-तव्य** is the easiest to make: take the "in order to" form and put **-तव्यम्** in place of **-तुम्**. **गन्तुम्** gives **गन्तव्यम्**.
+
+        - **वक्तुम्** = to say, **वक्तव्यम्** = must be said
+        - **भवितुम्** = to be, **भवितव्यम्** = must be
+        - **खादितुम्** = to eat, **खादितव्यम्** = must be eaten
+
+        The sentence is built like a passive. The doer takes the instrumental, and the form agrees with the thing:
+
+        - **मया पत्रं लेखितव्यम्** = I must write a letter
+        - **मया कथा पठितव्या** = I must read a story
+        - **मया नियमाः स्मर्तव्याः** = I must remember the rules
+        - **मया गन्तव्यम्** = I must go (there is no thing, so neuter singular)
+
+        Hindi says "to me it is to go", and that misleads: not ~~अहं गन्तव्यः~~, nor ~~मह्यं गन्तव्यम्~~, but **मया गन्तव्यम्**.
+  - kind: explain
+    text:
+      hi: |
+        ### **भवितव्यम्** और उसका साथी
+        "तुम्हें सुखी होना चाहिए": यहाँ "सुखी" भी तृतीया में चला जाता है, क्योंकि वह करने वाले की ही बात है।
+
+        **त्वया सुखिना भवितव्यम्** = तुम्हें सुखी होना चाहिए
+
+        ### तीन में से कौन-सा?
+        अर्थ लगभग एक है। **-तव्य** में "करना ही है" का बल अधिक सुनाई देता है; **-अनीय** और **-य** प्रायः "योग्य" के अर्थ में विशेषण बन जाते हैं: **दर्शनीयं नगरम्** = देखने योग्य शहर। दो पाठ पहले की **पठेत्** वाली सलाह इनसे थोड़ी नरम है।
+
+        ### शब्द
+        - **कर्तव्यम्** = कर्तव्य (संज्ञा भी)
+        - **स्मरणीयः** = याद रखने योग्य, **दर्शनीयः** = देखने योग्य
+        - **पूज्यः** = पूजा या सम्मान के योग्य, **ध्येयः** = ध्यान करने योग्य; **ध्येयम्** = लक्ष्य
+        - **नियमः** = नियम
+        - **अभिलक्षयति** = ध्यान से देखता है, पहचान लेता है
+      en: |
+        ### **भवितव्यम्** and its companion
+        "You must be happy": here "happy" goes into the instrumental as well, for it describes the doer.
+
+        **त्वया सुखिना भवितव्यम्** = you must be happy
+
+        ### Which of the three?
+        They mean nearly the same. In **-तव्य** one hears more of "it has to be done"; **-अनीय** and **-य** often become adjectives meaning "worth it": **दर्शनीयं नगरम्** = a city worth seeing. The advice with **पठेत्**, from an earlier lesson, is a little softer than all these.
+
+        ### Words
+        - **कर्तव्यम्** = duty (a noun as well)
+        - **स्मरणीयः** = worth remembering, **दर्शनीयः** = worth seeing
+        - **पूज्यः** = worthy of worship or respect, **ध्येयः** = to be meditated on; **ध्येयम्** = aim, goal
+        - **नियमः** = rule
+        - **अभिलक्षयति** = observes, notices
+  - kind: read
+    text:
+      hi: |
+        चूहे ने कौए से कहा था। रूप **स्नेहः** से मिला है। (**चपलेन** = चंचल के, **सर्वथा** = हर तरह से)
+      en: |
+        A mouse says this to a crow. The form agrees with **स्नेहः**. (**चपलेन** = with a fickle one, **सर्वथा** = in every way)
+    example:
+      text: "चपलेन सह स्नेहः सर्वथा न कर्तव्यः।"
+      meaning: {hi: "चंचल व्यक्ति से स्नेह कभी नहीं करना चाहिए।", en: "One should never grow fond of a fickle person."}
+      source: {id: dcs, where: "Hitopadeśa 1 (DCS: Hitop, 1, 88.2)"}
+  - kind: read
+    text:
+      hi: |
+        एक सुंदर आशीर्वाद। **त्वया** और **सुखिना** एक ही विभक्ति में हैं। (**तेन** = इसलिए, **यावज्जीवम्** = जीवन भर)
+      en: |
+        A lovely blessing. **त्वया** and **सुखिना** stand in the same case. (**तेन** = therefore, **यावज्जीवम्** = as long as life lasts)
+    example:
+      text: "तेन त्वया यावज्जीवं सुखिना भवितव्यम्।"
+      meaning: {hi: "इसलिए तुम्हें जीवन भर सुखी रहना है।", en: "So you are to be happy as long as you live."}
+      source: {id: dcs, where: "Hitopadeśa 3 (DCS: Hitop, 3, 108.7)"}
+  - kind: exercise
+    exercise:
+      id: C13-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**पेयम्**|पीने योग्य · to be drunk", "**देयम्**|देने योग्य · to be given", "**श्रोतव्यम्**|सुनने योग्य · to be heard", "**स्मरणीयम्**|याद रखने योग्य · to be remembered", "**दर्शनीयम्**|देखने योग्य · worth seeing", "**पूज्यः**|सम्मान योग्य · worthy of respect"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "इनमें से कई शब्द आप हिन्दी में बोलते हैं।", en: "Look for the roots you know: drink, give, hear, remember, see."}]
+      skills: [krt.tavya, krt.aniya, krt.ya-gerundive]
+  - kind: exercise
+    exercise:
+      id: C13-2
+      kind: type_form
+      prompt: {hi: "\"जाना चाहिए, जाना है\" लिखिए।", en: "Write \"must go\"."}
+      show: "गन्तुम्"
+      answers: ["(गन्तव्यम्/गमनीयम्)"]
+      hints: [{hi: "**-तुम्** हटाइए, दूसरा अंत लगाइए।", en: "Take **-तुम्** away and put the other ending in its place."}]
+      skills: [krt.tavya, krt.tum]
+  - kind: exercise
+    exercise:
+      id: C13-3
+      kind: type_form
+      prompt: {hi: "\"कहना चाहिए, कहने योग्य\" लिखिए।", en: "Write \"must be said\"."}
+      show: "वक्तुम्"
+      answers: ["(वक्तव्यम्/वचनीयम्/वाच्यम्)"]
+      hints: [{hi: "वही अदला-बदली जो **गन्तुम्** के साथ हुई।", en: "The same exchange as with **गन्तुम्**."}]
+      skills: [krt.tavya, "word:vac.v2"]
+  - kind: exercise
+    exercise:
+      id: C13-4
+      kind: choose
+      prompt: {hi: "\"मुझे घर जाना है।\"", en: "\"I must go home.\""}
+      options: ["**अहं गृहं गन्तव्यः**", "**मह्यं गृहं गन्तव्यम्**", "**मया गृहं गन्तव्यम्**"]
+      answers: ["2"]
+      hints: [{hi: "\"मुझे\" के पीछे जाने वाला छिपा है। **मया सुप्यते** में वह किस रूप में था?", en: "Who will do the going? In which form did that person stand in **मया सुप्यते**?"}]
+      skills: [krt.tavya, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: C13-5
+      kind: fill
+      prompt: {hi: "तुम्हें यह कहानी सुननी चाहिए।", en: "You must hear this story."}
+      show: "त्वया इयं कथा ___।"
+      answers: ["(श्रोतव्या/श्रवणीया/श्रव्या)"]
+      hints: [{hi: "कहानी स्त्रीलिंग है।", en: "The story is feminine."}]
+      skills: [krt.tavya, agree.adj, "word:Sru.v1"]
+  - kind: exercise
+    exercise:
+      id: C13-6
+      kind: fill
+      prompt: {hi: "राजा को बलवान होना चाहिए।", en: "A king must be strong."}
+      show: "नृपेण बलवता ___।"
+      answers: ["(भवितव्यम्/भाव्यम्)"]
+      hints: [{hi: "\"होना\" वाली धातु से वही रूप।", en: "The same form, from the root that means \"to be\"."}]
+      skills: [krt.tavya, "word:BU.v1"]
+  - kind: exercise
+    exercise:
+      id: C13-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: अतिथि सबके लिए पूज्य है।", en: "Build the sentence: A guest is to be honoured by all."}
+      options: ["पूज्यः", "सर्वैः", "अस्ति", "अतिथिः"]
+      answers: ["अतिथिः सर्वैः पूज्यः अस्ति"]
+      hints: [{hi: "\"सबके लिए\" यहाँ \"सब के द्वारा\" है।", en: "Who honours? They stand in the instrumental."}]
+      skills: [krt.ya-gerundive, "word:atiTi.n", pron.sarva]
+  - kind: exercise
+    exercise:
+      id: C13-8
+      kind: fix
+      prompt: {hi: "\"मुझे\" ने कर्ता और क्रिया दोनों बिगाड़ दिए। सुधारिए: मुझे भोजन खाना है।", en: "Both the doer and the form are wrong. Repair: I must eat the meal."}
+      show: "अहं भोजनं खादितव्यः।"
+      answers: ["मया भोजनं (खादितव्यम्/खादनीयम्/भोक्तव्यम्) [अस्ति]"]
+      hints: [{hi: "करने वाला तृतीया में; रूप खाने वाले से नहीं, खाने से मिलेगा।", en: "The doer goes into the instrumental; the form agrees with the food, not with the eater."}]
+      skills: [krt.tavya, hindi.ko]
+  - kind: exercise
+    exercise:
+      id: C13-9
+      kind: fix
+      prompt: {hi: "रूप चीज़ से नहीं मिलता। सुधारिए: सबको नियम याद रखने चाहिए।", en: "The form does not agree with the thing. Repair: Everyone must remember the rules."}
+      show: "सर्वैः नियमाः स्मरणीयम्।"
+      answers: ["सर्वैः नियमाः (स्मरणीयाः/स्मर्तव्याः) [सन्ति]"]
+      hints: [{hi: "नियम पुल्लिंग हैं और बहुत हैं।", en: "The rules are masculine, and there are many of them."}]
+      skills: [krt.aniya, agree.adj, "word:niyama.n"]
+  - kind: exercise
+    exercise:
+      id: C13-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "स्वस्य दोषाः द्रष्टव्याः, परेषां दोषाः न वक्तव्याः।"
+      answers: ["hi:अपने दोष देखने चाहिए, दूसरों के दोष नहीं कहने चाहिए", "hi:अपनी बुराइयाँ देखनी चाहिए, औरों की बुराइयाँ नहीं बतानी चाहिए", "en:One should see one's own faults and not speak of the faults of others", "en:One must look at one's own faults, not talk about other people's faults"]
+      hints: [{hi: "करने वाला बताया नहीं गया, इसलिए बात सबके लिए है।", en: "No doer is named, so it holds for everyone."}]
+      skills: [krt.tavya, "word:sva.pron", "word:para.pron"]
+  - kind: exercise
+    exercise:
+      id: C13-11
+      kind: to_sanskrit
+      prompt: {hi: "आपको (पुरुष) यह पत्र कल लिखना है।", en: "You (a man, politely) must write this letter tomorrow."}
+      answers: ["भवता (इदं/एतत्) पत्रं श्वः (लेखितव्यम्/लेखनीयम्)", "भवता श्वः (इदं/एतत्) पत्रं (लेखितव्यम्/लेखनीयम्)"]
+      hints: [{hi: "\"आपको\" के लिए तृतीया, और रूप पत्र से मिलेगा।", en: "The instrumental for \"you\", and the form agrees with the letter."}]
+      skills: [krt.tavya, use.bhavat, "word:Svas.ind"]
+  - kind: exercise
+    exercise:
+      id: C13-12
+      kind: to_sanskrit
+      prompt: {hi: "अब मुझे क्या करना चाहिए?", en: "What should I do now?"}
+      answers: ["(अधुना/इदानीं) मया किं (कर्तव्यम्/करणीयम्/कार्यम्) [अस्ति]", "(अधुना/इदानीम्) अहं किं कुर्याम्"]
+      hints: [{hi: "\"क्या\" नपुंसक है, रूप उसी से मिलेगा।", en: "\"What\" is neuter, and the form agrees with it."}]
+      skills: [krt.tavya, "word:kartavya.n"]
+  - kind: write
+    text:
+      hi: |
+        दो सूचियाँ मन में बनाइए। एक: इस सप्ताह आपको क्या-क्या करना है। दूसरी: आपके शहर या गाँव में क्या देखने योग्य है, और कौन-सी बात याद रखने योग्य है।
+      en: |
+        Make two lists in your mind. One: what you have to do this week. The other: what is worth seeing in your town or village, and what is worth remembering.
+    exercise:
+      id: C13-13
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए: तीन \"मुझे करना है\" वाले, तीन \"योग्य है\" वाले।", en: "Write six sentences: three of \"I must\", three of \"worth seeing\" or \"worth remembering\"."}
+      skills: [krt.tavya, krt.aniya, krt.ya-gerundive]

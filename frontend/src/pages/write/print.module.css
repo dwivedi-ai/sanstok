@@ -1,0 +1,8 @@
+.sheet { display: none; }
+@media print {
+  .sheet { display: block; color: #000; background: #fff; font: 400 15pt/28pt var(--sanskrit); }
+  .sheet h1 { margin-bottom: 14pt; font: 700 24pt/40pt var(--sanskrit); }
+  .line { break-inside: avoid; }
+  .line [lang="sa-Latn"] { margin-bottom: 6pt; font-size: 11pt; line-height: 16pt; }
+  :global(body:has([data-print]) > *:not([data-print])) { display: none !important; }
+}

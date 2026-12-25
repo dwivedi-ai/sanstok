@@ -1,0 +1,178 @@
+id: B14
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **बुद्धिः** = बुद्धि, **शान्तिः** = शांति, **शक्तिः** = शक्ति: इ वाले ये शब्द संस्कृत में भी स्त्रीलिंग हैं। यहाँ हिन्दी का लिंग साथ देता है।
+
+        | हिन्दी | **अग्निः** (पुल्लिंग) | **बुद्धिः** (स्त्रीलिंग) |
+        |---|---|---|
+        | कर्ता | **अग्निः** | **बुद्धिः** |
+        | को (कर्म) | **अग्निम्** | **बुद्धिम्** |
+        | से, के साथ, ने | **अग्निना** | **बुद्ध्या** |
+        | के लिए | **अग्नये** | **बुद्धये**, **बुद्ध्यै** |
+        | से (अलग), का | **अग्नेः** | **बुद्धेः**, **बुद्ध्याः** |
+        | में | **अग्नौ** | **बुद्धौ**, **बुद्ध्याम्** |
+
+        सबसे ज़रूरी पंक्ति तीसरी है: **बुद्ध्या**, **-ना** नहीं। ~~बुद्धिना~~ हिन्दी वालों की सबसे आम भूलों में है।
+
+        जहाँ दो रूप हैं, दोनों सही हैं: एक **अग्निः** की ओर से आया है, एक **नदी** की ओर से। अब समझ में आया कि **रात्रौ** कहाँ से आया: **रात्रिः** = रात, और उसका "में"। **रात्र्याम्** भी चलता है।
+      en: |
+        **बुद्धिः** = intellect, **शान्तिः** = peace, **शक्तिः** = power: these words in i are feminine, in Sanskrit as in Hindi.
+
+        | Meaning | **अग्निः** (masculine) | **बुद्धिः** (feminine) |
+        |---|---|---|
+        | subject | **अग्निः** | **बुद्धिः** |
+        | object | **अग्निम्** | **बुद्धिम्** |
+        | by, with | **अग्निना** | **बुद्ध्या** |
+        | for | **अग्नये** | **बुद्धये**, **बुद्ध्यै** |
+        | from, of | **अग्नेः** | **बुद्धेः**, **बुद्ध्याः** |
+        | in | **अग्नौ** | **बुद्धौ**, **बुद्ध्याम्** |
+
+        The row that matters most is the third: **बुद्ध्या**, without **-ना**. ~~बुद्धिना~~ is one of the commonest mistakes.
+
+        Where there are two forms, both are right: one comes from the side of **अग्निः**, the other from that of **नदी**. Now you see where **रात्रौ** comes from: **रात्रिः** = night, in its "in" form. **रात्र्याम्** is possible too.
+  - kind: explain
+    text:
+      hi: |
+        ### बहुवचन
+        केवल कर्म का रूप अलग है:
+
+        | हिन्दी | **बुद्धिः** |
+        |---|---|
+        | कर्ता | **बुद्धयः** |
+        | को (कर्म) | **बुद्धीः** |
+        | से, के साथ | **बुद्धिभिः** |
+        | के लिए, से | **बुद्धिभ्यः** |
+        | का | **बुद्धीनाम्** |
+        | में | **बुद्धिषु** |
+
+        ### शब्द
+
+        - **भूमिः** = भूमि, ज़मीन, **स्मृतिः** = याद, स्मृति, **प्रीतिः** = प्रेम
+        - **भक्तिः** = भक्ति, **वृष्टिः** = वर्षा, बारिश
+        - **बाल्यम्** = बचपन, **बाल्यस्य** = बचपन का
+        - **धेनुः** = गाय। यह उ वाला स्त्रीलिंग है और **बुद्धिः** की तरह चलता है: **धेन्वा** = गाय से, **धेनोः** = गाय का।
+
+        "ति" पर समाप्त होने वाले भाव के शब्द प्रायः स्त्रीलिंग होते हैं: शांति, भक्ति, प्रीति, स्मृति।
+      en: |
+        ### The plural
+        Only the object form is different:
+
+        | Meaning | **बुद्धिः** |
+        |---|---|
+        | subject | **बुद्धयः** |
+        | object | **बुद्धीः** |
+        | by, with | **बुद्धिभिः** |
+        | for, from | **बुद्धिभ्यः** |
+        | of | **बुद्धीनाम्** |
+        | in | **बुद्धिषु** |
+
+        ### Words
+
+        - **भूमिः** = ground, land, **स्मृतिः** = memory, **प्रीतिः** = affection, love
+        - **भक्तिः** = devotion, **वृष्टिः** = rain
+        - **बाल्यम्** = childhood, **बाल्यस्य** = of childhood
+        - **धेनुः** = cow. This is a feminine in u and goes like **बुद्धिः**: **धेन्वा** = by the cow, **धेनोः** = of the cow.
+
+        Words for ideas that end in -ti are nearly always feminine: śānti, bhakti, prīti, smṛti.
+  - {kind: example, example: {text: "सः बुद्ध्या कार्यं करोति, न शक्त्या।", meaning: {hi: "वह बुद्धि से काम करता है, बल से नहीं।", en: "He works with his wits, not with force."}, composed: true}}
+  - {kind: example, example: {text: "वृष्ट्या भूमिः शीतला जाता।", meaning: {hi: "बारिश से धरती ठंडी हो गई।", en: "With the rain the ground became cool."}, composed: true}}
+  - {kind: example, example: {text: "धेनोः दुग्धं मधुरम्।", meaning: {hi: "गाय का दूध मीठा है।", en: "The cow's milk is sweet."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B14-1
+      kind: choose
+      prompt: {hi: "\"बुद्धि से\" कौन-सा है?", en: "Which one means \"with intelligence\"?"}
+      options: ["**बुद्धेः**", "**बुद्ध्या**", "**बुद्धौ**"]
+      answers: ["1"]
+      hints: [{hi: "साधन वाला \"से\"। तालिका की सबसे ज़रूरी पंक्ति।", en: "The tool form: the row that matters most."}]
+      skills: [stem.i-f, case.3.s]
+  - kind: exercise
+    exercise:
+      id: B14-2
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**वृष्टिः**|बारिश · rain", "**प्रीतिः**|प्रेम · affection", "**धेनुः**|गाय · cow", "**स्मृतिः**|याद · memory", "**भूमिः**|ज़मीन · ground"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"अतिवृष्टि\" और \"कामधेनु\" में दो छिपे हैं।", en: "Two hide in the Hindi words “अतिवृष्टि” (too much rain) and “कामधेनु” (the wishing cow)."}]
+      skills: ["word:vfzwi.n", "word:Denu.n", "word:prIti.n"]
+  - kind: exercise
+    exercise:
+      id: B14-3
+      kind: type_form
+      prompt: {hi: "\"भक्ति से\" (भक्ति के साथ) लिखिए।", en: "Write \"with devotion\"."}
+      show: "भक्तिः"
+      answers: ["भक्त्या"]
+      hints: [{hi: "**बुद्ध्या** के ढंग पर।", en: "Made like **बुद्ध्या**."}]
+      skills: [stem.i-f, "word:Bakti.n"]
+  - kind: exercise
+    exercise:
+      id: B14-4
+      kind: type_form
+      prompt: {hi: "\"शांति के लिए\" लिखिए।", en: "Write \"for peace\"."}
+      show: "शान्तिः"
+      answers: ["शान्तये", "शान्त्यै"]
+      hints: [{hi: "दो रूप सही हैं; कोई एक लिखिए।", en: "Two forms are right; write either."}]
+      skills: [stem.i-f, case.4.s]
+  - kind: exercise
+    exercise:
+      id: B14-5
+      kind: fix
+      prompt: {hi: "पुल्लिंग का अंत लग गया है। सुधारिए: वह शक्ति से काम करता है।", en: "A masculine ending has slipped in. Repair: He works with strength."}
+      show: "सः शक्तिना कार्यं करोति।"
+      answers: ["सः शक्त्या (कार्यं/कर्म) करोति"]
+      hints: [{hi: "**शक्तिः** स्त्रीलिंग है।", en: "**शक्तिः** is feminine."}]
+      skills: [stem.i-f, "word:Sakti.n"]
+  - kind: exercise
+    exercise:
+      id: B14-6
+      kind: fill
+      prompt: {hi: "मुनि भूमि पर बैठता है।", en: "The sage sits on the ground."}
+      show: "मुनिः ___ उपविशति।"
+      answers: ["भूमौ", "भूम्याम्"]
+      hints: [{hi: "**रात्रौ** का अंत याद है?", en: "Do you remember how **रात्रौ** ends?"}]
+      skills: [stem.i-f, case.7.s, "word:BUmi.n"]
+  - kind: exercise
+    exercise:
+      id: B14-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: बचपन की यादें मुझे अच्छी लगती हैं।", en: "Build the sentence: I like the memories of childhood."}
+      options: ["रोचन्ते", "स्मृतयः", "बाल्यस्य", "मह्यम्"]
+      answers: ["मह्यं बाल्यस्य_स्मृतयः रोचन्ते"]
+      hints: [{hi: "जिसे अच्छा लगता है, वह पहले। \"यादें\" कर्ता है।", en: "Begin with the person pleased. The memories are the subject."}]
+      skills: [stem.i-f, govern.ruc, "word:smfti.n"]
+  - kind: exercise
+    exercise:
+      id: B14-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "तस्य प्रीत्या वयं सर्वे तस्य मित्राणि जाताः।"
+      answers: ["hi:उसके प्रेम से हम सब उसके मित्र बन गए", "hi:उसके स्नेह के कारण हम सब उसके मित्र हो गए", "en:Through his affection we all became his friends", "en:Because of his love we have all become his friends"]
+      hints: [{hi: "**प्रीत्या** कारण बताता है: \"प्रेम से\"। **जाताः** = हो गए।", en: "**प्रीत्या** gives the reason: \"through affection\". **जाताः** = became."}]
+      skills: [stem.i-f, case.3.s, krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: B14-9
+      kind: to_sanskrit
+      prompt: {hi: "रात को बारिश हुई।", en: "It rained at night. (say: at night rain happened)"}
+      answers: ["(रात्रौ/रात्र्यां/निशायां) वृष्टिः (भूता/जाता/आसीत्/अभवत्)"]
+      hints: [{hi: "\"बारिश\" स्त्रीलिंग है, और \"हुई\" के लिए **भवति** का भूत।", en: "The word for rain is feminine; for \"happened\" use the past of **भवति**."}]
+      skills: [stem.i-f, agree.ta, "word:BU.v1"]
+  - kind: exercise
+    exercise:
+      id: B14-10
+      kind: to_sanskrit
+      prompt: {hi: "तुम्हारी बुद्धि उत्तम है।", en: "Your intellect is excellent."}
+      answers: ["तव_बुद्धिः उत्तमा [अस्ति]"]
+      hints: [{hi: "विशेषण बुद्धि के लिंग में।", en: "The adjective takes the gender of the noun."}]
+      skills: [stem.i-f, agree.adj, "word:budDi.n"]
+  - kind: write
+    text:
+      hi: "बारिश का एक दिन, या शांति का एक क्षण।"
+      en: "A rainy day, or a moment of peace."
+    exercise:
+      id: B14-11
+      kind: free_write
+      prompt: {hi: "सात वाक्य लिखिए। **वृष्टिः**, **भूमिः**, **शान्तिः**, **स्मृतिः** में से तीन शब्द आएँ, कर्ता के अलावा दूसरे रूपों में भी।", en: "Write seven sentences with three of **वृष्टिः**, **भूमिः**, **शान्तिः**, **स्मृतिः**, and not only as subjects."}
+      skills: [stem.i-f, krt.ta-motion]

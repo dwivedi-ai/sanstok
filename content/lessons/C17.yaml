@@ -1,0 +1,249 @@
+id: C17
+steps:
+  - kind: explain
+    text:
+      hi: |
+        हिन्दी में "पढ़ना" से "पढ़ाना" बनता है, "देखना" से "दिखाना", "करना" से "करवाना"। काम कोई और करता है, करवाने वाला कोई और। संस्कृत में यह काम **-अय-** करता है, और धातु का स्वर बढ़ जाता है:
+
+        | करता है | | करवाता है | |
+        |---|---|---|---|
+        | **पठति** | पढ़ता है | **पाठयति** | पढ़ाता है |
+        | **शृणोति** | सुनता है | **श्रावयति** | सुनाता है |
+        | **पश्यति** | देखता है | **दर्शयति** | दिखाता है |
+        | **करोति** | करता है | **कारयति** | करवाता है |
+        | **पचति** | पकाता है | **पाचयति** | पकवाता है |
+        | **गच्छति** | जाता है | **गमयति** | जाने को प्रेरित करता है, पहुँचाता है |
+
+        जिस धातु का अंत आ पर है, उसमें प् या य् भी आ जाता है:
+
+        | | |
+        |---|---|
+        | **तिष्ठति** → **स्थापयति** | खड़ा करता है, रखता है |
+        | **पिबति** → **पाययति** | पिलाता है |
+
+        और दो काम के शब्द: **जनयति** = पैदा करता है, **प्रेषयति** = भेजता है।
+
+        ये सब **चिन्तयति** और **कथयति** जैसे चलते हैं। नया कुछ याद नहीं करना:
+
+        | | |
+        |---|---|
+        | **अदर्शयत्**, **दर्शयिष्यति** | दिखाया, दिखाएगा |
+        | **दर्शयतु** | दिखाए |
+        | **दर्शयित्वा** | दिखाकर |
+        | **दर्शितः**, **पाठितः**, **प्रेषितः** | दिखाया गया, पढ़ाया गया, भेजा गया |
+      en: |
+        In Hindi "to read" turns into "to teach" and "to see" into "to show" by a change inside the word. English mostly uses "make" or "have": make someone laugh, have a house built. One person does the work, another causes it. Sanskrit does this with **-अय-**, and the vowel of the root grows stronger:
+
+        | does | | makes someone do | |
+        |---|---|---|---|
+        | **पठति** | reads | **पाठयति** | teaches |
+        | **शृणोति** | hears | **श्रावयति** | tells, recites to |
+        | **पश्यति** | sees | **दर्शयति** | shows |
+        | **करोति** | does | **कारयति** | has done |
+        | **पचति** | cooks | **पाचयति** | has cooked |
+        | **गच्छति** | goes | **गमयति** | makes go, conveys |
+
+        Roots that end in ā take a p or a y as well:
+
+        | | |
+        |---|---|
+        | **तिष्ठति** → **स्थापयति** | makes stand, places |
+        | **पिबति** → **पाययति** | gives to drink |
+
+        And two useful words: **जनयति** = produces, brings about; **प्रेषयति** = sends.
+
+        All of them run like **चिन्तयति** and **कथयति**. There is nothing new to learn there:
+
+        | | |
+        |---|---|
+        | **अदर्शयत्**, **दर्शयिष्यति** | showed, will show |
+        | **दर्शयतु** | let him, let her show |
+        | **दर्शयित्वा** | having shown |
+        | **दर्शितः**, **पाठितः**, **प्रेषितः** | shown, taught, sent |
+  - kind: explain
+    text:
+      hi: |
+        ### जिससे करवाया, वह किस विभक्ति में?
+        हिन्दी में कभी "को" आता है, कभी "से": बच्चे को पढ़ाना, नौकर से पकवाना। संस्कृत में भी दो रास्ते हैं:
+
+        1. जाना, जानना, खाना-पीना, पढ़ना-सुनना, देखना, और बिना कर्म की क्रियाएँ (सोना, हँसना): वह व्यक्ति द्वितीया में।
+        **माता शिशुं दुग्धं पाययति** = माँ बच्चे को दूध पिलाती है
+
+        2. बाकी क्रियाएँ: वह व्यक्ति तृतीया में।
+        **माता भृत्येन भोजनं पाचयति** = माँ नौकर से खाना पकवाती है
+
+        **कारयति** के साथ दोनों ठीक हैं: **भृत्येन** या **भृत्यं कार्यं कारयति**।
+
+        "दिखाना" में द्वितीया सबसे पक्की है; पुरानी किताबों में चतुर्थी और षष्ठी भी मिलती हैं, इसलिए हम तीनों मानेंगे।
+
+        **प्रेषयति** में जिसे भेजा वह द्वितीया में, जिसके पास भेजा वह चतुर्थी में: **मित्राय पत्रं प्रेषयति**।
+
+        ### शब्द
+        - **भृत्यः** = नौकर, सेवक
+        - **कर्मकारः** = कारीगर, काम करने वाला
+      en: |
+        ### In which case is the person made to act?
+        There are two ways:
+
+        1. With going, knowing, eating and drinking, reading and hearing, seeing, and verbs that have no object (sleeping, laughing), that person is in the accusative.
+        **माता शिशुं दुग्धं पाययति** = the mother gives the baby milk to drink
+
+        2. With all other verbs, that person is in the instrumental.
+        **माता भृत्येन भोजनं पाचयति** = Mother has the servant cook the meal
+
+        With **कारयति** both are right: **भृत्येन** or **भृत्यं कार्यं कारयति**.
+
+        With "show" the accusative is the surest choice; old books also have the dative and the genitive, so we accept all three.
+
+        With **प्रेषयति** the thing or person sent is in the accusative, and the one it is sent to in the dative: **मित्राय पत्रं प्रेषयति**.
+
+        ### Words
+        - **भृत्यः** = servant
+        - **कर्मकारः** = workman, craftsman
+  - kind: read
+    text:
+      hi: |
+        देखिए कि दादी, दादाजी और कारीगर में से काम कौन कर रहा है और कौन करवा रहा है। केवल कारीगर तृतीया में है। (**बाल्ये** = बचपन में, **अश्रावयत्** = सुनाती थीं, **पुरातनम्** = पुराना, **दर्शनम्** = देखना)
+      en: |
+        Ask who acts and who causes the act. Only the craftsman is in the instrumental. (**बाल्ये** = in childhood, **अश्रावयत्** = used to tell, **पुरातनम्** = old, **दर्शनम्** = seeing, sight)
+    example:
+      text: "बाल्ये पितामही मां कथाः अश्रावयत्। सा रात्रौ मां नक्षत्राणि अदर्शयत्। पितामहः मां संस्कृतम् अपाठयत्। सः कर्मकारेण उद्याने एकं सुन्दरम् आसनम् अकारयत्, मां च तत्र अस्थापयत्। अद्य तत् आसनम् अतीव पुरातनम्, किन्तु तस्य दर्शनं मयि प्रीतिं जनयति।"
+      meaning: {hi: "बचपन में दादी मुझे कहानियाँ सुनाती थीं। वे रात में मुझे तारे दिखाती थीं। दादाजी मुझे संस्कृत पढ़ाते थे। उन्होंने कारीगर से बगीचे में एक सुंदर आसन बनवाया और मुझे वहाँ बैठाया। आज वह आसन बहुत पुराना है, पर उसे देखना मेरे मन में प्रेम जगाता है।", en: "In my childhood Grandmother told me stories. At night she showed me the stars. Grandfather taught me Sanskrit. He had a craftsman make a beautiful seat in the garden, and set me on it. Today that seat is very old, but the sight of it brings love to life in me."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        **पाठितः** यहाँ बच्चे की बात है: "पढ़ाया गया"। **बालः न** जुड़कर **बालो न** हुआ, जैसा आपने पढ़ा था। (**शत्रुः**, **वैरी** = दुश्मन, **बालः** = बच्चा)
+      en: |
+        **पाठितः** speaks of the child: "taught". **बालः न** has joined into **बालो न**, as you have seen before. (**शत्रुः**, **वैरी** = enemy, **बालः** = child)
+    example:
+      text: "माता शत्रुः पिता वैरी येन बालो न पाठितः।"
+      meaning: {hi: "वह माता शत्रु है, वह पिता वैरी है, जिसने बच्चे को पढ़ाया नहीं।", en: "The mother is a foe, the father an enemy, by whom the child has not been taught."}
+      source: {id: dcs, where: "Hitopadeśa, प्रस्तावना · prologue (DCS: Hitop, 0, 37.2)"}
+  - kind: exercise
+    exercise:
+      id: C17-1
+      kind: match
+      prompt: {hi: "\"करना\" को \"करवाना\" से जोड़िए।", en: "Match doing with making someone do."}
+      options: ["**पठति**|**पाठयति**", "**पश्यति**|**दर्शयति**", "**तिष्ठति**|**स्थापयति**", "**पिबति**|**पाययति**", "**शृणोति**|**श्रावयति**", "**जायते**|**जनयति**"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**-अयति** हटाइए और धातु पहचानिए: दृश्, स्था, पा, श्रु, जन्।", en: "Take **-अयति** off and look for the root: dṛś, sthā, pā, śru, jan."}]
+      skills: [verb.causative]
+  - kind: exercise
+    exercise:
+      id: C17-2
+      kind: type_form
+      prompt: {hi: "\"करवाता है\" लिखिए।", en: "Write \"has (it) done\"."}
+      show: "करोति"
+      answers: ["(कारयति/कारयते)"]
+      hints: [{hi: "कृ का स्वर सबसे लंबा होकर आर् बनता है, फिर **-अयति**।", en: "The vowel of kṛ grows to its longest, ār; then comes **-अयति**."}]
+      skills: [verb.causative, "word:kf.v8"]
+  - kind: exercise
+    exercise:
+      id: C17-3
+      kind: type_form
+      prompt: {hi: "\"उसने रखा\" (लङ् में) लिखिए।", en: "Write \"he placed\" (the storytelling past)."}
+      show: "स्थापयति"
+      answers: ["अस्थापयत्"]
+      hints: [{hi: "**चिन्तयति** से **अचिन्तयत्**। वैसे ही।", en: "**चिन्तयति** gives **अचिन्तयत्**. Do the same."}]
+      skills: [verb.causative, tense.lan, "word:sTA.v1.2"]
+  - kind: exercise
+    exercise:
+      id: C17-4
+      kind: choose
+      prompt: {hi: "\"माँ बच्चे को दूध पिलाती है।\"", en: "\"The mother gives the baby milk to drink.\""}
+      options: ["**माता शिशुना सह दुग्धं पिबति**", "**माता शिशुं दुग्धं पाययति**", "**माता शिशोः दुग्धं पिबति**"]
+      answers: ["1"]
+      hints: [{hi: "पी कौन रहा है? माँ केवल पिला रही है।", en: "Who is drinking? The mother only gives."}]
+      skills: [verb.causative, "word:pA.v1.2"]
+  - kind: exercise
+    exercise:
+      id: C17-5
+      kind: choose
+      prompt: {hi: "**सीता भृत्येन भोजनं पाचयति।** खाना कौन पका रहा है?", en: "**सीता भृत्येन भोजनं पाचयति।** Who is cooking?"}
+      options: ["सीता · Sītā", "नौकर · the servant", "दोनों · both"]
+      answers: ["1"]
+      hints: [{hi: "कर्ता काम करवा रहा है। करने वाला तृतीया में है।", en: "The subject has the work done. The one who does it is in the instrumental."}]
+      skills: [verb.causative, "word:Bftya.n"]
+  - kind: exercise
+    exercise:
+      id: C17-6
+      kind: fill
+      prompt: {hi: "गुरु विद्यार्थियों को संस्कृत पढ़ाते हैं।", en: "The teacher teaches the students Sanskrit."}
+      show: "गुरुः विद्यार्थिनः संस्कृतं ___।"
+      answers: ["(पाठयति/अध्यापयति/पाठयते)"]
+      hints: [{hi: "\"पढ़ता है\" को \"पढ़ाता है\" बनाइए।", en: "Turn \"reads\" into \"makes read\"."}]
+      skills: [verb.causative, "word:paW.v1"]
+  - kind: exercise
+    exercise:
+      id: C17-7
+      kind: fill
+      prompt: {hi: "मेरे मित्र ने मुझे गाँव दिखाया। (\"मुझे\")", en: "My friend showed me the village. (Only \"me\".)"}
+      show: "मम मित्रं ___ ग्रामम् अदर्शयत्।"
+      answers: ["(मां/मह्यं/मम/मे)"]
+      hints: [{hi: "देखने वाले आप हैं। सबसे पक्की विभक्ति वही है जो \"मुझे पढ़ाया\" में है।", en: "You are the one who sees. The surest case is the one you would use in \"taught me\"."}]
+      explain: {hi: "**माम्** सबसे पक्का है। **मह्यम्** और **मम** भी मिलते हैं।", en: "**माम्** is the surest. **मह्यम्** and **मम** are found too."}
+      skills: [verb.causative, pron.asmad, "word:dfS.v1.2"]
+  - kind: exercise
+    exercise:
+      id: C17-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: राजा ने नदी के किनारे मंदिर बनवाया।", en: "Build the sentence: The king had a temple built on the river bank."}
+      options: ["अकारयत्", "तीरे", "नृपः", "देवालयम्", "नद्याः"]
+      answers: ["नृपः नद्याः_तीरे देवालयम् अकारयत्"]
+      hints: [{hi: "बनवाने वाला पहले, जगह, चीज़, और अंत में क्रिया।", en: "Who had it built, where, what, and the verb last."}]
+      skills: [verb.causative, tense.lan]
+  - kind: exercise
+    exercise:
+      id: C17-9
+      kind: fix
+      prompt: {hi: "यहाँ माँ स्वयं दूध पी रही है। सुधारिए: माँ मुझे दूध पिलाती है।", en: "As it stands, Mother is drinking the milk herself. Repair: Mother gives me milk to drink."}
+      show: "माता मां दुग्धं पिबति।"
+      answers: ["माता मां दुग्धं पाययति"]
+      hints: [{hi: "क्रिया को \"पिलाना\" बनाइए। **मां** ठीक है।", en: "Turn the verb into \"make drink\". **मां** is right."}]
+      skills: [verb.causative, "word:pA.v1.2"]
+  - kind: exercise
+    exercise:
+      id: C17-10
+      kind: fix
+      prompt: {hi: "हिन्दी के \"से\" ने पंचमी लगवा दी। सुधारिए: पिता नौकर से घर बनवाते हैं।", en: "The case is wrong: it says \"away from the servant\". Repair: Father has the servant build a house."}
+      show: "पिता भृत्यात् गृहं कारयति।"
+      answers: ["पिता (भृत्येन/भृत्यं) गृहं कारयति"]
+      hints: [{hi: "नौकर से कोई अलग नहीं हो रहा, नौकर काम कर रहा है।", en: "Nothing is moving away from the servant; the servant is doing the work."}]
+      skills: [verb.causative, hindi.se, case.3.s]
+  - kind: exercise
+    exercise:
+      id: C17-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "कर्मकारैः नूतनं गृहं कारयित्वा सः स्वस्य वृद्धं पितरं तत्र आनयत्।"
+      answers: ["hi:कारीगरों से नया घर बनवाकर वह अपने बूढ़े पिता को वहाँ ले आया", "hi:कारीगरों से नया मकान बनवाकर वह अपने वृद्ध पिता को वहाँ लाया", "en:Having had a new house built by workmen, he brought his old father there", "en:He had workmen build a new house and brought his old father there"]
+      hints: [{hi: "**कारयित्वा** = करवाकर। घर किसने बनाया?", en: "**कारयित्वा** = having had it done. Who built the house?"}]
+      skills: [verb.causative, krt.tva, "word:karmakAra.n"]
+  - kind: exercise
+    exercise:
+      id: C17-12
+      kind: to_sanskrit
+      prompt: {hi: "मैं तुम्हें एक सुंदर चित्र दिखाता हूँ।", en: "I am showing you a beautiful picture."}
+      answers: ["[अहं] (त्वां/तुभ्यं/तव) एकं सुन्दरं चित्रं दर्शयामि"]
+      hints: [{hi: "\"देखता हूँ\" नहीं, \"दिखाता हूँ\"। \"तुम्हें\" के लिए द्वितीया सबसे पक्की है।", en: "Not \"I see\" but \"I make see\". For \"you\" the accusative is the surest."}]
+      skills: [verb.causative, "word:dfS.v1.2", pron.yuzmad]
+  - kind: exercise
+    exercise:
+      id: C17-13
+      kind: to_sanskrit
+      prompt: {hi: "उसने (पुरुष) अपने गुरु के पास पत्र भेजा। (\"अपने\" मत लिखिए)", en: "He sent a letter to his teacher. (Leave out \"his\".)"}
+      answers: ["तेन गुरवे पत्रं प्रेषितम्", "तेन गुरुं_प्रति पत्रं प्रेषितम्", "सः गुरवे पत्रं (प्रेषितवान्/प्रैषयत्)", "सः गुरुं_प्रति पत्रं (प्रेषितवान्/प्रैषयत्)"]
+      hints: [{hi: "जिसके पास भेजा, वह चतुर्थी में।", en: "The one it is sent to goes into the dative."}]
+      skills: [verb.causative, "word:pra-iz.v4.2", case.4.s]
+  - kind: write
+    text:
+      hi: |
+        आपको किसने क्या सिखाया, दिखाया, सुनाया? बचपन के एक व्यक्ति के बारे में लिखिए। अंत में लिखिए कि आप आज किसे क्या सिखाते या दिखाते हैं।
+      en: |
+        Who taught you what, showed you what, told you what? Write about one person from your childhood. End with what you teach or show to someone today.
+    exercise:
+      id: C17-14
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **पाठयति**, **दर्शयति**, **श्रावयति**, **कारयति** जैसी कम से कम चार क्रियाएँ हों, भूतकाल में भी।", en: "Write six sentences with at least four verbs like **पाठयति**, **दर्शयति**, **श्रावयति**, **कारयति**, some of them in the past."}
+      skills: [verb.causative, tense.lan]

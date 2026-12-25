@@ -1,0 +1,197 @@
+id: E04
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **उपमा** = उपमा, तुलना। अच्छी उपमा सजावट नहीं करती; जो चीज़ पाठक ने नहीं देखी, उसे उस चीज़ से दिखा देती है जो उसने देखी है। उसके चार अंग हैं:
+
+        | अंग | नाम | **माता दीपः इव गृहे प्रकाशते।** |
+        |---|---|---|
+        | जिसकी बात है | **उपमेयम्** | **माता** |
+        | जिससे तुलना है | **उपमानम्** | **दीपः** |
+        | दोनों में साझा बात | गुण या काम | **प्रकाशते** = चमकता है |
+        | जोड़ने वाला शब्द | **इव** | **इव** |
+
+        **इव** उपमान के ठीक बाद आता है। वाक्यों की तुलना हो तो **यथा … तथा …**।
+
+        साझा बात छोड़ी भी जा सकती है: **राजा चन्द्रः इव**। तब पाठक खुद ढूँढता है। शुरू में मत छोड़िए; पक्का हो जाए कि मिलेगी, तब छोड़िए।
+      en: |
+        **उपमा** = simile, comparison. A good simile does not decorate. It shows the reader a thing not yet seen by means of a thing already seen. It has four parts:
+
+        | Part | Name | **माता दीपः इव गृहे प्रकाशते।** |
+        |---|---|---|
+        | what you speak of | **उपमेयम्** | **माता** |
+        | what you compare it to | **उपमानम्** | **दीपः** |
+        | what the two share | a quality or action | **प्रकाशते** = shines |
+        | the word that joins them | **इव** | **इव** |
+
+        **इव** comes right after the thing compared to. To compare whole sentences use **यथा … तथा …**.
+
+        The shared part may be left out: **राजा चन्द्रः इव**. Then readers look for it themselves. At first do not leave it out; do so only when you are sure they will find it.
+  - kind: explain
+    text:
+      hi: |
+        ### रूपक: “जैसा” हट गया
+
+        **रूपकम्** = रूपक। **विद्या दीपः इव** उपमा है; **विद्या दीपः** या **विद्यादीपः** रूपक। अब दो चीज़ें नहीं, एक है। रूपक छोटा और तेज़ है, पर उसे बहुत दूर तक मत खींचिए।
+
+        ### चार जगह जहाँ उपमा गिरती है
+
+        | दोष | उदाहरण | क्यों |
+        |---|---|---|
+        | उपमान बहुत छोटा | **सूर्यः स्फुलिङ्गः इव।** (**स्फुलिङ्गः** = चिनगारी) | चीज़ घट गई |
+        | लिंग या वचन बेमेल | **वाणी मधु इव मधुरम्।** | पाठक को दोबारा पढ़ना पड़ा |
+        | एक बात पर कई उपमान | **नदी इव, पुष्पम् इव, चन्द्रः इव** | एक भी चित्र नहीं बना |
+        | घिसा हुआ उपमान | हर मुख कमल, हर आँख मछली | पाठक ने देखा ही नहीं |
+
+        साझा गुण **उपमेयम्** के लिंग में चलता है: **वाणी मधु इव मधुरा।** दोनों का लिंग एक ही हो तो सबसे अच्छा।
+
+        ### ताज़ा उपमान कहाँ मिलेगा?
+
+        अपनी रसोई, खेत, दफ़्तर, रेल में। कालिदास ने भी अपने आसपास से लिया था। **चन्द्रमाः** = चाँद और **सागरः** बहुत सुंदर हैं, पर आपके दादा की चप्पल शायद ज़्यादा सच्ची है।
+      en: |
+        ### Metaphor: the “like” has gone
+
+        **रूपकम्** = metaphor. **विद्या दीपः इव** is a simile; **विद्या दीपः** or **विद्यादीपः** is a metaphor. Now there are not two things but one. Metaphor is short and strong, but do not drag it too far.
+
+        ### Four places where a comparison fails
+
+        | Fault | Example | Why |
+        |---|---|---|
+        | too small a comparison | **सूर्यः स्फुलिङ्गः इव।** (**स्फुलिङ्गः** = spark) | the thing has shrunk |
+        | gender or number does not fit | **वाणी मधु इव मधुरम्।** | the reader had to read it twice |
+        | several comparisons for one point | **नदी इव, पुष्पम् इव, चन्द्रः इव** | not one picture was formed |
+        | a worn-out comparison | every face a lotus, every eye a fish | the reader did not look |
+
+        The shared quality takes the gender of the **उपमेयम्**: **वाणी मधु इव मधुरा।** Best of all is when both have the same gender.
+
+        ### Where are fresh comparisons found?
+
+        In your own kitchen, field, office, train. Kālidāsa too took them from what lay around him. **चन्द्रमाः** = moon and **सागरः** are lovely, but your grandfather's sandals may be more true.
+  - kind: read
+    text:
+      hi: |
+        कठोपनिषद् का रथ। (**शरीरम्** = शरीर, **रथी** = रथ में बैठा स्वामी, **विद्धि** = जानो, **रथः** = रथ, **सारथिः** = सारथी, **प्रग्रहः** = लगाम)
+
+        चार रूपक, पर चित्र एक ही। हर नया टुकड़ा उसी रथ का है, इसलिए मन थकता नहीं। **विद्धि** दो कर्म लेती है: किसको, क्या जानो। अगले श्लोक में घोड़े भी आ जाते हैं; वे कौन होंगे, पहले खुद सोचिए।
+      en: |
+        The chariot of the Kaṭha Upaniṣad. (**शरीरम्** = body, **रथी** = the master who rides, **विद्धि** = know, **रथः** = chariot, **सारथिः** = driver, **प्रग्रहः** = reins)
+
+        Four metaphors and yet one picture. Each new piece belongs to the same chariot, so the mind does not tire. **विद्धि** takes two objects: whom to know, and as what. In the next verse the horses come too; think first who they might be.
+    example:
+      text: "आत्मानं रथिनं विद्धि शरीरं रथमेव तु। बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च॥"
+      meaning: {hi: "आत्मा को रथ का स्वामी जानो और शरीर को रथ। बुद्धि को सारथी जानो और मन को लगाम।", en: "Know the self as the one who rides, and the body as the chariot. Know the understanding as the driver, and the mind as the reins."}
+      source: {id: dcs, where: "Kaṭhopaniṣad 3.3"}
+  - kind: exercise
+    exercise:
+      id: E04-1
+      kind: match
+      prompt: {hi: "“**तस्य वचनं बाणः इव हृदयं भिनत्ति।**” के अंग पहचानिए। (**बाणः** = बाण, **भिनत्ति** = चीरता है)", en: "Name the parts of “**तस्य वचनं बाणः इव हृदयं भिनत्ति।**” (**बाणः** = arrow, **भिनत्ति** = pierces)"}
+      options: ["**वचनम्**|**उपमेयम्**", "**बाणः**|**उपमानम्**", "**भिनत्ति**|साझा काम · the shared action", "**इव**|जोड़ने वाला शब्द · the word that joins"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "पहले पूछिए: बात किसकी हो रही है?", en: "Ask first: what are we speaking of?"}]
+      skills: [figure.simile]
+  - kind: exercise
+    exercise:
+      id: E04-2
+      kind: choose
+      prompt: {hi: "कौन-सी उपमा चित्र बनाती है और कहीं नहीं अटकती? (**स्फुलिङ्गः** = चिनगारी, **गभीरः** = गहरा)", en: "Which simile makes a picture and nowhere stumbles? (**स्फुलिङ्गः** = spark, **गभीरः** = deep)"}
+      options: ["**सूर्यः स्फुलिङ्गः इव भाति।**", "**वृद्धस्य मौनं कूपजलम् इव गभीरम्।**", "**तस्याः गीतं नदी इव पुष्पम् इव चन्द्रः इव।**"]
+      answers: ["1"]
+      hints: [{hi: "एक में चीज़ घटती है, एक में ढेर लगा है।", en: "One makes the thing smaller, one is a heap."}]
+      skills: [figure.simile]
+  - kind: exercise
+    exercise:
+      id: E04-3
+      kind: type_form
+      prompt: {hi: "उपमा से रूपक बनाइए, एक समास में: “स्मृति रूपी दीया”।", en: "Turn the simile into a metaphor in one compound: “the lamp that is memory”."}
+      show: "स्मृतिः दीपः इव"
+      answers: ["स्मृतिदीपः"]
+      hints: [{hi: "**इव** हटाइए, पहले शब्द का कोरा रूप लीजिए।", en: "Drop **इव** and take the bare stem of the first word."}]
+      skills: [figure.metaphor, compound.karmadharaya]
+  - kind: exercise
+    exercise:
+      id: E04-4
+      kind: fill
+      prompt: {hi: "जैसे माली पेड़ को सींचता है, वैसे ही गुरु शिष्य को। (**सिञ्चति** = सींचता है, **मालाकारः** = माली)", en: "As a gardener waters a tree, so does a teacher his pupil. (**सिञ्चति** = waters, **मालाकारः** = gardener)"}
+      show: "___ मालाकारः वृक्षं सिञ्चति, ___ गुरुः शिष्यम्।"
+      answers: ["यथा तथा"]
+      hints: [{hi: "दो वाक्यों की तुलना की जोड़ी।", en: "The pair for comparing two sentences."}]
+      skills: [figure.simile, syntax.pairs]
+  - kind: exercise
+    exercise:
+      id: E04-5
+      kind: fix
+      prompt: {hi: "साझा गुण गलत साथी के लिंग में है। सुधारिए: उसकी वाणी शहद जैसी मीठी है।", en: "The shared quality has taken the gender of the wrong partner. Repair: Her voice is sweet as honey."}
+      show: "तस्याः वाणी मधु इव मधुरम्।"
+      answers: ["तस्याः वाणी मधु_इव मधुरा [अस्ति]"]
+      hints: [{hi: "मीठी कौन है? उसी का लिंग लीजिए।", en: "What is sweet here? Take its gender."}]
+      skills: [figure.simile, agree.adj]
+  - kind: exercise
+    exercise:
+      id: E04-6
+      kind: fix
+      prompt: {hi: "**इव** गलत जगह बैठा है। सुधारिए: वह पहाड़ की तरह अडिग है। (**स्थिरः** = अडिग)", en: "**इव** is sitting in the wrong place. Repair: He is steady like a mountain. (**स्थिरः** = steady)"}
+      show: "सः इव पर्वतः स्थिरः।"
+      answers: ["सः पर्वतः_इव स्थिरः [अस्ति]"]
+      hints: [{hi: "वह अपने उपमान के पीछे चलता है।", en: "It walks behind the thing compared to."}]
+      skills: [figure.simile, syntax.likeness]
+  - kind: exercise
+    exercise:
+      id: E04-7
+      kind: order
+      prompt: {hi: "रथ को फिर बनाइए, सरल रूप में: शरीर रथ है, बुद्धि सारथी, मन लगाम।", en: "Build the chariot again in simple form: The body is the chariot, the understanding the driver, the mind the reins."}
+      options: ["सारथिः", "शरीरं", "मनः", "रथः", "प्रग्रहः", "बुद्धिः"]
+      answers: ["शरीरं_रथः बुद्धिः_सारथिः मनः_प्रग्रहः"]
+      hints: [{hi: "तीन जोड़े, हर एक में **उपमेयम्** पहले।", en: "Three pairs, the **उपमेयम्** first in each."}]
+      skills: [figure.metaphor, syntax.copula]
+  - kind: exercise
+    exercise:
+      id: E04-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**पर्णम्** = पत्ता, **शिशिरः** = जाड़ा, **शनैः** = धीरे)", en: "Write the meaning. (**पर्णम्** = leaf, **शिशिरः** = the cold season, **शनैः** = slowly)"}
+      show: "यथा वृक्षः शिशिरे पर्णानि त्यजति, तथा सा शनैः शनैः नामानि अत्यजत्।"
+      answers: ["hi:जैसे पेड़ जाड़े में पत्ते छोड़ता है, वैसे ही उसने धीरे-धीरे नाम छोड़ दिए।", "hi:जिस तरह सर्दी में वृक्ष पत्ते गिराता है, वैसे वह धीरे-धीरे नाम भूलती गई।", "en:As a tree lets go of its leaves in winter, so she slowly let go of names.", "en:Just as a tree drops its leaves in the cold season, little by little she gave up names."]
+      hints: [{hi: "यह किसी बूढ़ी स्त्री की बात है जो भूलने लगी है।", en: "It speaks of an old woman who has begun to forget."}]
+      skills: [figure.simile, syntax.pairs]
+  - kind: exercise
+    exercise:
+      id: E04-9
+      kind: to_sanskrit
+      prompt: {hi: "माँ का हाथ पत्ते की तरह काँपता है। (**पर्णम्** = पत्ता)", en: "Mother's hand trembles like a leaf. (**पर्णम्** = leaf)"}
+      answers: ["मातुः (हस्तः/करः) (पर्णम्/पत्रम्)_इव कम्पते", "मातुः (हस्तः/करः) कम्पते (पर्णम्/पत्रम्)_इव"]
+      hints: [{hi: "**माता** की षष्ठी, और **इव** पत्ते के बाद।", en: "The genitive of **माता**, and **इव** after the leaf."}]
+      skills: [figure.simile, verb.atmanepada]
+  - kind: exercise
+    exercise:
+      id: E04-10
+      kind: to_sanskrit
+      prompt: {hi: "रूपक में लिखिए: स्मृति दीया है, आँसू उसका तेल हैं। (**अश्रूणि** = आँसू, **तैलम्** = तेल)", en: "Write it as metaphor: Memory is a lamp, and tears are its oil. (**अश्रूणि** = tears, **तैलम्** = oil)"}
+      answers: ["स्मृतिः_दीपः अश्रूणि तस्य_तैलम् [सन्ति]", "स्मृतिः_एव_दीपः अश्रूणि तस्य_तैलम् [सन्ति]"]
+      hints: [{hi: "**इव** नहीं, क्रिया भी ज़रूरी नहीं। “उसका” दीये का है, पुल्लिंग।", en: "No **इव**, and the verb is not needed. “Its” refers to the lamp, a masculine."}]
+      skills: [figure.metaphor, syntax.copula]
+  - kind: write
+    text:
+      hi: |
+        एक व्यक्ति लीजिए जिसे आप अच्छी तरह जानते हैं। उसके लिए दस उपमान लिखिए, जल्दी-जल्दी, बिना सोचे। पहले पाँच काट दीजिए; वे सबके पास होते हैं। बचे हुओं में से एक चुनिए।
+
+        अब उसी एक पर छह वाक्य: पहला उपमा से, फिर उसी चित्र के भीतर रहते हुए और टुकड़े, और अंत रूपक से।
+
+        फिर जाँचिए:
+        - चारों अंग मिल रहे हैं? लिंग और वचन?
+        - क्या यह उपमान उस व्यक्ति के अपने संसार का है?
+        - कहीं दूसरा चित्र तो नहीं घुस आया?
+      en: |
+        Take a person you know well. Write down ten things to compare them to, quickly, without thinking. Strike out the first five; everyone has those. From what remains choose one.
+
+        Now six sentences on that one: begin with a simile, go on with more pieces from inside the same picture, and end with a metaphor.
+
+        Then check:
+        - Are all four parts there? Do gender and number fit?
+        - Does the comparison come from that person's own world?
+        - Has a second picture pushed its way in?
+    exercise:
+      id: E04-11
+      kind: free_write
+      prompt: {hi: "एक व्यक्ति, एक ही चित्र में, छह वाक्यों में।", en: "One person in one picture, in six sentences."}
+      skills: [figure.simile, figure.metaphor]

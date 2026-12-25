@@ -1,0 +1,432 @@
+# Verb ids that people (and Western grammars) write another way -> the id used here, which follows the Dhatupatha.
+# Prefix spellings (ut-/ud-, nir-/nis-) and nasal spellings need no line here: store.get resolves them by rule.
+# asked	ours	why
+Sru.v5	Sru.v1	The present SfRoti looks like class 5, but the Dhatupatha lists the root in class 1 (01.1092); the stem comes from 3.1.74.
+paS.v4	dfS.v1	paSyati is the present of dfS (7.3.78); the Dhatupatha has no root paS "see".
+dfS.v4	dfS.v1	paSyati is the present of dfS (7.3.78), class 1 (01.1143).
+ava-gF.v9	ava-gF.v6	Kashika on 1.3.51: with ava only gF of class 6 is used (avagirate), not gF of class 9.
+gopAy.v10	gup.v1	gopAyati is the present of gup, with Aya (3.1.28).
+palAy.v1	parA-ay.v1	palAyate is parA + ay, with l for r (8.2.19).
+gA.v4	gE.v1	gAyati: listed as gE in class 1 (01.1065).
+DyA.v4	DyE.v1	DyAyati: listed as DyE in class 1 (01.1056).
+trA.v4	trE.v1	trAyate: listed as trE in class 1 (01.1120).
+glA.v4	glE.v1	glAyati: listed as glE in class 1 (01.1051).
+mlA.v4	mlE.v1	mlAyati: listed as mlE in class 1 (01.1052).
+SyA.v4	SyE.v1	SyAyate: listed as SyE in class 1 (01.1118).
+DA.v4	De.v1	Dayati "sucks": listed as De in class 1 (01.1050).
+hvA.v4	hve.v1	hvayati: listed as hve in class 1 (01.1163).
+hU.v1	hve.v1	hvayati: listed as hve in class 1 (01.1163); hU- is its weak stem.
+vA.v4	ve.v1	vayati "weaves": listed as ve in class 1 (01.1161).
+vyA.v4	vye.v1	vyayati: listed as vye in class 1 (01.1162).
+dA.v4	do.v4	dyati "cuts": listed as do in class 4 (04.0043).
+sA.v4	so.v4	syati: listed as so in class 4 (04.0042).
+SA.v4	So.v4	Syati: listed as So in class 4 (04.0040).
+CA.v4	Co.v4	Cyati: listed as Co in class 4 (04.0041).
+cikIrz.v1	kf.v8.3	cikIrzati "wishes to do" is the desiderative of kf (3.1.7).
+# ---- Ids of the first builds (December 2026) that content/ and saved cards may still use. Their words are now under these ids.
+BUkadamba.adj	BUkadamba.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+BallAtaka.adj	BallAtaka.n.2	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+BfgukacCa.adj	BfgukacCa.name	The same word was here twice.
+SUkA.adj	SUkA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+SfNgin.adj	SfNgin.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+Sigru.adj	Sigru.n.2	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+Sigruka.adj	Sigruka.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+aBayA.name	aBayA.n	It has other meanings too; it is not only a name.
+aYji.adj	aYji.n.2	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+anveza.adj	anveza.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+atIsAra.n	atisAra.n	Another spelling of the same word.
+avIci.adj	avIci.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+avalguja.adj	avalguja.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+bahizpavamAna.adj	bahizpavamAna.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+baqiSa.adj	baqiSa.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+biwaka.adj	biwaka.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+cUlikA.adj	cUlikA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+capala.adj	capala.n.2	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+cazaka.adj	cazaka.n	A noun (n, m), not an adjective; the gender is that of its words in the DCS corpus.
+cirBawa.adj	cirBawa.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+cullikA.adj	cullikA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+dAqima.adj	dAqima.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+dIpyaka.adj	dIpyaka.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+dIpyaka.n.2	dIpyaka.n	The same word was here twice.
+daMzwra.adj	daMzwrA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus. The feminine has its own lemma.
+daRqaka.adj	daRqaka.n.3	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+daRqotpala.adj	daRqotpala.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+diti.name.2	diti.name	The same word was here twice.
+durlaBa.name	durlaBa.n	It has other meanings too; it is not only a name.
+gArA.adj	gArA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+gErika.adj	gErika.n.2	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+ganDamAdana.name	ganDamAdana.n	It has other meanings too; it is not only a name.
+gavAkza.adj	gavAkzI.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus. The feminine has its own lemma.
+godanta.adj	godanta.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+golaka.n.2	golaka.n	The same word was here twice.
+haritAla.adj	haritAla.n.2	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+indrapuzpa.adj	indrapuzpa.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+jAraRa.adj	jAraRa.n.2	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+jalOkasA.adj	jalOkasA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+kASmarya.adj	kASmarya.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+kAlAnusArin.adj	kAlAnusArin.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+kAmalA.adj	kAmalA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+kAmalA.name	kAmalA.n	It has other meanings too; it is not only a name.
+kUzmARqa.adj	kUzmARqa.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+kUzmARqaka.adj	kUzmARqaka.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+kaYcuka.adj	kaYcuka.n.2	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+kadala.n.2	kadalI.n	The same word was here twice.
+kambu.adj	kambu.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+kandala.adj	kandala.n.3	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+kandara.adj	kandara.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+kapAwa.adj	kapAwa.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+karpAsa.adj	karpAsa.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+kazAya.adj.2	kazAya.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+kiwwa.adj	kiwwa.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+kokilAkza.adj	kokilAkza.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+krAmaRa.adj	krAmaRa.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+kuTa.adj	kuTA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus. The feminine has its own lemma.
+kzIrakanda.adj	kzIrakanda.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+kzIramorawa.adj	kzIramorawa.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+kzatra.n.2	kzatra.n	The same word was here twice.
+laGubadara.adj	laGubadara.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+lavaRotkawa.adj	lavaRotkawa.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+lelitaka.adj	lelitaka.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+mAkzika.adj	mAkzika.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+mAraRa.adj	mAraRa.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+maRqala.adj	maRqala.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+maRqapa.adj	maRqapa.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+mftasaYjIvanI.adj	mftasaYjIvanI.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+mustaka.adj	mustaka.n.2	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+nAla.adj	nAla.n.2	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+nAqIhiNgu.adj	nAqIhiNgu.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+namaskAra.n.2	namaskAra.n	The same word was here twice.
+nasA.adj	nasA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+nemi.name	nemi.n.2	It has other meanings too; it is not only a name.
+nivItA.adj	nivItA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus.
+nivfta.adj	nivfta.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+pAtana.adj	pAtana.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+paRqAlu.adj	paRqAlu.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+pewa.adj	pewA.n	A noun (f), not an adjective; the gender is that of its words in the DCS corpus. The feminine has its own lemma.
+pracIbala.adj	pracIbala.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+pratisAraRa.adj	pratisAraRa.n	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+preNKa.adj	preNKa.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+rAjAdana.adj	rAjAdana.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+rAjasarzapa.adj	rAjasarzapa.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+raRaraRaka.adj	raRaraRaka.n.2	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+sIDu.adj	sIDu.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+sPuliNga.adj	sPuliNga.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+sarzapa.adj	sarzapa.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+surasa.adj	surasa.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+taRqula.adj	taRqula.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+taraRqa.adj	taraRqa.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+taraRqa.name	taraRqa.n	It has other meanings too; it is not only a name.
+tfRaSUnya.adj	tfRaSUnya.n.2	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+tuza.adj	tuza.n	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+vArttAkaSAkawa.adj	vArttAkaSAkawa.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+vArttAkaSAkina.adj	vArttAkaSAkina.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+vAstukaSAkawa.adj	vAstukaSAkawa.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+vAstukaSAkina.adj	vAstukaSAkina.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+vajrakanda.adj	vajrakanda.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+vallUra.adj	vallUra.n.2	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+vasa.adj	vasa.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+vasu.n.2	vasu.n	The same word was here twice.
+vawaka.adj	vawaka.n.2	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+vfTak.ind	vfTA.ind	The DCS list writes vfTak; the word is vfTA.
+vijala.adj	vijala.n.2	A noun (n), not an adjective; the gender is that of its words in the DCS corpus.
+vilepya.adj.2	vilepya.n	A noun, not an adjective; no word in the DCS corpus shows its gender.
+vyAGranaKa.adj	vyAGranaKa.n.2	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+yAdfSa.adj.2	yAdfSa.adj	The same word was here twice.
+yazwyAhva.adj	yazwyAhva.n	A noun (m, n), not an adjective; the gender is that of its words in the DCS corpus.
+zazwika.adj	zazwika.n.2	A noun (m), not an adjective; the gender is that of its words in the DCS corpus.
+Srad-hA.v3	Srad-DA.v3	Srad stands with DA "put" alone.
+aBi-A-gE.v1	aBi-A-i.v2	gA "go" (AgAt), not gE "sing"
+aBi-i.v2.2	aBi-Ap.v5.3	The stem Apay is the causative of Ap "reach".
+aBi-sek.v1.2	aBi-sic.v6.2	aBizecayati, from sic; the DCS list has a slip here.
+aBi-ud-gE.v1	aBi-ud-i.v2	gA "go" (AgAt), not gE "sing"
+aBi-vAs.v10	aBi-vas.v2.2	"To cover" is the causative of vas "wear".
+aBi-vi-vas.v1	aBi-vi-ucC.v6	"To dawn" is ucCati, from the root which the Dhatupatha writes ucCI~ (01.0245).
+aBiSrad-hA.v3	aBi-Srad-DA.v3	Srad stands with DA "put" alone.
+aBipravip.v1	aBi-pra-vep.v1	vepate "trembles": the Dhatupatha lists vep, not vip.
+aBisaMs-kf.v8	aBi-sam-kf.v8	The s before k is added by rule (6.1.137 and following), it is not part of the prefix.
+aBisat-kf.v8	aBi-sat-kf.v8	The prefixes are written one by one: aBi + sat + kf.
+aByalam-kf.v8	aBi-alam-kf.v8	The prefixes are written one by one: aBi + alam + kf.
+antar-gE.v1	antar-i.v2	gA "go" (AgAt), not gE "sing"
+anu-A-gE.v1	anu-A-i.v2	gA "go" (AgAt), not gE "sing"
+anu-pari-A-gE.v1	anu-pari-A-i.v2	gA "go" (AgAt), not gE "sing"
+anu-pari-gE.v1	anu-pari-i.v2	gA "go" (AgAt), not gE "sing"
+anu-pra-i.v2.2	anu-pra-Ap.v5.2	The stem Apay is the causative of Ap "reach".
+anu-sam-A-i.v2.2	anu-sam-A-Ap.v5.2	The stem Apay is the causative of Ap "reach".
+anu-vah.v1.3	anu-vac.v2.3	"To wish to speak" is vac, not vah.
+anu-vi-ava-gE.v1	anu-vi-ava-i.v2	gA "go" (AgAt), not gE "sing"
+anuhum-kf.v8	anu-hum-kf.v8	The prefixes are written one by one: anu + hum + kf.
+anuvazaw-kf.v8	anu-vazaw-kf.v8	The prefixes are written one by one: anu + vazaw + kf.
+apa-vas.v1	apa-ucC.v6	"To dawn" is ucCati, from the root which the Dhatupatha writes ucCI~ (01.0245).
+api-gE.v1	api-i.v2	gA "go" (AgAt), not gE "sing"
+ati-gE.v1	ati-i.v2	gA "go" (AgAt), not gE "sing"
+ativip.v1	ati-vep.v1	vepate "trembles": the Dhatupatha lists vep, not vip.
+atyati-kram.v1	ati-ati-kram.v1	The prefixes are written one by one: ati + ati + kram.
+atyati-ric.v7	ati-ati-ric.v7	The prefixes are written one by one: ati + ati + ric.
+df.v6.2	dF.v9.2	"To tear" is dF, not df "respect".
+duz.v4.3	duh.v2.3	"To wish to milk" is duh, not duz.
+gF.v6.2	gal.v10	"To filter, to melt" is gal, not gF "swallow".
+i.v2.4	Ap.v5.3	The stem Apay is the causative of Ap "reach".
+jap.v1.2	ji.v1.3	"To make win" is the causative of ji (6.1.48).
+jf.v1.2	jF.v9.2	"To digest" is jF, not jf.
+muh.v4.3	muc.v6.3	"To wish to be released" is muc, not muh.
+parI-naS.v4	pari-naS.v4	The long I is only a way of writing the prefix.
+parI-vf.v5	pari-vf.v5	The long I is only a way of writing the prefix.
+pari-A-gE.v1	pari-A-i.v2	gA "go" (AgAt), not gE "sing"
+pari-gF.v6.2	pari-gal.v10	"To filter, to melt" is gal, not gF "swallow".
+pari-jf.v1.2	pari-jF.v9.2	"To digest" is jF, not jf.
+pari-pra-i.v2.2	pari-pra-Ap.v5.2	The stem Apay is the causative of Ap "reach".
+pari-vi-vas.v1	pari-vi-ucC.v6	"To dawn" is ucCati, from the root which the Dhatupatha writes ucCI~ (01.0245).
+pariz-kf.v8	pari-kf.v8	The s before k is added by rule (6.1.137 and following), it is not part of the prefix.
+pra-gF.v6.2	pra-gal.v10	"To filter, to melt" is gal, not gF "swallow".
+pra-i.v2.2	pra-Ap.v5.3	The stem Apay is the causative of Ap "reach".
+pra-jf.v1.2	pra-jF.v9.2	"To digest" is jF, not jf.
+pra-sfj.v4	pra-sfj.v6	With a prefix sfj is of class 6 (utsfjati); utsfjyate is its passive.
+prapi-DA.v3	pra-pi-DA.v3	The prefixes are written one by one: pra + pi + DA.
+prapra-jan.v4	pra-pra-jan.v4	The prefixes are written one by one: pra + pra + jan.
+pratI-vap.v1.2	prati-vap.v1.2	The long I is only a way of writing the prefix.
+prati-gF.v6.2	prati-gal.v10	"To filter, to melt" is gal, not gF "swallow".
+prati-ud-gE.v1	prati-ud-i.v2	gA "go" (AgAt), not gE "sing"
+pratisaMs-kf.v8	prati-sam-kf.v8	The s before k is added by rule (6.1.137 and following), it is not part of the prefix.
+pratisat-kf.v8	prati-sat-kf.v8	The prefixes are written one by one: prati + sat + kf.
+pravip.v1	pra-vep.v1	vepate "trembles": the Dhatupatha lists vep, not vip.
+saMs-kf.v8	sam-kf.v8	The s before k is added by rule (6.1.137 and following), it is not part of the prefix.
+saMs-kf.v8.2	sam-kf.v8.2	The s before k is added by rule (6.1.137 and following), it is not part of the prefix.
+sam-aBi-A-gE.v1	sam-aBi-A-i.v2	gA "go" (AgAt), not gE "sing"
+sam-i.v2.2	sam-Ap.v5.2	The stem Apay is the causative of Ap "reach".
+sam-jf.v1.2	sam-jF.v9.2	"To digest" is jF, not jf.
+sam-pra-i.v2.2	sam-pra-Ap.v5.2	The stem Apay is the causative of Ap "reach".
+sam-ud-sfj.v4	sam-ud-sfj.v6	With a prefix sfj is of class 6 (utsfjati); utsfjyate is its passive.
+samaBivyA-hf.v1	sam-aBi-vi-A-hf.v1	The prefixes are written one by one: sam + aBi + vi + A + hf.
+samalam-kf.v8	sam-alam-kf.v8	The prefixes are written one by one: sam + alam + kf.
+sampravip.v1	sam-pra-vep.v1	vepate "trembles": the Dhatupatha lists vep, not vip.
+ud-A-gE.v1	ud-A-i.v2	gA "go" (AgAt), not gE "sing"
+ud-jap.v1.2	ud-ji.v1.2	"To make win" is the causative of ji (6.1.48).
+udvip.v1	ud-vep.v1	vepate "trembles": the Dhatupatha lists vep, not vip.
+udvyut-as.v4	ud-vi-ud-as.v4	The prefixes are written one by one: ud + vi + ud + as.
+upa-pra-gE.v1	upa-pra-i.v2	gA "go" (AgAt), not gE "sing"
+upas-kF.v6	upa-kF.v6	The s before k is added by rule (6.1.137 and following), it is not part of the prefix.
+upopa-DA.v3	upa-upa-DA.v3	The prefixes are written one by one: upa + upa + DA.
+upopa-viS.v6	upa-upa-viS.v6	The prefixes are written one by one: upa + upa + viS.
+upopa-yA.v2	upa-upa-yA.v2	The prefixes are written one by one: upa + upa + yA.
+upopaparA-mfS.v6	upa-upa-parA-mfS.v6	The prefixes are written one by one: upa + upa + parA + mfS.
+vah.v1.3	vac.v2.3	"To wish to speak" is vac, not vah.
+vi-ati-gE.v1	vi-ati-i.v2	gA "go" (AgAt), not gE "sing"
+vi-gF.v6.2	vi-gal.v10	"To filter, to melt" is gal, not gF "swallow".
+vip.v1	vep.v1	vepate "trembles": the Dhatupatha lists vep, not vip.
+vipra-vad.v10	vi-pra-vad.v10	The prefixes are written one by one: vi + pra + vad.
+vivip.v1	vi-vep.v1	vepate "trembles": the Dhatupatha lists vep, not vip.
+ABrAmay.v10	A-Bram.v1.2	The causative of Bram; the epics lengthen its vowel (6.4.92 asks for Bramayati).
+pariBrAmay.v10	pari-Bram.v1.2	The causative of Bram; the epics lengthen its vowel (6.4.92 asks for Bramayati).
+samBrAmay.v10	sam-Bram.v1.2	The causative of Bram; the epics lengthen its vowel (6.4.92 asks for Bramayati).
+udBrAmay.v10	ud-Bram.v1.2	The causative of Bram; the epics lengthen its vowel (6.4.92 asks for Bramayati).
+viBrAmay.v10	vi-Bram.v1.2	The causative of Bram; the epics lengthen its vowel (6.4.92 asks for Bramayati).
+uqqI.v4	ud-qI.v4	ud + qI: d before q becomes q (8.4.41).
+proqqI.v4	pra-ud-qI.v4	pra + ud + qI: d before q becomes q (8.4.41).
+daMzwra.n	daMzwrA.n	The rare masculine of the same word.
+# ---- Verbs in the class that the texts use, feminines, and indeclinables as this dictionary spells them (24 December 2026).
+vArtAkI.n	vArttAkI.n	The same egg-plant; Vaidya writes it with one t.
+AbADa.n.2	AbADA.n.2	The texts have the feminine AbADA.
+AmUlataH.ind	AmUlatas.ind	The same word; so written before another word.
+AnupUrva.n	AnupUrvI.n	The texts have the feminine AnupUrvI.
+SarapuNKa.n	SarapuNKA.n	The texts have the feminine SarapuNKA.
+antarataH.ind	antaratas.ind	The same word; so written before another word.
+apasalEH.ind	apasalEs.ind	The same word; so written before another word.
+arDarcaSaH.ind	arDarcaSas.ind	The same word; so written before another word.
+atimAtraSaH.ind	atimAtraSas.ind	The same word; so written before another word.
+avahela.n	avahelA.n	The texts have the feminine avahelA.
+avaka.n	avakA.n	The texts have the feminine avakA.
+bfhannaqa.n	bfhannaqA.n	The texts have the feminine bfhannaqA.
+binduSaH.ind	binduSas.ind	The same word; so written before another word.
+ced.ind	cet.ind	The same word; so written before another word.
+codana.n	codanA.n.2	The texts have the feminine codanA.
+ekAntataH.ind	ekAntatas.ind	The same word; so written before another word.
+garhaRa.n	garhaRA.n	The texts have the feminine garhaRA.
+hareRuka.n	hareRukA.n	The texts have the feminine hareRukA.
+kOkila.n	kOkilI.name	The texts have the feminine kOkilI.
+kUcid.ind	kUcit.ind	The same word; so written before another word.
+kaTaYcid.ind	kaTaYcit.ind	The same word; so written before another word.
+kadAcid.ind	kadAcit.ind	The same word; so written before another word.
+kadala.n	kadalI.n	The texts have only the feminine kadalI (72 times).
+kanDara.n	kanDarA.n	The texts have the feminine kanDarA.
+katicid.ind	katicit.ind	The same word; so written before another word.
+kuhacid.ind	kuhacit.ind	The same word; so written before another word.
+kutracid.ind	kutracit.ind	The same word; so written before another word.
+kvacid.ind	kvacit.ind	The same word; so written before another word.
+mAnana.n	mAnanA.n	The texts have the feminine mAnanA.
+muni.name	muni.n	A land named after a sage; no word of its own.
+nIcakEH.ind	nIcakEs.ind	The same word; so written before another word.
+nakutaScid.ind	nakutaScit.ind	The same word; so written before another word.
+niH.ind	nis.ind	The same word; so written before another word.
+nikumBila.n	nikumBilA.n	The texts have the feminine nikumBilA.
+niravaSezataH.ind	niravaSezatas.ind	The same word; so written before another word.
+paryAyaSaH.ind	paryAyaSas.ind	The same word; so written before another word.
+piqaka.n	piqakA.n	The texts have the feminine piqakA.
+pratyekaSaH.ind	pratyekaSas.ind	The same word; so written before another word.
+saced.ind	sacet.ind	The same word; so written before another word.
+samUhaSaH.ind	samUhaSas.ind	The same word; so written before another word.
+samantataH.ind	samantatas.ind	The same word; so written before another word.
+saptaSaH.ind	saptaSas.ind	The same word; so written before another word.
+snutaH.ind	snutas.ind	The same word; so written before another word.
+trEDAtavIya.name	trEDAtavIyA.name	The texts have the feminine trEDAtavIyA.
+trizkftvaH.ind	trizkftvas.ind	The same word; so written before another word.
+uB.adj	uBa.num	Another spelling of the same word.
+vIwa.n	vIwA.n	The texts have the feminine vIwA.
+viBAgaSaH.ind	viBAgaSas.ind	The same word; so written before another word.
+vimAnana.n	vimAnanA.n	The texts have the feminine vimAnanA.
+vistaraSaH.ind	vistaraSas.ind	The same word; so written before another word.
+yajya.n	yajyA.n	The texts have the feminine yajyA.
+A-cam.v5	A-cam.v1	The forms in the texts are those of class 1, not 5.
+A-fD.v4.2	A-fD.v5.2	The forms in the texts are those of class 5, not 4.
+A-gA.v1	A-i.v2	agAt is the aorist of i (2.4.45).
+A-kfz.v6	A-kfz.v1	The forms in the texts are those of class 1, not 6.
+A-kzi.v1	A-kzi.v6	The forms in the texts are those of class 6, not 1.
+A-ri.v6	A-ri.v5	The forms in the texts are those of class 5, not 6.
+A-sU.v2	A-sU.v6	The forms in the texts are those of class 6, not 2.
+A-stf.v5.2	A-stF.v9.2	The forms in the texts are those of stF, class 9.
+A-vf.v10	A-vf.v5	"To surround": the forms in the texts are those of class 5.
+Siz.v1.2	Siz.v7.2	The forms in the texts are those of class 7, not 1.
+aBi-A-gA.v1	aBi-A-i.v2	agAt is the aorist of i (2.4.45).
+aBi-gA.v1	aBi-i.v2	agAt is the aorist of i (2.4.45).
+aBi-mfz.v1.2	aBi-mfz.v4.2	The forms in the texts are those of class 4, not 1.
+aBi-pU.v9	aBi-pU.v1	The forms in the texts are those of class 1, not 9.
+aBi-pra-aR.v1	aBi-pra-an.v2	The forms in the texts are those of an, class 2.
+aBi-riz.v1	aBi-riz.v4	The forms in the texts are those of class 4, not 1.
+aBi-sam-pU.v9	aBi-sam-pU.v1	The forms in the texts are those of class 1, not 9.
+aBi-ud-gA.v1	aBi-ud-i.v2	agAt is the aorist of i (2.4.45).
+aBi-vi-buD.v1	aBi-vi-buD.v4	The forms in the texts are those of class 4, not 1.
+aDi-gA.v1	aDi-i.v2	aDijage, aDyagIzwa: forms of aDi + i "to study" (2.4.49, 2.4.50).
+aDi-kzi.v1	aDi-kzi.v6	The forms in the texts are those of class 6, not 1.
+antar-gA.v1	antar-i.v2	agAt is the aorist of i (2.4.45).
+anu-A-gA.v1	anu-A-i.v2	agAt is the aorist of i (2.4.45).
+anu-ava-gA.v1	anu-ava-i.v2	agAt is the aorist of i (2.4.45).
+anu-buD.v1	anu-buD.v4	The forms in the texts are those of class 4, not 1.
+anu-gA.v1	anu-i.v2	agAt is the aorist of i (2.4.45).
+anu-pari-A-gA.v1	anu-pari-A-i.v2	agAt is the aorist of i (2.4.45).
+anu-pari-gA.v1	anu-pari-i.v2	agAt is the aorist of i (2.4.45).
+anu-pra-aR.v1	anu-pra-an.v2	The forms in the texts are those of an, class 2.
+anu-ri.v6	anu-ri.v5	The forms in the texts are those of class 5, not 6.
+anu-tap.v1	anu-tap.v4	The forms in the texts are those of class 4, not 1.
+anu-tap.v10	anu-tap.v4	The forms in the texts are those of class 4, not 10.
+anu-vi-ava-gA.v1	anu-vi-ava-i.v2	agAt is the aorist of i (2.4.45).
+apa-as.v1	apa-as.v4	The forms in the texts are those of class 4, not 1.
+apa-gA.v1	apa-i.v2	agAt is the aorist of i (2.4.45).
+apa-kzi.v1	apa-kzi.v5	The forms in the texts are those of class 5, not 1.
+apa-pra-gA.v1	apa-pra-i.v2	agAt is the aorist of i (2.4.45).
+apa-rAD.v5	apa-rAD.v4	The forms in the texts are those of class 4, not 5.
+api-gA.v1	api-i.v2	agAt is the aorist of i (2.4.45).
+ati-gA.v1	ati-i.v2	agAt is the aorist of i (2.4.45).
+ati-med.v1.2	ati-mid.v4.2	The forms in the texts are those of mid, class 4.
+ati-pU.v9	ati-pU.v1	The forms in the texts are those of class 1, not 9.
+ava-SI.v2	ava-Sad.v1	The forms in the texts are those of Sad, class 1.
+ava-Siz.v1.2	ava-Siz.v7.2	The forms in the texts are those of class 7, not 1.
+ava-gA.v1	ava-i.v2	agAt is the aorist of i (2.4.45).
+ava-kzi.v1	ava-kzi.v5	The forms in the texts are those of class 5, not 1.
+fD.v4.2	fD.v5.2	The forms in the texts are those of class 5, not 4.
+kliS.v9.2	kliS.v4.2	The forms in the texts are those of class 4, not 9.
+kzuB.v1.2	kzuB.v4.2	The forms in the texts are those of class 4, not 1.
+med.v1.2	mid.v4.2	The forms in the texts are those of mid, class 4.
+mfz.v1.2	mfz.v4.2	The forms in the texts are those of class 4, not 1.
+ni-buD.v4	ni-buD.v1	The forms in the texts are those of class 1, not 4.
+ni-gA.v1	ni-i.v2	agAt is the aorist of i (2.4.45).
+ni-pF.v3	ni-pF.v9	The forms in the texts are those of class 9, not 3.
+nis-Siz.v1.2	nis-Siz.v7.2	The forms in the texts are those of class 7, not 1.
+nis-ava-do.v4	nis-ava-day.v1	The forms in the texts are those of day, class 1.
+nis-gA.v1	nis-i.v2	agAt is the aorist of i (2.4.45).
+nis-kzi.v1	nis-kzi.v5	The forms in the texts are those of class 5, not 1.
+nis-maT.v1	nis-manT.v1	The forms in the texts are those of manT, class 1.
+parA-gA.v1	parA-i.v2	agAt is the aorist of i (2.4.45).
+pari-A-gA.v1	pari-A-i.v2	agAt is the aorist of i (2.4.45).
+pari-Siz.v1.2	pari-Siz.v7.2	The forms in the texts are those of class 7, not 1.
+pari-div.v4	pari-dev.v1	The forms in the texts are those of dev, class 1.
+pari-gA.v1	pari-i.v2	agAt is the aorist of i (2.4.45).
+pari-kfz.v6	pari-kfz.v1	The forms in the texts are those of class 1, not 6.
+pari-kzi.v1	pari-kzi.v5	The forms in the texts are those of class 5, not 1.
+pari-prI.v4	pari-prI.v9	The forms in the texts are those of class 9, not 4.
+pari-sam-stamB.v1	pari-sam-stamB.v9	The forms in the texts are those of class 9, not 1.
+pari-stf.v5	pari-stF.v9	The forms in the texts are those of stF, class 9.
+pari-tap.v1	pari-tap.v4	The forms in the texts are those of class 4, not 1.
+prI.v4.2	prI.v9.2	The forms in the texts are those of class 9, not 4.
+pra-A-dus-BU.v1	prAdus-BU.v1	prAdus is one word, not pra + A + dus.
+pra-A-dus-BU.v1.2	prAdus-BU.v1.2	prAdus is one word, not pra + A + dus.
+pra-A-dus-as.v2	prAdus-as.v2	prAdus is one word, not pra + A + dus.
+pra-A-dus-kf.v8	prAdus-kf.v8	prAdus is one word, not pra + A + dus.
+pra-BraMS.v1.2	pra-BraMS.v4.2	The forms in the texts are those of class 4, not 1.
+pra-aR.v1	pra-an.v2	The forms in the texts are those of an, class 2.
+pra-gA.v1	pra-i.v2	agAt is the aorist of i (2.4.45).
+pra-kfz.v6	pra-kfz.v1	The forms in the texts are those of class 1, not 6.
+pra-kliS.v9.2	pra-kliS.v4.2	The forms in the texts are those of class 4, not 9.
+pra-maT.v1	pra-manT.v9	The forms in the texts are those of manT, class 9.
+pra-nU.v6	pra-nu.v2	The forms in the texts are those of nu, class 2.
+pra-puz.v4	pra-puz.v9	The forms in the texts are those of class 9, not 4.
+pra-stf.v5.2	pra-stF.v9.2	The forms in the texts are those of stF, class 9.
+pra-vi-ni-as.v2	pra-vi-ni-as.v4	The forms in the texts are those of class 4, not 2.
+pra-vi-stf.v5	pra-vi-stF.v9	The forms in the texts are those of stF, class 9.
+prati-Bf.v1	prati-Bf.v3	The forms in the texts are those of class 3, not 1.
+prati-buD.v1	prati-buD.v4	The forms in the texts are those of class 4, not 1.
+prati-gA.v1	prati-i.v2	agAt is the aorist of i (2.4.45).
+prati-gF.v6	prati-gF.v9	The forms in the texts are those of class 9, not 6.
+prati-kzi.v1	prati-kzi.v6	The forms in the texts are those of class 6, not 1.
+prati-sam-stamB.v1	prati-sam-stamB.v9	The forms in the texts are those of class 9, not 1.
+prati-ud-gA.v1	prati-ud-i.v2	agAt is the aorist of i (2.4.45).
+prati-vi-buD.v1	prati-vi-buD.v4	The forms in the texts are those of class 4, not 1.
+sam-A-gA.v1	sam-A-i.v2	agAt is the aorist of i (2.4.45).
+sam-aBi-A-gA.v1	sam-aBi-A-i.v2	agAt is the aorist of i (2.4.45).
+sam-aBi-ava-gA.v1	sam-aBi-ava-i.v2	agAt is the aorist of i (2.4.45).
+sam-aBi-gA.v1	sam-aBi-i.v2	agAt is the aorist of i (2.4.45).
+sam-anu-gA.v1	sam-anu-i.v2	agAt is the aorist of i (2.4.45).
+sam-ava-dA.v1	sam-ava-do.v4	The forms in the texts are those of do, class 4.
+sam-fD.v4.2	sam-fD.v5.2	The forms in the texts are those of class 5, not 4.
+sam-gA.v1	sam-i.v2	agAt is the aorist of i (2.4.45).
+sam-kfz.v6	sam-kfz.v1	The forms in the texts are those of class 1, not 6.
+sam-kliS.v9	sam-kliS.v4	The forms in the texts are those of class 4, not 9.
+sam-kliS.v9.2	sam-kliS.v4.2	The forms in the texts are those of class 4, not 9.
+sam-kuYc.v1	sam-kuc.v6	The forms in the texts are those of kuc, class 6.
+sam-kuc.v1	sam-kuc.v6	The forms in the texts are those of class 6, not 1.
+sam-kzi.v1	sam-kzi.v5	The forms in the texts are those of class 5, not 1.
+sam-kzuB.v1	sam-kzuB.v4	The forms in the texts are those of class 4, not 1.
+sam-kzuB.v1.2	sam-kzuB.v4.2	The forms in the texts are those of class 4, not 1.
+sam-prI.v4.2	sam-prI.v9.2	The forms in the texts are those of class 9, not 4.
+sam-pra-kAs.v1	sam-pra-kAS.v1	The forms in the texts are those of kAS, class 1.
+sam-ri.v6	sam-rI.v9	The forms in the texts are those of rI, class 9.
+sam-stamB.v1.2	sam-stamB.v9.2	The forms in the texts are those of class 9, not 1.
+sam-ud-gA.v1	sam-ud-i.v2	agAt is the aorist of i (2.4.45).
+stamB.v1.2	stamB.v9.2	The forms in the texts are those of class 9, not 1.
+ud-A-gA.v1	ud-A-i.v2	agAt is the aorist of i (2.4.45).
+ud-gA.v1	ud-i.v2	agAt is the aorist of i (2.4.45).
+ud-gF.v9	ud-gF.v6	The forms in the texts are those of class 6, not 9.
+ud-kfz.v6	ud-kfz.v1	The forms in the texts are those of class 1, not 6.
+ud-stamB.v1.2	ud-stamB.v9.2	The forms in the texts are those of class 9, not 1.
+upa-A-gA.v1	upa-A-i.v2	agAt is the aorist of i (2.4.45).
+upa-gA.v1	upa-i.v2	agAt is the aorist of i (2.4.45).
+upa-maT.v1	upa-manT.v1	The forms in the texts are those of manT, class 1.
+upa-mfz.v1.2	upa-mfz.v4.2	The forms in the texts are those of class 4, not 1.
+upa-pra-gA.v1	upa-pra-i.v2	agAt is the aorist of i (2.4.45).
+upa-pra-iz.v6	upa-pra-iz.v4	The forms in the texts are those of class 4, not 6.
+upa-stamB.v1.2	upa-stamB.v9.2	The forms in the texts are those of class 9, not 1.
+vi-Bf.v1	vi-Bf.v3	The forms in the texts are those of class 3, not 1.
+vi-BraMS.v1	vi-BraMS.v4	The forms in the texts are those of class 4, not 1.
+vi-DU.v10	vi-DU.v5	The forms in the texts are those of class 5, not 10.
+vi-Siz.v1.2	vi-Siz.v7.2	The forms in the texts are those of class 7, not 1.
+vi-apa-kfz.v6	vi-apa-kfz.v1	The forms in the texts are those of class 1, not 6.
+vi-ati-gA.v1	vi-ati-i.v2	agAt is the aorist of i (2.4.45).
+vi-buD.v1	vi-buD.v4	The forms in the texts are those of class 4, not 1.
+vi-fD.v4.2	vi-fD.v5.2	The forms in the texts are those of class 5, not 4.
+vi-fD.v4.3	vi-fD.v5.3	The forms in the texts are those of class 5, not 4.
+vi-gA.v1	vi-i.v2	agAt is the aorist of i (2.4.45).
+vi-kfz.v6	vi-kfz.v1	The forms in the texts are those of class 1, not 6.
+vi-kzuB.v1	vi-kzuB.v4	The forms in the texts are those of class 4, not 1.
+vi-kzuB.v1.2	vi-kzuB.v4.2	The forms in the texts are those of class 4, not 1.
+vi-maT.v1	vi-manT.v9	The forms in the texts are those of manT, class 9.
+vi-pari-gA.v1	vi-pari-i.v2	agAt is the aorist of i (2.4.45).
+vi-stamB.v1	vi-stamB.v9	The forms in the texts are those of class 9, not 1.
+vi-stamB.v1.2	vi-stamB.v9.2	The forms in the texts are those of class 9, not 1.
+vi-stf.v5	vi-stF.v9	The forms in the texts are those of stF, class 9.
+vi-stf.v5.2	vi-stF.v9.2	The forms in the texts are those of stF, class 9.
+vi-yuj.v4	vi-yuj.v7	The forms in the texts are those of class 7, not 4.
+cid.ind	cit.ind	The same word; so written before another word.
+daSa.adj	daSan.num	"Ten" is daSan; daSa is its form.
+sapta.adj	saptan.num	"Seven" is saptan; sapta is its form.
+azwa.adj	azwan.num	"Eight" is azwan; azwa is its form.
+# ---- Lines of content/meanings for one half of an entry that held two verbs: id|English of the line
+jAraRa.adj|digesting, causing decay	jAraRa.adj.2	The adjective; the process of alchemy is the noun.
+vi-vas.v1|to dawn, to grow light	vi-ucC.v6	"To dawn" is ucCati, not vasati "to live".

@@ -1,0 +1,115 @@
+/* Colours, type and spacing of the design (vanGogh "S1", page "Design kit"). Use these names, never raw colours. */
+:root {
+  color-scheme: light;
+  --ink: #321f22;
+  --secondary: #6f574e;
+  --action: #9e3021;
+  --action-hover: #852516;
+  --on-action: #fffcf6;
+  --accent: #932c22;
+  --title: #671829;
+  --selection: #f8dcb0;
+  --on-selection: #932c22;
+  --canvas: #f7f0e3;
+  --paper: #fffcf6;
+  --soft: #fbecd9;
+  --calm: #f9f2e7;
+  --track: #efe4d1;
+  --border: #e7d7bc;
+  --card-border: #d8b989;
+  --gold: #b17830;
+  --margin-line: #e1c796;
+  --field-border: #a08672;
+
+  --error: #b62b42;
+  --error-soft: #fff0f1;
+  --check: #945606;
+  --check-soft: #fff5de;
+  --suggestion: #932c22;
+  --suggestion-soft: #fbecd9;
+  --unknown: #6f574e;
+  --unknown-soft: #f9f2e7;
+  --good: #167457;
+  --good-soft: #e4f6ef;
+
+  --desk: linear-gradient(145deg, #fffcf6 10%, #fffdf7 52%, #fbf0da 100%);
+  --panel: linear-gradient(178deg, #fae8cb 0%, #fff9ed 26%, #fffcf6 50%);
+  --tools: linear-gradient(178deg, #fff2de 0%, #fffcf6 33%);
+  --side: linear-gradient(180deg, #520f20 0%, #650f20 56%, #560418 100%);
+  --side-foot: #59071b;
+  --phone-head: #581224;
+  --veil: #2c130f73;
+
+  --shadow-card: 0 2px 4px #6030140f;
+  --shadow-desk: 0 4px 14px #5a25130d;
+  --shadow-sheet: 0 -6px 20px #491d0c1a;
+  --shadow-menu: 0 12px 38px #2c130f36, 0 2px 6px #2c130f12;
+
+  /* on the maroon sidebar and phone header: the same by day and by night */
+  --side-ink: #fff0db;
+  --side-icon: #f4c47f;
+  --side-gold: #d9a25f;
+  --side-active: linear-gradient(96deg, #ffecc0 0%, #f3c37b 100%);
+  --side-active-ink: #631320;
+
+  --sanskrit: "Shobhika", "Noto Serif Devanagari", serif;
+  --iast: "Noto Serif", serif;
+  --body: "DM Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --display: "Noto Serif", "Noto Serif Devanagari", serif;
+
+  --side-width: 14.5rem;
+  --head-height: 5rem;
+  --tabs-height: 0rem;
+  --gutter: 2rem;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #fff4e0;
+  --secondary: #cbb7ab;
+  --action: #ffbc80;
+  --action-hover: #ffcd9f;
+  --on-action: #3c170e;
+  --accent: #ffc28a;
+  --title: #fed7aa;
+  --selection: #683827;
+  --on-selection: #ffc28a;
+  --canvas: #160f13;
+  --paper: #241a1d;
+  --soft: #3d2926;
+  --calm: #302226;
+  --track: #533a35;
+  --border: #533a35;
+  --card-border: #6d4437;
+  --gold: #dba362;
+  --margin-line: #6d4837;
+  --field-border: #8d6d60;
+
+  --error: #ffadb0;
+  --error-soft: #442835;
+  --check: #ffcb80;
+  --check-soft: #403224;
+  --suggestion: #ffc28a;
+  --suggestion-soft: #3d2926;
+  --unknown: #cbb7ab;
+  --unknown-soft: #302226;
+  --good: #7fdac0;
+  --good-soft: #153931;
+
+  --desk: linear-gradient(150deg, #251a1d 0%, #241b1d 53%, #302022 100%);
+  --panel: linear-gradient(175deg, #3d2521 0%, #241a1d 37%, #241a1d 100%);
+  --tools: linear-gradient(175deg, #38231f 0%, #241a1d 33%);
+  --side: linear-gradient(180deg, #291018 0%, #3e0e19 56%, #510316 100%);
+  --side-foot: #4f0416;
+  --phone-head: #320f1a;
+  --veil: #000000a6;
+
+  --shadow-card: none;
+  --shadow-desk: none;
+  --shadow-sheet: 0 -6px 20px #0006;
+  --shadow-menu: 0 12px 38px #0008;
+}
+
+@media (max-width: 899px) {
+  :root { --head-height: 4rem; --tabs-height: 4.75rem; --gutter: 1.25rem; }
+}

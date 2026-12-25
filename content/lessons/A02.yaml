@@ -1,0 +1,175 @@
+id: A02
+steps:
+  - kind: explain
+    text:
+      hi: |
+        परिचय के दो वाक्य हैं।
+
+        - **मम नाम मोहनः।** = मेरा नाम मोहन है।
+        - **मम नाम गीता।** = मेरा नाम गीता है।
+
+        **मम** = मेरा, मेरी, मेरे। **नाम** = नाम। "है" के लिए कुछ नहीं लिखा, और वाक्य पूरा है। परिचय जैसे वाक्यों में संस्कृत "है" को प्रायः छोड़ देती है। लिखना चाहें तो **अस्ति** = है: **मम नाम मोहनः अस्ति।**
+      en: |
+        There are two sentences for introducing yourself.
+
+        - **मम नाम मोहनः।** = My name is Mohana.
+        - **मम नाम गीता।** = My name is Gita.
+
+        **मम** = my. **नाम** = name. Nothing is written for "is", and the sentence is complete. In sentences like these Sanskrit usually leaves "is" out. If you want to write it, **अस्ति** = is: **मम नाम मोहनः अस्ति।**
+  - kind: explain
+    text:
+      hi: |
+        ### मोहन से मोहनः
+        हिन्दी में "मोहन" जैसा का तैसा रहता है। संस्कृत में जो शब्द वाक्य का कर्ता है, यानी जिसकी बात हो रही है, वह अपना चिह्न लेता है:
+
+        | अंत | चिह्न | उदाहरण |
+        |---|---|---|
+        | अ वाला पुल्लिंग शब्द | **-ः** | **रामः**, **मोहनः** |
+        | आ वाला स्त्रीलिंग शब्द | कुछ नहीं | **सीता**, **गीता** |
+        | इ या उ वाला पुल्लिंग नाम | **-ः** | **रविः**, **विष्णुः** |
+        | ई वाला स्त्रीलिंग नाम | कुछ नहीं | **पार्वती** |
+
+        **ः** को विसर्ग कहते हैं। इसे हल्के "ह" की तरह बोलिए, पिछले स्वर को छूते हुए: **रामः** = राम(ह)।
+
+        अपना नाम इनमें से किसी एक पंक्ति में रखिए। एक अपवाद है, जिसमें ई के बाद भी **ः** लगता है: **लक्ष्मीः** = लक्ष्मी।
+      en: |
+        ### From Mohana to mohanaḥ
+        In Hindi the name stays as it is. In Sanskrit the subject, the one we are talking about, takes a mark of its own:
+
+        | Ending | Mark | Example |
+        |---|---|---|
+        | masculine word in -a | **-ः** | **रामः**, **मोहनः** |
+        | feminine word in -ā | none | **सीता**, **गीता** |
+        | masculine name in -i or -u | **-ः** | **रविः**, **विष्णुः** |
+        | feminine name in -ī | none | **पार्वती** |
+
+        **ः** is called visarga. Say it as a light "h" touching the vowel before it: **रामः** is spoken rāma(h).
+
+        Put your own name in one of these rows. There is one exception, with **ः** after -ī: **लक्ष्मीः** = Lakṣmī.
+  - kind: explain
+    text:
+      hi: |
+        ### मैं कौन हूँ
+
+        | पुरुष | स्त्री | अर्थ |
+        |---|---|---|
+        | **छात्रः** | **छात्रा** | विद्यार्थी |
+        | **शिक्षकः** | **शिक्षिका** | अध्यापक, अध्यापिका |
+        | **लेखकः** | **लेखिका** | लेखक, लेखिका |
+        | **चिकित्सकः** | **चिकित्सिका** | डॉक्टर |
+        | **भारतीयः** | **भारतीया** | भारत का, भारत की |
+
+        **अस्मि** = हूँ। **अहं छात्रः अस्मि** और **अहं छात्रः** दोनों सही हैं। **अस्मि** न लिखें तो **अहम्** ज़रूर लिखें, नहीं तो पता नहीं चलेगा कि बात किसकी है।
+      en: |
+        ### Who I am
+
+        | A man | A woman | Meaning |
+        |---|---|---|
+        | **छात्रः** | **छात्रा** | student |
+        | **शिक्षकः** | **शिक्षिका** | teacher |
+        | **लेखकः** | **लेखिका** | writer |
+        | **चिकित्सकः** | **चिकित्सिका** | doctor |
+        | **भारतीयः** | **भारतीया** | Indian |
+
+        **अस्मि** = am. **अहं छात्रः अस्मि** and **अहं छात्रः** are both correct. If you leave out **अस्मि**, keep **अहम्**, or no one can tell who is meant.
+  - {kind: example, example: {text: "मम नाम राधा। अहं लेखिका अस्मि।", meaning: {hi: "मेरा नाम राधा है। मैं लेखिका हूँ।", en: "My name is Radha. I am a writer."}, composed: true}}
+  - {kind: example, example: {text: "अहं भारतीयः। अहं चिकित्सकः न अस्मि।", meaning: {hi: "मैं भारतीय हूँ। मैं डॉक्टर नहीं हूँ।", en: "I am Indian. I am not a doctor."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A02-1
+      kind: match
+      prompt: {hi: "पुरुष और स्त्री के शब्दों के जोड़े बनाइए।", en: "Pair the word for a man with the word for a woman."}
+      options: ["**छात्रः**|**छात्रा**", "**लेखकः**|**लेखिका**", "**शिक्षकः**|**शिक्षिका**", "**चिकित्सकः**|**चिकित्सिका**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "आरंभ के अक्षर दोनों में एक-से हैं।", en: "Both words of a pair begin alike."}]
+      skills: [stem.a-m, stem.aa-f]
+  - kind: exercise
+    exercise:
+      id: A02-2
+      kind: letter
+      prompt: {hi: "\"राम\" को वाक्य का कर्ता बनाइए। छूटा चिह्न भरिए।", en: "Make \"Rāma\" the subject. Supply the missing sign."}
+      show: "राम_"
+      answers: ["रामः"]
+      hints: [{hi: "दो बिंदियों वाला चिह्न, जो हल्के \"ह\" जैसा सुनाई देता है।", en: "The sign with two dots that sounds like a light \"h\"."}]
+      skills: [script.visarga, case.1.s]
+  - kind: exercise
+    exercise:
+      id: A02-3
+      kind: choose
+      prompt: {hi: "एक स्त्री कहती है: मैं भारतीय हूँ। कौन-सा वाक्य सही है?", en: "A woman says: I am Indian. Which sentence is right?"}
+      options: ["**अहं भारतीयः अस्मि**", "**अहं भारतीया अस्मि**"]
+      answers: ["1"]
+      hints: [{hi: "स्त्रीलिंग शब्द किस स्वर पर समाप्त होता है?", en: "In which vowel does the feminine word end?"}]
+      explain: {hi: "हिन्दी \"भारतीय\" दोनों के लिए एक है। संस्कृत में स्त्री के लिए **भारतीया**।", en: "Hindi uses one word for both. In Sanskrit a woman is **भारतीया**."}
+      skills: [stem.aa-f, "word:BAratIya.adj"]
+  - kind: exercise
+    exercise:
+      id: A02-4
+      kind: fill
+      prompt: {hi: "मेरा नाम कृष्ण है।", en: "My name is Krishna."}
+      show: "___ नाम कृष्णः।"
+      answers: ["मम"]
+      hints: [{hi: "\"मेरा\" के लिए दो अक्षरों का शब्द, दोनों अक्षर एक-से।", en: "The word for \"my\" has two syllables, both the same."}]
+      skills: [syntax.copula, "word:asmad.pron"]
+  - kind: exercise
+    exercise:
+      id: A02-5
+      kind: fill
+      prompt: {hi: "मैं शिक्षक हूँ।", en: "I am a teacher (a man speaking)."}
+      show: "अहं शिक्षकः ___।"
+      answers: ["अस्मि"]
+      hints: [{hi: "\"हूँ\" के लिए अलग शब्द भी है। यह भी **-मि** पर समाप्त होता है।", en: "There is a separate word for \"am\". It too ends in **-मि**."}]
+      skills: ["word:as.v2"]
+  - kind: exercise
+    exercise:
+      id: A02-6
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मम नाम मीरा। अहं छात्रा।"
+      answers: ["hi:मेरा नाम मीरा है। मैं छात्रा हूँ।", "hi:मेरा नाम मीरा है। मैं विद्यार्थी हूँ।", "en:My name is Mira. I am a student."]
+      hints: [{hi: "\"है\" और \"हूँ\" लिखे नहीं गए, पर अर्थ में हैं।", en: "\"Is\" and \"am\" are not written, but they are meant."}]
+      skills: [syntax.copula]
+  - kind: exercise
+    exercise:
+      id: A02-7
+      kind: to_sanskrit
+      prompt: {hi: "मैं लेखक हूँ। (बोलने वाला पुरुष है)", en: "I am a writer. (A man is speaking.)"}
+      answers: ["अहं लेखकः [अस्मि]", "लेखकः अस्मि"]
+      hints: [{hi: "\"लेखक\" यहाँ कर्ता के बारे में बताता है, इसलिए वह भी **-ः** लेगा।", en: "The word for writer describes the subject, so it takes **-ः** as well."}]
+      skills: [case.1.s, syntax.copula]
+  - kind: exercise
+    exercise:
+      id: A02-8
+      kind: fix
+      prompt: {hi: "एक चिह्न छूट गया है: मेरा नाम राम है।", en: "One sign is missing: My name is Rāma."}
+      show: "मम नाम राम।"
+      answers: ["मम नाम रामः [अस्ति]"]
+      hints: [{hi: "हिन्दी का नाम संस्कृत वाक्य में आते ही क्या लेता है?", en: "What does a name take when it enters a Sanskrit sentence?"}]
+      explain: {hi: "अंत में **अस्ति** लिखना भी सही है; छोड़ना अधिक सहज है।", en: "Adding **अस्ति** at the end is also right; leaving it out is more natural."}
+      skills: [script.visarga, case.1.s]
+  - kind: exercise
+    exercise:
+      id: A02-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: मैं यहाँ शिक्षिका हूँ।", en: "Build the sentence: I am a teacher here."}
+      options: ["अस्मि", "शिक्षिका", "अत्र", "अहम्"]
+      answers: ["अहम् अत्र शिक्षिका अस्मि"]
+      hints: [{hi: "क्रिया को अंत में रखकर देखिए।", en: "Try the verb at the end."}]
+      skills: ["word:SikzikA.n", "word:atra.ind"]
+  - kind: exercise
+    exercise:
+      id: A02-10
+      kind: to_sanskrit
+      prompt: {hi: "मेरा नाम सीता है। आज मैं लिख रही हूँ।", en: "My name is Sita. Today I am writing."}
+      answers: ["मम नाम सीता [अस्ति]। अद्य [अहम्] लिखामि"]
+      hints: [{hi: "पहला वाक्य इस पाठ का है, दूसरा पिछले पाठ का।", en: "The first sentence is from this lesson, the second from the last one."}]
+      skills: [syntax.copula, tense.lat.1.s]
+  - kind: write
+    text:
+      hi: "अब अपना परिचय दीजिए। अपना पेशा ऊपर की सूची में न हो, तो **अहं … न अस्मि** लिखकर बताइए कि आप क्या नहीं हैं।"
+      en: "Now introduce yourself. If your work is not in the list above, use **अहं … न अस्मि** to say what you are not."
+    exercise:
+      id: A02-11
+      kind: free_write
+      prompt: {hi: "अपना नाम, अपना परिचय और आज का एक काम: तीन वाक्य।", en: "Your name, who you are, and one thing you do today: three sentences."}
+      skills: [syntax.copula, write.day]

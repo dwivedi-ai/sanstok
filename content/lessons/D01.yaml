@@ -1,0 +1,236 @@
+id: D01
+steps:
+  - kind: explain
+    text:
+      hi: |
+        पाठ C05 से C07 में आपने जुड़ा हुआ पाठ पढ़ना सीखा। अब वही रास्ता उलटी दिशा में: अलग शब्दों को आप स्वयं जोड़ेंगे।
+
+        **सन्धिः** = संधि, दो शब्दों का मेल। **स्वरः** = स्वर। स्वर **ह्रस्वः** = छोटा (अ, इ, उ) या **दीर्घः** = लंबा (आ, ई, ऊ) होता है।
+
+        ### स्वर से स्वर मिले
+
+        | अंत + आरंभ | फल | अलग | जुड़ा |
+        |---|---|---|---|
+        | एक ही स्वर, छोटा या लंबा | वही स्वर, लंबा | **न अस्ति** | **नास्ति** |
+        | अ/आ + इ, उ, ऋ | **-ए-**, **-ओ-**, **-अर्-** | **च इति** | **चेति** |
+        | अ/आ + ए, ओ | **-ऐ-**, **-औ-** | **अद्य एव** | **अद्यैव** |
+        | इ, उ + दूसरा स्वर | **-य्-**, **-व्-** | **इति अपि** | **इत्यपि** |
+        | ए, ओ + अ | अ लुप्त, उसकी जगह ऽ | **वने अत्र** | **वनेऽत्र** |
+        | ए + दूसरा स्वर | ए का अ, और बीच में जगह | **वने आसीत्** | **वन आसीत्** |
+
+        ऽ चिह्न का नाम **अवग्रहः** = अवग्रह है। वह बताता है कि यहाँ एक अ था; उसे बोलते नहीं।
+      en: |
+        In lessons C05 to C07 you learned to read joined text. Now take the same road the other way: you join the words yourself.
+
+        **सन्धिः** = a join between two words. **स्वरः** = a vowel. A vowel is **ह्रस्वः** = short (a, i, u) or **दीर्घः** = long (ā, ī, ū).
+
+        ### Vowel meets vowel
+
+        | End + beginning | Result | Apart | Joined |
+        |---|---|---|---|
+        | the same vowel, short or long | that vowel, long | **न अस्ति** | **नास्ति** |
+        | a/ā + i, u, ṛ | **-ए-**, **-ओ-**, **-अर्-** | **च इति** | **चेति** |
+        | a/ā + e, o | **-ऐ-**, **-औ-** | **अद्य एव** | **अद्यैव** |
+        | i, u + another vowel | **-य्-**, **-व्-** | **इति अपि** | **इत्यपि** |
+        | e, o + a | a disappears, ऽ marks its place | **वने अत्र** | **वनेऽत्र** |
+        | e + another vowel | e becomes a, and a gap stays | **वने आसीत्** | **वन आसीत्** |
+
+        The sign ऽ is called **अवग्रहः** = avagraha. It tells you that an a stood here; it is not spoken.
+  - kind: explain
+    text:
+      hi: |
+        ### विसर्ग से मेल
+
+        **विसर्गः** = विसर्ग। पहले देखिए कि उससे पहले कौन-सा स्वर है, फिर अगली ध्वनि।
+
+        | अंत | अगली ध्वनि | फल | अलग | जुड़ा |
+        |---|---|---|---|---|
+        | **-अः** | अ | **-ओऽ** | **रामः अपि** | **रामोऽपि** |
+        | **-अः** | घोष व्यंजन: वर्गों के 3-4-5, य र ल व ह | **-ओ** | **रामः गच्छति** | **रामो गच्छति** |
+        | **-अः** | दूसरा स्वर | **-अ**, बीच में जगह | **रामः इव** | **राम इव** |
+        | **-आः** | स्वर या घोष व्यंजन | **-आ** | **बालकाः आगताः** | **बालका आगताः** |
+        | **-इः**, **-उः** आदि | स्वर या घोष व्यंजन | **-इर्**, **-उर्** | **कविः अत्र** | **कविरत्र** |
+        | कोई भी | च, छ | **-श्च** | **रामः च** | **रामश्च** |
+        | कोई भी | त, थ | **-स्त** | **रामः तत्र** | **रामस्तत्र** |
+        | कोई भी | क ख प फ श ष स | विसर्ग वही | **रामः पठति** | **रामः पठति** |
+
+        घोष व्यंजन वे हैं जिन्हें बोलते समय गला काँपता है: ग, ज, द, ब, म।
+      en: |
+        ### Joining a visarga
+
+        **विसर्गः** = visarga, the two dots. Look first at the vowel before it, then at the next sound.
+
+        | End | Next sound | Result | Apart | Joined |
+        |---|---|---|---|---|
+        | **-अः** | a | **-ओऽ** | **रामः अपि** | **रामोऽपि** |
+        | **-अः** | voiced consonant: g gh ṅ, j jh ñ and so on, y r l v h | **-ओ** | **रामः गच्छति** | **रामो गच्छति** |
+        | **-अः** | another vowel | **-अ**, a gap stays | **रामः इव** | **राम इव** |
+        | **-आः** | vowel or voiced consonant | **-आ** | **बालकाः आगताः** | **बालका आगताः** |
+        | **-इः**, **-उः** and so on | vowel or voiced consonant | **-इर्**, **-उर्** | **कविः अत्र** | **कविरत्र** |
+        | any | c, ch | **-श्च** | **रामः च** | **रामश्च** |
+        | any | t, th | **-स्त** | **रामः तत्र** | **रामस्तत्र** |
+        | any | k kh p ph ś ṣ s | visarga stays | **रामः पठति** | **रामः पठति** |
+
+        A voiced consonant is one that makes the throat hum: g, j, d, b, m.
+  - kind: explain
+    text:
+      hi: |
+        ### तीन शब्द जो अपनी चलाते हैं
+
+        1. **सः** और **एषः** हर व्यंजन से पहले विसर्ग छोड़ देते हैं: **स गच्छति**, **एष बालकः**। ~~सो गच्छति~~ मत लिखिए। केवल अ से पहले **सोऽपि**; दूसरे स्वर से पहले **स आगतः**; वाक्य के अंत में **सः**।
+        2. **पुनः** और **प्रातः** का विसर्ग असल में र् है: **पुनरपि**, **प्रातरेव**।
+        3. र् के आगे र आए, तो एक र् हटता है और पिछला स्वर लंबा हो जाता है: **कविः रचयति** से **कवी रचयति**।
+
+        जहाँ आप रुकते हैं, वहाँ संधि नहीं होती। इसलिए वाक्य के अंत और अगले वाक्य के आरंभ को न जोड़ें।
+      en: |
+        ### Three words with a will of their own
+
+        1. **सः** and **एषः** drop the visarga before every consonant: **स गच्छति**, **एष बालकः**. Do not write ~~सो गच्छति~~. Only before a do you get **सोऽपि**; before another vowel **स आगतः**; at the end of a sentence **सः**.
+        2. The visarga of **पुनः** and **प्रातः** is really an r: **पुनरपि**, **प्रातरेव**.
+        3. When r meets r, one of them goes and the vowel before it becomes long: **कविः रचयति** gives **कवी रचयति**.
+
+        There is no join where you pause. So never join the end of one sentence to the beginning of the next.
+  - kind: read
+    text:
+      hi: |
+        एक ही अनुच्छेद, पहले अलग शब्दों में:
+
+        **अत्र एकः वृद्धः कविः आसीत्। सः प्रतिदिनं नद्याः तीरे उपविशति स्म। एकदा एकः शिशुः तत्र आगतः। सः कविः अद्य अपि तं शिशुं स्मरति।**
+
+        नीचे वही जुड़ा हुआ है। हर मेल पर रुकिए और ऊपर की तालिका में उसका नियम ढूँढ़िए।
+      en: |
+        One paragraph, first with the words apart:
+
+        **अत्र एकः वृद्धः कविः आसीत्। सः प्रतिदिनं नद्याः तीरे उपविशति स्म। एकदा एकः शिशुः तत्र आगतः। सः कविः अद्य अपि तं शिशुं स्मरति।**
+
+        Below it is joined. Stop at every join and find its rule in the tables above.
+    example:
+      text: "अत्रैको वृद्धः कविरासीत्। स प्रतिदिनं नद्यास्तीर उपविशति स्म। एकदैकः शिशुस्तत्रागतः। स कविरद्यापि तं शिशुं स्मरति।"
+      meaning:
+        hi: "यहाँ एक बूढ़े कवि थे। वे रोज़ नदी के किनारे बैठते थे। एक बार एक बच्चा वहाँ आया। वे कवि आज भी उस बच्चे को याद करते हैं।"
+        en: "There was an old poet here. Every day he used to sit on the bank of the river. Once a child came there. The poet remembers that child even today."
+      composed: true
+  - kind: exercise
+    exercise:
+      id: D01-1
+      kind: match
+      prompt: {hi: "जुड़े रूप को उसके अलग शब्दों से मिलाइए।", en: "Match each joined form with its separate words."}
+      options: ["**नास्ति**|न + अस्ति", "**चेति**|च + इति", "**अद्यैव**|अद्य + एव", "**इत्यपि**|इति + अपि", "**वनेऽत्र**|वने + अत्र"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "जुड़े रूप के बीच का स्वर बोलिए। वह किन दो स्वरों से बना है?", en: "Say the vowel in the middle of the joined form. Which two vowels made it?"}]
+      skills: [sandhi.read.vowel, sandhi.write.vowel]
+  - kind: exercise
+    exercise:
+      id: D01-2
+      kind: choose
+      prompt: {hi: "किस शब्द से पहले **बालकः** का रूप **बालको** हो जाता है? एक चुनिए।", en: "Before which word does **बालकः** turn into **बालको**? Choose one."}
+      options: ["**पठति**", "**वदति**", "**तिष्ठति**", "**हसति**"]
+      answers: ["1", "3"]
+      hints: [{hi: "गले पर हाथ रखकर हर शब्द की पहली ध्वनि बोलिए।", en: "Put a hand on your throat and say the first sound of each word."}]
+      explain: {hi: "व और ह घोष हैं, प और त नहीं। त से पहले विसर्ग स् बनता है।", en: "v and h are voiced; p and t are not. Before t the visarga becomes s."}
+      skills: [sandhi.write.visarga]
+  - kind: exercise
+    exercise:
+      id: D01-3
+      kind: type_form
+      prompt: {hi: "दोनों शब्द जोड़कर लिखिए।", en: "Join the two words."}
+      show: "अत्र एव"
+      answers: ["अत्रैव"]
+      hints: [{hi: "तालिका की तीसरी पंक्ति देखिए: अ के आगे ए।", en: "Look at the third row of the table: a meets e."}]
+      skills: [sandhi.write.vowel]
+  - kind: exercise
+    exercise:
+      id: D01-4
+      kind: type_form
+      prompt: {hi: "दोनों शब्द जोड़कर लिखिए।", en: "Join the two words."}
+      show: "अस्तु एतत्"
+      answers: ["अस्त्वेतत्"]
+      hints: [{hi: "उ के आगे दूसरा स्वर आए, तो उ किस व्यंजन में बदलता है?", en: "When u meets a different vowel, which consonant does it turn into?"}]
+      skills: [sandhi.write.vowel]
+  - kind: exercise
+    exercise:
+      id: D01-5
+      kind: type_form
+      prompt: {hi: "दोनों शब्द जोड़कर लिखिए।", en: "Join the two words."}
+      show: "गुरुः अवदत्"
+      answers: ["गुरुरवदत्"]
+      hints: [{hi: "विसर्ग से पहले उ है, अ नहीं। इसलिए ओ नहीं बनेगा।", en: "The vowel before the visarga is u, not a. So there will be no o."}]
+      skills: [sandhi.write.visarga]
+  - kind: exercise
+    exercise:
+      id: D01-6
+      kind: letter
+      prompt: {hi: "छूटा हुआ चिह्न लगाइए: “राजा यहाँ”।", en: "Put in the missing sign: “the king here”."}
+      show: "नृपो_त्र"
+      answers: ["नृपोऽत्र"]
+      hints: [{hi: "यहाँ एक अ था, जो अब बोला नहीं जाता।", en: "An a stood here that is no longer spoken."}]
+      skills: [sandhi.write.visarga]
+  - kind: exercise
+    exercise:
+      id: D01-7
+      kind: fill
+      prompt: {hi: "यह पेड़ बहुत बड़ा है। (शब्द जुड़े हुए लिखे हैं।)", en: "This tree is very big. (The words are written joined.)"}
+      show: "___ वृक्षोऽतीव विशालः।"
+      answers: ["एष"]
+      hints: [{hi: "पुल्लिंग “यह”। अगला शब्द व्यंजन से शुरू होता है।", en: "The masculine word for “this”. The next word begins with a consonant."}]
+      explain: {hi: "**एषः** भी **सः** की तरह व्यंजन से पहले विसर्ग छोड़ देता है।", en: "Like **सः**, **एषः** drops its visarga before a consonant."}
+      skills: [sandhi.write.visarga]
+  - kind: exercise
+    exercise:
+      id: D01-8
+      kind: fix
+      prompt: {hi: "एक मेल गलत है। सुधारिए: वह गाँव जाता है।", en: "One join is wrong. Repair: He goes to the village."}
+      show: "सो ग्रामं गच्छति।"
+      answers: ["स_ग्रामं गच्छति"]
+      hints: [{hi: "यह शब्द तीन मनमौजी शब्दों में से एक है।", en: "This is one of the three words with a will of their own."}]
+      skills: [sandhi.write.visarga]
+  - kind: exercise
+    exercise:
+      id: D01-9
+      kind: fix
+      prompt: {hi: "एक मेल गलत है। सुधारिए: आप फिर भी बताइए।", en: "One join is wrong. Repair: Do tell me once more."}
+      show: "पुनोऽपि वदतु भवान्।"
+      answers: ["पुनरपि वदतु (भवान्/भवती)"]
+      hints: [{hi: "इस शब्द का विसर्ग असल में किस ध्वनि से बना है?", en: "Which sound does the visarga of this word really stand for?"}]
+      skills: [sandhi.write.visarga, "word:punar.ind"]
+  - kind: exercise
+    exercise:
+      id: D01-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। गुरु पढ़ाई पूरी करने वाले शिष्य से यह कहते हैं। हर **-ओ** एक विसर्ग था। (**मातृदेवः** = जिसके लिए माता देवता हो)", en: "Write the meaning. A teacher says this to a student who has finished his studies. Every **-ओ** was a visarga. (**मातृदेवः** = one whose mother is a god to him)"}
+      show: "मातृदेवो भव। पितृदेवो भव।"
+      answers: ["hi:माता को देवता मानो। पिता को देवता मानो।", "hi:माता को देव समझने वाले बनो। पिता को देव समझने वाले बनो।", "en:Be one for whom his mother is a god. Be one for whom his father is a god.", "en:Honour your mother as a god. Honour your father as a god."]
+      hints: [{hi: "**भव** “होना” की आज्ञा है: “बनो, हो”।", en: "**भव** is a command from the verb “to be”."}]
+      source: {id: dcs, where: "Taittirīyopaniṣad 1.11"}
+      skills: [sandhi.read.visarga]
+  - kind: exercise
+    exercise:
+      id: D01-11
+      kind: to_sanskrit
+      prompt: {hi: "जोड़कर लिखिए: छात्र भी वहाँ गया।", en: "Write with the words joined: The student went there too."}
+      answers: ["(छात्रोऽपि/शिष्योऽपि) तत्र (गतः/गतवान्)", "तत्र (छात्रोऽपि/शिष्योऽपि) (गतः/गतवान्)", "(छात्रोऽपि/शिष्योऽपि) (तत्रागच्छत्/तत्रागमत्)"]
+      hints: [{hi: "पहले अलग-अलग लिखिए। फिर हर जोड़ पर दो ध्वनियाँ देखिए: “भी” से पहले क्या है?", en: "First write the words apart. Then look at the two sounds at each join: what stands before the word for “too”?"}]
+      skills: [sandhi.write.visarga, sandhi.write.vowel, krt.ta-motion]
+  - kind: write
+    text:
+      hi: |
+        अपने किसी पुराने लेख से चार वाक्य लीजिए, या नए लिखिए: कोई जगह, कोई व्यक्ति, एक घटना। पहले अलग शब्दों में पूरा कीजिए। संधि आखिरी काम है, पहला नहीं।
+
+        जोड़ने के बाद जाँचिए:
+        - हर विसर्ग के आगे कौन-सी ध्वनि है?
+        - **सः**, **एषः**, **पुनः** कहीं आए? वहाँ उनका अपना नियम चला?
+        - वाक्यों के बीच कुछ जुड़ तो नहीं गया?
+        - अंतिम म् से पहले तो कोई बदलाव नहीं किया? व्यंजन जोड़ना अगले पाठ में है।
+      en: |
+        Take four sentences from an old piece of yours, or write new ones: a place, a person, one event. Finish them with the words apart. Joining is the last job, not the first.
+
+        After joining, check:
+        - Which sound follows each visarga?
+        - Did you use **सः**, **एषः** or **पुनः**? Did they follow their own rule?
+        - Did anything get joined across two sentences?
+        - Did you leave other final consonants alone? They come in the next lesson.
+    exercise:
+      id: D01-12
+      kind: free_write
+      prompt: {hi: "चार वाक्य, दो बार: पहले शब्द अलग, फिर स्वर और विसर्ग जोड़कर।", en: "Four sentences, twice: first with the words apart, then with vowels and visargas joined."}
+      skills: [sandhi.write.vowel, sandhi.write.visarga]

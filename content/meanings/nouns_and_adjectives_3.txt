@@ -1,0 +1,163 @@
+# Words of level 1 to 3 whose first meaning was wrong or misleading, or whose Hindi only repeated the Sanskrit word.
+# id|hi|en|usage|source|where|note hi|note en
+abda.n|साल, वर्ष|year|classical|vaidya|45
+abda.n|बादल|cloud|classical|vaidya|45
+aDvara.n|यज्ञ|sacrifice|classical|vaidya|17
+adri.n|पहाड़, पर्वत|mountain|classical|vaidya|13
+adri.n|पत्थर|stone|classical|vaidya|13
+Ahava.n|युद्ध, लड़ाई|battle, war|classical|vaidya|114
+Alaya.n|घर, रहने की जगह|house, dwelling|classical|vaidya|108
+amala.adj|साफ़, निर्मल, बेदाग़|pure, spotless, clean|classical|vaidya|56|हिंदी का "अमल" (लागू करना, आदत) अरबी से आया दूसरा शब्द है।|Hindi amal (putting into practice, habit) is another word, from Arabic.
+amAtya.n|मंत्री, सलाहकार|minister, counsellor|classical|vaidya|56
+aMSu.n|किरण|ray of light|classical|vaidya|1
+antaHpura.n|रनिवास, महल में स्त्रियों का भाग|women's rooms of a palace|classical|vaidya|30
+antaHpura.n|राजा की स्त्रियाँ|the women of a king's household|classical|vaidya|30
+apatya.n|संतान, बाल-बच्चे|offspring, child|classical|vaidya|37
+arRava.n|समुद्र, सागर|ocean, sea|classical|vaidya|64
+atri.n|अत्रि (एक महान ऋषि)|Atri (a great sage)|classical|vaidya|12
+avara.adj|नीचे का, छोटा, घटिया|lower, inferior|classical|vaidya|75
+avyakta.adj|जो दिखाई न दे, अस्पष्ट|not visible, indistinct|classical|vaidya|79
+bAhya.adj|बाहर का, बाहरी|outer, external|classical|vaidya|508
+bfhat.adj|बड़ा, विशाल|large, wide, great|classical|vaidya|511
+bila.n|छेद, बिल, गड्ढा|hole, cavity, pit|classical|vaidya|509
+Boga.n|उपभोग, सुख भोगना|enjoyment, use|classical|vaidya|537
+Buvana.n|लोक, दुनिया|world|classical|vaidya|530|घर या इमारत के लिए दूसरा शब्द है: भवन।|Not a building: Hindi bhavan is another word, Sanskrit bhavana.
+cara.adj|चलने वाला, चलता-फिरता|moving, movable|classical|vaidya|267
+cUrRa.n|चूरा, बुकनी, पिसी हुई चीज़|powder|classical|vaidya|276
+dala.n|पंखुड़ी, पत्ता|petal, leaf|classical|vaidya|327|हिंदी में "दल" प्रायः टोली या पार्टी है; संस्कृत में प्रायः पत्ता या पंखुड़ी।|In Hindi dal is mostly a group or party, in Sanskrit mostly a leaf or petal.
+dala.n|टुकड़ा, हिस्सा|piece, part|classical|vaidya|327
+Danya.adj|भाग्यवान, सौभाग्यशाली|fortunate, blessed|classical|vaidya|353
+DArA.n|बहाव, पानी की धार|stream, flow of water|classical|vaidya|359
+divAkara.n|सूरज, सूर्य|the sun|classical|vaidya|332
+divya.adj|स्वर्ग का, अलौकिक|divine, heavenly|classical|vaidya|332
+Druva.adj|स्थिर, अटल|fixed, firm|classical|vaidya|364
+Druva.adj|निश्चित, पक्का|certain, sure|classical|vaidya|364
+DUpa.n|जलाने की सुगंधित चीज़, उसका धुआँ|incense, its smoke|classical|vaidya|361|सूरज की धूप नहीं; उसके लिए आतप शब्द है।|Not sunshine, as dhūp often is in Hindi: for that there is ātapa.
+dviguRa.adj|दुगुना, दोहरा|double, twofold|classical|vaidya|350
+dvis.ind|दो बार|twice|classical|vaidya|351
+enas.n|पाप, अपराध|sin, crime|classical|vaidya|153
+gadA.n|गदा|mace, club|classical|vaidya|233
+Gana.n|बादल|cloud|classical|vaidya|258
+ganDarva.n|गंधर्व (स्वर्ग के गायक)|Gandharva, a celestial musician|classical|vaidya|234
+garBa.n|कोख, गर्भ|womb|classical|vaidya|237
+garBa.n|गर्भ का बच्चा|embryo, unborn child|classical|vaidya|237
+gAyatrI.n|गायत्री (एक वैदिक छंद और उसमें रचा मंत्र)|Gāyatrī, a Vedic metre and the prayer in it|classical|vaidya|241
+guda.n|गुदा, मलद्वार|anus|technical|vaidya|246
+IkzaRa.n|आँख|eye|classical|vaidya|120
+IkzaRa.n|नज़र, देखना|look, sight|classical|vaidya|120
+juhU.n|यज्ञ में घी डालने की लकड़ी की कलछी|wooden ladle for pouring butter into the fire|classical|vaidya|292
+juhU.n|जीभ (अग्नि की)|tongue (of Agni)|vedic|dcs
+kalaSa.n|घड़ा, कलसा|pitcher, jar|classical|dcs
+kalpa.n|विधि, नियम|rule, manner of acting (above all in a rite)|classical|vaidya|175
+kalpa.n|ब्रह्मा का एक दिन, सृष्टि की पूरी उम्र|a day of Brahmā, an age of the world|classical|vaidya|175
+kapAla.n|खोपड़ी|skull|classical|vaidya|166
+kapAla.n|घड़े का टुकड़ा, ठीकरा|piece of a broken jar|classical|vaidya|166
+karaRa.n|करना, बनाना|doing, making|classical|vaidya|169
+karaRa.n|साधन, औज़ार|instrument, means|classical|vaidya|169
+karaRa.n|इंद्रिय (आँख, कान आदि)|organ of sense|classical|vaidya|169
+ketu.n|झंडा, ध्वज|flag, banner|classical|vaidya|207
+kleSa.n|कष्ट, दुख, पीड़ा|pain, trouble, suffering|classical|vaidya|217
+koSa.n|ख़ज़ाना, भंडार|treasury, store|classical|vaidya|211
+koSa.n|म्यान, खोल|sheath, case, cover|classical|vaidya|211
+kratu.n|यज्ञ|sacrifice|classical|vaidya|213
+kratu.n|संकल्प, इरादा|will, purpose|vedic|dcs
+kzAra.n|खार, तीखा जलाने वाला पदार्थ|alkali, a corrosive substance|technical|vaidya|220
+maDyama.adj|बीच का, मँझला|middle, central|classical|vaidya|550
+maDyama.adj|न बहुत अच्छा न बुरा, औसत|middling, moderate|classical|vaidya|550
+mahI.n|धरती, पृथ्वी|the earth|classical|vaidya|564
+mahI.n|ज़मीन|ground, land|classical|vaidya|564
+manuja.n|मनुष्य, इंसान|man, human being|classical|vaidya|552
+medinI.n|धरती, ज़मीन|the earth, land|classical|vaidya|585
+mUrCA.n|बेहोशी|fainting|classical|dcs
+nakta.n|रात|night|classical|vaidya|365
+niDana.n|मृत्यु, अंत|death, end|classical|vaidya|380
+niDana.n|नाश|destruction, loss|classical|vaidya|380
+pallava.n|कोंपल, नई पत्ती, टहनी|sprout, young shoot, twig|classical|vaidya|425
+pannaga.n|साँप|snake|classical|vaidya|411
+paraspara.adj|आपस का, एक-दूसरे का|mutual, each other's|classical|vaidya|411
+pArTiva.adj|मिट्टी का, धरती का|earthen, of the earth|classical|vaidya|433
+pArTiva.n|राजा|king|classical|vaidya|433
+paruza.adj|रूखा, कड़ा|rough, hard|classical|vaidya|422
+paruza.adj|कठोर, कड़वी (बात)|harsh, unkind (of words)|classical|vaidya|422
+pARqu.n|पांडु (पाँच पांडवों के पिता)|Pāṇḍu (father of the five Pāṇḍavas)|classical|vaidya|429
+pARqu.n|पीलिया|jaundice|technical|vaidya|429
+pASa.n|फंदा, बंधन|noose, snare, fetter|classical|vaidya|435
+pfTu.adj|चौड़ा, विस्तृत, बड़ा|wide, broad, large|classical|vaidya|451
+piRqa.n|गोला, लोंदा|ball, lump|classical|vaidya|436
+piRqa.n|पितरों को दिया जाने वाला अन्न का गोला|ball of food offered to the ancestors|classical|vaidya|436
+prada.adj|देने वाला (समास के अंत में)|giving (at the end of a compound)|classical|dcs
+pradAna.n|देना, दान करना|giving, granting|classical|vaidya|471
+pratyakza.adj|आँखों के सामने का, साफ़ दिखने वाला|visible, before one's eyes, evident|classical|vaidya|469
+preta.n|मरे हुए की आत्मा, भूत|spirit of a dead person, ghost|classical|vaidya|493
+puzwi.n|पोषण, बढ़त|nourishment, growth|classical|vaidya|447|हिंदी में "पुष्टि" प्रायः किसी बात को पक्का करना है; यहाँ बढ़ना और मज़बूत होना है।|In Hindi puṣṭi is mostly the confirming of a report; here it is growing and becoming strong.
+raSmi.n|किरण|ray, beam of light|classical|vaidya|606
+raSmi.n|लगाम, रस्सी|rein, rope|classical|vaidya|606
+ruDira.n|ख़ून, रक्त|blood|classical|vaidya|613
+sadas.n|सभा|assembly|classical|vaidya|752
+sadas.n|बैठने की जगह, निवास|seat, abode|classical|vaidya|752
+Sakra.n|इंद्र|Indra|classical|vaidya|705
+Sakuni.n|चिड़िया, पक्षी|bird|classical|vaidya|704
+Sakuni.n|शकुनि (दुर्योधन का मामा)|Śakuni (uncle of Duryodhana)|classical|vaidya|704
+Sakya.adj|संभव, जो किया जा सके|possible, that can be done|classical|vaidya|705
+Sama.n|मन की शांति, संयम|calm, peace of mind|classical|vaidya|709
+samara.n|युद्ध, लड़ाई|battle, war|classical|vaidya|758
+samIpa.n|पास की जगह, निकटता|nearness, vicinity|classical|vaidya|761
+sarvajYa.adj|सब कुछ जानने वाला|all-knowing|classical|vaidya|766
+Sayana.n|बिस्तर, शय्या|bed, couch|classical|vaidya|709
+Sayana.n|नींद, लेटना|sleep, lying down|classical|vaidya|709
+SEla.n|पहाड़, पर्वत|mountain, hill|classical|vaidya|727
+Seza.adj|बाक़ी, बचा हुआ|remaining, other|classical|vaidya|727
+SIGra.adj|तेज़, फुर्तीला|quick, speedy|classical|vaidya|721
+soma.n|सोम (यज्ञ का पौधा और उसका रस)|soma, a plant used at sacrifices, and its juice|classical|vaidya|798
+soma.n|चाँद, चंद्रमा|the moon|classical|vaidya|798
+SoRita.n|ख़ून, रक्त|blood|classical|vaidya|728
+sparSa.n|छूना, स्पर्श|touch, contact|classical|vaidya|813
+Srotra.n|कान|ear|classical|vaidya|734
+suBaga.adj|सुंदर, मनोहर|lovely, charming|classical|vaidya|786
+suBaga.adj|भाग्यशाली|fortunate|classical|vaidya|786
+Sukra.n|वीर्य|semen|technical|vaidya|722|शुक्र ग्रह और असुरों के गुरु शुक्र पुल्लिंग हैं: शुक्रः।|The planet Venus and the teacher of the demons are masculine: śukraḥ.
+SUra.n|वीर, योद्धा|hero, warrior|classical|vaidya|725
+suta.n|बेटा, पुत्र|son|classical|vaidya|784
+svana.n|आवाज़, ध्वनि|sound, noise|classical|vaidya|820
+svarRa.n|सोना|gold|classical|vaidya|822
+tApa.n|गर्मी, तपन|heat|classical|vaidya|307
+tApa.n|पीड़ा, दुख|pain, distress|classical|vaidya|307
+tawa.n|किनारा, तट|shore, bank|classical|vaidya|299
+tila.n|तिल (पौधा और उसका बीज)|sesame (the plant and its seed)|classical|vaidya|310
+traya.n|तीन का समूह|group of three, triad|classical|vaidya|317
+tris.ind|तीन बार|three times|classical|vaidya|320
+tvazwf.n|त्वष्टा (देवताओं का कारीगर)|Tvaṣṭṛ, the craftsman of the gods|classical|vaidya|321
+tvazwf.n|बढ़ई|carpenter|classical|vaidya|321
+ugra.adj|भयंकर, प्रचंड|terrible, fierce|classical|vaidya|121
+umA.n|उमा, पार्वती|Umā, a name of Pārvatī|classical|vaidya|146
+umA.n|अलसी|flax|technical|dcs
+uraga.n|साँप|snake|classical|vaidya|146
+uru.adj|चौड़ा, विशाल|wide, spacious|classical|vaidya|147|जाँघ के लिए दूसरा शब्द है, लंबे ऊ से: ऊरु।|The word for thigh is another one, with a long ū: ūru.
+utpala.n|नीला कमल|blue lotus|classical|vaidya|127
+utpala.n|कुमुदिनी|water lily|classical|vaidya|127
+uttara.adj|बाद का, अगला|later, following|classical|vaidya|125|"जवाब" के लिए नपुंसक संज्ञा है: उत्तरम्।|For "answer" there is the neuter noun uttaram.
+uttara.adj|उत्तर दिशा का|northern|classical|vaidya|125
+uttara.adj|ऊपर का, बढ़कर, श्रेष्ठ|upper, superior|classical|vaidya|125
+vaDa.n|मार डालना, हत्या|killing, slaughter|classical|vaidya|637
+vAhinI.n|सेना|army|classical|vaidya|657
+vAhinI.n|नदी|river|classical|vaidya|657
+vahni.n|आग, अग्नि|fire|classical|vaidya|649
+vajra.n|वज्र, इंद्र का हथियार|thunderbolt of Indra|classical|vaidya|635
+vajra.n|हीरा|diamond|classical|vaidya|635
+varuRa.n|वरुण (जल और पश्चिम दिशा का देवता)|Varuṇa, god of the ocean and of the west|classical|vaidya|641
+veDa.n|छेदना, बींधना|piercing|classical|vaidya|691|पवित्र ग्रंथ "वेद" दूसरा शब्द है, द से।|The holy Veda is another word, with d and not dh.
+vega.n|तेज़ी, रफ़्तार|speed, force|classical|dcs
+vEra.n|दुश्मनी, शत्रुता|enmity, hostility|classical|vaidya|694
+vfza.n|साँड़, बैल|bull|classical|vaidya|689
+viBu.adj|सब जगह फैला हुआ|present everywhere|classical|vaidya|670
+viBu.adj|शक्तिशाली, समर्थ|mighty, able|classical|vaidya|670
+vimala.adj|साफ़, निर्मल|pure, clean, clear|classical|vaidya|671
+vitta.n|धन, संपत्ति|wealth, property|classical|vaidya|663
+vizama.adj|ऊबड़-खाबड़, असमान|uneven, unequal|classical|vaidya|680
+vizama.adj|कठिन|difficult|classical|vaidya|680
+vyavahAra.n|आचरण, बर्ताव, कामकाज|conduct, behaviour, dealings|classical|vaidya|698
+vyavahAra.n|मुक़दमा, अदालती कार्रवाई|lawsuit, legal procedure|technical|vaidya|698
+yojana.n|योजन (दूरी का नाप, क़रीब तेरह किलोमीटर)|yojana, a measure of distance (8 or 9 miles)|classical|vaidya|600
+yojana.n|जोड़ना, जोतना|joining, yoking|classical|vaidya|600
+raRqA.n|विधवा|widow|classical|vaidya|604
+raRqA.n|स्त्री के लिए अपशब्द|a term of abuse for a woman|classical|vaidya|604

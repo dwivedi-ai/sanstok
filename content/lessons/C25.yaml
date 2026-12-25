@@ -1,0 +1,206 @@
+id: C25
+steps:
+  - kind: explain
+    text:
+      hi: |
+        कहानी के वाक्य अलग-अलग मोतियों जैसे होते हैं। धागा यह सवाल है: अगला काम कौन करता है?
+
+        | अगला काम | धागा | उदाहरण |
+        |---|---|---|
+        | वही व्यक्ति करता है | **-त्वा** या **-य** | **सः शिशुं स्थापयित्वा गतः** = वह बच्चे को रखकर गया |
+        | अब उसकी बात है जिस पर काम हुआ | **-त** | **नकुलेन सर्पः दृष्टः** = नेवले ने साँप को देखा; अब साँप की बात चलेगी |
+        | कोई दूसरा करता है | सप्तमी | **ब्राह्मणे आगते नकुलः अपतत्** = ब्राह्मण के आने पर नेवला (पैरों में) गिरा |
+
+        इन तीनों को आप अलग-अलग पाठों में सीख चुके हैं। कहानी इन्हीं को बारी-बारी से चलाने का नाम है।
+
+        हर अनुच्छेद में एक घटना रखिए, और उसके मोड़ पर एक छोटा शब्द:
+
+        - **एकदा** = एक दिन, **ततः** = तब, **तदनन्तरम्** = उसके बाद
+        - **किन्तु** = पर, **तथापि** = फिर भी
+        - **अथवा** = या फिर
+        - अंत में **तात्पर्यम्** = सार, मतलब या **नीतिः** = नीति, सीख
+
+        हर वाक्य को शब्द से जोड़ना ज़रूरी नहीं। दो-तीन वाक्यों में एक काफ़ी है।
+      en: |
+        The sentences of a story are like loose beads. The thread is one question: who acts next?
+
+        | the next action | the thread | example |
+        |---|---|---|
+        | is done by the same person | **-त्वा** or **-य** | **सः शिशुं स्थापयित्वा गतः** = he put the child down and went |
+        | now we speak of the one acted upon | **-त** | **नकुलेन सर्पः दृष्टः** = the mongoose saw the snake; the story now follows the snake |
+        | is done by someone else | locative | **ब्राह्मणे आगते नकुलः अपतत्** = when the brahmin came, the mongoose fell (at his feet) |
+
+        You have learned all three in separate lessons. Telling a story means using them in turn.
+
+        Give each paragraph one event, and mark its turning point with a small word:
+
+        - **एकदा** = one day, **ततः** = then, **तदनन्तरम्** = after that
+        - **किन्तु** = but, **तथापि** = even so
+        - **अथवा** = or else
+        - at the end **तात्पर्यम्** = the point, the gist, or **नीतिः** = the lesson, wise conduct
+
+        You need not tie every sentence with a word. One in two or three is enough.
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश की कथा, सरल शब्दों में, पहला भाग। (**उज्जयिन्याम्** = उज्जयिनी में, **ब्राह्मणः** = ब्राह्मण, **दानाय** = दान के लिए, **नकुलः** = नेवला, **स्नातुम्** = नहाने के लिए, **ग्रहीष्यति** = ले लेगा, **रक्षिष्यति** = रक्षा करेगा)
+      en: |
+        A story from the Hitopadeśa in simple words, part one. (**उज्जयिन्याम्** = in Ujjayinī, **ब्राह्मणः** = brahmin, **दानाय** = for a gift, **नकुलः** = mongoose, **स्नातुम्** = to bathe, **ग्रहीष्यति** = will take, **रक्षिष्यति** = will guard)
+    example:
+      text: "उज्जयिन्यां कश्चित् ब्राह्मणः वसति स्म। एकदा तस्य पत्नी शिशुं तस्य समीपे स्थापयित्वा स्नातुं गता। तस्यां गतायां राज्ञः भृत्यः आगतः। सः अवदत्, \"राजा त्वां दानाय आह्वयति।\" ब्राह्मणः अचिन्तयत्, \"यदि शीघ्रं न गच्छामि तर्हि अन्यः दानं ग्रहीष्यति। किन्तु कः शिशुं रक्षिष्यति?\" तस्य गृहे नकुलः आसीत्। सः नकुलः तस्य पुत्रः इव प्रियः। ब्राह्मणः तं नकुलं शिशोः समीपे स्थापयित्वा गतः।"
+      meaning: {hi: "उज्जयिनी में एक ब्राह्मण रहता था। एक दिन उसकी पत्नी बच्चे को उसके पास रखकर नहाने गई। उसके जाने पर राजा का सेवक आया। उसने कहा, \"राजा आपको दान के लिए बुलाते हैं।\" ब्राह्मण ने सोचा, \"यदि जल्दी नहीं जाता तो कोई और दान ले लेगा। पर बच्चे की रक्षा कौन करेगा?\" उसके घर में एक नेवला था। वह नेवला उसे पुत्र जैसा प्रिय था। ब्राह्मण उस नेवले को बच्चे के पास रखकर चला गया।", en: "In Ujjayinī there lived a brahmin. One day his wife put their baby down beside him and went to bathe. When she had gone, a servant of the king came. He said, \"The king calls you to receive a gift.\" The brahmin thought, \"If I do not go quickly, someone else will take the gift. But who will guard the baby?\" In his house there was a mongoose. That mongoose was as dear to him as a son. The brahmin set the mongoose beside the baby and went."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        दूसरा भाग। धागे देखिए: साँप आता है, फिर साँप की ही बात (**दृष्टः हतः च**), फिर ब्राह्मण आता है (सप्तमी), फिर वही देखता और सोचता है (**-त्वा**)। (**सर्पः** = साँप, **हतः** = मारा गया, **रक्तम्** = लाल, **हतवान्** = मार डाला)
+      en: |
+        Part two. Watch the threads: the snake comes, then we still speak of the snake (**दृष्टः हतः च**), then the brahmin comes (locative), then he himself sees and thinks (**-त्वा**). (**सर्पः** = snake, **हतः** = killed, **रक्तम्** = red, **हतवान्** = he killed)
+    example:
+      text: "तदनन्तरं कश्चित् सर्पः शिशोः समीपम् आगच्छत्। नकुलेन सः सर्पः दृष्टः हतः च। ब्राह्मणे गृहम् आगते नकुलः तस्य पादयोः अपतत्। तस्य मुखं रक्तम् आसीत्। तत् दृष्ट्वा ब्राह्मणः अचिन्तयत्, \"नकुलेन मम पुत्रः खादितः।\" सः क्रुद्धः नकुलं हतवान्।"
+      meaning: {hi: "उसके बाद एक साँप बच्चे के पास आया। नेवले ने उस साँप को देखा और मार डाला। ब्राह्मण के घर आने पर नेवला उसके पैरों में गिर पड़ा। उसका मुँह लाल था। यह देखकर ब्राह्मण ने सोचा, \"नेवले ने मेरे बेटे को खा लिया।\" क्रोध में उसने नेवले को मार डाला।", en: "After that a snake came near the baby. The mongoose saw the snake and killed it. When the brahmin came home, the mongoose fell at his feet. Its mouth was red. Seeing this, the brahmin thought, \"The mongoose has eaten my son.\" In anger he killed the mongoose."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        तीसरा भाग। तीन अनुच्छेद, तीन घटनाएँ: जाना, भूल, पछतावा। (**रक्षितः** = बचाया गया, **चिन्तयित्वा** = सोचकर, **ज्ञात्वा** = जानकर)
+      en: |
+        Part three. Three paragraphs, three events: the leaving, the mistake, the grief. (**रक्षितः** = protected, **चिन्तयित्वा** = having thought, **ज्ञात्वा** = having known)
+    example:
+      text: "ततः सः गृहं प्रविश्य शिशुं सुप्तम् अपश्यत्। शिशोः समीपे मृतः सर्पः आसीत्। तदा ब्राह्मणः सर्वम् अजानात्। \"येन मम पुत्रः रक्षितः सः एव मया हतः\" इति चिन्तयित्वा सः अरोदत्। अस्याः कथायाः तात्पर्यम्: सत्यं ज्ञात्वा एव कार्यं कर्तव्यम्।"
+      meaning: {hi: "फिर घर में जाकर उसने बच्चे को सोया हुआ देखा। बच्चे के पास मरा हुआ साँप था। तब ब्राह्मण सब समझ गया। \"जिसने मेरे बेटे को बचाया, उसी को मैंने मार डाला\", यह सोचकर वह रोया। इस कहानी का सार: सच जानकर ही काम करना चाहिए।", en: "Then he went into the house and saw the baby asleep. Beside the baby lay a dead snake. Then the brahmin understood everything. \"The very one who protected my son, I have killed,\" he thought, and wept. The point of this story: act only when you know the truth."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        यह मूल ग्रंथ का अपना वाक्य है। एक साँप, पाँच काम, एक ही वाक्य: **आगच्छन्**, **दृष्टः**, **व्यापाद्य**, **कृत्वा**, **भक्षितः**। (**कृष्णसर्पः** = काला साँप, **व्यापाद्य** = मारकर, **कोपात्** = क्रोध से, **खण्डम्** = टुकड़ा, **भक्षितः** = खाया गया)
+      en: |
+        This is the old book's own sentence. One snake, five actions, a single sentence: **आगच्छन्**, **दृष्टः**, **व्यापाद्य**, **कृत्वा**, **भक्षितः**. (**कृष्णसर्पः** = black snake, **व्यापाद्य** = having killed, **कोपात्** = out of anger, **खण्डम्** = piece, **भक्षितः** = eaten)
+    example:
+      text: "ततः तेन नकुलेन बालकसमीपम् आगच्छन् कृष्णसर्पः दृष्टः, व्यापाद्य कोपात् खण्डं खण्डं कृत्वा भक्षितः च।"
+      meaning: {hi: "तब उस नेवले ने बच्चे के पास आते काले साँप को देखा, और उसे मारकर क्रोध से टुकड़े-टुकड़े करके खा गया।", en: "Then the mongoose saw a black snake coming near the child, killed it, tore it in its rage to pieces, and ate it."}
+      source: {id: dcs, where: "Hitopadeśa 4, शब्द अलग करके · words set apart (DCS: Hitop, 4, 103.4)"}
+  - kind: exercise
+    exercise:
+      id: C25-1
+      kind: match
+      prompt: {hi: "जोड़ने वाले शब्द को अर्थ से जोड़िए।", en: "Match the linking word with its meaning."}
+      options: ["**तदनन्तरम्**|उसके बाद · after that", "**तथापि**|फिर भी · even so", "**अथवा**|या फिर · or else", "**अतः**|इसलिए · therefore", "**किन्तु**|पर · but", "**तदा**|तब · then, at that time"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**तथा अपि** और **तद् अनन्तरम्** को अलग करके देखिए।", en: "Take **तथा अपि** and **तद् अनन्तरम्** apart."}]
+      skills: [syntax.linking, "word:tadanantaram.ind", "word:taTApi.ind", "word:aTavA.ind"]
+  - kind: exercise
+    exercise:
+      id: C25-2
+      kind: choose
+      prompt: {hi: "\"ब्राह्मण ने घर में जाकर बच्चे को देखा।\"", en: "\"The brahmin went into the house and saw the baby.\""}
+      options: ["**ब्राह्मणे गृहं प्रविष्टे शिशुम् अपश्यत्**", "**ब्राह्मणः गृहं प्रविश्य शिशुम् अपश्यत्**", "**ब्राह्मणः गृहं प्रविष्टे शिशुः दृष्टः**"]
+      answers: ["1"]
+      hints: [{hi: "जाने वाला और देखने वाला एक ही है।", en: "The one who went in and the one who saw are the same."}]
+      skills: [syntax.linking, krt.ya]
+  - kind: exercise
+    exercise:
+      id: C25-3
+      kind: choose
+      prompt: {hi: "\"पत्नी के जाने पर सेवक आया।\"", en: "\"When the wife had gone, the servant came.\""}
+      options: ["**पत्नी गत्वा भृत्यः आगतः**", "**पत्नीं गत्वा भृत्यः आगतः**", "**पत्न्यां गतायां भृत्यः आगतः**"]
+      answers: ["2"]
+      hints: [{hi: "एक गया, दूसरा आया। कर्ता दो हैं।", en: "One went, another came. There are two doers."}]
+      skills: [syntax.linking, syntax.absolute]
+  - kind: exercise
+    exercise:
+      id: C25-4
+      kind: to_sanskrit
+      prompt: {hi: "दो वाक्यों को एक कीजिए: **बालिका चित्रम् अपश्यत्। सा अहसत्।**", en: "Make one sentence of two: **बालिका चित्रम् अपश्यत्। सा अहसत्।**"}
+      answers: ["बालिका चित्रं दृष्ट्वा (अहसत्/हसितवती)"]
+      hints: [{hi: "देखने वाली ही हँसी। पहली क्रिया को छोटा रूप दीजिए।", en: "The one who saw is the one who laughed. Give the first verb its short form."}]
+      skills: [syntax.linking, krt.tva]
+  - kind: exercise
+    exercise:
+      id: C25-5
+      kind: to_sanskrit
+      prompt: {hi: "दो वाक्यों को एक कीजिए: **गुरुः आगतः। छात्राः तूष्णीम् अभवन्।** (गुरु के आने पर)", en: "Make one sentence of two: **गुरुः आगतः। छात्राः तूष्णीम् अभवन्।** (When the teacher came)"}
+      answers: ["गुरौ_आगते [सति] छात्राः तूष्णीम् अभवन्", "आगते_गुरौ छात्राः तूष्णीम् अभवन्"]
+      hints: [{hi: "आने वाला एक है, चुप होने वाले दूसरे। पहला टुकड़ा सप्तमी में।", en: "One comes, others fall silent. Put the first part in the locative."}]
+      skills: [syntax.linking, syntax.absolute]
+  - kind: exercise
+    exercise:
+      id: C25-6
+      kind: fill
+      prompt: {hi: "वह बीमार था, फिर भी काम पर गया।", en: "He was ill; even so he went to the office."}
+      show: "सः रुग्णः आसीत्, ___ कार्यालयम् अगच्छत्।"
+      answers: ["(तथापि/किन्तु)"]
+      hints: [{hi: "**तथा** और **अपि** का जोड़।", en: "**तथा** and **अपि** in one word."}]
+      skills: [syntax.linking, syntax.concession, "word:taTApi.ind"]
+  - kind: exercise
+    exercise:
+      id: C25-7
+      kind: fill
+      prompt: {hi: "तुम घर जाओगे, या यहाँ पढ़ोगे?", en: "Will you go home, or study here?"}
+      show: "त्वं गृहं गमिष्यसि ___ अत्र पठिष्यसि?"
+      answers: ["(अथवा/वा)"]
+      hints: [{hi: "\"या\" वाले छोटे शब्द के आगे **अथ** जुड़ता है।", en: "Take the small word for \"or\" and put **अथ** in front of it."}]
+      skills: [syntax.linking, "word:aTavA.ind"]
+  - kind: exercise
+    exercise:
+      id: C25-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: उसके बाद राजा सब समझ गया।", en: "Build the sentence: After that the king understood everything."}
+      options: ["अजानात्", "सर्वम्", "नृपः", "तदनन्तरम्"]
+      answers: ["तदनन्तरं नृपः सर्वम् अजानात्"]
+      hints: [{hi: "समय का शब्द वाक्य का द्वार खोलता है, क्रिया उसे बंद करती है।", en: "The word of time opens the sentence, the verb closes it."}]
+      skills: [syntax.linking, "word:tadanantaram.ind"]
+  - kind: exercise
+    exercise:
+      id: C25-9
+      kind: fix
+      prompt: {hi: "धागा ग़लत है: आए पिता, खुश हुई माँ। सुधारिए: पिता के घर आने पर माँ खुश हुई।", en: "The thread is wrong: Father came, but Mother was glad. Repair: When Father came home, Mother was glad."}
+      show: "पितरि गृहम् आगत्य माता अमोदत।"
+      answers: ["पितरि गृहम् आगते [सति] माता अमोदत"]
+      hints: [{hi: "**पितरि** सप्तमी में खड़ा है और अपने साथी की राह देख रहा है।", en: "**पितरि** stands in the locative, waiting for its partner."}]
+      skills: [syntax.linking, syntax.absolute]
+  - kind: exercise
+    exercise:
+      id: C25-10
+      kind: fix
+      prompt: {hi: "**च** वाक्य के आरंभ में नहीं आता। एक वाक्य बनाकर सुधारिए: उसने गीत सुना और हँसा।", en: "**च** never opens a sentence. Repair, making one sentence: He heard the song and laughed."}
+      show: "सः गीतम् अशृणोत्। च अहसत्।"
+      answers: ["सः गीतम् अशृणोत् अहसत्_च", "सः गीतं श्रुत्वा अहसत्"]
+      hints: [{hi: "**च** दूसरी क्रिया के पीछे जाएगा। या पहली क्रिया को \"सुनकर\" बना दीजिए।", en: "**च** goes after the second verb. Or turn the first verb into \"having heard\"."}]
+      skills: [syntax.linking, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: C25-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "यः चिन्तयित्वा कार्यं करोति सः अनन्तरं न रोदिति।"
+      answers: ["hi:जो सोचकर काम करता है, वह बाद में नहीं रोता", "hi:जो सोच-समझकर काम करता है वह बाद में नहीं पछताता", "en:Whoever acts after thinking does not weep afterwards", "en:He who thinks before he acts does not cry later"]
+      hints: [{hi: "सोचना पहले, करना बाद में: **-त्वा**।", en: "Thinking first, acting after: **-त्वा**."}]
+      skills: [syntax.linking, syntax.relative, krt.tva]
+  - kind: exercise
+    exercise:
+      id: C25-12
+      kind: to_sanskrit
+      prompt: {hi: "इस कहानी का सार क्या है?", en: "What is the point of this story?"}
+      answers: ["अस्याः_कथायाः तात्पर्यं किम् [अस्ति]", "अस्याः_कथायाः नीतिः का [अस्ति]", "अस्याः_कथायाः (अर्थः/सारः) कः [अस्ति]"]
+      hints: [{hi: "\"इस\" और \"कहानी\", दोनों षष्ठी में, स्त्रीलिंग। \"क्या\" सार के शब्द से मिलेगा।", en: "\"This\" and \"story\" are both genitive and feminine. \"What\" agrees with the word for the point."}]
+      skills: ["word:tAtparya.n", "word:nIti.n", pron.idam, pron.kim]
+  - kind: write
+    text:
+      hi: |
+        बचपन में सुनी कोई कहानी चुनिए: दादी की, गाँव की, या अपने घर में सच में घटी कोई घटना। उसे अपने शब्दों में लिखिए।
+
+        लिखने से पहले तीन पंक्तियाँ बनाइए: आरंभ में कौन है और कहाँ? मोड़ क्या है? अंत में क्या बदला? फिर हर पंक्ति को एक अनुच्छेद बनाइए।
+
+        लिखने के बाद हर दो वाक्यों के बीच पूछिए: अगला काम कौन करता है? और धागा वैसा ही रखिए।
+      en: |
+        Choose a story you heard as a child: your grandmother's, your village's, or something that truly happened at home. Write it in your own words.
+
+        Before you write, make three lines: who is there at the start, and where? What is the turn? What has changed by the end? Then make each line a paragraph.
+
+        When you have written it, ask between every two sentences: who acts next? And choose the thread to match.
+    exercise:
+      id: C25-13
+      kind: free_write
+      prompt: {hi: "तीन अनुच्छेद, कुल पंद्रह वाक्य लिखिए। **-त्वा**, **-त** और सप्तमी वाला टुकड़ा तीनों आएँ, और अंत में एक वाक्य का तात्पर्य।", en: "Write three paragraphs, fifteen sentences in all. Use **-त्वा**, **-त** and a phrase in the locative, and end with the point of the story in one sentence."}
+      skills: [write.story, syntax.linking]

@@ -1,0 +1,235 @@
+id: D20
+steps:
+  - kind: explain
+    text:
+      hi: |
+        अच्छी पंक्ति उधार लेना संस्कृत की पुरानी आदत है। उधार में दो शर्तें हैं: पंक्ति ठीक जगह लगे, और मालिक का नाम सच हो।
+
+        **सुभाषितम्** = सुंदर कही हुई बात, **उक्तिः** = कथन, **उद्धरणम्** = उद्धरण (आज का अर्थ; पुराना अर्थ “निकालना”), **ग्रन्थः** = पुस्तक, **कर्तृत्वम्** = किसी का रचयिता होना।
+
+        ### पंक्ति को भीतर लाने के ढंग
+
+        | ढंग | अर्थ |
+        |---|---|
+        | **उक्तं च …** | और कहा भी गया है … |
+        | **तथा च उक्तम् …** | ऐसा ही कहा गया है … |
+        | **… इति व्यासः।** | … ऐसा व्यास कहते हैं। |
+        | **यथा हितोपदेशे उक्तम् …** | जैसा हितोपदेश में कहा गया है … |
+        | **… इति प्रसिद्धा उक्तिः।** | … यह एक प्रसिद्ध कथन है। |
+
+        नाम पक्का न हो तो आखिरी ढंग लीजिए। उसमें कोई झूठ नहीं।
+
+        ### लिखने से पहले चार प्रश्न
+
+        1. क्या पाठक बिना टीका के चित्र देख लेगा?
+        2. क्या मैंने यह पंक्ति उसी ग्रंथ में पढ़ी है?
+        3. वहाँ इसे कौन कह रहा है, और क्यों?
+        4. क्या इस पन्ने पर पहले से कोई उद्धरण है? एक काफ़ी है।
+      en: |
+        Borrowing a good line is an old Sanskrit habit. The loan has two conditions: the line must sit in the right place, and its owner must be truly named.
+
+        **सुभाषितम्** = a thing well said, **उक्तिः** = saying, **उद्धरणम्** = quotation (today's sense; the old one is “taking out”), **ग्रन्थः** = book, **कर्तृत्वम्** = being the author of something.
+
+        ### Ways to bring a line in
+
+        | Way | Meaning |
+        |---|---|
+        | **उक्तं च …** | and it has been said … |
+        | **तथा च उक्तम् …** | it has been said in the same sense … |
+        | **… इति व्यासः।** | … so says Vyāsa. |
+        | **यथा हितोपदेशे उक्तम् …** | as is said in the Hitopadeśa … |
+        | **… इति प्रसिद्धा उक्तिः।** | … this is a well-known saying. |
+
+        When you are not sure of the name, take the last way. There is nothing false in it.
+
+        ### Four questions before you write it down
+
+        1. Will the reader see the picture without a commentary?
+        2. Have I read this line in that very book?
+        3. Who says it there, and why?
+        4. Is there already a quotation on this page? One is enough.
+  - kind: explain
+    text:
+      hi: |
+        ### न्याय: एक शब्द में पूरी कहानी
+
+        **न्यायः** = यहाँ “कहावत वाला दृष्टांत” (इंसाफ़ वाला अर्थ भी है)। तृतीया में लगाइए: **-न्यायेन** = उस दृष्टांत की तरह।
+
+        | न्याय | कहानी | कब |
+        |---|---|---|
+        | **काकतालीयन्यायः** | कौआ ताड़ पर बैठा, उसी क्षण फल गिरा | केवल संयोग हो |
+        | **अन्धगजन्यायः** | अंधों ने हाथी को छुआ, हर एक ने टुकड़े को पूरा समझा | सब अधूरी बात पर लड़ रहे हों |
+        | **देहलीदीपन्यायः** | देहली का दीया भीतर-बाहर दोनों ओर उजाला करता है | एक चीज़ से दो काम हों |
+
+        ### मशहूर, पर नाम गलत
+
+        | पंक्ति | जो पता चला | ऐसे लिखिए |
+        |---|---|---|
+        | **सर्वे भवन्तु सुखिनः** | जिन उपनिषदों में खोजा गया, उनमें नहीं मिली | “एक पारंपरिक प्रार्थना” |
+        | **जननी जन्मभूमिश्च स्वर्गादपि गरीयसी** | रामायण के समीक्षित पाठ में नहीं है | “एक प्रसिद्ध उक्ति” |
+        | **वसुधैव कुटुम्बकम्** | वेद की नहीं; महोपनिषद् और हितोपदेश में है | जिस ग्रंथ से ली, उसी का नाम |
+
+        “नहीं मिली” का अर्थ है: अभी किसी ग्रंथ का नाम मत जोड़िए।
+      en: |
+        ### Maxims: a whole story in one word
+
+        **न्यायः** = here, a proverbial comparison (the word also means justice). Use it in the instrumental: **-न्यायेन** = in the manner of that comparison.
+
+        | Maxim | Story | When |
+        |---|---|---|
+        | **काकतालीयन्यायः** | a crow sat on a palm, and at that moment a fruit fell | it was only chance |
+        | **अन्धगजन्यायः** | blind men touched an elephant, and each took a part for the whole | all are quarrelling over half-truths |
+        | **देहलीदीपन्यायः** | a lamp on the threshold lights both inside and outside | one thing does two jobs |
+
+        ### Famous, with the wrong name attached
+
+        | Line | What was found | Write it so |
+        |---|---|---|
+        | **सर्वे भवन्तु सुखिनः** | not in any of the Upaniṣads that were searched | “a traditional prayer” |
+        | **जननी जन्मभूमिश्च स्वर्गादपि गरीयसी** | not in the critical text of the Rāmāyaṇa | “a well-known saying” |
+        | **वसुधैव कुटुम्बकम्** | not from the Veda; it is in the Mahopaniṣad and the Hitopadeśa | name the book you took it from |
+
+        “Not found” means: for now, do not attach the name of a book.
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश में यह पंक्ति किसके मुँह में है, देखिए। एक सियार हिरन को खाना चाहता है। कौआ उस पर शक करता है। तब सियार बड़े मीठे स्वर में यह श्लोक सुनाता है। (**निजः** = अपना, **गणना** = गिनती, **लघुचेताः** = छोटे मन वाला, **उदारचरितः** = बड़े मन वाला, **वसुधा** = पृथ्वी, **कुटुम्बकम्** = परिवार, **बन्धुः** = अपना, सगा)
+
+        पंक्ति बड़ी है, बोलने वाला नहीं। इसे ज़रूर उद्धृत कीजिए, पर “हितोपदेश की सीख” कहकर नहीं; वहाँ यह ठगने का औज़ार है।
+      en: |
+        See in whose mouth the Hitopadeśa puts this line. A jackal wants to eat a deer. A crow suspects him. Then, in a very sweet voice, the jackal recites this verse. (**निजः** = one's own, **गणना** = reckoning, **लघुचेताः** = small-minded, **उदारचरितः** = great-hearted, **वसुधा** = earth, **कुटुम्बकम्** = family, **बन्धुः** = kinsman)
+
+        The line is great, and its speaker is not. Do quote it, but not as “the lesson of the Hitopadeśa”; in that story it is a tool for cheating.
+    example:
+      text: "अयं निजः परो वेति गणना लघुचेतसाम्। उदारचरितानां तु वसुधैव कुटुम्बकम्॥ यथा चायं मृगो मम बन्धुस्तथा भवानपि।"
+      meaning: {hi: "“यह अपना है या पराया”, ऐसी गिनती छोटे मन वालों की है। बड़े मन वालों के लिए तो धरती ही परिवार है। और जैसे यह हिरन मेरा बंधु है, वैसे ही आप भी।", en: "“Is this one ours or a stranger?” is the reckoning of small minds. For the great-hearted the earth itself is a family. And as this deer is my kinsman, so are you."}
+      source: {id: hitopadesha, where: "1.71 and the prose that follows"}
+  - kind: exercise
+    exercise:
+      id: D20-1
+      kind: match
+      prompt: {hi: "न्याय को अवसर से जोड़िए।", en: "Match each phrase with the occasion for it."}
+      options: ["**काकतालीयन्यायः**|दो बातें संयोग से साथ हुईं · two things happened together by chance", "**अन्धगजन्यायः**|हर कोई टुकड़े को पूरा मान रहा है · each takes a part for the whole", "**देहलीदीपन्यायः**|एक काम से दो लाभ · one act, two gains", "**प्रसिद्धा उक्तिः**|रचयिता पक्का नहीं · the author is not certain"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "कहानी याद कीजिए: कौआ, हाथी, दीया।", en: "Remember the stories: the crow, the elephant, the lamp."}]
+      skills: [write.quote, "word:nyAya.n"]
+  - kind: exercise
+    exercise:
+      id: D20-2
+      kind: choose
+      prompt: {hi: "“**सर्वे भवन्तु सुखिनः**” को ईमानदारी से कैसे लिखेंगे? (**उपनिषद्** = उपनिषद्)", en: "How would you honestly introduce “**सर्वे भवन्तु सुखिनः**”? (**उपनिषद्** = an Upaniṣad)"}
+      options: ["**इति उपनिषदि उक्तम्।**", "**इति व्यासः।**", "**इति प्रसिद्धा प्रार्थना।**"]
+      answers: ["2"]
+      hints: [{hi: "किस वाक्य में ऐसा कुछ नहीं जो आपने जाँचा न हो?", en: "Which one claims nothing that you have not checked?"}]
+      skills: [write.quote, "word:kartftva.n"]
+  - kind: exercise
+    exercise:
+      id: D20-3
+      kind: type_form
+      prompt: {hi: "“संयोग से” कहने के लिए न्याय को वाक्य में लगने लायक बनाइए।", en: "Put the maxim into the form that says “by pure chance” in a sentence."}
+      show: "काकतालीयन्यायः"
+      answers: ["काकतालीयन्यायेन"]
+      hints: [{hi: "“से” वाली विभक्ति: **रामेण** की तरह।", en: "The case that means “by”, as in **रामेण**."}]
+      skills: [write.quote, case.3.s]
+  - kind: exercise
+    exercise:
+      id: D20-4
+      kind: fill
+      prompt: {hi: "जैसा हितोपदेश में कहा गया है।", en: "As is said in the Hitopadeśa."}
+      show: "यथा हितोपदेशे ___।"
+      answers: ["(उक्तम्/कथितम्)"]
+      hints: [{hi: "**वदति** का **-तम्** वाला रूप, नपुंसक।", en: "The neuter form in **-तम्** that goes with **वदति**."}]
+      skills: [write.quote, krt.ta]
+  - kind: exercise
+    exercise:
+      id: D20-5
+      kind: fill
+      prompt: {hi: "“क्षमा गुणवानों का बल है”, ऐसा व्यास कहते हैं। (**गुणवान्** = गुणी)", en: "“Forgiveness is the strength of the virtuous”: so says Vyāsa. (**गुणवान्** = virtuous)"}
+      show: "क्षमा गुणवतां बलम् ___ व्यासः।"
+      answers: ["इति"]
+      hints: [{hi: "उद्धरण को बंद करने वाला छोटा शब्द।", en: "The small word that closes a quotation."}]
+      explain: {hi: "महाभारत 5.34.72। “क्षमा वीरस्य भूषणम्” बहुत सुनाई देता है, पर हमें किसी पुराने ग्रंथ में नहीं मिला।", en: "Mahābhārata 5.34.72. “क्षमा वीरस्य भूषणम्” is often heard, but we did not find it in any old text."}
+      skills: [syntax.iti, write.quote]
+  - kind: exercise
+    exercise:
+      id: D20-6
+      kind: fix
+      prompt: {hi: "ग्रंथ का नाम गलत है। सुधारिए।", en: "The name of the book is wrong. Repair it."}
+      show: "वसुधैव कुटुम्बकम् इति ऋग्वेदे उक्तम्।"
+      answers: ["वसुधैव कुटुम्बकम् इति (हितोपदेशे/महोपनिषदि) उक्तम्"]
+      hints: [{hi: "ऊपर की दूसरी तालिका की आखिरी पंक्ति।", en: "See the last row of the second table above."}]
+      skills: [write.quote, "word:granTa.n"]
+  - kind: exercise
+    exercise:
+      id: D20-7
+      kind: fix
+      prompt: {hi: "न्याय कर्ता बनकर खड़ा है। सुधारिए: संयोग से उसे धन मिल गया।", en: "The maxim is standing as a doer. Repair: By pure chance he got the money."}
+      show: "काकतालीयन्यायः तेन धनं लब्धम्।"
+      answers: ["काकतालीयन्यायेन तेन धनं (लब्धम्/प्राप्तम्)", "तेन काकतालीयवत् धनं (लब्धम्/प्राप्तम्)"]
+      hints: [{hi: "“किस तरह” मिला? उसकी विभक्ति चाहिए।", en: "“How” did he get it? It needs the case for that."}]
+      skills: [write.quote, case.3.s, krt.ta]
+  - kind: exercise
+    exercise:
+      id: D20-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: सब अंधों और हाथी की तरह झगड़ते हैं। (**विवदन्ते** = झगड़ते हैं)", en: "Build the sentence: They all quarrel like the blind men over the elephant. (**विवदन्ते** = they quarrel)"}
+      options: ["विवदन्ते", "अन्धगजन्यायेन", "सर्वे"]
+      answers: ["अन्धगजन्यायेन सर्वे विवदन्ते", "सर्वे अन्धगजन्यायेन विवदन्ते"]
+      hints: [{hi: "क्रिया अंत में।", en: "The verb goes last."}]
+      skills: [write.quote, pron.sarva]
+  - kind: exercise
+    exercise:
+      id: D20-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**तालः** = ताड़, **काकः** = कौआ)", en: "Write the meaning. (**तालः** = palm tree, **काकः** = crow)"}
+      show: "काकः ताले उपविष्टः। तस्मिन् एव क्षणे फलम् अपतत्। काकः चिन्तयति, मम बलेन पतितम् इति।"
+      answers: ["hi:कौआ ताड़ पर बैठा। उसी क्षण फल गिर गया। कौआ सोचता है कि मेरे बल से गिरा।", "hi:एक कौआ ताड़ के पेड़ पर बैठा और उसी समय फल गिरा। कौआ सोचता है, यह मेरी ताकत से गिरा है।", "en:A crow sat on a palm. At that very moment a fruit fell. The crow thinks, it fell by my strength.", "en:The crow sat down on the palm tree and just then a fruit dropped. The crow thinks that it fell because of his power."]
+      hints: [{hi: "**एव** क्षण पर ज़ोर देता है: “उसी क्षण”।", en: "**एव** stresses the moment: “that very moment”."}]
+      skills: [write.quote, syntax.iti, krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: D20-10
+      kind: to_sanskrit
+      prompt: {hi: "जो ग्रंथ मैंने नहीं देखा, उसका नाम मैं नहीं लिखता/लिखती। (“मेरे द्वारा नहीं देखा गया” की तरह)", en: "I do not write the name of a book I have not seen. (say “not seen by me”)"}
+      answers: ["यः ग्रन्थः मया न दृष्टः तस्य नाम [अहं] न लिखामि", "यत् पुस्तकं मया न दृष्टं तस्य नाम [अहं] न लिखामि"]
+      hints: [{hi: "**यः … तस्य**, और “मेरे द्वारा” तृतीया में।", en: "**यः … तस्य**, with “by me” in the instrumental."}]
+      skills: [write.quote, syntax.relative, krt.ta]
+  - kind: exercise
+    exercise:
+      id: D20-11
+      kind: to_sanskrit
+      prompt: {hi: "किसी ने कहा है कि समय नहीं रुकता। (**तिष्ठति** = रुकता है; “किसी के द्वारा कहा गया”)", en: "Someone has said that time does not stand still. (**तिष्ठति** = stands; say “it was said by someone”)"}
+      answers: ["(कालः/समयः)_न_तिष्ठति_इति केनचित् (उक्तम्/कथितम्)", "केनचित् (उक्तम्/कथितम्) यत् (कालः/समयः) न तिष्ठति [इति]"]
+      hints: [{hi: "**केन** में **-चित्** जोड़िए।", en: "Add **-चित्** to **केन**."}]
+      skills: [syntax.iti, pron.indefinite, write.quote]
+  - kind: write
+    text:
+      hi: |
+        अपना कोई पुराना टुकड़ा निकालिए, पत्र या निबंध। उसमें एक ही उद्धरण जोड़िए।
+
+        1. पंक्ति चुनिए जिसे आपने इस पाठ्यक्रम के पठन में स्रोत के साथ पढ़ा है।
+        2. उससे ठीक पहले वाला वाक्य ऐसा लिखिए कि पंक्ति की ज़रूरत पड़ जाए।
+        3. **उक्तं च** या **यथा … उक्तम्** से उसे भीतर लाइए।
+        4. उसके बाद अपना एक वाक्य: यह पंक्ति आपके लिए क्या कहती है?
+
+        फिर जाँचिए:
+        - चारों प्रश्नों के उत्तर लिख सकते हैं?
+        - पंक्ति हटाकर पढ़िए। कुछ नहीं बिगड़ा, तो वह सजावट थी; हटा दीजिए।
+        - कोष्ठक में ग्रंथ और श्लोक संख्या है?
+      en: |
+        Take out an old piece of yours, a letter or an essay. Add just one quotation to it.
+
+        1. Choose a line that you have read in this course with its source.
+        2. Write the sentence just before it so that the line is needed.
+        3. Bring it in with **उक्तं च** or **यथा … उक्तम्**.
+        4. After it, one sentence of your own: what does this line say to you?
+
+        Then check:
+        - Can you write down answers to all four questions?
+        - Read the piece without the line. If nothing is lost, it was decoration; take it out.
+        - Are the book and verse number there in brackets?
+    exercise:
+      id: D20-12
+      kind: free_write
+      prompt: {hi: "पुराने टुकड़े का नया रूप, एक उद्धरण के साथ।", en: "An old piece in a new version, with one quotation."}
+      skills: [write.quote]

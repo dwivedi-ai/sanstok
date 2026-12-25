@@ -1,0 +1,230 @@
+# source | sentence | change | the sentence after it, or "-" if the change must not be offered
+# Words stand alone, without joining; "^" marks a dual that never joins (1.1.11).
+# "notes ..." = both sentences, or the pair of forms, are printed in the notes; "rule: X" = worked out by hand from that rule.
+
+# ---- time
+rule: tense.past | bAlakaH pustakam paWati | past | bAlakaH pustakam apaWat
+rule: tense.past | bAlakAH PalAni KAdanti | past | bAlakAH PalAni aKAdan
+rule: tense.past | aham gfham gacCAmi | past | aham gfham agacCam
+rule: tense.past | tvam pustakam paWasi | past | tvam pustakam apaWaH
+rule: tense.past | vayam nadIm paSyAmaH | past | vayam nadIm apaSyAma
+rule: tense.past | bAlikA gItam gAyati | past | bAlikA gItam agAyat
+rule: tense.past | mAtA putrAya dugDam dadAti | past | mAtA putrAya dugDam adadAt
+rule: tense.past | vane siMhaH asti | past | vane siMhaH AsIt
+rule: tense.past | bAlakena pustakam paWyate | past | bAlakena pustakam apaWyata
+rule: tense.past | nfpaH nagaram gamizyati | past | nfpaH nagaram agacCat
+rule: tense.past, from -tavat | saH gfham gatavAn | past | saH gfham agacCat
+rule: tense.past, sma goes | saH vane vasati sma | past | saH vane avasat
+rule: be.copula | rAmaH paRqitaH | past | rAmaH paRqitaH AsIt
+rule: be.copula | aham CAtraH asmi | past | aham CAtraH Asam
+rule: time words | SvaH aham gfham gamizyAmi | past | -
+rule: tense.future | bAlakaH pustakam paWati | future | bAlakaH pustakam paWizyati
+rule: tense.future | aham gfham gacCAmi | future | aham gfham gamizyAmi
+rule: tense.future | bAlakAH PalAni KAdanti | future | bAlakAH PalAni KAdizyanti
+rule: tense.future | nfpaH kavaye Danam dadAti | future | nfpaH kavaye Danam dAsyati
+rule: tense.future | saH kAryam karoti | future | saH kAryam karizyati
+rule: tense.future | vayam nadIm paSyAmaH | future | vayam nadIm drakzyAmaH
+rule: tense.future | saH coraH asti | future | saH coraH Bavizyati
+rule: time words | hyaH saH gfham agacCat | future | -
+rule: tense.command | tvam gfham gacCasi | command | tvam gfham gacCa
+rule: tense.command | bAlakaH pustakam paWati | command | bAlakaH pustakam paWatu
+rule: tense.command | yUyam pustakam paWaTa | command | yUyam pustakam paWata
+rule: tense.command | BavAn AgacCati | command | BavAn AgacCatu
+rule: tense.command | te jalam pibanti | command | te jalam pibantu
+rule: neg.ma | tvam na gacCasi | command | tvam mA gamaH
+rule: tense.command, not in a question | kaH gacCati | command | -
+rule: tense.should | naraH satyam vadati | should | naraH satyam vadet
+rule: tense.should | CAtrAH pustakam paWanti | should | CAtrAH pustakam paWeyuH
+rule: tense.should | saH kAryam karoti | should | saH kAryam kuryAt
+rule: tense.should | naraH asatyam na vadati | should | naraH asatyam na vadet
+rule: tense.present | bAlakaH pustakam apaWat | present | bAlakaH pustakam paWati
+rule: tense.present | sItA vanam gatA | present | sItA vanam gacCati
+rule: tense.present | saH vane vasati sma | present | saH vane vasati
+rule: tense.present | bAlakena pustakam paWitam | present | bAlakena pustakam paWyate
+
+# ---- the past in -tavat
+notes 05 §1 | devadattaH grAmam gacCati | past-tavat | devadattaH grAmam gatavAn
+rule: voice.tavat | bAlikA pustakam paWati | past-tavat | bAlikA pustakam paWitavatI
+rule: voice.tavat | bAlakAH pustakam paWanti | past-tavat | bAlakAH pustakam paWitavantaH
+rule: voice.tavat | bAlakO gfham gacCataH | past-tavat | bAlakO gfham gatavantO
+rule: voice.tavat | Palam patati | past-tavat | Palam patitavat
+rule: voice.tavat, pronoun needed | gfham gacCAmi | past-tavat | aham gfham gatavAn
+rule: voice.tavat, from -ta | sItA vanam gatA | past-tavat | sItA vanam gatavatI
+rule: voice.tavat, never passive | bAlakena pustakam paWyate | past-tavat | -
+
+# ---- one, two, many
+rule: agree.verb-subject | bAlakaH pustakam paWati | two | bAlakO pustakam paWataH
+rule: agree.verb-subject | bAlakaH pustakam paWati | many | bAlakAH pustakam paWanti
+rule: agree.verb-subject | bAlakAH krIqanti | one | bAlakaH krIqati
+rule: agree.verb-subject | aham gfham gacCAmi | two | AvAm gfham gacCAvaH
+rule: agree.verb-subject | aham gfham gacCAmi | many | vayam gfham gacCAmaH
+rule: agree.verb-subject | tvam jalam pibasi | two | yuvAm jalam pibaTaH
+rule: agree.verb-subject | tvam jalam pibasi | many | yUyam jalam pibaTa
+rule: agree.verb-subject | saH vanam gacCati | many | te vanam gacCanti
+rule: agree.verb-subject | sA vanam gacCati | many | tAH vanam gacCanti
+rule: agree.verb-subject | sA vanam gacCati | two | te^ vanam gacCataH
+rule: agree.verb-subject | Palam patati | many | PalAni patanti
+rule: agree.verb-subject | bAlikA gItam agAyat | many | bAlikAH gItam agAyan
+rule: agree.adj-noun | sundaraH bAlakaH hasati | many | sundarAH bAlakAH hasanti
+rule: agree.adj-noun | sA bAlikA gItam gAyati | many | tAH bAlikAH gItam gAyanti
+rule: agree.adj-noun | sundarI bAlikA gItam gAyati | two | sundaryO bAlike^ gItam gAyataH
+rule: agree.participle | saH gfham gatavAn | many | te gfham gatavantaH
+rule: agree.participle | bAlakena pustakam paWitam | many | bAlakena pustakAni paWitAni
+rule: agree.pred-noun | aham CAtraH asmi | many | vayam CAtrAH smaH
+rule: agree.adj-noun, predicate | Palam maDuram asti | many | PalAni maDurARi santi
+rule: be.have | mama pustakam asti | many | mama pustakAni santi
+rule: agree.verb-subject, verb alone | gfham gacCAmi | many | gfham gacCAmaH
+rule: a name has one bearer | rAmaH vanam gacCati | many | -
+rule: agree.numeral | dvO bAlakO gacCataH | many | -
+rule: agree.and | rAmaH sItA ca vanam gacCataH | many | -
+rule: voice.passive | bAlakena Palam KAdyate | many | bAlakena PalAni KAdyante
+
+# ---- I, you, he
+rule: agree.verb-subject | bAlakaH pustakam paWati | i | aham pustakam paWAmi
+rule: agree.verb-subject | bAlakaH pustakam paWati | you | tvam pustakam paWasi
+rule: agree.verb-subject | aham pustakam paWAmi | he | saH pustakam paWati
+rule: agree.verb-subject | aham pustakam paWAmi | you | tvam pustakam paWasi
+rule: agree.verb-subject | tvam vanam gacCasi | i | aham vanam gacCAmi
+rule: agree.verb-subject | vayam vanam agacCAma | he | te vanam agacCan
+rule: agree.verb-subject | bAlakAH krIqanti | i | vayam krIqAmaH
+rule: agree.verb-subject | bAlakAH krIqanti | you | yUyam krIqaTa
+rule: agree.verb-subject, verb alone | pustakam paWAmi | you | pustakam paWasi
+rule: agree.participle | sItA vanam gatA | i | aham vanam gatA
+rule: be.copula | aham paRqitaH | he | saH paRqitaH
+rule: be.copula | saH CAtraH asti | i | aham CAtraH asmi
+rule: a thing cannot speak | Palam patati | i | -
+rule: whose son cannot be dropped | mama putraH paWati | you | -
+
+# ---- passive and back
+notes 06, 3.4.69 | devadattaH grAmam gacCati | passive | devadattena grAmaH gamyate
+rule: voice.passive | bAlakaH pustakam paWati | passive | bAlakena pustakam paWyate
+rule: voice.passive | bAlakaH PalAni KAdati | passive | bAlakena PalAni KAdyante
+rule: voice.passive | aham candram paSyAmi | passive | mayA candraH dfSyate
+rule: voice.passive | saH mAm paSyati | passive | tena aham dfSye
+rule: voice.passive | nfpaH tvAm paSyati | passive | nfpeRa tvam dfSyase
+rule: voice.passive | BftyaH kAryam akarot | passive | Bftyena kAryam akriyata
+rule: voice.passive | rAmaH bAlakAya Palam dadAti | passive | rAmeRa bAlakAya Palam dIyate
+rule: voice.passive | sundaraH bAlakaH maDuram Palam KAdati | passive | sundareRa bAlakena maDuram Palam KAdyate
+rule: voice.passive | rAmaH sundarIm nadIm paSyati | passive | rAmeRa sundarI nadI dfSyate
+rule: voice.passive, verb alone | pustakam paWAmi | passive | mayA pustakam paWyate
+rule: voice.passive, two objects | bAlakaH pitaram praSnam pfcCati | passive | bAlakena pitA praSnam pfcCyate
+rule: voice.ta | bAlakaH pustakam paWitavAn | passive | bAlakena pustakam paWitam
+rule: voice.ta | rAmaH nadIm dfzwavAn | passive | rAmeRa nadI dfzwA
+rule: voice.passive | rAmaH sItA ca vanam paSyataH | passive | rAmeRa sItayA ca vanam dfSyate
+rule: voice.impersonal | bAlakaH hasati | passive | bAlakena hasyate
+rule: voice.impersonal | aham tizWAmi | passive | mayA sTIyate
+rule: voice.impersonal | bAlakAH krIqanti | passive | bAlakEH krIqyate
+kashika 3.4.72 | devadattaH gataH | passive | devadattena gatam
+rule: no passive of being | rAmaH paRqitaH asti | passive | -
+rule: which action does the object belong to? | saH vanam gatvA siMham paSyati | passive | -
+rule: two by-words | bAlakaH bAlakena siMham paSyati | passive | -
+rule: voice.passive | bAlakena pustakam paWyate | active | bAlakaH pustakam paWati
+rule: voice.passive | mayA candraH dfSyate | active | aham candram paSyAmi
+rule: voice.passive | rAmeRa nadI dfSyate | active | rAmaH nadIm paSyati
+rule: voice.ta | tvayA patram liKitam | active | tvam patram liKitavAn
+rule: voice.ta | bAlikayA PalAni KAditAni | active | bAlikA PalAni KAditavatI
+rule: voice.impersonal | bAlakena hasyate | active | bAlakaH hasati
+rule: active already | bAlakaH hasati | active | -
+rule: nobody named | pustakam paWyate | active | -
+
+# ---- not, and without not
+rule: neg.na | bAlakaH vanam gacCati | negative | bAlakaH vanam na gacCati
+rule: neg.na | aham jalam pibAmi | negative | aham jalam na pibAmi
+rule: neg.na | saH gfham gatavAn | negative | saH gfham na gatavAn
+rule: neg.na | saH coraH asti | negative | saH coraH na asti
+rule: neg.na, no verb | saH coraH | negative | saH na coraH
+rule: neg.na, no verb | saH mama mitram | negative | saH na mama mitram
+rule: neg.na, manner stays | aSvaH SIGram DAvati | negative | aSvaH SIGram na DAvati
+notes 04, prohibition | gacCa | negative | mA gamaH
+rule: neg.ma | Sokam kuru | negative | Sokam mA kArzIH
+rule: neg.na | bAlakaH na gacCati | positive | bAlakaH gacCati
+notes 04, prohibition | mA gamaH | positive | gacCa
+rule: one not is enough | bAlakaH na gacCati | negative | -
+
+rule: na with another word | janaH karmaRA mahAn Bavati na janmanA | command | -
+rule: na with another word | janaH karmaRA mahAn Bavati na janmanA | past | janaH karmaRA mahAn aBavat na janmanA
+
+# ---- questions
+rule: q.yes-no | tvam pustakam paWasi | question | kim tvam pustakam paWasi
+rule: q.yes-no | saH gacCati | question | kim saH gacCati
+rule: order.connective first | kintu saH gacCati | question | kintu kim saH gacCati
+rule: q.wh is a question | kaH gacCati | question | -
+rule: q.wh is a question | tvam kutra gacCasi | question | -
+rule: not with a command | gfham gacCa | question | -
+rule: q.yes-no | api tvam gacCasi | statement | tvam gacCasi
+
+# ---- having someone do it
+notes 06, 1.4.52 | mARavakaH grAmam gacCati | causative | saH mARavakam grAmam gamayati
+notes 06, 1.4.52 | mARavakaH odanam BuNkte | causative | saH mARavakam odanam Bojayati
+notes 06, 1.4.52 | devadattaH odanam pacati | causative | saH devadattena odanam pAcayati
+rule: 1.4.52 | SizyaH vedam paWati | causative | saH Sizyam vedam pAWayati
+rule: 1.4.52, no object | bAlakaH hasati | causative | saH bAlakam hAsayati
+rule: 1.4.53 | BftyaH kAryam karoti | causative | saH Bftyena kAryam kArayati
+rule: 1.4.52, past | BftyaH kAryam akarot | causative | saH Bftyena kAryam akArayat
+rule: 1.4.52, him already there | saH hasati | causative | aham tam hAsayAmi
+rule: no causative of being | rAmaH paRqitaH asti | causative | -
+
+# ---- a woman, a man
+rule: agree.adj-noun | saH gfham gacCati | feminine | sA gfham gacCati
+rule: agree.participle | saH gfham gatavAn | feminine | sA gfham gatavatI
+rule: agree.participle | aham gfham gatavAn | feminine | aham gfham gatavatI
+rule: feminine words | bAlakaH pustakam paWati | feminine | bAlikA pustakam paWati
+rule: feminine words | sundaraH bAlakaH hasati | feminine | sundarI bAlikA hasati
+rule: agree.adj-noun | te krIqanti | feminine | tAH krIqanti
+rule: feminine words | BavAn kutra gacCati | feminine | BavatI kutra gacCati
+rule: nothing shows it | aham gacCAmi | feminine | -
+rule: a man's name | rAmaH gacCati | feminine | -
+rule: agree.adj-noun | sA gfham gacCati | masculine | saH gfham gacCati
+rule: feminine words | bAlikA pustakam paWati | masculine | bAlakaH pustakam paWati
+
+# ---- respect
+rule: agree.bhavat | tvam kutra gacCasi | respectful | BavAn kutra gacCati
+rule: agree.bhavat | yUyam gacCaTa | respectful | BavantaH gacCanti
+rule: agree.bhavat, command | atra AgacCa | respectful | BavAn atra AgacCatu
+rule: agree.bhavat, prohibition | mA gamaH | respectful | BavAn mA gamat
+rule: agree.bhavat, other cases | aham tvAm paSyAmi | respectful | aham Bavantam paSyAmi
+rule: agree.bhavat, other cases | tava putraH paWati | respectful | BavataH putraH paWati
+rule: nobody to respect | saH gacCati | respectful | -
+
+# ---- found wrong while trying the lessons' sentences, and put right
+rule: with friends, not by friends | aham mitrEH saha utsavam gataH | past | aham mitrEH saha utsavam agacCam
+rule: with friends, not by friends | aham mitrEH saha utsavam gataH | passive | mayA mitrEH saha utsavaH gataH
+rule: two things are said | saH sarpaH dfzwaH hataH ca | future | -
+rule: who knows, or whom one knows | mitram jAnAti | two | -
+rule: who knows, or whom one knows | mitram jAnAti | past | mitram ajAnAt
+rule: what is said does not speak | satyam vadati | two | -
+rule: one does not know who comes home | gfham AgacCati | many | -
+rule: this goes with the tree | ezaH vfkzaH | feminine | -
+rule: agree.adj-noun | SrAntaH aham calitum na Saknomi | two | SrAntO AvAm calitum na SaknuvaH
+rule: viSAlAH may also be what they carry | BArate viSAlAH nadyaH vahanti | two | -
+rule: tAn before n is tAn | rAjA SatrUn vijitya tAn na paSyati | many | rAjAnaH SatrUn vijitya tAn na paSyanti
+rule: agree.participle | sA vfkze AsInAn vAnarAn apaSyat | passive | tayA vfkze AsInAH vAnarAH adfSyanta
+rule: a dead snake has not died now | mftaH sarpaH AsIt | past-tavat | -
+rule: a dead snake has not died now | mftaH sarpaH AsIt | many | mftAH sarpAH Asan
+rule: became angry | kUrmaH krudDaH aBavat | many | kUrmAH krudDAH aBavan
+rule: DOta is washed | bAlakaH aDAvat | past-tavat | -
+rule: dattavAn, not yatavAn | sA mitrAya Bojanam yacCati | past-tavat | sA mitrAya Bojanam dattavatI
+rule: dattavAn, not yatavAn | sA mitrAya Bojanam yacCati | past | sA mitrAya Bojanam ayacCat
+rule: what pleases is no doer | tuByam kim rocate | passive | -
+rule: 1.3.68 | bAlakaH vyAGrAt biBeti | causative | -
+rule: two statements | janakaH mAm Ahvayati mahyam upahAram ca yacCati | two | -
+rule: given by him | janakena mahyam dve^ pustake^ datte^ | two | -
+
+# ---- two sentences into one
+rule: voice.absolutive | bAlakaH vanam gacCati . saH siMham paSyati . | having-done | bAlakaH vanam gatvA siMham paSyati .
+rule: voice.absolutive | saH vanam agacCat . saH siMham apaSyat . | having-done | saH vanam gatvA siMham apaSyat .
+rule: voice.absolutive, prefix (6.4.38 allows Agamya as well; Agatya is commoner) | bAlikA gfham AgacCati . sA jalam pibati . | having-done | bAlikA gfham Agatya jalam pibati .
+rule: voice.absolutive | aham pustakam paWAmi . aham gfham gacCAmi . | having-done | aham pustakam paWitvA gfham gacCAmi .
+rule: voice.absolutive, then goes | bAlakaH snAti . tataH saH KAdati . | having-done | bAlakaH snAtvA KAdati .
+rule: voice.absolutive, subject said once | rAmaH jalam pibati . gfham gacCati . | having-done | rAmaH jalam pItvA gfham gacCati .
+rule: voice.absolutive needs one doer | bAlakaH gacCati . bAlikA paWati . | having-done | -
+rule: voice.absolutive needs one doer | bAlakaH gacCati . sA paWati . | having-done | -
+rule: voice.absolutive, not one time | bAlakaH agacCat . saH KAdizyati . | having-done | -
+rule: but is not then | bAlakaH gacCati . kintu saH na KAdati . | having-done | -
+
+# ---- a pronoun that points at the thing named: both change together
+rule: agree.pronoun | sA nadI asti | many | tAH nadyaH santi
+rule: agree.pronoun | etat pustakam asti | many | etAni pustakAni santi
+rule: agree.pronoun | etat pustakam asti | two | ete^ pustake^ staH
+rule: agree.pronoun | tAni PalAni santi | one | tat Palam asti
+rule: agree.pronoun | vedAH pramARam santi | one | -

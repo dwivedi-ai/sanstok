@@ -1,0 +1,31 @@
+# Sources of sanstok.composer (building sentences, suggestions, one-click changes) and of the sentences its tests expect.
+# Case frames and rule cards have their own sources: library_grammar.yaml.
+# "used for facts": rules and single example sentences, in our own words.
+kashika:
+  label: "Kāśikāvṛtti on 1.4.24-55, 2.3 and 3.4.67-72: cases, passive, who -ta tells of"
+  url: https://ashtadhyayi.com/sutraani/
+  licence: ancient text; used for facts and single examples
+kaumudi:
+  label: "Siddhāntakaumudī on 1.4.51-52 and 2.3: verbs with two objects, causatives"
+  url: https://ashtadhyayi.com/sutraani/
+  licence: old text, out of copyright; used for facts and single examples
+speijer:
+  label: "J. S. Speijer, Sanskrit Syntax, 1886: agreement with mixed genders, word order, particles"
+  url: https://archive.org/details/SanskritSyntaxSpeijerOCR
+  licence: out of copyright
+apte:
+  label: "V. S. Apte, The Student's Guide to Sanskrit Composition: agreement, passive of causatives (§47), order of adjectives (§405)"
+  url: https://archive.org/details/StudentsGuideToSanskritComposition-VsApte1925
+  licence: out of copyright
+kale:
+  label: "M. R. Kale, A Higher Sanskrit Grammar, 7th edition: causatives (§808-810), agreement, syntax"
+  url: https://archive.org/details/HigherSanskritGrammarKale7thEdition
+  licence: used for facts only
+dcs:
+  label: "Oliver Hellwig, Digital Corpus of Sanskrit (DCS), 2010–2024: which words stand together, for the order of suggestions"
+  url: https://github.com/OliverHellwig/sanskrit/tree/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu
+  licence: CC BY 4.0
+composed:
+  label: "Everyday word pairs for first suggestions (composer/pairs.py) and most test sentences: composed for sanstok"
+  url: https://github.com/OliverHellwig/sanskrit
+  licence: our own

@@ -1,0 +1,53 @@
+title: {hi: "संस्मरण", en: "Memoir"}
+what:
+  hi: "जो आपने देखा और जिया, उसे आने वाले लोगों के लिए बचाने के लिए। पूरा जीवन नहीं; एक स्मृति से शुरू कीजिए।"
+  en: "For saving what you saw and lived for the people who come after. Not a whole life; start with one memory."
+parts:
+  - id: who
+    title: {hi: "कौन, कब, कहाँ", en: "Who, when, where"}
+    what:
+      hi: "पढ़ने वाला आपको नहीं जानता। अपना नाम, समय, स्थान और परिवार थोड़े में बताइए।"
+      en: "The reader does not know you. Give your name, the time, the place and your family in a few lines."
+    questions:
+      - {hi: "यह कब और कहाँ की बात है? तब आप कितने साल के थे?", en: "When and where was this? How old were you?"}
+      - {hi: "साथ में कौन थे? वे आपके क्या लगते थे?", en: "Who was with you? What were they to you?"}
+  - id: scene
+    title: {hi: "दृश्य", en: "The scene"}
+    what:
+      hi: "पाठक को वहाँ खड़ा कर दीजिए: एक आवाज़, एक गंध, एक चीज़।"
+      en: "Put the reader there: one sound, one smell, one object."
+    questions:
+      - {hi: "उस जगह की सबसे पहली कौन-सी चीज़ याद आती है?", en: "What is the first thing you remember about the place?"}
+      - {hi: "तब ऐसा क्या था जो अब नहीं है?", en: "What was there then that is gone now?"}
+  - id: event
+    title: {hi: "क्या हुआ", en: "What happened"}
+    what:
+      hi: "क्रम से लिखिए। जो नहीं पता, उसे 'मुझे नहीं पता' ही लिखिए।"
+      en: "Tell it in order. Where you do not know something, say so."
+    questions:
+      - {hi: "पहले क्या हुआ, फिर क्या, अंत में क्या?", en: "What happened first, then, and last?"}
+      - {hi: "किसी ने ऐसा क्या कहा जो आज भी याद है?", en: "What did someone say that you still remember?"}
+  - id: meaning
+    title: {hi: "आज वह क्या लगता है", en: "What it means now"}
+    what:
+      hi: "बताइए कि उस घटना ने आपमें क्या छोड़ा।"
+      en: "Say what the event left in you."
+    questions:
+      - {hi: "यह स्मृति आप आगे के लोगों को क्यों देना चाहते हैं?", en: "Why do you want to pass this memory on?"}
+tips:
+  - hi: "अपने बारे में अच्छा लिखना दोष नहीं है, अगर आप वही लिख रहे हैं जो सच में हुआ। यह बात दण्डी ने कही है।"
+    en: "Showing your own merits is no fault if you report what really happened. Daṇḍin says so."
+  - hi: "पुराने लेखक अपने बारे में अकसर अन्य पुरुष में लिखते थे; आज 'अहम्' से लिखना भी चलता है। एक ढंग चुनकर अंत तक निभाइए।"
+    en: "Older authors usually wrote of themselves in the third person; today अहम् 'I' is used too. Choose one and keep it to the end."
+  - {hi: "लोगों और जगहों के नामों की छोटी सूची अंत में जोड़िए।", en: "Add a short list of people and places at the end."}
+formulas:
+  - part: meaning
+    text: "कोऽन्यः कालमतिक्रान्तं नेतुं प्रत्यक्षतां क्षमः । कविप्रजापतींस्त्यक्त्वा रम्यनिर्माणशालिनः ॥"
+    meaning:
+      hi: "सुंदर रचना करने वाले कवियों को छोड़कर और कौन बीते हुए समय को आँखों के सामने ला सकता है?"
+      en: "Who but poets, creators skilled in lovely making, can bring past time before our eyes?"
+    note: {hi: "संस्मरण क्यों लिखें, इसका कल्हण का उत्तर।", en: "Kalhaṇa's answer to why one should write memories down."}
+    source: {id: rajatarangini, where: "1.4"}
+sources:
+  - {id: kavyadarsha, where: "1.24"}
+  - {id: peri-1999, where: "word list at the end"}

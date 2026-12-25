@@ -1,0 +1,304 @@
+# What the general rule needs to know about verb roots without a researched frame.
+# transitive, intransitive, both: roots of the Dhatupatha as marked in the root data of ashtadhyayi.com
+#   (free to use with credit; field `karma`). "both" = the same root and class is listed in two senses.
+transitive: [
+  AYC.v1, Ap.v10, Ap.v5, BAj.v10, BAz.v1, BF.v9, BU.v10, BUz.v1, BUz.v10, BaRq.v1, BaRq.v10, BaYj.v10, BaYj.v7,
+  Baj.v1, Baj.v10, Bakz.v1, Bakz.v10, Bal.v1, Bal.v10, Ball.v1, Barb.v1, Barts.v10, Barv.v1, Baw.v1, Bf.v1, Bf.v3,
+  BfMS.v10, Bfj.v1, Bfz.v1, Bid.v7, Bikz.v1, Blakz.v1, BrUR.v10, Brajj.v6, Brakz.v1, Bram.v4, Brez.v1, Buj.v7,
+  Cad.v10, Cam.v1, Camp.v10, Cand.v10, Caz.v1, Ced.v10, Cfd.v10, Cfd.v7, Cfp.v10, Cid.v7, Cidr.v10, Co.v4, Cup.v6,
+  Cuq.v6, Cur.v6, Cuw.v10, Cuw.v6, Cyu.v1, DA.v3, DAv.v1, DI.v4, DU.v10, DU.v5, DU.v6, DU.v9, DUS.v10, DUp.v1,
+  DUp.v10, DUr.v4, DUrv.v1, DUs.v10, DUz.v10, DaR.v1, Dakk.v10, Danv.v1, De.v1, Dek.v10, Dep.v1, DfYj.v1, Dfj.v1,
+  Dfz.v10, Di.v6, Dikz.v1, Dinv.v1, DmA.v1, DrAK.v1, DrE.v1, DraYj.v1, Draj.v1, Dran.v1, Dras.v10, Dras.v9, Du.v5,
+  Dukz.v1, DvaR.v1, DvaYj.v1, Dvaj.v1, DyE.v1, F.v9, GUr.v4, GaG.v1, GaRw.v10, GagG.v1, Garb.v1, Gas.v1, Gaw.v10,
+  Gaz.v1, Gf.v1, Gf.v10, Gf.v3, GfR.v8, GfRR.v1, Gfz.v1, GiRR.v1, GrA.v1, GuMz.v1, GuRR.v1, Guw.v1, Guw.v6, Guz.v1,
+  Guz.v10, I.v4, INK.v1, Ij.v1, Ikz.v1, Iq.v10, Iq.v2, Ir.v10, Ir.v2, Iz.v1, Jam.v1, JarJ.v1, JarJ.v6, Jaz.v1, KAd.v1,
+  KE.v1, KaRq.v1, KaRq.v10, Kad.v1, Kaj.v1, Kal.v1, Kan.v1, Kaq.v10, Karb.v1, Kard.v1, Karj.v1, Kaw.v1, Kaww.v10,
+  Kaz.v1, Keq.v10, Kev.v1, Kew.v10, Kid.v6, Kow.v10, KuRq.v1, KuRq.v10, Kuj.v1, Kuq.v6, Kur.v6, KyA.v2, PaR.v1,
+  Pakk.v1, Pel.v1, QOk.v1, SAK.v1, SAn.v1, SAq.v1, SAs.v2, SE.v1, SF.v9, SIB.v1, SIk.v1, SIk.v10, SIl.v10, SUW.v1,
+  SUl.v1, SUr.v10, SUr.v4, SUrp.v10, SUz.v1, SaMs.v1, SaNk.v1, SaR.v1, SaW.v1, SaW.v10, Sabd.v10, Sac.v1, SalB.v1,
+  Sam.v1, Sam.v10, Samb.v10, Sap.v1, Sap.v4, Sarb.v1, Sarv.v1, Sav.v1, Saw.v1, Saz.v1, Scut.v1, Sel.v1, Sev.v1,
+  SfD.v10, Si.v5, SiNG.v1, SiNK.v1, Sikz.v1, Sil.v6, Siw.v1, Siz.v1, Siz.v10, Siz.v7, SlAG.v1, SlAK.v1, SlaNg.v1,
+  SlaNk.v1, SlaT.v1, Sliz.v1, Sliz.v10, Sliz.v4, Slok.v1, So.v4, SrA.v1, SrA.v2, SrE.v1, SrI.v9, SraNg.v1, SraNk.v1,
+  SraR.v1, SraR.v10, SraT.v1, Sram.v4, SranT.v10, SranT.v9, Srek.v1, Sri.v1, Sriz.v1, Sru.v1, SuRW.v1, SuRW.v10,
+  SuW.v1, Suk.v1, Sulb.v10, Sulk.v10, SumB.v1, Sun.v6, SvaBr.v10, SvaNk.v1, SvaRW.v10, SvaW.v10, SvaYc.v1, Svac.v1,
+  Svalk.v10, Svart.v10, SyE.v1, TUrv.v1, Tuq.v6, UW.v1, Uh.v1, Un.v10, UrRu.v2, Urv.v1, Uy.v1, Uz.v1, aBr.v1, aMh.v1,
+  aMh.v10, aNg.v1, aNg.v10, aNk.v1, aNk.v10, aR.v1, aRW.v1, aRw.v1, aS.v5, aS.v9, aYc.v1, aYc.v10, aYj.v10, aYj.v7,
+  ac.v1, ad.v2, adw.v10, ah.v5, aj.v1, akz.v1, al.v1, am.v1, am.v10, amB.v1, anD.v10, and.v1, ant.v1, aq.v1, aqq.v1,
+  arT.v10, arb.v1, arc.v1, arc.v10, ard.v1, ard.v10, arh.v1, arh.v10, arj.v1, arj.v10, ark.v10, arv.v1, as.v1, as.v4,
+  at.v1, av.v1, aw.v1, aww.v1, ay.v1, az.v1, bAD.v1, baBr.v1, baD.v1, baD.v10, baR.v1, bal.v10, balh.v1, balh.v10,
+  banD.v10, banD.v9, barb.v1, barh.v1, barh.v10, bast.v10, bfMh.v10, bfh.v6, bil.v10, bil.v6, biq.v1, bis.v4, biw.v1,
+  blI.v9, brIs.v10, brU.v2, brUs.v10, buD.v1, buD.v4, buNg.v1, bul.v10, bund.v1, bus.v4, bust.v10, byus.v4, cAy.v1,
+  cIB.v1, cIk.v10, cIp.v1, cIv.v1, cIv.v10, cUr.v4, cUrR.v10, cUz.v1, caR.v1, caRq.v10, caYc.v1, cad.v1, cakk.v10,
+  cakz.v2, cam.v1, cam.v5, camp.v10, can.v1, can.v10, cand.v1, cap.v1, car.v1, car.v10, carb.v1, carc.v1, carc.v10,
+  carc.v6, carv.v1, cat.v1, caw.v1, caw.v10, cay.v1, caz.v1, cfp.v10, cft.v6, ci.v10, ci.v5, cil.v6, cint.v10,
+  ciri.v5, cit.v10, citr.v10, cuRw.v10, cud.v10, cukk.v10, cul.v10, cumb.v1, cumb.v10, cuq.v6, cur.v10, curR.v10,
+  cuw.v10, cuw.v6, cyu.v1, cyu.v10, cyus.v10, cyut.v1, dA.v1, dA.v2, dA.v3, dAS.v1, dAS.v5, dAn.v1, dAs.v1, dE.v1,
+  dF.v9, dIDI.v2, dUrv.v1, daD.v1, daG.v5, daMS.v1, daMS.v10, daMh.v10, daMs.v10, daRq.v10, dah.v1, dal.v10, dam.v4,
+  damB.v5, das.v10, das.v4, day.v1, de.v1, df.v5, df.v6, dfB.v10, dfB.v6, dfS.v1, dfp.v10, dfp.v4, diS.v6, dinv.v1,
+  div.v4, do.v4, drAK.v1, drU.v9, dram.v1, dru.v1, druR.v6, druh.v4, du.v1, du.v5, duHK.v10, duh.v1, duh.v2, dul.v10,
+  dvf.v1, dviz.v2, dyE.v1, dyu.v2, eW.v1, ez.v1, f.v1, f.v3, fD.v5, fP.v6, fR.v8, fYj.v1, fc.v6, fh.v6, fj.v1,
+  fkzi.v5, fmP.v6, fz.v6, gA.v1, gA.v3, gAD.v1, gAh.v1, gF.v6, gUr.v10, gUr.v4, gaR.v10, gad.v1, gad.v10, gal.v1,
+  galh.v1, gam.v1, ganD.v10, gaq.v1, garb.v1, gard.v10, garh.v1, garh.v10, garj.v10, gavez.v10, gep.v1, gev.v1,
+  gez.v1, gf.v1, gf.v10, gfD.v4, gfh.v1, gfh.v10, glah.v1, glas.v1, glep.v1, glev.v1, glez.v1, gluYc.v1, gluc.v1,
+  gluh.v1, gom.v10, grAm.v10, grah.v9, granT.v10, granT.v9, gras.v1, gras.v10, gruc.v1, guD.v4, guP.v6, guR.v10,
+  guRW.v10, guRq.v10, guh.v1, gumP.v6, gup.v1, gup.v10, guq.v6, hA.v3, hOq.v1, hUq.v1, hal.v1, hamm.v1, han.v2,
+  hary.v1, hay.v1, heW.v1, heW.v9, hep.v1, heq.v1, hf.v1, hf.v3, hi.v5, hiMs.v10, hiMs.v7, hiRq.v1, hil.v6, hinv.v1,
+  hiw.v1, hizk.v10, hlag.v1, hlap.v10, hnu.v2, hoq.v1, hrag.v1, hrap.v10, hu.v3, huRq.v1, hul.v1, huq.v1, huq.v6,
+  hve.v1, i.v2, iK.v1, iNK.v1, iNg.v1, il.v10, il.v6, inv.v1, iw.v1, iz.v4, iz.v6, iz.v9, jUr.v4, jUz.v1, jYA.v1,
+  jYA.v10, jYA.v9, jYap.v10, jaMs.v10, jakz.v2, jal.v1, jal.v10, jalp.v1, jam.v1, jamB.v10, jap.v1, jarj.v1, jarj.v6,
+  jas.v10, jas.v4, jaz.v1, jez.v1, jf.v1, ji.v10, jim.v1, jinv.v1, jiri.v5, jiz.v1, jri.v1, jri.v10, juNg.v1, jun.v6,
+  juq.v10, juq.v6, juw.v6, juz.v10, juz.v6, jyu.v1, kANkz.v1, kAYc.v1, kAl.v10, kAq.v1, kF.v6, kF.v9, kFt.v10,
+  kIw.v10, kUR.v10, kUl.v1, kaMs.v2, kaNk.v1, kaR.v10, kaRW.v1, kaRq.v10, kaS.v2, kaT.v10, kaYc.v1, kac.v1, kag.v1,
+  kal.v10, kall.v1, kam.v1, kaq.v6, karR.v10, karb.v1, karj.v1, kas.v1, kas.v2, katT.v1, kaw.v1, kaz.v1, ket.v10,
+  kev.v1, kf.v5, kf.v8, kfRv.v1, kfS.v4, kft.v6, kft.v7, kfz.v1, kfz.v6, ki.v3, kil.v10, kit.v1, kit.v3, klaT.v1,
+  klap.v10, kleS.v1, klind.v1, klu.v1, knUy.v1, knaT.v1, krI.v9, kraT.v1, kram.v1, krap.v1, kruS.v1, kuMS.v10,
+  kuMs.v10, kuR.v10, kuRW.v1, kuRW.v10, kuRq.v10, kuS.v4, kuc.v1, kuc.v6, kud.v10, kuh.v10, kuj.v1, kuk.v1, kumAr.v10,
+  kumB.v10, kumb.v1, kumb.v10, kunT.v1, kunT.v9, kundr.v10, kup.v10, kus.v4, kuts.v10, kuw.v10, kuww.v10, kuz.v9,
+  kzI.v9, kzRu.v2, kzaR.v8, kzaYj.v1, kzal.v10, kzam.v1, kzam.v4, kzamp.v10, kzev.v1, kzi.v5, kzi.v6, kziR.v8,
+  kzip.v4, kzip.v6, kziv.v1, kzmAy.v1, kzow.v10, kzud.v7, kzur.v6, lA.v2, lAB.v10, lAK.v1, lAYC.v1, lAYj.v1, lAj.v1,
+  lI.v10, lU.v9, lUz.v1, lUz.v10, laB.v1, laK.v1, laNG.v1, laNG.v10, laNK.v1, laNg.v1, laRq.v10, laYj.v1, lacC.v1,
+  lag.v10, laj.v1, lak.v10, lakz.v10, lal.v10, laq.v10, larb.v1, law.v10, laz.v1, lep.v1, liK.v6, liNg.v1, liNg.v10,
+  liS.v6, lih.v2, lip.v6, loc.v1, loc.v10, lok.v1, lok.v10, luB.v4, luB.v6, luRW.v1, luRW.v10, luRq.v1, luRw.v1,
+  luRw.v10, luW.v1, luW.v6, luYc.v1, luYj.v10, lumb.v1, lumb.v10, lunT.v1, lup.v4, lup.v6, luq.v1, luw.v1, luw.v10,
+  luw.v6, mA.v2, mA.v3, mA.v4, mANkz.v1, mAh.v1, mAn.v1, mArg.v10, mF.v9, mI.v10, mI.v9, mIm.v1, mU.v1, mUl.v10,
+  mUrv.v1, mUtr.v10, mUz.v1, maBr.v1, maK.v1, maMh.v10, maNK.v1, maNg.v1, maNk.v1, maRW.v1, maRq.v1, maRq.v10, maT.v1,
+  maYc.v1, mad.v10, mah.v1, mah.v10, mal.v1, mall.v1, man.v4, man.v8, manT.v1, manT.v9, mand.v1, mantr.v10, marb.v1,
+  marv.v1, mask.v1, mav.v1, mavy.v1, may.v1, maz.v1, me.v1, meD.v1, meT.v1, med.v1, mep.v1, mev.v1, mfR.v6, mfS.v6,
+  mfd.v9, mfg.v10, mfj.v10, mfj.v2, mfq.v6, mfq.v9, mfz.v1, mfz.v10, mfz.v4, mi.v5, miD.v1, miSr.v10, miT.v1,
+  miYj.v10, micC.v6, mid.v10, mih.v1, mind.v10, minv.v1, miz.v1, miz.v6, mlev.v1, mluYc.v1, mluc.v1, mnA.v1, mrad.v1,
+  mruYc.v1, mruc.v1, muR.v6, muRW.v1, muRq.v1, muc.v10, muc.v6, mud.v10, muq.v1, mur.v6, mus.v4, muw.v1, muw.v10,
+  muz.v1, muz.v9, nAD.v1, nAT.v1, nF.v1, nF.v9, nI.v1, nU.v6, naB.v1, naB.v4, naB.v9, naK.v1, naNK.v1, naRw.v10,
+  nad.v10, nah.v4, nakk.v10, nakz.v1, nal.v1, nal.v10, nam.v1, narb.v1, naw.v10, nay.v1, ned.v1, nez.v1, niMs.v2,
+  niYj.v2, nid.v1, nij.v3, nikz.v1, nil.v6, nind.v1, ninv.v1, nivAs.v10, nizk.v10, nu.v2, nud.v6, oK.v1, oR.v1,
+  olaRq.v10, pA.v1, pA.v2, pAl.v10, pAr.v10, pER.v1, pF.v10, pF.v3, pF.v9, pI.v4, pIl.v1, pIq.v10, pU.v1, pU.v9,
+  pUj.v10, pUr.v10, pUr.v4, pUrR.v10, pUrv.v1, paMs.v10, paR.v1, paRq.v1, paRq.v10, paS.v10, paT.v1, paT.v10, paW.v1,
+  paW.v10, paYc.v1, paYc.v10, pac.v1, pad.v10, pad.v4, pakz.v1, pakz.v10, pal.v1, pal.v10, palpUl.v10, palyUl.v10,
+  pan.v1, panT.v10, parT.v10, parb.v1, parp.v1, pat.v10, paw.v1, paw.v10, pay.v1, paz.v10, peS.v1, peb.v1, pel.v1,
+  pes.v1, pev.v1, pez.v1, pf.v3, pf.v5, pfR.v6, pfT.v10, pfYj.v2, pfc.v10, pfc.v2, pfc.v7, pfq.v6, pfz.v1, pi.v6,
+  piC.v10, piMs.v10, piS.v1, piW.v1, piYj.v10, piYj.v2, picc.v10, pij.v10, pil.v10, pinv.v1, pis.v1, pis.v10, piz.v7,
+  plI.v9, plakz.v1, pleb.v1, plev.v1, plih.v1, plu.v1, pluz.v1, pluz.v4, pluz.v9, prA.v2, prER.v1, prI.v10, prI.v4,
+  prI.v9, praT.v10, pracC.v6, pras.v1, prez.v1, pru.v1, pruq.v1, pruz.v1, pruz.v9, psA.v2, puMs.v10, puR.v10, puRq.v1,
+  puRw.v10, puT.v10, puT.v4, punT.v1, puq.v1, puq.v6, pust.v10, puw.v10, puw.v6, puz.v1, puz.v10, puz.v9, pyus.v4,
+  pyuz.v4, qap.v10, qip.v10, qip.v4, qip.v6, rA.v2, rAK.v1, rI.v4, rI.v9, rOq.v1, rUp.v10, rUz.v1, raB.v1, raD.v4,
+  raG.v10, raK.v1, raMh.v1, raMh.v10, raNG.v1, raNK.v1, raNg.v1, raNg.v10, raP.v1, raRv.v1, raW.v1, rac.v10, rad.v1,
+  rag.v1, rag.v10, rah.v1, rah.v10, rak.v10, rakz.v1, ramB.v1, ramP.v1, ranD.v10, rap.v1, ras.v10, raw.v1, ray.v1,
+  rek.v1, rep.v1, rew.v1, ri.v5, ri.v6, riK.v1, riNg.v1, riP.v6, riRv.v1, riS.v6, ric.v10, ric.v7, rih.v6, riz.v1,
+  riz.v4, ru.v1, ruD.v7, ruMS.v10, ruMs.v10, ruNg.v1, ruRW.v1, ruRq.v1, ruRw.v1, ruS.v6, ruW.v1, ruW.v10, ruj.v10,
+  ruj.v6, rup.v4, ruw.v1, ruz.v1, sAD.v5, sAm.v10, sAmb.v10, sAntv.v10, sAr.v10, sIk.v1, sKad.v1, sPal.v6, sPar.v6,
+  sPiw.v10, sPiww.v10, sPuRq.v10, sPuRw.v10, sPuq.v6, sTag.v1, sTuq.v6, sU.v2, sU.v4, sU.v6, sUc.v10, sUd.v1, sUd.v10,
+  sUrkz.v1, sUtr.v10, sUz.v1, saBAj.v10, saG.v5, saNket.v10, saYj.v1, sac.v1, sad.v1, sad.v10, sag.v1, sah.v1,
+  sah.v10, sajj.v1, sal.v1, samb.v10, san.v1, san.v8, sap.v1, sarb.v1, sarj.v1, sarv.v1, saww.v10, sek.v1, sel.v1,
+  sev.v1, sf.v1, sf.v3, sfB.v1, sfj.v6, sfmB.v1, sfp.v1, si.v5, si.v9, siB.v1, siD.v1, sic.v6, sil.v6, simB.v1,
+  sinv.v1, siv.v4, siw.v1, skamB.v1, skamB.v9, skand.v1, sku.v9, skumB.v9, skund.v1, smf.v1, smf.v5, smi.v10,
+  smiw.v10, snE.v1, snas.v4, snuh.v4, snus.v4, so.v4, spaS.v1, spaS.v10, spf.v5, spfS.v6, spfh.v10, spuRq.v10, srE.v1,
+  sraNk.v1, srek.v1, sriv.v4, sru.v1, stE.v1, stF.v9, stUp.v10, stUp.v4, stag.v1, stak.v1, stamB.v1, stamB.v9,
+  stan.v10, sten.v10, stf.v5, stfMh.v6, stfh.v6, stfkz.v1, stiG.v5, stom.v10, strakz.v1, stu.v2, stumB.v9, stup.v10,
+  stup.v4, su.v1, su.v2, su.v5, suK.v10, suww.v10, svAd.v1, svAd.v10, svF.v9, svaYj.v1, svad.v1, svad.v10, svakk.v1,
+  svar.v10, svard.v1, svart.v10, syam.v10, tAy.v1, tF.v1, tIk.v1, tUR.v10, tUl.v1, tUq.v1, tUr.v4, tUrv.v1, taMs.v10,
+  taNg.v1, taRq.v1, taYc.v1, taYc.v7, takz.v1, tal.v10, tan.v10, tan.v8, tap.v1, tap.v10, taq.v10, tard.v1, tarj.v1,
+  tarj.v10, tark.v10, tas.v4, tay.v1, tej.v1, tfMh.v6, tfR.v8, tfd.v7, tfh.v6, tfh.v7, tfkz.v1, tfp.v10, tfp.v4,
+  tfp.v5, tfp.v6, tig.v5, tij.v1, tij.v10, tik.v1, tik.v5, til.v1, till.v1, trE.v1, trOk.v1, traK.v1, traMs.v10,
+  traNk.v1, trakz.v1, tras.v10, triNK.v1, truP.v1, trumP.v1, trump.v1, trup.v1, truw.v10, truw.v6, tu.v2, tuB.v1,
+  tuB.v4, tuB.v9, tuP.v1, tuP.v6, tuRq.v1, tuYj.v1, tuYj.v10, tud.v6, tuh.v1, tuj.v1, tuj.v10, tul.v10, tumP.v1,
+  tumP.v6, tumb.v1, tumb.v10, tump.v1, tump.v6, tup.v1, tup.v6, tuq.v1, tuq.v6, tutT.v10, tuw.v6, tvaNg.v1, tvaYc.v1,
+  tvac.v6, tvakz.v1, tyaj.v1, uB.v6, uDras.v10, uK.v1, uNK.v1, uW.v1, uYC.v1, uYC.v6, ucC.v1, ucC.v6, uh.v1, ujJ.v6,
+  ukz.v1, ulaRq.v10, umB.v6, und.v7, uz.v1, vA.v2, vANkz.v1, vAYC.v1, vAs.v10, vAt.v10, vAvft.v4, vF.v9, vI.v2,
+  vIr.v10, vaBr.v1, vaK.v1, vaNG.v1, vaNK.v1, vaNg.v1, vaRq.v1, vaRq.v10, vaRw.v1, vaRw.v10, vaS.v2, vaW.v10, vaYc.v1,
+  vaYc.v10, vac.v10, vac.v2, vad.v1, vad.v10, vah.v1, vaj.v1, val.v1, valB.v1, valg.v1, valh.v1, valk.v10, vall.v1,
+  vam.v1, van.v1, van.v8, vand.v1, vap.v1, var.v10, varD.v10, varR.v10, varb.v1, varh.v1, vas.v10, vas.v2, vask.v1,
+  vaw.v1, vaw.v10, vay.v1, vaz.v1, ve.v1, veR.v1, veT.v1, vel.v1, vel.v10, ven.v1, ves.v1, vevI.v2, vezw.v1, vf.v1,
+  vf.v10, vf.v5, vf.v9, vfD.v10, vfR.v6, vfS.v4, vfYj.v2, vfh.v6, vfj.v10, vfj.v2, vfj.v7, vfk.v1, vfkz.v1, vft.v10,
+  vft.v4, vfz.v1, viC.v10, viC.v6, viD.v6, viS.v6, viT.v1, vic.v7, vid.v10, vid.v2, vid.v6, vid.v7, vil.v10, vil.v6,
+  vis.v1, vis.v4, viz.v1, viz.v3, vizk.v10, vlI.v9, vrI.v4, vrI.v9, vrIq.v4, vraR.v10, vraSc.v6, vraj.v1, vraj.v10,
+  vruq.v6, vuNg.v1, vus.v4, vyaD.v4, vyac.v6, vyap.v10, vyay.v1, vyay.v10, vye.v1, vyus.v4, vyuz.v4, wIk.v1, waNk.v10,
+  wik.v1, yA.v2, yAc.v1, yOw.v1, yUz.v1, yaj.v1, yakz.v10, yam.v1, yam.v10, yantr.v10, yay.v1, yez.v1, yu.v10, yu.v2,
+  yu.v9, yuNg.v1, yuj.v10, yuj.v7, yup.v4, yus.v4, zWiv.v4, zvazk.v1]
+intransitive: [
+  As.v2, BA.v2, BAm.v1, BAm.v10, BAs.v1, BI.v3, BU.v1, BaR.v1, Band.v1, Bas.v3, Baz.v1, Bez.v1, BfS.v4, Bfq.v6,
+  Bind.v1, BlAS.v1, Blez.v1, BrAS.v1, BrAj.v1, BrI.v9, BraMS.v1, BraMS.v4, BraMs.v1, BraR.v1, Bram.v1, Brej.v1,
+  Buj.v6, Byas.v1, CaYj.v10, Cad.v1, Card.v10, DF.v9, Dan.v3, Df.v6, Dfz.v5, Diz.v3, Dor.v1, DrAG.v1, DrANkz.v1,
+  DrAq.v1, Drek.v1, Dru.v1, Dru.v6, DvANkz.v1, DvaMs.v1, Dvan.v1, Dvan.v10, Dvf.v1, GUrR.v1, GUrR.v6, Gaw.v1, Gaww.v1,
+  Gaww.v10, Gu.v1, GuR.v1, GuR.v6, Gur.v6, IS.v2, Ih.v1, Irkzy.v1, Irzy.v1, JF.v4, JF.v9, Jaw.v1, KUrd.v1, KaYj.v1,
+  Kac.v9, KarK.v1, Karv.v1, Kav.v9, Kel.v1, Kid.v4, Kid.v7, Kiw.v1, Kol.v1, Kor.v1, Ku.v1, Nu.v1, Pal.v1, Pul.v6,
+  Pull.v1, SI.v2, SIl.v1, SOw.v1, SaRq.v1, SaS.v1, Sad.v1, Sad.v6, Sak.v4, Sak.v5, Sam.v4, Sas.v1, Scyut.v1, SfD.v1,
+  SiYj.v2, SloR.v1, SmIl.v1, SoR.v1, SramB.v1, SranT.v1, SroR.v1, SuB.v6, SuD.v4, SuW.v10, Suc.v1, Suc.v4, Sucy.v1,
+  SumB.v6, SunD.v1, SunD.v10, Suz.v4, Sval.v1, Svall.v1, Svas.v2, Svel.v1, Svi.v1, Svind.v1, Svit.v1, Urd.v1, aMs.v10,
+  aNG.v1, aR.v4, ag.v1, ak.v1, amb.v1, an.v2, an.v4, as.v2, ast.v10, bAh.v1, bAq.v1, baMh.v1, bad.v1, bal.v1, bas.v4,
+  bfMh.v1, bfh.v1, bind.v1, bukk.v1, bukk.v10, caRq.v1, cah.v1, cah.v10, cakAs.v2, cal.v1, cal.v10, cal.v6, cap.v10,
+  cel.v1, cell.v1, cezw.v1, cill.v1, cit.v1, ciw.v1, cuRq.v1, cuRw.v1, cucy.v1, cull.v1, cup.v1, cuqq.v1, cuww.v10,
+  dF.v1, dI.v4, dIkz.v1, dIp.v4, dU.v4, dad.v1, dal.v1, daridrA.v2, dev.v1, dfMh.v1, dfP.v6, dfh.v1, dfmP.v6, dfp.v6,
+  dih.v2, drA.v2, drAG.v1, drANkz.v1, drAh.v1, drAq.v1, drE.v1, drek.v1, duz.v4, dyut.v1, eD.v1, ej.v1, fD.v4, fcC.v6,
+  fti.v1, gE.v1, gF.v9, gUrd.v1, gUrv.v1, gaRq.v1, gaYj.v1, gaj.v1, gaj.v10, gal.v10, galB.v1, garD.v10, gard.v1,
+  garj.v1, garv.v1, garv.v10, gfYj.v1, gfj.v1, glE.v1, gozw.v1, granT.v1, gu.v1, gu.v6, guD.v9, guYj.v1, gud.v1,
+  guj.v1, guj.v6, gup.v4, gur.v6, gurd.v10, hUrC.v1, haW.v1, had.v1, has.v1, haw.v1, hez.v1, hfz.v1, hfz.v4, hikk.v1,
+  hlAd.v1, hlas.v1, hmal.v1, hrAd.v1, hrI.v3, hrIcC.v1, hras.v1, hrez.v1, hval.v1, hvf.v1, inD.v7, ind.v1, jAgf.v2,
+  jE.v1, jF.v10, jF.v4, jF.v9, jIv.v1, jaB.v1, jaYj.v1, jaj.v1, jan.v3, jan.v4, jaw.v1, jeh.v1, jfmB.v1, jut.v1,
+  jval.v1, jvar.v1, jyA.v9, jyut.v1, kAS.v1, kAS.v4, kAs.v1, kE.v1, kIl.v1, kU.v6, kUj.v1, kUrd.v1, kaK.v1, kaR.v1,
+  kaRW.v10, kaRq.v1, kaW.v1, kab.v1, kad.v1, kak.v1, kakKa.v1, kal.v1, kamp.v1, kan.v1, kaq.v1, kaqq.v1, kard.v1,
+  kart.v10, karv.v1, katr.v10, kav.v1, kel.v1, kep.v1, kfp.v1, kfp.v10, kfq.v6, kil.v6, kiw.v1, klIb.v1, klad.v1,
+  klam.v4, kliS.v4, kliS.v9, klid.v4, kmar.v1, knU.v9, knas.v4, krIq.v1, krad.v1, krand.v10, kruD.v4, kruYc.v1,
+  kruq.v6, ku.v1, ku.v2, ku.v6, kuR.v6, kuT.v4, kuYc.v1, kul.v1, kup.v4, kuq.v6, kur.v6, kusm.v10, kuw.v6, kvaR.v1,
+  kvaT.v1, kzE.v1, kzIb.v1, kzIj.v1, kzIv.v1, kzaYj.v10, kzal.v1, kzar.v1, kzi.v1, kzip.v10, kzmIl.v1, kzu.v2,
+  kzuB.v1, kzuB.v4, kzuB.v9, kzuD.v4, kzvel.v1, kzvid.v1, kzvid.v4, lAG.v1, lI.v4, lI.v9, lOq.v1, lag.v1, laj.v6,
+  lajj.v6, lal.v1, lamb.v1, lap.v1, laq.v1, las.v1, las.v10, law.v1, liS.v4, loq.v1, lozw.v1, luW.v4, luw.v4,
+  mArj.v10, mI.v4, mIl.v1, mIv.v1, mUl.v1, mUrC.v1, maMh.v1, maR.v1, maS.v1, maW.v1, mac.v1, mad.v1, mad.v4, maj.v1,
+  majj.v6, makz.v1, man.v10, marc.v10, mas.v4, meq.v1, mew.v1, mf.v6, mfD.v1, mfkz.v1, miS.v1, mid.v4, mlE.v1,
+  mleC.v10, mlecC.v1, mleq.v1, mlew.v1, mokz.v10, mrakz.v1, mrakz.v10, mreq.v1, muYc.v1, muYj.v1, mud.v1, muh.v4,
+  muj.v1, must.v10, muw.v6, nAs.v1, nIl.v1, nIv.v1, naS.v4, nad.v1, nand.v1, nard.v1, nas.v1, naw.v1, nft.v4, niS.v1,
+  pE.v1, pIv.v1, pUl.v1, pUl.v10, pUrv.v10, pUy.v1, pUz.v1, parR.v10, pard.v1, parv.v1, parz.v1, pat.v1, pf.v6,
+  piRq.v1, piRq.v10, piS.v6, piw.v1, praT.v1, proT.v1, puR.v6, pul.v1, pul.v10, pur.v6, puww.v10, puz.v4, puzp.v4,
+  pyAy.v1, pyE.v1, qI.v1, qI.v4, rAD.v4, rAD.v5, rAG.v1, rAj.v1, rAs.v1, rE.v1, rUkz.v10, raYj.v1, raYj.v4, ram.v1,
+  ramb.v1, ras.v1, reB.v1, reb.v1, rev.v1, rez.v1, roq.v1, ru.v2, ruD.v4, ruc.v1, rud.v2, ruh.v1, ruz.v10, ruz.v4,
+  sE.v1, sKal.v1, sPAy.v1, sPUrC.v1, sPUrj.v1, sPaRw.v1, sPuRq.v1, sPuRw.v1, sPul.v6, sPur.v6, sPuw.v1, sPuw.v10,
+  sPuw.v6, sTA.v1, sTUl.v10, sTal.v1, sUkzy.v1, sUrkzy.v1, saMst.v2, saNgrAm.v10, sad.v6, sah.v4, sam.v1, sam.v4,
+  sas.v2, satr.v10, saw.v1, sfj.v4, siD.v4, smIl.v1, smi.v1, snA.v2, snih.v10, snih.v4, snu.v2, spand.v1, sparD.v1,
+  sraMs.v1, sramB.v1, stIm.v4, stam.v1, stan.v1, step.v1, stim.v4, stip.v1, stuB.v1, stuc.v1, styE.v1, suh.v4, sur.v6,
+  svan.v1, svap.v2, svf.v1, svid.v1, svid.v4, syam.v1, syand.v1, tIm.v4, tIr.v10, tIv.v1, tUz.v1, taNk.v1, tak.v1,
+  tam.v4, tantr.v10, tap.v4, taw.v1, tep.v1, tev.v1, tfMh.v1, tfP.v6, tfh.v1, tfmP.v6, tfz.v4, til.v10, til.v6,
+  tim.v4, tip.v1, trand.v1, trap.v1, tras.v4, tsar.v1, tuR.v6, tur.v3, tus.v1, tuz.v4, tvar.v1, tviz.v1, u.v1, ubj.v6,
+  uc.v4, urj.v10, vAS.v4, vAh.v1, vAq.v1, vE.v1, vaMh.v1, vaR.v1, vaRW.v1, vaW.v1, vakz.v1, varc.v1, varz.v1, vas.v1,
+  vas.v4, veh.v1, vell.v1, vep.v1, vfD.v1, vfMh.v1, vfh.v1, vft.v1, vfz.v10, vid.v4, vij.v3, vij.v6, vij.v7, viw.v1,
+  viz.v9, vraR.v1, vyaT.v1, wal.v1, wval.v1, yaB.v1, yas.v4, yat.v1, yat.v10, yuD.v4, yucC.v1, yuj.v4, yut.v1, zWiv.v1]
+both: [
+  Df.v1, Sal.v1, SraT.v10, SuB.v1, cak.v1, dakz.v1, div.v10, ji.v1, kUw.v10, kand.v1, kland.v1, krand.v1, kuRq.v1,
+  laYj.v10, laj.v10, mAn.v10, maNG.v1, mid.v1, mil.v6, raR.v1, ruw.v10, vaNk.v1]
+# Verbs with a prefix that behave like any other verb with (or without) an object. The prefix can change this, so
+# the root alone does not decide. Chosen by hand from the meaning; a Sanskrit teacher should look through the list.
+prefixed_transitive: [
+  A-Cad.v10, A-SAs.v2, A-car.v1, A-df.v6, A-hf.v1, A-hve.v1, A-kfz.v1, A-kram.v1, A-nI.v1, A-raB.v1, A-vf.v5,
+  aBi-as.v4, aBi-gam.v1, aBi-jYA.v9, aBi-nI.v1, aBi-nand.v1, aDi-gam.v1, anu-grah.v9, anu-i.v2, anu-iz.v4, anu-iz.v6,
+  anu-jYA.v9, anu-man.v4, anu-sTA.v1, anu-sf.v1, anu-vad.v1, anu-yA.v2, apa-Ikz.v1, apa-hf.v1, apa-nI.v1, api-DA.v3,
+  ava-Ikz.v1, ava-buD.v4, ava-gam.v1, ava-jYA.v9, ava-lok.v10, ava-man.v4, ni-mantr.v10, ni-yam.v1, nis-Ikz.v1,
+  nis-ci.v5, nis-diS.v6, nis-mA.v2, nis-mA.v3, nis-nI.v1, pari-DA.v3, pari-Ikz.v1, pari-aw.v1, pari-hf.v1,
+  pari-tyaj.v1, pari-vf.v5, pra-Ap.v5, pra-SaMs.v1, pra-kzal.v10, pra-nI.v1, pra-pad.v4, pra-yuj.v7, prati-Ikz.v1,
+  prati-kf.v8, sam-Ap.v5, sam-Ikz.v1, sam-ci.v5, sam-hf.v1, sam-kf.v8, sam-man.v4, sam-pUj.v10, ud-A-hf.v1,
+  ud-Gaw.v10, ud-hf.v1, ud-sfj.v6, ud-tF.v1, upa-Ikz.v1, upa-gam.v1, upa-hf.v1, upa-i.v2, upa-yuj.v7, vi-A-KyA.v2,
+  vi-A-kf.v8, vi-Ap.v5, vi-Baj.v1, vi-DA.v3, vi-Ikz.v1, vi-cint.v10, vi-jYA.v9, vi-ji.v1, vi-liK.v6, vi-stF.v9]
+prefixed_intransitive: [
+  A-Svas.v2, apa-sf.v1, ava-sTA.v1, ni-mIl.v1, parA-ay.v1, pari-vft.v1, pra-buD.v4, pra-kAS.v1, pra-kamp.v1,
+  pra-lI.v4, pra-mud.v1, pra-sf.v1, pra-vraj.v1, sam-BU.v1, ud-BU.v1, ud-i.v2, ud-pat.v1, ud-plu.v1, ud-qI.v4,
+  ud-sTA.v1, vi-BA.v2, vi-Sram.v4, vi-cal.v1, vi-hf.v1, vi-kas.v1, vi-lap.v1, vi-sad.v1]
+# Verbs with a prefix that take the frame of another verb because the meaning is the same.
+# Every other prefix verb without its own entry is reported as "unknown", never guessed.
+like:
+  A-Bikz.v1: Bikz.v1
+  A-yA.v2: A-gam.v1
+  aBi-rakz.v1: rakz.v1
+  aBi-yAc.v1: yAc.v1
+  anu-smf.v1: smf.v1
+  anu-vraj.v1: anu-gam.v1
+  ni-kzip.v6: kzip.v6
+  ni-sad.v1: upa-viS.v6
+  ni-vas.v1: vas.v1
+  nis-gam.v1: nis-gA.v3
+  nis-sf.v1: nis-gA.v3
+  nis-yA.v2: nis-gA.v3
+  pari-rakz.v1: rakz.v1
+  pari-trE.v1: trE.v1
+  pari-tuz.v4: tuz.v4
+  pra-BAz.v1: BAz.v1
+  pra-dA.v3: dA.v3
+  pra-kzip.v6: kzip.v6
+  pra-svap.v2: svap.v2
+  pra-yA.v2: yA.v2
+  pra-yAc.v1: yAc.v1
+  pra-yat.v1: yat.v1
+  prati-A-gam.v1: A-gam.v1
+  prati-ni-vft.v1: ni-vft.v1
+  prati-ud-yA.v2: prati-ud-gam.v1
+  sam-A-gam.v1: A-gam.v1
+  sam-pra-dA.v3: dA.v3
+  sam-rakz.v1: rakz.v1
+  sam-smf.v1: smf.v1
+  sam-tuz.v4: tuz.v4
+# Other spellings of a root, and the one our tables use.
+alias:
+  Brasj.v6: Brajj.v6
+  Cadi.v1: Cad.v1
+  DraR.v1: Dran.v1
+  Durv.v1: DUrv.v1
+  GfnR.v1: GfRR.v1
+  GinR.v1: GiRR.v1
+  GunR.v1: GuRR.v1
+  GurR.v1: GUrR.v1
+  Kurd.v1: KUrd.v1
+  Turv.v1: TUrv.v1
+  durv.v1: dUrv.v1
+  fC.v6: fcC.v6
+  gurd.v1: gUrd.v1
+  gurv.v1: gUrv.v1
+  hrIC.v1: hrIcC.v1
+  hurC.v1: hUrC.v1
+  kakK.v1: kakKa.v1
+  kfnv.v1: kfRv.v1
+  kurd.v1: kUrd.v1
+  laC.v1: lacC.v1
+  lasj.v6: lajj.v6
+  masj.v6: majj.v6
+  miC.v6: micC.v6
+  mleC.v1: mlecC.v1
+  murC.v1: mUrC.v1
+  murv.v1: mUrv.v1
+  praC.v6: pracC.v6
+  purv.v1: pUrv.v1
+  ranv.v1: raRv.v1
+  rinv.v1: riRv.v1
+  sPurC.v1: sPUrC.v1
+  saR.v1: san.v1
+  saR.v8: san.v8
+  sasj.v1: sajj.v1
+  svazk.v1: zvazk.v1
+  turv.v1: tUrv.v1
+  uC.v1: ucC.v1
+  uC.v6: ucC.v6
+  urd.v1: Urd.v1
+  urv.v1: Urv.v1
+  vrasc.v6: vraSc.v6
+  yuC.v1: yucC.v1
+  kfp.v1: kxp.v1
+  jugupsa.v1: jugups.v1
+  maT.v9: manT.v9
+  Sru.v5: Sru.v1
+# Verb ids that dictionaries use although the Dhatupatha has no such root or class.
+extra: [Df.v10, asUya.v1, asUya.v4, asUya.v10, jugups.v1, kxp.v1]
+# Derived verbs that content/glosses lists under an id of their own. The last number of such an id is only a counter:
+# elsewhere .2 can be a desiderative or another root spelled alike, so an id that is not here is answered with "unknown".
+# A test compares this list with content/glosses.
+derived_ids:
+  A-Svas.v2.2: causative
+  A-jYA.v9.2: causative
+  A-rAD.v5.2: causative
+  A-ruh.v1.2: causative
+  A-sad.v1.2: causative
+  Buj.v7.2: causative
+  Df.v1.2: causative
+  Sikz.v1.2: causative
+  aBi-vad.v1.2: causative
+  aDi-i.v2.2: causative
+  buD.v1.2: causative
+  cal.v1.2: causative
+  dfS.v1.2: causative
+  jan.v4.2: causative
+  kf.v8.2: causative
+  kf.v8.3: desiderative
+  kxp.v1.2: causative
+  laNG.v1.2: causative
+  naS.v4.2: causative
+  ni-vid.v2.2: causative
+  pA.v1.2: causative
+  paW.v1.2: causative
+  pra-Ir.v2.2: causative
+  pra-iz.v4.2: causative
+  sTA.v1.2: causative
+  sam-Ap.v5.2: causative
+  sam-BU.v1.2: causative
+  sam-man.v4.2: causative
+  sam-pad.v4.2: causative
+  smf.v1.2: causative
+  ud-pad.v4.2: causative
+  vac.v2.2: causative
+  vad.v1.2: causative
+  vfD.v1.2: causative
+  vi-car.v1.2: causative
+  vi-stF.v9.2: causative
+  yA.v2.2: causative

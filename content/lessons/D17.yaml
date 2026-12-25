@@ -1,0 +1,227 @@
+id: D17
+steps:
+  - kind: explain
+    text:
+      hi: |
+        किसी को कुछ समझाना हो तो क्रम ही आधा काम कर देता है। संस्कृत के आचार्यों का क्रम बहुत पुराना और बहुत साफ़ है:
+
+        | चरण | आप क्या करते हैं | बँधे शब्द |
+        |---|---|---|
+        | **लक्षणम्** = परिभाषा | चीज़ की पहचान बताते हैं | **… नाम …**, **यत् … तत् …** |
+        | **उदाहरणम्** = उदाहरण | जानी-पहचानी चीज़ दिखाते हैं | **यथा …**, **तद्यथा** = जैसे कि |
+        | **आक्षेपः** = आपत्ति | पाठक की शंका खुद उठाते हैं | **ननु …** = पर क्या ऐसा नहीं कि … |
+        | **समाधानम्** = हल, उत्तर | शंका मिटाते हैं | **उच्यते** = उत्तर यह है |
+        | **सिद्धान्तः** = अंतिम निर्णय | बात बंद करते हैं | **तस्मात् …** |
+
+        इनमें दो शब्दों पर रुकिए। **आक्षेपः** यहाँ ताना नहीं, तर्क वाली आपत्ति है। **सिद्धान्तः** कोई भी उसूल नहीं, वह नतीजा है जो जाँच के बाद टिका।
+
+        **पक्षः** = पक्ष, एक ओर की बात; **हेतुः** = कारण, तर्क का आधार।
+      en: |
+        When you explain something, the order does half the work. The order used by Sanskrit teachers is very old and very clear:
+
+        | Step | What you do | Set words |
+        |---|---|---|
+        | **लक्षणम्** = definition | say how to know the thing | **… नाम …**, **यत् … तत् …** |
+        | **उदाहरणम्** = example | point to something familiar | **यथा …**, **तद्यथा** = for example |
+        | **आक्षेपः** = objection | raise the reader's doubt yourself | **ननु …** = but surely … |
+        | **समाधानम्** = answer, solution | clear the doubt | **उच्यते** = the answer is |
+        | **सिद्धान्तः** = settled view | close the matter | **तस्मात् …** |
+
+        Pause at two of these. Here **आक्षेपः** is a reasoned objection and not a taunt, as it often is in Hindi. And **सिद्धान्तः** is not just any principle; it is the result that has stood after testing.
+
+        **पक्षः** = side, one party's view; **हेतुः** = reason, the ground of an argument.
+  - kind: explain
+    text:
+      hi: |
+        ### परिभाषा के दो साँचे
+
+        **धैर्यं नाम मनसः स्थैर्यम्।** = धैर्य यानी मन का टिके रहना। (**स्थैर्यम्** = स्थिरता)
+        **येन दुःखे अपि मनः न चलति, तत् धैर्यम्।** = जिससे दुख में भी मन नहीं डिगता, वह धैर्य है।
+
+        लिखकर दो प्रश्न पूछिए। क्या इसमें कोई पराई चीज़ भी घुस आती है? क्या अपनी कोई चीज़ बाहर रह जाती है? दोनों का उत्तर “नहीं” हो, तभी परिभाषा पूरी है।
+
+        ### कारण एक शब्द में
+
+        **-त्वम्** वाली संज्ञा की पंचमी पूरा “क्योंकि” कह देती है: **नूतनत्वात्** = नया होने के कारण, **लघुत्वात्** = छोटा होने के कारण।
+
+        **एषः ग्रन्थः बालानां प्रियः, सरलत्वात्।** = यह ग्रंथ बच्चों को प्रिय है, सरल होने के कारण। (**ग्रन्थः** = पुस्तक)
+
+        **यतः** या **-त्वात्** में से एक ही रखिए। दोनों साथ हों तो कारण दो बार कहा गया।
+
+        ### आपत्ति उठाकर वहीं लौटा देना
+
+        **… इति चेत्, न** = “ऐसा कहो, तो नहीं”। इसके बाद कारण:
+
+        **ननु अहं वृद्धः इति चेत्, न। विद्यायाः वयः न अस्ति।** = कहोगे कि मैं तो बूढ़ा हूँ, तो नहीं। विद्या की कोई उम्र नहीं होती।
+      en: |
+        ### Two frames for a definition
+
+        **धैर्यं नाम मनसः स्थैर्यम्।** = Steadfastness means that the mind stays firm. (**स्थैर्यम्** = firmness)
+        **येन दुःखे अपि मनः न चलति, तत् धैर्यम्।** = That by which the mind does not waver even in sorrow is steadfastness.
+
+        When it is written, ask two questions. Does it let in something that does not belong? Does it leave out something that does? Only when both answers are “no” is the definition complete.
+
+        ### A reason in one word
+
+        The ablative of a noun in **-त्वम्** says a whole “because”: **नूतनत्वात्** = because it is new, **लघुत्वात्** = because it is short.
+
+        **एषः ग्रन्थः बालानां प्रियः, सरलत्वात्।** = Children love this book because it is simple. (**ग्रन्थः** = book)
+
+        Use either **यतः** or **-त्वात्**. With both, the reason has been given twice.
+
+        ### Raise an objection and send it back at once
+
+        **… इति चेत्, न** = “if you say so: no”. The reason follows:
+
+        **ननु अहं वृद्धः इति चेत्, न। विद्यायाः वयः न अस्ति।** = You may say, “But I am old.” No. Learning has no age.
+  - kind: read
+    text:
+      hi: |
+        योगसूत्र के भाष्यकार सुख की बात कैसे समझाते हैं, देखिए। (**इन्द्रियम्** = इंद्रिय, **भोगः** = सुख भोगना, **तृप्तिः** = तृप्ति, **उपशान्तिः** = शांत हो जाना, **लौल्यम्** = ललक, **अनुपशान्तिः** = शांत न होना, **अभ्यासः** = बार-बार करना, **वैतृष्ण्यम्** = प्यास का मिटना, **अनु** = के साथ-साथ, **विवर्धन्ते** = बढ़ते जाते हैं, **रागः** = आसक्ति, **अनुपायः** = उपाय नहीं)
+
+        1. दो परिभाषाएँ, एक ही साँचे में: **या … तत् …**।
+        2. जो सबको लगता है (“खूब भोग लो, तो प्यास मिट जाएगी”), उसका सीधा इनकार।
+        3. **कस्मात्** = क्यों? पाठक का प्रश्न लेखक खुद पूछता है।
+        4. कारण **यतः** से, नतीजा **तस्मात्** से।
+      en: |
+        See how the commentator on the Yogasūtra explains happiness. (**इन्द्रियम्** = sense organ, **भोगः** = enjoyment, **तृप्तिः** = being satisfied, **उपशान्तिः** = growing calm, **लौल्यम्** = craving, **अनुपशान्तिः** = not growing calm, **अभ्यासः** = doing again and again, **वैतृष्ण्यम्** = the end of thirst, **अनु** = along with, **विवर्धन्ते** = go on growing, **रागः** = attachment, **अनुपायः** = no means)
+
+        1. Two definitions in one frame: **या … तत् …**.
+        2. What everyone supposes (“enjoy your fill and the thirst will go”) is plainly denied.
+        3. **कस्मात्** = why? The writer asks the reader's question.
+        4. The reason comes with **यतः**, the result with **तस्मात्**.
+    example:
+      text: "या भोगेष्विन्द्रियाणां तृप्तेरुपशान्तिस्तत्सुखम्। या लौल्यादनुपशान्तिस्तद्दुःखम्। न चेन्द्रियाणां भोगाभ्यासेन वैतृष्ण्यं कर्तुं शक्यम्। कस्मात्? यतो भोगाभ्यासमनु विवर्धन्ते रागाः …। तस्मादनुपायः सुखस्य भोगाभ्यास इति।"
+      meaning: {hi: "भोगों से इंद्रियाँ तृप्त होकर जो शांत हो जाती हैं, वह सुख है। ललक से जो शांति नहीं आती, वह दुख है। और बार-बार भोगने से इंद्रियों की प्यास मिटाई नहीं जा सकती। क्यों? क्योंकि भोगने के साथ-साथ आसक्ति बढ़ती जाती है … इसलिए बार-बार भोगना सुख का उपाय नहीं।", en: "The calm that comes when the senses are satisfied in enjoyment is happiness. The restlessness that comes from craving is suffering. And the thirst of the senses cannot be ended by enjoying again and again. Why? Because attachment grows along with the habit of enjoyment … So repeated enjoyment is no means to happiness."}
+      source: {id: dcs, where: "Yogasūtrabhāṣya 2.15 (extract)"}
+  - kind: exercise
+    exercise:
+      id: D17-1
+      kind: match
+      prompt: {hi: "बँधे शब्द को उसके काम से जोड़िए।", en: "Match each set phrase with its job."}
+      options: ["**तद्यथा**|उदाहरण शुरू करना · to begin an example", "**ननु**|आपत्ति उठाना · to raise an objection", "**उच्यते**|उत्तर शुरू करना · to begin the answer", "**तस्मात्**|निर्णय देना · to give the conclusion", "**इति चेत्, न**|आपत्ति वहीं लौटाना · to refuse an objection at once"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "ऊपर की तालिका का आखिरी खाना।", en: "Look at the last column of the table."}]
+      skills: [write.explain]
+  - kind: exercise
+    exercise:
+      id: D17-2
+      kind: choose
+      prompt: {hi: "“**नदी नाम जलम्।**” इस परिभाषा में क्या कमी है?", en: "“**नदी नाम जलम्।**” What is wrong with this definition?"}
+      options: ["पराई चीज़ें घुस आती हैं: वर्षा भी जल है · it lets in too much: rain is water too", "अपनी चीज़ बाहर रह जाती है: छोटी नदी · it leaves something out: small rivers", "लिंग मेल नहीं खाता · the genders do not agree"]
+      answers: ["0"]
+      hints: [{hi: "दोनों प्रश्न पूछिए। **नाम** के दोनों ओर लिंग अलग हो सकता है।", en: "Ask both questions. The genders on the two sides of **नाम** may differ."}]
+      skills: [write.explain, "word:lakzaRa.n"]
+  - kind: exercise
+    exercise:
+      id: D17-3
+      kind: type_form
+      prompt: {hi: "“सरल होने के कारण” जैसा रूप बनाइए: “कठिन होने के कारण”। (**कठिनम्** = कठिन)", en: "On the model of “because it is simple”, write “because it is difficult”. (**कठिनम्** = difficult)"}
+      show: "कठिन + -त्व"
+      answers: ["कठिनत्वात्"]
+      hints: [{hi: "नपुंसक संज्ञा की पंचमी, एकवचन।", en: "The ablative singular of a neuter noun."}]
+      skills: [write.explain, case.5.s]
+  - kind: exercise
+    exercise:
+      id: D17-4
+      kind: fill
+      prompt: {hi: "जो दुख में साथ नहीं छोड़ता, वह सखा है।", en: "He who does not leave you in sorrow is a friend."}
+      show: "___ दुःखे न त्यजति, सः सखा।"
+      answers: ["यः"]
+      hints: [{hi: "जोड़ीदार **सः** से लिंग और वचन लीजिए।", en: "Take gender and number from its partner **सः**."}]
+      skills: [write.explain, syntax.relative]
+  - kind: exercise
+    exercise:
+      id: D17-5
+      kind: fill
+      prompt: {hi: "कहोगे कि यह काम कठिन है, तो नहीं।", en: "You may say this work is difficult. No."}
+      show: "ननु एतत् कार्यं कठिनम् इति ___, न।"
+      answers: ["चेत्"]
+      hints: [{hi: "“यदि” वाला वह शब्द जो कभी पहले नहीं आता।", en: "The word for “if” that never comes first."}]
+      skills: [write.explain, "word:Akzepa.n"]
+  - kind: exercise
+    exercise:
+      id: D17-6
+      kind: fix
+      prompt: {hi: "कारण दो बार आ गया है। सुधारिए: यह मार्ग लोगों को प्रिय है, क्योंकि छोटा है।", en: "The reason has been given twice. Repair: People like this road because it is short."}
+      show: "एषः मार्गः जनानां प्रियः, यतः सः लघुत्वात्।"
+      answers: ["(एषः/अयं) मार्गः जनानां प्रियः लघुत्वात्", "(एषः/अयं) मार्गः जनानां प्रियः यतः सः लघुः [अस्ति]"]
+      hints: [{hi: "दो ढंग हैं; एक चुनिए, और दूसरे को पूरा हटा दीजिए।", en: "There are two ways to say it. Choose one and remove the other completely."}]
+      skills: [write.explain, "word:hetu.n"]
+  - kind: exercise
+    exercise:
+      id: D17-7
+      kind: fix
+      prompt: {hi: "परिभाषा की जोड़ी टूटी है। सुधारिए: जो बुद्धि को बढ़ाए, वह विद्या है।", en: "The pair in this definition is broken. Repair: That which makes the mind grow is learning."}
+      show: "यः बुद्धिं वर्धयति, सा विद्या।"
+      answers: ["या बुद्धिं वर्धयति सा विद्या"]
+      hints: [{hi: "**विद्या** स्त्रीलिंग है।", en: "**विद्या** is feminine."}]
+      skills: [write.explain, syntax.relative]
+  - kind: exercise
+    exercise:
+      id: D17-8
+      kind: order
+      prompt: {hi: "तर्क का पुराना नमूना बनाइए: जहाँ धुआँ है, वहाँ आग है। (**धूमः** = धुआँ)", en: "Build the old model of an argument: Where there is smoke, there is fire. (**धूमः** = smoke)"}
+      options: ["अग्निः", "यत्र", "तत्र", "धूमः"]
+      answers: ["यत्र_धूमः तत्र_अग्निः"]
+      hints: [{hi: "“जहाँ … वहाँ”; क्रिया की ज़रूरत नहीं।", en: "“Where … there”; no verb is needed."}]
+      explain: {hi: "तर्कसंग्रह में: “यत्र यत्र धूमस्तत्राग्निः”। पर्वत पर धुआँ दिखा, तो आग है: धुआँ **हेतुः** है।", en: "The Tarkasaṃgraha has “यत्र यत्र धूमस्तत्राग्निः”. Smoke is seen on the hill, so there is fire: smoke is the **हेतुः**."}
+      skills: [write.explain, "word:udAharaRa.n"]
+  - kind: exercise
+    exercise:
+      id: D17-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**केवलम्** = केवल)", en: "Write the meaning. (**केवलम्** = only)"}
+      show: "ननु लेखनं केवलं पण्डितानां कार्यम् इति चेत्, न। यस्य हृदये कथा अस्ति, सः लेखकः।"
+      answers: ["hi:कहोगे कि लिखना केवल पंडितों का काम है, तो नहीं। जिसके हृदय में कथा है, वह लेखक है।", "hi:यदि कोई कहे कि लिखना सिर्फ़ विद्वानों का काम है, तो ऐसा नहीं। जिसके दिल में कहानी है वही लेखक है।", "en:You may say that writing is the work of scholars only. No. He in whose heart there is a story is a writer.", "en:If someone says writing is only for scholars, it is not so. Whoever has a story in the heart is a writer."]
+      hints: [{hi: "पहले आपत्ति, फिर “नहीं”, फिर परिभाषा।", en: "First the objection, then “no”, then a definition."}]
+      skills: [write.explain]
+  - kind: exercise
+    exercise:
+      id: D17-10
+      kind: to_sanskrit
+      prompt: {hi: "जिससे अँधेरा मिटता है, वह ज्ञान है। (**नश्यति** = मिटता है; **तमः** या **अन्धकारः** = अँधेरा)", en: "That by which darkness disappears is knowledge. (**नश्यति** = disappears; **तमः** or **अन्धकारः** = darkness)"}
+      answers: ["येन (तमः/अन्धकारः) नश्यति तत् [एव] ज्ञानम्"]
+      hints: [{hi: "“जिससे” तृतीया में, और **ज्ञानम्** नपुंसक है।", en: "“By which” is instrumental, and **ज्ञानम्** is neuter."}]
+      skills: [write.explain, syntax.relative]
+  - kind: exercise
+    exercise:
+      id: D17-11
+      kind: to_sanskrit
+      prompt: {hi: "इसलिए क्षमा वीरों का भूषण है। (**वीरः** = वीर, **भूषणम्** = गहना)", en: "Therefore forgiveness is the ornament of the brave. (**वीरः** = brave man, **भूषणम्** = ornament)"}
+      answers: ["(तस्मात्/अतः) क्षमा वीराणां_(भूषणम्/आभूषणम्/अलङ्कारः) [अस्ति]", "(तस्मात्/अतः) क्षमा शूराणां_(भूषणम्/आभूषणम्/अलङ्कारः) [अस्ति]"]
+      hints: [{hi: "निर्णय का शब्द पहले। “किसका” षष्ठी, बहुवचन।", en: "The word of conclusion comes first. “Whose” is genitive plural."}]
+      skills: [write.explain, "word:sidDAnta.n", case.6.p]
+  - kind: write
+    text:
+      hi: |
+        एक शब्द चुनिए जिसका अर्थ आपके लिए निजी है: **धैर्यम्**, **गृहम्**, **मित्रम्**, **भयम्**, **श्रमः**। उसे इस क्रम में समझाइए:
+
+        1. लोग उसे प्रायः क्या समझते हैं (एक वाक्य)।
+        2. आपका **लक्षणम्**, **यत् … तत्** के साँचे में।
+        3. अपने जीवन से एक **उदाहरणम्**।
+        4. सबसे कड़ी आपत्ति, **ननु** से।
+        5. उत्तर, और **तस्मात्** से अंत।
+
+        फिर जाँचिए:
+        - परिभाषा पर वही दो प्रश्न: कुछ पराया अंदर? कुछ अपना बाहर?
+        - आपत्ति सचमुच कड़ी है, या आपने कमज़ोर चुन ली?
+        - हर कारण एक ही बार कहा गया है?
+      en: |
+        Choose a word whose meaning is personal to you: **धैर्यम्**, **गृहम्**, **मित्रम्**, **भयम्**, **श्रमः**. Explain it in this order:
+
+        1. What people usually take it to be (one sentence).
+        2. Your **लक्षणम्**, in the frame **यत् … तत्**.
+        3. One **उदाहरणम्** from your own life.
+        4. The strongest objection, with **ननु**.
+        5. The answer, and a close with **तस्मात्**.
+
+        Then check:
+        - Ask the two questions of your definition: anything inside that does not belong, anything left out?
+        - Is the objection really strong, or did you pick a weak one?
+        - Is every reason given only once?
+    exercise:
+      id: D17-12
+      kind: free_write
+      prompt: {hi: "एक शब्द की आपकी अपनी परिभाषा, दस वाक्यों में।", en: "Your own definition of one word, in ten sentences."}
+      skills: [write.explain]

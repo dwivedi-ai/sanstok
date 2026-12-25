@@ -1,0 +1,176 @@
+id: B15
+steps:
+  - kind: explain
+    text:
+      hi: |
+        हिन्दी के "माता" और "पिता" संस्कृत के कर्ता-रूप हैं। शब्द का मूल **पितृ**, **मातृ**, **भ्रातृ** है, ऋ के साथ। बाकी विभक्तियों में यही मूल अलग-अलग चेहरे दिखाता है।
+
+        | हिन्दी | **पिता** | **माता** |
+        |---|---|---|
+        | कर्ता | **पिता** | **माता** |
+        | को (कर्म) | **पितरम्** | **मातरम्** |
+        | ने, के साथ | **पित्रा** | **मात्रा** |
+        | को (देना), के लिए | **पित्रे** | **मात्रे** |
+        | से (अलग), का | **पितुः** | **मातुः** |
+        | में, पर | **पितरि** | **मातरि** |
+        | हे | **पितः** | **मातः** |
+
+        "मातृभाषा", "पितृभक्त" और "मातरम्" में आप ये चेहरे पहले ही देख चुके हैं।
+
+        दोनों मिलकर: **माता पिता च**, या एक ही शब्द में **पितरौ** = माता-पिता।
+      en: |
+        The Hindi words “माता” and “पिता” are Sanskrit subject forms. The stem itself has the vowel ṛ: **पितृ**, **मातृ**, **भ्रातृ**. In the other cases the stem shows different faces.
+
+        | Meaning | **पिता** | **माता** |
+        |---|---|---|
+        | subject | **पिता** | **माता** |
+        | object | **पितरम्** | **मातरम्** |
+        | by, with | **पित्रा** | **मात्रा** |
+        | to, for | **पित्रे** | **मात्रे** |
+        | from, of | **पितुः** | **मातुः** |
+        | in, on | **पितरि** | **मातरि** |
+        | O | **पितः** | **मातः** |
+
+        You have met these faces before, in Hindi words such as “मातृभाषा” (mother tongue) and in “वन्दे मातरम्”.
+
+        Both together: **माता पिता च**, or in one word **पितरौ** = parents.
+  - kind: explain
+    text:
+      hi: |
+        ### कई
+
+        | हिन्दी | पिता, भाई | माता |
+        |---|---|---|
+        | कर्ता | **पितरः**, **भ्रातरः** | **मातरः** |
+        | को (कर्म) | **पितॄन्**, **भ्रातॄन्** | **मातॄः** |
+        | के साथ | **भ्रातृभिः** | **मातृभिः** |
+        | का | **भ्रातॄणाम्** | **मातॄणाम्** |
+
+        ### परिवार
+
+        - **भ्राता** = भाई, **दुहिता** = बेटी
+        - **पितामहः** = दादा, **पितामही** = दादी
+        - **ज्येष्ठः** = सबसे बड़ा, **कनिष्ठः** = सबसे छोटा: **ज्येष्ठः भ्राता** = सबसे बड़ा भाई
+        - **स्निह्यति** = स्नेह करता है। जिससे स्नेह हो, वह सप्तमी में: **माता पुत्रे स्निह्यति**।
+
+        ### "परिवार" के लिए कौन-सा शब्द
+        **कुटुम्बम्** = परिवार। पुरानी संस्कृत में "परिवार" का अर्थ है किसी बड़े व्यक्ति के साथ चलने वाले सेवक और साथी। आज के पाठक "परिवार" समझ लेंगे, पर **कुटुम्बम्** हर युग में साफ़ है।
+      en: |
+        ### Several
+
+        | Meaning | fathers, brothers | mothers |
+        |---|---|---|
+        | subject | **पितरः**, **भ्रातरः** | **मातरः** |
+        | object | **पितॄन्**, **भ्रातॄन्** | **मातॄः** |
+        | with | **भ्रातृभिः** | **मातृभिः** |
+        | of | **भ्रातॄणाम्** | **मातॄणाम्** |
+
+        ### The family
+
+        - **भ्राता** = brother, **दुहिता** = daughter
+        - **पितामहः** = father's father, **पितामही** = father's mother
+        - **ज्येष्ठः** = eldest, **कनिष्ठः** = youngest: **ज्येष्ठः भ्राता** = the eldest brother
+        - **स्निह्यति** = is fond of, loves. The person loved is in the locative: **माता पुत्रे स्निह्यति**.
+
+        ### Which word for "family"
+        **कुटुम्बम्** = family. In the older language “परिवार” means the attendants who surround an important person. Readers today will understand it as family, but **कुटुम्बम्** is clear in every age.
+  - {kind: example, example: {text: "मम पिता अध्यापकः, माता चिकित्सिका।", meaning: {hi: "मेरे पिता अध्यापक हैं, माता डॉक्टर।", en: "My father is a teacher, my mother a doctor."}, composed: true}}
+  - {kind: example, example: {text: "अहं भ्रात्रा सह पितामहस्य गृहं गतवती।", meaning: {hi: "मैं भाई के साथ दादा के घर गई।", en: "I went to my grandfather's house with my brother. (a woman speaking)"}, composed: true}}
+  - {kind: example, example: {text: "पितामही सर्वेषु स्निह्यति।", meaning: {hi: "दादी सबसे स्नेह करती हैं। (**सर्वेषु** = सब पर)", en: "Grandmother is fond of everyone. (**सर्वेषु** = towards all)"}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B15-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**पितुः**|पिता का · father's", "**पित्रा**|पिता ने, पिता के साथ · by or with father", "**पितरम्**|पिता को (देखता है) · father (object)", "**पित्रे**|पिता को (देता है) · to father", "**पितरः**|पिता (कई), पूर्वज · fathers, forefathers"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "**-ए** पाने वाले का है, **-आ** साधन और साथ का।", en: "**-ए** is for the receiver, **-आ** for company and means."}]
+      skills: [stem.f]
+  - kind: exercise
+    exercise:
+      id: B15-2
+      kind: type_form
+      prompt: {hi: "\"माता का\" लिखिए।", en: "Write \"mother's\"."}
+      show: "माता"
+      answers: ["मातुः"]
+      hints: [{hi: "**पितुः** का जोड़ीदार।", en: "The partner of **पितुः**."}]
+      skills: [stem.f, "word:mAtf.n"]
+  - kind: exercise
+    exercise:
+      id: B15-3
+      kind: type_form
+      prompt: {hi: "\"भाई\" का बहुवचन (कर्ता) लिखिए।", en: "Write \"brothers\" as the subject."}
+      show: "भ्राता"
+      answers: ["भ्रातरः"]
+      hints: [{hi: "**पितरः** के ढंग पर।", en: "Made like **पितरः**."}]
+      skills: [stem.f, "word:BrAtf.n"]
+  - kind: exercise
+    exercise:
+      id: B15-4
+      kind: fix
+      prompt: {hi: "हिन्दी का \"पिता का\" सीधे उतार दिया गया। सुधारिए: यह मेरे पिता का घर है।", en: "The word follows the wrong pattern. Repair: This is my father's house."}
+      show: "एतत् मम पितास्य गृहम्।"
+      answers: ["एतत् मम_पितुः_गृहम् [अस्ति]", "एतत् मम_जनकस्य_गृहम् [अस्ति]"]
+      hints: [{hi: "**पिता** आ पर समाप्त होता है, पर **-स्य** या **-आयाः** वाला शब्द नहीं है।", en: "**पिता** ends in ā, but it takes neither **-स्य** nor **-आयाः**."}]
+      skills: [stem.f, "word:pitf.n"]
+  - kind: exercise
+    exercise:
+      id: B15-5
+      kind: fix
+      prompt: {hi: "क्रिया के साथ विभक्ति गलत है। सुधारिए: माता पुत्री से स्नेह करती है।", en: "The person loved has the wrong case. Repair: The mother loves her daughter."}
+      show: "माता दुहित्रा स्निह्यति।"
+      answers: ["(माता/जननी) (दुहितरि/पुत्र्यां/कन्यायां) स्निह्यति"]
+      hints: [{hi: "हिन्दी का \"से\" मत देखिए। स्नेह किसी पर टिकता है।", en: "In Sanskrit affection rests \"on\" someone."}]
+      skills: [stem.f, "word:snih.v4", case.7.s]
+  - kind: exercise
+    exercise:
+      id: B15-6
+      kind: choose
+      prompt: {hi: "\"हमारा परिवार\" के लिए ऐसा शब्द चुनिए जो पुराने और नए, दोनों पाठकों को साफ़ लगे।", en: "Choose the word for \"our family\" that is clear to readers old and new."}
+      options: ["**अस्माकं कुटुम्बम्**", "**अस्माकं प्रजा**", "**अस्माकं लोकः**"]
+      answers: ["0"]
+      hints: [{hi: "\"वसुधैव कुटुम्बकम्\" याद है?", en: "Think of “वसुधैव कुटुम्बकम्” (the whole earth is one family)."}]
+      skills: ["word:kuwumba.n", hindi.friends]
+  - kind: exercise
+    exercise:
+      id: B15-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: सबसे छोटे भाई ने माता को फूल दिया।", en: "Build the sentence: The youngest brother gave mother a flower."}
+      options: ["दत्तम्", "पुष्पम्", "मात्रे", "भ्रात्रा", "कनिष्ठेन"]
+      answers: ["कनिष्ठेन_भ्रात्रा मात्रे पुष्पं दत्तम्"]
+      hints: [{hi: "\"ने\" वाले दो शब्द साथ रहेंगे।", en: "The two words for the doer stay together."}]
+      skills: [stem.f, krt.ta, "word:kanizWa.adj"]
+  - kind: exercise
+    exercise:
+      id: B15-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मम पितामहः बाल्यस्य कथाः कथयति। भ्रातरः भगिन्यः च श्रुत्वा हसन्ति।"
+      answers: ["hi:मेरे दादा बचपन की कहानियाँ सुनाते हैं। भाई और बहनें सुनकर हँसते हैं।", "hi:मेरे दादाजी बचपन की कहानियाँ कहते हैं। भाई-बहन सुनकर हँसते हैं।", "en:My grandfather tells stories of his childhood. My brothers and sisters listen and laugh.", "en:My grandfather tells stories of childhood. The brothers and sisters laugh on hearing them."]
+      hints: [{hi: "**भगिन्यः** ई वाले परिवार का बहुवचन है।", en: "**भगिन्यः** is a plural of the ī family."}]
+      skills: [stem.f, stem.ii-f, krt.tva]
+  - kind: exercise
+    exercise:
+      id: B15-9
+      kind: to_sanskrit
+      prompt: {hi: "मैं माता-पिता को प्रणाम करता/करती हूँ।", en: "I bow to my parents."}
+      answers: ["[अहं] (पितरौ/मातापितरौ) (नमामि/प्रणमामि/वन्दे)", "[अहं] (मातरं_पितरं_च/मातरं_च_पितरं_च/पितरं_मातरं_च) (नमामि/प्रणमामि/वन्दे)", "[अहं] पितृभ्यां (नमामि/प्रणमामि)"]
+      hints: [{hi: "दोनों के लिए एक ही शब्द है, और दो में कर्ता और कर्म एक-से होते हैं।", en: "There is one word for both, and in the dual subject and object look alike."}]
+      skills: [stem.f, "word:nam.v1", case.2.d]
+  - kind: exercise
+    exercise:
+      id: B15-10
+      kind: to_sanskrit
+      prompt: {hi: "मेरा बड़ा भाई भाइयों के साथ खेलता है। (बड़ा = सबसे बड़ा)", en: "My eldest brother plays with his brothers."}
+      answers: ["मम_ज्येष्ठः_भ्राता भ्रातृभिः_सह क्रीडति"]
+      hints: [{hi: "एक ही शब्द दो बार, एक बार कर्ता, एक बार साथी।", en: "The same word twice: once as subject, once as company."}]
+      skills: [stem.f, govern.saha, "word:jyezWa.adj"]
+  - kind: write
+    text:
+      hi: "परिवार की एक तस्वीर मन में लाइए। उसमें कौन-कौन है, कौन क्या करता है, कौन किससे स्नेह करता है?"
+      en: "Picture a family photograph. Who is in it, what does each one do, who is fond of whom?"
+    exercise:
+      id: B15-11
+      kind: free_write
+      prompt: {hi: "अपने परिवार पर आठ वाक्य लिखिए।", en: "Write eight sentences about your family."}
+      skills: [stem.f, stem.ii-f, case.6.s]

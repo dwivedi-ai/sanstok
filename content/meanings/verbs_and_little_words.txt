@@ -1,0 +1,1322 @@
+# Verbs, particles, prefixes, pronouns and numerals among the commonest words, in the order of their rank in the corpus.
+vE.ind|ही, सचमुच (ज़ोर देने के लिए)|indeed, truly (gives emphasis)|classical|vaidya|692|हिंदी में प्रायः इसका अनुवाद नहीं करते; श्लोक में यह अक्सर मात्रा पूरी करने के लिए भी आता है।|Often left untranslated; in verse it also serves to fill the metre.
+a.ind|नहीं, बिना, उलटा (शब्द के आगे लगकर)|not, without, un- (put before a word)|classical|vaidya|1
+sa.ind|साथ, सहित (समास के आरंभ में)|with, together with (at the start of a compound)|classical|vaidya|739|'सः' (वह) दूसरा शब्द है। यह स- शब्द के आगे जुड़ता है: सपुत्र (पुत्र के साथ)।|The pronoun saḥ (he) is another word. This sa- is joined to the front of a word: saputra (with a son).
+sa.ind|एक ही, समान (समास के आरंभ में)|same, similar (at the start of a compound)|classical|vaidya|739
+su.ind|अच्छा, अच्छी तरह (शब्द के आगे लगकर)|good, well (put before a word)|classical|vaidya|782
+su.ind|बहुत, ख़ूब|very, much|classical|vaidya|782
+su.ind|आसानी से|easily|classical|vaidya|782
+yat.ind|कि (बात जोड़ने के लिए)|that (joins a clause)|classical|dcs
+yat.ind|क्योंकि, चूँकि|because, since|classical|dcs
+yat.ind|जब, अगर|when, if|vedic|dcs
+enad.pron|यह, वह (जिसकी बात हो चुकी है)|this, that, him, her, it (already mentioned)|classical|dcs||इसके थोड़े ही रूप हैं: एनम् (उसे), एनेन (उससे), एनयोः (उन दोनों का)। वाक्य इससे शुरू नहीं होता।|It has only a few forms: enam (him), enena (by him), enayoḥ (of those two). It never begins a sentence.
+ha.ind|ही, सचमुच (ज़ोर देने के लिए)|indeed, verily (stresses the word before it)|vedic|vaidya|824|पुरानी कथाओं में बहुत आता है; हिंदी में इसे प्रायः छोड़ देते हैं।|Very common in old stories; usually left untranslated.
+A.ind|इधर, पास, की ओर (उपसर्ग)|here, near, towards (prefix)|vedic|vaidya|91|जाने और देने की क्रियाओं का अर्थ उलट देता है: गच्छति (जाता है), आगच्छति (आता है)।|It reverses verbs of going and giving: gacchati (goes), āgacchati (comes).
+A.ind|तक, से लेकर|up to, until, since|classical|vaidya|91|संज्ञा पंचमी में आती है: आ समुद्रात् (समुद्र तक)।|The noun is in the ablative: ā samudrāt (as far as the sea).
+u.ind|और, भी, फिर (ज़ोर देने के लिए)|and, also, now (gives light emphasis)|vedic|dcs||बाद की संस्कृत में यह किमु, अथो, नो जैसे शब्दों में जुड़ा मिलता है।|In later Sanskrit it survives inside words like kimu, atho and no.
+viSva.pron|सब, सारा, पूरा|all, every, whole|vedic|vaidya|679|यहाँ अर्थ 'सब' है। 'संसार' अर्थ वाला विश्व अलग, नपुंसक संज्ञा है।|Here it means 'all'. The viśva that means 'world' is a separate neuter noun.
+vat.ind|की तरह, जैसा (शब्द के अंत में)|like, as (added to the end of a word)|classical|vaidya|636|सिंहवत् = सिंह की तरह। रूप नहीं बदलता।|siṃhavat = like a lion. It does not change its form.
+svAhA.ind|स्वाहा (देवता को आहुति देते समय की पुकार)|svāhā, hail (said when offering to a god in the fire)|vedic|vaidya|823|जिस देवता को आहुति दें, वह चतुर्थी में: अग्नये स्वाहा।|The god who receives it is in the dative: agnaye svāhā.
+an.ind|नहीं, बिना (स्वर से शुरू होने वाले शब्द के आगे)|not, without, un- (before a word that begins with a vowel)|classical|dcs||अन् + अन्त = अनन्त (जिसका अंत न हो)। व्यंजन के आगे अ- लगता है।|an + anta = ananta (endless). Before a consonant it is a-.
+pra-vac.v2|कहना, बताना, समझाना|to say, to tell, to explain|classical|vaidya|634
+pra-vac.v2|सिखाना, उपदेश देना|to teach|classical|dcs
+pra.ind|आगे, सामने की ओर (उपसर्ग)|forward, forth (prefix)|classical|vaidya|455
+pra.ind|बहुत, बढ़िया (उपसर्ग)|very, excellent (prefix)|classical|vaidya|455
+uta.ind|और, भी|and, also|classical|vaidya|123
+uta.ind|या, अथवा (प्रश्न में)|or (in a question)|classical|vaidya|123
+anu.ind|पीछे, के बाद (उपसर्ग)|after, behind (prefix)|classical|vaidya|21|अलग शब्द की तरह आए तो संज्ञा द्वितीया में: रामम् अनु (राम के पीछे)।|As a separate word it takes the accusative: rāmam anu (after Rāma).
+anu.ind|के साथ-साथ, के अनुसार|along, according to|classical|vaidya|21
+vi-jYA.v9|जानना, समझना|to know, to understand|classical|vaidya|293
+vi-jYA.v9|पहचानना, पता लगाना|to recognize, to find out|classical|dcs
+sam.ind|साथ, मिलकर (उपसर्ग)|together, with (prefix)|classical|vaidya|756
+sam.ind|पूरी तरह, अच्छी तरह (उपसर्ग)|completely, thoroughly (prefix)|classical|vaidya|756
+tena.ind|इसलिए, इस कारण|therefore, for that reason|classical|dcs||यही रूप सर्वनाम तद् की तृतीया भी है: तेन = उसने, उसके द्वारा।|The same form is the instrumental of the pronoun tad: tena = by him, by it.
+tena.ind|इस तरह, उससे|in this way, thereby|classical|dcs
+siD.v4|सफल होना, पूरा होना|to succeed, to be accomplished|classical|vaidya|780
+siD.v4|सिद्ध होना, साबित होना|to be established, to be proved|classical|vaidya|780
+siD.v4|ठीक होना (रोग का)|to be cured (of a disease)|technical|dcs
+Bf.v3|धारण करना, उठाना, ढोना|to bear, to carry, to hold|classical|vaidya|535|हिंदी 'भरना' (घड़ा भरना) के लिए पूरयति चलता है।|For Hindi bharnā, to fill (a pot), Sanskrit normally uses pūrayati.
+Bf.v3|पालना, भरण-पोषण करना|to support, to maintain, to feed|classical|vaidya|535
+Bf.v3|लाना, ले जाना|to bring, to take|vedic|dcs
+vi.ind|अलग, दूर, बिना (उपसर्ग)|apart, away, without (prefix)|classical|vaidya|657
+vi.ind|उलटा (उपसर्ग)|the opposite (prefix)|classical|vaidya|657|क्रीणाति = ख़रीदता है, विक्रीणीते = बेचता है।|krīṇāti = buys, vikrīṇīte = sells.
+vi.ind|ख़ास तौर पर, बहुत (उपसर्ग)|especially, intensely (prefix)|classical|vaidya|657
+SaMs.v1|बताना, कहना|to tell, to report|classical|vaidya|703
+SaMs.v1|प्रशंसा करना, सराहना|to praise|classical|vaidya|703
+SaMs.v1|मंत्र पढ़ना (यज्ञ में)|to recite (hymns at a sacrifice)|vedic|dcs
+A-DA.v3|रखना, टिकाना, लगाना (मन भी)|to place, to put, to fix (the mind too)|classical|vaidya|356
+A-DA.v3|यज्ञ की अग्नि स्थापित करना|to set up the sacred fire|vedic|dcs
+A-DA.v3|पैदा करना, उत्पन्न करना|to produce, to cause|classical|vaidya|356
+nAnA.ind|तरह-तरह का, अनेक प्रकार का|various, many kinds of|classical|vaidya|374|हिंदी का 'नाना' (माँ के पिता) दूसरा शब्द है। यह रूप नहीं बदलता और प्रायः समास के आरंभ में आता है: नानाफलानि।|Hindi nānā (mother's father) is another word. This one never changes and mostly begins a compound: nānāphalāni.
+nAnA.ind|अलग-अलग|separately, differently|classical|vaidya|374
+pfTak.ind|अलग, अलग-अलग|separately, apart|classical|vaidya|451
+pfTak.ind|के बिना, के सिवा|without, except|classical|vaidya|451|इस अर्थ में संज्ञा पंचमी, तृतीया या द्वितीया में आती है।|In this sense the noun is in the ablative, instrumental or accusative.
+aBi.ind|की ओर, सामने (उपसर्ग)|towards, facing (prefix)|classical|vaidya|46
+aBi.ind|ऊपर, पर (उपसर्ग)|over, upon (prefix)|classical|vaidya|46
+BUyas.ind|फिर, दोबारा|again, once more|classical|vaidya|534
+BUyas.ind|और अधिक, बहुत|more, very much|classical|vaidya|534
+id.ind|ही, सचमुच (ज़ोर देने के लिए)|just, indeed (stresses the word before it)|vedic|dcs||बाद की संस्कृत में इसकी जगह एव आता है।|Later Sanskrit uses eva instead.
+purastAt.ind|सामने, आगे|in front, ahead|classical|vaidya|444
+purastAt.ind|पूरब में, पूरब से|in the east, from the east|classical|vaidya|444
+purastAt.ind|पहले|before, earlier|classical|vaidya|444
+prati-sTA.v1|टिकना, जमना, स्थिर होना|to stand firm, to rest on, to be established|classical|vaidya|807|हिंदी 'प्रतिष्ठित' का अर्थ 'सम्मानित' है; संस्कृत में पहला अर्थ 'टिका हुआ, स्थापित' है।|Hindi pratiṣṭhit means 'respected'; in Sanskrit pratiṣṭhita is first of all 'established, resting on'.
+prati-sTA.v1|ठहरना, रहना|to stay, to dwell|classical|vaidya|807
+A-i.v2|आना, पास आना|to come, to come near|classical|vaidya|115|आगात् (आया) इसी का भूतकाल का रूप है।|āgāt, "he came", is its aorist.
+A-i.v2|लौटना, वापस आना|to come back, to return|classical|dcs
+UrDvam.ind|ऊपर, ऊपर की ओर|up, upwards, above|classical|vaidya|149
+UrDvam.ind|के बाद, आगे|after, later|classical|vaidya|149|इस अर्थ में संज्ञा पंचमी में आती है।|In this sense the noun is in the ablative.
+pra-brU.v2|कहना, बताना|to say, to tell|classical|dcs
+pra-brU.v2|सिखाना, समझाना|to teach, to explain|classical|dcs
+BU.v1.2|मन में लाना, सोचना, ध्यान करना|to imagine, to think of, to meditate on|classical|dcs
+BU.v1.2|उत्पन्न करना, बढ़ाना, पालना|to bring into being, to foster|classical|dcs
+BU.v1.2|रस में भिगोना, तर करना|to soak, to steep (a drug in juice)|technical|dcs
+vfj.v2.2|छोड़ना, त्यागना, बचना|to avoid, to shun, to give up|classical|vaidya|686|हिंदी 'वर्जित' = मना किया हुआ। संस्कृत में वर्जित का अर्थ प्रायः 'रहित, बिना' है।|Hindi varjit means 'forbidden'; Sanskrit varjita usually means 'without, free from'.
+mfd.v9.2|मसलना, मलना, रगड़ना|to rub, to knead, to press|classical|vaidya|583
+mfd.v9.2|कुचलना, रौंदना, नष्ट करना|to crush, to trample, to destroy|classical|vaidya|583
+pra-dA.v3|देना, भेंट करना, सौंपना|to give, to offer, to hand over|classical|vaidya|328
+pF.v9|भरना, पूरा करना|to fill, to make full|classical|vaidya|452
+pF.v9|संतुष्ट करना, इच्छा पूरी करना|to satisfy, to fulfil (a wish)|classical|vaidya|452
+A-sTA.v1|अपनाना, सहारा लेना|to adopt, to have recourse to|classical|vaidya|807|आस्थाय का अनुवाद प्रायः 'अपनाकर, लेकर' होता है: योगम् आस्थाय।|āsthāya is usually 'adopting, by means of': yogam āsthāya.
+A-sTA.v1|चढ़ना, सवार होना|to mount, to get on|classical|vaidya|807
+A-sTA.v1|ठहरना, रहना|to stay, to remain|classical|vaidya|807
+sAD.v5.2|पूरा करना, सिद्ध करना, पाना|to accomplish, to bring about, to obtain|classical|vaidya|771
+sAD.v5.2|वश में करना, जीतना|to subdue, to win over|classical|vaidya|771
+sAD.v5.2|साबित करना|to prove|classical|vaidya|771
+sAD.v5.2|ठीक करना, इलाज करना|to cure, to treat|technical|dcs
+upa.ind|पास, निकट (उपसर्ग)|near, towards (prefix)|classical|dcs
+upa.ind|छोटा, गौण (संज्ञा के आगे)|lesser, secondary (before a noun)|classical|vaidya|135
+sam-yuj.v7|जोड़ना, मिलाना|to join, to unite|classical|vaidya|598
+sam-yuj.v7|युक्त करना, से भर देना|to furnish with, to endow with|classical|dcs||जिससे युक्त करें, वह तृतीया में।|The thing given is in the instrumental.
+Df.v1|धारण करना, थामना, उठाए रखना|to hold, to bear, to carry|classical|vaidya|362
+Df.v1|सँभालना, बनाए रखना|to support, to keep, to preserve|classical|vaidya|362
+Df.v1|पहनना|to wear|classical|vaidya|362
+Df.v1|रोकना, वश में रखना|to restrain, to hold back|classical|vaidya|362
+aDi.ind|ऊपर, पर (उपसर्ग)|over, above, on (prefix)|classical|vaidya|14
+aDi.ind|के विषय में, के बारे में (समास में)|concerning, about (in compounds)|classical|vaidya|14
+juz.v6|पसंद करना, आनंद लेना|to like, to enjoy|vedic|vaidya|292
+juz.v6|अपनाना, सेवन करना, में रहना|to practise, to frequent, to dwell in|classical|vaidya|292|समास के अंत में जुष्ट = 'से युक्त, से भरा'।|At the end of a compound juṣṭa means 'furnished with, full of'.
+pari.ind|चारों ओर (उपसर्ग)|around, on all sides (prefix)|classical|vaidya|414
+pari.ind|पूरी तरह, बहुत (उपसर्ग)|fully, very much (prefix)|classical|vaidya|414
+DmA.v1|फूँकना, बजाना (शंख)|to blow (a conch, a fire)|classical|vaidya|363
+DmA.v1|धौंकनी से तपाना, पिघलाना|to heat or smelt with bellows|technical|dcs
+vi-muc.v6|छोड़ना, मुक्त करना, आज़ाद करना|to release, to set free|classical|vaidya|576|विमुच्यते = छूटता है, मुक्त होता है; जिससे छूटे, वह पंचमी में।|vimucyate = is freed; what one is freed from is in the ablative.
+vi-muc.v6|त्यागना, छोड़ देना|to give up, to abandon|classical|vaidya|576
+vi-muc.v6|बहाना (आँसू), चलाना (तीर)|to shed (tears), to shoot (arrows)|classical|vaidya|576
+ud-sfj.v6|छोड़ देना, त्यागना|to abandon, to give up|classical|vaidya|794
+ud-sfj.v6|बाहर निकालना, फेंकना, चलाना (तीर)|to let out, to throw, to shoot|classical|vaidya|794
+yam.v1|रोकना, वश में रखना|to restrain, to control|classical|vaidya|593
+yam.v1|देना|to give, to grant|classical|dcs
+yam.v1|थामना, फैलाकर पकड़ना|to hold, to hold out|vedic|dcs
+A-viS.v6|अंदर जाना, प्रवेश करना|to enter|classical|vaidya|676
+A-viS.v6|छा जाना, घेर लेना (क्रोध, शोक, भूत का)|to overcome, to possess (anger, grief, a spirit)|classical|dcs
+nis-vap.v1|आहुति या पिंड देना, अर्पित करना|to offer (food to gods or ancestors)|vedic|vaidya|639
+nis-vap.v1|निकालना, बिखेरना|to pour out, to scatter|vedic|dcs
+upa-As.v2|पूजा करना, उपासना करना|to worship|classical|dcs
+upa-As.v2|सेवा में रहना, पास बैठना|to wait upon, to sit near|classical|vaidya|112
+dru.v1|दौड़ना, भागना|to run, to flee|classical|vaidya|348
+dru.v1|पिघलना|to melt|classical|vaidya|348
+vf.v5|घेरना, ढकना, छिपाना|to surround, to cover, to hide|classical|vaidya|685
+vf.v5|रोकना, हटाना|to hold back, to ward off|classical|vaidya|685
+vf.v5|चुनना|to choose|classical|vaidya|685
+antar-DA.v3|ग़ायब होना, अदृश्य होना|to disappear, to vanish|classical|dcs||इस अर्थ में रूप कर्मवाच्य जैसा होता है: अन्तरधीयत (ग़ायब हो गया)।|In this sense the form is passive: antaradhīyata (vanished).
+antar-DA.v3|छिपाना, ढकना|to hide, to conceal|classical|vaidya|356
+tadvat.ind|वैसे ही, उसी तरह|likewise, in the same way|classical|vaidya|301
+prati-pad.v4|पाना, प्राप्त करना, पहुँचना|to get, to attain, to reach|classical|vaidya|408
+prati-pad.v4|समझना, जानना|to understand, to perceive|classical|vaidya|408
+prati-pad.v4|मान लेना, स्वीकार करना|to accept, to admit|classical|vaidya|408
+prati-pad.v4|करने लगना, शुरू करना|to set about, to begin|classical|dcs
+svar.ind|स्वर्ग|heaven|classical|vaidya|821|हिंदी का 'स्वर' (आवाज़, सुर) दूसरा शब्द है। इसका रूप नहीं बदलता: स्वः।|Hindi svar (voice, note) is another word, svara. This one does not change: svaḥ.
+svar.ind|सूर्य, उसका प्रकाश, आकाश|the sun, sunlight, the sky|vedic|dcs
+ud.ind|ऊपर (उपसर्ग)|up, upwards (prefix)|classical|vaidya|128
+ud.ind|बाहर, अलग (उपसर्ग)|out, away (prefix)|classical|vaidya|128
+hve.v1|बुलाना, पुकारना|to call|classical|vaidya|839
+hve.v1|आह्वान करना (देवता का)|to invoke (a god)|vedic|vaidya|839
+hve.v1|ललकारना|to challenge|classical|vaidya|839
+kzipram.ind|जल्दी, तुरंत|quickly, at once|classical|vaidya|221
+satatam.ind|हमेशा, लगातार|always, constantly|classical|dcs
+tfp.v4.2|तृप्त करना, संतुष्ट करना|to satisfy, to refresh|classical|vaidya|314
+tfp.v4.2|तर्पण करना (जल देकर)|to offer water (to gods and ancestors)|technical|dcs
+sad.v1|बैठना|to sit down|vedic|vaidya|751
+sad.v1|थकना, दुखी होना, कष्ट में पड़ना|to grow weary, to despair, to be in distress|classical|vaidya|751
+ud-yam.v1|उठाना (हाथ, हथियार)|to raise, to lift (a hand, a weapon)|classical|vaidya|593
+ud-yam.v1|कोशिश करना, तैयार होना|to strive, to be ready|classical|vaidya|593
+pUrvavat.ind|पहले की तरह|as before|classical|vaidya|449
+yuj.v4.2|जोड़ना, मिलाना, जोतना|to join, to fit together, to yoke|classical|vaidya|598
+yuj.v4.2|लगाना, काम में लगाना, इस्तेमाल करना|to put to work, to use, to apply|classical|dcs
+pat.v1.2|गिराना, नीचे फेंकना|to make fall, to throw down|classical|dcs
+pat.v1.2|मार गिराना, नष्ट करना|to bring down, to kill, to destroy|classical|dcs
+A-laB.v1|बलि चढ़ाना (यज्ञ में पशु)|to sacrifice (an animal)|vedic|vaidya|621
+A-laB.v1|छूना, पकड़ना|to touch, to take hold of|classical|vaidya|621
+sam-sTA.v1|रहना, ठहरना, स्थित होना|to stay, to stand, to be situated|classical|vaidya|807
+sam-sTA.v1|पूरा होना, समाप्त होना|to be completed, to come to an end|vedic|vaidya|807
+sam-sTA.v1|मरना|to die|classical|vaidya|807
+ni-pat.v1|गिरना, नीचे गिरना|to fall down|classical|vaidya|406
+ni-pat.v1|टूट पड़ना, हमला करना|to fall upon, to attack|classical|vaidya|406
+ni-pat.v1|उतरना (पक्षी का)|to fly down, to alight|classical|vaidya|406
+kaScana.pron|कोई, कोई भी|anyone, someone|classical|dcs||प्रायः न के साथ आता है: न कश्चन = कोई भी नहीं।|Mostly with na: na kaścana = no one at all.
+pra-jan.v4|पैदा होना, जन्म लेना|to be born, to arise|classical|vaidya|283
+pra-jan.v4|संतान पैदा करना, वंश बढ़ाना|to have offspring, to multiply|vedic|dcs
+av.v1|रक्षा करना, बचाना|to protect|classical|vaidya|71
+av.v1|सहायता करना, कृपा करना|to help, to favour|vedic|vaidya|71
+su.v5|रस निचोड़ना (सोम का)|to press out juice (of the soma)|vedic|vaidya|782
+upa-DA.v3|ऊपर या पास रखना, लगाना|to put on or near, to place|vedic|vaidya|356
+ava-ruD.v7|पाना, हासिल करना|to obtain, to win|vedic|dcs
+ava-ruD.v7|घेरना, रोकना, बंद कर रखना|to shut in, to hold back, to confine|classical|dcs
+dIkz.v1|दीक्षा लेना, यज्ञ का व्रत लेना|to consecrate oneself (for a sacrifice)|vedic|vaidya|334
+ati-i.v2|बीतना, गुज़रना|to pass, to go by|classical|vaidya|115
+ati-i.v2|पार करना, लाँघना, आगे निकल जाना|to go beyond, to cross, to surpass|classical|vaidya|115
+kramAt.ind|क्रम से, एक के बाद एक|in order, one after another|classical|dcs
+kramAt.ind|धीरे-धीरे|gradually|classical|dcs
+cit.ind|भी, ही (ज़ोर देने के लिए)|even, just (gives emphasis)|vedic|dcs||बाद की संस्कृत में यह कश्चित् (कोई), कदाचित् (कभी) जैसे शब्दों के अंत में मिलता है।|In later Sanskrit it survives at the end of words like kaścit (someone) and kadācit (at some time).
+ni.ind|नीचे (उपसर्ग)|down (prefix)|classical|vaidya|376
+ni.ind|अंदर, में (उपसर्ग)|into, in (prefix)|classical|vaidya|376
+duz.v4|बिगड़ना, ख़राब होना, अशुद्ध होना|to be spoiled, to become impure|classical|vaidya|338
+duz.v4|दोषी होना, पाप करना|to do wrong, to sin|classical|vaidya|338
+arc.v1.2|पूजा करना, आदर करना|to worship, to honour|classical|vaidya|64
+pra-i.v2|मरना, परलोक जाना|to die, to depart this life|classical|vaidya|115|प्रेत्य = मरकर, मरने के बाद।|pretya = after death, in the next world.
+pra-i.v2|आगे जाना, निकलना|to go forward, to set out|vedic|dcs
+sam-pra-Ap.v5|पाना, प्राप्त करना|to get, to obtain|classical|dcs
+sam-pra-Ap.v5|पहुँचना, आ पहुँचना|to reach, to arrive|classical|dcs
+dakziRatas.ind|दाहिनी ओर, दाहिनी ओर से|on the right, from the right|classical|vaidya|322
+dakziRatas.ind|दक्षिण की ओर, दक्षिण से|southward, from the south|classical|vaidya|322
+ni-as.v4|रखना, नीचे रखना, डालना|to put down, to place|classical|vaidya|84
+ni-as.v4|सौंपना|to entrust|classical|vaidya|84
+ni-as.v4|त्यागना, छोड़ना|to give up, to lay aside|classical|vaidya|84
+aBi-sic.v6|अभिषेक करना, राजगद्दी पर बैठाना|to consecrate, to crown (a king)|classical|vaidya|779
+aBi-sic.v6|छिड़कना, सींचना|to sprinkle, to pour water on|classical|vaidya|779
+sarvaSas.ind|पूरी तरह, सब प्रकार से|wholly, in every way|classical|vaidya|766
+sarvaSas.ind|सब ओर, सब जगह|on all sides, everywhere|classical|vaidya|766
+A-pad.v4|(किसी दशा में) पहुँचना, पड़ना|to get into, to fall into (a state)|classical|vaidya|408|आपन्न का अर्थ प्रायः 'मुसीबत में पड़ा हुआ' होता है।|āpanna often means 'fallen into trouble'.
+A-pad.v4|आ पड़ना, घटना|to happen, to occur|classical|vaidya|408
+zoqaSan.num|सोलह|sixteen|classical|vaidya|738
+sam-DA.v3|जोड़ना, मिलाना|to join, to unite|classical|vaidya|356
+sam-DA.v3|संधि करना, मेल करना|to make peace, to make an alliance|classical|vaidya|356
+sam-DA.v3|(धनुष पर बाण) चढ़ाना, निशाना साधना|to fix (an arrow on the bow), to aim|classical|vaidya|356
+anu-brU.v2|मंत्र बोलना, पाठ करना, दोहराना|to recite, to repeat (a verse)|vedic|dcs
+KyA.v2|कहना, बताना|to tell, to declare|classical|vaidya|228
+KyA.v2|कहलाना, जाना जाना|to be called, to be known|classical|vaidya|228|ख्यात = प्रसिद्ध, जाना-माना।|khyāta = famous, well known.
+samantatas.ind|चारों ओर, सब ओर|on all sides, all around|classical|dcs
+kFt.v10|कहना, नाम लेना, बताना|to mention, to name, to tell|classical|vaidya|207
+kFt.v10|गुण गाना, प्रशंसा करना|to praise, to celebrate|classical|vaidya|207
+pra-sU.v2|जन्म देना, पैदा करना|to give birth to, to bring forth|classical|vaidya|789
+pra-sU.v2|पैदा होना|to be born|classical|dcs
+pra-sU.v2|प्रेरित करना, चलाना|to impel, to set in motion|vedic|dcs
+sad.v1.2|बैठाना, रखना|to seat, to set down|vedic|vaidya|751
+sad.v1.2|मार गिराना, नष्ट करना, सताना|to bring down, to destroy, to torment|classical|dcs
+cyu.v1|गिरना, खिसकना, टपकना|to fall, to slip, to drop|classical|vaidya|278|जिससे गिरे या हटे, वह पंचमी में: धर्मात् च्यवते (धर्म से डिगता है)।|What one falls from is in the ablative: dharmāt cyavate (swerves from dharma).
+cyu.v1|हटना, डिगना, वंचित होना|to swerve from, to lose|classical|vaidya|278
+Druvam.ind|ज़रूर, निश्चय ही|certainly, surely|classical|dcs
+tUrRam.ind|जल्दी, तेज़ी से|quickly, swiftly|classical|dcs
+aYj.v7|लेप करना, चुपड़ना, अंजन लगाना|to anoint, to smear|classical|vaidya|8
+aYj.v7|सजाना|to adorn|vedic|vaidya|8
+vi-vfj.v7.2|छोड़ना, त्यागना, बचना|to avoid, to shun, to give up|classical|vaidya|686|विवर्जित = रहित, जिसमें वह चीज़ न हो।|vivarjita = without, free from.
+ava-Ikz.v1|देखना, नज़र डालना|to look at|classical|vaidya|119
+ava-Ikz.v1|ध्यान देना, विचार करना|to consider, to have regard to|classical|vaidya|119
+sam-Bf.v1|इकट्ठा करना, जुटाना|to gather, to collect|classical|vaidya|535
+sam-Bf.v1|तैयार करना|to prepare, to make ready|classical|vaidya|535
+tfp.v4|तृप्त होना, संतुष्ट होना, अघाना|to be satisfied, to have one's fill|classical|vaidya|314|जिससे तृप्त हों, वह तृतीया, षष्ठी या सप्तमी में।|What satisfies is in the instrumental, genitive or locative.
+tfp.v4|तृप्त करना, प्रसन्न करना|to satisfy, to please|classical|vaidya|314
+pari-grah.v9|पकड़ना, घेरना, गले लगाना|to seize, to surround, to embrace|classical|vaidya|254
+pari-grah.v9|स्वीकार करना, अपनाना|to accept, to take as one's own|classical|vaidya|254
+mfd.v9|मसलना, दबाना, रगड़ना|to press, to rub, to knead|classical|vaidya|583
+mfd.v9|कुचलना, रौंदना|to crush, to trample|classical|vaidya|583
+param.ind|बाद में, के बाद, आगे|afterwards, after, further on|classical|dcs||'के बाद' के अर्थ में संज्ञा पंचमी में: अतः परम् (इसके बाद)।|In the sense 'after' it takes the ablative: ataḥ param (after this).
+param.ind|बहुत, अत्यंत|very, extremely|classical|dcs
+A-yam.v1|फैलाना, लंबा करना|to stretch out, to lengthen|classical|vaidya|593|आयत = लंबा, फैला हुआ।|āyata = long, extended.
+A-yam.v1|खींचना (धनुष), रोकना (साँस)|to draw (a bow), to hold (the breath)|classical|vaidya|593
+alam-kf.v8|सजाना|to decorate, to adorn|classical|dcs
+sahasraSas.ind|हज़ारों की संख्या में, हज़ार तरह से|by thousands, in a thousand ways|classical|vaidya|769
+vf.v5.2|रोकना, मना करना, हटाना|to ward off, to prevent, to keep away|classical|vaidya|685|जिससे रोकें, वह पंचमी में।|What one is kept from is in the ablative.
+apa.ind|दूर, परे (उपसर्ग)|away, off (prefix)|classical|vaidya|35
+apa.ind|बुरा, उलटा (उपसर्ग)|badly, wrongly (prefix)|classical|vaidya|35
+jF.v9.2|पचाना, खपाना (पारे में धातु को)|to make (mercury) digest a metal|technical|dcs
+viDivat.ind|विधि से, नियम के अनुसार|according to rule, properly|classical|dcs
+sam-A-i.v2|मिलना, इकट्ठा होना, साथ आना|to come together, to meet|classical|vaidya|115
+upa-spfS.v6|आचमन करना, जल छूना|to sip or touch water (as a rite)|classical|vaidya|813
+upa-spfS.v6|छूना|to touch|classical|vaidya|813
+upa-spfS.v6|नहाना|to bathe|classical|vaidya|813
+upa-laB.v1|देखना, जानना, पता चलना|to perceive, to find, to notice|classical|vaidya|621
+upa-laB.v1|पाना, प्राप्त करना|to get, to obtain|classical|vaidya|621
+ni-kzip.v6|रखना, डालना, नीचे फेंकना|to put down, to throw down, to put into|classical|vaidya|220
+ni-kzip.v6|सौंपना, धरोहर रखना|to entrust, to deposit|classical|vaidya|220
+ni-sad.v1|बैठना|to sit down|classical|vaidya|751
+vi-Siz.v7|बढ़कर होना, श्रेष्ठ होना|to be better, to excel|classical|vaidya|720|इस अर्थ में कर्मवाच्य (विशिष्यते); जिससे बढ़कर हो, वह पंचमी में।|In this sense the passive viśiṣyate; what it is better than is in the ablative.
+vi-Siz.v7|अलग करना, विशेषता बताना|to distinguish, to specify|classical|vaidya|720
+vi-SuD.v4|शुद्ध होना, पवित्र होना|to become pure|classical|dcs
+vi-kf.v8|बदलना, बिगाड़ना|to change, to alter, to disfigure|classical|vaidya|201
+vi-Sru.v1|प्रसिद्ध होना|to become famous, to be widely heard of|classical|dcs||प्रायः विश्रुत (प्रसिद्ध) के रूप में मिलता है।|Mostly met as viśruta (famous).
+vi-naS.v4|नष्ट होना, मिट जाना|to perish, to be destroyed|classical|dcs
+vi-naS.v4|ग़ायब होना, खो जाना|to disappear, to be lost|classical|dcs
+aBi-mantr.v10|मंत्र पढ़कर पवित्र करना|to consecrate with a mantra|technical|vaidya|553
+vAva.ind|ही, निश्चय ही (ज़ोर देने के लिए)|indeed, certainly (gives emphasis)|vedic|dcs
+Cad.v10|ढकना|to cover|classical|vaidya|279
+Cad.v10|छिपाना|to hide, to keep secret|classical|vaidya|279
+pari-i.v2|चारों ओर जाना, परिक्रमा करना|to go round, to walk around|classical|vaidya|115
+pari-i.v2|घेरना, छा जाना|to surround, to overcome|classical|vaidya|115|परीत = घिरा हुआ, से भरा: शोकपरीत।|parīta = surrounded, overcome: śokaparīta (overcome with grief).
+A-mantr.v10|विदा लेना|to say goodbye, to take leave|classical|vaidya|553|आमन्त्र्य का अर्थ प्रायः 'विदा लेकर' होता है, 'न्योता देकर' नहीं।|āmantrya often means 'having said goodbye', not 'having invited'.
+A-mantr.v10|संबोधित करना, पुकारना|to address, to call to|classical|dcs
+A-mantr.v10|न्योता देना, बुलाना|to invite|classical|vaidya|553
+gad.v1|कहना, बोलना, बताना|to say, to speak, to tell|classical|vaidya|233
+puras.ind|सामने, आगे|in front, before|classical|vaidya|444|संज्ञा षष्ठी में: राज्ञः पुरः (राजा के सामने)।|The noun is in the genitive: rājñaḥ puraḥ (before the king).
+puras.ind|पूरब में|in the east|vedic|vaidya|444
+vi-ava-sTA.v1|टिकना, जमकर खड़ा होना, तैयार खड़ा होना|to take one's stand, to stand firm|classical|dcs
+vi-ava-sTA.v1|तय होना, निश्चित होना|to be settled, to be fixed|classical|vaidya|807|व्यवस्थित = अपनी जगह स्थित, निश्चित; हिंदी जैसा 'सुव्यवस्थित, सजा-सँवरा' ज़रूरी नहीं।|vyavasthita = standing in its place, settled; not necessarily 'well arranged' as in Hindi.
+pra-aS.v9|खाना|to eat|classical|vaidya|80
+aBi-gam.v1|पास जाना, मिलने जाना|to go to, to approach, to visit|classical|vaidya|235
+aBi-gam.v1|(स्त्री या पुरुष से) संभोग करना|to have intercourse with|classical|vaidya|235
+prati-sTA.v1.2|स्थापित करना, बैठाना, रखना|to establish, to set up, to place|classical|dcs
+uttaratas.ind|उत्तर की ओर, उत्तर से|to the north, from the north|classical|vaidya|125
+uttaratas.ind|बाईं ओर|on the left|vedic|dcs||पूरब की ओर मुँह करने पर उत्तर बाईं ओर पड़ता है।|Facing east, the north lies on the left.
+pra-kf.v8|करना, बनाना|to do, to make|classical|vaidya|201
+pra-kf.v8|शुरू करना|to begin|classical|vaidya|201
+ud-diS.v6|बताना, गिनाना, निर्देश करना|to point out, to state, to name|classical|dcs
+ud-diS.v6|लक्ष्य करना, के लिए करना|to aim at, to intend for|classical|vaidya|332|उद्दिश्य = 'की ओर, के लिए, के बारे में'; संज्ञा द्वितीया में।|uddiśya = 'towards, for the sake of, about', with the accusative.
+sam-fD.v4|फलना-फूलना, ख़ूब बढ़ना|to prosper, to flourish|classical|vaidya|151|समृद्ध = धन-धान्य से भरा, संपन्न।|samṛddha = rich, thriving.
+sam-vf.v5|ढकना, छिपाना|to cover, to hide|classical|vaidya|685
+sam-vf.v5|घेरना|to surround, to enclose|classical|dcs
+sam-vf.v5|बंद करना|to shut, to close|classical|vaidya|685
+apa-han.v2|दूर भगाना, हटाना, नष्ट करना|to drive away, to remove, to destroy|vedic|vaidya|826
+sam-jan.v4|पैदा होना, उत्पन्न होना|to be born, to arise|classical|vaidya|283
+sam-jan.v4|हो जाना, घटना|to become, to happen|classical|dcs
+fcC.v6|जाना, पहुँचना|to go, to reach|vedic|vaidya|150
+fcC.v6|(किसी दशा को) पाना, पर आ पड़ना|to come to (a state), to befall|classical|dcs
+pra-kFt.v10|कहना, बताना, नाम देना|to state, to name, to call|classical|dcs||प्रकीर्तित = 'कहा गया है, कहलाता है' (शास्त्रों में)।|prakīrtita = 'is said to be, is called' (in learned texts).
+agratas.ind|सामने, आगे|in front, before|classical|vaidya|5|संज्ञा षष्ठी में: रामस्य अग्रतः (राम के आगे)।|The noun is in the genitive: rāmasya agrataḥ (in front of Rāma).
+agratas.ind|पहले|first|classical|dcs
+ni-So.v4|तेज़ करना, धार लगाना|to sharpen, to whet|classical|vaidya|728|प्रायः निशित (तेज़ धार वाला) के रूप में, बाणों के लिए।|Mostly met as niśita (sharp), said of arrows.
+kaTaYcana.ind|किसी तरह, किसी भी तरह|somehow, in any way|classical|dcs||प्रायः न के साथ: न कथञ्चन = किसी भी तरह नहीं।|Mostly with na: na kathañcana = by no means.
+sam-kruD.v4|क्रोधित होना, ग़ुस्सा होना|to get angry|classical|vaidya|216
+sam-sfj.v6|मिलाना, जोड़ना|to mix, to join|classical|vaidya|794|जिससे मिलाएँ, वह तृतीया में।|What it is mixed with is in the instrumental.
+sU.v2|जन्म देना, पैदा करना|to give birth to, to bring forth|classical|vaidya|789
+sU.v2|प्रेरित करना, चलाना|to impel, to set in motion|vedic|vaidya|789
+ard.v10|सताना, पीड़ा देना, घायल करना|to torment, to hurt, to wound|classical|vaidya|66
+Ir.v2.2|कहना, बोलना, उच्चारण करना|to utter, to say, to pronounce|classical|vaidya|120
+Ir.v2.2|चलाना, फेंकना, हिलाना|to set in motion, to throw|classical|vaidya|120
+kasmAt.ind|क्यों, किस कारण|why, for what reason|classical|dcs
+kasmAt.ind|कहाँ से, किससे|from where, from what|classical|dcs
+aDi-sTA.v1|(में, पर) रहना, टिकना, खड़ा होना|to stand on, to dwell in|classical|vaidya|807|स्थान द्वितीया में आता है, सप्तमी में नहीं: ग्रामम् अधितिष्ठति।|The place is in the accusative, not the locative: grāmam adhitiṣṭhati.
+aDi-sTA.v1|शासन करना, वश में रखना|to govern, to preside over|classical|vaidya|807
+aDi-sTA.v1|चढ़ना, सवार होना|to mount, to get on|classical|vaidya|807
+maDye.ind|बीच में, में|in the middle, among, in|classical|vaidya|550|संज्ञा षष्ठी में: वनस्य मध्ये (वन के बीच)।|The noun is in the genitive: vanasya madhye (in the middle of the forest).
+uparizwAt.ind|ऊपर, ऊपर से|above, from above|classical|vaidya|141
+uparizwAt.ind|बाद में, आगे चलकर|afterwards, later on|classical|vaidya|141
+yaTAvat.ind|ठीक-ठीक, सही ढंग से, जैसा चाहिए|properly, exactly, as it should be|classical|vaidya|591
+ni-buD.v1|जानना, समझना|to know, to understand|classical|vaidya|511
+ni-buD.v1|ध्यान से सुनना|to listen to, to hear|classical|dcs||श्लोकों में प्रायः आज्ञा के रूप में: निबोध (सुनो, जानो)।|In verse mostly the command nibodha (listen, learn).
+pari-vf.v5.2|घेरना, चारों ओर से घेर लेना|to surround, to encircle|classical|vaidya|685
+muh.v4.2|मोह में डालना, भ्रम में डालना|to confuse, to bewilder, to delude|classical|dcs
+muh.v4.2|बेहोश करना|to stupefy, to make unconscious|classical|dcs
+So.v4|तेज़ करना, धार लगाना|to sharpen, to whet|classical|vaidya|728
+A-sad.v1|पास पहुँचना, पाना|to approach, to reach, to find|classical|vaidya|751
+A-sad.v1|बैठना|to sit down, to sit near|vedic|vaidya|751
+A-sad.v1|सामना करना, भिड़ना|to encounter, to attack|classical|vaidya|751
+dA.v3.2|दिलवाना|to make (someone) give or pay|classical|dcs
+dA.v3.2|डलवाना, लगवाना|to have (something) put in or applied|technical|dcs
+sam-pUj.v10|पूजा करना, बहुत आदर करना|to worship, to honour highly|classical|vaidya|448
+aBi-han.v2|मारना, चोट करना, पीटना|to strike, to hit|classical|vaidya|826
+aBi-han.v2|बजाना (नगाड़ा)|to beat (a drum)|classical|vaidya|826
+namas-kf.v8|नमस्कार करना, प्रणाम करना|to bow to, to salute|classical|vaidya|201|जिसे नमस्कार करें, वह द्वितीया में: देवं नमस्करोति। अकेले नमः के साथ चतुर्थी: देवाय नमः।|The one saluted is in the accusative: devaṃ namaskaroti. With namaḥ alone it is the dative: devāya namaḥ.
+pra-ukz.v1|जल छिड़कना, जल छिड़ककर पवित्र करना|to sprinkle, to consecrate by sprinkling|vedic|vaidya|121
+upa-hve.v1|पास बुलाना, आह्वान करना|to call near, to invite, to invoke|vedic|dcs
+cUrR.v10|पीसना, चूर-चूर करना|to grind, to crush to powder|classical|vaidya|276
+aBi-dru.v1|टूट पड़ना, हमला करना, की ओर दौड़ना|to rush at, to attack|classical|vaidya|348
+bahuDA.ind|कई तरह से, अनेक प्रकार से|in many ways, variously|classical|vaidya|504
+bahuDA.ind|बार-बार|repeatedly|classical|vaidya|504|हिंदी 'बहुधा' = अक्सर; संस्कृत में पहला अर्थ 'अनेक प्रकार से' है।|Hindi bahudhā means 'often'; in Sanskrit it is first of all 'in many ways'.
+ruh.v1|उगना, बढ़ना|to grow, to spring up|classical|vaidya|613
+ruh.v1|चढ़ना|to climb, to mount|classical|vaidya|613
+ruh.v1|भरना (घाव का)|to heal (of a wound)|technical|dcs
+sam-inD.v7|जलाना, सुलगाना|to kindle, to set alight|vedic|vaidya|118|समिद्ध = जलती हुई, धधकती हुई (आग)।|samiddha = kindled, blazing (fire).
+krameRa.ind|क्रम से, एक के बाद एक|in order, one after another|classical|dcs
+krameRa.ind|धीरे-धीरे|gradually|classical|dcs
+pra-iz.v6.2|भेजना|to send|classical|vaidya|119
+pra-iz.v6.2|फेंकना, चलाना (हथियार)|to hurl, to shoot (a weapon)|classical|dcs
+f.v1.2|देना, भेंट करना, सौंपना|to offer, to give, to hand over|classical|dcs
+f.v1.2|रखना, लगाना, टिकाना|to put, to fix on|classical|dcs
+sam-A-sad.v1.2|पहुँचना, पाना|to reach, to attain|classical|dcs
+sam-A-sad.v1.2|मिलना, सामना करना|to meet, to encounter|classical|dcs
+pra-hfz.v4|बहुत ख़ुश होना, हर्षित होना|to rejoice, to be delighted|classical|vaidya|836
+pra-mA.v3|नापना, अंदाज़ा लगाना|to measure, to estimate|classical|vaidya|565
+pra-mA.v3|ठीक-ठीक जानना, प्रमाण से जानना|to know rightly, to form a correct idea of|technical|dcs
+saYj.v1|चिपकना, अटकना, लगना|to stick, to cling|classical|vaidya|748
+saYj.v1|आसक्त होना, मन लगना|to be attached to, to be devoted to|classical|dcs||जिसमें मन लगे, वह सप्तमी में: विषयेषु सज्जते।|What one is attached to is in the locative: viṣayeṣu sajjate.
+pra-has.v1|हँसना, ठहाका लगाना|to laugh, to burst out laughing|classical|vaidya|829
+pra-has.v1|हँसी उड़ाना|to laugh at, to mock|classical|vaidya|829
+aBi-BU.v1|हराना, दबा देना, पर हावी होना|to overcome, to defeat, to overpower|classical|vaidya|530
+upa-sam-kram.v1|पास जाना, पहुँचना|to go up to, to approach|classical|dcs
+puras-kf.v8|आगे रखना, आगे करना|to put in front, to place at the head|classical|vaidya|201|पुरस्कृत्य = 'को आगे करके'। हिंदी का 'पुरस्कार' (इनाम) बाद का अर्थ है।|puraskṛtya = 'with ... at the head'. The Hindi puraskār (prize) is a later meaning.
+puras-kf.v8|आदर करना, सम्मान देना|to honour, to respect|classical|dcs
+upa-han.v2|चोट पहुँचाना, नुक़सान करना, बिगाड़ना|to hurt, to damage, to spoil|classical|vaidya|826
+upa-han.v2|मार डालना, नष्ट करना|to kill, to destroy|classical|vaidya|826
+apa-hf.v1|छीन लेना, चुरा ले जाना|to snatch away, to carry off, to rob|classical|vaidya|835
+apa-hf.v1|हटाना, दूर करना|to remove, to take away|classical|vaidya|835
+yaTAviDi.ind|विधि के अनुसार, नियम से|according to rule, duly|classical|vaidya|591
+sam-A-car.v1|करना, आचरण करना|to do, to practise, to carry out|classical|dcs
+ati-ric.v7|बढ़कर होना, अधिक होना|to exceed, to surpass|classical|vaidya|612|प्रायः अतिरिच्यते; जिससे बढ़कर हो, वह पंचमी में।|Mostly atiricyate; what it exceeds is in the ablative.
+ati-ric.v7|बचा रहना, अतिरिक्त होना|to be left over|vedic|dcs
+sam-mA.v3|नापना, बराबर करना|to measure, to make equal|classical|vaidya|565|संमित = बराबर, के समान, उतने नाप का।|saṃmita = equal to, like, of that measure.
+sam-mA.v3|समा जाना|to be contained in|classical|vaidya|565
+ava.ind|नीचे (उपसर्ग)|down (prefix)|classical|vaidya|71
+ava.ind|दूर, अलग (उपसर्ग)|off, away (prefix)|classical|wiktionary
+samantAt.ind|चारों ओर, सब ओर से|all around, on all sides|classical|dcs
+Sri.v1|सहारा लेना, शरण लेना|to resort to, to lean on|classical|vaidya|732
+Sri.v1|में रहना, पर टिका होना|to dwell in, to rest on|classical|vaidya|732
+pra-hi.v5|भेजना|to send|classical|vaidya|832
+pra-hi.v5|फेंकना, चलाना (हथियार)|to hurl, to shoot (a weapon)|classical|vaidya|832
+ni-ruD.v7|रोकना, बंद करना|to stop, to check, to close|classical|vaidya|613
+ni-ruD.v7|क़ैद करना, घेरकर रखना|to confine, to shut in|classical|vaidya|613
+A-cam.v1|आचमन करना, हथेली से जल पीना|to sip water from the palm (as a rite)|classical|vaidya|266
+bAD.v1|सताना, कष्ट देना|to trouble, to torment|classical|vaidya|506
+bAD.v1|रोकना, हटाना, भगाना|to resist, to drive away|classical|vaidya|506
+ni-Sam.v1.2|सुनना|to hear, to listen|classical|vaidya|708|निशम्य = सुनकर।|niśamya = having heard.
+ni-Sam.v1.2|देखना, ध्यान देना|to observe, to notice|classical|vaidya|708
+kadAcana.ind|कभी, कभी भी|ever, at any time|classical|dcs||प्रायः न के साथ: न कदाचन = कभी नहीं।|Mostly with na: na kadācana = never.
+vi-i.v2|दूर होना, मिट जाना, चले जाना|to go away, to disappear, to pass off|classical|vaidya|115|वीत- समास के आरंभ में = 'जिसका वह चला गया': वीतभय।|At the start of a compound vīta- means 'free from': vītabhaya (free from fear).
+vi-i.v2|अलग-अलग जाना, पार करना|to go apart, to pass through|vedic|dcs
+pra-jYA.v9|जानना, समझना, पहचानना|to know, to understand, to discern|classical|dcs
+Sam.v4.2|शांत करना, ठंडा करना|to calm, to soothe|classical|vaidya|708
+Sam.v4.2|मिटाना, दूर करना, बुझाना|to put an end to, to remove, to put out|classical|vaidya|708
+SuD.v4.2|शुद्ध करना, साफ़ करना|to purify, to cleanse|classical|vaidya|724
+SuD.v4.2|सुधारना, ग़लती ठीक करना|to correct, to improve|classical|dcs
+SuD.v4.2|चुकाना (क़र्ज़)|to pay off (a debt)|classical|vaidya|724
+sam-ud-hf.v1|बाहर निकालना, ऊपर उठाना, उखाड़ना|to pull out, to lift up, to root out|classical|dcs
+lip.v6.2|लेप लगाना, लीपना, चुपड़ना|to smear, to plaster, to coat|classical|dcs
+pra-siD.v4|सिद्ध होना, साबित होना|to be established, to be proved|classical|dcs||प्रसिद्ध = पहले से सिद्ध, सबका जाना हुआ।|prasiddha = already established, known to all.
+pra-siD.v4|पूरा होना, सफल होना|to be accomplished, to succeed|classical|vaidya|780
+saptaDA.ind|सात तरह से, सात भागों में|in seven ways, in seven parts|classical|dcs
+triDA.ind|तीन तरह से, तीन भागों में|in three ways, in three parts|classical|vaidya|318
+A-vft.v1|लौटना, वापस मुड़ना|to return, to turn back|classical|vaidya|686
+A-vft.v1|घूमना, बार-बार आना|to revolve, to come round again|classical|dcs
+vi-KyA.v2|प्रसिद्ध होना, कहलाना|to be famous, to be known as|classical|vaidya|228|प्रायः विख्यात (प्रसिद्ध) के रूप में।|Mostly met as vikhyāta (famous).
+vi-KyA.v2|देखना, चमकना, प्रकाशित करना|to look about, to shine, to light up|vedic|dcs
+ava-do.v4|काटना, (आहुति का) टुकड़ा काटकर निकालना|to cut off (a portion for the offering)|vedic|vaidya|345
+sat-kf.v8|आदर करना, सम्मान करना, आवभगत करना|to honour, to treat with respect|classical|dcs
+pari-kFt.v10|कहना, बताना, नाम देना|to state, to declare, to call|classical|dcs||परिकीर्तित = 'कहा गया है, कहलाता है' (शास्त्रों में)।|parikīrtita = 'is said to be, is called' (in learned texts).
+dviDA.ind|दो तरह से, दो भागों में|in two ways, in two parts|classical|vaidya|350
+IS.v2|शासन करना, स्वामी होना|to rule, to be master of|classical|vaidya|120|जिसका स्वामी हो, वह प्रायः षष्ठी में: जगतः ईष्टे।|What one rules is mostly in the genitive: jagataḥ īṣṭe.
+IS.v2|समर्थ होना, कर सकना|to be able, to have the power|classical|vaidya|120
+vi-tan.v8|फैलाना, तानना, ढक लेना|to spread out, to stretch, to cover|classical|dcs
+vi-tan.v8|करना, रचना (यज्ञ आदि)|to carry out, to perform (a sacrifice)|vedic|dcs
+ni-viS.v6.2|रखना, बैठाना, लगाना (मन)|to place, to set, to fix (the mind)|classical|vaidya|676
+ni-viS.v6.2|बसाना, डेरा डालना|to settle, to found, to make camp|classical|dcs
+pra-car.v1|घूमना-फिरना, चलना|to walk about, to move about|classical|vaidya|267
+pra-car.v1|फैलना, चलन में होना|to spread, to be current|classical|vaidya|267
+pra-car.v1|यज्ञ का कर्म करना, आगे बढ़ाना|to proceed with a rite, to perform|vedic|dcs
+vi-kram.v1|वीरता दिखाना, पराक्रम से लड़ना|to show courage, to fight bravely|classical|dcs
+vi-kram.v1|क़दम बढ़ाना, लाँघना|to stride, to step across|classical|vaidya|213
+nis-ji.v1|पूरी तरह जीतना, हराना|to conquer, to defeat|classical|vaidya|290
+vi-nI.v1|सिखाना, अनुशासन में लाना, सधाना|to train, to educate, to tame|classical|vaidya|395|विनीत = सधा हुआ, शिक्षित; हिंदी का 'नम्र' अर्थ इसी से निकला है।|vinīta = trained, disciplined; the Hindi sense 'humble' comes from this.
+vi-nI.v1|दूर करना, हटाना|to remove, to drive away|classical|vaidya|395
+vi-nI.v1|बिताना (समय)|to pass, to spend (time)|classical|vaidya|395
+vi-rAj.v1|चमकना, शोभा पाना|to shine, to look splendid|classical|vaidya|608|हिंदी 'विराजना' = बैठना; संस्कृत में विराजते = चमकता है, शोभा देता है।|Hindi virājnā means 'to be seated'; Sanskrit virājate is 'shines, looks splendid'.
+vi-rAj.v1|राज करना|to rule, to be sovereign|vedic|dcs
+pra-muc.v6|छोड़ना, मुक्त करना|to release, to set free|classical|vaidya|576|प्रमुच्यते = छूटता है, मुक्त होता है; जिससे छूटे, वह पंचमी में।|pramucyate = is freed; what one is freed from is in the ablative.
+pra-muc.v6|बहाना, फेंकना, चलाना|to shed, to throw, to shoot|classical|vaidya|576
+ni-vf.v5.2|रोकना, मना करना, दूर रखना|to ward off, to forbid, to keep away|classical|vaidya|685|जिससे रोकें, वह पंचमी में: पापात् निवारयति (पाप से रोकता है)।|What one is kept from is in the ablative: pāpāt nivārayati (keeps from sin).
+samam.ind|साथ, के साथ|with, together with|classical|dcs||साथ वाला तृतीया में: मित्रेण समम् (मित्र के साथ)।|The companion is in the instrumental: mitreṇa samam (with a friend).
+samam.ind|एक साथ, एक ही समय|at the same time, all together|classical|dcs
+anu-mantr.v10|(किसी पर या पीछे-पीछे) मंत्र पढ़ना|to recite a mantra over or after|vedic|vaidya|553
+anu-mantr.v10|आशीर्वाद देकर विदा करना|to send off with a blessing|classical|dcs
+gam.v1.2|भेजना, पहुँचाना, ले जाना|to make go, to send, to lead to|classical|vaidya|235
+gam.v1.2|बिताना (समय)|to pass, to spend (time)|classical|vaidya|235
+gam.v1.2|समझाना, अर्थ बताना|to explain, to convey (a meaning)|classical|vaidya|235
+upa-A-gam.v1|पास आना, पहुँचना|to come near, to arrive|classical|vaidya|235
+upa-A-gam.v1|(किसी दशा को) पाना, पहुँचना|to come to, to attain (a state)|classical|vaidya|235
+pra-vft.v1.2|शुरू करना, चलाना, चालू करना|to set going, to start, to introduce|classical|vaidya|686
+puw.v6|पुट देना (औषधि को बंद करके पकाना)|to roast (a drug) in a closed vessel|technical|dcs
+vi-stF.v9|फैलाना, बिछाना|to spread out|classical|vaidya|804|विस्तीर्ण = फैला हुआ, चौड़ा।|vistīrṇa = wide, extensive.
+vezw.v1.2|लपेटना, घेरना|to wrap, to surround|classical|vaidya|692
+sam-vft.v1|होना, हो जाना, घटना|to become, to happen|classical|vaidya|686
+suKam.ind|आराम से, सुख से|comfortably, happily|classical|dcs
+suKam.ind|आसानी से|easily|classical|dcs
+ni-pat.v1.2|मार गिराना, मार डालना|to strike down, to kill|classical|dcs
+ni-pat.v1.2|गिराना, नीचे फेंकना|to make fall, to throw down|classical|dcs
+vi-BUz.v10|सजाना|to adorn, to decorate|classical|vaidya|534
+lih.v2|चाटना, चखना|to lick, to taste|classical|vaidya|626
+rAj.v1|चमकना, शोभा पाना|to shine, to look splendid|classical|vaidya|608
+rAj.v1|राज करना, शासन करना|to rule, to reign|vedic|dcs
+sam-man.v4|आदर करना, मान देना|to esteem, to respect|classical|vaidya|550|संमत = माना हुआ, प्रिय, सम्मानित।|saṃmata = approved, esteemed, dear.
+sam-man.v4|मानना, सहमत होना, पसंद करना|to approve of, to agree to|classical|vaidya|550
+vi-gam.v1|चला जाना, दूर होना, मिट जाना|to go away, to pass off, to vanish|classical|vaidya|235|विगत- समास के आरंभ में = 'जिसका वह चला गया': विगतभय।|At the start of a compound vigata- means 'free from': vigatabhaya (free from fear).
+sam-tap.v1|दुखी होना, पीड़ा पाना|to suffer, to be tormented, to grieve|classical|vaidya|303
+sam-tap.v1|तपाना, गरम करना|to heat, to scorch|classical|vaidya|303
+A-pat.v1|झपटना, टूट पड़ना, आ गिरना|to rush at, to fly towards, to fall upon|classical|vaidya|406
+A-pat.v1|आ पड़ना, घटना|to happen, to befall|classical|vaidya|406
+caturdaSan.num|चौदह|fourteen|classical|vaidya|263
+aBi-mfS.v6|छूना, हाथ लगाना|to touch|vedic|vaidya|584
+atyarTam.ind|बहुत, अत्यंत, हद से ज़्यादा|very, exceedingly|classical|vaidya|10
+pra-grah.v9|पकड़ना, थामना, लेना|to seize, to hold, to take|classical|vaidya|254
+pra-grah.v9|आगे बढ़ाना, फैलाना (हाथ)|to stretch forth, to hold out|classical|vaidya|254
+nis-kram.v1|बाहर निकलना, चले जाना|to go out, to come out, to leave|classical|vaidya|213|नाटकों में निष्क्रान्तः = पात्र मंच से चला गया।|In plays niṣkrāntaḥ is the stage direction 'exit'.
+vft.v1.2|बिताना, जीवन चलाना, गुज़ारा करना|to lead (a life), to live on|classical|vaidya|686
+vft.v1.2|करना, चलाना, आचरण करना|to carry on, to practise|classical|vaidya|686
+vft.v1.2|घुमाना, लुढ़काना|to turn, to make roll|classical|vaidya|686
+vft.v1.2|कहना, सुनाना|to tell, to relate|classical|vaidya|686
+yaj.v1.2|(किसी के लिए) यज्ञ करवाना|to perform a sacrifice for (someone)|vedic|dcs||पुरोहित का काम है; जिसका यज्ञ हो, वह द्वितीया में।|This is what the priest does; the person he does it for is in the accusative.
+vi-ni-kzip.v6|रखना, डालना, नीचे फेंकना|to put in, to put down, to throw down|classical|dcs
+bahuSas.ind|बार-बार, कई बार|repeatedly, many times|classical|vaidya|504
+ni-sev.v1|सेवन करना, अपनाना, भोगना|to practise, to enjoy, to be devoted to|classical|vaidya|795
+ni-sev.v1|(किसी जगह) रहना, आया-जाया करना|to dwell in, to frequent|classical|vaidya|795
+aDastAt.ind|नीचे|below, under|classical|vaidya|14|संज्ञा षष्ठी में: वृक्षस्य अधस्तात् (पेड़ के नीचे)।|The noun is in the genitive: vṛkṣasya adhastāt (under the tree).
+aTo.ind|और, फिर, अब|and, then, now|classical|vaidya|12
+anu-iz.v6|ढूँढ़ना, खोजना|to search for, to seek|classical|vaidya|119
+kiYca.ind|और भी, इसके अलावा|moreover, besides|classical|vaidya|188|'किञ्चित्' (कुछ, थोड़ा) दूसरा शब्द है।|kiñcit (something, a little) is another word.
+upa-A-dA.v3|लेना, ग्रहण करना, पाना|to take, to receive, to acquire|classical|vaidya|328|उपादाय = लेकर, साथ लेकर।|upādāya = having taken, along with.
+SataSas.ind|सैकड़ों की संख्या में|by hundreds|classical|dcs
+SataSas.ind|सौ बार, सैकड़ों बार|a hundred times|classical|vaidya|706
+A-lok.v10|देखना|to look at, to see|classical|vaidya|629
+A-lok.v10|विचार करना, समझना|to consider, to regard as|classical|vaidya|629
+sam-fD.v5.2|सफल करना, से भर देना, संपन्न करना|to make prosper, to furnish richly with|vedic|dcs
+mf.v6.2|मारना, मार डालना|to kill|classical|dcs
+mf.v6.2|फूँककर भस्म बनाना (धातु की)|to calcine (a metal)|technical|dcs
+pra-kzip.v6|डालना, फेंकना|to throw in, to cast|classical|vaidya|220
+pra-kzip.v6|मिलाना, ऊपर से जोड़ना|to add, to insert|classical|dcs
+upa-vas.v1|उपवास करना, व्रत रखना|to fast|classical|vaidya|646
+upa-vas.v1|रहना, पास ठहरना|to dwell, to stay near|vedic|vaidya|646
+kftvas.ind|बार (संख्या के साथ जुड़कर)|times (joined to a number)|classical|vaidya|205|पञ्चकृत्वः = पाँच बार।|pañcakṛtvaḥ = five times.
+nis-yA.v2|बाहर निकलना, निकल पड़ना|to go out, to set out|classical|vaidya|595
+anu-pra-Ap.v5|पहुँचना, जा पहुँचना|to reach, to arrive at|classical|vaidya|102
+anu-pra-Ap.v5|पाना|to get, to attain|classical|dcs
+Bo.ind|हे, अजी (पुकारने के लिए)|O, sir (used to address someone)|classical|dcs
+ud-Sri.v1|ऊपर उठाना, खड़ा करना|to raise, to erect|classical|vaidya|732|उच्छ्रित = ऊँचा, ऊपर उठा हुआ।|ucchrita = high, raised.
+praT.v1|फैलना, बढ़ना|to spread, to increase|classical|vaidya|471
+praT.v1|प्रसिद्ध होना|to become famous|classical|vaidya|471
+nis.ind|बाहर (उपसर्ग)|out, forth (prefix)|classical|dcs
+nis.ind|बिना, रहित (समास के आरंभ में)|without, free from (at the start of a compound)|classical|dcs
+sam-pra-iz.v4|आदेश देना (यज्ञ में पुरोहित को)|to give the word, to direct (a priest at a sacrifice)|vedic|dcs
+sam-Ikz.v1|देखना, ध्यान से देखना|to look at, to look at closely|classical|vaidya|119
+sam-Ikz.v1|विचार करना, जाँचना|to consider, to examine|classical|vaidya|119|समीक्ष्य = सोच-विचारकर, देखकर।|samīkṣya = having considered, in view of.
+stF.v9|बिछाना, फैलाना, ढकना|to spread, to strew, to cover|vedic|vaidya|804
+stF.v9|मार गिराना (शत्रु को)|to lay low, to slay (an enemy)|vedic|dcs
+mUrC.v1.2|बेहोश करना|to make faint, to stupefy|classical|dcs||मूर्च्छित = बेहोश।|mūrcchita = unconscious.
+mUrC.v1.2|गाढ़ा करना, जमाना|to thicken, to make solid|technical|dcs
+anyatara.pron|दो में से एक, दोनों में कोई एक|one of the two, either|classical|vaidya|32
+pra-Cad.v10|ढकना, लपेटना|to cover, to wrap|classical|vaidya|279
+pra-Cad.v10|छिपाना|to hide, to conceal|classical|vaidya|279
+apa-kram.v1|हट जाना, दूर चले जाना|to go away, to withdraw|classical|vaidya|213
+ni-grah.v9|रोकना, वश में रखना|to restrain, to control|classical|vaidya|254
+ni-grah.v9|पकड़ना|to seize, to hold down|classical|vaidya|254
+ni-grah.v9|दंड देना|to punish|classical|vaidya|254
+Suz.v4.2|सुखाना, सोख लेना|to dry up, to make dry|classical|dcs
+BraMS.v4|गिरना, फिसलना|to fall, to slip|classical|vaidya|538
+BraMS.v4|वंचित होना, से हाथ धोना, डिगना|to lose, to be deprived of, to stray from|classical|vaidya|538|जिससे गिरे या वंचित हो, वह पंचमी में: राज्यात् भ्रष्टः।|What one falls from is in the ablative: rājyāt bhraṣṭaḥ (fallen from the kingdom).
+kaccit.ind|क्या (अच्छे उत्तर की आशा से पूछना)|I hope that (asks, hoping for a good answer)|classical|vaidya|160|कच्चित् कुशली भवान् = आप कुशल से तो हैं न।|kaccit kuśalī bhavān = I hope you are well.
+Iq.v2|स्तुति करना|to praise, to invoke|vedic|vaidya|120
+ud-nam.v1|ऊपर उठना, ऊँचा होना|to rise, to go up|classical|vaidya|369|उन्नत = ऊँचा, उठा हुआ।|unnata = high, raised.
+ud-nam.v1|ऊपर उठाना|to raise, to lift up|classical|vaidya|369
+vazaw-kf.v8|वषट् बोलकर आहुति देना|to offer with the call vaṣaṭ|vedic|dcs
+majj.v6|डूबना|to sink, to drown|classical|dcs
+majj.v6|गोता लगाना, डुबकी लगाना|to dive, to plunge|classical|wiktionary
+Sru.v1.2|सुनाना, बताना|to make (someone) hear, to recite, to tell|classical|vaidya|733
+sam-grah.v9|इकट्ठा करना, जुटाना|to collect, to gather|classical|vaidya|254
+sam-grah.v9|पकड़ना, थामना|to seize, to hold together|classical|dcs
+sam-grah.v9|संक्षेप में कहना|to sum up|classical|dcs
+duz.v4.2|बिगाड़ना, गंदा करना, अशुद्ध करना|to spoil, to pollute, to corrupt|classical|vaidya|338
+duz.v4.2|दोष देना, बुराई करना|to blame, to find fault with|classical|vaidya|338
+gF.v9|स्तुति करना, गुण गाना|to praise, to extol|vedic|vaidya|249
+gF.v9|कहना, उच्चारण करना|to utter, to proclaim|classical|vaidya|249
+sam-Ap.v5|पूरा करना, समाप्त करना|to complete, to finish|classical|vaidya|102
+sam-Ap.v5|पाना, हासिल करना|to obtain, to reach|classical|dcs
+sam-A-yuj.v7|जोड़ना, मिलाना|to join, to combine|classical|dcs||समायुक्त = से युक्त, जुड़ा हुआ; साथ वाली चीज़ तृतीया में।|samāyukta = joined with, furnished with, with the instrumental.
+sam-A-yuj.v7|भिड़ना, सामना करना|to clash with, to meet in battle|classical|dcs
+man.v4.2|आदर करना, सम्मान करना|to honour, to respect|classical|vaidya|550|हिंदी 'मनाना' (रूठे को) दूसरी बात है।|Not Hindi manānā, to coax someone who is sulking.
+svid.v1.2|पसीना लाना, भाप से सेंकना|to make sweat, to treat with steam|technical|dcs
+sam-sTA.v1.2|स्थापित करना, रखना, खड़ा करना|to set up, to place, to establish|classical|dcs
+sam-sTA.v1.2|पूरा करना (यज्ञ का कर्म)|to complete (a rite)|vedic|dcs
+pradakziRam.ind|दाहिनी ओर रखते हुए (परिक्रमा में)|keeping it on one's right (when walking round)|vedic|dcs||प्रदक्षिणं कृ = परिक्रमा करना।|pradakṣiṇaṃ kṛ = to walk respectfully round.
+sam-A-DA.v3|रखना, टिकाना, (मन) एकाग्र करना|to put, to fix, to concentrate (the mind)|classical|vaidya|356|समाहित = एकाग्र, सावधान।|samāhita = concentrated, attentive.
+sam-A-DA.v3|सुलझाना, ठीक करना, समाधान करना|to put right, to settle, to resolve|classical|vaidya|356
+A-pyAy.v1.2|बढ़ाना, पुष्ट करना, भरना|to make swell, to strengthen, to fill|vedic|dcs
+sam-ud-sTA.v1|उठना, उठ खड़ा होना|to rise, to get up|classical|vaidya|807
+sam-ud-sTA.v1|पैदा होना, निकलना|to arise, to spring up|classical|dcs
+katama.pron|कौन-सा, कौन (कई में से)|which, who (of many)|classical|vaidya|163|दो में से पूछना हो तो कतर।|For one of two, katara is used.
+paYcadaSan.num|पंद्रह|fifteen|classical|vaidya|402
+pac.v1.2|पकवाना|to have (something) cooked|classical|dcs
+pac.v1.2|पकाना, उबालना, तपाना|to cook, to boil, to heat|technical|dcs
+pra-iz.v4|आदेश देना, बुलावा देना (यज्ञ में)|to call upon, to direct (a priest at a sacrifice)|vedic|dcs
+pra-iz.v4|भेजना, प्रेरित करना|to send, to urge on|vedic|dcs
+vi-lok.v10|देखना, ध्यान से देखना|to look at, to observe|classical|vaidya|629
+SuB.v1.2|सजाना, सुंदर बनाना|to adorn, to make beautiful|classical|dcs
+parA.ind|दूर, परे (उपसर्ग)|away, off (prefix)|classical|dcs
+parA.ind|उलटा, हार की ओर (उपसर्ग)|in reverse, towards defeat (prefix)|classical|vaidya|414|जयति = जीतता है, पराजयते = हराता है।|jayati = wins, parājayate = defeats.
+nis-as.v4|बाहर फेंकना, निकाल देना, हटाना|to throw out, to expel, to remove|classical|vaidya|84
+nis-as.v4|हराना, नष्ट करना|to defeat, to destroy|classical|vaidya|84
+pra-Sam.v4|शांत होना, ठंडा पड़ना|to become calm, to be soothed|classical|vaidya|708
+pra-Sam.v4|बुझना, मिटना, थमना|to go out, to cease, to fade away|classical|vaidya|708
+raYj.v4.2|ख़ुश करना, मन जीतना|to please, to win over|classical|vaidya|603
+raYj.v4.2|रँगना, लाल करना|to dye, to colour, to redden|classical|vaidya|603
+vI.v2|चाहना, पास जाना, स्वीकार करना|to seek eagerly, to approach, to accept|vedic|dcs
+sac.v1|साथ रहना, पीछे चलना|to accompany, to follow|vedic|dcs
+svid.ind|भला, क्या (प्रश्न या संदेह में)|I wonder, perhaps (in a question or doubt)|classical|dcs||प्रश्न वाले शब्द के बाद आता है: किं स्वित् (भला क्या)।|It follows a question word: kiṃ svit (what, I wonder).
+vi-Uh.v1|सेना को व्यूह में सजाना|to draw up (an army) in battle order|classical|vaidya|149
+vi-Uh.v1|अलग करना, बाँटना|to push apart, to divide|vedic|dcs
+diS.v6.2|सिखाना, उपदेश देना, समझाना|to teach, to preach, to explain|classical|dcs
+diS.v6.2|दिखाना, बताना|to show, to point out|classical|dcs
+sam-pF.v3|पूरा भरना, से भर देना|to fill completely|classical|dcs||संपूर्ण = भरा हुआ, पूरा।|sampūrṇa = full, complete.
+ud-sah.v1|कर सकना, हिम्मत करना|to be able to, to dare|classical|vaidya|768|क्रिया तुमुन् (कर्तुम्) के रूप में साथ आती है: गन्तुम् उत्सहे।|It goes with an infinitive: gantum utsahe (I can go, I dare to go).
+ud-sah.v1|मन करना, चाहना|to feel inclined to, to wish to|classical|vaidya|768
+inD.v7|जलाना, सुलगाना|to kindle, to light|vedic|vaidya|118
+prAdus-BU.v1|प्रकट होना, सामने आना|to appear, to become visible|classical|dcs
+pra-sad.v1.2|मनाना, प्रसन्न करना, कृपा माँगना|to win over, to appease, to beg the favour of|classical|vaidya|751
+uttareRa.ind|उत्तर की ओर, के उत्तर में|to the north, north of|vedic|dcs
+pra-yuj.v7.2|प्रयोग करना, काम में लगाना, देना (औषधि)|to use, to employ, to give (a drug)|classical|dcs
+pari-svaYj.v1|गले लगाना, आलिंगन करना|to embrace, to hug|classical|vaidya|820
+pra-viS.v6.2|अंदर ले जाना, अंदर आने देना|to bring in, to show in, to let in|classical|vaidya|676
+pra-viS.v6.2|अंदर डालना, घुसाना|to put into, to insert|classical|dcs
+yugapad.ind|एक साथ, एक ही समय|at the same time, all at once|classical|vaidya|598
+ud-nI.v1|ऊपर ले जाना, उठाना|to lead up, to lift up|classical|vaidya|395
+ud-nI.v1|निकालकर भरना (पात्र में सोम)|to draw out and fill (a cup of soma)|vedic|dcs
+ud-nI.v1|अनुमान करना, भाँपना|to guess, to infer|classical|vaidya|395
+sam-A-dA.v3|ले लेना, साथ लेना, ग्रहण करना|to take, to take along, to take up|classical|dcs
+ud-Ir.v2.2|कहना, उच्चारण करना|to utter, to say, to recite|classical|vaidya|120
+ud-Ir.v2.2|उठाना, उभारना, चलाना|to raise, to stir up, to throw|classical|vaidya|120
+aBi-aYj.v7|तेल लगाना, मालिश करना, चुपड़ना|to rub with oil, to anoint|classical|vaidya|8
+anu-yA.v2|पीछे चलना, साथ जाना|to follow, to go with|classical|vaidya|595
+anu-yA.v2|नक़ल करना, अनुसरण करना|to imitate|classical|vaidya|595
+pra-kram.v1|चल पड़ना, आगे बढ़ना|to set out, to walk on|classical|vaidya|213
+pra-kram.v1|शुरू करना|to begin|classical|vaidya|213
+sam-yam.v1|वश में रखना, रोकना|to control, to restrain|classical|vaidya|593
+sam-yam.v1|बाँधना, कसना|to bind, to tie up|classical|vaidya|593
+vi-mfd.v9.2|मसलना, रगड़ना, पीसना|to rub, to knead, to grind|technical|dcs
+vi-mfd.v9.2|कुचलना, नष्ट करना|to crush, to destroy|classical|dcs
+yaTAnyAyam.ind|न्याय के अनुसार, उचित ढंग से|rightly, properly, as is just|classical|vaidya|591
+pari-pracC.v6|पूछना, पूछताछ करना|to ask, to question|classical|vaidya|459|दो द्वितीया लेता है: जिससे पूछें और जो पूछें।|It takes two accusatives: the person asked and the thing asked about.
+yaTAkramam.ind|क्रम से, बारी-बारी से|in due order, one after another|classical|vaidya|591
+upa-nI.v1|पास लाना, ले आना|to bring near, to bring|classical|vaidya|395
+upa-nI.v1|उपनयन करना, जनेऊ देना|to initiate (a pupil), to invest with the thread|classical|vaidya|395
+aBi-A-i.v2|पास आना, आ पहुँचना|to come up to, to approach|classical|vaidya|115
+sam-spfS.v6|छूना|to touch|classical|vaidya|813
+dru.v1.2|भगाना, खदेड़ना|to put to flight, to chase away|classical|vaidya|348
+dru.v1.2|पिघलाना, गलाना|to melt, to dissolve|classical|vaidya|348
+pra-naS.v4|ग़ायब होना, खो जाना|to disappear, to be lost|classical|dcs
+pra-naS.v4|नष्ट होना, मिट जाना|to perish|classical|dcs
+vi-ni-as.v4|रखना, सजाकर रखना, जमाना|to put down, to place, to arrange|classical|vaidya|84
+vi-ni-as.v4|सौंपना|to entrust|classical|vaidya|84
+mahIy.v10|आदर पाना, आनंद से रहना|to be honoured, to live in joy|classical|dcs||प्रायः इस रूप में: स्वर्गलोके महीयते (स्वर्ग में आदर और आनंद पाता है)।|Mostly in the phrase svargaloke mahīyate (is honoured and happy in heaven).
+ni-gad.v1|कहना, बताना|to say, to tell, to declare|classical|vaidya|233
+azwAdaSan.num|अठारह|eighteen|classical|vaidya|83
+A-gE.v1|गाना, गाकर पाना|to sing to, to obtain by singing|vedic|dcs
+aBi-DAv.v1|की ओर दौड़ना, टूट पड़ना|to run towards, to rush at|classical|dcs
+stamB.v9|थामना, टिकाना, सहारा देना|to prop up, to support, to fix firmly|classical|vaidya|803
+stamB.v9|रोकना, जड़ कर देना|to stop, to paralyse|classical|vaidya|803
+stamB.v9|अकड़ना|to become stiff|classical|vaidya|803|स्तब्ध = अकड़ा हुआ, घमंडी; हिंदी में 'हक्का-बक्का'।|stabdha = stiff, haughty; in Hindi it means 'stunned'.
+sam-dfS.v1|देखना, अच्छी तरह देखना|to see, to behold, to look at closely|classical|vaidya|340
+sam-ud-pad.v4|पैदा होना, उत्पन्न होना|to arise, to be born|classical|dcs
+ava-kF.v6|बिखेरना, बरसाना, ढक देना|to scatter, to strew, to cover|classical|vaidya|207
+upa-yA.v2|पास जाना, पहुँचना|to go to, to approach|classical|vaidya|595
+upa-yA.v2|(किसी दशा को) पाना|to attain, to come to (a state)|classical|vaidya|595
+SrA.v1.2|पकाना, उबालना|to cook, to boil, to bake|vedic|dcs
+dfMh.v1|पक्का करना, मज़बूत करना, जमाना|to make firm, to fix, to strengthen|vedic|dcs||इसी से दृढ (पक्का) बना है।|From it comes dṛḍha (firm).
+sam-cint.v10|सोचना, अच्छी तरह विचार करना|to think over, to consider carefully|classical|dcs
+jinv.v1|उत्साह देना, जगाना, सहायता करना|to enliven, to urge on, to help|vedic|dcs
+nis-dah.v1|जला डालना, भस्म कर देना|to burn up, to destroy by fire|classical|vaidya|328
+vfj.v7|छीन लेना, अपना कर लेना|to wrest away, to appropriate|vedic|dcs
+vfj.v7|मोड़ना, मरोड़ना, उखाड़ना|to bend, to twist off, to pull up|vedic|dcs
+aBi-BAz.v1|(किसी से) बोलना, बात करना|to speak to, to address|classical|vaidya|526|जिससे बोलें, वह द्वितीया में।|The person spoken to is in the accusative.
+dAS.v1|देवता को आहुति देना, सेवा करना|to offer to a god, to serve (a god)|vedic|dcs
+miTas.ind|आपस में, एक-दूसरे से|mutually, with each other|classical|vaidya|573
+miTas.ind|अकेले में, चुपके से|privately, in secret|classical|vaidya|573
+ud-gE.v1|ऊँचे स्वर में गाना (सामगान)|to sing aloud, to chant (a sāman)|vedic|vaidya|250
+vi-vfD.v1|बढ़ना, फलना-फूलना|to grow, to increase, to prosper|classical|vaidya|688
+Im.ind|ही, उसे (ज़ोर देने के लिए)|indeed, him, it (gives light emphasis)|vedic|dcs||केवल वेद की भाषा में; प्रायः अनुवाद नहीं होता।|Only in the language of the Vedas; usually left untranslated.
+samprati.ind|अब, इस समय|now, at this moment|classical|vaidya|763
+samprati.ind|ठीक सामने, ठीक-ठीक|directly opposite, exactly|vedic|dcs
+A-kF.v6|बिखेरना, फैलाना, भर देना|to scatter over, to fill, to crowd|classical|vaidya|207|आकीर्ण = से भरा हुआ, जहाँ भीड़ हो।|ākīrṇa = full of, crowded with.
+SF.v9|तोड़ना, चूर करना, फाड़ना|to break, to crush, to tear apart|classical|vaidya|727
+SF.v9|टूटना, झड़ना, बिखरना|to fall apart, to fall off|classical|dcs||इस अर्थ में रूप शीर्यते है; शीर्ण = टूटा, मुरझाया हुआ।|In this sense the form is śīryate; śīrṇa = broken, withered.
+aBi-Gf.v10|ऊपर घी छिड़कना, घी डालना|to sprinkle with ghee|vedic|vaidya|260
+A-Sru.v1.2|सुनाना, पुकारकर कहना (यज्ञ में)|to call out to, to make hear (at a sacrifice)|vedic|dcs
+sam-A-Sri.v1|शरण लेना, सहारा लेना|to take refuge with, to resort to|classical|dcs
+sam-A-Sri.v1|में रहना, पर टिकना|to dwell in, to rest on|classical|dcs
+sam-raB.v1|क्रोध से भर जाना, आवेश में आना|to be enraged, to be excited|classical|vaidya|605|प्रायः संरब्ध (क्रोध से भरा) के रूप में।|Mostly met as saṃrabdha (furious).
+sam-raB.v1|पकड़ना, थामना|to take hold of|vedic|dcs
+aBi-man.v4|चाहना, पसंद करना, मानना|to like, to approve of, to regard as|classical|vaidya|550|अभिमत = मनचाहा, प्रिय।|abhimata = desired, dear.
+aBi-man.v4|बुरा चाहना, धमकाना|to mean harm to, to threaten|vedic|dcs
+viSezeRa.ind|ख़ासकर, विशेष रूप से|especially, particularly|classical|dcs
+Ipsay.v10|पाना चाहना, इच्छा करना|to wish to get, to desire|classical|dcs||आप् (पाना) से बना है; ईप्सित = मनचाहा।|It is made from āp (to get); īpsita = desired.
+aBi-yA.v2|पास जाना, की ओर जाना|to go towards, to approach|classical|vaidya|595
+aBi-yA.v2|हमला करना, चढ़ाई करना|to attack, to march against|classical|vaidya|595
+nis-muc.v6|छूटना, मुक्त होना|to be freed, to be rid of|classical|dcs||छूटने के अर्थ में कर्मवाच्य (निर्मुच्यते), और जिससे छूटे, वह पंचमी में।|In this sense the passive nirmucyate; what one is freed from is in the ablative.
+nis-muc.v6|छोड़ना, मुक्त करना|to release, to give up|classical|vaidya|576
+ud-mad.v4|पागल होना, मतवाला होना|to go mad, to be drunk or frenzied|classical|vaidya|546
+vi-sfj.v6.2|विदा करना, भेज देना|to send away, to dismiss|classical|dcs||'विसर्जन' का यही मूल अर्थ है: देवता को पूजा के बाद विदा करना।|This is the first sense of visarjana: seeing a god off after worship.
+antatas.ind|अंत में, आख़िर में|in the end, finally|classical|vaidya|29
+yuD.v4.2|लड़वाना, युद्ध में उतारना|to make fight, to lead into battle|classical|dcs
+yuD.v4.2|(किसी से) लड़ना|to fight against, to be a match for|classical|dcs
+ud-kram.v1|बाहर निकलना, ऊपर जाना (प्राण का भी)|to go up, to go out (also of the life-breath)|classical|vaidya|213
+anu-vac.v2|मंत्र पढ़ना, पाठ दोहराना|to recite, to repeat (a text)|vedic|vaidya|634
+anu-vac.v2|पढ़ना, सीखना (वेद)|to study, to learn (the Veda)|vedic|dcs
+ava-Siz.v7|बचना, बाक़ी रहना|to be left over, to remain|classical|dcs
+ava-Siz.v7|बचा रखना, बाक़ी छोड़ना|to leave over|classical|vaidya|720
+apa-i.v2|हट जाना, चला जाना, दूर होना|to go away, to withdraw, to vanish|classical|vaidya|115|अपेत = से रहित; जिससे रहित हो, वह पंचमी में।|apeta = free from, with the ablative.
+sam-nah.v4|कवच पहनना, लड़ाई के लिए तैयार होना|to put on armour, to get ready for battle|classical|vaidya|372
+sam-nah.v4|बाँधना, कसना|to bind, to tie on|classical|vaidya|372
+trayodaSan.num|तेरह|thirteen|classical|vaidya|317
+upa-DAv.v1|(मदद के लिए) पास दौड़ना, शरण में जाना|to run to (for help), to resort to|vedic|dcs
+A-saYj.v1|लगाना, लटकाना, बाँधना|to fasten on, to hang on|classical|vaidya|748
+A-saYj.v1|लगा रहना, आसक्त होना|to cling to, to be attached to|classical|vaidya|748|आसक्त = लगा हुआ, जिसका मन लगा हो; विषय सप्तमी में।|āsakta = attached, devoted, with the locative.
+pra-dru.v1|भाग जाना, दौड़ पड़ना|to run away, to flee|classical|vaidya|348
+A-vap.v1|डालना, बिखेरना, मिलाना|to throw in, to scatter, to mix in|vedic|dcs
+aDa.ind|अब, तब, और|now, then, and|vedic|dcs||वेद में 'अथ' का ही दूसरा रूप।|A Vedic form of atha.
+kAmam.ind|इच्छा के अनुसार, जी भरकर|as one likes, freely|classical|vaidya|182
+kAmam.ind|माना कि, भले ही|granted that, admittedly|classical|vaidya|182|आगे प्रायः 'तु' या 'तथापि' (फिर भी) आता है।|Usually followed by tu or tathāpi (yet, still).
+lI.v4|चिपकना, सट जाना, बैठ जाना|to cling to, to settle on|classical|vaidya|627
+lI.v4|छिप जाना, समा जाना, ग़ायब होना|to hide in, to melt into, to vanish|classical|vaidya|627
+ni-viS.v6|बैठना, ठहरना, डेरा डालना|to settle down, to rest, to camp|classical|vaidya|676
+ni-viS.v6|अंदर जाना, प्रवेश करना|to enter|classical|vaidya|676
+skand.v1|छलकना, टपकना, गिर जाना|to spill, to drop|vedic|vaidya|801
+skand.v1|कूदना, उछलना|to leap, to jump|classical|vaidya|801
+tuz.v4.2|संतुष्ट करना, ख़ुश करना|to satisfy, to please|classical|dcs
+anu-i.v2|पीछे चलना, साथ जाना|to follow, to go along with|classical|vaidya|115|अन्वित = से युक्त, सहित।|anvita = accompanied by, endowed with.
+sam-A-KyA.v2|बताना, कहना, सुनाना|to report, to tell|classical|dcs
+sam-A-KyA.v2|नाम देना, कहलाना|to name, to be called|classical|dcs
+sam-Sri.v1|शरण लेना, सहारा लेना|to take refuge with, to rely on|classical|vaidya|732
+sam-Sri.v1|में रहना, पर टिकना|to dwell in, to rest on|classical|dcs
+cana.ind|भी नहीं|not even|vedic|dcs||बाद की संस्कृत में यह किञ्चन, कदाचन जैसे शब्दों में जुड़कर 'भी' का अर्थ देता है: न किञ्चन (कुछ भी नहीं)।|Later it is joined to question words and means 'any': na kiñcana (nothing at all).
+pra-dfS.v1|दिखाई देना, दिखना|to be seen, to appear|classical|dcs
+pra-dfS.v1|देखना|to see, to look at|classical|dcs
+sam-tan.v8|फैलाना, ढकना|to spread over, to cover|classical|dcs
+sam-tan.v8|जोड़े रखना, लगातार चलाना|to join on, to keep unbroken|vedic|dcs||संतत = लगातार, बिना टूटे।|santata = continuous, unbroken.
+A-vft.v1.2|घुमाना, मोड़ना, लौटाना|to turn round, to turn back|classical|dcs
+A-vft.v1.2|दोहराना, जपना|to repeat, to recite again and again|classical|dcs
+A-vft.v1.2|पिघलाना (धातु को)|to melt (a metal)|technical|dcs
+piz.v7.2|पीसना, पीसकर लेप बनाना|to grind, to make into a paste|technical|dcs
+riz.v4|नुक़सान उठाना, चोट खाना|to come to harm, to be hurt|vedic|dcs
+riz.v4|नुक़सान पहुँचाना, मारना|to harm, to injure|vedic|vaidya|612
+antar-i.v2|अलग करना, छोड़ देना, वंचित करना|to exclude, to leave out, to deprive|vedic|dcs
+antar-i.v2|बीच में आना, ओट करना|to come between, to screen|classical|vaidya|115|अन्तरित = ओट में छिपा, बीच में पड़ा हुआ।|antarita = hidden behind something, separated by.
+ud-han.v2|ऊपर उठाना, उड़ाना, उछालना|to raise up, to stir up|classical|vaidya|826|उद्धत = उठा हुआ, घमंडी, उद्दंड।|uddhata = raised, haughty, unruly.
+ud-han.v2|खोदना (ज़मीन)|to dig up (the ground)|vedic|dcs
+acCA.ind|की ओर|towards|vedic|dcs||संज्ञा द्वितीया में आती है।|It takes the accusative.
+sam-mfj.v2|झाड़ू लगाना, साफ़ करना, पोंछना|to sweep, to clean, to wipe|classical|vaidya|582
+upa-A-kf.v8|(पशु या मंत्र) यज्ञ के लिए लाना, आरंभ करना|to bring up (a victim) for a rite, to begin (it)|vedic|dcs
+upa-A-kf.v8|सौंपना, देना|to hand over, to give|classical|vaidya|201
+viD.v6.2|(पारे से) धातु को सोने में बदलना|to change (a base metal) into gold|technical|dcs
+viD.v6.2|छेदना, बींधना|to pierce|classical|dcs
+prati-han.v2|रोकना, पीछे हटाना, विफल करना|to ward off, to repel, to frustrate|classical|vaidya|826
+prati-han.v2|बदले में मारना, टकराना|to strike back, to strike against|classical|vaidya|826
+A-stF.v9|बिछाना, फैलाना, ढकना|to spread, to strew, to cover|classical|dcs
+ni-ram.v1|लगे रहना, रमना, आनंद लेना|to be devoted to, to take delight in|classical|dcs||प्रायः निरत (लगा हुआ) के रूप में; विषय सप्तमी में: धर्मे निरतः।|Mostly met as nirata (devoted to) with the locative: dharme nirataḥ.
+ni-ram.v1|रुकना, ठहरना, थमना|to come to rest, to stop|vedic|dcs
+sam-han.v2|इकट्ठा करना, जोड़ना, ठोस बनाना|to join closely, to put together, to make solid|classical|vaidya|826|संहत = सटा हुआ, ठोस, एकजुट।|saṃhata = closely joined, compact, united.
+sam-han.v2|मार डालना, नष्ट करना|to kill, to destroy|classical|vaidya|826
+anu-A-raB.v1|पीछे से छूना, थामे रहना (यज्ञ में)|to touch or hold from behind (in a rite)|vedic|dcs
+DU.v5|हिलाना, कँपाना|to shake|classical|vaidya|361
+DU.v5|झाड़ देना, दूर करना|to shake off, to remove|classical|vaidya|361
+sam-f.v1.2|सौंपना, देना|to hand over, to deliver|classical|dcs
+vi-vf.v5|खोलना|to open, to uncover|classical|vaidya|685
+vi-vf.v5|प्रकट करना, समझाना|to reveal, to explain|classical|vaidya|685
+A-vah.v1|लाना, ले आना|to bring|classical|dcs
+A-vah.v1|उत्पन्न करना, देना (सुख, दुख)|to bring about, to cause (joy, sorrow)|classical|vaidya|648
+pra-saYj.v1|लगे रहना, आसक्त होना|to cling to, to be attached to|classical|vaidya|748|प्रसक्त = लगा हुआ, लगातार चलता हुआ।|prasakta = attached; also continuous, unbroken.
+pra-saYj.v1|नतीजा निकलना, लागू होना (तर्क में)|to follow as a consequence, to apply (in argument)|technical|vaidya|748
+sAmpratam.ind|अब, इस समय|now, at present|classical|vaidya|774
+sAmpratam.ind|उचित ढंग से, ठीक|fitly, properly|classical|vaidya|774
+han.v2.2|मरवाना, मार डालना|to have killed, to kill|classical|dcs
+A-karR.v10|सुनना|to hear, to listen to|classical|vaidya|170|आकर्ण्य = सुनकर।|ākarṇya = having heard.
+anu-SAs.v2|सिखाना, उपदेश देना, समझाना|to teach, to instruct, to advise|classical|vaidya|716
+anu-SAs.v2|शासन करना|to rule, to govern|classical|vaidya|716
+anu-SAs.v2|दंड देना|to punish|classical|vaidya|716
+ud-sTA.v1.2|उठाना, खड़ा करना, जगाना|to raise, to make stand up, to rouse|classical|dcs
+sam-KyA.v2|गिनना, जोड़ लगाना|to count, to add up|classical|vaidya|228
+ud-ji.v1|जीतना, जीतकर पाना|to win, to gain by winning|vedic|dcs
+A-plu.v1|नहाना|to bathe|classical|vaidya|496|आप्लुत = नहाया हुआ, भीगा हुआ।|āpluta = bathed, drenched.
+A-plu.v1|उछलना, कूदना|to leap, to jump up|classical|vaidya|496
+etarhi.ind|अब, आजकल|now, nowadays|vedic|vaidya|153
+ud-grah.v9|ऊपर उठाना, उठा लेना|to lift up, to raise|classical|vaidya|254
+kzuB.v4|हिलना, खलबली मचना, बेचैन होना|to shake, to be stirred up, to be agitated|classical|vaidya|222
+ni-nI.v1|उड़ेलना, गिराना (जल)|to pour down (water)|vedic|dcs
+ni-nI.v1|पास ले जाना, पहुँचाना|to lead to, to bring to|vedic|vaidya|395
+pra-kAS.v1.2|दिखाना, प्रकट करना, सबको बताना|to show, to reveal, to make known|classical|vaidya|187|पुस्तक छापने के लिए 'प्रकाशित करना' आज का अर्थ है।|To 'publish' a book is a modern meaning.
+pra-kAS.v1.2|रोशन करना, उजाला करना|to light up, to illumine|classical|vaidya|187
+rAD.v5|सफल होना, फलना-फूलना, पूरा होना|to succeed, to prosper, to be accomplished|vedic|vaidya|610
+sam-A-vf.v5|घेरना, ढक लेना|to surround, to cover, to envelop|classical|dcs
+yu.v2|जोड़ना, मिलाना|to join, to unite|classical|vaidya|597|युत = से युक्त, सहित।|yuta = joined with, accompanied by.
+yu.v2|दूर रखना, हटाना, अलग करना|to keep away, to separate|vedic|dcs
+SaSvat.ind|हमेशा, सदा, बार-बार|always, for ever, again and again|classical|vaidya|712
+sam-Bram.v1|घबराना, हड़बड़ाना|to be confused, to be flustered|classical|vaidya|538|हिंदी 'संभ्रांत' = कुलीन, प्रतिष्ठित; संस्कृत में संभ्रान्त = घबराया हुआ।|Hindi sambhrānt means 'of good family'; Sanskrit sambhrānta is 'flustered, bewildered'.
+sam-Bram.v1|इधर-उधर घूमना|to roam about|classical|vaidya|538
+upAMSu.ind|धीमे स्वर में, फुसफुसाकर|in a low voice, in a whisper|classical|vaidya|144
+upAMSu.ind|चुपके से, एकांत में|secretly, in private|classical|vaidya|144
+sam-A-viS.v6|प्रवेश करना, अंदर जाना|to enter|classical|vaidya|676
+sam-A-viS.v6|छा जाना, वश में कर लेना (क्रोध आदि का)|to take possession of, to overcome (anger etc.)|classical|dcs||समाविष्ट = से भरा, के वश में।|samāviṣṭa = filled with, possessed by.
+ni-yuj.v7.2|नियुक्त करना, काम पर लगाना|to appoint, to set to work|classical|dcs
+ni-yuj.v7.2|लगाना, जोड़ना, इस्तेमाल करना|to put to, to apply, to use|classical|dcs
+upa-ci.v5|बढ़ाना, पुष्ट करना, इकट्ठा करना|to increase, to strengthen, to heap up|classical|vaidya|271|उपचित = बढ़ा हुआ, भरा-पूरा।|upacita = increased, well grown.
+kaTaYcit.ind|किसी तरह, जैसे-तैसे|somehow, with difficulty|classical|dcs
+pra-vfD.v1|बढ़ना, ख़ूब बढ़ना|to grow, to increase|classical|vaidya|688|प्रवृद्ध = बहुत बढ़ा हुआ, प्रबल।|pravṛddha = fully grown, strong.
+A-jYA.v9|जानना, समझना, ध्यान देना|to understand, to learn, to notice|classical|vaidya|293|'आज्ञा देना' के लिए प्रेरणार्थक रूप है: आज्ञापयति।|To 'command' is the causative ājñāpayati.
+sam-A-hf.v1|इकट्ठा करना, जुटाना|to collect, to bring together|classical|vaidya|835
+sam-A-hf.v1|लाना, खींच लेना|to bring, to draw in|classical|vaidya|835
+sf.v1.2|चलाना, सरकाना, हटाना|to set in motion, to move, to push aside|classical|vaidya|793
+sf.v1.2|(पारे का) सारण संस्कार करना|to treat (mercury) by sāraṇa, a step in alchemy|technical|dcs
+upa-SuB.v1.2|सजाना|to adorn, to decorate|classical|dcs||प्रायः उपशोभित (सजा हुआ) के रूप में।|Mostly met as upaśobhita (adorned).
+aBi-i.v2|पास जाना, की ओर जाना|to go up to, to approach|classical|vaidya|115
+aBi-i.v2|पाना, पहुँचना|to reach, to obtain|classical|vaidya|115
+vi-ci.v5|ढूँढ़ना, छान मारना|to search, to search through|classical|vaidya|271
+vi-ci.v5|जाँचना, परखना, छाँटना|to examine, to sort out|classical|dcs
+aBi-vft.v1|की ओर बढ़ना, सामने आना|to go towards, to come up|classical|vaidya|686
+aBi-vft.v1|हमला करना|to attack|classical|dcs
+pra-jval.v1|जल उठना, धधकना, चमकना|to blaze up, to flame, to shine|classical|dcs
+sam-hfz.v4|बहुत ख़ुश होना, रोमांचित होना|to be delighted, to thrill with joy|classical|vaidya|836
+saptadaSan.num|सत्रह|seventeen|classical|vaidya|756
+agreRa.ind|के सामने, के आगे, के पूरब में|in front of, to the east of|vedic|dcs
+aBi-A-gam.v1|पास आना, पहुँचना|to come up to, to arrive|classical|vaidya|235|अभ्यागत = आया हुआ, मेहमान।|abhyāgata = one who has come, a guest.
+prati-pad.v4.2|देना, सौंपना|to give, to hand over|classical|vaidya|408
+prati-pad.v4.2|समझाना, साबित करना|to explain, to prove|classical|vaidya|408
+sam-A-nI.v1|लाना, ले आना, इकट्ठा करना|to bring, to bring together|classical|dcs
+vi-nis-muc.v6|छूटना, मुक्त होना|to be freed, to be rid of|classical|dcs||प्रायः विनिर्मुक्त (से मुक्त, रहित) के रूप में।|Mostly met as vinirmukta (freed from, without).
+vi-nis-muc.v6|छोड़ना, त्यागना|to let go, to give up|classical|dcs
+ni-kft.v6|काट डालना, काट गिराना|to cut off, to cut down|classical|vaidya|203
+pra-jan.v4.2|पैदा करना, संतान उत्पन्न करना|to beget, to bring forth, to create|vedic|dcs
+tF.v1.2|पार कराना|to carry across|classical|vaidya|315
+tF.v1.2|बचाना, उबारना|to rescue, to save|classical|vaidya|315
+pra-kxp.v1.2|बनाना, तैयार करना, काम में लाना|to make, to prepare, to put to use|classical|vaidya|207
+pra-kxp.v1.2|ठहराना, तय करना|to fix, to appoint, to assign|classical|dcs
+upa-car.v1|सेवा करना, टहल करना, आवभगत करना|to serve, to attend on, to treat with courtesy|classical|vaidya|267
+upa-car.v1|इलाज करना|to treat (a patient)|technical|vaidya|267
+vi-dru.v1|भाग जाना, तितर-बितर होना|to run away, to scatter in flight|classical|vaidya|348
+vi-dru.v1|पिघलना|to melt, to dissolve|classical|dcs
+hi.v5|भेजना, हाँकना, प्रेरित करना|to send forth, to impel, to urge on|vedic|vaidya|832
+ni-majj.v6|डूबना, गोता लगाना|to sink, to dive, to plunge|classical|dcs
+A-kzip.v6|खींच लेना, छीनना, झटक देना|to snatch away, to pull off, to throw off|classical|vaidya|220
+A-kzip.v6|अपमान करना, आपत्ति करना|to insult, to object to|classical|vaidya|220
+pra-vas.v1|परदेश जाना, घर से बाहर रहना|to go abroad, to be away from home|classical|vaidya|646
+pra-vas.v1|रहना, बसना|to dwell|classical|vaidya|646
+snA.v2.2|नहलाना|to bathe (someone)|classical|vaidya|811
+vi-ni-han.v2|मार डालना, नष्ट करना|to kill, to destroy|classical|dcs
+aBi-arc.v1|पूजा करना, आदर करना|to worship, to honour|classical|vaidya|64
+anu-dfS.v1|देखना, समझना, विचार करना|to see, to perceive, to consider|classical|dcs
+maDyatas.ind|बीच में, बीच से|in the middle, from the middle|classical|vaidya|549
+gal.v1|टपकना, रिसना|to drip, to trickle|classical|vaidya|238
+gal.v1|गिर पड़ना, झड़ना, मिट जाना|to fall off, to vanish|classical|vaidya|238
+gal.v1|पिघलना, गलना|to melt|technical|dcs
+ni-vap.v1|पितरों को पिंड या जल देना|to offer (food or water) to ancestors|classical|vaidya|639
+ni-vap.v1|बिखेरना, नीचे डालना, बोना|to scatter, to throw down, to sow|vedic|vaidya|639
+pra-cud.v10|प्रेरित करना, उकसाना, हाँकना|to urge on, to drive, to impel|classical|vaidya|276
+him-kf.v8|“हिं” की आवाज़ निकालना (सामगान में, गाय का)|to make the sound hiṃ (in chanting, or a cow)|vedic|dcs
+kzar.v1|बहना, टपकना, रिसना|to flow, to trickle|classical|vaidya|219
+kzar.v1|घट जाना, नष्ट होना|to waste away, to perish|classical|vaidya|219
+raYj.v4|मोहित होना, प्रेम में पड़ना, आसक्त होना|to fall in love with, to be attached to|classical|vaidya|603|जिस पर मोहित हों, वह सप्तमी में। रक्त = रँगा हुआ, लाल, अनुरक्त।|The object of love is in the locative. rakta = dyed, red, in love.
+raYj.v4|रँगा जाना, लाल होना|to be dyed, to turn red|classical|vaidya|603
+van.v1|पाना, जीतना|to win, to gain|vedic|dcs
+van.v1|चाहना, प्रेम करना|to desire, to love|vedic|dcs
+vi-jYA.v9.2|निवेदन करना, सूचित करना, बताना|to inform respectfully, to report, to request|classical|vaidya|293
+ava-gAh.v1|में उतरना, गोता लगाना, नहाना|to plunge into, to bathe in|classical|vaidya|242
+ava-gAh.v1|गहराई में जाना, अंदर तक पहुँचना|to go deep into, to penetrate|classical|vaidya|242
+fj.v1.2|कमाना, पाना, हासिल करना|to earn, to acquire|classical|vaidya|150
+sam-vid.v2|जानना, पहचानना, अनुभव करना|to know, to recognize, to feel|classical|vaidya|663
+sam-vid.v2|सहमत होना, एकमत होना|to agree with, to be of one mind|vedic|dcs
+nis-Bid.v7|छेदना, चीरना, फाड़ना|to pierce, to split open, to tear|classical|vaidya|527
+kfS.v4.2|दुबला करना, सताना, कमज़ोर करना|to make thin, to wear out, to torment|classical|dcs||कर्शित = सताया हुआ, दुबला: शोककर्शित।|karśita = worn out, wasted: śokakarśita (worn out by grief).
+pra-dA.v3.2|दिलवाना|to make (someone) give|classical|dcs
+pra-dA.v3.2|देना, डालना (औषधि)|to give, to put in (a drug)|technical|dcs
+ni-Kan.v1|गाड़ना, दबाना, गड़ाना|to bury, to fix in, to plant (a post)|classical|vaidya|226
+ni-Kan.v1|खोदना|to dig|classical|vaidya|226
+sam-A-ruh.v1|चढ़ना, सवार होना|to climb, to mount, to get on|classical|dcs
+sam-tyaj.v1|छोड़ देना, त्यागना|to abandon, to give up|classical|vaidya|317
+upa-sam-A-DA.v3|आग जलाना, आग में लकड़ी डालना|to kindle (a fire), to put wood on it|vedic|dcs
+pra-sah.v1|दबा लेना, जीतना, ज़बरदस्ती करना|to overpower, to use force|classical|vaidya|768|प्रसह्य = ज़बरदस्ती, बलपूर्वक।|prasahya = by force.
+pra-sah.v1|सहना, टिक पाना|to endure, to withstand|classical|vaidya|768
+var.v10|चुनना, माँगना (वर, कन्या)|to choose, to ask for (a boon, a bride)|classical|vaidya|640
+vi-nad.v1|गरजना, चिल्लाना, दहाड़ना|to roar, to cry out, to resound|classical|vaidya|367
+viD.v6|पूजा करना, (देवता को) अर्पित करना|to worship, to honour (a god) with gifts|vedic|vaidya|665
+dfQam.ind|कसकर, मज़बूती से|tightly, firmly|classical|dcs
+dfQam.ind|बहुत, ज़ोर से|very much, intensely|classical|dcs
+hrIm.ind|ह्रीं (तंत्र का बीज-मंत्र)|hrīṃ (a mystic syllable of Tantra)|technical|dcs
+kF.v6|बिखेरना, फैलाना, छितराना|to scatter, to strew|classical|vaidya|207
+ni-vft.v1.2|लौटाना, वापस भेजना|to turn back, to send back|classical|vaidya|686
+ni-vft.v1.2|रोकना, हटाना|to hold back, to stop|classical|dcs
+viSvatas.ind|चारों ओर, सब ओर से|on all sides, from everywhere|vedic|vaidya|679
+pra-dIp.v4|जल उठना, धधकना, चमकना|to blaze up, to flame, to shine|classical|dcs
+sam-car.v1|घूमना-फिरना, चलना|to walk about, to roam, to move|classical|vaidya|267
+sam-car.v1|साथ आना, मिलना|to come together, to meet|vedic|dcs
+upa-A-vft.v1|की ओर मुड़ना, पास आना|to turn towards, to come near|vedic|dcs
+upa-A-vft.v1|लौट आना|to come back, to return|classical|dcs
+A-pyE.v1|बढ़ना, फूलना, भर जाना|to swell, to grow, to become full|vedic|dcs
+pari-dA.v3|सौंपना, सुपुर्द करना|to hand over, to entrust|classical|vaidya|328
+sam-ni-DA.v3|पास होना, उपस्थित होना|to be near, to be present|classical|vaidya|356|संनिहित = पास का, मौजूद।|saṃnihita = near, present.
+sam-ni-DA.v3|पास रखना, टिकाना|to put down near, to place|classical|vaidya|356
+grah.v9.2|पकड़वाना, लिवाना, थमाना|to make (someone) take or seize|classical|dcs
+grah.v9.2|सिखाना, समझाना|to teach, to make understand|classical|dcs
+pari-vfj.v7.2|बचना, दूर रहना, छोड़ना|to avoid, to shun, to give up|classical|vaidya|686|परिवर्जित = से रहित, जिसमें वह न हो।|parivarjita = without, free from.
+upa-hf.v1|भेंट करना, चढ़ाना, पास लाना|to offer, to present, to bring|classical|vaidya|835
+upa-hf.v1|परोसना|to serve (food)|classical|dcs
+vi-DU.v5|हिलाना, कँपाना|to shake, to toss about|classical|vaidya|361
+vi-DU.v5|झाड़ देना, दूर करना|to shake off, to drive away|classical|vaidya|361
+aBi-pUj.v10|आदर करना, पूजा करना, सराहना|to honour, to worship, to approve of|classical|dcs
+mfj.v2.2|पोंछना, साफ़ करना, माँजना|to wipe, to clean, to polish|classical|vaidya|582
+ric.v7|ख़ाली करना|to empty|classical|vaidya|612|रिक्त = ख़ाली, से रहित।|rikta = empty, without.
+ric.v7|छोड़ना, छोड़ जाना|to leave, to give up|vedic|dcs
+han.v2.3|मारना चाहना, जान लेना चाहना|to wish to kill|classical|dcs
+parA-i.v2|चला जाना, भाग जाना|to go away, to run away|vedic|vaidya|115
+parA-i.v2|मरना|to die|classical|vaidya|115
+aBi-pad.v4|पास जाना, शरण में जाना|to go up to, to turn to (for help)|classical|vaidya|408
+aBi-pad.v4|घेर लेना, दबोचना (रोग, शोक का)|to seize, to overpower (disease, grief)|classical|vaidya|408
+aBi-pad.v4|सहायता करना|to come to the help of|classical|vaidya|408
+ni-banD.v9|बाँधना, जकड़ना|to bind, to tie, to fasten|classical|vaidya|500
+ni-banD.v9|रचना, लिखना|to compose, to write down|classical|vaidya|500
+pari-pF.v3|पूरा भर जाना|to become completely full|classical|dcs||परिपूर्ण = भरा हुआ, पूरा।|paripūrṇa = full, complete.
+sam-pra-Ikz.v1|ध्यान से देखना|to look at carefully, to observe|classical|dcs
+sam-pra-Ikz.v1|अच्छी तरह सोचना|to consider well|classical|dcs
+vi-apa-Uh.v1|दूर करना, मिटाना (पाप, रोग)|to drive away, to remove (sin, disease)|classical|dcs
+aBi-hu.v3|(किसी चीज़ पर) आहुति देना|to pour an offering over|vedic|dcs
+cezw.v1|हिलना-डुलना, हरकत करना|to move, to stir|classical|vaidya|277
+cezw.v1|कोशिश करना, काम करना, बरताव करना|to make an effort, to act, to behave|classical|vaidya|277
+kam.ind|के लिए, के भले के लिए (चतुर्थी के बाद)|for, for the good of (after a dative)|vedic|dcs
+kam.ind|भला, ही (हल्का ज़ोर देने के लिए)|well, indeed (gives light emphasis)|vedic|dcs
+Siz.v7|बाक़ी छोड़ना|to leave over|classical|vaidya|720|शिष्यते = बचता है। शिष्ट के दो अर्थ हैं: बचा हुआ, और (शास् से) सुसंस्कृत।|śiṣyate = is left. śiṣṭa means both 'left over' and (from śās) 'cultured'.
+dIdI.v10|चमकना, जगमगाना|to shine, to gleam|vedic|dcs
+ni-rUp.v10|ध्यान से देखना, जाँचना, विचार करना|to look at closely, to examine, to consider|classical|vaidya|614
+ni-rUp.v10|बताना, वर्णन करना|to describe, to explain|classical|dcs
+ni-rUp.v10|अभिनय करके दिखाना|to act out (on the stage)|technical|vaidya|614
+nis-Svas.v2|लंबी साँस छोड़ना, आह भरना|to sigh, to breathe out|classical|vaidya|735
+nis-Svas.v2|फुफकारना (साँप का)|to hiss (of a snake)|classical|dcs
+vi-Cid.v7|काटना, तोड़ना, अलग करना|to cut off, to break, to separate|classical|vaidya|280
+vi-Cid.v7|बीच में रोकना, सिलसिला तोड़ना|to interrupt, to break off|classical|vaidya|280
+dakziRena.ind|दक्षिण की ओर, के दक्षिण में|to the south, south of|vedic|dcs||संज्ञा प्रायः द्वितीया में आती है: दक्षिणेन सरस्वतीम्।|The noun is mostly in the accusative: dakṣiṇena sarasvatīm (south of the Sarasvatī).
+avaDi.ind|तक (समास के अंत में)|up to, until (at the end of a compound)|classical|dcs||मरणावधि = मरने तक। 'सीमा, मियाद' अर्थ वाला अवधि पुंलिंग संज्ञा है।|maraṇāvadhi = until death. The avadhi that means 'limit, term' is a masculine noun.
+sam-nam.v1|झुकना, प्रणाम करना, अधीन होना|to bow, to bend down, to submit|classical|vaidya|369|संनत = झुका हुआ, नम्र।|saṃnata = bent, bowed.
+sam-nam.v1|(मंत्र के शब्द) अवसर के अनुसार बदलना|to adapt (the wording of a mantra)|vedic|dcs
+vah.v1.2|हाँकना, चलाना (रथ, घोड़ा)|to drive (a chariot), to ride (a horse)|classical|dcs
+vah.v1.2|ढुलवाना, उठवाना|to make (someone) carry or pull|classical|vaidya|648
+apareRa.ind|के पश्चिम में, के पीछे|to the west of, behind|vedic|vaidya|38|संज्ञा द्वितीया या षष्ठी में आती है।|The noun is in the accusative or the genitive.
+sfp.v1|रेंगना, सरकना, चुपके से चलना|to creep, to crawl, to glide|classical|vaidya|794
+viSezAt.ind|ख़ासकर, विशेष रूप से|especially, particularly|classical|dcs
+drutam.ind|जल्दी, तेज़ी से|quickly, fast|classical|dcs
+niScitam.ind|निश्चय ही, ज़रूर|certainly, surely|classical|dcs
+aBi-vad.v1|कहना, बताना, (किसी के बारे में) बोलना|to say, to speak of, to express|classical|vaidya|637
+aBi-vad.v1|अभिवादन करना, प्रणाम करना|to greet respectfully|classical|vaidya|637
+san.v8|पाना, जीतना|to win, to gain|vedic|dcs
+aDi-ruh.v1|चढ़ना, सवार होना|to climb, to mount, to ride|classical|vaidya|613
+aBi-anu-jYA.v9|अनुमति देना, जाने देना|to permit, to give leave (to go)|classical|dcs
+aDi-Sri.v1|आग पर चढ़ाना, चूल्हे पर रखना|to put on the fire (to cook)|vedic|dcs
+pra-svap.v2|सो जाना|to fall asleep, to sleep|classical|dcs
+amutra.ind|परलोक में, वहाँ|in the next world, there|classical|vaidya|57|प्रायः 'इह' (इस लोक में) के साथ आता है।|Often paired with iha (in this world).
+pratyekam.ind|एक-एक करके, हर एक|one by one, each singly|classical|vaidya|461
+vi-SF.v9|टूटकर बिखरना, झड़ना, मुरझाना|to fall to pieces, to crumble, to wither|classical|vaidya|727|रूप विशीर्यते; विशीर्ण = टूटा-बिखरा, मुरझाया हुआ।|The form is viśīryate; viśīrṇa = shattered, withered.
+I.v10|माँगना, विनती करना|to beg for, to implore|vedic|dcs||वेद में प्रायः ईमहे (हम माँगते हैं) के रूप में।|In the Vedas mostly as īmahe (we beg for).
+upa-stF.v9|बिछाना, (घी की) परत लगाना|to spread under, to put a layer (of ghee)|vedic|dcs
+aBi-pat.v1|झपटना, टूट पड़ना|to rush at, to swoop down on|classical|vaidya|406
+dUrAt.ind|दूर से, दूर|from afar, far off|classical|dcs
+paras.ind|परे, उस पार, से आगे|beyond, further, on the other side|vedic|vaidya|413
+paras.ind|से ज़्यादा (संख्या के साथ)|more than (with numbers)|vedic|vaidya|413
+ud-vas.v1.2|हटाना, आग से उतारना|to remove, to take off the fire|vedic|dcs
+ud-vas.v1.2|निकाल देना, उजाड़ना|to drive out, to lay waste|classical|dcs
+SlAG.v1|प्रशंसा करना, सराहना|to praise|classical|vaidya|734
+SlAG.v1|डींग मारना, घमंड करना|to boast, to be proud of|classical|vaidya|734|जिस बात पर घमंड हो, वह तृतीया में।|What one boasts of is in the instrumental.
+dakziRA.ind|दक्षिण की ओर|southwards, to the south|vedic|vaidya|322|पुरोहित को दी जाने वाली दक्षिणा दूसरा शब्द है।|The dakṣiṇā given to a priest is another word.
+diS.v6|दिखाना, बताना|to show, to point out|classical|vaidya|332
+diS.v6|देना, सौंपना|to give, to grant|classical|vaidya|332
+pari-sic.v6|चारों ओर जल छिड़कना, उड़ेलना|to sprinkle around, to pour over|vedic|vaidya|779
+pi-DA.v3|ढकना, बंद करना, छिपाना|to cover, to shut, to hide|classical|dcs||यह अपि + धा है; अपि का अ छूट गया है।|This is api + dhā; the a of api has dropped off.
+ud-vah.v1|ब्याहना, विवाह करना|to marry|classical|vaidya|648
+ud-vah.v1|उठाना, ढोना, धारण करना|to lift up, to bear, to carry|classical|vaidya|648
+pra-hA.v3|छोड़ना, त्यागना|to abandon, to give up|classical|vaidya|830
+pra-hA.v3|फेंकना, चलाना (हथियार)|to hurl (a weapon)|classical|vaidya|830
+pra-pat.v1|गिर पड़ना|to fall down|classical|vaidya|406
+pra-pat.v1|उड़ना, झपटना|to fly off, to rush towards|classical|vaidya|406
+sam-A-sTA.v1|अपनाना, करना, पालन करना|to take up, to practise, to undergo|classical|vaidya|807|समास्थाय = अपनाकर, सहारा लेकर।|samāsthāya = having taken to, by means of.
+sam-A-sTA.v1|चढ़ना, सवार होना|to mount, to get on|classical|dcs
+anyatas.ind|दूसरी ओर, कहीं और|elsewhere, on the other side|classical|vaidya|33
+anyatas.ind|किसी दूसरे से, और कहीं से|from another, from elsewhere|classical|dcs
+dih.v2|लेप करना, चुपड़ना|to smear, to anoint|classical|vaidya|334|दिग्ध = पुता हुआ; दिग्ध बाण = विष-बुझा बाण।|digdha = smeared; a digdha arrow is a poisoned one.
+A-hu.v3|आहुति देना|to offer in the fire, to sacrifice|vedic|dcs
+aBi-pra-i.v2|मतलब रखना, चाहना, इरादा करना|to mean, to intend|classical|vaidya|115|अभिप्रेत = चाहा हुआ, जिससे मतलब हो।|abhipreta = intended, meant, desired.
+arvAk.ind|से पहले|before|classical|vaidya|68|संज्ञा पंचमी में आती है।|The noun is in the ablative.
+arvAk.ind|इधर, इस ओर|this way, on this side|vedic|vaidya|68
+caturDA.ind|चार तरह से, चार भागों में|in four ways, in four parts|classical|vaidya|263
+pari-Ap.v5|काफ़ी होना, समर्थ होना|to be enough, to be able|classical|vaidya|102|पर्याप्त = काफ़ी, पूरा।|paryāpta = enough, full.
+pari-Ap.v5|पाना, पूरा करना|to attain, to complete|classical|dcs
+upa-jan.v4|पैदा होना, उत्पन्न होना|to arise, to be born|classical|vaidya|283
+mfzA.ind|झूठ, झूठमूठ|falsely, untruly|classical|vaidya|584
+mfzA.ind|बेकार, व्यर्थ|in vain|classical|vaidya|584
+pra-sf.v1.2|फैलाना, पसारना (हाथ-पैर)|to stretch out, to spread|classical|vaidya|793
+upa-lakz.v10|देखना, पहचानना, भाँपना|to notice, to recognize, to perceive|classical|vaidya|616
+upa-lakz.v10|संकेत से बताना, साथ में गिनना|to mark, to imply in addition|technical|vaidya|616
+aBi-upa-i.v2|पास आना, आ पहुँचना|to come up to, to arrive|classical|vaidya|115|अभ्युपेत = से युक्त; आया हुआ।|abhyupeta = furnished with; arrived.
+aBi-upa-i.v2|मान लेना, स्वीकार करना|to accept, to agree to|classical|vaidya|115
+aBi-yuj.v7|हमला करना|to attack|classical|vaidya|598
+aBi-yuj.v7|आरोप लगाना, मुक़दमा करना|to accuse, to bring a charge against|classical|vaidya|598
+aBi-yuj.v7|(किसी काम में) लग जाना, जुटना|to apply oneself to|classical|dcs
+vi-naS.v4.2|नष्ट करना, मिटाना, मार डालना|to destroy, to remove, to kill|classical|dcs
+gAQam.ind|कसकर, ज़ोर से, गहराई से|tightly, hard, deeply|classical|dcs||हिंदी का 'गाढ़ा' (जो पतला न हो) इसी से निकला है; यहाँ अर्थ 'कसकर, बहुत' है।|Hindi gāṛhā (thick) comes from this word; here it means 'tightly, intensely'.
+pinv.v1|फूलना, भर जाना, भरपूर होना या करना|to swell, to overflow, to make abound|vedic|dcs
+prati-BAz.v1|उत्तर देना, जवाब देना|to answer, to reply|classical|vaidya|526
+tiras.ind|छिपा हुआ, आँखों से ओझल|hidden, out of sight|classical|vaidya|310|प्रायः भू, धा और कृ के साथ: तिरोभवति (ओझल होता है), तिरस्करोति (छिपाता है, तुच्छ समझता है)।|Mostly with bhū, dhā and kṛ: tirobhavati (vanishes), tiraskaroti (hides, scorns).
+tiras.ind|के पार, आड़े, तिरछे|across, through, sideways|vedic|dcs
+ruc.v1.2|पसंद करना, चाहना|to like, to choose, to approve of|classical|dcs
+upa-sfj.v6|ऊपर डालना, मिलाना, जोड़ना|to pour on, to add, to join|vedic|vaidya|794
+upa-sfj.v6|सताना, आ घेरना (रोग, ग्रहण का)|to afflict, to beset (disease, an eclipse)|classical|vaidya|794
+vi-dF.v9.2|फाड़ना, चीरना|to tear open, to split|classical|vaidya|341
+vi-kfz.v1|खींचना, घसीटना|to pull, to drag|classical|vaidya|205
+vi-kfz.v1|तानना (धनुष)|to draw (a bow)|classical|vaidya|205
+prati-brU.v2|उत्तर देना, जवाब देना|to answer, to reply|classical|vaidya|516
+vi-BU.v1.2|साफ़ देखना, पहचानना, पता लगाना|to perceive clearly, to recognize, to find out|classical|vaidya|530
+vi-BU.v1.2|सोचना, विचार करना|to think of, to contemplate|classical|vaidya|530
+ud-gam.v1|ऊपर उठना, उगना (सूर्य आदि का)|to go up, to rise (as the sun)|classical|vaidya|235
+ud-gam.v1|निकलना, फूटना, पैदा होना|to come forth, to spring from|classical|vaidya|235
+anu-smf.v1|याद करना, मन में लाना|to remember, to call to mind|classical|vaidya|817
+sam-stu.v2|स्तुति करना, प्रशंसा करना|to praise|classical|vaidya|804
+sam-stu.v2|जान-पहचान होना|to be acquainted with|classical|vaidya|804|संस्तुत = परिचित, जाना-पहचाना।|saṃstuta = familiar, well known to one.
+prati-laB.v1|पाना, वापस पाना|to obtain, to recover|classical|vaidya|621
+aBi-car.v1|जादू-टोना करना|to bewitch, to work magic against|vedic|vaidya|267
+aBi-car.v1|धोखा देना, बेवफ़ाई करना|to wrong, to be unfaithful to|classical|vaidya|267
+aBi-rakz.v1|रक्षा करना, बचाना|to protect, to guard|classical|dcs
+ava-nI.v1|उड़ेलना, डालना (जल)|to pour down, to pour into (water)|vedic|dcs
+upa-pad.v4.2|पूरा करना, जुटाना, पैदा करना|to bring about, to accomplish, to procure|classical|vaidya|408
+upa-pad.v4.2|देना, अर्पित करना|to offer, to present|classical|vaidya|408
+upa-pad.v4.2|तर्क से सिद्ध करना|to justify, to give reasons for|technical|vaidya|408
+vi-han.v2|रोकना, बाधा डालना, विफल करना|to obstruct, to thwart, to frustrate|classical|vaidya|826
+vi-han.v2|मार डालना, नष्ट करना|to kill, to destroy|classical|vaidya|826
+pra-vad.v1|कहना, बोलना, घोषित करना|to say, to speak out, to declare|classical|dcs
+pra-vad.v1|नाम देना, (किसी नाम से) पुकारना|to call, to name|classical|vaidya|637
+vi-jan.v4|जन्म देना, जनना|to give birth to|classical|dcs
+vi-jan.v4|पैदा होना, जन्म लेना|to be born, to arise|classical|dcs
+vi-kF.v6|बिखेरना, छितराना, फेंकना|to scatter, to throw about|classical|vaidya|207
+A-vah.v1.2|आह्वान करना, (देवता को) बुलाना|to invoke, to call (a god)|classical|vaidya|648
+aNga.ind|ज़रूर, सचमुच (ज़ोर देने के लिए)|indeed, surely (gives emphasis)|vedic|vaidya|6|किम् अङ्ग = 'फिर ... की तो बात ही क्या'। शरीर का 'अंग' दूसरा शब्द है।|kim aṅga = 'how much more'. The noun aṅga (limb) is another word.
+aNga.ind|अजी, सुनो (पुकारने के लिए)|I say, please (used to address someone)|classical|vaidya|6
+api-i.v2|में मिल जाना, समा जाना, पास जाना|to enter into, to merge in, to go to|vedic|dcs
+kramaSas.ind|क्रम से, एक के बाद एक|in order, one by one|classical|vaidya|214
+kramaSas.ind|धीरे-धीरे|gradually|classical|vaidya|214
+pari-mA.v3|नापना, तौलना|to measure, to weigh|classical|vaidya|565|परिमित = नपा-तुला, थोड़ा।|parimita = measured, limited.
+prati-muc.v6|पहनना, बाँधना, लगाना|to put on, to fasten|classical|vaidya|576|उलटा अर्थ भी मिलता है: मुक्त करना।|It can also mean the opposite: to set free.
+upa-dru.v1|टूट पड़ना, सताना|to rush at, to attack, to harass|classical|vaidya|348
+aYjasA.ind|सीधे, झट से|straight, quickly, at once|classical|vaidya|9
+aYjasA.ind|सचमुच, ठीक-ठीक|truly, rightly|classical|vaidya|9
+paYcaDA.ind|पाँच तरह से, पाँच भागों में|in five ways, in five parts|classical|vaidya|402
+sam-pra-vac.v2|कहना, बताना, समझाना|to tell, to explain, to declare|classical|dcs
+kvApi.ind|कहीं, किसी जगह|somewhere, anywhere|classical|dcs
+sam-mfd.v9.2|मसलना, पीसना, रगड़ना|to knead, to grind, to rub|technical|vaidya|583
+sam-pra-sTA.v1|चल पड़ना, रवाना होना|to set out, to depart|classical|vaidya|807
+vraSc.v6|काटना, काट गिराना|to cut down, to hew|vedic|vaidya|702
+eD.v1|बढ़ना, फलना-फूलना|to grow, to prosper|classical|vaidya|153
+pra-nud.v6|भगाना, दूर हटाना, ढकेलना|to drive away, to dispel, to push away|classical|vaidya|397
+sam-smf.v1|याद करना|to remember|classical|vaidya|817
+vi-mfS.v6|सोचना, विचार करना|to think over, to consider|classical|vaidya|584
+vi-mfS.v6|छूना, टटोलना|to touch, to feel|vedic|vaidya|584
+nityaSas.ind|हमेशा, सदा, रोज़|always, constantly|classical|vaidya|379
+pra-Ap.v5.3|पहुँचाना, ले जाना|to lead to, to make reach|classical|dcs||रूप प्रापयति है; अर्थ में यह प्र + आप् (पाना) का प्रेरणार्थक है।|The form is prāpayati; in meaning it is the causative of pra + āp (to reach).
+sam-viS.v6|लेटना, सोना|to lie down, to sleep|classical|vaidya|676
+sam-viS.v6|अंदर जाना, प्रवेश करना|to enter|classical|vaidya|676
+varjam.ind|को छोड़कर, के सिवा (समास के अंत में)|except, leaving out (at the end of a compound)|classical|vaidya|642
+A-BA.v2|चमकना, शोभा पाना|to shine, to look splendid|classical|vaidya|522
+A-BA.v2|के समान लगना, दिखाई देना|to look like, to appear|classical|dcs
+aSezatas.ind|पूरी तरह, कुछ भी बाक़ी न छोड़कर|completely, without remainder|classical|dcs
+tadanu.ind|उसके बाद, फिर|after that, then|classical|vaidya|301
+aBi-tap.v1|तपाना, झुलसाना|to heat, to scorch|classical|dcs
+aBi-tap.v1|सताना, पीड़ा देना|to torment, to distress|classical|dcs
+hum.ind|हुं (तंत्र और मंत्रों का बीज-अक्षर)|huṃ (a mystic syllable in spells)|technical|vaidya|834
+hum.ind|हूँ, अच्छा (याद, प्रश्न, क्रोध या हामी में)|hm, ah (memory, question, anger, assent)|classical|vaidya|834
+kzE.v1.2|नष्ट करना, मिटाना, घटाना|to destroy, to make an end of, to weaken|classical|dcs
+Bakz.v1|खाना|to eat|classical|vaidya|517
+aBi-stu.v2|स्तुति करना, प्रशंसा करना|to praise|classical|vaidya|804
+prati-siD.v1|मना करना, रोकना, निषेध करना|to forbid, to prevent|classical|vaidya|780
+spf.v5|पाना, जीतना, छुड़ाना, बचाना|to win, to gain, to set free, to rescue|vedic|dcs
+aha.ind|ही, निश्चय ही (ज़ोर देने के लिए)|indeed, certainly (gives emphasis)|vedic|dcs||'दिन' के अर्थ वाला अहन् / अह दूसरा शब्द है।|The word ahan / aha meaning 'day' is another word.
+pra-stu.v2|शुरू करना, प्रसंग छेड़ना|to begin, to introduce (a topic)|classical|vaidya|804|प्रस्तुत = जिसकी बात चल रही हो, जो शुरू हो चुका हो।|prastuta = under discussion, begun.
+pra-stu.v2|स्तुति गाना (सामगान में)|to chant the opening praise|vedic|dcs
+dIkz.v1.2|दीक्षा देना, यज्ञ के लिए तैयार करना|to consecrate, to initiate (someone)|vedic|dcs
+pF.v3|पार ले जाना, बचाना|to bring across, to rescue|vedic|dcs
+pF.v3|पालना, पोषण करना|to nourish, to bring up|classical|vaidya|452
+pra-cakz.v2|कहना, नाम देना, बताना|to call, to declare, to tell|classical|vaidya|262|प्रचक्षते = 'कहते हैं' (विद्वान लोग)।|pracakṣate = 'they call it' (said of the learned).
+pra-kup.v4|बहुत क्रोधित होना|to get furious|classical|vaidya|195
+pra-kup.v4|बढ़ जाना, बिगड़ जाना (वात, पित्त, कफ का)|to be disturbed (of the humours of the body)|technical|dcs
+pyE.v1|बढ़ना, फूलना, भर जाना|to swell, to grow, to become full|vedic|vaidya|455
+takz.v1|छीलना, तराशना, गढ़ना (लकड़ी से)|to cut, to chisel, to fashion (from wood)|vedic|vaidya|299
+Aditas.ind|शुरू से, आरंभ से, पहले|from the beginning, at first|classical|dcs
+ati-vft.v1|बीतना, निकल जाना (समय)|to pass, to elapse|classical|vaidya|686
+ati-vft.v1|पार कर जाना, लाँघना, न मानना|to go beyond, to transgress, to disregard|classical|vaidya|686
+A-pUr.v10|भरना, भर देना|to fill, to fill up|classical|vaidya|448
+A-pUr.v10|फूँककर बजाना (शंख)|to blow (a conch)|classical|vaidya|448
+ava-tF.v1.2|नीचे उतारना, नीचे लाना|to take down, to bring down|classical|vaidya|315
+ava-tF.v1.2|हटाना, उतार देना|to take off, to remove|classical|dcs
+sam-kzip.v6|छोटा करना, संक्षेप करना, समेटना|to shorten, to abridge, to draw together|classical|vaidya|220
+A-ci.v5|ढक देना, भर देना, लाद देना|to cover, to fill, to load with|classical|vaidya|271|आचित = से ढका या भरा हुआ: शराचित (बाणों से बिंधा)।|ācita = covered or filled with: śarācita (stuck full of arrows).
+A-vid.v2.2|बताना, सूचना देना, निवेदन करना|to inform, to report, to announce|classical|vaidya|663
+aBi-su.v5|रस निचोड़ना (सोम का)|to press out (the soma juice)|vedic|vaidya|782
+kal.v10|समझना, मानना, जानना|to consider, to regard as, to notice|classical|vaidya|173
+kal.v10|गिनना|to count, to reckon|classical|vaidya|173
+kal.v10|धारण करना, थामना|to bear, to hold, to put on|classical|vaidya|173
+sam-saYj.v1|चिपकना, जुड़ना, अटकना|to stick to, to adhere, to cling|classical|dcs
+sam-saYj.v1|भिड़ जाना, गुँथ जाना (लड़ाई में)|to close with (in combat)|classical|dcs
+sam-tfp.v4.2|तृप्त करना, खिला-पिलाकर संतुष्ट करना|to satisfy, to refresh, to feast|classical|dcs
+pari-car.v1|सेवा करना, टहल करना|to serve, to attend on|classical|vaidya|267
+pari-car.v1|घूमना, परिक्रमा करना|to go about, to walk round|vedic|vaidya|267
+upa-yam.v1|विवाह करना (स्त्री से)|to marry (a woman)|classical|vaidya|593
+upa-yam.v1|पकड़ना, नीचे से थामना|to take hold of, to support from below|vedic|dcs
+Bram.v1.2|घुमाना, चक्कर दिलाना|to make go round, to whirl, to brandish|classical|vaidya|538
+Bram.v1.2|भरमाना, बहकाना|to confuse, to delude|classical|vaidya|538
+gal.v10|छानना|to filter, to strain|technical|dcs
+gal.v10|गलाना, पिघलाना|to melt|technical|dcs
+parastAt.ind|उस पार, परे|on the far side, beyond|vedic|vaidya|413|संज्ञा पंचमी या षष्ठी में आती है।|It takes the ablative or the genitive.
+parastAt.ind|बाद में, आगे चलकर|afterwards, later on|classical|dcs
+sam-tuz.v4|संतुष्ट होना, प्रसन्न होना|to be satisfied, to be contented|classical|vaidya|313
+upa-Buj.v7|भोगना, आनंद लेना, काम में लाना|to enjoy, to make use of|classical|vaidya|529
+upa-Buj.v7|खाना|to eat|classical|vaidya|529
+upa-Buj.v7|(फल) भुगतना|to suffer, to experience (the result)|classical|vaidya|529
+anu-pra-viS.v6|(के पीछे) प्रवेश करना, अंदर जाना|to enter, to go in after|classical|vaidya|676
+pra-dfS.v1.2|दिखाना, बताना|to show, to point out|classical|vaidya|340
+tap.v1.2|तपाना, गरम करना|to heat, to make hot|classical|vaidya|303
+tap.v1.2|सताना, पीड़ा देना|to torment|classical|dcs
+pari-kram.v1|घूमना, परिक्रमा करना|to walk about, to walk round|classical|vaidya|213|नाटकों में परिक्रामति = (पात्र) मंच पर घूमता है।|In plays parikrāmati is the stage direction 'walks about'.
+pratyaham.ind|रोज़, हर दिन|every day, daily|classical|vaidya|461
+sam-Cad.v10|ढकना, छिपाना|to cover, to conceal|classical|vaidya|279
+sam-lakz.v10|देखना, पहचानना, भाँपना|to notice, to perceive, to recognize|classical|vaidya|616
+upa-viS.v6.2|बैठाना|to make sit, to seat|classical|dcs
+vi-A-kf.v8|समझाना, स्पष्ट करना, बताना|to explain, to expound|classical|vaidya|201|'व्याकरण' इसी से बना है।|vyākaraṇa (grammar) comes from this.
+vi-A-kf.v8|भविष्य बताना (बौद्ध ग्रंथों में)|to predict (in Buddhist texts)|technical|dcs
+At.ind|तब, उसके बाद, और|then, after that, and|vedic|dcs
+pari-rakz.v1|रक्षा करना, बचाना|to protect, to guard, to save|classical|dcs
+sam-A-diS.v6|आज्ञा देना, बताना, नियुक्त करना|to command, to direct, to assign|classical|dcs
+vi-pac.v1|पकना, पच जाना|to be cooked, to be digested|technical|dcs
+vi-pac.v1|फल देना (कर्म का)|to ripen, to bear fruit (of deeds)|classical|dcs||'विपाक' (फल, परिणाम) इसी से बना है।|vipāka (result, ripening) comes from this.
+vep.v1|काँपना, थरथराना|to tremble, to shake|classical|dcs||रूप प्रायः वेपते, वेपमान।|Mostly in the forms vepate, vepamāna.
+guR.v10|गुणा करना, कई गुना करना|to multiply|technical|vaidya|244
+pari-pAl.v10|रक्षा करना, पालन करना|to protect, to guard, to keep|classical|dcs
+pra-an.v2|साँस लेना, जीना|to breathe, to live|vedic|dcs
+sacet.ind|अगर, यदि|if|classical|dcs||बौद्ध ग्रंथों में बहुत आता है।|Very common in Buddhist texts.
+sam-banD.v9|जोड़ना, साथ बाँधना|to connect, to join, to bind together|classical|vaidya|500|संबद्ध = जुड़ा हुआ।|saṃbaddha = connected.
+aBi-ukz.v1|जल छिड़कना|to sprinkle with water|classical|vaidya|121
+ava-sfj.v6|छोड़ना, चलाना, फेंकना (बाण, अस्त्र)|to let fly, to hurl (an arrow, a weapon)|classical|vaidya|794
+ava-sfj.v6|खुला छोड़ देना, बहने देना|to let loose, to let flow|vedic|vaidya|794
+jval.v1.2|जलाना, सुलगाना|to set on fire, to light|classical|vaidya|295
+pari-stF.v9|चारों ओर बिछाना, ढकना|to strew around, to cover|vedic|vaidya|804
+Paw.ind|फट् (मंत्र के अंत का तांत्रिक शब्द)|phaṭ (a mystic word that ends a spell)|technical|vaidya|497
+Sam.ind|कल्याण हो, भला, सुख|well-being, blessing, happiness|vedic|vaidya|709|जिसका भला हो, वह चतुर्थी या षष्ठी में: शं नः (हमारा भला हो)।|The person blessed is in the dative or genitive: śaṃ naḥ (blessing to us).
+ava-buD.v4|जानना, समझना|to know, to understand, to realize|classical|vaidya|511
+muc.v6.2|छुड़ाना, मुक्त कराना|to set free, to release|classical|vaidya|576
+sPuw.v6|फटना, फूटना, चटकना|to burst, to split open, to crack|classical|vaidya|814
+sPuw.v6|खिलना|to blossom|classical|vaidya|814
+upa-sad.v1|पास जाना, (गुरु की) शरण में जाना|to approach (a teacher) with respect|vedic|vaidya|751
+vi-vic.v7|अलग करना, छाँटना|to separate, to sift|classical|vaidya|660
+vi-vic.v7|भेद पहचानना, विवेक करना|to distinguish, to discern|classical|vaidya|660|विविक्त = अलग, एकांत।|vivikta = separate, solitary.
+AdO.ind|पहले, शुरू में|first, at the beginning|classical|dcs
+karhicit.ind|कभी, किसी समय|ever, at any time|classical|vaidya|173|'न कर्हिचित्' = कभी नहीं।|na karhicit = never.
+A-nI.v1.2|मँगवाना, बुलवाना|to have (someone or something) brought|classical|dcs
+aBi-jan.v4|पैदा होना, जन्म लेना|to be born, to arise|classical|vaidya|283|अभिजात = ऊँचे कुल का।|abhijāta = well-born, noble.
+asaMSayam.ind|बेशक, निस्संदेह|without doubt, certainly|classical|vaidya|85
+vap.v1.2|मुंडवाना, मूँड़ना|to have (the head) shaved, to shave|vedic|dcs
+vap.v1.2|(पिघली धातु में) मिलाना, बुझाना|to add to or quench (molten metal)|technical|dcs
+aBi-A-DA.v3|(आग में) लकड़ी रखना|to lay (fuel) on the fire|vedic|dcs
+carv.v1|चबाना|to chew|classical|vaidya|268
+granT.v9|गूँथना, पिरोना, बाँधना|to string together, to tie|classical|vaidya|253|'ग्रंथ' और 'गाँठ' (ग्रंथि) इसी से हैं।|grantha (book) and granthi (knot) come from this.
+granT.v9|रचना, लिखना|to compose, to write|classical|vaidya|253
+mfz.v4|सहना, बर्दाश्त करना|to bear, to put up with|classical|vaidya|584|प्रायः 'न' के साथ: न मृष्यामि = मैं नहीं सह सकता।|Mostly with na: na mṛṣyāmi = I cannot bear it.
+mfz.v4|क्षमा करना|to forgive|classical|vaidya|584
+pra-SAs.v2|शासन करना, राज करना|to rule, to govern|classical|vaidya|716
+pra-SAs.v2|सिखाना, आज्ञा देना|to instruct, to command|classical|vaidya|716
+sam-kF.v6|मिलाना, घालमेल करना|to mix, to mix up|classical|vaidya|207|संकीर्ण = मिला-जुला, भरा हुआ; हिंदी वाला 'तंग' अर्थ कम मिलता है।|saṃkīrṇa = mixed, crowded; the Hindi sense 'narrow' is less common.
+treDA.ind|तीन तरह से, तीन भागों में|in three ways, in three parts|vedic|vaidya|320
+ud-Siz.v7|(जूठा या बचा हुआ) छोड़ना|to leave as a remainder (of food)|vedic|dcs||उच्छिष्ट = बचा हुआ, जूठा।|ucchiṣṭa = left over (food), touched by eating.
+vi-SuD.v4.2|शुद्ध करना, साफ़ करना|to purify, to cleanse|classical|dcs
+vi-pad.v4|मर जाना, नष्ट होना|to die, to perish|classical|vaidya|408
+vi-pad.v4|विपत्ति में पड़ना, बिगड़ जाना|to come to grief, to go wrong|classical|vaidya|408
+vi-yuj.v7|अलग करना, वंचित करना|to separate, to deprive of|classical|vaidya|598|वियुज्यते = बिछुड़ता है; जिससे बिछुड़े, वह तृतीया में।|viyujyate = is parted; what one is parted from is in the instrumental.
+vi-yuj.v7|छोड़ना, त्यागना|to leave, to abandon|classical|vaidya|598
+aBi-ji.v1|जीतना, जीतकर पाना|to conquer, to win|vedic|dcs
+dF.v9|फाड़ना, चीरना, फटना|to tear, to split, to burst|classical|vaidya|341
+dF.v9.2|फाड़ना, चीरना|to tear apart, to split|classical|dcs
+ud-pU.v9|(छानकर) शुद्ध करना|to purify, to strain (a liquid)|vedic|dcs
+mad.v4.2|आनंद लेना, मगन होना|to delight in, to revel|vedic|dcs
+mad.v4.2|मदहोश करना, ख़ुश करना|to intoxicate, to gladden|classical|vaidya|546
+pari-upa-As.v2|पास बैठना, सेवा में रहना|to sit near, to attend on|classical|vaidya|112
+pari-upa-As.v2|घेरकर बैठना|to sit around, to surround|classical|vaidya|112
+vi-pac.v1.2|अच्छी तरह पकाना, उबालना|to cook thoroughly, to boil down|technical|dcs
+vi-raYj.v4|मन हट जाना, विरक्त होना|to lose interest in, to become indifferent|classical|vaidya|603
+vi-raYj.v4|रंग उतरना, बदरंग होना|to lose colour, to be discoloured|classical|vaidya|603
+A-banD.v9|बाँधना, कसना|to bind on, to tie, to fasten|classical|vaidya|500
+Kid.v4|दुखी होना, थक जाना|to be distressed, to be weary|classical|vaidya|227|खिन्न = दुखी, थका हुआ।|khinna = distressed, weary.
+fz.v6|बहना, तेज़ी से बढ़ना|to flow, to rush along|vedic|dcs
+nad.v1.2|गुँजाना, शोर से भर देना|to make resound, to fill with noise|classical|vaidya|367
+pra-cyu.v1|गिरना, हट जाना, वंचित होना|to fall from, to swerve from, to lose|classical|dcs||जिससे गिरे या हटे, वह पंचमी में।|What one falls from is in the ablative.
+pra-cyu.v1|हिलना, चल पड़ना|to move, to set out|vedic|dcs
+pra-mud.v1|बहुत प्रसन्न होना|to rejoice greatly|classical|vaidya|577
+sam-anu-A-gam.v1|से युक्त होना|to be endowed with|classical|dcs||बौद्ध ग्रंथों का शब्द; प्रायः समन्वागत (से युक्त) रूप में।|A Buddhist word, mostly as samanvāgata (endowed with).
+tras.v4.2|डराना|to frighten, to scare|classical|dcs
+vi-sTA.v1|अलग-अलग खड़े होना, फैलना|to stand apart, to spread out|vedic|vaidya|807
+vi-sTA.v1|ठहरना, डटे रहना, स्थित होना|to stay, to stand, to stand firm|classical|dcs
+aBi-sam-buD.v4|पूर्ण ज्ञान पाना, बुद्ध होना|to become fully enlightened|technical|dcs||बौद्ध ग्रंथों का शब्द।|A word of the Buddhist texts.
+apa-kfz.v1|खींच लेना, हटाना, ले जाना|to drag away, to take away, to remove|classical|vaidya|205
+apa-kfz.v1|घटाना, कम करना|to lessen, to diminish|classical|vaidya|205
+jyok.ind|लंबे समय तक, देर तक|for a long time|vedic|dcs
+sajUs.ind|साथ-साथ, के साथ मिलकर|together with, along with|vedic|dcs||साथ वाला तृतीया में आता है।|The companion is in the instrumental.
+A-yat.v1|पर निर्भर होना, के वश में होना|to depend on, to rest with|classical|dcs||प्रायः आयत्त (के अधीन) रूप में, सप्तमी या षष्ठी के साथ।|Mostly as āyatta (dependent on), with the locative or genitive.
+aBi-vfz.v1|(किसी पर) बरसना, बौछार करना|to rain upon, to shower|classical|vaidya|689
+anekaSas.ind|बार-बार, कई बार|many times, repeatedly|classical|vaidya|28
+anekaSas.ind|बड़ी संख्या में|in large numbers|classical|vaidya|28
+apa-as.v4|फेंक देना, छोड़ देना, हटाना|to throw away, to give up, to set aside|classical|vaidya|84
+sam-alam-kf.v8|सजाना|to adorn, to decorate|classical|dcs
+ud-DU.v5|ऊपर उड़ाना, हिलाना, लहराना|to shake up, to raise (dust), to wave|classical|vaidya|361
+upa-sf.v1|पास जाना, पास आना|to approach, to go near|classical|vaidya|793
+vi-DmA.v1|उड़ा देना, तितर-बितर करना|to blow away, to scatter|classical|vaidya|363
+vi-DmA.v1|नष्ट करना|to destroy|classical|vaidya|363
+daMS.v1.2|कवच पहनना, लड़ाई को तैयार होना|to put on armour, to get ready for battle|classical|dcs||दंशित = कवच पहने हुए; 'डसा हुआ' के लिए दष्ट है।|daṃśita = clad in armour; 'bitten' is daṣṭa.
+pari-nam.v1.2|(पुण्य को किसी लक्ष्य में) लगाना, सौंपना|to turn (merit) towards a goal, to dedicate|technical|dcs
+pari-nam.v1.2|बिताना, पूरा करना (समय)|to pass, to bring to an end (time)|classical|dcs
+pari-plu.v1|डुबा देना, तर कर देना|to flood, to drench|classical|vaidya|496|परिप्लुत = तर, डूबा हुआ, भरा हुआ।|paripluta = drenched, overwhelmed.
+pari-plu.v1|तैरना, उतराना|to swim, to float|vedic|vaidya|496
+pari-kf.v8|सजाना, सँवारना|to adorn, to decorate|classical|dcs
+ram.v1.2|ख़ुश करना, मन बहलाना|to please, to delight|classical|vaidya|606
+ram.v1.2|(प्रेम में) रमण करना|to make love to|classical|dcs
+vi-ati-i.v2|बीत जाना|to pass away, to elapse (of time)|classical|vaidya|115|व्यतीत = बीता हुआ।|vyatīta = past, gone by.
+vi-ati-i.v2|लाँघना, पार करना|to go beyond, to transgress|classical|vaidya|115
+mokz.v10|छुड़ाना, मुक्त करना|to set free, to release|classical|vaidya|586
+mokz.v10|छोड़ना, चलाना (बाण)|to let fly, to hurl|classical|vaidya|586
+pari-kxp.v1.2|बनाना, तय करना, ठहराना|to arrange, to fix, to settle|classical|vaidya|207
+pari-kxp.v1.2|कल्पना करना, मान लेना|to imagine, to suppose|classical|dcs
+sam-A-hve.v1|बुलाना, इकट्ठा करना|to call together, to summon|classical|dcs
+sam-A-hve.v1|ललकारना|to challenge|classical|dcs
+sam-upa-sTA.v1|पास आना, सामने आ पड़ना|to come near, to be at hand, to befall|classical|vaidya|807|समुपस्थित = सामने आया हुआ, मौजूद।|samupasthita = arrived, at hand.
+vid.v2.2|बताना, जताना|to make known, to tell, to report|classical|dcs
+vid.v2.2|महसूस करना, अनुभव करना|to feel, to experience|classical|dcs
+antar-gam.v1|अंदर जाना, भीतर समाना|to go inside, to enter|classical|dcs||अंतर्गत = भीतर का, अंदर छिपा हुआ।|antargata = being within, hidden inside.
+antarvedi.ind|यज्ञ-वेदी के भीतर|inside the sacrificial ground|vedic|dcs
+kamp.v1.2|कँपाना, हिलाना|to make tremble, to shake|classical|dcs
+vi-cUrR.v10|चूर-चूर करना, पीसना|to grind to powder, to smash|classical|dcs
+apa-gam.v1|दूर चला जाना, हट जाना, मिट जाना|to go away, to disappear|classical|vaidya|235
+pra-tap.v1|तपना, चमकना, जलना|to give out heat, to shine, to burn|classical|dcs
+pra-tap.v1|तपाना, गरम करना|to heat, to warm|vedic|dcs
+sam-kxp.v1.2|संकल्प करना, ठान लेना|to resolve, to intend|classical|vaidya|207
+sam-kxp.v1.2|कल्पना करना, सोचना|to imagine, to think of|classical|dcs
+ud-Ir.v2|उठना, उभरना, निकलना|to rise, to arise, to come out|classical|vaidya|120|उदीर्ण = उभरा हुआ, बढ़ा हुआ, तेज़।|udīrṇa = risen, heightened, intense.
+ekatas.ind|एक ओर, एक तरफ़ से|on one side, from one side|classical|vaidya|153|एकतः … अन्यतः = एक ओर … दूसरी ओर।|ekataḥ … anyataḥ = on one side … on the other.
+sam-A-yA.v2|आना, पास आना, आ मिलना|to come, to come near, to come together|classical|dcs
+sic.v6.2|सींचना, छिड़कना, भिगोना|to sprinkle, to water, to soak|classical|vaidya|779
+paratra.ind|परलोक में, दूसरे लोक में|in the next world, hereafter|classical|vaidya|411
+paratra.ind|और जगह, आगे चलकर|elsewhere, further on|classical|vaidya|411
+ava-sad.v1|हिम्मत हारना, निढाल होना|to lose heart, to sink, to be exhausted|classical|vaidya|751
+ava-sad.v1|नष्ट होना, बिगड़ना|to perish, to go to ruin|classical|vaidya|751
+nis-vac.v2|(शब्द को) खोलकर समझाना, बताना|to explain, to give the origin of (a word)|classical|vaidya|634|'निरुक्त' (शब्दों की व्युत्पत्ति का शास्त्र) इसी से है।|nirukta (the science of word origins) comes from this.
+pra-dah.v1|जला डालना, भस्म करना|to burn up, to destroy by fire|classical|vaidya|328
+A-Bf.v1|लाना, पास लाना, भरना|to bring, to bring near, to fill|vedic|dcs
+A-loc.v1.2|सोचना, विचार करना|to consider, to think over|classical|dcs||हिंदी 'आलोचना' की तरह 'दोष निकालना' अर्थ नहीं है।|It does not mean 'to criticize', as Hindi ālocnā does.
+A-loc.v1.2|देखना|to look at, to see|classical|vaidya|631
+DUp.v10|धूप देना, धुआँ देकर सुगंधित करना|to perfume with incense, to smoke|classical|vaidya|361
+anu-mA.v3|अनुमान करना, अंदाज़ा लगाना|to infer, to conclude, to guess|classical|vaidya|565
+ud-car.v1.2|बोलना, मुँह से निकालना, उच्चारण करना|to utter, to pronounce|classical|dcs
+ud-car.v1.2|मल त्यागना|to empty the bowels|technical|dcs
+pU.v9.2|शुद्ध करना, पवित्र करना|to purify, to make holy|classical|dcs
+sam-A-mnA.v1|(परंपरा से) पढ़ना, शास्त्र में गिनाना|to hand down by recitation, to list in a text|vedic|dcs
+sam-ud-BU.v1|पैदा होना, निकलना, उत्पन्न होना|to arise, to be born from|classical|dcs
+sam-yuj.v7.2|जोड़ना, मिलाना|to join, to unite, to connect|classical|vaidya|598
+sam-yuj.v7.2|लगाना, नियुक्त करना|to put to work, to appoint|classical|dcs
+yaTApUrvam.ind|पहले की तरह|as before|classical|vaidya|591
+yaTApUrvam.ind|क्रम से, एक के बाद एक|in due order, one after another|classical|vaidya|591
+aDi-As.v2|पर बैठना, में रहना, (पद) सँभालना|to sit on, to live in, to occupy|classical|vaidya|112|बैठने की जगह द्वितीया में आती है: आसनम् अध्यास्ते।|The seat is in the accusative: āsanam adhyāste (sits on the seat).
+ava-so.v4|ठहरना, रुकना, डेरा डालना|to stop, to halt, to settle|vedic|dcs
+ava-so.v4|पूरा होना, समाप्त करना|to come to an end, to finish|classical|vaidya|797|अवसित = पूरा हो चुका।|avasita = finished.
+ava-so.v4|निश्चय करना, तय करना|to decide, to make sure of|classical|dcs
+kati.ind|कितने (गिनती में)|how many|classical|dcs||'कति चित्' = कुछ, कई।|kati cit = some, several.
+pari-mfj.v2|पोंछना, साफ़ करना|to wipe, to clean, to wipe away|classical|vaidya|582
+prAyaSas.ind|प्रायः, ज़्यादातर|mostly, generally|classical|vaidya|490
+sam-siD.v4|सिद्धि पाना, पूर्णता पाना|to reach perfection, to attain bliss|classical|vaidya|780
+sam-siD.v4|पूरा होना, सफल होना|to be accomplished, to succeed|classical|vaidya|780
+vi-Bid.v7|तोड़ना, चीरना, छेदना|to split, to break, to pierce|classical|vaidya|527
+vi-Bid.v7|अलग करना, बाँट देना|to separate, to scatter|classical|vaidya|527
+Dfz.v5|साहस करना, ढिठाई करना|to be bold, to dare|classical|vaidya|363|धृष्ट = ढीठ, साहसी।|dhṛṣṭa = bold, impudent.
+Dfz.v5|हमला करना, दबा लेना|to attack, to overpower|classical|vaidya|363|अधृष्य = जिस पर कोई हाथ न उठा सके।|adhṛṣya = not to be attacked, unassailable.
+mi.v5|गाड़ना, खड़ा करना, बनाना|to fix in the ground, to set up, to build|vedic|dcs
+pad.v4|गिरना|to fall|vedic|dcs
+pad.v4|जाना, पाना, अपनाना|to go to, to attain, to take to|classical|vaidya|408
+sam-A-ruh.v1.2|चढ़ाना, ऊपर रखना|to make climb, to put up on|classical|dcs
+sam-A-ruh.v1.2|सौंपना, (भार, दोष) डालना|to entrust, to lay (a task, blame) on|classical|dcs
+vi-A-cakz.v2|समझाना, व्याख्या करना|to explain, to comment on|classical|vaidya|262
+vi-A-cakz.v2|सुनाना, बताना|to tell, to relate|classical|dcs
+A-lamb.v1|पकड़ना, थामना|to take hold of, to cling to|classical|vaidya|621
+A-lamb.v1|सहारा लेना, अपनाना|to rely on, to take to|classical|vaidya|621
+A-lamb.v1|लटकना|to hang from|classical|vaidya|621
+A-nam.v1|झुकना, झुकाना, प्रणाम करना|to bend, to bow down|classical|dcs
+anu-nI.v1|मनाना, समझा-बुझाकर राज़ी करना|to win over, to pacify, to coax|classical|vaidya|395
+pfc.v7|मिलाना, जोड़ना, भर देना|to mix, to join, to fill with|vedic|vaidya|451|संपृक्त = मिला हुआ, जुड़ा हुआ।|saṃpṛkta = mixed, joined.
+upa-gE.v1|(किसी के लिए या साथ में) गाना|to sing to, to join in singing|classical|vaidya|250
+sam-jYA.v9|एकमत होना, मेल से रहना|to agree, to live in harmony|vedic|vaidya|293
+sam-jYA.v9|पहचानना, जानना|to recognize, to know|classical|vaidya|293
+yaTAsvam.ind|अपना-अपना, अपने-अपने ढंग से|each his own, each in his own way|classical|vaidya|591
+yaTAsvam.ind|उचित ढंग से, जैसा जिसके लिए ठीक हो|as is right for each, properly|classical|vaidya|591
+anvaham.ind|रोज़, हर दिन|every day, day after day|classical|vaidya|34
+banD.v9.2|बँधवाना, पकड़वाना|to have (someone) bound or caught|classical|dcs
+banD.v9.2|बनवाना (पुल, बाँध)|to have (a bridge, a dam) built|classical|dcs
+banD.v9.2|लपेटना, बाँधना (पारा, औषधि)|to wrap, to fix (mercury, a drug)|technical|dcs
+mfq.v6|कृपा करना, दया करना, सुख देना|to be gracious, to show mercy|vedic|dcs
+prAdus-as.v2|प्रकट होना, सामने आना|to appear, to become visible, to arise|classical|vaidya|84
+upa-sfp.v1|धीरे-धीरे पास जाना, पास आना|to go up to, to approach (softly)|classical|vaidya|794
+vi-lI.v4|पिघलना, घुल जाना|to melt, to dissolve|classical|vaidya|627
+vi-lI.v4|ग़ायब होना, मिट जाना|to vanish, to disappear|classical|vaidya|627
+vi-lI.v4|चिपकना, बैठना, छिपना|to cling to, to settle on, to hide|classical|vaidya|627
+aBi-SaMs.v1|दोष लगाना, बदनाम करना|to accuse, to defame|classical|dcs||अभिशस्त = जिस पर कलंक लगा हो।|abhiśasta = accused, of ill repute.
+aBi-SaMs.v1|(मंत्र) पढ़ना, स्तुति करना|to recite over, to praise|vedic|dcs
+namasy.v10|नमस्कार करना, पूजना|to bow to, to worship|classical|dcs
+nis-hf.v1|बाहर निकालना, हटाना|to take out, to draw out, to remove|classical|vaidya|835
+nis-hf.v1|(शव को) बाहर ले जाना|to carry out (a dead body)|classical|vaidya|835
+pari-ava-Ap.v5|पढ़ना, सीखना, याद करना|to study, to learn thoroughly|technical|dcs||बौद्ध ग्रंथों का शब्द।|A word of the Buddhist texts.
+sam-vye.v1|लपेटना, ओढ़ना, ढकना|to wrap up, to put on, to cover|vedic|dcs||संवीत = ढका हुआ, लिपटा हुआ।|saṃvīta = wrapped, covered.
+vi-fD.v4|वंचित होना, खो बैठना, असफल होना|to be deprived of, to lose, to fail|vedic|dcs||जो खोया, वह तृतीया में।|What is lost is in the instrumental.
+vi-ni-vft.v1|लौटना, वापस आना|to turn back, to return|classical|vaidya|686
+vi-ni-vft.v1|हटना, बंद करना, थम जाना|to desist from, to cease|classical|vaidya|686|जिससे हटे, वह पंचमी में।|What one desists from is in the ablative.
+vi-ucC.v6|(भोर का) उगना, उजाला होना|to dawn, to grow light|vedic|dcs||व्युष्टा रजनी = रात बीतकर सवेरा हो गया।|vyuṣṭā rajanī = the night has turned to dawn.
+vi-vas.v1|परदेस में रहना, रहना, (समय) बिताना|to live away from home, to spend (time)|classical|dcs
+A-kANkz.v1|चाहना, इच्छा करना|to desire, to long for|classical|vaidya|178
+A-kANkz.v1|(अर्थ के लिए) दूसरे शब्द की ज़रूरत होना|to require (another word to be complete)|technical|vaidya|178
+DvaMs.v1|नष्ट होना, ढह जाना, चूर होना|to fall to pieces, to perish|classical|vaidya|364
+ekI-kf.v8|एक करना, मिलाना, इकट्ठा करना|to unite, to combine, to mix into one|classical|dcs
+parA-BU.v1|हारना, नष्ट होना|to be lost, to perish, to be defeated|vedic|dcs
+parA-BU.v1|हराना, नीचा दिखाना|to defeat, to overcome|classical|vaidya|530
+pari-Sri.v1|घेरना, चारों ओर से ढकना|to enclose, to surround, to fence in|vedic|dcs
+stamB.v9.2|रोकना, थाम देना|to stop, to hold back|classical|dcs
+stamB.v9.2|जड़ कर देना, अकड़ा देना|to make stiff, to paralyse|classical|dcs
+A-sic.v6|डालना, उड़ेलना, सींचना|to pour into, to pour on|vedic|dcs
+prati-A-KyA.v2|मना करना, ठुकराना, इनकार करना|to refuse, to reject, to turn away|classical|vaidya|228
+vi-A-vft.v1|अलग होना, भिन्न होना|to separate, to be distinguished|vedic|dcs
+vi-A-vft.v1|लौटना, मुड़ जाना, हट जाना|to turn back, to turn away|classical|vaidya|686
+pra-mI.v4|मरना, नष्ट होना|to die, to perish|vedic|dcs||प्रमीत = मरा हुआ।|pramīta = dead.
+prati-vyaD.v4|(बाण से) बेधना, जवाब में बाण मारना|to pierce, to shoot in return|classical|dcs
+sam-ud-sfj.v6|छोड़ना, त्यागना|to abandon, to give up|classical|dcs
+sam-ud-sfj.v6|फेंकना, चलाना, बाहर निकालना|to let fly, to hurl, to discharge|classical|dcs
+upa-kxp.v1.2|तैयार करना, जुटाना, सजाकर रखना|to prepare, to make ready, to provide|classical|dcs
+ava-ruh.v1.2|उतारना, नीचे लाना|to take down, to make get down|classical|dcs
+ava-ruh.v1.2|रोपना (पुण्य का बीज)|to plant (roots of merit)|technical|dcs||यह अर्थ बौद्ध ग्रंथों में मिलता है।|This sense is found in Buddhist texts.
+car.v1.2|चलाना, घुमाना, भेजना|to make move, to send about|classical|vaidya|267
+car.v1.2|करवाना (व्रत, काम)|to make (someone) perform|classical|vaidya|267
+car.v1.2|(पारे को दूसरी धातु) खिलाना|to feed (mercury with a metal)|technical|dcs
+pari-liK.v6|चारों ओर रेखा खींचना|to draw a line or furrow round|vedic|dcs
+pra-jval.v1.2|जलाना, सुलगाना|to light, to kindle, to set ablaze|classical|vaidya|295
+upa-A-car.v1|सेवा करना, इलाज करना|to attend on, to treat (a patient)|technical|dcs
+vi-dah.v1|जलाना, झुलसाना|to burn, to scorch|classical|dcs
+vi-dah.v1|जलन होना, खट्टा होकर पचना|to burn or turn sour (in digestion)|technical|dcs||'विदग्ध' का एक अर्थ चतुर, रसिक भी है।|vidagdha can also mean clever, cultivated.
+A-GrA.v1|सूँघना|to smell, to sniff|classical|dcs
+A-GrA.v1|(प्यार से सिर) सूँघना, चूमना|to kiss (the head, as a sign of love)|classical|dcs
+Pal.v1|फलना, फल देना, सफल होना|to bear fruit, to succeed|classical|vaidya|497
+Pal.v1|फटना, फूटना|to burst, to split open|classical|vaidya|497
+mArg.v10|ढूँढ़ना, खोजना|to search for, to look for|classical|vaidya|570
+mArg.v10|माँगना|to ask for, to beg|classical|vaidya|570
+sam-ava-i.v2|इकट्ठा होना, मिलना|to come together, to assemble|classical|vaidya|115|समवेत = इकट्ठा; समवेता युयुत्सवः (गीता 1.1)।|samaveta = assembled, as in samavetā yuyutsavaḥ (Gītā 1.1).
+A-dru.v1|दौड़कर आना, की ओर दौड़ना|to run up to, to rush towards|classical|dcs
+Ga.ind|ही, सचमुच (ज़ोर देने के लिए)|indeed, surely (gives emphasis)|vedic|dcs
+sam-ud-yam.v1|उठाना, तानना (हथियार)|to raise, to lift up (a weapon)|classical|dcs||समुद्यत = उठाया हुआ; तैयार, तत्पर।|samudyata = raised; ready, prepared.
+vAs.v10|सुगंधित करना, महकाना|to perfume, to make fragrant|classical|vaidya|656
+A-Cid.v7|छीनना, झपट लेना|to snatch away, to rob|classical|vaidya|280
+A-Cid.v7|काटना, तोड़ना, निकाल लेना|to cut off, to break off, to pull out|classical|vaidya|280
+apa-Uh.v1|दूर करना, हटाना, मिटाना|to remove, to drive away, to cure|classical|vaidya|149
+azwaDA.ind|आठ तरह से, आठ भागों में|in eight ways, in eight parts|classical|vaidya|83
+jIv.v1.2|जिलाना, जान बचाना|to bring to life, to keep alive|classical|dcs
+pra-A-vf.v5|ओढ़ना, पहनना|to put on, to wrap oneself in|classical|vaidya|685
+pra-A-vf.v5|ढकना|to cover, to veil|classical|dcs
+pra-ni-DA.v3|रखना, नीचे रखना, लगाना|to put down, to place, to apply|classical|dcs
+pra-ni-DA.v3|(मन) लगाना, एकाग्र करना|to fix (the mind) on|classical|dcs
+pra-ni-DA.v3|(जासूस) तैनात करना|to send out (spies)|classical|dcs
+ud-paw.v1.2|उखाड़ना, नोचना, निकालना|to pull out, to uproot, to tear out|classical|vaidya|404
+vi-ati-ric.v7|बढ़कर होना, आगे निकल जाना|to exceed, to surpass|classical|vaidya|612
+vi-ati-ric.v7|अलग होना, भिन्न होना|to differ from, to be separate from|classical|dcs||व्यतिरिक्त = के अलावा, से भिन्न।|vyatirikta = other than, besides.
+vi-jYap.v10|निवेदन करना, बताना (बड़े को)|to inform or request (a superior)|classical|dcs
+aBi-ud-i.v2|(सूर्य का) उगना, निकलना|to rise (of the sun)|vedic|dcs
+aBi-ud-i.v2|उन्नति करना, फलना-फूलना|to prosper, to rise in the world|classical|vaidya|115
+anu-banD.v9|साथ लगा रहना, पीछे-पीछे चलना|to follow, to stick to, to go along with|classical|vaidya|500
+anu-banD.v9|बाँधना, जोड़ना|to tie on, to attach|classical|dcs
+kram.v1|क़दम रखना, चलना|to step, to walk|classical|vaidya|213
+mA.v3|नापना|to measure|classical|vaidya|565
+vyaD.v4|बींधना, छेदना|to pierce|classical|vaidya|697
+vyaD.v4|चोट पहुँचाना|to strike, to hurt|classical|vaidya|697
+kliS.v4|कष्ट पाना, दुखी होना|to suffer, to be tormented|classical|vaidya|217
+kzi.v6|रहना, बसना|to dwell, to abide|vedic|dcs
+sajj.v1|चिपकना, लगना, मन लगना|to cling, to be attached to|classical|wiktionary||सज्जते = चिपकता है; सक्त (लगा हुआ) सञ्ज् से बनता है।|sajjate, "clings"; sakta, "attached", is made from sañj.

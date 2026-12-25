@@ -1,0 +1,199 @@
+id: E10
+steps:
+  - kind: explain
+    text:
+      hi: |
+        चित्रकार पहले पुराने चित्रों की नकल करते हैं। लेखक भी। **अनुकरणम्** = अनुकरण, किसी के पीछे चलना; **रीतिः** = लिखने का ढंग। चोरी और अनुकरण में फ़र्क यह है: चोर वाक्य ले जाता है, शिष्य वाक्य की बनावट सीखता है।
+
+        | क्या लें | क्या न लें |
+        |---|---|
+        | वाक्य की लंबाई और क्रम | लेखक के शब्द |
+        | क्रिया कहाँ रखी, क्या छोड़ा | उसकी उपमा |
+        | अंत किस शब्द पर हुआ | उसका अनुभव |
+
+        आनन्दवर्धन का पैमाना सुंदर है: नई रचना पुरानी से वैसे मिले जैसे एक मनुष्य दूसरे मनुष्य से मिलता है, दर्पण की छाया की तरह नहीं।
+
+        **प्रतिभा** = प्रतिभा, और **अभिनवः** = नया। दण्डी कहते हैं कि प्रतिभा कम हो तब भी पढ़ने और मेहनत से वाणी कुछ न कुछ कृपा ज़रूर करती है। आज वही मेहनत है।
+      en: |
+        Painters begin by copying old pictures. So do writers. **अनुकरणम्** = imitation, following after someone; **रीतिः** = a manner of writing. Imitation is not theft: the thief carries off the sentence, the pupil learns how the sentence was built.
+
+        | Take | Leave |
+        |---|---|
+        | the length and order of the sentences | the author's words |
+        | where the verb stands, what was left out | the author's simile |
+        | the word on which it ends | the author's experience |
+
+        Ānandavardhana has a fine measure: let the new work resemble the old as one person resembles another, and not as a reflection in a mirror.
+
+        **प्रतिभा** = talent, and **अभिनवः** = new. Daṇḍin says that even where talent is small, Speech will surely grant some favour to study and effort. That effort is today's work.
+  - kind: explain
+    text:
+      hi: |
+        ### पाँच कदम: अनुवाद करो और मिलाओ
+
+        1. नमूने का एक टुकड़ा लीजिए, तीन-चार वाक्य। हिन्दी में शब्द-शब्द अर्थ लिखिए।
+        2. मूल बंद कर दीजिए। एक दिन रुकिए।
+        3. अपनी हिन्दी से संस्कृत वापस बनाइए।
+        4. मिलाइए। हर फ़र्क पर पूछिए: मेरा रूप गलत था, कमज़ोर था, या बस अलग?
+        5. अब उसी ढाँचे में अपनी बात।
+
+        तीसरा कदम सबसे कठिन है और सबसे ज़्यादा सिखाता है।
+
+        ### गद्य से शुरू कीजिए
+
+        **गद्यम्** = गद्य। एक पुरानी कहावत वामन ने उद्धृत की है: **गद्यं कवीनां निकषं वदन्ति** = गद्य को कवियों की कसौटी कहते हैं। (**कविः** = कवि, **निकषः** = कसौटी) छन्द भूल छिपा लेता है; गद्य नहीं।
+
+        किसके पीछे चलें? सादे कथन के लिए हितोपदेश। विचार के लिए महाभारत की छोटी सूक्तियाँ। घने गद्य के लिए बाण, पर उनके छोटे वाक्यों से शुरू कीजिए। एक समय में एक ही आचार्य।
+      en: |
+        ### Five steps: translate and compare
+
+        1. Take a piece of the model, three or four sentences. Write out its meaning word by word in Hindi or English.
+        2. Close the original. Wait a day.
+        3. From your own version make the Sanskrit again.
+        4. Compare. At each difference ask: was mine wrong, or weak, or only different?
+        5. Now say something of your own in the same frame.
+
+        The third step is the hardest, and it teaches the most.
+
+        ### Begin with prose
+
+        **गद्यम्** = prose. Vāmana quotes an old saying: **गद्यं कवीनां निकषं वदन्ति** = Prose, they say, is the touchstone of poets. (**कविः** = poet, **निकषः** = touchstone) Metre can hide a weakness; prose cannot.
+
+        Whom should you follow? For plain telling, the Hitopadeśa. For thought, the short sayings of the Mahābhārata. For dense prose, Bāṇa, but begin with his short sentences. One master at a time.
+  - kind: read
+    text:
+      hi: |
+        रामायण। पिता नहीं रहे; राम भरत को सँभाल रहे हैं। (**क्षयः** = घटना, नाश, **निचयः** = जमा किया हुआ ढेर, **पतनम्** = गिरना, **समुच्छ्रयः** = ऊँचाई, **संयोगः** = मिलना, **विप्रयोगः** = बिछड़ना, **जीवितम्** = जीवन, **मरणम्** = मरना; **अन्तः** = अंत; समास के अंत में “जिसका अंत … है”)
+
+        एक ही साँचा चार बार: “X का अंत Y है”। हर बार जोड़ी उलटी है: ढेर और घटना, ऊँचाई और गिरना। पहले तीन बहुवचन हैं, चौथा एकवचन, और **च** के साथ: तब हम समझते हैं कि बाकी तीन इसी की तैयारी थे।
+      en: |
+        The Rāmāyaṇa. Their father is dead; Rāma is steadying Bharata. (**क्षयः** = dwindling, loss, **निचयः** = a gathered store, **पतनम्** = falling, **समुच्छ्रयः** = height, **संयोगः** = meeting, **विप्रयोगः** = parting, **जीवितम्** = life, **मरणम्** = dying, death; **अन्तः** = end; last in a compound it means “having … for its end”)
+
+        One frame four times: “X has Y for its end”. Each time the pair are opposites: store and loss, height and fall. The first three are plural, the fourth singular and with **च**: then we see that the other three were there to prepare it.
+    example:
+      text: "सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः। संयोगा विप्रयोगान्ता मरणान्तं च जीवितम्॥"
+      meaning: {hi: "सब संचय का अंत क्षय है, सब ऊँचाइयों का अंत गिरना। मिलने का अंत बिछड़ना है, और जीवन का अंत मरण।", en: "All stores end in loss, all heights in falling. Meetings end in parting, and life ends in death."}
+      source: {id: dcs, where: "Rāmāyaṇa 2.98.16"}
+  - kind: exercise
+    exercise:
+      id: E10-1
+      kind: match
+      prompt: {hi: "राम के साँचे में जोड़ी बैठाइए: किसका अंत क्या? (**निशा** = रात, **पश्चात्तापः** = पछतावा)", en: "Find the partner in Rāma's frame: what ends in what? (**निशा** = night, **पश्चात्तापः** = regret)"}
+      options: ["**दिनं**|**निशान्तम्**", "**क्रोधः**|**पश्चात्तापान्तः**", "**यात्रा**|**गृहान्ता**", "**प्रश्नाः**|**मौनान्ताः**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "लिंग और वचन देखिए: अंत का शब्द पहले शब्द के पीछे चलता है।", en: "Look at gender and number: the ending follows the first word."}]
+      explain: {hi: "**-अन्त** वाला समास विशेषण है, इसलिए **निशान्तम्**, **गृहान्ता**, **मौनान्ताः**।", en: "The compound in **-अन्त** is an adjective, and so **निशान्तम्**, **गृहान्ता**, **मौनान्ताः**."}
+      skills: [style.imitation, compound.bahuvrihi]
+  - kind: exercise
+    exercise:
+      id: E10-2
+      kind: choose
+      prompt: {hi: "नमूना: **यथा फलानां पक्वानां न अन्यत्र पतनात् भयम्।** (पके फलों को गिरने के सिवा कोई भय नहीं।) किसने ढाँचा लिया, शब्द नहीं? (**पक्वः** = पका, **अन्यत्र** = सिवा, **पान्थः** = राही, **वृद्धत्वम्** = बुढ़ापा)", en: "The model: **यथा फलानां पक्वानां न अन्यत्र पतनात् भयम्।** (Ripe fruits have no fear but of falling.) Which one took the frame and not the words? (**पक्वः** = ripe, **अन्यत्र** = except, **पान्थः** = traveller, **वृद्धत्वम्** = old age)"}
+      options: ["**यथा पक्वानां फलानां पतनात् एव भयम्।**", "**यथा पान्थानां श्रान्तानां न अन्यत्र गृहात् सुखम्।**", "**वृद्धत्वे मरणात् भयं भवति।**"]
+      answers: ["1"]
+      hints: [{hi: "एक में वही फल हैं; एक में ढाँचा ही गायब है।", en: "In one the fruits are the same; in one the frame is gone."}]
+      skills: [style.imitation]
+  - kind: exercise
+    exercise:
+      id: E10-3
+      kind: type_form
+      prompt: {hi: "राम के साँचे में: “जिसका अंत आनंद है”, **श्रमः** के साथ। (**आनन्दः** = आनंद)", en: "In Rāma's frame: “having joy for its end”, with **श्रमः**. (**आनन्दः** = joy)"}
+      show: "श्रमः + आनन्द + अन्त"
+      answers: ["आनन्दान्तः", "श्रमः आनन्दान्तः"]
+      hints: [{hi: "अ + अ मिलकर लंबा आ। लिंग श्रम का।", en: "a + a makes a long ā. The gender is that of the effort."}]
+      skills: [style.imitation, compound.bahuvrihi]
+  - kind: exercise
+    exercise:
+      id: E10-4
+      kind: fill
+      prompt: {hi: "मूल बंद करके भरिए: और जीवन का अंत मरण है।", en: "Fill it with the original closed: and life has death for its end."}
+      show: "___ च जीवितम्"
+      answers: ["मरणान्तम्"]
+      hints: [{hi: "जीवितम् नपुंसक है।", en: "The word for life is neuter."}]
+      skills: [style.imitation, agree.adj]
+  - kind: exercise
+    exercise:
+      id: E10-5
+      kind: fill
+      prompt: {hi: "वामन की उद्धृत कहावत: गद्य को कवियों की कसौटी कहते हैं।", en: "The saying Vāmana quotes: Prose, they say, is the touchstone of poets."}
+      show: "___ कवीनां निकषं वदन्ति।"
+      answers: ["गद्यम्"]
+      hints: [{hi: "छन्द के बिना लिखा हुआ।", en: "What is written without metre."}]
+      skills: ["word:gadya.n", style.imitation]
+  - kind: exercise
+    exercise:
+      id: E10-6
+      kind: fix
+      prompt: {hi: "ढाँचा सही है, पर एक शब्द अपने साथी का लिंग भूल गया। सुधारिए: रात का अंत सवेरा है। (**रात्रिः** स्त्री., **प्रभातम्** = सवेरा)", en: "The frame is right, but one word has forgotten its partner's gender. Repair: Night ends in dawn. (**रात्रिः** f., **प्रभातम्** = dawn)"}
+      show: "रात्रिः प्रभातान्तः।"
+      answers: ["रात्रिः प्रभातान्ता [अस्ति]"]
+      hints: [{hi: "यह विशेषण है, और रात स्त्रीलिंग।", en: "It is an adjective, and night is feminine."}]
+      skills: [style.imitation, agree.adj]
+  - kind: exercise
+    exercise:
+      id: E10-7
+      kind: fix
+      prompt: {hi: "शिष्य ने ढाँचा आधा लिया: **यथा** का जवाब नहीं आया। सुधारिए: जैसे बादल के बिना बारिश नहीं, वैसे ही मेहनत के बिना विद्या नहीं। (**मेघः** = बादल)", en: "The pupil took only half the frame: nothing answers **यथा**. Repair: As there is no rain without clouds, so there is no learning without effort. (**मेघः** = cloud)"}
+      show: "यथा मेघं विना न वृष्टिः, श्रमं विना न विद्या।"
+      answers: ["यथा (मेघं/मेघेन/मेघात्)_विना न_वृष्टिः (तथा/एवं) (श्रमं/श्रमेण/श्रमात्)_विना न_विद्या"]
+      hints: [{hi: "दूसरे टुकड़े के सिर पर एक शब्द चाहिए।", en: "One word is wanted at the head of the second part."}]
+      skills: [style.imitation, syntax.pairs]
+  - kind: exercise
+    exercise:
+      id: E10-8
+      kind: order
+      prompt: {hi: "तीसरा कदम: मूल देखे बिना राम की पहली पंक्ति बनाइए।", en: "The third step: build Rāma's first line without looking at the original."}
+      options: ["समुच्छ्रयाः", "सर्वे", "पतनान्ताः", "निचयाः", "क्षयान्ताः"]
+      answers: ["सर्वे क्षयान्ताः_निचयाः पतनान्ताः_समुच्छ्रयाः", "सर्वे निचयाः_क्षयान्ताः समुच्छ्रयाः_पतनान्ताः"]
+      hints: [{hi: "दो जोड़े; हर जोड़े में अपना उलटा खोजिए।", en: "Two pairs; in each find the thing and its opposite."}]
+      skills: [style.imitation]
+  - kind: exercise
+    exercise:
+      id: E10-9
+      kind: from_sanskrit
+      prompt: {hi: "पहला कदम: शब्द-शब्द अर्थ लिखिए। (**क्षमान्तः** = जिसका अंत क्षमा है, **कलहः** = झगड़ा)", en: "The first step: write the meaning word by word. (**क्षमान्तः** = having forgiveness for its end, **कलहः** = quarrel)"}
+      show: "अस्माकं गृहे सर्वे कलहाः क्षमान्ताः, सर्वाणि दिनानि गीतान्तानि।"
+      answers: ["hi:हमारे घर में सब झगड़ों का अंत क्षमा है, सब दिनों का अंत गीत।", "hi:हमारे घर में सारे झगड़े क्षमा पर खत्म होते हैं, सारे दिन गीत पर।", "en:In our house all quarrels end in forgiveness, all days in song.", "en:In our home every quarrel has forgiveness for its end, and every day a song."]
+      hints: [{hi: "साँचा राम का है, घर किसी और का।", en: "The frame is Rāma's, the house someone else's."}]
+      skills: [style.imitation, compound.bahuvrihi]
+  - kind: exercise
+    exercise:
+      id: E10-10
+      kind: to_sanskrit
+      prompt: {hi: "राम के साँचे में: सब नदियों का अंत समुद्र है। (**सागरः** के साथ समास)", en: "In Rāma's frame: All rivers end in the sea. (a compound with **सागरः**)"}
+      answers: ["सर्वाः_नद्यः सागरान्ताः [सन्ति]"]
+      hints: [{hi: "नदियाँ स्त्रीलिंग बहुवचन हैं; तीनों शब्द उन्हीं के।", en: "Rivers are feminine plural; all three words follow them."}]
+      skills: [style.imitation, compound.bahuvrihi, agree.adj]
+  - kind: exercise
+    exercise:
+      id: E10-11
+      kind: to_sanskrit
+      prompt: {hi: "नमूना: **यथा … न अन्यत्र … भयम्**। लिखिए: जैसे दीये को हवा के सिवा कोई भय नहीं। (**पवनः** = हवा)", en: "The model: **यथा … न अन्यत्र … भयम्**. Write: As a lamp has no fear except of the wind. (**पवनः** = wind)"}
+      answers: ["यथा दीपस्य न_अन्यत्र_(पवनात्/वायोः) भयम् [अस्ति]"]
+      hints: [{hi: "दीये को: षष्ठी। **अन्यत्र** के साथ पंचमी।", en: "The lamp's fear: genitive. With **अन्यत्र** the ablative."}]
+      skills: [style.imitation, case.5.s]
+  - kind: write
+    text:
+      hi: |
+        अपना एक आचार्य चुनिए, इन पाठों के नमूनों में से। उसका तीन-चार वाक्यों का टुकड़ा लीजिए और पाँचों कदम चलिए। दूसरे कदम का एक दिन मत छोड़िए।
+
+        यहाँ पाँचवाँ कदम लिखिए: उसी ढाँचे में आपका अपना **अभिनवः** विषय, जिसके बारे में वह आचार्य जान ही नहीं सकता था: आपकी गली, आपका काम, आपकी बेटी।
+
+        फिर जाँचिए:
+        - मूल से कितने शब्द आ गए? तीन से ज़्यादा हों तो बदलिए।
+        - वाक्यों की लंबाई और क्रम मिलते हैं?
+        - आचार्य का नाम और स्थान नीचे लिखा, D20 की तरह?
+      en: |
+        Choose a master from the models of these lessons. Take a piece of three or four sentences and go through all five steps. Do not skip the day of waiting in the second.
+
+        Here write the fifth step: in the same frame, an **अभिनवः** subject of your own that the master could never have known: your lane, your work, your daughter.
+
+        Then check:
+        - How many words came over from the original? If more than three, change them.
+        - Do the length and order of the sentences match?
+        - Did you write the master's name and the place below, as in D20?
+    exercise:
+      id: E10-12
+      kind: free_write
+      prompt: {hi: "एक आचार्य का ढाँचा, आपका विषय: तीन-चार वाक्य।", en: "One master's frame, your own subject: three or four sentences."}
+      skills: [style.imitation]

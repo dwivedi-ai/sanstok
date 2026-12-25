@@ -1,0 +1,243 @@
+id: E14
+steps:
+  - kind: explain
+    text:
+      hi: |
+        श्लोक आपका घर है। आज पड़ोस देखते हैं। छन्द दो घरानों के हैं:
+
+        - **वृत्तम्** = यहाँ, अक्षर गिनकर बना छन्द। हर अक्षर का वज़न तय।
+        - **जातिः** = यहाँ, मात्राएँ गिनकर बना छन्द। अक्षर कम-ज़्यादा हो सकते हैं।
+
+        **गणः** = यहाँ, तीन अक्षरों की टोली, जिससे क्रम छोटा लिखा जाता है: य (ल ग ग), र (ग ल ग), त (ग ग ल), भ (ग ल ल), ज (ल ग ल), स (ल ल ग), म (ग ग ग), न (ल ल ल)।
+
+        | छन्द | अक्षर | एक चरण का क्रम |
+        |---|---|---|
+        | **इन्द्रवज्रा** | 11 | ग ग ल ग ग ल ल ग ल ग ग |
+        | **उपेन्द्रवज्रा** | 11 | ल ग ल ग ग ल ल ग ल ग ग |
+        | **वसन्ततिलका** | 14 | ग ग ल ग ल ल ल ग ल ल ग ल ग ग |
+        | **मन्दाक्रान्ता** | 17 | ग ग ग ग, ल ल ल ल ल ग, ग ल ग ग ल ग ग |
+
+        पहले दो में फ़र्क केवल पहले अक्षर का है। दोनों के चरण मिला दें तो **उपजातिः**: यानी पहला अक्षर आपकी मर्ज़ी। श्लोक के बाद सीखने के लिए यही सबसे अच्छा है। मन्दाक्रान्ता में अल्पविराम यति दिखाते हैं; वहाँ शब्द पूरा होना चाहिए।
+      en: |
+        The śloka is your home. Today we look at the neighbours. Metres are of two families:
+
+        - **वृत्तम्** = here, a metre made by counting syllables. The weight of each syllable is fixed.
+        - **जातिः** = here, a metre made by counting mātrās. The number of syllables may vary.
+
+        **गणः** = here, a group of three syllables, a short way to write a pattern: ya (L H H), ra (H L H), ta (H H L), bha (H L L), ja (L H L), sa (L L H), ma (H H H), na (L L L).
+
+        | Metre | Syllables | Pattern of one quarter |
+        |---|---|---|
+        | **इन्द्रवज्रा** | 11 | H H L H H L L H L H H |
+        | **उपेन्द्रवज्रा** | 11 | L H L H H L L H L H H |
+        | **वसन्ततिलका** | 14 | H H L H L L L H L L H L H H |
+        | **मन्दाक्रान्ता** | 17 | H H H H, L L L L L H, H L H H L H H |
+
+        The first two differ only in the first syllable. Mix quarters of both and you have the **उपजातिः**: the first syllable is yours to choose. After the śloka this is the best one to learn. In the mandākrāntā the commas show the yati; a word should end there.
+  - kind: explain
+    text:
+      hi: |
+        ### किस बात के लिए कौन-सा छन्द?
+
+        क्षेमेन्द्र ने इस पर एक छोटी पुस्तक लिखी, **सुवृत्ततिलकम्**। उनकी राय:
+
+        | विषय | छन्द |
+        |---|---|
+        | कथा का सार, शांत उपदेश | **अनुष्टुप्** |
+        | रूप और वसंत का वर्णन | **उपजातिः** |
+        | वीरता और क्रोध साथ-साथ | **वसन्ततिलका** |
+        | बरसात, परदेस, दुख | **मन्दाक्रान्ता** |
+
+        वे यह भी कहते हैं कि यह रास्ता है, कानून नहीं।
+
+        ### आर्या: मात्राओं वाला छन्द
+
+        **आर्या** = आर्या छन्द: चार चरण, 12, 18, 12 और 15 मात्राएँ। उसकी परिभाषा उसी में है (श्रुतबोध 4):
+
+        **यस्याः पादे प्रथमे द्वादश मात्रास्तथा तृतीयेऽपि। अष्टादश द्वितीये चतुर्थके पञ्चदश सार्या॥**
+
+        जिसके पहले चरण में बारह मात्राएँ, वैसे ही तीसरे में; दूसरे में अठारह, चौथे में पंद्रह: वह आर्या है। दोनों आधे पहले आधे जैसे हों (30 और 30), तो **गीतिः** = गीति छन्द; आम अर्थ “गीत”।
+
+        आर्या पढ़ना सीखिए; लिखना बाद में। उसमें चार-चार मात्राओं की टोलियाँ भी देखनी पड़ती हैं।
+      en: |
+        ### Which metre for which matter?
+
+        Kṣemendra wrote a small book on this, the **सुवृत्ततिलकम्**. His opinion:
+
+        | Matter | Metre |
+        |---|---|
+        | the gist of a story, calm counsel | **अनुष्टुप्** |
+        | describing beauty and spring | **उपजातिः** |
+        | courage and anger together | **वसन्ततिलका** |
+        | the rains, absence from home, distress | **मन्दाक्रान्ता** |
+
+        He also says that this is a road and not a law.
+
+        ### Āryā: a metre of mātrās
+
+        **आर्या** = the āryā metre: four quarters of 12, 18, 12 and 15 mātrās. Its definition is given in the metre itself (Śrutabodha 4):
+
+        **यस्याः पादे प्रथमे द्वादश मात्रास्तथा तृतीयेऽपि। अष्टादश द्वितीये चतुर्थके पञ्चदश सार्या॥**
+
+        In whose first quarter there are twelve mātrās, and likewise in the third; in the second eighteen, in the fourth fifteen: that is the āryā. If both halves are like its first half (30 and 30), it is the **गीतिः** = the gīti metre; the common sense is “song”.
+
+        Learn to read the āryā; writing it can come later. In it one must also watch the groups of four mātrās.
+  - kind: read
+    text:
+      hi: |
+        **वसन्ततिलका** हितोपदेश से। हर चरण में 14 अक्षर। (**उद्योगी** = मेहनती, **पुरुषसिंहः** = शेर जैसा पुरुष, **उपैति** = पास आती है, **लक्ष्मीः** = समृद्धि, **दैवम्** = भाग्य, **देयम्** = देने का, **कापुरुषः** = कायर)
+
+        बीच में तीन लघु एक साथ दौड़ते हैं, फिर पंक्ति सँभल जाती है। चाल में ही मेहनत है। अर्थ का आईना भी देखिए: **पुरुषसिंहः** के सामने **कापुरुषः**।
+      en: |
+        A **वसन्ततिलका** from the Hitopadeśa. Each quarter has 14 syllables. (**उद्योगी** = striving, **पुरुषसिंहः** = a lion of a man, **उपैति** = comes to, **लक्ष्मीः** = good fortune, **दैवम्** = fate, **देयम्** = to be given, **कापुरुषः** = coward)
+
+        In the middle three light syllables run together, and then the line steadies itself. The effort is in the gait. See also how the meaning is mirrored: **पुरुषसिंहः** faces **कापुरुषः**.
+    example:
+      text: "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीर्दैवेन देयमिति कापुरुषा वदन्ति।"
+      meaning: {hi: "लक्ष्मी मेहनत करने वाले सिंह जैसे पुरुष के पास आती है; “भाग्य देगा”, ऐसा कायर कहते हैं।", en: "Fortune comes to the one who strives, a lion among men; “fate must give it”, say the cowards."}
+      source: {id: dcs, where: "Hitopadeśa 0.33 (first half)"}
+  - kind: read
+    text:
+      hi: |
+        और अब क्षेमेन्द्र की वह सलाह जो आज के लिए सबसे काम की है। (**प्रगल्भता** = भरोसे से कर पाना, **विशेषेण** = खास तौर पर, **स्वसंदर्भः** = अपनी रचना, **प्रदर्शयेत्** = दिखाए)
+
+        सत्रह अक्षरों का मोह मत कीजिए। एक छन्द को दोस्त बनाइए।
+      en: |
+        And now the counsel of Kṣemendra that is most useful for today. (**प्रगल्भता** = being able to do it with assurance, **विशेषेण** = especially, **स्वसंदर्भः** = one's own composition, **प्रदर्शयेत्** = one should show)
+
+        Do not be dazzled by seventeen syllables. Make friends with one metre.
+    example:
+      text: "वृत्ते यस्य भवेद्यस्मिन्नभ्यासेन प्रगल्भता। स तेनैव विशेषेण स्वसंदर्भं प्रदर्शयेत्॥"
+      meaning: {hi: "जिस छन्द में जिसका अभ्यास से हाथ सध गया हो, वह खास तौर पर उसी में अपनी रचना दिखाए।", en: "In whatever metre someone has won assurance by practice, in that one above all let them show their work."}
+      source: {id: suvrttatilaka, where: "3.27"}
+  - kind: exercise
+    exercise:
+      id: E14-1
+      kind: match
+      prompt: {hi: "क्षेमेन्द्र के अनुसार विषय को छन्द से जोड़िए।", en: "Match each matter with its metre, after Kṣemendra."}
+      options: ["दादी की सीख · grandmother's advice|**अनुष्टुप्**", "वसंत का बगीचा · a garden in spring|**उपजातिः**", "युद्ध में ललकार · a challenge in battle|**वसन्ततिलका**", "परदेस में बरसात · the rains far from home|**मन्दाक्रान्ता**"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "मेघदूत परदेस में बैठे एक प्रेमी का काव्य है; वह किस छन्द में है?", en: "The Meghadūta is the poem of a lover far from home; what metre is it in?"}]
+      skills: [metre.others]
+  - kind: exercise
+    exercise:
+      id: E14-2
+      kind: choose
+      prompt: {hi: "कौन-सा चरण **उपेन्द्रवज्रा** है? (**प्रकाशः** = चमकीला, **प्रशान्तः** = शांत, **स्वरः** = आवाज़)", en: "Which quarter is an **उपेन्द्रवज्रा**? (**प्रकाशः** = bright, **प्रशान्तः** = calm, **स्वरः** = voice)"}
+      options: ["**माता गृहे दीप इव प्रकाशा**", "**पिता वने वृक्ष इव प्रशान्तः**", "**मातुः स्वरः शान्तः**"]
+      answers: ["1"]
+      hints: [{hi: "ग्यारह अक्षर, और पहला लघु।", en: "Eleven syllables, and the first is light."}]
+      skills: [metre.others, metre.weight]
+  - kind: exercise
+    exercise:
+      id: E14-3
+      kind: type_form
+      prompt: {hi: "जो छन्द मात्राएँ गिनकर बनता है, उसका घराना संस्कृत में?", en: "What is the family of a metre made by counting mātrās, in Sanskrit?"}
+      show: "आर्या: वृत्तम् / जातिः ?"
+      answers: ["जातिः"]
+      hints: [{hi: "दूसरे में हर अक्षर का वज़न तय होता है।", en: "In the other one the weight of every syllable is fixed."}]
+      skills: [metre.others, "word:jAti.n"]
+  - kind: exercise
+    exercise:
+      id: E14-4
+      kind: fill
+      prompt: {hi: "**इन्द्रवज्रा** पूरा कीजिए, तीन अक्षर: माँ घर में दीये जैसी चमकती हुई। **प्रकाशः** का स्त्रीलिंग।", en: "Complete the **इन्द्रवज्रा** with three syllables: Mother in the house, bright as a lamp. The feminine of **प्रकाशः**."}
+      show: "माता गृहे दीप इव ___"
+      answers: ["प्रकाशा"]
+      hints: [{hi: "उसका पहला संयुक्त अक्षर “व” को भारी कर देगा।", en: "The conjunct at its beginning will make “व” heavy."}]
+      skills: [metre.others, agree.adj]
+  - kind: exercise
+    exercise:
+      id: E14-5
+      kind: choose
+      prompt: {hi: "मेघदूत का पहला चरण (17 अक्षर)। यति कहाँ-कहाँ पड़ती है?", en: "The first quarter of the Meghadūta (17 syllables). Where do the pauses fall?"}
+      options: ["“कश्चित्कान्ता / विरहगुरुणा / स्वाधिकारात्प्रमत्तः”", "“कश्चित् / कान्ताविरहगुरुणा / स्वाधिकारात्प्रमत्तः”", "“कश्चित्कान्ताविरह / गुरुणा स्वाधि / कारात्प्रमत्तः”"]
+      answers: ["0"]
+      hints: [{hi: "चार, फिर छह, फिर सात अक्षर।", en: "Four syllables, then six, then seven."}]
+      explain: {hi: "यहाँ यति एक समास के बीच में है, पर उसके दो शब्दों की संधि पर। शब्द नहीं कटता।", en: "Here the pause stands inside a compound, but where two of its words meet. No word is cut."}
+      source: {id: dcs, where: "Meghadūta 1"}
+      skills: [metre.others, "word:yati.n"]
+  - kind: exercise
+    exercise:
+      id: E14-6
+      kind: type_form
+      prompt: {hi: "मात्राएँ गिनिए: “यस्याः पादे प्रथमे”। संख्या संस्कृत में।", en: "Count the mātrās: “यस्याः पादे प्रथमे”. Give the number in Sanskrit."}
+      show: "यस्याः पादे प्रथमे"
+      answers: ["द्वादश"]
+      hints: [{hi: "पाँच गुरु और दो लघु।", en: "Five heavy and two light."}]
+      explain: {hi: "2 × 5 + 2 = 12: परिभाषा अपनी बात खुद निभाती है।", en: "2 × 5 + 2 = 12: the definition keeps its own word."}
+      skills: [metre.others, "word:mAtrA.n"]
+  - kind: exercise
+    exercise:
+      id: E14-7
+      kind: fix
+      prompt: {hi: "तीसरा अक्षर भारी हो गया। शब्द वही, क्रम बदलिए, **इन्द्रवज्रा** लौटाइए: माँ घर में दीये जैसी चमकती हुई।", en: "The third syllable has become heavy. Keep the words, change the order, and bring back the **इन्द्रवज्रा**: Mother in the house, bright as a lamp."}
+      show: "गृहे माता दीप इव प्रकाशा।"
+      answers: ["माता_गृहे_दीप_इव_प्रकाशा"]
+      hints: [{hi: "शुरू ग ग ल ग से होना चाहिए।", en: "It should begin H H L H."}]
+      skills: [metre.others, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E14-8
+      kind: fix
+      prompt: {hi: "एक जोड़ छूट गया, इसलिए छन्द लँगड़ा गया। सुधारिए: पिता वन के पेड़ जैसे शांत।", en: "A join was missed, and so the metre limps. Repair: Father, calm as a tree in the forest."}
+      show: "पिता वने वृक्षः इव प्रशान्तः।"
+      answers: ["पिता वने वृक्ष_इव प्रशान्तः"]
+      hints: [{hi: "अ के बाद विसर्ग, आगे इ: विसर्ग का क्या होता है?", en: "Visarga after a, with i to follow: what happens to it?"}]
+      skills: [sandhi.write.visarga, metre.others]
+  - kind: exercise
+    exercise:
+      id: E14-9
+      kind: order
+      prompt: {hi: "हितोपदेश का चरण कान से बनाइए (14 अक्षर): समृद्धि मेहनती, शेर जैसे पुरुष के पास आती है।", en: "Build the line of the Hitopadeśa by ear (14 syllables): Fortune comes to the one who strives, a lion among men."}
+      options: ["उपैति", "पुरुषसिंहम्", "लक्ष्मीः", "उद्योगिनं"]
+      answers: ["उद्योगिनं_पुरुषसिंहम्_उपैति_लक्ष्मीः"]
+      hints: [{hi: "ग ग ल ग से शुरू, कर्ता सबसे अंत में।", en: "It begins H H L H, and the subject comes last."}]
+      skills: [metre.others, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E14-10
+      kind: from_sanskrit
+      prompt: {hi: "दो चरण, इसी पाठ के लिए रचे हुए। अर्थ लिखिए। (**प्रकाशा** = चमकती हुई, **प्रशान्तः** = शांत)", en: "Two quarters made for this lesson. Write the meaning. (**प्रकाशा** = bright, **प्रशान्तः** = calm)"}
+      show: "माता गृहे दीप इव प्रकाशा पिता वने वृक्ष इव प्रशान्तः।"
+      answers: ["hi:माँ घर में दीये जैसी उजली, पिता वन में पेड़ जैसे शांत।", "hi:माता घर में दीपक की तरह चमकती है, पिता वन में वृक्ष की तरह शांत हैं।", "en:Mother in the house is bright as a lamp, father in the forest calm as a tree.", "en:Mother shines at home like a lamp; father is calm like a tree in the wood."]
+      hints: [{hi: "क्रिया नहीं है; “है” आप समझ लीजिए।", en: "There is no verb; supply “is” yourself."}]
+      skills: [metre.others, figure.simile]
+  - kind: exercise
+    exercise:
+      id: E14-11
+      kind: to_sanskrit
+      prompt: {hi: "एक **इन्द्रवज्रा** चरण: रास्ते में मित्र मुझे छाते जैसा प्यारा है। शब्द इसी क्रम में: मित्र, रास्ते में, छाता, जैसा, प्यारा, मुझे (**मे**)। (**छत्रम्** = छाता)", en: "One quarter of **इन्द्रवज्रा**: On the road a friend is dear to me as a sunshade. The words in this order: friend, on the road, sunshade, like, dear, to me (**मे**). (**छत्रम्** = sunshade, umbrella)"}
+      answers: ["मित्रं_पथि_(छत्रम्/च्छत्रम्)_इव_प्रियं_मे"]
+      hints: [{hi: "**पन्थाः** की सप्तमी एकवचन दो अक्षर की है।", en: "The locative singular of **पन्थाः** has two syllables."}]
+      explain: {hi: "जुड़कर: **मित्रं पथि च्छत्रमिव प्रियं मे**। छोटे स्वर के बाद छ से पहले च् आ जाता है, और “थि” भारी हो जाता है।", en: "Joined: **मित्रं पथि च्छत्रमिव प्रियं मे**. After a short vowel a c comes in before ch, and “थि” becomes heavy."}
+      skills: [metre.others, stem.irregular, figure.simile]
+  - kind: write
+    text:
+      hi: |
+        दो रास्ते हैं, एक चुनिए:
+
+        1. E13 वाला अपना श्लोक दोबारा उठाइए और उसका भाई लिखिए: उसी विषय पर दूसरा श्लोक, बेहतर अंत के साथ।
+
+        2. **उपजातिः** के दो चरण बनाइए। पहले एक चरण किसी सच्ची तुलना से: “… … इव …”। फिर उसके सामने दूसरा, उसी साँचे में।
+
+        फिर जाँचिए:
+        - हर चरण का पूरा क्रम ल-ग में लिखा और ऊपर की तालिका से मिलाया?
+        - यति पर शब्द कटा तो नहीं?
+        - विषय और छन्द की चाल एक ही दिशा में हैं?
+      en: |
+        There are two ways; choose one:
+
+        1. Take up your śloka from E13 again and write its brother: a second śloka on the same matter, with a better ending.
+
+        2. Make two quarters of **उपजातिः**. First one with a true comparison: “… … इव …”. Then a second to face it, in the same frame.
+
+        Then check:
+        - Did you write out the whole pattern in L and H, and compare it with the table above?
+        - Is a word cut at the pause?
+        - Do the matter and the gait of the metre go the same way?
+    exercise:
+      id: E14-12
+      kind: free_write
+      prompt: {hi: "एक दूसरा श्लोक, या उपजाति के दो चरण।", en: "A second śloka, or two quarters of upajāti."}
+      skills: [metre.others, write.verse]

@@ -1,0 +1,175 @@
+# What the drills are made of: words that go together, so that a made sentence makes sense.
+# Grammar is not decided here. Forms come from the form engine and cases from the rule library; tests hold every frame
+# below against the library. Words are words of the course (syllabus.yaml).
+
+# noun: Hindi | Hindi gender | English one, many (one only = not counted) | groups
+# Four Hindi forms are given where the rule in saying.py does not make them: one, one before को, many, many before को.
+nouns:
+  bAlaka.n:     लड़का | m | boy, boys | person young eater
+  bAlikA.n:     लड़की | f | girl, girls | person young eater
+  CAtra.n:      छात्र | m | student, students | person young reader
+  CAtrA.n:      छात्रा | f | girl student, girl students | person young reader
+  Sikzaka.n:    शिक्षक | m | teacher, teachers | person honoured reader
+  SikzikA.n:    शिक्षिका | f | woman teacher, woman teachers | person honoured reader
+  leKaka.n:     लेखक | m | writer, writers | person reader author
+  nara.n:       आदमी | m | man, men | person eater
+  mahilA.n:     महिला | f | woman, women | person eater
+  kfzaka.n:     किसान | m | farmer, farmers | person eater
+  sEnika.n:     सैनिक | m | soldier, soldiers | person eater fighter
+  Sizya.n:      शिष्य | m | disciple, disciples | person young reader
+  janaka.n:     पिता पिता पिता पिताओं | m | father, fathers | person honoured parent
+  putra.n:      बेटा | m | son, sons | person young eater
+  kanyA.n:      बेटी | f | daughter, daughters | person young eater
+  guru.n:       गुरु गुरु गुरु गुरुओं | m | guru, gurus | person honoured reader
+  kavi.n:       कवि कवि कवि कवियों | m | poet, poets | person author reader
+  muni.n:       मुनि मुनि मुनि मुनियों | m | sage, sages | person honoured
+  atiTi.n:      मेहमान | m | guest, guests | person eater
+  SiSu.n:       शिशु शिशु शिशु शिशुओं | m | small child, small children | person
+  BaginI.n:     बहन | f | sister, sisters | person eater
+  jananI.n:     माँ माँ माँएँ माँओं | f | mother, mothers | person honoured parent
+  nArI.n:       औरत | f | woman, women | person
+  mAtf.n:       माता | f | mother, mothers | person honoured parent
+  pitf.n:       पिता पिता पिता पिताओं | m | father, fathers | person honoured parent
+  BrAtf.n:      भाई भाई भाई भाइयों | m | brother, brothers | person eater
+  duhitf.n:     बेटी | f | daughter, daughters | person young eater
+  rAjan.n:      राजा राजा राजा राजाओं | m | king, kings | person honoured fighter
+  mantrin.n:    मंत्री मंत्री मंत्री मंत्रियों | m | minister, ministers | person
+  vidyArTin.n:  विद्यार्थी विद्यार्थी विद्यार्थी विद्यार्थियों | m | student, students | person young reader
+  yogin.n:      योगी योगी योगी योगियों | m | yogi, yogis | person honoured
+  suhfd.n:      मित्र | m | friend, friends | person
+  deva.n:       देवता देवता देवता देवताओं | m | god, gods | divine
+  vidyAlaya.n:  विद्यालय | m | school, schools | place goal
+  pAWaSAlA.n:   पाठशाला | f | school, schools | place goal
+  grAma.n:      गाँव | m | village, villages | place goal home
+  nagara.n:     शहर | m | city, cities | place goal home
+  gfha.n:       घर | m | house, houses | place goal home room
+  vana.n:       जंगल | m | forest, forests | place goal wild
+  udyAna.n:     बग़ीचा | m | garden, gardens | place goal play
+  devAlaya.n:   मंदिर | m | temple, temples | place goal room
+  ApaRa.n:      बाज़ार | m | market, markets | place goal
+  parvata.n:    पहाड़ | m | mountain, mountains | height
+  giri.n:       पहाड़ | m | mountain, mountains | height
+  nadI.n:       नदी | f | river, rivers | water
+  Pala.n:       फल | m | fruit, fruits | food gift buyable falling
+  modaka.n:     लड्डू लड्डू लड्डू लड्डुओं | m | sweet, sweets | food gift buyable treat
+  Bojana.n:     भोजन | m | food | meal
+  SAka.n:       सब्ज़ी | f | vegetable, vegetables | meal buyable
+  jala.n:       पानी | m | water | drink
+  dugDa.n:      दूध | m | milk | drink
+  pustaka.n:    किताब | f | book, books | reading gift buyable
+  kaTA.n:       कहानी | f | story, stories | reading writing tale
+  Sloka.n:      श्लोक | m | verse, verses | reading writing tale
+  gIta.n:       गीत | m | song, songs | writing song
+  leKa.n:       लेख | m | article, articles | reading writing
+  kAvya.n:      काव्य | m | poem, poems | reading tale
+  vArtA.n:      ख़बर | f | piece of news, pieces of news | news
+  citra.n:      चित्र | m | picture, pictures | sight gift
+  puzpa.n:      फूल | m | flower, flowers | sight gift buyable countable
+  mAlA.n:       माला | f | garland, garlands | gift buyable
+  vastra.n:     कपड़ा | m | garment, garments | gift buyable
+  vfkza.n:      पेड़ | m | tree, trees | sight plant tree
+  latA.n:       बेल | f | creeper, creepers | sight plant
+  SAKA.n:       डाली | f | branch, branches | branch
+  patra.n:      पत्ता | m | leaf, leaves | falling
+  nakzatra.n:   तारा | m | star, stars | sight countable
+  aSva.n:       घोड़ा | m | horse, horses | sight animal mount
+  gaja.n:       हाथी हाथी हाथी हाथियों | m | elephant, elephants | sight animal mount
+  mfga.n:       हिरन | m | deer, deer | sight animal
+  Kaga.n:       पक्षी पक्षी पक्षी पक्षियों | m | bird, birds | sight bird
+  siMha.n:      शेर | m | lion, lions | sight fierce
+  vyAGra.n:     बाघ | m | tiger, tigers | sight fierce
+  Dana.n:       धन | m | money | wealth
+  jYAna.n:      ज्ञान | m | knowledge | wealth
+  vidyA.n:      विद्या | f | learning | wealth
+  praSna.n:     सवाल | m | question, questions | question
+  kArya.n:      काम | m | work | work
+  karman.n:     काम | m | work | work
+  daRqa.n:      लाठी | f | stick, sticks | tool
+  leKanI.n:     क़लम | f | pen, pens | pen
+  kalama.n:     क़लम | f | pen, pens | pen
+  lokayAna.n:   बस | f | bus, buses | vehicle
+  hasta.n:      हाथ | m | hand, hands | hand
+  Asana.n:      आसन | m | seat, seats | seat
+
+# verb: hi = Hindi stem; perf = its past where irregular (one m, many m, one f, many f); en = base, he-form, past
+# ne = the Hindi past takes ने; many = the thing is always several; only = the one tense that sounds right in Hindi
+# wish = false where "should do" and "let him do" make no sense; liked = in Hindi and English the person comes first; subject, with = groups. A complement: role case group | Hindi word after it | English word before it
+verbs:
+  paW.v1:    {hi: पढ़, en: read reads read, ne: true, subject: reader, with: [object 2 reading]}
+  liK.v6:    {hi: लिख, en: write writes wrote, ne: true, subject: reader author, with: [object 2 writing, "instrument 3 pen | से | with"]}
+  gam.v1:    {hi: जा, perf: गया गए गई गईं, en: go goes went, subject: person, with: ["place 2 goal | | to", "companion 3 person | के साथ | with"]}
+  gam.v1.b:  {verb: gam.v1, hi: जा, perf: गया गए गई गईं, en: go goes went, subject: person, with: ["place 2 goal | | to", "instrument 3 vehicle | से | by"]}
+  yA.v2:     {hi: जा, perf: गया गए गई गईं, en: go goes went, subject: person, with: ["place 2 goal | | to"]}
+  A-gam.v1:  {hi: आ, en: come comes came, subject: person, with: ["source 5 place | से | from"]}
+  has.v1:    {hi: हँस, en: laugh laughs laughed, subject: person}
+  KAd.v1:    {hi: खा, en: eat eats ate, ne: true, subject: eater, with: [object 2 food, "instrument 3 hand | से | with"]}
+  Buj.v7:    {hi: खा, en: eat eats ate, ne: true, subject: eater, with: [object 2 meal]}
+  pA.v1:     {hi: पी, en: drink drinks drank, ne: true, subject: person, with: [object 2 drink]}
+  dfS.v1:    {hi: देख, en: see sees saw, ne: true, subject: person, with: [object 2 sight]}
+  krIq.v1:   {hi: खेल, en: play plays played, subject: young, with: ["place 7 play | में | in", "companion 3 young | के साथ | with"]}
+  smf.v1:    {hi: याद कर, perf: याद_किया याद_किए याद_की याद_कीं, en: remember remembers remembered, ne: true, subject: person, with: [object 2 tale parent]}
+  pac.v1:    {hi: पका, en: cook cooks cooked, ne: true, subject: eater, with: [object 2 meal]}
+  gE.v1:     {hi: गा, en: sing sings sang, ne: true, subject: person, with: [object 2 song]}
+  vas.v1:    {hi: रह, en: live lives lived, subject: person, with: ["place 7 home | में | in"]}
+  upa-viS.v6: {hi: बैठ, en: sit sits sat, subject: person, with: ["place 7 seat | पर | on"]}
+  DAv.v1:    {hi: दौड़, en: run runs ran, subject: young animal}
+  nft.v4:    {hi: नाच, en: dance dances danced, subject: young}
+  rakz.v1:   {hi: रक्षा कर, perf: रक्षा_की रक्षा_की रक्षा_की रक्षा_की, en: protect protects protected, ne: true, subject: fighter, with: ["object 2 home person | की | "]}
+  tyaj.v1:   {hi: छोड़, en: leave leaves left, ne: true, subject: person, with: [object 2 home]}
+  pracC.v6:  {hi: पूछ, en: ask asks asked, ne: true, subject: young, with: ["object 2 honoured | से | ", content 2 question]}
+  sic.v6:    {hi: सींच, en: water waters watered, ne: true, subject: person, with: [object 2 plant]}
+  dA.v1:     {hi: दे, en: give gives gave, ne: true, subject: person, with: ["recipient 4 person | को | to", object 2 gift]}
+  dA.v3:     {hi: दे, en: give gives gave, ne: true, subject: person, with: ["recipient 4 person | को | to", object 2 gift]}
+  pat.v1:    {wish: false, hi: गिर, en: fall falls fell, subject: falling, with: ["source 5 tree | से | from"]}
+  nis-gam.v1: {hi: निकल, en: come_out comes_out came_out, subject: person, with: ["source 5 room | से | of"]}
+  ava-tF.v1: {hi: उतर, en: get_down gets_down got_down, subject: fighter, with: ["source 5 mount height | से | from"]}
+  ud-sTA.v1: {hi: उठ, en: get_up gets_up got_up, subject: person}
+  snA.v2:    {hi: नहा, en: bathe bathes bathed, subject: person, with: ["place 7 water | में | in"]}
+  svap.v2:   {hi: सो, en: sleep sleeps slept, subject: person, with: ["place 7 room | में | in"]}
+  krI.v9:    {hi: ख़रीद, en: buy buys bought, ne: true, subject: person, with: [object 2 buyable]}
+  Sru.v1:    {hi: सुन, en: hear hears heard, ne: true, subject: person, with: [object 2 song tale news]}
+  A-nI.v1:   {hi: ला, en: bring brings brought, subject: person, with: [object 2 gift drink]}
+  BI.v3:     {wish: false, hi: डर, en: be_afraid is_afraid was_afraid, subject: young animal, with: ["source 5 fierce | से | of"]}
+  pra-viS.v6: {hi: प्रवेश कर, perf: प्रवेश_किया प्रवेश_किया प्रवेश_किया प्रवेश_किया, en: enter enters entered, ne: true, subject: person, with: ["place 2 room home | में | "]}
+  A-ruh.v1:  {hi: चढ़, en: climb climbs climbed, subject: young fighter, with: ["object 2 tree height | पर | "]}
+  A-hve.v1:  {hi: बुला, en: call calls called, ne: true, subject: person, with: [object 2 person]}
+  nam.v1:    {hi: प्रणाम कर, perf: प्रणाम_किया प्रणाम_किया प्रणाम_किया प्रणाम_किया, en: bow bows bowed, ne: true, subject: young, with: ["object 2 honoured divine | को | to"]}
+  laB.v1:    {hi: पा, en: get gets got, ne: true, subject: person, with: [object 2 wealth]}
+  sev.v1:    {hi: सेवा कर, perf: सेवा_की सेवा_की सेवा_की सेवा_की, en: serve serves served, ne: true, subject: young, with: ["object 2 honoured | की | "]}
+  BAz.v1:    {hi: बोल, en: speak speaks spoke, subject: person}
+  mud.v1:    {hi: ख़ुश हो, perf: ख़ुश_हुआ ख़ुश_हुए ख़ुश_हुई ख़ुश_हुईं, en: rejoice rejoices rejoiced, subject: person}
+  ruc.v1:    {wish: false, hi: पसंद आ, liked: true, en: like likes liked, subject: food song tale, with: ["recipient 4 person | को | "]}
+  kruD.v4:   {wish: false, hi: क्रोध कर, perf: क्रोध_किया क्रोध_किया क्रोध_किया क्रोध_किया, en: get_angry gets_angry got_angry, ne: true, subject: honoured, with: ["recipient 4 young | पर | with"]}
+  cint.v10:  {hi: सोच, en: think thinks thought, ne: true, subject: person}
+  kaT.v10:   {hi: सुना, en: tell tells told, ne: true, subject: person, with: ["recipient 4 young | को | to", object 2 tale]}
+  rac.v10:   {hi: रच, en: compose composes composed, ne: true, subject: author, with: [object 2 writing]}
+  gaR.v10:   {hi: गिन, en: count counts counted, ne: true, subject: young, many: true, with: [object 2 plant bird animal countable]}
+  jYA.v9:    {hi: जान, only: lat, en: know knows knew, subject: person, with: [object 2 tale]}
+  kf.v8:     {hi: कर, perf: किया किए की कीं, en: do does did, ne: true, subject: person, with: [object 2 work]}
+  grah.v9:   {hi: ले, en: take takes took, ne: true, subject: person, with: [object 2 gift tool]}
+  Cid.v7:    {hi: काट, en: cut cuts cut, ne: true, subject: person, with: [object 2 branch tree]}
+  kamp.v1:   {wish: false, hi: काँप, en: tremble trembles trembled, subject: person animal}
+
+# adjective: Hindi (one m, many m, f) | English | nouns or groups it suits
+adjectives:
+  nUtana.adj:  नया नए नई | new | buyable-Pala.n-modaka.n-puzpa.n-SAka.n reading writing pen
+  maDura.adj:  मीठा मीठे मीठी | sweet | food song
+  SItala.adj:  ठंडा ठंडे ठंडी | cold | drink
+  viSAla.adj:  विशाल विशाल विशाल | huge | tree height animal place
+  sundara.adj: सुंदर सुंदर सुंदर | beautiful | sight tale song place gift
+  Sveta.adj:   सफ़ेद सफ़ेद सफ़ेद | white | puzpa.n vastra.n aSva.n
+  vfdDa.adj:   बूढ़ा बूढ़े बूढ़ी | old | nara.n mahilA.n kfzaka.n muni.n nArI.n
+  ramya.adj:   सुहावना सुहावने सुहावनी | lovely | place
+
+# numeral: Hindi | English
+numerals:
+  eka.num: एक | one
+  dvi.num: दो | two
+  tri.num: तीन | three
+  catur.num: चार | four
+  paYcan.num: पाँच | five
+  zaz.num: छह | six
+  saptan.num: सात | seven
+  azwan.num: आठ | eight
+  navan.num: नौ | nine
+  daSan.num: दस | ten

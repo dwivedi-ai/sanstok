@@ -1,0 +1,427 @@
+# Rule cards: Hindi habits that help or mislead.
+# Source: docs/research_notes/Writing powerful Sanskrit/03 sections 8 and 10; How to write correct Sanskrit/09 section 7.
+- id: hindi.postposition
+  level: 1
+  title:
+    hi: 'को, से, में: एक-एक का एक ही जोड़ नहीं'
+    en: 'ko, se, meṃ: no one-to-one match'
+  say:
+    hi: 'हिन्दी में नाम के बाद “को, से, का, में” लगता है। संस्कृत में नाम का रूप ही बदल जाता है। हिन्दी के एक शब्द
+      के लिए संस्कृत में कई रूप हो सकते हैं, इसलिए पूछिए: यह शब्द काम में क्या कर रहा है?'
+    en: Hindi puts small words such as ko, se and meṃ after a noun, much as English puts to, from and in before
+      it. Sanskrit changes the noun itself. One such word can match several Sanskrit cases, so ask what the noun
+      does in the action.
+  detail:
+    hi: 'पहला अन्दाज़ा: को = द्वितीया, से = तृतीया या पञ्चमी, का = षष्ठी, में/पर = सप्तमी, के लिए = चतुर्थी, ने
+      = तृतीया (जब क्रिया -त वाली हो)। फिर क्रिया की माँग देखिए।'
+    en: 'First guess: ko = accusative, se = instrumental or ablative, kā = genitive, meṃ and par = locative, ke
+      lie = dative, ne = instrumental when the verb is a -ta form. Then check what the verb asks for.'
+  examples:
+    - sa: रामेण सह
+      hi: राम के साथ
+      en: with Rama
+      composed: true
+  sources: [scl_guidelines, scl_mismatch, kashika 1.4.49, kashika 1.4.42]
+  see: [case.role, case.verb-frame, hindi.ko, hindi.se, hindi.mein-par]
+
+- id: hindi.ko
+  level: 1
+  title:
+    hi: '“को”: द्वितीया या चतुर्थी?'
+    en: '“ko”: accusative or dative?'
+  say:
+    hi: '“बालक को देखता है” में बालक पर काम हो रहा है: द्वितीया, बालकं पश्यति। “बालक को देता है” में बालक पाने वाला
+      है: चतुर्थी, बालकाय ददाति। “बालक को अच्छा लगता है” में भी चतुर्थी: बालकाय रोचते।'
+    en: 'Hindi uses the same word ko for the one seen and the one given to. Sanskrit keeps them apart: sees the
+      boy, bālakaṃ paśyati, accusative; gives to the boy, bālakāya dadāti, dative; the boy likes it, bālakāya rocate,
+      dative.'
+  detail:
+    hi: '“रात को” समय है: सप्तमी, रात्रौ।'
+    en: '“At night”, rāt ko in Hindi, is a time: locative, rātrau.'
+  examples:
+    - sa: बालकाय फलं रोचते
+      hi: बच्चे को फल अच्छा लगता है।
+      en: The boy likes the fruit.
+      composed: true
+  wrong:
+    - sa: बालकं फलं रोचते
+      hi: बच्चे को फल अच्छा लगता है (ग़लत)
+      en: the boy likes the fruit (wrong)
+      composed: true
+  sources: [kashika 1.4.49, kashika 1.4.32, kashika 1.4.33, kashika 2.3.64, dwivedi]
+  see: ["2.3.2", "2.3.13", "1.4.33", case.time]
+
+- id: hindi.se
+  level: 1
+  title:
+    hi: '“से”: किससे या कहाँ से?'
+    en: '“se”: with what, or from where?'
+  say:
+    hi: '“क़लम से लिखता है”: साधन है, तृतीया, कलमेन लिखति। “पेड़ से गिरता है”: अलग हो रहा है, पञ्चमी, वृक्षात् पतति।'
+    en: 'Hindi se covers both “with” and “from”. Writes with a pen: a tool, instrumental, kalamena likhati. Falls
+      from the tree: a parting, ablative, vṛkṣāt patati.'
+  detail:
+    hi: '“बाघ से डरता है” पञ्चमी: व्याघ्रात् बिभेति। “उससे पूछता है” द्वितीया: तं पृच्छति। “उससे बड़ा” पञ्चमी।'
+    en: 'Fears the tiger takes the ablative: vyāghrāt bibheti. Asks him takes the accusative: taṃ pṛcchati. “Bigger
+      than him” takes the ablative.'
+  examples:
+    - sa: वृक्षात् पतति
+      hi: पेड़ से गिरता है।
+      en: It falls from the tree.
+      composed: true
+  wrong:
+    - sa: व्याघ्रेण बिभेति
+      hi: बाघ से डरता है (ग़लत)
+      en: is afraid of a tiger (wrong)
+      composed: true
+  sources: [kashika 1.4.42, kashika 1.4.24, kashika 1.4.25, kashika 1.4.51, dwivedi]
+  see: ["2.3.18", "2.3.28", "1.4.25", "1.4.51", "2.3.42"]
+
+- id: hindi.ne
+  level: 1
+  title:
+    hi: '“ने”: मैंने पढ़ा'
+    en: '“ne”: “I read it”'
+  say:
+    hi: '“मैंने पुस्तक पढ़ी” को दो ढंग से लिख सकते हैं। मया पुस्तकं पठितम्: करने वाला तृतीया में, शब्द पुस्तक से
+      मिलता है। अहं पुस्तकं पठितवान्: करने वाला प्रथमा में, शब्द करने वाले से मिलता है। दोनों को मिलाइए मत।'
+    en: '“I read the book” can be written two ways. mayā pustakaṃ paṭhitam: the doer in the instrumental, the word
+      agreeing with the book. ahaṃ pustakaṃ paṭhitavān: the doer in the nominative, the word agreeing with the doer.
+      Do not mix the two.'
+  detail:
+    hi: 'लिंग संस्कृत का लगेगा, हिन्दी का नहीं: पुस्तक हिन्दी में “पढ़ी”, संस्कृत में पठितम् (नपुंसक)। “वह गया”
+      में “ने” नहीं है, और संस्कृत में भी सः गतः।'
+    en: 'Use the Sanskrit gender: pustaka is neuter, so paṭhitam. For “he went” the doer stays in the nominative:
+      saḥ gataḥ.'
+  examples:
+    - sa: मया पुस्तकानि पठितानि
+      hi: मैंने पुस्तकें पढ़ीं।
+      en: I read the books.
+      composed: true
+  wrong:
+    - sa: अहं पुस्तकानि पठितम्
+      hi: मैंने पुस्तकें पढ़ीं (ग़लत)
+      en: I read the books (wrong)
+      composed: true
+  sources: [kashika 3.4.70, kashika 2.3.18, kashika 3.4.72, dwivedi, snell, butt_ahmed]
+  see: [voice.ta, voice.tavat, "2.3.18", agree.participle, "3.4.72"]
+
+- id: hindi.ka
+  level: 1
+  title:
+    hi: '“का, की, के”: एक ही षष्ठी'
+    en: '“kā, kī, ke”: one genitive for all'
+  say:
+    hi: 'हिन्दी में “राम का बेटा, राम की माता” में शब्द बदलता है। संस्कृत में रामस्य वही रहता है: रामस्य पुत्रः,
+      रामस्य माता।'
+    en: 'Hindi changes its word for “of” to match what follows. Sanskrit does not: rāmasya putraḥ, Rama''s son;
+      rāmasya mātā, Rama''s mother.'
+  detail:
+    hi: 'हर “का” षष्ठी नहीं: “सोने का” के लिए सुवर्णमय, “के साथ” के लिए तृतीया, “के बिना” के लिए तृतीया, पञ्चमी
+      या द्वितीया।'
+    en: 'Not every “of” is a genitive: “of gold” is suvarṇamaya, and Hindi phrases such as ke sāth, with, and ke
+      binā, without, take other cases.'
+  examples:
+    - sa: रामस्य माता
+      hi: राम की माता
+      en: Rama's mother
+      composed: true
+  sources: [kashika 2.3.50, kashika 2.3.19, kaumudi 2.3.32]
+  see: ["2.3.50", case.material, hindi.ke-saath]
+
+- id: hindi.mein-par
+  level: 1
+  title:
+    hi: '“में, पर”: ज़्यादातर सप्तमी'
+    en: '“in, on”: mostly the locative'
+  say:
+    hi: 'जहाँ काम हो रहा है, वह सप्तमी में: गृहे (घर में), कटे (चटाई पर)। दो जगह सावधान रहिए। “शहर में जाता है”
+      में जाना है: नगरं गच्छति। “उस पर क्रोध करता है” में चतुर्थी: तस्मै क्रुध्यति।'
+    en: 'The place of an action takes the locative: gṛhe, in the house; kaṭe, on the mat. Two cases need care. Going
+      to a place takes the accusative: nagaraṃ gacchati, goes to the city. Being angry with someone takes the dative:
+      tasmai krudhyati.'
+  examples:
+    - sa: नगरं गच्छति
+      hi: वह शहर जाता है।
+      en: He goes to the city.
+      composed: true
+  wrong:
+    - sa: भृत्ये क्रुध्यति
+      hi: नौकर पर क्रोध करता है (ग़लत)
+      en: is angry with the servant (wrong)
+      composed: true
+  sources: [kashika 2.3.36, kashika 2.3.12, kaumudi 1.4.37, dwivedi]
+  see: ["1.4.45", case.goal, "1.4.37"]
+
+- id: hindi.ke-saath
+  level: 1
+  title:
+    hi: '“के साथ”: षष्ठी नहीं, तृतीया'
+    en: '“with someone”: instrumental'
+  say:
+    hi: 'हिन्दी में “माता के साथ” में “के” है, इसलिए षष्ठी लिखने का मन करता है। संस्कृत में सह के पहले तृतीया आती
+      है: मात्रा सह।'
+    en: 'Hindi says “ke sāth”, with a genitive, so learners write a genitive. Sanskrit saha takes the instrumental:
+      mātrā saha, with his mother.'
+  examples:
+    - sa: मात्रा सह
+      hi: माता के साथ
+      en: with his mother
+      composed: true
+  wrong:
+    - sa: मातुः सह
+      hi: माता के साथ (ग़लत)
+      en: with his mother (wrong)
+      composed: true
+  sources: [kaumudi 2.3.19, dwivedi, scl_mismatch]
+  see: ["2.3.19", order.postposition]
+
+- id: hindi.ke-liye
+  level: 1
+  title:
+    hi: '“के लिए”: चतुर्थी या अर्थम्'
+    en: '“for”: dative or -artham'
+  say:
+    hi: '“बालक के लिए फल” में बालक चतुर्थी में: बालकाय फलम्। -अर्थम् जोड़कर भी कहते हैं: बालकार्थम्। “पढ़ने के लिए
+      जाता है” में -तुम्: पठितुं गच्छति।'
+    en: '“A fruit for the boy” takes the dative: bālakāya phalam. You may also add -artham: bālakārtham. “Goes in
+      order to read” takes -tum: paṭhituṃ gacchati.'
+  examples:
+    - sa: बालकाय फलम्
+      hi: बालक के लिए फल
+      en: a fruit for the boy
+      composed: true
+  sources: [kashika 2.3.13, apte §65, kashika 3.3.10, kashika 2.1.36]
+  see: ["2.3.13", clause.purpose]
+
+- id: hindi.ke-paas
+  level: 2
+  title:
+    hi: “मेरे पास है”
+    en: “I have”
+  say:
+    hi: '“मेरे पास पुस्तक है” में “पास” का अनुवाद मत कीजिए। संस्कृत में कहते हैं “मेरी पुस्तक है”: मम पुस्तकम् अस्ति।
+      सचमुच की नज़दीकी हो, तब समीपे: गृहस्य समीपे (घर के पास)।'
+    en: 'Hindi says “near me is a book” for “I have a book”. Do not translate “near”: Sanskrit says mama pustakam
+      asti, of me there is a book. Use samīpe only for real nearness: gṛhasya samīpe, near the house.'
+  examples:
+    - sa: मम पुस्तकम् अस्ति
+      hi: मेरे पास पुस्तक है।
+      en: I have a book.
+      composed: true
+  sources: [speijer §130, speijer §188]
+  see: [be.have, case.6]
+
+- id: hindi.raha-hai
+  level: 1
+  title:
+    hi: '“जा रहा है”: बस गच्छति'
+    en: '“Is going”: simply gacchati'
+  say:
+    hi: '“जाता है” और “जा रहा है” दोनों के लिए एक ही रूप है: गच्छति। गच्छन् अस्ति लिखने की ज़रूरत नहीं।'
+    en: '“Goes” and “is going” are the same form: gacchati. There is no need to write gacchan asti.'
+  detail:
+    hi: काम देर तक चलता रहे, यह दिखाना हो, तो -अत् वाले शब्द के साथ आस्ते या तिष्ठति आते हैं।
+    en: To show that something keeps going on, use the -at form with āste or tiṣṭhati.
+  examples:
+    - sa: सः गच्छति
+      hi: वह जा रहा है।
+      en: He is going.
+      composed: true
+  disputed:
+    hi: चारुदेव शास्त्री गच्छन् अस्ति को अशुद्ध मानते हैं। कपिलदेव द्विवेदी अपने अभ्यासों में ऐसे वाक्य लिखते हैं।
+      जाँच इसे ग़लती नहीं, “विवादित” बताएगी और सीधा वर्तमान सुझाएगी।
+    en: Charudeva Shastri rejects gacchan asti. Kapildev Dwivedi uses such sentences in his exercises. So treat
+      it as disputed, not as an error, and prefer the plain present.
+  sources: [charudeva, dwivedi, apte §142, apte §145, speijer §378]
+  see: [tense.lat, voice.present-participle]
+
+- id: hindi.karna
+  level: 2
+  title:
+    hi: '“प्रयोग करना”: करोति हर जगह नहीं'
+    en: '“do a use”: not karoti everywhere'
+  say:
+    hi: 'हिन्दी में नाम के साथ “करना” लगाकर क्रिया बनाते हैं: स्नान करना, रक्षा करना। संस्कृत में ज़्यादातर अपनी
+      क्रिया होती है: स्नाति (नहाता है), रक्षति (बचाता है)। पहले वही खोजिए।'
+    en: 'Hindi makes verbs from a noun plus “do”: do bathing, do protection. Sanskrit mostly has a verb of its own:
+      snāti, bathes; rakṣati, protects. Look for that first.'
+  examples:
+    - sa: स्नाति
+      hi: नहाता है
+      en: bathes
+      composed: true
+  disputed:
+    hi: 'चारुदेव शास्त्री नाम के साथ करोति लिखने से रोकते हैं। “सरल मानक संस्कृत” की रिपोर्ट इसे कठिन रूपों से बचने
+      का रास्ता मानती है: शयनं करोति (सोता है)। इसलिए यह ग़लती नहीं, पर अपनी क्रिया मिले तो वही बेहतर है।'
+    en: 'Charudeva Shastri advises against noun plus karoti. The Simple Standard Sanskrit report recommends it as
+      a way round hard forms: śayanaṃ karoti, sleeps. So it is not an error, but the plain verb is better when you
+      know it.'
+  sources: [charudeva, sss_report §2.3]
+  see: [verb.class]
+
+- id: hindi.chahiye
+  level: 2
+  title:
+    hi: '“चाहिए”: तीन अलग बातें'
+    en: '“chāhie”: three different things'
+  say:
+    hi: '“मुझे जाना चाहिए” (कर्तव्य): मया गन्तव्यम् या अहं गच्छेयम्। “मुझे फल चाहिए” (इच्छा): अहं फलम् इच्छामि।'
+    en: 'Hindi uses one word for “ought to” and “want”. I ought to go: mayā gantavyam or ahaṃ gaccheyam. I want
+      a fruit: ahaṃ phalam icchāmi.'
+  detail:
+    hi: -तव्य के साथ करने वाला तृतीया में आता है, प्रथमा में नहीं।
+    en: With -tavya the doer takes the instrumental, not the nominative.
+  examples:
+    - sa: मया फलं खादितव्यम्
+      hi: मुझे फल खाना चाहिए।
+      en: I should eat a fruit.
+      composed: true
+  wrong:
+    - sa: अहं फलं खादितव्यः
+      hi: मुझे फल खाना चाहिए (ग़लत)
+      en: I should eat a fruit (wrong)
+      composed: true
+  sources: [kashika 3.1.96, kashika 2.3.71, sutrapatha 3.3.161, dwivedi]
+  see: [voice.gerundive, tense.vidhilin, "2.3.71"]
+
+- id: hindi.ki
+  level: 2
+  title:
+    hi: '“कि”: इति पीछे आता है'
+    en: '“that”: iti comes after'
+  say:
+    hi: '“वह कहता है कि मैं जाता हूँ” में हिन्दी का “कि” बीच में आता है। संस्कृत में पहले कही हुई बात, फिर इति,
+      फिर “कहता है”: अहं गच्छामि इति सः वदति।'
+    en: 'In “he says that he is going”, Hindi and English put “that” in the middle. Sanskrit gives the words first,
+      then iti, then “says”: ahaṃ gacchāmi iti saḥ vadati.'
+  detail:
+    hi: यत् से शुरू करना भी मिलता है, पर तब भी इति अन्त में रखना अच्छा है।
+    en: Beginning with yat is also found, but it is still good to close with iti.
+  examples:
+    - sa: अहं गच्छामि इति सः वदति
+      hi: वह कहता है कि मैं जाता हूँ।
+      en: He says that he is going.
+      composed: true
+  sources: [speijer §492, speijer §494, apte §255]
+  see: [clause.iti]
+
+- id: hindi.dual
+  level: 1
+  title:
+    hi: “दो” के लिए अलग रूप
+    en: A separate form for “two”
+  say:
+    hi: 'हिन्दी में एक और बहुत, बस दो वचन हैं। संस्कृत में “दो” का अपना वचन है। “वे दोनों दौड़ते हैं”: तौ धावतः,
+      ते धावन्ति नहीं। क्रिया भी द्विवचन में जाती है।'
+    en: Hindi, like English, has only singular and plural. Sanskrit has a form for exactly two. “Those two run”
+      is tau dhāvataḥ, not te dhāvanti. The verb goes into the dual as well.
+  examples:
+    - sa: तौ धावतः
+      hi: वे दोनों दौड़ते हैं।
+      en: Those two run.
+      composed: true
+  wrong:
+    - sa: तौ धावति
+      hi: वे दोनों दौड़ते हैं (ग़लत)
+      en: those two run (wrong)
+      composed: true
+  sources: [sutrapatha 1.4.22, dwivedi]
+  see: [agree.dual, "1.4.22"]
+
+- id: hindi.neuter
+  level: 1
+  title:
+    hi: 'नपुंसक: हिन्दी में नहीं है'
+    en: 'The neuter: Hindi has none'
+  say:
+    hi: 'फल, पुष्प, वन, जल, पुस्तक जैसे शब्द संस्कृत में नपुंसक हैं। इनका एकवचन फलम्, द्विवचन फले, बहुवचन फलानि
+      है, और साथ का विशेषण भी वैसा ही: सुन्दराणि पुष्पाणि।'
+    en: 'Words such as fruit, flower, forest, water and book are neuter in Sanskrit. They run phalam, phale, phalāni,
+      and their adjectives follow: sundarāṇi puṣpāṇi, pretty flowers.'
+  detail:
+    hi: 'नपुंसक में प्रथमा और द्वितीया एक-सी होती हैं: फलं पतति (फल गिरता है), फलं खादति (फल खाता है)।'
+    en: 'In the neuter, nominative and accusative look the same: phalaṃ patati, the fruit falls; phalaṃ khādati,
+      eats the fruit.'
+  examples:
+    - sa: तानि पुष्पाणि श्वेतानि
+      hi: वे फूल सफ़ेद हैं।
+      en: Those flowers are white.
+      composed: true
+  wrong:
+    - sa: ते पुष्पाणि श्वेताः
+      hi: वे फूल सफ़ेद हैं (ग़लत)
+      en: those flowers are white (wrong)
+      composed: true
+  sources: [dwivedi, apte §18, sutrapatha 7.1.23, sutrapatha 7.1.24]
+  see: [agree.adj-noun, gender.dictionary, hindi.gender]
+
+- id: hindi.false-friend
+  level: 2
+  title:
+    hi: जाना-पहचाना शब्द, दूसरा अर्थ
+    en: A familiar word with another meaning
+  say:
+    hi: 'हिन्दी के कई शब्द संस्कृत के ही हैं, पर अर्थ बदल गया है। निर्भर हिन्दी में “आश्रित” है, संस्कृत में “भरा
+      हुआ”: हर्षनिर्भर यानी ख़ुशी से भरा। उपन्यास संस्कृत में नॉवेल नहीं, “बात रखना” है।'
+    en: 'Many Hindi words are Sanskrit, but their meaning has shifted. nirbhara means “dependent” in Hindi and “full”
+      in Sanskrit: harṣanirbhara, full of joy. upanyāsa is not a novel but a statement.'
+  detail:
+    hi: कुछ शब्दों में पुराना और नया दोनों अर्थ हैं, जैसे कला। ऐसे शब्द ग़लत नहीं हैं; बस ध्यान रखिए कि पढ़ने वाला
+      क्या समझेगा।
+    en: Some words have both the old and the new sense, such as kalā, art. They are not wrong; just think about
+      what the reader will take them to mean.
+  examples:
+    - sa: हर्षनिर्भरः
+      hi: ख़ुशी से भरा
+      en: full of joy
+      source: mw p. 541
+  sources: [mw, apte_dict, hindi_dicts]
+  see: [gender.dictionary, hindi.gender]
+
+- id: hindi.abstract
+  level: 3
+  title:
+    hi: महानता नहीं, महत्ता
+    en: Not mahānatā but mahattā
+  say:
+    hi: 'हिन्दी में “महान” से “महानता”, “विद्वान” से “विद्वानता” बना लेते हैं। संस्कृत में -ता मूल शब्द में जुड़ता
+      है: महत् से महत्ता, विद्वस् से विद्वत्ता।'
+    en: 'Hindi adds tā to its own form of a word, as in mahāntā. In Sanskrit -tā joins the stem: mahat, great, gives
+      mahattā, greatness; vidvas, learned, gives vidvattā.'
+  detail:
+    hi: सौन्दर्य (सुन्दरता) में भाव पहले से है; उसमें -ता दोबारा मत जोड़िए।
+    en: saundarya, beauty, already means the quality; do not add -tā again.
+  examples:
+    - sa: महत्ता
+      hi: बड़प्पन
+      en: greatness
+      composed: true
+  wrong:
+    - sa: सौन्दर्यता
+      hi: सुन्दरता (ग़लत)
+      en: beauty (wrong)
+      composed: true
+  sources: [dwivedi, linganushasana 17, linganushasana 121]
+  see: [gender.dictionary]
+
+- id: hindi.ago
+  level: 3
+  title:
+    hi: “छह महीने पहले”
+    en: “Six months ago”
+  say:
+    hi: '“तीन साल पहले” आजकल पञ्चमी और पूर्वम् से लिखते हैं: त्रिभ्यो वर्षेभ्यः पूर्वम्।'
+    en: '“Three years ago” is written today with the ablative and pūrvam: tribhyo varṣebhyaḥ pūrvam.'
+  examples:
+    - sa: त्रिभ्यो वर्षेभ्यः पूर्वम्
+      hi: तीन साल पहले
+      en: three years ago
+      composed: true
+  disputed:
+    hi: चारुदेव शास्त्री इस ढंग को ग़लत कहते हैं। वे आज से गिनकर सप्तमी में लिखते हैं, जैसे “आज तीसरे साल में”।
+      संस्कृत विकिपीडिया पूर्वम् वाला ढंग लिखता है।
+    en: Charudeva Shastri calls this pattern wrong. He counts from today and uses the locative, as in “today, in
+      the third year”. The Sanskrit Wikipedia writes pūrvam.
+  sources: [charudeva, sa_wikipedia, kashika 2.3.29]
+  see: [case.time, "2.3.29"]

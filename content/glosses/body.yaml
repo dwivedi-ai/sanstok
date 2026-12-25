@@ -1,0 +1,1243 @@
+about: {hi: 'शरीर, रोग और स्वास्थ्य', en: 'Body, illness and health'}
+entries:
+
+- id: SarIra.n
+  lemma: SarIra
+  pos: n
+  nominal: {stem: SarIra, genders: [n]}
+  level: 1
+  topics: [body]
+  near:
+    - {id: deha.n, hi: अर्थ वही; पुल्लिंग या नपुंसक, en: same meaning; masculine or neuter}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SarIra.n#1
+      hi: शरीर
+      en: body
+      usage: classical
+      examples:
+        - {sa: SarIram anityam, hi: शरीर सदा नहीं रहता।, en: The body does not last for ever., composed: true}
+      source: {id: vaidya, where: 'SarIra, p. 710'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: deha.n
+  lemma: deha
+  pos: n
+  nominal: {stem: deha, genders: [m, n]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: deha.n#1
+      hi: देह, शरीर
+      en: body
+      usage: classical
+      source: {id: vaidya, where: 'deha, p. 344'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAya.n
+  lemma: kAya
+  pos: n
+  nominal: {stem: kAya, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kAya.n#1
+      hi: शरीर, काया
+      en: body
+      usage: classical
+      source: {id: vaidya, where: 'kAya, p. 182'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Siras.n
+  lemma: Siras
+  pos: n
+  nominal: {stem: Siras, genders: [n]}
+  level: 1
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Siras.n#1
+      hi: सिर
+      en: head
+      usage: classical
+      note: {hi: '-अस् वाला नपुंसक: शिरः, शिरसा, शिरसि।', en: 'A neuter in -as: śiraḥ, śirasā, śirasi.'}
+      examples:
+        - {sa: tasya SirasA BAraH uhyate, hi: वह सिर पर बोझ ढोता है।, en: He carries the load on his head., composed: true}
+      source: {id: vaidya, where: 'Siras, p. 719'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mastaka.n
+  lemma: mastaka
+  pos: n
+  nominal: {stem: mastaka, genders: [m, n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mastaka.n#1
+      hi: माथा, सिर
+      en: head, forehead, skull
+      usage: classical
+      source: {id: vaidya, where: 'mastaka, p. 559'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lalAwa.n
+  lemma: lalAwa
+  pos: n
+  nominal: {stem: lalAwa, genders: [n]}
+  level: 4
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: lalAwa.n#1
+      hi: माथा
+      en: forehead
+      usage: classical
+      source: {id: vaidya, where: 'lalAwa, p. 622'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: keSa.n
+  lemma: keSa
+  pos: n
+  nominal: {stem: keSa, genders: [m]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: keSa.n#1
+      hi: बाल, केश
+      en: hair
+      usage: classical
+      examples:
+        - {sa: tasyAH keSAH kfzRAH, hi: उसके बाल काले हैं।, en: Her hair is black., composed: true}
+      source: {id: vaidya, where: 'keSa, p. 208'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: muKa.n
+  lemma: muKa
+  pos: n
+  nominal: {stem: muKa, genders: [n]}
+  level: 1
+  topics: [body]
+  false_friend: {hi: 'हिंदी "मुख्य" से न मिलाएँ; यह मुँह और चेहरा, दोनों है।', en: One word for both mouth and face. The context decides.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: muKa.n#1
+      hi: मुँह
+      en: mouth
+      usage: classical
+      source: {id: vaidya, where: 'muKa, p. 575'}
+      hi_by: sanstok
+      reviewed: false
+    - id: muKa.n#2
+      hi: चेहरा
+      en: face
+      usage: classical
+      examples:
+        - {sa: tasyAH muKam candraH iva, hi: उसका चेहरा चाँद जैसा है।, en: Her face is like the moon., composed: true}
+      source: {id: vaidya, where: 'muKa, p. 575'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vadana.n
+  lemma: vadana
+  pos: n
+  nominal: {stem: vadana, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vadana.n#1
+      hi: चेहरा, मुँह
+      en: face, mouth
+      usage: classical
+      source: {id: vaidya, where: 'vadana, p. 637'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: netra.n
+  lemma: netra
+  pos: n
+  nominal: {stem: netra, genders: [n]}
+  level: 1
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: netra.n#1
+      hi: आँख
+      en: eye
+      usage: classical
+      source: {id: vaidya, where: 'netra, p. 398'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nayana.n
+  lemma: nayana
+  pos: n
+  nominal: {stem: nayana, genders: [n]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nayana.n#1
+      hi: आँख, नयन
+      en: eye
+      usage: classical
+      source: {id: vaidya, where: 'nayana, p. 370'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cakzus.n
+  lemma: cakzus
+  pos: n
+  nominal: {stem: cakzus, genders: [n]}
+  level: 3
+  topics: [body, senses]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cakzus.n#1
+      hi: आँख, दृष्टि
+      en: eye, sight
+      usage: classical
+      examples:
+        - {sa: cakzuzA rUpam gfhyate, hi: आँख से रूप दिखता है।, en: Form is grasped by the eye., composed: true}
+      source: {id: vaidya, where: 'cakzus, p. 262'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: akzi.n
+  lemma: akzi
+  pos: n
+  nominal: {stem: akzi, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: akzi.n#1
+      hi: आँख
+      en: eye
+      usage: classical
+      note: {hi: 'रूप अनियमित: अक्षि, अक्षिणी, अक्षीणि, पर अक्ष्णा, अक्ष्णः।', en: 'Irregular: akṣi, akṣiṇī, akṣīṇi, but akṣṇā, akṣṇaḥ.'}
+      source: {id: vaidya, where: 'akzi, p. 3'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: locana.n
+  lemma: locana
+  pos: n
+  nominal: {stem: locana, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: locana.n#1
+      hi: आँख, नयन
+      en: eye
+      usage: classical
+      source: {id: vaidya, where: 'locana, p. 631'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aSru.n
+  lemma: aSru
+  pos: n
+  nominal: {stem: aSru, genders: [n]}
+  level: 3
+  topics: [body, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aSru.n#1
+      hi: आँसू
+      en: tear
+      usage: classical
+      examples:
+        - {sa: tasya netrAByAm aSrURi patanti, hi: उसकी आँखों से आँसू गिरते हैं।, en: Tears fall from his eyes., composed: true}
+      source: {id: vaidya, where: 'aSru, p. 82'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: karRa.n
+  lemma: karRa
+  pos: n
+  nominal: {stem: karRa, genders: [m]}
+  level: 1
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: karRa.n#1
+      hi: कान
+      en: ear
+      usage: classical
+      source: {id: vaidya, where: 'karRa, p. 170'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nAsikA.n
+  lemma: nAsikA
+  pos: n
+  nominal: {stem: nAsikA, genders: [f]}
+  level: 1
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nAsikA.n#1
+      hi: नाक
+      en: nose
+      usage: classical
+      source: {id: dcs_lookup, where: '33877'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: danta.n
+  lemma: danta
+  pos: n
+  nominal: {stem: danta, genders: [m]}
+  level: 1
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: danta.n#1
+      hi: दाँत
+      en: tooth
+      usage: classical
+      source: {id: vaidya, where: 'danta, p. 324'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jihvA.n
+  lemma: jihvA
+  pos: n
+  nominal: {stem: jihvA, genders: [f]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jihvA.n#1
+      hi: जीभ
+      en: tongue
+      usage: classical
+      examples:
+        - {sa: tasya jihvAgre maDu tizWati, hi: उसकी ज़बान पर शहद है।, en: There is honey on the tip of his tongue., composed: true}
+      source: {id: vaidya, where: 'jihvA, p. 291'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ozWa.n
+  lemma: ozWa
+  pos: n
+  nominal: {stem: ozWa, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ozWa.n#1
+      hi: होंठ
+      en: lip
+      usage: classical
+      source: {id: vaidya, where: 'ozWa, p. 156'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aDara.n
+  lemma: aDara
+  pos: n
+  nominal: {stem: aDara, genders: [m]}
+  level: 4
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aDara.n#1
+      hi: निचला होंठ, होंठ
+      en: lower lip, lip
+      usage: classical
+      source: {id: vaidya, where: 'aDara, p. 14'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: grIvA.n
+  lemma: grIvA
+  pos: n
+  nominal: {stem: grIvA, genders: [f]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: grIvA.n#1
+      hi: गर्दन
+      en: neck
+      usage: classical
+      source: {id: vaidya, where: 'grIvA, p. 256'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kaRWa.n
+  lemma: kaRWa
+  pos: n
+  nominal: {stem: kaRWa, genders: [m]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kaRWa.n#1
+      hi: गला
+      en: throat, neck
+      usage: classical
+      source: {id: vaidya, where: 'kaRWa, p. 162'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: skanDa.n
+  lemma: skanDa
+  pos: n
+  nominal: {stem: skanDa, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: skanDa.n#1
+      hi: कंधा
+      en: shoulder
+      usage: classical
+      examples:
+        - {sa: pitA putram skanDe vahati, hi: पिता बेटे को कंधे पर उठाता है।, en: The father carries his son on his shoulder., composed: true}
+      source: {id: vaidya, where: 'skanDa, p. 801'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hasta.n
+  lemma: hasta
+  pos: n
+  nominal: {stem: hasta, genders: [m]}
+  level: 1
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hasta.n#1
+      hi: हाथ
+      en: hand
+      usage: classical
+      examples:
+        - {sa: bAlakaH hastena liKati, hi: लड़का हाथ से लिखता है।, en: The boy writes with his hand., composed: true}
+      source: {id: vaidya, where: 'hasta, p. 829'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kara.n
+  lemma: kara
+  pos: n
+  nominal: {stem: kara, genders: [m]}
+  level: 2
+  topics: [body, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kara.n#1
+      hi: हाथ
+      en: hand
+      usage: classical
+      source: {id: vaidya, where: 'kara, p. 168'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kara.n#2
+      hi: किरण
+      en: ray (of light)
+      usage: classical
+      source: {id: vaidya, where: 'kara, p. 168'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kara.n#3
+      hi: कर, टैक्स
+      en: tax, tribute
+      usage: classical
+      source: {id: vaidya, where: 'kara, p. 168'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pARi.n
+  lemma: pARi
+  pos: n
+  nominal: {stem: pARi, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pARi.n#1
+      hi: हाथ
+      en: hand
+      usage: classical
+      source: {id: vaidya, where: 'pARi, p. 428'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bAhu.n
+  lemma: bAhu
+  pos: n
+  nominal: {stem: bAhu, genders: [m]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bAhu.n#1
+      hi: बाँह, भुजा
+      en: arm
+      usage: classical
+      source: {id: vaidya, where: 'bAhu, p. 508'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Buja.n
+  lemma: Buja
+  pos: n
+  nominal: {stem: Buja, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Buja.n#1
+      hi: बाँह, भुजा
+      en: arm
+      usage: classical
+      source: {id: vaidya, where: 'Buja, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aNguli.n
+  lemma: aNguli
+  pos: n
+  nominal: {stem: aNguli, genders: [f]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aNguli.n#1
+      hi: उँगली
+      en: finger
+      usage: classical
+      source: {id: vaidya, where: 'aNguli, p. 6'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: naKa.n
+  lemma: naKa
+  pos: n
+  nominal: {stem: naKa, genders: [m, n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: naKa.n#1
+      hi: नाख़ून
+      en: nail, claw
+      usage: classical
+      source: {id: vaidya, where: 'naKa, p. 366'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAda.n
+  lemma: pAda
+  pos: n
+  nominal: {stem: pAda, genders: [m]}
+  level: 1
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pAda.n#1
+      hi: पैर
+      en: foot
+      usage: classical
+      examples:
+        - {sa: saH pAdAByAm gacCati, hi: वह पैदल जाता है।, en: He goes on foot., composed: true}
+      source: {id: vaidya, where: 'pAda, p. 430'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pAda.n#2
+      hi: चौथाई हिस्सा, श्लोक का चरण
+      en: quarter, a line of a verse
+      usage: classical
+      source: {id: vaidya, where: 'pAda, p. 430'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: caraRa.n
+  lemma: caraRa
+  pos: n
+  nominal: {stem: caraRa, genders: [m, n]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: caraRa.n#1
+      hi: पैर, चरण
+      en: foot
+      usage: classical
+      source: {id: vaidya, where: 'caraRa, p. 267'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jaNGA.n
+  lemma: jaNGA
+  pos: n
+  nominal: {stem: jaNGA, genders: [f]}
+  level: 4
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jaNGA.n#1
+      hi: पिंडली, टाँग
+      en: shank, leg below the knee
+      usage: classical
+      source: {id: vaidya, where: 'jaNGA, p. 282'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jAnu.n
+  lemma: jAnu
+  pos: n
+  nominal: {stem: jAnu, genders: [n, m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jAnu.n#1
+      hi: घुटना
+      en: knee
+      usage: classical
+      source: {id: vaidya, where: 'jAnu, p. 289'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hfdaya.n
+  lemma: hfdaya
+  pos: n
+  nominal: {stem: hfdaya, genders: [n]}
+  level: 1
+  topics: [body, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hfdaya.n#1
+      hi: दिल, हृदय
+      en: heart
+      usage: classical
+      examples:
+        - {sa: mAtuH hfdayam komalam, hi: माँ का दिल कोमल होता है।, en: A mother's heart is tender., composed: true}
+      source: {id: vaidya, where: 'hfdaya, p. 836'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hfd.n
+  lemma: hfd
+  pos: n
+  nominal: {stem: hfd, genders: [n]}
+  level: 4
+  topics: [body, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hfd.n#1
+      hi: दिल, मन
+      en: heart, mind
+      usage: classical
+      source: {id: vaidya, where: 'hfd, p. 836'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uras.n
+  lemma: uras
+  pos: n
+  nominal: {stem: uras, genders: [n]}
+  level: 4
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: uras.n#1
+      hi: छाती
+      en: chest, breast
+      usage: classical
+      source: {id: vaidya, where: 'uras, p. 146'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vakzas.n
+  lemma: vakzas
+  pos: n
+  nominal: {stem: vakzas, genders: [n]}
+  level: 4
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vakzas.n#1
+      hi: छाती
+      en: chest, breast
+      usage: classical
+      source: {id: vaidya, where: 'vakzas, p. 634'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udara.n
+  lemma: udara
+  pos: n
+  nominal: {stem: udara, genders: [n]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: udara.n#1
+      hi: पेट
+      en: belly, stomach
+      usage: classical
+      examples:
+        - {sa: udare vyaTA asti, hi: पेट में दर्द है।, en: There is pain in the belly., composed: true}
+      source: {id: vaidya, where: 'udara, p. 130'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pfzWa.n
+  lemma: pfzWa
+  pos: n
+  nominal: {stem: pfzWa, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pfzWa.n#1
+      hi: पीठ
+      en: back
+      usage: classical
+      source: {id: vaidya, where: 'pfzWa, p. 452'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pfzWa.n#2
+      hi: ऊपरी सतह, पन्ना
+      en: surface, page (of a book)
+      usage: classical
+      source: {id: vaidya, where: 'pfzWa, p. 452'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rakta.n
+  lemma: rakta
+  pos: n
+  nominal: {stem: rakta, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rakta.n#1
+      hi: ख़ून, रक्त
+      en: blood
+      usage: classical
+      source: {id: vaidya, where: 'rakta, p. 601'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: asTi.n
+  lemma: asTi
+  pos: n
+  nominal: {stem: asTi, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: asTi.n#1
+      hi: हड्डी
+      en: bone
+      usage: classical
+      note: {hi: 'रूप अनियमित: अस्थि, पर अस्थ्ना, अस्थ्नः।', en: 'Irregular: asthi, but asthnā, asthnaḥ.'}
+      source: {id: vaidya, where: 'asTi, p. 89'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAMsa.n
+  lemma: mAMsa
+  pos: n
+  nominal: {stem: mAMsa, genders: [n]}
+  level: 3
+  topics: [body, food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAMsa.n#1
+      hi: मांस
+      en: flesh, meat
+      usage: classical
+      source: {id: vaidya, where: 'mAMsa, p. 565'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tvac.n
+  lemma: tvac
+  pos: n
+  nominal: {stem: tvac, genders: [f]}
+  level: 4
+  topics: [body, senses]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: tvac.n#1
+      hi: त्वचा, चमड़ी
+      en: skin
+      usage: classical
+      source: {id: vaidya, where: 'tvac, p. 321'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prARa.n
+  lemma: prARa
+  pos: n
+  nominal: {stem: prARa, genders: [m]}
+  level: 3
+  topics: [body, life]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: prARa.n#1
+      hi: साँस, प्राणवायु
+      en: breath, breath of life
+      usage: classical
+      source: {id: vaidya, where: 'prARa, p. 487'}
+      hi_by: sanstok
+      reviewed: false
+    - id: prARa.n#2
+      hi: जान, प्राण
+      en: life
+      usage: classical
+      note: {hi: '"जान" के अर्थ में प्रायः बहुवचन: प्राणाः।', en: 'For "life" it is usually plural: prāṇāḥ.'}
+      examples:
+        - {sa: satyAya prARAn tyajati, hi: वह सच के लिए प्राण दे देता है।, en: He gives up his life for truth., composed: true}
+      source: {id: vaidya, where: 'prARa, p. 487'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SvAsa.n
+  lemma: SvAsa
+  pos: n
+  nominal: {stem: SvAsa, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SvAsa.n#1
+      hi: साँस
+      en: breath, breathing
+      usage: classical
+      source: {id: vaidya, where: 'SvAsa, p. 736'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rUpa.n
+  lemma: rUpa
+  pos: n
+  nominal: {stem: rUpa, genders: [n]}
+  level: 2
+  topics: [body, senses]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rUpa.n#1
+      hi: रूप, आकार
+      en: form, shape
+      usage: classical
+      examples:
+        - {sa: tasyAH rUpam manoharam, hi: उसका रूप मनोहर है।, en: Her beauty is charming., composed: true}
+      source: {id: vaidya, where: 'rUpa, p. 614'}
+      hi_by: sanstok
+      reviewed: false
+    - id: rUpa.n#2
+      hi: सुंदरता
+      en: beauty
+      usage: classical
+      source: {id: vaidya, where: 'rUpa, p. 614'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svAsTya.n
+  lemma: svAsTya
+  pos: n
+  nominal: {stem: svAsTya, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svAsTya.n#1
+      hi: स्वास्थ्य, सेहत
+      en: health
+      usage: classical
+      source: {id: vaidya, where: 'svAsTya, p. 823'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Arogya.n
+  lemma: Arogya
+  pos: n
+  nominal: {stem: Arogya, genders: [n]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Arogya.n#1
+      hi: नीरोग होना, सेहत
+      en: health, freedom from disease
+      usage: classical
+      examples:
+        - {sa: Arogyam paramam suKam, hi: सेहत सबसे बड़ा सुख है।, en: Health is the greatest happiness., composed: true}
+      source: {id: vaidya, where: 'Arogya, p. 106'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: roga.n
+  lemma: roga
+  pos: n
+  nominal: {stem: roga, genders: [m]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: roga.n#1
+      hi: रोग, बीमारी
+      en: disease, illness
+      usage: classical
+      examples:
+        - {sa: vEdyaH rogam jAnAti, hi: वैद्य रोग को पहचानता है।, en: The doctor knows the disease., composed: true}
+      source: {id: vaidya, where: 'roga, p. 615'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyADi.n
+  lemma: vyADi
+  pos: n
+  nominal: {stem: vyADi, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vyADi.n#1
+      hi: बीमारी, रोग
+      en: disease, illness
+      usage: classical
+      source: {id: vaidya, where: 'vyADi, p. 700'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jvara.n
+  lemma: jvara
+  pos: n
+  nominal: {stem: jvara, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jvara.n#1
+      hi: बुख़ार
+      en: fever
+      usage: classical
+      source: {id: vaidya, where: 'jvara, p. 295'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyaTA.n
+  lemma: vyaTA
+  pos: n
+  nominal: {stem: vyaTA, genders: [f]}
+  level: 3
+  topics: [body, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vyaTA.n#1
+      hi: दर्द, पीड़ा
+      en: pain, distress
+      usage: classical
+      source: {id: vaidya, where: 'vyaTA, p. 697'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pIqA.n
+  lemma: pIqA
+  pos: n
+  nominal: {stem: pIqA, genders: [f]}
+  level: 3
+  topics: [body, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pIqA.n#1
+      hi: दर्द, पीड़ा
+      en: pain, suffering
+      usage: classical
+      source: {id: vaidya, where: 'pIqA, p. 440'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vraRa.n
+  lemma: vraRa
+  pos: n
+  nominal: {stem: vraRa, genders: [m, n]}
+  level: 4
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vraRa.n#1
+      hi: घाव
+      en: wound, sore
+      usage: classical
+      source: {id: vaidya, where: 'vraRa, p. 702'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: OzaDa.n
+  lemma: OzaDa
+  pos: n
+  nominal: {stem: OzaDa, genders: [n]}
+  level: 2
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: OzaDa.n#1
+      hi: दवा
+      en: medicine
+      usage: classical
+      examples:
+        - {sa: rogI OzaDam pibati, hi: रोगी दवा पीता है।, en: The patient takes his medicine., composed: true}
+      source: {id: dcs_lookup, where: '363'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: bala.n
+  lemma: bala
+  pos: n
+  nominal: {stem: bala, genders: [n]}
+  level: 2
+  topics: [body, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: bala.n#1
+      hi: ताक़त, बल
+      en: strength, power
+      usage: classical
+      source: {id: vaidya, where: 'bala, p. 502'}
+      hi_by: sanstok
+      reviewed: false
+    - id: bala.n#2
+      hi: सेना
+      en: army, forces
+      usage: classical
+      source: {id: vaidya, where: 'bala, p. 502'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sakti.n
+  lemma: Sakti
+  pos: n
+  nominal: {stem: Sakti, genders: [f]}
+  level: 2
+  topics: [body, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Sakti.n#1
+      hi: शक्ति, क्षमता
+      en: power, ability, strength
+      usage: classical
+      source: {id: vaidya, where: 'Sakti, p. 704'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kzuDA.n
+  lemma: kzuDA
+  pos: n
+  nominal: {stem: kzuDA, genders: [f]}
+  level: 2
+  topics: [body, food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kzuDA.n#1
+      hi: भूख
+      en: hunger
+      usage: classical
+      examples:
+        - {sa: kzuDayA bAlaH roditi, hi: बच्चा भूख से रोता है।, en: The child cries from hunger., composed: true}
+      source: {id: vaidya, where: 'kzuDA, p. 222'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tfzRA.n
+  lemma: tfzRA
+  pos: n
+  nominal: {stem: tfzRA, genders: [f]}
+  level: 3
+  topics: [body, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tfzRA.n#1
+      hi: प्यास
+      en: thirst
+      usage: classical
+      source: {id: vaidya, where: 'tfzRA, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tfzRA.n#2
+      hi: लालसा, तृष्णा
+      en: craving, desire
+      usage: classical
+      examples:
+        - {sa: tfzRA na jIryati, hi: तृष्णा बूढ़ी नहीं होती।, en: Craving does not grow old., composed: true, source: {id: dcs, where: 'Bhartṛhari, Śatakatraya 3.7'}}
+      source: {id: vaidya, where: 'tfzRA, p. 315'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pipAsA.n
+  lemma: pipAsA
+  pos: n
+  nominal: {stem: pipAsA, genders: [f]}
+  level: 3
+  topics: [body, food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pipAsA.n#1
+      hi: प्यास
+      en: thirst
+      usage: classical
+      source: {id: vaidya, where: 'pipAsA, p. 438'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nidrA.n
+  lemma: nidrA
+  pos: n
+  nominal: {stem: nidrA, genders: [f]}
+  level: 2
+  topics: [body, rest]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nidrA.n#1
+      hi: नींद
+      en: sleep
+      usage: classical
+      examples:
+        - {sa: nidrA suKAya Bavati, hi: नींद सुख देती है।, en: Sleep gives comfort., composed: true}
+      source: {id: vaidya, where: 'nidrA, p. 380'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svapna.n
+  lemma: svapna
+  pos: n
+  nominal: {stem: svapna, genders: [m]}
+  level: 3
+  topics: [body, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svapna.n#1
+      hi: सपना
+      en: dream
+      usage: classical
+      examples:
+        - {sa: aham svapne mAtaram apaSyam, hi: मैंने सपने में माँ को देखा।, en: I saw my mother in a dream., composed: true}
+      source: {id: vaidya, where: 'svapna, p. 820'}
+      hi_by: sanstok
+      reviewed: false
+    - id: svapna.n#2
+      hi: नींद
+      en: sleep
+      usage: classical
+      source: {id: vaidya, where: 'svapna, p. 820'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: indriya.n
+  lemma: indriya
+  pos: n
+  nominal: {stem: indriya, genders: [n]}
+  level: 4
+  topics: [senses, body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: indriya.n#1
+      hi: इंद्रिय
+      en: sense organ, sense
+      usage: classical
+      source: {id: vaidya, where: 'indriya, p. 118'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hAsya.n
+  lemma: hAsya
+  pos: n
+  nominal: {stem: hAsya, genders: [n]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hAsya.n#1
+      hi: हँसी, हास्य
+      en: laughter, mirth
+      usage: classical
+      source: {id: vaidya, where: 'hAsya, p. 832'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jarA.n
+  lemma: jarA
+  pos: n
+  nominal: {stem: jarA, genders: [f]}
+  level: 4
+  topics: [body, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: jarA.n#1
+      hi: बुढ़ापा
+      en: old age
+      usage: classical
+      source: {id: vaidya, where: 'jarA, p. 285'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vArDakya.n
+  lemma: vArDakya
+  pos: n
+  nominal: {stem: vArDakya, genders: [n]}
+  level: 4
+  topics: [body, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vArDakya.n#1
+      hi: बुढ़ापा
+      en: old age
+      usage: classical
+      source: {id: vaidya, where: 'vArDakya, p. 655'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rogin.n
+  lemma: rogin
+  pos: n
+  nominal: {stem: rogin, genders: [m]}
+  level: 3
+  topics: [body, people]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rogin.n#1
+      hi: रोगी, बीमार
+      en: sick person, patient
+      usage: classical
+      source: {id: dcs_lookup, where: '79891'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyAyAma.n
+  lemma: vyAyAma
+  pos: n
+  nominal: {stem: vyAyAma, genders: [m]}
+  level: 3
+  topics: [body]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vyAyAma.n#1
+      hi: कसरत, व्यायाम
+      en: exercise, physical exertion
+      usage: classical
+      examples:
+        - {sa: vyAyAmena balam varDate, hi: कसरत से ताक़त बढ़ती है।, en: Strength grows with exercise., composed: true}
+      source: {id: vaidya, where: 'vyAyAma, p. 700'}
+      hi_by: sanstok
+      reviewed: false

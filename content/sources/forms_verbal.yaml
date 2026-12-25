@@ -1,0 +1,46 @@
+# Sources of the verb forms and of the words made from verbs (package sanstok.forms, without forms.nominal).
+# Rules are cited in the code by sutra number. "cited only": evidence for a fact; no wording is copied.
+sutrapatha:
+  label: Pāṇini, Aṣṭādhyāyī and Dhātupāṭha, with the derivation engine Vidyut 0.4.0 that applies them
+  url: https://github.com/ambuda-org/vidyut
+  licence: ancient texts; Vidyut code and data MIT
+dhatu_list:
+  label: Root list of ashtadhyayi.com, meanings in Hindi and English, transitivity, common roots (roots.tsv)
+  url: https://raw.githubusercontent.com/ashtadhyayi-com/data/master/dhatu/data.txt
+  licence: free to use with credit to ashtadhyayi.com
+dhatu_forms:
+  label: Participle tables and attested verb forms of ashtadhyayi.com, used only to check our own
+  url: https://github.com/ashtadhyayi-com/data/tree/master/dhatu
+  licence: free to use with credit to ashtadhyayi.com
+kashika:
+  label: Kāśikāvṛtti of Jayāditya and Vāmana, by sūtra number
+  url: https://raw.githubusercontent.com/ashtadhyayi-com/data/master/sutraani/kashika.txt
+  licence: ancient text; read on ashtadhyayi.com (free to use with credit)
+kaumudi:
+  label: Siddhāntakaumudī of Bhaṭṭoji Dīkṣita, by sūtra number
+  url: https://raw.githubusercontent.com/ashtadhyayi-com/data/master/sutraani/kaumudi.txt
+  licence: old text, out of copyright; read on ashtadhyayi.com (free to use with credit)
+whitney:
+  label: W. D. Whitney, Sanskrit Grammar, 2nd edition, 1889, by section
+  url: https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)
+  licence: out of copyright
+kale:
+  label: M. R. Kale, A Higher Sanskrit Grammar, by section
+  url: https://archive.org/details/HigherSanskritGrammarKale7thEdition
+  licence: cited only
+speijer:
+  label: J. S. Speijer, Sanskrit Syntax, 1886, by section
+  url: https://archive.org/details/sanskritsyntax00speigoog
+  licence: out of copyright
+dcs:
+  label: O. Hellwig, Digital Corpus of Sanskrit; counts that decide which permitted form comes first, and the list of nouns in -a and -ti (nouns.txt)
+  url: https://github.com/OliverHellwig/sanskrit
+  licence: CC BY 4.0
+note04:
+  label: Research note 04, the finite verb (paradigms, voice, passive, derived verbs, prefixes)
+  url: ""
+  licence: our own
+note05:
+  label: Research note 05, participles and other words made from verbs, §1-§5
+  url: ""
+  licence: our own

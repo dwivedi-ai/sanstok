@@ -1,0 +1,218 @@
+id: D15
+steps:
+  - kind: explain
+    text:
+      hi: |
+        एक कर्ता हो तो मेल आसान है। कठिनाई तब आती है जब कर्ता दो हों: एक पुरुष और एक स्त्री, या “मैं और तुम”, या “यह अथवा वह”।
+
+        ### “और” वाले कर्ता: सबको जोड़ लीजिए
+
+        | कर्ता | क्रिया या विशेषण | उदाहरण |
+        |---|---|---|
+        | दो | द्विवचन | **रामः सीता च गच्छतः।** |
+        | तीन या अधिक | बहुवचन | **रामः सीता लक्ष्मणः च गच्छन्ति।** |
+        | पुरुष + स्त्री | पुल्लिंग | **रामः सीता च गतौ।** |
+        | “मैं” हो | उत्तम पुरुष | **त्वम् अहं च गच्छावः।** |
+        | “तुम” हो, “मैं” नहीं | मध्यम पुरुष | **त्वं रामः च गच्छथः।** |
+
+        हिन्दी में “राम और सीता गए” भी यही करती है: पुल्लिंग बहुवचन। केवल द्विवचन नया है।
+
+        **सह** वाला व्यक्ति गिनती में नहीं आता: **रामः सीतया सह गच्छति।**
+      en: |
+        With one doer, agreement is easy. The trouble begins when there are two: a man and a woman, or “you and I”, or “this one or that one”.
+
+        ### Doers joined by “and”: add them up
+
+        | Doers | Verb or adjective | Example |
+        |---|---|---|
+        | two | dual | **रामः सीता च गच्छतः।** |
+        | three or more | plural | **रामः सीता लक्ष्मणः च गच्छन्ति।** |
+        | man + woman | masculine | **रामः सीता च गतौ।** |
+        | “I” is among them | first person | **त्वम् अहं च गच्छावः।** |
+        | “you” but no “I” | second person | **त्वं रामः च गच्छथः।** |
+
+        Hindi does the same when it says that Rāma and Sītā went: masculine, more than one. Only the dual is new.
+
+        Someone added with **सह** is not counted: **रामः सीतया सह गच्छति।**
+  - kind: explain
+    text:
+      hi: |
+        ### चीज़ें हों तो
+
+        - एक भी नपुंसक हो तो सब मिलकर नपुंसक: **वृक्षः लता पुष्पं च रम्याणि।**
+        - पुल्लिंग + स्त्रीलिंग चीज़ों पर पंडित एकमत नहीं: आप्टे पुल्लिंग लिखते हैं, स्पाइयर नपुंसक दिखाते हैं। झगड़े से बच निकलिए, दोनों को एक शब्द में समेटकर: **वृक्षः लता च, एतत् द्वयं रम्यम्।**
+
+        **द्वयम्** = दो का समूह, **युगलम्** = जोड़ी। ये दो बताते हैं, पर स्वयं एकवचन हैं: **कपोतयुगलम् अत्र वसति।**
+
+        ### “या” वाले कर्ता: सबसे पास वाला जीतता है
+
+        **रामः सीता वा गच्छति।** = राम या सीता जाती है। **सः अहं वा गमिष्यामि।** = वह या मैं जाऊँगा।
+
+        ### जो अपना लिंग कभी नहीं छोड़ते
+
+        **पात्रम्** (योग्य व्यक्ति; बरतन), **प्रमाणम्** (मानक, अंतिम निर्णय), **आस्पदम्** = जगह, आधार, **स्थानम्** (स्थान)। विधेय में ये सदा नपुंसक एकवचन रहते हैं, कर्ता चाहे कोई हो। पर क्रिया कर्ता के साथ चलती है:
+
+        - **त्वं मम विश्वासस्य पात्रम् असि।** = तुम मेरे विश्वास के योग्य हो।
+        - **सज्जनाः प्रमाणम्।** = सज्जन ही प्रमाण हैं।
+      en: |
+        ### When they are things
+
+        - If even one is neuter, together they are neuter: **वृक्षः लता पुष्पं च रम्याणि।**
+        - On masculine + feminine things the scholars differ: Apte writes the masculine, Speijer finds the neuter. Step round the quarrel by gathering the two into one word: **वृक्षः लता च, एतत् द्वयं रम्यम्।**
+
+        **द्वयम्** = a set of two, **युगलम्** = a pair. They mean two but are themselves singular: **कपोतयुगलम् अत्र वसति।**
+
+        ### Doers joined by “or”: the nearest wins
+
+        **रामः सीता वा गच्छति।** = Rāma or Sītā goes. **सः अहं वा गमिष्यामि।** = He or I shall go.
+
+        ### Those that never give up their gender
+
+        **पात्रम्** (a worthy person; a vessel), **प्रमाणम्** (standard, last word), **आस्पदम्** = seat, ground, **स्थानम्** (place). Said of a subject, these always stay neuter singular, whatever the subject is. But the verb goes with the subject:
+
+        - **त्वं मम विश्वासस्य पात्रम् असि।** = You deserve my trust.
+        - **सज्जनाः प्रमाणम्।** = Good people are the standard.
+  - kind: read
+    text:
+      hi: |
+        भवभूति के नाटक उत्तररामचरित में वसिष्ठ की पत्नी अरुन्धती सीता के बारे में कहती हैं, जो उम्र में उनसे बहुत छोटी है। (**पूजा** = आदर, पूजा; **गुणी** = गुण वाला; **लिङ्गम्** = स्त्री या पुरुष होना; **वयः** = उम्र)
+
+        **गुणाः** बहुवचन पुल्लिंग है, **स्थानम्** एकवचन नपुंसक। यहाँ मेल का टूटना ही शुद्ध है।
+      en: |
+        In Bhavabhūti's play Uttararāmacarita, Arundhatī, the wife of Vasiṣṭha, says this of Sītā, who is many years younger than she is. (**पूजा** = honour, worship; **गुणी** = one with virtues; **लिङ्गम्** = being man or woman; **वयः** = age)
+
+        **गुणाः** is masculine plural, **स्थानम्** neuter singular. Here it is right that they do not match.
+    example:
+      text: "गुणाः पूजास्थानं गुणिषु न च लिङ्गं न च वयः।"
+      meaning: {hi: "गुणियों में आदर का स्थान उनके गुण हैं; न स्त्री-पुरुष होना, न उम्र।", en: "In people of virtue it is the virtues that earn honour, and neither sex nor age."}
+      source: {id: uttararamacarita, where: "4.11"}
+  - {kind: rule, rule: agree.mixed-gender}
+  - kind: exercise
+    exercise:
+      id: D15-1
+      kind: match
+      prompt: {hi: "कर्ता को उसकी क्रिया से जोड़िए।", en: "Match the doers with their verb."}
+      options: ["**त्वम् अहं च**|**गच्छावः**", "**त्वं रामः च**|**गच्छथः**", "**रामः सीता च**|**गच्छतः**", "**रामः सीता लक्ष्मणः च**|**गच्छन्ति**", "**रामः सीता वा**|**गच्छति**"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "पहले देखिए कि “मैं” या “तुम” है क्या, फिर गिनिए।", en: "First look for “I” or “you”, then count."}]
+      skills: [agree.mixed, agree.verb]
+  - kind: exercise
+    exercise:
+      id: D15-2
+      kind: choose
+      prompt: {hi: "“माँ और पिता आ गए” कैसे लिखेंगे?", en: "How do you write “Mother and father have come”?"}
+      options: ["**माता पिता च आगते।**", "**माता पिता च आगतौ।**", "**माता पिता च आगताः।**"]
+      answers: ["1"]
+      hints: [{hi: "दो लोग, एक स्त्री और एक पुरुष।", en: "Two people, one woman and one man."}]
+      skills: [agree.mixed, agree.ta]
+  - kind: exercise
+    exercise:
+      id: D15-3
+      kind: fill
+      prompt: {hi: "तुम और मैं कल मिलेंगे। (**मिलति** = मिलता है)", en: "You and I shall meet tomorrow. (**मिलति** = meets)"}
+      show: "त्वम् अहं च श्वः ___।"
+      answers: ["(मेलिष्यावः/मिलिष्यावः)"]
+      hints: [{hi: "“मैं” जहाँ हो, वहाँ उत्तम पुरुष। और आप दो हैं।", en: "Where “I” is present the verb is first person. And there are two of you."}]
+      explain: {hi: "व्याकरण से **मेलिष्यावः** बनता है; आज के लेखों में **मिलिष्यावः** भी मिलता है।", en: "Grammar gives **मेलिष्यावः**; **मिलिष्यावः** is also seen in writing today."}
+      skills: [agree.mixed, tense.lrt]
+  - kind: exercise
+    exercise:
+      id: D15-4
+      kind: fill
+      prompt: {hi: "फल, फूल और पेड़ सब सुंदर हैं।", en: "The fruit, the flower and the tree are all lovely."}
+      show: "फलं पुष्पं वृक्षः च सर्वाणि ___ सन्ति।"
+      answers: ["(रम्याणि/सुन्दराणि/मनोहराणि/शोभनानि)"]
+      hints: [{hi: "एक भी नपुंसक हो तो सब नपुंसक, और ये तीन हैं।", en: "If even one is neuter, all are; and there are three."}]
+      skills: [agree.mixed, agree.adj]
+  - kind: exercise
+    exercise:
+      id: D15-5
+      kind: choose
+      prompt: {hi: "“तुम मेरे स्नेह के पात्र हो।” (एक स्त्री से)", en: "“You are worthy of my affection.” (to a woman)"}
+      options: ["**त्वं मम स्नेहस्य पात्रा असि।**", "**त्वं मम स्नेहस्य पात्रम् अस्ति।**", "**त्वं मम स्नेहस्य पात्रम् असि।**"]
+      answers: ["2"]
+      hints: [{hi: "यह शब्द अपना लिंग नहीं बदलता, और क्रिया “तुम” के साथ चलती है।", en: "This word does not change its gender, and the verb goes with “you”."}]
+      skills: ["word:pAtra.n", agree.mixed]
+  - kind: exercise
+    exercise:
+      id: D15-6
+      kind: fix
+      prompt: {hi: "क्रिया किसके साथ चल रही है? सुधारिए: गुण ही आदर का स्थान हैं।", en: "Which word is the verb following? Repair: Virtues are the ground of respect."}
+      show: "गुणाः आदरस्य स्थानम् अस्ति।"
+      answers: ["गुणाः आदरस्य_स्थानं सन्ति", "गुणाः आदरस्य_स्थानम्"]
+      hints: [{hi: "कर्ता **गुणाः** है, विधेय नहीं।", en: "The subject is **गुणाः** and not the noun after it."}]
+      skills: [agree.verb, agree.mixed]
+  - kind: exercise
+    exercise:
+      id: D15-7
+      kind: fix
+      prompt: {hi: "“या” में जोड़ नहीं लगता। सुधारिए: भाई या मैं माँ की सेवा करूँगा/करूँगी।", en: "With “or” nothing is added up. Repair: My brother or I shall look after mother."}
+      show: "भ्राता अहं वा मातरं सेविष्यावहे।"
+      answers: ["भ्राता अहं_वा मातरं सेविष्ये"]
+      hints: [{hi: "क्रिया के सबसे पास कौन है? वही उसका पुरुष और वचन तय करेगा।", en: "Who stands nearest to the verb? That one decides its person and number."}]
+      skills: [agree.mixed, verb.atmanepada]
+  - kind: exercise
+    exercise:
+      id: D15-8
+      kind: type_form
+      prompt: {hi: "“यह जोड़ी सुंदर है” के लिए विशेषण का रूप लिखिए।", en: "Write the adjective for “this pair is beautiful”."}
+      show: "एतत् युगलं + सुन्दर"
+      answers: ["सुन्दरम्"]
+      hints: [{hi: "जोड़ी दो की है, पर शब्द एक है।", en: "There are two in the pair, but the word is one."}]
+      skills: ["word:yugala.n", agree.adj]
+  - kind: exercise
+    exercise:
+      id: D15-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: इस विषय में आप ही प्रमाण हैं। (आदर से, एक व्यक्ति; **विषयः** = विषय)", en: "Build the sentence: In this matter you yourself are the authority. (respectfully, one person; **विषयः** = matter)"}
+      options: ["प्रमाणम्", "भवान्", "विषये", "एव", "अस्मिन्"]
+      answers: ["अस्मिन्_विषये भवान्_एव प्रमाणम्"]
+      hints: [{hi: "पहले “कहाँ”, फिर “कौन”, और “ही” उसके ठीक बाद।", en: "First where, then who, with “yourself” right after it."}]
+      explain: {hi: "हितोपदेश में राजा अपने पुत्र पंडित को सौंपते हुए यही कहते हैं: “भवन्तः प्रमाणम्”।", en: "In the Hitopadeśa a king says just this as he hands his sons to a scholar: “भवन्तः प्रमाणम्”."}
+      skills: ["word:pramARa.n", pron.idam, use.bhavat]
+  - kind: exercise
+    exercise:
+      id: D15-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए। (**आस्थानम्** = राजसभा)", en: "Write the meaning. (**आस्थानम्** = royal court)"}
+      show: "राजा राज्ञी च आस्थानं प्रविष्टौ। द्वयम् अपि शोभते स्म।"
+      answers: ["hi:राजा और रानी राजसभा में आए। दोनों ही शोभा दे रहे थे।", "hi:राजा और रानी ने दरबार में प्रवेश किया। दोनों सुंदर लगते थे।", "en:The king and the queen entered the court. Both looked splendid.", "en:King and queen came into the royal court, and the pair of them shone."]
+      hints: [{hi: "**द्वयम् अपि** = दोनों ही। **शोभते** के साथ **स्म** भूतकाल है।", en: "**द्वयम् अपि** = both of them. **शोभते** with **स्म** is past."}]
+      skills: ["word:dvaya.n", agree.mixed, syntax.sma]
+  - kind: exercise
+    exercise:
+      id: D15-11
+      kind: to_sanskrit
+      prompt: {hi: "मेरी बहन और मेरा भाई गाँव गए।", en: "My sister and my brother went to the village."}
+      answers: ["मम भगिनी [मम] भ्राता च ग्रामं (गतौ/अगच्छताम्/गतवन्तौ)", "मम भ्राता [मम] भगिनी च ग्रामं (गतौ/अगच्छताम्/गतवन्तौ)"]
+      hints: [{hi: "दो हैं, और उनमें एक पुरुष है।", en: "There are two, and one of them is a man."}]
+      skills: [agree.mixed, krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: D15-12
+      kind: to_sanskrit
+      prompt: {hi: "तुम, मैं और हमारे मित्र यह कार्य करेंगे।", en: "You, I and our friends will do this work."}
+      answers: ["त्वम् अहम् (अस्माकं/आवयोः)_मित्राणि च (एतत्_कार्यं/इदं_कार्यं/कार्यम्_इदं/कार्यम्_एतत्) करिष्यामः"]
+      hints: [{hi: "दो से अधिक, और “मैं” शामिल है।", en: "More than two, and “I” is among them."}]
+      skills: [agree.mixed, tense.lrt, "word:mitra.n"]
+  - kind: write
+    text:
+      hi: |
+        दो लोगों की एक जोड़ी चुनिए जिन्हें आप पास से जानते हैं: दादा-दादी, दो बहनें, आप और एक मित्र। लिखिए कि वे साथ क्या करते हैं, और कहाँ एक-दूसरे से अलग हैं। हर वाक्य में कर्ता बदलिए: कभी दोनों, कभी एक, कभी “यह या वह”।
+
+        फिर जाँचिए:
+        - दोनों साथ हैं तो क्रिया द्विवचन में?
+        - **-तः** वाले रूप में स्त्री और पुरुष साथ हैं तो पुल्लिंग?
+        - **पात्रम्** या **प्रमाणम्** आया हो तो वह नपुंसक ही रहा?
+      en: |
+        Choose a pair of people you know closely: grandparents, two sisters, you and a friend. Write what they do together, and where they differ. Change the doer from sentence to sentence: now both, now one, now “this one or that one”.
+
+        Then check:
+        - When both act, is the verb dual?
+        - When a man and a woman share a form in **-तः**, is it masculine?
+        - If **पात्रम्** or **प्रमाणम्** appears, has it stayed neuter?
+    exercise:
+      id: D15-13
+      kind: free_write
+      prompt: {hi: "एक जोड़ी का चित्र, आठ वाक्यों में।", en: "A portrait of a pair, in eight sentences."}
+      skills: [agree.mixed]

@@ -1,0 +1,486 @@
+rule	kind	hi	en
+1.2.17	stem	“स्था, दा, धा” का “आ” यहाँ “इ” बनता है: “अस्थित, अदित”।	The ā of sthā, dā, dhā becomes i here: asthita, adita.
+2.4.36	stem	“अद्” (खाना) यहाँ “जग्ध्” बनता है: “जग्ध”।	The root ad “eat” becomes jagdh here: jagdha.
+2.4.37	stem	यहाँ “अद्” (खाना) की जगह “घस्” आता है।	Here ghas stands in for ad “eat”.
+2.4.38	stem	यहाँ “अद्” (खाना) की जगह “घस्” आता है: “घास”।	Here ghas stands in for ad “eat”: ghāsa “fodder”.
+2.4.40	stem	यहाँ “अद्” (खाना) की जगह “घस्” भी आता है।	Here ghas may stand in for ad “eat”.
+2.4.41	stem	यहाँ “वे” (बुनना) की जगह “वय्” भी आता है।	Here vay may stand in for ve “weave”.
+2.4.42	stem	यहाँ “हन्” की जगह “वध” आता है: “वध्यात्”।	Here vadha stands in for han: vadhyāt.
+2.4.43	stem	यहाँ “हन्” की जगह “वध” आता है: “अवधीत्”।	Here vadha stands in for han: avadhīt.
+2.4.44	stem	यहाँ “हन्” की जगह “वध” भी आता है।	Here vadha may stand in for han.
+2.4.45	stem	यहाँ “इ” (जाना) की जगह “गा” आता है: “अगात्”।	Here gā stands in for i “go”: agāt.
+2.4.46	stem	यहाँ “इ” (जाना) की जगह “गम्” आता है: “गमयति”।	Here gam stands in for i “go”: gamayati.
+2.4.47	stem	यहाँ “इ” (जाना) की जगह “गम्” आता है।	Here gam stands in for i “go”.
+2.4.49	stem	यहाँ पढ़ने वाले “इ” की जगह “गा” आता है: “अधिजगे”।	Here gā stands in for i “study”: adhijage.
+2.4.50	stem	यहाँ पढ़ने वाले “इ” की जगह “गा” भी आता है।	Here gā may stand in for i “study”.
+2.4.52	stem	“अस्” (होना) के ये रूप “भू” से बनते हैं।	as “be” borrows these forms from bhū.
+2.4.53	stem	“ब्रू” (बोलना) के ये रूप “वच्” से बनते हैं: “उवाच, वक्ष्यति”।	brū “speak” borrows these forms from vac: uvāca, vakṣyati.
+2.4.54	stem	“चक्ष्” (कहना) के ये रूप “ख्या” से बनते हैं।	cakṣ “tell” borrows these forms from khyā.
+2.4.55	stem	“चक्ष्” (कहना) के ये रूप “ख्या” से भी बनते हैं।	cakṣ “tell” may borrow these forms from khyā.
+2.4.56	stem	“अज्” (हाँकना) के ये रूप “वी” से बनते हैं।	aj “drive” borrows these forms from vī.
+2.4.72	hide	इस क्रिया (दूसरे गण) में प्रत्यय सीधे धातु से जुड़ता है।	In class 2 the ending is joined straight to the root.
+2.4.75	hide	इस क्रिया (तीसरे गण) में प्रत्यय सीधे जुड़ता है और धातु दोहराई जाती है।	In class 3 the ending is joined straight on, and the root is doubled.
+2.4.77	drop	इन धातुओं में बीच का “स्” हट जाता है।	With these roots the -s- drops out.
+2.4.78	drop	यहाँ बीच का “स्” हट सकता है।	Here the -s- may drop out.
+2.4.79	drop	“तन्, कृ” आदि में बीच का “स्” यहाँ हट सकता है: “अकृत”।	In tan, kṛ and others the -s- may drop here: akṛta.
+2.4.85	ending	लुट् में “वह, वे” के लिए अलग प्रत्यय हैं: “आ, रौ, रः”।	The distant future has its own endings for “he, they”: -ā, -rau, -raḥ.
+3.1.5	mark	इस क्रिया में “स” सदा जुड़ता है, “चाहना” का अर्थ नहीं रहता।	This verb always adds -sa-, without the sense “want”.
+3.1.6	mark	इस क्रिया में “स” सदा जुड़ता है, “चाहना” का अर्थ नहीं रहता।	This verb always adds -sa-, without the sense “want”.
+3.1.7	mark	“करना चाहता है” के लिए “स” जुड़ता है।	To mean “wants to do”, -sa- is added.
+3.1.22	mark	“बार-बार” या “ज़ोर से” के लिए “य” जुड़ता है और धातु दोहराई जाती है।	To mean “again and again” or “hard”, -ya- is added and the root is doubled.
+3.1.23	mark	चलने की क्रियाओं में इसका अर्थ है “टेढ़ा-मेढ़ा चलना”।	With verbs of motion this means going in a winding way.
+3.1.24	mark	इन क्रियाओं में इसका अर्थ है “बुरी तरह करना”।	With these verbs it means doing the thing badly.
+3.1.25	mark	दसवें गण की क्रिया में धातु के बाद “इ” जुड़ता है, जो आगे “अय” बनता है।	Verbs of class 10 add -i-, which then becomes -aya-.
+3.1.26	mark	“करवाना” का अर्थ देने के लिए “इ” जुड़ता है, जो आगे “अय” बनता है।	To mean “make someone do”, -i- is added; it then becomes -aya-.
+3.1.28	mark	इस धातु के बाद “आय” जुड़ता है।	This root adds -āya-.
+3.1.30	mark	“कम्” (चाहना) के बाद “इ” जुड़ता है: “कामय”।	The root kam “desire” adds -i-: kāmaya-.
+3.1.32	hide	यहाँ से पूरा टुकड़ा नई धातु माना जाता है।	From here on the whole counts as a new root.
+3.1.33	mark	भविष्य की पहचान: धातु के बाद “स्य” (लुट् में “तास्”) जुड़ता है।	The sign of the future: -sya- (in the distant future -tās-) after the root.
+3.1.35	mark	इस भूतकाल (लिट्) में लम्बी क्रियाओं में “आम्” जुड़ता है, फिर “था” जैसी सहायक क्रिया आती है।	In this past tense longer verbs add -ām and then a helping verb.
+3.1.36	mark	इस भूतकाल (लिट्) में इस क्रिया में “आम्” जुड़ता है, फिर सहायक क्रिया आती है।	In this past tense this verb adds -ām and then a helping verb.
+3.1.37	mark	इस भूतकाल (लिट्) में इस क्रिया में “आम्” जुड़ता है, फिर सहायक क्रिया आती है।	In this past tense this verb adds -ām and then a helping verb.
+3.1.38	mark	यह क्रिया “आम्” और सहायक क्रिया भी ले सकती है।	This verb may also take -ām with a helping verb.
+3.1.39	mark	यह क्रिया “आम्” और सहायक क्रिया भी ले सकती है।	This verb may also take -ām with a helping verb.
+3.1.40	mark	“आम्” के बाद सहायक क्रिया आती है: “कृ” (करना), “अस्” या “भू” (होना)।	After -ām comes a helping verb: kṛ “do”, as or bhū “be”.
+3.1.41	mark	आज्ञा में “विद्” यह लम्बा रूप भी लेता है।	In commands the root vid may also take this longer form.
+3.1.43	skip	लुङ् का चिह्न	Aorist sign
+3.1.44	mark	इस भूतकाल (लुङ्) की पहचान: धातु के बाद “स्”।	The sign of this past tense: an -s- after the root.
+3.1.45	mark	इस भूतकाल में यहाँ “स” जुड़ता है।	Here this past tense adds -sa-.
+3.1.46	mark	इस भूतकाल में यहाँ “स” जुड़ता है।	Here this past tense adds -sa-.
+3.1.47	skip	“दृश्” इस भूतकाल में “स” नहीं लेता।	The root dṛś does not take -sa- in this past tense.
+3.1.48	mark	इस भूतकाल में यहाँ “अ” जुड़ता है और धातु दोहराई जाती है।	Here this past tense adds -a- and doubles the root.
+3.1.52	mark	इस भूतकाल में यह क्रिया “स्” नहीं, “अ” लेती है।	In this past tense the verb takes -a- instead of -s-.
+3.1.53	mark	इस भूतकाल में यह क्रिया “स्” नहीं, “अ” लेती है।	In this past tense the verb takes -a- instead of -s-.
+3.1.54	mark	यहाँ “स्” या “अ”, दोनों ठीक हैं।	Here either -s- or -a- is right.
+3.1.55	mark	इस भूतकाल में यह क्रिया “स्” नहीं, “अ” लेती है।	In this past tense the verb takes -a- instead of -s-.
+3.1.56	mark	इस भूतकाल में यह क्रिया “स्” नहीं, “अ” लेती है।	In this past tense the verb takes -a- instead of -s-.
+3.1.57	mark	यहाँ “स्” की जगह “अ” भी आ सकता है।	Here -a- may stand instead of -s-.
+3.1.58	mark	यहाँ “स्” की जगह “अ” भी आ सकता है।	Here -a- may stand instead of -s-.
+3.1.61	mark	यहाँ “स्” की जगह “इ” भी आ सकता है।	Here -i may stand instead of -s-.
+3.1.66	mark	“किया गया” के इस रूप में धातु के बाद केवल “इ” आता है।	In this form, “was done”, only -i follows the root.
+3.1.67	mark	“किया जाता है” कहने के लिए धातु के बाद “य” जुड़ता है।	To say “is done”, -ya- is added after the root.
+3.1.68	mark	धातु और प्रत्यय के बीच “अ” जुड़ता है। अधिकतर क्रियाएँ (पहला गण) ऐसे ही चलती हैं।	An -a- goes between root and ending. Most verbs (class 1) work this way.
+3.1.69	mark	इस क्रिया (चौथे गण) में धातु के बाद “य” जुड़ता है।	Verbs of class 4 add -ya- after the root.
+3.1.70	mark	यह क्रिया “य” भी ले सकती है, “अ” भी।	This verb may take -ya- as well as -a-.
+3.1.73	mark	इस क्रिया (पाँचवें गण) में धातु के बाद “नु” जुड़ता है।	Verbs of class 5 add -nu- after the root.
+3.1.74	mark	“श्रु” (सुनना) वर्तमान में “शृ” बनता है और “नु” लेता है।	The root śru “hear” becomes śṛ here and adds -nu-.
+3.1.76	mark	यह क्रिया “नु” भी ले सकती है।	This verb may also add -nu-.
+3.1.77	mark	इस क्रिया (छठे गण) में “अ” जुड़ता है, पर धातु का स्वर नहीं बदलता।	Verbs of class 6 add -a- but keep the root vowel unchanged.
+3.1.78	mark	इस क्रिया (सातवें गण) में धातु के भीतर “न” आता है।	Verbs of class 7 take a -na- inside the root.
+3.1.79	mark	इस क्रिया (आठवें गण) में धातु के बाद “उ” जुड़ता है।	Verbs of class 8 add -u- after the root.
+3.1.81	mark	इस क्रिया (नौवें गण) में धातु के बाद “ना” जुड़ता है।	Verbs of class 9 add -nā- after the root.
+3.1.82	mark	यह क्रिया “ना” या “नु”, दोनों ले सकती है।	This verb may add either -nā- or -nu-.
+3.1.96	mark	“करना चाहिए” के लिए “तव्य” या “अनीय” जुड़ता है।	To say “must be done”, -tavya or -anīya is added.
+3.1.97	mark	“करने योग्य” के लिए “य” जुड़ता है।	To say “fit to be done”, -ya is added.
+3.1.98	mark	“करने योग्य” के लिए “य” जुड़ता है।	To say “fit to be done”, -ya is added.
+3.1.99	mark	“करने योग्य” के लिए “य” जुड़ता है: “शक्य, सह्य”।	To say “fit to be done”, -ya is added: śakya, sahya.
+3.1.100	mark	“करने योग्य” के लिए “य” जुड़ता है: “गद्य, चर्य”।	To say “fit to be done”, -ya is added: gadya, carya.
+3.1.102	mark	“वह्” से “वह्य” बनता है: गाड़ी, जिससे ढोया जाए।	From vah comes vahya “a vehicle”, that by which one carries.
+3.1.103	mark	“ऋ” से “अर्य” बनता है: स्वामी या वैश्य।	From ṛ comes arya “master” or “merchant”.
+3.1.109	mark	“करने योग्य” के लिए “य” जुड़ता है; यहाँ धातु का स्वर नहीं बढ़ता।	To say “fit to be done”, -ya is added; here the root vowel does not grow.
+3.1.110	mark	“करने योग्य” के लिए “य” जुड़ता है; यहाँ धातु का स्वर नहीं बढ़ता।	To say “fit to be done”, -ya is added; here the root vowel does not grow.
+3.1.111	mark	“खन्” (खोदना) से “खेय” बनता है: खोदने योग्य।	From khan “dig” comes kheya “to be dug”.
+3.1.112	mark	“भृ” (पालना) से “भृत्य” बनता है: जिसका पालन हो, सेवक।	From bhṛ “support” comes bhṛtya “one to be supported, a servant”.
+3.1.120	mark	“कृ” और “वृष्” में “य” से पहले स्वर बढ़ भी सकता है, नहीं भी: “कार्य, कृत्य”।	In kṛ and vṛṣ the vowel before -ya may grow or not: kārya, kṛtya.
+3.1.124	mark	“करने योग्य” के लिए “य” जुड़ता है और धातु का स्वर बढ़ता है।	To say “fit to be done”, -ya is added and the root vowel grows.
+3.1.125	mark	“अवश्य करने योग्य” के लिए “य” जुड़ता है।	To say “certainly to be done”, -ya is added.
+3.1.126	mark	“करने योग्य” के लिए “य” जुड़ता है और धातु का स्वर बढ़ता है: “वाप्य”।	To say “fit to be done”, -ya is added and the root vowel grows: vāpya.
+3.1.133	mark	“करने वाला” के लिए “तृ” या “अक” जुड़ता है।	To name the doer, -tṛ or -aka is added.
+3.1.134	mark	“करने वाला” के लिए यह प्रत्यय जुड़ता है।	This suffix names the doer.
+3.2.78	mark	“जिसका यह स्वभाव है” के लिए “इन्” जुड़ता है।	To say “who does it by habit”, -in is added.
+3.2.102	mark	“हो चुका” के लिए “त” जुड़ता है (करने वाले के लिए “तवत्”)।	To say “done”, -ta is added (for the doer, -tavat).
+3.2.124	mark	“करता हुआ” के लिए “अत्” (आत्मनेपद में “मान” या “आन”) जुड़ता है।	To say “doing”, -at is added (-māna or -āna with the other set of endings).
+3.2.187	mark	“त” जुड़ता है; इन धातुओं में अर्थ अभी का भी होता है: “भीत”, जो डरा हुआ है।	-ta is added; with these roots it also speaks of now: bhīta “who is afraid”.
+3.3.10	mark	“करने के लिए” के अर्थ में “तुम्” जुड़ता है।	To say “in order to do”, -tum is added.
+3.3.14	mark	“करने वाला है” के लिए भविष्य के “स्य” के बाद “त्” या “मान” आता है।	To say “about to do”, -t or -māna follows the -sya- of the future.
+3.3.16	mark	नाम बनाने के लिए “अ” जुड़ता है और धातु का स्वर बढ़ता है: “पाद, रोग, वेश”।	To make a noun, -a is added and the root vowel grows: pāda, roga, veśa.
+3.3.17	mark	“सृ” से “सार” बनता है: जो टिकता है, मुख्य भाग।	From sṛ comes sāra “what lasts, the core”.
+3.3.18	mark	काम का नाम बनाने के लिए “अ” जुड़ता है और धातु का स्वर बढ़ता है।	To name the action, -a is added and the root vowel grows.
+3.3.21	mark	पढ़ने वाले “इ” से “अध्याय, उपाध्याय” बनते हैं।	From i “study” come adhyāya “lesson” and upādhyāya “teacher”.
+3.3.24	mark	काम का नाम बनाने के लिए “अ” जुड़ता है और धातु का स्वर बढ़ता है: “भाव, नाय”।	To name the action, -a is added and the root vowel grows: bhāva, nāya.
+3.3.40	mark	हाथ से चुनने के अर्थ में “चि” का स्वर बढ़ता है: “पुष्पप्रचाय”।	Of picking by hand the vowel of ci grows: puṣpapracāya “picking flowers”.
+3.3.41	mark	“चि” से “काय” बनता है: शरीर, निवास या ढेर।	From ci comes kāya “body, dwelling, heap”.
+3.3.56	mark	काम का नाम बनाने के लिए “अ” जुड़ता है।	To name the action, -a is added.
+3.3.57	mark	काम का नाम बनाने के लिए “अ” जुड़ता है।	To name the action, -a is added.
+3.3.58	mark	काम का नाम बनाने के लिए “अ” जुड़ता है।	To name the action, -a is added.
+3.3.76	mark	“हन्” से “वध” बनता है: मारना।	From han comes vadha “killing”.
+3.3.94	mark	काम या उसके फल का नाम बनाने के लिए “ति” जुड़ता है।	To name the action or its result, -ti is added.
+3.3.95	mark	काम या उसके फल का नाम बनाने के लिए “ति” जुड़ता है।	To name the action or its result, -ti is added.
+3.3.96	mark	काम या उसके फल का नाम बनाने के लिए “ति” जुड़ता है।	To name the action or its result, -ti is added.
+3.3.97	stem	इस शब्द का रूप बना-बनाया सिखाया गया है: “ऊति, कीर्ति”।	This word is taught ready-made: ūti, kīrti.
+3.3.100	mark	“कृ” से स्त्रीलिंग नाम बनते हैं: “क्रिया, कृत्या, कृति”।	From kṛ come the feminine nouns kriyā, kṛtyā, kṛti.
+3.3.115	mark	काम का नाम बनाने के लिए “अन” जुड़ता है: “गमन”, जाना।	To name the action, -ana is added: gamana “going”.
+3.3.121	mark	“-अ” जोड़कर नाम बनता है।	A noun is made with -a.
+3.4.21	mark	“करके” के लिए “त्वा” जुड़ता है।	To say “having done”, -tvā is added.
+3.4.70	mark	“हो चुका” के लिए “त” जुड़ता है।	To say “done”, -ta is added.
+3.4.78	mark	“कौन, कितने” बताने वाला अंतिम टुकड़ा जुड़ता है।	The last piece is added: it tells who acts and how many.
+3.4.79	ending	आत्मनेपद के प्रत्यय में अंत “ए” होता है।	The ending of this set finishes in -e.
+3.4.80	ending	“से” प्रत्यय	The ending -se
+3.4.81	ending	लिट् के प्रत्यय	Endings of this past tense
+3.4.82	ending	लिट् के अपने प्रत्यय होते हैं।	This past tense has endings of its own.
+3.4.83	ending	“विद्” वर्तमान में भी लिट् वाले प्रत्यय ले सकता है।	In the present the root vid may take the endings of the past of old stories.
+3.4.84	ending	“ब्रू” की जगह “आह” भी आता है।	Instead of brū the form āha is also used.
+3.4.86	ending	आज्ञा में “ति” का “तु” होता है।	In commands -ti becomes -tu.
+3.4.87	ending	आज्ञा में “तू” के लिए “हि” आता है।	In commands the ending for “you” is -hi.
+3.4.89	ending	आज्ञा में “मैं” के लिए “नि” आता है।	In commands the ending for “I” is -ni.
+3.4.90	ending	आज्ञा में “ते” का “ताम्” होता है।	In commands -te becomes -tām.
+3.4.91	ending	आज्ञा में “से” का “स्व” होता है।	In commands -se becomes -sva.
+3.4.92	mark	आज्ञा में “मैं, हम” के प्रत्यय से पहले “आ” आता है।	In commands ā comes before the endings for “I” and “we”.
+3.4.93	ending	आज्ञा में “ए” का “ऐ” होता है।	In commands -e becomes -ai.
+3.4.99	ending	यहाँ “वस्, मस्” का अंतिम “स्” हट जाता है।	Here -vas and -mas lose their final s.
+3.4.100	ending	भूतकाल में “ति” का छोटा रूप “त्” आता है।	In the past -ti is cut down to -t.
+3.4.101	ending	भूतकाल के छोटे प्रत्यय	The short endings of the past
+3.4.102	optative	“चाहिए, सकता है” की पहचान: प्रत्यय से पहले “ई” जुड़ता है।	The sign of “should, may”: an ī is put before the ending.
+3.4.103	optative	“चाहिए, सकता है” की पहचान: प्रत्यय से पहले “या” जुड़ता है; “अ” के बाद वही “इ” बन जाता है।	The sign of “should, may”: yā is put before the ending; after -a- it turns into i.
+3.4.104	optative	आशीर्वाद की पहचान: प्रत्यय से पहले “या(स्)” जुड़ता है।	The sign of the blessing: yā(s) is put before the ending.
+3.4.105	ending	“वे” के लिए “रन्” आता है।	The ending for “they” is -ran.
+3.4.106	ending	“मैं” के लिए “अ” आता है।	The ending for “I” is -a.
+3.4.107	optative	प्रत्यय से पहले का चिह्न	The sign before the ending
+3.4.108	ending	“वे” के लिए “उः” आता है।	The ending for “they” is -uḥ.
+3.4.109	ending	“वे” के लिए “उः” आता है।	The ending for “they” is -uḥ.
+3.4.110	ending	“वे” के लिए “उः” आता है।	The ending for “they” is -uḥ.
+3.4.111	ending	“आ” पर समाप्त धातु में “वे” के लिए “उः” भी आता है।	After a root in -ā the ending for “they” may be -uḥ.
+3.4.112	ending	यहाँ “वे” के लिए “उः” भी आता है।	Here the ending for “they” may be -uḥ.
+4.1.4	mark	स्त्रीलिंग के लिए “आ” जुड़ता है।	An -ā is added for the feminine.
+6.1.8	copy	इस भूतकाल (लिट्) में धातु दोहराई जाती है। पहला टुकड़ा हल्का रहता है: क/ख → च, ग/ह → ज, भ → ब, स्वर ह्रस्व।	In this past tense the root is doubled. The first piece is made light: k → c, g and h → j, bh → b, and a short vowel.
+6.1.9	copy	यहाँ धातु दोहराई जाती है। पहला टुकड़ा हल्का रहता है: क/ख → च, ग/ह → ज, भ → ब।	Here the root is doubled. The first piece is made light: k → c, g and h → j, bh → b.
+6.1.10	copy	तीसरे गण की धातु दोहराई जाती है: दा → “ददाति”। पहला टुकड़ा हल्का रहता है।	Roots of class 3 are doubled: dā → dadāti. The first piece is made light.
+6.1.11	copy	इस भूतकाल में धातु दोहराई जाती है। पहला टुकड़ा हल्का रहता है।	In this past tense the root is doubled. The first piece is made light.
+6.1.15	stem	धातु का “य, व, र” “इ, उ, ऋ” में बदलता है: यज् → “इज्यते”, वच् → “उक्त”।	The ya, va, ra of the root turn into i, u, ṛ: yaj → ijyate, vac → ukta.
+6.1.16	stem	धातु का “य, व, र” “इ, उ, ऋ” में बदलता है: ग्रह् → “गृह्णाति”, प्रच्छ् → “पृच्छति”।	The ya, va, ra of the root turn into i, u, ṛ: grah → gṛhṇāti, prach → pṛcchati.
+6.1.17	copy	दोहराए हुए पहले टुकड़े का “य, व” “इ, उ” बनता है: “उवाच”।	In the doubled first piece ya, va become i, u: uvāca.
+6.1.19	stem	“स्वप्” आदि में यहाँ “व, य” “उ, इ” बनते हैं: “सोषुप्यते”।	In svap and others va, ya become u, i here: soṣupyate.
+6.1.45	stem	“गै, ध्यै” जैसी धातु का अंतिम स्वर यहाँ “आ” बनता है: “गास्यति”।	In roots like gai, dhyai the last vowel becomes ā here: gāsyati.
+6.1.48	stem	“क्री, जि” और पढ़ने वाले “इ” का स्वर यहाँ “आ” बनता है: “अध्यापयति”।	In krī, ji and i “study” the vowel becomes ā here: adhyāpayati.
+6.1.50	stem	इन धातुओं का अंतिम स्वर यहाँ “आ” बनता है।	In these roots the last vowel becomes ā here.
+6.1.51	stem	“ली” का स्वर यहाँ “आ” भी हो सकता है।	The vowel of lī may become ā here.
+6.1.54	stem	यहाँ स्वर “आ” भी हो सकता है।	Here the vowel may become ā.
+6.1.56	stem	“भी” का स्वर यहाँ “आ” भी हो सकता है: “भापयते”।	The vowel of bhī may become ā here: bhāpayate.
+6.1.58	stem	“दृश्, सृज्” में “ऋ” की जगह “र” आता है: “द्रक्ष्यति”।	In dṛś and sṛj, ṛ turns into ra: drakṣyati.
+6.1.59	stem	“कृष्, सृप्, स्पृश्” आदि में “ऋ” की जगह “र” भी आ सकता है।	In kṛṣ, sṛp, spṛś and others ṛ may turn into ra.
+6.1.64	hide	धातु-सूची का “ष्” यहाँ “स्” है।	The ṣ of the root list stands for s.
+6.1.65	hide	धातु-सूची का “ण्” यहाँ “न्” है।	The ṇ of the root list stands for n.
+6.1.66	optative	व्यंजन से पहले “य्, व्” हट जाता है।	y or v drops before a consonant.
+6.1.68	drop	व्यंजन के बाद अंत का अकेला “त्, स्” हट जाता है।	After a consonant a final -t or -s drops.
+6.1.71	mark	ह्रस्व स्वर वाली धातु और “य” के बीच “त्” आता है: “विजित्य”।	Between a short root vowel and -ya a t comes in: vijitya.
+6.1.73	mark	ह्रस्व स्वर के बाद “छ” से पहले “च्” आता है: “गच्छति”।	After a short vowel ch is doubled to cch: gacchati.
+6.1.75	mark	दीर्घ स्वर के बाद भी “छ” से पहले “च्” आता है।	After a long vowel too ch is doubled to cch.
+6.1.76	mark	यहाँ “छ” से पहले “च्” आ भी सकता है।	Here ch may be doubled to cch.
+6.1.77	sound	दूसरे स्वर से पहले इ → य्, उ → व्, ऋ → र्।	Before another vowel i → y, u → v, ṛ → r.
+6.1.78	sound	स्वर से पहले ए → अय्, ओ → अव्, ऐ → आय्, औ → आव्।	Before a vowel e → ay, o → av, ai → āy, au → āv.
+6.1.79	sound	यहाँ “य” से पहले भी ओ → अव् होता है।	Here o → av even before y.
+6.1.80	sound	यहाँ “य” से पहले भी ओ → अव् होता है: “भव्य”।	Here o → av even before y: bhavya.
+6.1.87	sound	अ + इ = ए, अ + उ = ओ, अ + ऋ = अर्।	a + i = e, a + u = o, a + ṛ = ar.
+6.1.88	sound	अ + ए = ऐ, अ + ओ = औ।	a + e = ai, a + o = au.
+6.1.89	sound	यहाँ मिलने पर “ऐ, औ” बनता है।	Here the two vowels join to ai or au.
+6.1.90	sound	भूतकाल का “आ” अगले स्वर से मिलकर पूरा बढ़ता है: आ + इ = ऐ।	The ā- of the past joins the next vowel and grows fully: ā + i = ai.
+6.1.91	sound	उपसर्ग का “अ” और धातु का “ऋ” मिलकर “आर्” बनते हैं।	The a of the prefix and the ṛ of the root join to ār.
+6.1.94	sound	उपसर्ग का “अ” धातु के “ए, ओ” में मिल जाता है।	The a of the prefix merges into the e or o of the root.
+6.1.96	sound	“उः” से पहले “आ” हट जाता है।	The ā drops before -uḥ.
+6.1.97	sound	दो “अ” मिलकर एक “अ” रह जाते हैं: गच्छ + अन्ति = “गच्छन्ति”।	Two short a's merge into one: gaccha + anti = gacchanti.
+6.1.101	sound	दो एक जैसे स्वर मिलकर एक दीर्घ स्वर बनते हैं: अ + अ = आ।	Two like vowels join into one long vowel: a + a = ā.
+6.1.107	sound	“अम्” से पहले का स्वर वैसा ही रहता है।	The vowel before -am stays as it is.
+6.1.108	hide	दोनों स्वर एक हो जाते हैं।	The two vowels become one.
+6.1.137	mark	“सम्, परि” के बाद सजाने के अर्थ में “कृ” के आगे “स्” आता है: “संस्कृत”।	After sam and pari, kṛ takes an s in the sense “refine”: saṃskṛta.
+6.1.138	mark	यहाँ “कृ” के आगे “स्” आता है।	Here kṛ takes an s in front.
+6.1.139	mark	“उप” के बाद कुछ अर्थों में “कृ” के आगे “स्” आता है।	After upa, in some senses, kṛ takes an s in front.
+6.3.111	stem	हटे हुए व्यंजन के बदले पहले का स्वर दीर्घ होता है: “ऊढ”।	To make up for the lost consonant the vowel before it becomes long: ūḍha.
+6.3.112	stem	“वह्, सह्” में यहाँ “अ” का “ओ” होता है: “वोढुम्”।	In vah and sah the a becomes o here: voḍhum.
+6.4.15	stem	“शम्, कम्, भ्रम्” आदि में “त” से पहले “अ” का “आ” होता है: “शान्त”।	In śam, kam, bhram and others a becomes ā before t: śānta.
+6.4.16	stem	“चाहना” के “स” से पहले स्वर दीर्घ होता है।	The vowel becomes long before the -sa- of wanting.
+6.4.18	stem	“क्रम्” का “अ” यहाँ दीर्घ भी हो सकता है: “क्रान्त्वा” या “क्रन्त्वा”।	The a of kram may be long here: krāntvā or krantvā.
+6.4.19	stem	यहाँ “व्” का “ऊ” होता है।	Here v becomes ū.
+6.4.20	stem	यहाँ “व” का “ऊ” होता है।	Here va becomes ū.
+6.4.23	drop	सातवें गण के “न” के बाद धातु का अपना “न्” हट जाता है।	After the -na- of class 7 the root's own n drops.
+6.4.24	drop	यहाँ धातु के भीतर का “न्” हट जाता है: बन्ध् → “बद्ध”।	Here the n inside the root drops: bandh → baddha.
+6.4.25	drop	“दंश्, सञ्ज्” का “न्” वर्तमान में हट जाता है: “दशति”।	daṃś and sañj lose their n in the present: daśati.
+6.4.32	drop	यहाँ धातु के भीतर का “न्” हट भी सकता है: “नष्ट्वा” या “नंष्ट्वा”।	Here the n inside the root may drop: naṣṭvā or naṃṣṭvā.
+6.4.34	stem	“शास्” का “आ” यहाँ “इ” बनता है: “शिष्य”।	The ā of śās becomes i here: śiṣya.
+6.4.37	drop	“गम्, हन्, मन्, तन्” आदि का अंतिम “म्, न्” यहाँ हट जाता है: “गत”।	gam, han, man, tan and others lose their final m or n here: gata.
+6.4.38	drop	“-य” से पहले अंतिम “म्, न्” हटता है; “म्” रह भी सकता है: “आगत्य” या “आगम्य”।	Before -ya the final m or n drops; an m may also stay: āgatya or āgamya.
+6.4.42	stem	“जन्, खन्, सन्” में “न्” की जगह स्वर दीर्घ होता है: “जात”।	In jan, khan, san the n gives way to a long vowel: jāta.
+6.4.43	stem	“य” से पहले भी यह हो सकता है: “जायते, खायते”।	Before y this may happen too: jāyate, khāyate.
+6.4.44	stem	“तन्” में “य” से पहले भी यह हो सकता है: “तायते”।	With tan too this may happen before y: tāyate.
+6.4.47	stem	“भ्रस्ज्” का यहाँ “भर्ज्” भी होता है।	The root bhrasj may become bharj here.
+6.4.48	drop	स्वर या “य” से पहले बीच का “अ” हट जाता है।	The a in between drops here.
+6.4.49	drop	व्यंजन के बाद का “य” यहाँ हट जाता है।	The y after a consonant drops here.
+6.4.51	drop	“करवाना” वाला “इ” यहाँ हट जाता है, पर उसका असर बना रहता है।	The -i- of “make do” drops here, but its effect stays.
+6.4.52	drop	“इत” से पहले बीच का “इ” हट जाता है: “कारित”।	Before -ita the -i- drops: kārita.
+6.4.55	stem	यहाँ “इ” हटता नहीं, “अय्” बनता है।	Here the -i- does not drop but becomes ay.
+6.4.56	stem	ह्रस्व स्वर के बाद “-य” से पहले “इ” का “अय्” रहता है: “प्रणमय्य”।	After a short vowel the -i- stays as ay before -ya: praṇamayya.
+6.4.59	stem	“क्षि” का स्वर “-य” से पहले दीर्घ होता है।	The vowel of kṣi becomes long before -ya.
+6.4.62	mark	कर्मवाच्य और भाववाच्य में यहाँ “इ” भी आ सकता है, और उससे पहले का स्वर बढ़ता है।	In the passive a linking -i- may come here, and the vowel before it grows.
+6.4.64	drop	यहाँ धातु का अंतिम “आ” हट जाता है।	Here the final ā of the root drops.
+6.4.65	stem	“य” से पहले धातु का “आ” “ई” बनता है, जो बढ़कर “ए” होता है: “देय”।	Before -ya the ā of the root becomes ī, which grows to e: deya.
+6.4.66	stem	“दा, धा, स्था, गा, पा” आदि का “आ” यहाँ “ई” बनता है: “दीयते, पीत”।	In dā, dhā, sthā, gā, pā and others ā becomes ī here: dīyate, pīta.
+6.4.67	stem	आशीर्वाद में “दा, धा, स्था” आदि का “आ” “ए” बनता है: “देयात्”।	In blessings the ā of dā, dhā, sthā and others becomes e: deyāt.
+6.4.68	stem	आशीर्वाद में यहाँ “आ” “ए” भी हो सकता है।	In blessings ā may become e here.
+6.4.71	mark	भूतकाल की पहचान: शब्द के आगे “अ” लगता है।	The sign of the past: a- is put in front.
+6.4.72	mark	भूतकाल की पहचान: स्वर से शुरू होने वाली धातु के आगे “आ” लगता है।	The sign of the past: a root that begins with a vowel takes ā- in front.
+6.4.74	mark	“मा” (मत) के साथ आगे का “अ” नहीं लगता।	With mā “don't” the a- in front is left out.
+6.4.77	sound	स्वर से पहले “इ, उ” “इय्, उव्” बनते हैं।	Before a vowel i, u become iy, uv.
+6.4.78	copy	यहाँ पहले टुकड़े का “इ, उ” “इय्, उव्” बनता है।	Here the i, u of the first piece become iy, uv.
+6.4.81	sound	“इ” (जाना) स्वर से पहले “य्” बनता है: “यन्ति”।	The root i “go” becomes y before a vowel: yanti.
+6.4.82	sound	स्वर से पहले “इ” “य्” बनता है।	Before a vowel i becomes y.
+6.4.83	sound	स्वर से पहले “उ” “व्” बनता है।	Before a vowel u becomes v.
+6.4.87	sound	स्वर से पहले “नु” का “न्व्” होता है: “शृण्वन्ति”।	Before a vowel -nu- becomes -nv-: śṛṇvanti.
+6.4.88	mark	लिट् में “भू” के बाद “व्” आता है: “बभूव”।	In this past tense a v follows bhū: babhūva.
+6.4.89	stem	“गुह्” का “उ” यहाँ दीर्घ होता है: “गूहति”।	The u of guh becomes long here: gūhati.
+6.4.90	stem	“दुष्” का “उ” यहाँ दीर्घ होता है: “दूषयति”।	The u of duṣ becomes long here: dūṣayati.
+6.4.92	stem	“गम्, जन्, शम्” आदि का “अ” “करवाना” में ह्रस्व ही रहता है: “गमयति”।	In gam, jan, śam and others the a stays short when it means “make do”: gamayati.
+6.4.93	stem	यहाँ “अ” दीर्घ भी हो सकता है: “अशमि” या “अशामि”।	Here the a may be long: aśami or aśāmi.
+6.4.98	drop	“गम्, हन्, जन्, खन्” का “अ” यहाँ हट जाता है: “जग्मुः”।	gam, han, jan and khan lose their a here: jagmuḥ.
+6.4.101	ending	व्यंजन के बाद “हि” का “धि” होता है।	After a consonant -hi becomes -dhi.
+6.4.104	drop	इस “इ” के बाद प्रत्यय हट जाता है: “अकारि”।	After this -i the ending drops: akāri.
+6.4.105	drop	“अ” के बाद “हि” हट जाता है, इसलिए आज्ञा का यह रूप सबसे छोटा है: “गच्छ”।	After -a the ending -hi drops, so this command is very short: gaccha.
+6.4.106	drop	इस “उ” के बाद “हि” हट जाता है।	After this -u the ending -hi drops.
+6.4.107	drop	“व, म” से पहले “नु” का “उ” हट भी सकता है।	The u of -nu- may drop before v and m.
+6.4.108	drop	“व, म” से पहले “कृ” के बाद का “उ” हट जाता है: “कुर्वः, कुर्मः”।	After kṛ the -u- drops before v and m: kurvaḥ, kurmaḥ.
+6.4.109	drop	“य” से पहले भी “कृ” के बाद का “उ” हट जाता है: “कुर्यात्”।	After kṛ the -u- drops before y too: kuryāt.
+6.4.110	stem	“कृ” का यहाँ “कुर्” होता है: “कुर्वन्ति”।	The root kṛ becomes kur here: kurvanti.
+6.4.111	drop	कमज़ोर रूपों में “अ” हट जाता है: अस् → “स्तः, सन्ति”, रुणध् → “रुन्ध्”।	In the weak forms the a drops: as → staḥ, santi; ruṇadh → rundh.
+6.4.112	drop	यहाँ “आ” हट जाता है: “क्रीणन्ति, ददति”।	Here the ā drops: krīṇanti, dadati.
+6.4.113	stem	व्यंजन से पहले “ना” का “नी” होता है: “क्रीणीतः”।	Before a consonant -nā- becomes -nī-: krīṇītaḥ.
+6.4.114	stem	“दरिद्रा” का “आ” यहाँ “इ” बनता है।	The ā of daridrā becomes i here.
+6.4.115	stem	“भी” का स्वर यहाँ ह्रस्व भी हो सकता है।	The vowel of bhī may be short here.
+6.4.116	stem	“हा” (छोड़ना) का स्वर यहाँ “इ” भी हो सकता है।	The vowel of hā “leave” may be i here.
+6.4.118	drop	“हा” (छोड़ना) का “आ” यहाँ हट जाता है: “जह्यात्”।	The ā of hā “leave” drops here: jahyāt.
+6.4.119	stem	“दा, धा, अस्” के आज्ञा-रूप: “देहि, धेहि, एधि”।	The commands of dā, dhā, as: dehi, dhehi, edhi.
+6.4.120	stem	लिट् में “पत्, यत्” जैसी धातु दोहराने की जगह “पेत्, येत्” बन जाती है।	In this past tense roots like pat, yat become pet, yet instead of being doubled.
+6.4.121	stem	दोहराने की जगह धातु का “अ” “ए” बन जाता है।	Instead of doubling, the a of the root becomes e.
+6.4.122	stem	दोहराने की जगह धातु का “अ” “ए” बन जाता है।	Instead of doubling, the a of the root becomes e.
+6.4.126	stem	यहाँ यह बदलाव नहीं होता।	Here this change does not happen.
+6.4.143	drop	इस प्रत्यय से पहले “तास्” का “आस्” हट जाता है: “गन्ता”।	Before this ending the ās of -tās- drops: gantā.
+7.1.1	ending	“यु” की जगह “अन” और “वु” की जगह “अक” आता है।	The suffix takes the shape -ana or -aka.
+7.1.3	ending	“वे” का प्रत्यय: “अन्ति, अन्ते”	The ending for “they”: -anti, -ante
+7.1.4	ending	दोहराई हुई धातु के बाद “वे” के लिए “अति” आता है, “अन्ति” नहीं।	After a doubled root the ending for “they” is -ati, not -anti.
+7.1.5	ending	यहाँ “वे” के प्रत्यय में “न्” नहीं आता।	Here the ending for “they” has no n.
+7.1.6	ending	“शी” में “वे” के प्रत्यय से पहले “र्” आता है: “शेरते”।	The root śī puts an r before the ending for “they”: śerate.
+7.1.34	ending	“आ” पर समाप्त धातु में यह प्रत्यय “औ” बनता है।	After a root in -ā this ending is -au.
+7.1.35	ending	आशीर्वाद में “तु, हि” की जगह “तात्” भी आता है।	In blessings -tu and -hi may be replaced by -tāt.
+7.1.36	stem	“विद्” के बाद “अत्” की जगह “वस्” भी आता है: “विद्वस्”, जानने वाला।	After vid the suffix -at may give way to -vas: vidvas “who knows”.
+7.1.37	stem	आगे उपसर्ग हो तो “त्वा” की जगह “य” आता है: “आगत्य”।	With a prefix in front, -tvā gives way to -ya: āgatya.
+7.1.58	hide	इस धातु के भीतर सदा “न्” रहता है।	This root always has an n inside.
+7.1.59	mark	“मुच्, विद्, सिच्” आदि वर्तमान में भीतर “न्” लेते हैं: “मुञ्चति”।	muc, vid, sic and others take an n inside in the present: muñcati.
+7.1.60	mark	“नश्, मस्ज्” यहाँ भीतर “न्” लेते हैं।	naś and masj take an n inside here.
+7.1.61	mark	यहाँ धातु के भीतर “न्” आता है।	Here the root takes an n inside.
+7.1.63	mark	“रभ्” यहाँ भीतर “म्” लेता है।	The root rabh takes an m inside here.
+7.1.64	mark	“लभ्” यहाँ भीतर “म्” लेता है: “लम्भयति”।	The root labh takes an m inside here: lambhayati.
+7.1.65	mark	“आ” के बाद “लभ्” यहाँ भीतर “म्” लेता है: “आलम्भ्य”।	After ā the root labh takes an m inside here: ālambhya.
+7.1.66	mark	“उप” के बाद प्रशंसा के अर्थ में “लभ्” भीतर “म्” लेता है: “उपलम्भ्य”।	After upa, in praise, the root labh takes an m inside: upalambhya.
+7.1.69	mark	“लभ्” यहाँ भीतर “म्” ले भी सकता है, नहीं भी: “अलाभि” या “अलम्भि”।	Here labh may or may not take an m inside: alābhi or alambhi.
+7.1.100	stem	“ॠ” का यहाँ “इर्” होता है: “किरति”।	Here ṝ becomes ir: kirati.
+7.1.101	stem	यहाँ स्वर “इर्” होता है: “कीर्तयति”।	Here the vowel becomes ir: kīrtayati.
+7.1.102	stem	होंठ की ध्वनि के बाद “ॠ” का “उर्” होता है: “पूर्ण”।	After a lip sound ṝ becomes ur: pūrṇa.
+7.2.1	stem	इस भूतकाल में अंतिम स्वर पूरा बढ़ता है: इ → ऐ, उ → औ, ऋ → आर्।	In this past tense the last vowel grows fully: i → ai, u → au, ṛ → ār.
+7.2.2	stem	इस भूतकाल में “अ” का “आ” होता है।	In this past tense a becomes ā.
+7.2.3	stem	इस भूतकाल में धातु के भीतर का स्वर पूरा बढ़ता है।	In this past tense the vowel inside the root grows fully.
+7.2.7	stem	यहाँ “अ” का “आ” हो भी सकता है, नहीं भी।	Here a may or may not become ā.
+7.2.35	mark	बोलने में सुविधा के लिए बीच में “इ” आता है।	A linking -i- comes in between.
+7.2.37	stem	“ग्रह्” में बीच का “इ” दीर्घ होता है: “ग्रहीष्यति”।	After grah the linking vowel is long: grahīṣyati.
+7.2.38	stem	“ॠ” वाली धातु में बीच का “इ” दीर्घ भी हो सकता है।	After roots in -ṝ the linking vowel may be long.
+7.2.41	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी।	Here the linking -i- is optional.
+7.2.43	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी: “स्मरिषीष्ट” या “स्मृषीष्ट”।	Here the linking -i- is optional: smariṣīṣṭa or smṛṣīṣṭa.
+7.2.44	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी।	Here the linking -i- is optional.
+7.2.45	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी।	Here the linking -i- is optional.
+7.2.46	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी।	Here the linking -i- is optional.
+7.2.49	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी।	Here the linking -i- is optional.
+7.2.52	mark	इस धातु में बीच का “इ” आता है।	This root takes the linking -i-.
+7.2.53	mark	“आदर” के अर्थ में बीच का “इ” आता है।	In the sense “honour” the linking -i- is used.
+7.2.58	mark	“गम्” में यहाँ बीच का “इ” आता है।	The root gam takes the linking -i- here.
+7.2.61	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी।	Here the linking -i- is optional.
+7.2.62	mark	यहाँ बीच का “इ” आ भी सकता है, नहीं भी।	Here the linking -i- is optional.
+7.2.66	mark	“अद्, ऋ” में यहाँ बीच का “इ” आता है: “आदिथ, आरिथ”।	In ad and ṛ the linking -i- is used here: āditha, āritha.
+7.2.70	mark	“ऋ” पर समाप्त धातु और “हन्” में “स्य” से पहले “इ” आता है।	Roots in -ṛ and han take a linking -i- before -sya-.
+7.2.72	mark	यहाँ “स्” से पहले “इ” आता है।	Here a linking -i- comes before the -s-.
+7.2.73	mark	यहाँ “स्” से पहले “इ” आता है।	Here a linking -i- comes before the -s-.
+7.2.74	mark	“स्मि, पू, ऋ” आदि में “स” से पहले “इ” आता है: “सिस्मयिषते”।	In smi, pū, ṛ and others an -i- comes before -sa-: sismayiṣate.
+7.2.75	mark	यहाँ बीच का “इ” आता है।	Here the linking -i- is used.
+7.2.76	mark	“रुद्, स्वप्, श्वस्” आदि में प्रत्यय से पहले “इ” आता है।	Roots such as rud, svap, śvas take -i- before the ending.
+7.2.79	optative	प्रत्यय से पहले का चिह्न	The sign before the ending
+7.2.80	optative	प्रत्यय से पहले का चिह्न	The sign before the ending
+7.2.81	optative	“अ” के बाद प्रत्यय का “आ” “इ” बन जाता है: “एते”।	After -a- the ā of the ending turns into i: -ete.
+7.2.82	mark	“अ” के बाद “आन” से पहले “म्” आता है: “लभमान”।	After -a- an m comes before -āna: labhamāna.
+7.2.83	stem	“आस्” में “आन” की जगह “ईन” आता है: “आसीन”।	With ās the suffix is -īna: āsīna.
+7.2.114	stem	“मृज्” का स्वर “आर्” बनता है।	The vowel of mṛj becomes ār.
+7.2.115	stem	अंतिम स्वर पूरा बढ़ता है: इ → ऐ, उ → औ, ऋ → आर्। इसे वृद्धि कहते हैं।	The last vowel grows fully: i → ai, u → au, ṛ → ār. This is called vṛddhi.
+7.2.116	stem	धातु के भीतर का “अ” “आ” बनता है।	The a inside the root becomes ā.
+7.3.32	stem	“हन्” का यहाँ “हात्/घात्” होता है।	The root han becomes hāt/ghāt here.
+7.3.33	mark	“आ” के बाद बीच में “य्” आता है।	After ā a y comes in between.
+7.3.36	mark	“आ” पर समाप्त धातु में “करवाना” के लिए बीच में “प्” आता है: “स्थापयति”।	Roots in -ā put a p in between to mean “make do”: sthāpayati.
+7.3.37	mark	इस धातु में “प्” नहीं, “य्” आता है: “पाययति”।	This root takes y, not p: pāyayati.
+7.3.40	mark	“भी” में “डराना” के लिए “ष्” आता है: “भीषयते”।	The root bhī takes ṣ to mean “frighten”: bhīṣayate.
+7.3.41	stem	यहाँ “य्” का “व्” होता है।	Here y becomes v.
+7.3.42	stem	“शद्” का यहाँ “शात्” होता है।	The root śad becomes śāt here.
+7.3.43	stem	“रुह्” का “ह्” यहाँ “प्” भी हो सकता है: “रोपयति”।	The h of ruh may become p here: ropayati.
+7.3.52	sound	यहाँ “च् → क्” और “ज् → ग्” होता है: पच् → “पाक”।	Here c → k and j → g: pac → pāka.
+7.3.54	sound	“हन्” का “ह्” यहाँ “घ्” बनता है: “घ्नन्ति”।	The h of han becomes gh here: ghnanti.
+7.3.55	sound	दोहराने के बाद “हन्” का “ह्” “घ्” बनता है।	After doubling, the h of han becomes gh.
+7.3.57	sound	दोहराने के बाद “जि” का “ज्” “ग्” बनता है: “जिगाय”।	After doubling, the j of ji becomes g: jigāya.
+7.3.58	sound	दोहराने के बाद “चि” का “च्” “क्” भी हो सकता है।	After doubling, the c of ci may become k.
+7.3.71	drop	यहाँ धातु का “ओ” हट जाता है: सो + य = “स्य”।	Here the o of the root drops: so + ya = sya.
+7.3.72	drop	स्वर से पहले बीच का “अ” हट जाता है।	The a in between drops before a vowel.
+7.3.73	drop	यहाँ बीच का “स” हट भी सकता है: “अदुग्ध” या “अधुक्षत”।	Here the -sa- may drop: adugdha or adhukṣata.
+7.3.74	stem	“शम्, दम्, भ्रम्” आदि में “य” से पहले “अ” का “आ” होता है।	In śam, dam, bhram and others a becomes ā before -ya-.
+7.3.75	stem	यहाँ स्वर दीर्घ होता है।	Here the vowel becomes long.
+7.3.76	stem	“क्रम्” का “अ” परस्मैपद में दीर्घ होता है: “क्रामति”।	The a of kram is long with these endings: krāmati.
+7.3.77	stem	“गम्, यम्, इष्” वर्तमान में बदलते हैं: “गच्छ, यच्छ, इच्छ”।	gam, yam and iṣ change in the present: gaccha-, yaccha-, iccha-.
+7.3.78	stem	कुछ धातुओं का वर्तमान में बिल्कुल अलग रूप होता है: पा → पिब, स्था → तिष्ठ, दृश् → पश्य। इन्हें याद रखिए।	Some roots have a quite different present: pā → piba, sthā → tiṣṭha, dṛś → paśya. Learn these by heart.
+7.3.79	stem	“ज्ञा” और “जन्” वर्तमान में “जा” बनते हैं: “जानाति, जायते”।	jñā and jan become jā in the present: jānāti, jāyate.
+7.3.80	stem	“पू, लू” आदि का स्वर “ना” से पहले ह्रस्व होता है: “पुनाति”।	In pū, lū and others the vowel is short before -nā-: punāti.
+7.3.82	stem	“मिद्” का स्वर यहाँ “ए” होता है।	The vowel of mid becomes e here.
+7.3.83	stem	“उः” से पहले स्वर बढ़ता है।	The vowel grows before -uḥ.
+7.3.84	stem	धातु के अंत का स्वर बढ़ता है: इ → ए, उ → ओ, ऋ → अर्। इसे गुण कहते हैं।	The last vowel of the root grows: i → e, u → o, ṛ → ar. This is called guṇa.
+7.3.85	stem	“जागृ” का “ऋ” “अर्” बनता है।	The ṛ of jāgṛ becomes ar.
+7.3.86	stem	धातु के भीतर का छोटा स्वर बढ़ता है: इ → ए, उ → ओ, ऋ → अर्। इसे गुण कहते हैं।	The short vowel inside the root grows: i → e, u → o, ṛ → ar. This is called guṇa.
+7.3.89	stem	यहाँ “उ” का “औ” होता है।	Here u becomes au.
+7.3.93	mark	“ब्रू” में प्रत्यय से पहले “ई” आता है: “ब्रवीति”।	After brū an ī comes before the ending: bravīti.
+7.3.94	mark	यहाँ प्रत्यय से पहले “ई” भी आ सकता है।	Here an ī may come before the ending.
+7.3.95	mark	यहाँ प्रत्यय से पहले “ई” भी आ सकता है।	Here an ī may come before the ending.
+7.3.96	mark	“त्, स्” प्रत्यय से पहले “ई” आता है।	An ī comes before the endings -t and -s.
+7.3.98	mark	“रुद्” आदि में “त्, स्” से पहले “ई” आता है।	Roots such as rud put ī before -t and -s.
+7.3.99	mark	“रुद्” आदि में “त्, स्” से पहले “अ” भी आता है।	Roots such as rud may put a before -t and -s.
+7.3.100	mark	“अद्” (खाना) में “त्, स्” से पहले “अ” आता है: “आदत्”।	In ad “eat” an a comes before -t and -s: ādat.
+7.3.101	stem	“मि, वः, मः” से पहले “अ” का “आ” होता है: “गच्छामि”।	Before -mi, -vaḥ, -maḥ the a becomes ā: gacchāmi.
+7.4.1	stem	इस दोहराए रूप में धातु का स्वर ह्रस्व होता है।	In this doubled form the vowel of the root is short.
+7.4.3	stem	यहाँ धातु का स्वर ह्रस्व हो भी सकता है, नहीं भी।	Here the vowel of the root may or may not be short.
+7.4.4	drop	“पा” (पीना) का स्वर यहाँ हट जाता है: “अपीप्यत्”।	The vowel of pā “drink” drops here: apīpyat.
+7.4.5	stem	“स्था” का “आ” यहाँ “इ” बनता है: “अतिष्ठिपत्”।	The ā of sthā becomes i here: atiṣṭhipat.
+7.4.6	stem	“घ्रा” का “आ” यहाँ “इ” भी हो सकता है: “अजिघ्रिपत्”।	The ā of ghrā may become i here: ajighripat.
+7.4.7	stem	धातु के भीतर का “ऋ” यहाँ वैसा ही रह सकता है: “अवीवृतत्”।	The ṛ inside the root may stay as it is here: avīvṛtat.
+7.4.10	stem	यहाँ “ऋ” “अर्” बनता है।	Here ṛ becomes ar.
+7.4.11	stem	यहाँ “ऋ” “अर्” बनता है।	Here ṛ becomes ar.
+7.4.12	stem	यहाँ दीर्घ “ॠ” ह्रस्व भी हो सकता है।	Here the long ṝ may become short.
+7.4.16	stem	इस “अ” से पहले “ऋ” का “अर्” होता है।	Before this -a- the ṛ becomes ar.
+7.4.17	mark	“अस्” (फेंकना) में यहाँ “थ्” आता है: “आस्थत्”।	The root as “throw” takes th here: āsthat.
+7.4.18	stem	“श्वि” का यहाँ “श्व” होता है।	The root śvi becomes śva here.
+7.4.19	mark	“पत्” में यहाँ “प्” आता है: “अपप्तत्”।	The root pat takes a p here: apaptat.
+7.4.20	mark	“वच्” में यहाँ “उ” आता है: “अवोचत्”।	The root vac takes a u here: avocat.
+7.4.21	stem	“शी” का स्वर हर जगह “ए” बनता है: “शेते”।	The vowel of śī is e throughout: śete.
+7.4.22	stem	“य” से पहले “शी” का “शय्” होता है।	Before y the root śī becomes śay.
+7.4.25	stem	“य” से पहले अंतिम ह्रस्व स्वर दीर्घ होता है: जि → “जीयते”।	Before y a short final vowel becomes long: ji → jīyate.
+7.4.27	stem	“ऋ” का यहाँ “री” होता है।	Here ṛ becomes rī.
+7.4.28	stem	“य” से पहले “ऋ” का “रि” होता है: कृ → “क्रियते”।	Before y the ṛ becomes ri: kṛ → kriyate.
+7.4.29	stem	यहाँ “ऋ” “अर्” बनता है।	Here ṛ becomes ar.
+7.4.30	stem	यहाँ “ऋ” “अर्” बनता है।	Here ṛ becomes ar.
+7.4.31	stem	“घ्रा, ध्मा” का “आ” यहाँ “ई” बनता है: “जेघ्रीयते”।	The ā of ghrā and dhmā becomes ī here: jeghrīyate.
+7.4.40	stem	“स्था, मा, सो” का स्वर यहाँ “इ” बनता है: “स्थित”।	The vowel of sthā, mā, so becomes i here: sthita.
+7.4.41	stem	यहाँ स्वर “इ” भी हो सकता है।	Here the vowel may become i.
+7.4.42	stem	“धा” यहाँ “हि” बनता है: “हित”।	The root dhā becomes hi here: hita.
+7.4.43	stem	“हा” (छोड़ना) यहाँ “हि” बनता है: “हित्वा”।	The root hā “leave” becomes hi here: hitvā.
+7.4.46	stem	“दा” यहाँ “दद्” बनता है: “दत्त”।	The root dā becomes dad here: datta.
+7.4.47	stem	स्वर वाले उपसर्ग के बाद “दा” यहाँ केवल “त्” रह जाता है: “आत्त”।	After a prefix ending in a vowel dā shrinks to t here: ātta.
+7.4.49	sound	“स” से पहले धातु का “स्” “त्” बनता है: वस् → “वत्स्यति”।	Before s the s of the root becomes t: vas → vatsyati.
+7.4.50	drop	“स्” से पहले “तास्” का “स्” हट जाता है।	Before s the s of -tās- drops.
+7.4.51	drop	“र्” से पहले “तास्” का “स्” हट जाता है।	Before r the s of -tās- drops.
+7.4.52	sound	“ए” से पहले “तास्” का “स्” “ह्” बनता है।	Before e the s of -tās- becomes h.
+7.4.54	stem	“दा, धा, लभ्, आप्” आदि यहाँ छोटे होकर “दित्स, धित्स, लिप्स” बनते हैं।	dā, dhā, labh and others shrink here: ditsa-, dhitsa-, lipsa-.
+7.4.55	stem	“आप्” यहाँ “ईप्स” बनता है: पाना चाहना।	The root āp becomes īpsa- here: “want to get”.
+7.4.58	drop	यहाँ दोहराया हुआ पहला टुकड़ा हट जाता है।	Here the doubled first piece drops.
+7.4.59	copy	दोहराए हुए पहले टुकड़े का स्वर ह्रस्व होता है।	The vowel of the doubled first piece is short.
+7.4.60	copy	दोहराए हुए पहले टुकड़े में केवल पहला व्यंजन बचता है।	Only the first consonant of the doubled first piece stays.
+7.4.61	copy	“स्त, स्थ” में दूसरा व्यंजन बचता है।	Of sta, stha the second consonant stays.
+7.4.62	copy	पहले टुकड़े में “क → च” और “ह → ज” होता है।	In the first piece k → c and h → j.
+7.4.66	copy	पहले टुकड़े का “ऋ” “अ” बनता है।	The ṛ of the first piece becomes a.
+7.4.67	copy	पहले टुकड़े का “य, व” “इ, उ” बनता है।	In the first piece ya, va become i, u.
+7.4.68	copy	पहले टुकड़े का “य” “इ” बनता है।	In the first piece ya becomes i.
+7.4.69	copy	पहले टुकड़े का “इ” दीर्घ होता है।	The i of the first piece becomes long.
+7.4.70	copy	पहले टुकड़े का “अ” दीर्घ होता है।	The a of the first piece becomes long.
+7.4.71	copy	पहले टुकड़े के बाद “न्” आता है।	An n follows the first piece.
+7.4.73	copy	“भू” में पहले टुकड़े का स्वर “अ” होता है: “बभूव”।	With bhū the first piece has a: babhūva.
+7.4.75	copy	यहाँ पहले टुकड़े का स्वर बढ़ता है।	Here the vowel of the first piece grows.
+7.4.76	copy	यहाँ पहले टुकड़े का स्वर “इ” होता है।	Here the vowel of the first piece is i.
+7.4.77	copy	यहाँ पहले टुकड़े का स्वर “इ” होता है।	Here the vowel of the first piece is i.
+7.4.79	copy	पहले टुकड़े का “अ” “इ” बनता है।	The a of the first piece becomes i.
+7.4.80	copy	यहाँ पहले टुकड़े का “उ” “इ” बनता है।	Here the u of the first piece becomes i.
+7.4.82	copy	“बार-बार” के अर्थ में पहले टुकड़े का स्वर बढ़ता है।	In the sense “again and again” the vowel of the first piece grows.
+7.4.83	copy	“बार-बार” के अर्थ में पहले टुकड़े का “अ” “आ” होता है।	In the sense “again and again” the a of the first piece becomes ā.
+7.4.84	copy	यहाँ पहले टुकड़े के बाद “नी” आता है।	Here nī follows the first piece.
+7.4.85	copy	यहाँ पहले टुकड़े के बाद नाक की ध्वनि आती है।	Here a nasal follows the first piece.
+7.4.86	copy	यहाँ पहले टुकड़े के बाद नाक की ध्वनि आती है।	Here a nasal follows the first piece.
+7.4.87	copy	“चर्, फल्” में पहले टुकड़े के बाद नाक की ध्वनि आती है: “चञ्चूर्यते”।	In car and phal a nasal follows the first piece: cañcūryate.
+7.4.88	stem	“चर्, फल्” का “अ” यहाँ “उ” बनता है: “चञ्चूर्यते”।	The a of car and phal becomes u here: cañcūryate.
+7.4.90	copy	यहाँ पहले टुकड़े के बाद “री” आता है।	Here rī follows the first piece.
+7.4.93	copy	यहाँ पहले टुकड़े का स्वर “इ” जैसा चलता है।	Here the first piece takes the vowel i.
+7.4.94	copy	पहले टुकड़े का स्वर दीर्घ होता है।	The vowel of the first piece becomes long.
+8.2.18	sound	“कृप्” का “र्” “ल्” बनता है: “कल्पते”।	The r of kṛp becomes l: kalpate.
+8.2.19	sound	यहाँ उपसर्ग का “र्” “ल्” बनता है: “पलायते”।	Here the r of the prefix becomes l: palāyate.
+8.2.21	sound	“गॄ” (निगलना) का “र्” “ल्” भी हो सकता है: “गिलति”।	The r of gṝ “swallow” may become l: gilati.
+8.2.23	drop	शब्द के अंत में दो व्यंजन हों तो केवल पहला बचता है।	Of two consonants at the end of a word only the first stays.
+8.2.25	drop	“ध्” से पहले “स्” हट जाता है।	s drops before dh.
+8.2.26	drop	दो व्यंजनों के बीच का “स्” हट जाता है।	s drops between two consonants.
+8.2.27	drop	ह्रस्व स्वर के बाद यहाँ “स्” हट जाता है: “अकृत”।	After a short vowel the s drops here: akṛta.
+8.2.28	drop	“इ” और “ई” के बीच का “स्” हट जाता है।	The s between i and ī drops.
+8.2.29	optative	यहाँ “स्, क्” हट जाता है।	Here s or k drops.
+8.2.30	sound	व्यंजन से पहले या अंत में “च् → क्” और “ज् → ग्”: “उक्त”।	Before a consonant or at the end c → k and j → g: ukta.
+8.2.31	sound	“ह्” यहाँ “ढ्” बनता है।	Here h becomes ḍh.
+8.2.32	sound	“द” से शुरू होने वाली धातु का “ह्” “घ्” बनता है: “दुग्ध”।	In roots beginning with d the h becomes gh: dugdha.
+8.2.33	sound	“मुह्, द्रुह्” आदि का “ह्” “घ्” भी हो सकता है।	In muh, druh and others the h may become gh.
+8.2.34	sound	“नह्” का “ह्” “ध्” बनता है: “नद्ध”।	The h of nah becomes dh: naddha.
+8.2.35	sound	“आह्” का “ह्” “थ्” बनता है।	The h of āh becomes th.
+8.2.36	sound	यहाँ धातु का अंतिम “श्, ज्, छ्” “ष्” बनता है: “दृष्ट, सृष्ट, पृष्ट”।	Here the final ś, j or ch of the root becomes ṣ: dṛṣṭa, sṛṣṭa, pṛṣṭa.
+8.2.37	sound	अंत की साँस वाली ध्वनि घटती है और पहले व्यंजन पर चली जाती है: दुह् → “धोक्ष्यति”।	The breath at the end of the root moves to its first consonant: duh → dhokṣyati.
+8.2.38	sound	“धा” में साँस पहले व्यंजन पर चली जाती है: “धत्तः”।	In dhā the breath moves to the first consonant: dhattaḥ.
+8.2.39	final	शब्द के अंत में व्यंजन हल्का होकर “क्, ट्, त्, प्” बनता है।	At the end of a word a consonant becomes plain k, ṭ, t or p.
+8.2.40	sound	“घ्, ध्, भ्” के बाद “त्, थ्” का “ध्” होता है: “लब्ध, बुद्ध”।	After gh, dh, bh the t or th becomes dh: labdha, buddha.
+8.2.41	sound	“स” से पहले “ष्, ढ्” “क्” बनते हैं: “द्रक्ष्यति”।	Before s, ṣ and ḍh become k: drakṣyati.
+8.2.42	sound	“र्, द्” के बाद “त” का “न” होता है: “तीर्ण, भिन्न”।	After r or d the t of this suffix becomes n: tīrṇa, bhinna.
+8.2.43	sound	“आ” पर समाप्त ऐसी धातु के बाद “त” का “न” होता है: “म्लान”।	After such a root in -ā the t of this suffix becomes n: mlāna.
+8.2.44	sound	“लू” आदि के बाद “त” का “न” होता है: “लून”।	After lū and others the t of this suffix becomes n: lūna.
+8.2.45	sound	इस धातु के बाद “त” का “न” होता है: “भग्न, हीन”।	After this root the t of the suffix becomes n: bhagna, hīna.
+8.2.46	sound	“क्षी” के बाद “त” का “न” होता है: “क्षीण”।	After kṣī the t of this suffix becomes n: kṣīṇa.
+8.2.48	sound	“अञ्च्” के बाद “त” का “न” होता है: “न्यक्न”।	After añc the t of this suffix becomes n: nyakna.
+8.2.49	sound	“दिव्” के बाद “त” का “न” होता है: “द्यून”; जुए के अर्थ में “द्यूत”।	After div the t of this suffix becomes n: dyūna; but dyūta of gambling.
+8.2.51	sound	“शुष्” के बाद “त” का “क” होता है: “शुष्क”।	After śuṣ the t of this suffix becomes k: śuṣka.
+8.2.52	sound	“पच्” के बाद “त” का “व” होता है: “पक्व”।	After pac the t of this suffix becomes v: pakva.
+8.2.53	sound	“क्षै” के बाद “त” का “म” होता है: “क्षाम”।	After kṣai the t of this suffix becomes m: kṣāma.
+8.2.56	sound	यहाँ “त” या “न”, दोनों ठीक हैं।	Here either t or n is right.
+8.2.64	sound	अंत का “म्” यहाँ “न्” बनता है।	Here a final m becomes n.
+8.2.65	sound	“म, व” से पहले “म्” “न्” बनता है: “जगन्वान्”।	Before m or v an m becomes n: jaganvān.
+8.2.66	final	शब्द के अंत का “स्” “र्” बनता है, और सबसे अंत में विसर्ग (ः)।	A final s becomes r, and at the very end ḥ (visarga).
+8.2.73	sound	यहाँ अंत का “स्” “त्” बनता है।	Here a final s becomes t.
+8.2.74	sound	यहाँ अंत का “स्” “त्” भी हो सकता है।	Here a final s may become t.
+8.2.75	sound	यहाँ अंत का “द्” विसर्ग भी हो सकता है।	Here a final d may become ḥ.
+8.2.77	stem	“र्, व्” और व्यंजन से पहले “इ, उ” दीर्घ होते हैं: “दीव्यति, पूर्ण”।	Before r or v plus a consonant, i and u become long: dīvyati, pūrṇa.
+8.2.78	stem	“र्, व्” और व्यंजन से पहले “इ, उ” दीर्घ होते हैं।	Before r or v plus a consonant, i and u become long.
+8.3.13	drop	“ढ्” से पहले का “ढ्” हट जाता है।	A ḍh drops before another ḍh.
+8.3.15	sound	शब्द के अंत का “स्” या “र्” विसर्ग (ः) बनता है।	A final s or r becomes ḥ (visarga).
+8.3.23	nasal	व्यंजन से पहले “म्” अनुस्वार (ं) बनता है।	Before a consonant m becomes ṃ (anusvāra).
+8.3.24	nasal	यहाँ “न्, म्” अनुस्वार (ं) बनता है।	Here n or m becomes ṃ (anusvāra).
+8.3.34	sound	यहाँ विसर्ग “स्” बनता है।	Here ḥ becomes s.
+8.3.41	sound	यहाँ विसर्ग “ष्” बनता है: “निष्कृत”।	Here ḥ becomes ṣ: niṣkṛta.
+8.3.59	sound	“इ, उ, ऋ, ए, ओ”, “र्” या “क्” के बाद “स्” “ष्” बनता है: “भविष्यति”।	After i, u, ṛ, e, o, r or k the s becomes ṣ: bhaviṣyati.
+8.3.60	sound	“वस्, शास्, घस्” का “स्” भी “ष्” बनता है: “उषित”।	The s of vas, śās, ghas becomes ṣ too: uṣita.
+8.3.61	sound	यहाँ दोहराए हुए टुकड़े के बाद “स्” “ष्” बनता है।	Here s becomes ṣ after the doubled piece.
+8.3.63	sound	उपसर्ग के “इ, उ” के बाद धातु का “स्” “ष्” बनता है।	After the i or u of a prefix the s of the root becomes ṣ.
+8.3.64	sound	उपसर्ग के “इ, उ” के बाद धातु का “स्” “ष्” बनता है।	After the i or u of a prefix the s of the root becomes ṣ.
+8.3.65	sound	उपसर्ग के “इ, उ” के बाद धातु का “स्” “ष्” बनता है: “अभिषिञ्चति”।	After the i or u of a prefix the s of the root becomes ṣ: abhiṣiñcati.
+8.3.66	sound	उपसर्ग के “इ, उ” के बाद “सद्” का “स्” “ष्” बनता है: “निषीदति”।	After the i or u of a prefix the s of sad becomes ṣ: niṣīdati.
+8.3.70	sound	उपसर्ग के “इ, उ” के बाद धातु का “स्” “ष्” बनता है।	After the i or u of a prefix the s of the root becomes ṣ.
+8.3.78	sound	“इ, उ, ऋ” के बाद “ध्वम्” का “ध्” “ढ्” बनता है।	After i, u, ṛ the dh of -dhvam becomes ḍh.
+8.3.79	sound	यहाँ “ध्” का “ढ्” भी हो सकता है।	Here dh may become ḍh.
+8.4.1	sound	“ऋ, र्, ष्” के बाद “न” का “ण” होता है।	After ṛ, r or ṣ the n becomes ṇ.
+8.4.2	sound	शब्द में पहले “र्, ऋ, ष्” हो तो आगे का “न” “ण” बनता है: “करणीय”।	If r, ṛ or ṣ comes earlier in the word, a following n becomes ṇ: karaṇīya.
+8.4.14	sound	“प्र, परि, निर्” के बाद धातु का “न” “ण” बनता है: “प्रणमति”।	After pra, pari, nir the n of the root becomes ṇ: praṇamati.
+8.4.15	sound	“प्र, परि” के बाद यहाँ भी “न” “ण” बनता है।	After pra and pari the n becomes ṇ here too.
+8.4.16	sound	“प्र, परि” के बाद आज्ञा का “नि” “णि” बनता है।	After pra and pari the -ni of the command becomes -ṇi.
+8.4.17	sound	“प्र, परि” के बाद उपसर्ग “नि” “णि” बनता है: “प्रणिधान”।	After pra and pari the prefix ni becomes ṇi: praṇidhāna.
+8.4.18	sound	“प्र, परि” के बाद “नि” यहाँ “णि” भी हो सकता है।	After pra and pari the prefix ni may become ṇi here.
+8.4.22	sound	“प्र” आदि के बाद “न” का “ण” होता है।	After pra and the like n becomes ṇ.
+8.4.29	sound	“प्र” आदि के बाद प्रत्यय का “न” “ण” बनता है: “प्रयाण”।	After pra and the like the n of the suffix becomes ṇ: prayāṇa.
+8.4.40	sound	“च्, ज्” के पास “त्, न्, स्” “च्, ञ्, श्” बनते हैं।	Next to c or j the sounds t, n, s become c, ñ, ś.
+8.4.41	sound	“ष्, ट्” के पास “त्, थ्, न्” “ट्, ठ्, ण्” बनते हैं: “दृष्ट”।	Next to ṣ or ṭ the sounds t, th, n become ṭ, ṭh, ṇ: dṛṣṭa.
+8.4.45	sound	नाक की ध्वनि से पहले व्यंजन भी नाक का बनता है: “उन्नति”।	Before a nasal the consonant becomes nasal too: unnati.
+8.4.47	hide	दोहरा उच्चारण	Doubling
+8.4.53	sound	“ग्, द्, ब्” जैसी ध्वनि से पहले व्यंजन भी वैसा ही बनता है।	Before a voiced sound the consonant becomes voiced and plain.
+8.4.54	copy	पहले टुकड़े का व्यंजन हल्का होता है: भ → ब, ध → द।	The consonant of the first piece loses its breath: bh → b, dh → d.
+8.4.55	sound	“त्, स्” जैसी ध्वनि से पहले व्यंजन “क्, ट्, त्, प्” बनता है।	Before a voiceless sound the consonant becomes voiceless.
+8.4.56	hide	अंत में	At the end
+8.4.58	nasal	अनुस्वार अगले व्यंजन के वर्ग की नाक वाली ध्वनि बनता है।	The ṃ takes the shape of the nasal that belongs to the next consonant.
+8.4.59	nasal	अनुस्वार अगले व्यंजन जैसा भी लिखा जा सकता है: “संगच्छते” या “सङ्गच्छते”।	The ṃ may also be written like the next consonant: saṃgacchate or saṅgacchate.
+8.4.60	sound	“ल्” से पहले “त्, द्” “ल्” बनता है: “उल्लेख”।	Before l a t or d becomes l: ullekha.
+8.4.61	sound	“उद्” के बाद “स्था” का “स्” हट जाता है: “उत्थान”।	After ud the s of sthā gives way: utthāna.
+8.4.62	sound	“ह्” यहाँ पहले व्यंजन का साथी बनता है: उद् + हरति = “उद्धरति”।	Here h takes after the consonant before it: ud + harati = uddharati.
+8.4.63	sound	यहाँ “श्” “छ्” भी हो सकता है: “उच्छ्वास”।	Here ś may become ch: ucchvāsa.
+8.4.65	drop	एक ही स्थान के दो व्यंजनों में से एक हट सकता है।	Of two similar consonants one may drop.
+8.4.68	hide	अंत	End

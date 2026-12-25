@@ -1,0 +1,199 @@
+id: E06
+steps:
+  - kind: explain
+    text:
+      hi: |
+        संस्कृत बोली जाने वाली भाषा है, और कान अर्थ से पहले सुनता है। **नादः** = ध्वनि, गूँज। अक्षर दो स्वभाव के होते हैं:
+
+        | स्वभाव | कैसे अक्षर | किसके लिए |
+        |---|---|---|
+        | **कोमलः** = नरम | अपने ही नासिक्य के साथ व्यंजन (ङ्ग, न्त, म्ब), ल, म, छोटे समास | प्रेम, शोक, शांति |
+        | **कठोरः** = कड़ा | दुगने व्यंजन, ट ठ ड ढ, र के साथ जुड़े अक्षर, श ष | क्रोध, वीरता, घृणा |
+
+        दोनों को एक ही दृश्य पर सुनिए, हवा पर:
+
+        - **मन्दं मन्दं वहति पवनः।** = हवा धीरे-धीरे बहती है।
+        - **चण्डः झञ्झावातः वृक्षान् भनक्ति।** = प्रचंड आँधी पेड़ों को तोड़ती है।
+
+        **पवनः** = हवा, **चण्डः** = प्रचंड, **झञ्झावातः** = आँधी, **भनक्ति** = तोड़ता है। आपने शब्द चुने, और ध्वनि अपने आप आ गई।
+      en: |
+        Sanskrit is a spoken language, and the ear hears before the mind understands. **नादः** = sound, resonance. Letters have two tempers:
+
+        | Temper | Which letters | For what |
+        |---|---|---|
+        | **कोमलः** = soft | consonants with their own nasal (ṅg, nt, mb), l, m, short compounds | love, grief, calm |
+        | **कठोरः** = hard | doubled consonants, ṭ ṭh ḍ ḍh, letters joined with r, ś ṣ | anger, courage, disgust |
+
+        Hear both in one scene, the wind:
+
+        - **मन्दं मन्दं वहति पवनः।** = Slowly, slowly blows the breeze.
+        - **चण्डः झञ्झावातः वृक्षान् भनक्ति।** = A fierce storm breaks the trees.
+
+        **पवनः** = wind, **चण्डः** = fierce, **झञ्झावातः** = storm, **भनक्ति** = breaks. You chose the words, and the sound came by itself.
+  - kind: explain
+    text:
+      hi: |
+        ### अनुप्रास
+
+        **अनुप्रासः** = एक ही व्यंजन का पास-पास लौटना: **मन्दः मधुरः मारुतः** (**मारुतः** = हवा)। स्वर अलग हो सकते हैं।
+
+        उसकी तीन मर्यादाएँ हैं:
+        1. दो-तीन बार काफ़ी है। पूरी पंक्ति में एक ही अक्षर हो तो पाठक अर्थ छोड़कर गिनने लगता है।
+        2. कुन्तक: पुरानी ध्वनि छोड़िए, नई उठाइए। नदी एक ही सुर में नहीं बहती।
+        3. दण्डी का चेताना: सब अक्षर नरम हों तो पंक्ति ढीली पड़ जाती है। एक-दो कड़े अक्षर उसे थामते हैं।
+
+        ### यमक
+
+        **यमकम्** = वही अक्षर दोबारा, पर अर्थ दूसरा। माघ की पंक्ति है: **नवपलाशपलाशवनम्** = नए पत्तों वाला पलाश का वन। पहला **पलाशम्** = पत्ता, दूसरा **पलाशः** = पलाश का पेड़। इसे खेल के लिए रखिए; शोक में यमक दिखाई दे जाए, तो शोक झूठा लगता है।
+
+        ### कसौटी
+
+        ध्वनि के लिए शब्द बदला और अर्थ थोड़ा भी टेढ़ा हुआ, तो पुराना शब्द लौटा लाइए।
+      en: |
+        ### Alliteration
+
+        **अनुप्रासः** = the same consonant returning close by: **मन्दः मधुरः मारुतः** (**मारुतः** = wind). The vowels may differ.
+
+        It has three limits:
+        1. Two or three times is enough. With one letter all through a line the reader leaves the sense and starts counting.
+        2. Kuntaka: let the old sound go and take up a new one. A river does not flow on a single note.
+        3. Daṇḍin's warning: when all the letters are soft, the line goes slack. One or two hard ones hold it.
+
+        ### Echo
+
+        **यमकम्** = the same syllables again with another meaning. Māgha has a line: **नवपलाशपलाशवनम्** = a wood of palāśa trees with new leaves. The first **पलाशम्** = leaf, the second **पलाशः** = the palāśa tree. Keep it for play; if an echo shows in the middle of grief, the grief seems false.
+
+        ### The test
+
+        If you changed a word for its sound and the meaning bent even a little, bring the old word back.
+  - kind: read
+    text:
+      hi: |
+        जयदेव, गीतगोविन्द में वसंत की हवा। पहले बिना अर्थ जाने तीन बार ज़ोर से पढ़िए। (**ललितः** = सुंदर, **लवङ्गः** = लौंग, **लता** = बेल, **परिशीलनम्** = छूना, **मलयः** = दक्षिण का मलय पर्वत, **समीरः** = हवा, **मधुकरः** = भौंरा, **निकरः** = झुंड, **करम्बितः** = मिला हुआ, **कोकिलः** = कोयल, **कूजितः** = कूजता हुआ, **कुञ्जः** = कुंज, **कुटीरः** = कुटिया)
+
+        पहली पंक्ति ल पर चलती है, दूसरी क पर: ध्वनि बदल गई, इसलिए कान थका नहीं। यह गाने के लिए है। आपके गद्य में इसका दसवाँ हिस्सा भी बहुत है।
+      en: |
+        Jayadeva, on the breeze of spring in the Gītagovinda. First read it aloud three times without knowing the meaning. (**ललितः** = lovely, **लवङ्गः** = clove, **लता** = creeper, **परिशीलनम्** = touching, caressing, **मलयः** = the Malaya hills of the south, **समीरः** = breeze, **मधुकरः** = bee, **निकरः** = swarm, **करम्बितः** = mingled, **कोकिलः** = cuckoo, **कूजितः** = cooing, filled with cooing, **कुञ्जः** = bower, **कुटीरः** = hut)
+
+        The first line runs on l, the second on k: the sound has changed, and so the ear does not tire. This was made to be sung. In your prose even a tenth part of it is plenty.
+    example:
+      text: "ललितलवङ्गलतापरिशीलनकोमलमलयसमीरे। मधुकरनिकरकरम्बितकोकिलकूजितकुञ्जकुटीरे॥"
+      meaning: {hi: "(वसंत में) जब मलय की कोमल हवा सुंदर लौंग की लताओं को छूती है, जब कुंज की कुटियों में भौंरों के झुंड के साथ कोयल कूजती है।", en: "(In spring,) when the soft Malaya breeze caresses the lovely clove creepers, and the bower huts ring with cuckoos cooing among swarms of bees."}
+      source: {id: dcs, where: "Gītagovinda 1.32 (first half)"}
+  - kind: exercise
+    exercise:
+      id: E06-1
+      kind: match
+      prompt: {hi: "वाक्य को उसके भाव से जोड़िए। अर्थ के साथ ध्वनि भी सुनिए। (**भटः** = सैनिक, **खड्गः** = तलवार, **कपाटम्** = किवाड़, **मलिनम्** = मैला, बुझा-सा)", en: "Match each sentence with its mood. Listen to the sound as well as the sense. (**भटः** = soldier, **खड्गः** = sword, **कपाटम्** = door, **मलिनम्** = dull, soiled)"}
+      options: ["**मन्दं मन्दं गायति माता।**|शांति · calm", "**क्रुद्धः भटः खड्गेन कपाटं भनक्ति।**|उग्रता · fierceness", "**मलिनं मौनं मम मनसि वसति।**|उदासी · sadness"]
+      answers: ["0", "1", "2"]
+      hints: [{hi: "ट, ड्ग, ट्ट कहाँ हैं? म, न, न्द कहाँ?", en: "Where are ṭ, ḍg, ṭṭ? Where are m, n, nd?"}]
+      skills: [figure.sound]
+  - kind: exercise
+    exercise:
+      id: E06-2
+      kind: choose
+      prompt: {hi: "लोरी के लिए कौन-सी पंक्ति? (**स्वपिहि** = सो जा, **निद्रा** = नींद, **कुक्कुरः** = कुत्ता, **प्रवृत्ता** = शुरू हुई)", en: "Which line suits a lullaby? (**स्वपिहि** = sleep, **निद्रा** = sleep, as a noun, **कुक्कुरः** = dog, **प्रवृत्ता** = has begun)"}
+      options: ["**शीघ्रं निद्रां कुरु, रात्रिः प्रवृत्ता।**", "**मन्दं मन्दं वहति पवनः, स्वपिहि मम चन्द्र।**", "**स्वपिहि, अन्यथा कुक्कुरः आगमिष्यति।**"]
+      answers: ["1"]
+      hints: [{hi: "आँख बंद करके तीनों सुनिए।", en: "Hear all three with your eyes closed."}]
+      skills: [figure.sound, "word:komala.adj"]
+  - kind: exercise
+    exercise:
+      id: E06-3
+      kind: type_form
+      prompt: {hi: "म का **अनुप्रासः** पूरा कीजिए। हवा के लिए वह शब्द चुनिए जो म से शुरू हो।", en: "Complete the **अनुप्रासः** on m. For the wind choose the word that begins with m."}
+      show: "मन्दः मधुरः + पवनः / मारुतः / समीरः"
+      answers: ["मारुतः", "मन्दः मधुरः मारुतः"]
+      hints: [{hi: "तीनों का अर्थ हवा है; केवल पहला अक्षर देखिए।", en: "All three mean wind; look only at the first letter."}]
+      skills: [figure.sound, "word:anuprAsa.n"]
+  - kind: exercise
+    exercise:
+      id: E06-4
+      kind: fill
+      prompt: {hi: "नया पत्ता। (वही शब्द जो पेड़ का भी नाम है)", en: "A new leaf. (the word that is also the name of a tree)"}
+      show: "नवं ___"
+      answers: ["पलाशम्"]
+      hints: [{hi: "माघ की पंक्ति में यह दो बार आता है, दो अर्थों में।", en: "It comes twice in Māgha's line, in two senses."}]
+      skills: [figure.sound, "word:yamaka.n"]
+  - kind: exercise
+    exercise:
+      id: E06-5
+      kind: fix
+      prompt: {hi: "ध्वनि मीठी है, पर एक विशेषण का लिंग बिगड़ गया। सुधारिए: मीठी, मंद हवा बहती है।", en: "The sound is sweet, but one adjective has the wrong gender. Repair: A sweet, gentle wind blows."}
+      show: "मधुरा मन्दः मारुतः वहति।"
+      answers: ["मधुरः मन्दः मारुतः वहति"]
+      hints: [{hi: "**मारुतः** पुल्लिंग है। ध्वनि से पहले व्याकरण।", en: "**मारुतः** is masculine. Grammar comes before sound."}]
+      skills: [agree.adj, figure.sound]
+  - kind: exercise
+    exercise:
+      id: E06-6
+      kind: fix
+      prompt: {hi: "ध्वनि के लिए गलत शब्द आ गया: **मीनः** = मछली। सुधारिए: मेरी माँ चुप है।", en: "A wrong word has come in for its sound: **मीनः** = fish. Repair: My mother is silent."}
+      show: "मम माता मीनम्।"
+      answers: ["मम माता मौनम् (आचरति/धारयति/भजते)", "मम माता (मौनिनी/मूका/निःशब्दा) [अस्ति]", "मम माता मौनेन (तिष्ठति/अस्ति)", "मम माता तूष्णीम् (अस्ति/तिष्ठति)"]
+      hints: [{hi: "म वाला सही शब्द भी है: “चुप्पी से” खड़ी है।", en: "There is a right word with m too: she stands “with silence”."}]
+      skills: [figure.sound, case.3.s, "word:mOna.n"]
+  - kind: exercise
+    exercise:
+      id: E06-7
+      kind: order
+      prompt: {hi: "ध्वनि बदलती चले: पहले म वाले शब्द, फिर क वाले। अर्थ: मंद हवा बहती है, कोयल कुंज में कूजती है। (**कूजति** = कूजता है)", en: "Let the sound change as it goes: first the words with m, then those with k. Meaning: A gentle wind blows, a cuckoo coos in the bower. (**कूजति** = coos)"}
+      options: ["कूजति", "मन्दः", "कुञ्जे", "वहति", "मारुतः", "कोकिलः"]
+      answers: ["मन्दः_मारुतः वहति कोकिलः कुञ्जे कूजति"]
+      hints: [{hi: "दो वाक्य, हर एक के अंत में क्रिया।", en: "Two sentences, each with its verb last."}]
+      skills: [figure.sound, syntax.order]
+  - kind: exercise
+    exercise:
+      id: E06-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "नदी न गर्जति, गायति। पर्वतः न वदति, शृणोति।"
+      answers: ["hi:नदी गरजती नहीं, गाती है। पहाड़ बोलता नहीं, सुनता है।", "en:The river does not roar, it sings. The mountain does not speak, it listens.", "en:The river does not thunder but sings; the mountain does not speak but hears."]
+      hints: [{hi: "**गर्जति** = गरजता है।", en: "**गर्जति** = roars."}]
+      skills: [figure.sound, syntax.negation]
+  - kind: exercise
+    exercise:
+      id: E06-9
+      kind: to_sanskrit
+      prompt: {hi: "धीरे-धीरे चाँद नदी में उतरता है। (**अवतरति** = उतरता है; **मन्दम्** से)", en: "Slowly, slowly the moon comes down into the river. (**अवतरति** = descends; with **मन्दम्**)"}
+      answers: ["मन्दं_मन्दं (चन्द्रः/चन्द्रमाः/इन्दुः) (नद्यां/नदीम्) अवतरति"]
+      hints: [{hi: "“धीरे-धीरे” भी दो बार ही होता है।", en: "“Slowly” is said twice in Sanskrit too."}]
+      skills: [figure.sound, case.7.s, "word:candramas.n"]
+  - kind: exercise
+    exercise:
+      id: E06-10
+      kind: to_sanskrit
+      prompt: {hi: "कठोर ध्वनि के साथ: क्रोध घर को तोड़ता है। (**भनक्ति** = तोड़ता है)", en: "With hard sounds: Anger breaks the house. (**भनक्ति** = breaks)"}
+      answers: ["(क्रोधः/कोपः/रोषः) गृहं भनक्ति"]
+      hints: [{hi: "क्र से शुरू होने वाला शब्द सबसे कड़ा है।", en: "The word that begins with kr is the hardest."}]
+      skills: [figure.sound, case.2.s]
+  - kind: write
+    text:
+      hi: |
+        दो छोटे टुकड़े लिखिए, एक ही जगह के: आपके घर की छत, गली, या नदी का घाट। चार-चार वाक्य।
+
+        1. सुबह, जब सब शांत है। नरम ध्वनियाँ।
+        2. उसी जगह तूफ़ान, झगड़ा या भीड़। कड़ी ध्वनियाँ।
+
+        लिखकर किसी को सुनाइए जो संस्कृत न जानता हो। पूछिए कि कौन-सा टुकड़ा शांत है। उसने ठीक बताया, तो आपके कान ने काम कर दिया।
+
+        फिर जाँचिए:
+        - कोई शब्द केवल ध्वनि के लिए तो नहीं आया?
+        - कोई अक्षर एक पंक्ति में चार बार से ज़्यादा तो नहीं?
+      en: |
+        Write two short pieces about one place: the roof of your house, the lane, the steps by the river. Four sentences each.
+
+        1. Morning, when all is quiet. Soft sounds.
+        2. The same place in a storm, a quarrel or a crowd. Hard sounds.
+
+        Then read them to someone who knows no Sanskrit. Ask which piece is the quiet one. If they can tell, your ear has done its work.
+
+        Then check:
+        - Did any word come in for its sound alone?
+        - Is any letter there more than four times in a line?
+    exercise:
+      id: E06-11
+      kind: free_write
+      prompt: {hi: "एक जगह, दो ध्वनियाँ: चार-चार वाक्य।", en: "One place, two sounds: four sentences each."}
+      skills: [figure.sound]

@@ -1,0 +1,174 @@
+id: A03
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मैं" से "वह" पर आने के लिए क्रिया का केवल अंत बदलता है।
+
+        | मैं | वह | अर्थ |
+        |---|---|---|
+        | **पठामि** | **पठति** | पढ़ता/पढ़ती है |
+        | **लिखामि** | **लिखति** | लिखता/लिखती है |
+        | **गच्छामि** | **गच्छति** | जाता/जाती है |
+        | **हसामि** | **हसति** | हँसता/हँसती है |
+
+        - **सः** = वह (पुरुष)
+        - **सा** = वह (स्त्री)
+
+        हिन्दी में "जाता है" और "जाती है" अलग हैं। संस्कृत में **सः गच्छति** और **सा गच्छति**: क्रिया एक ही।
+      en: |
+        To move from "I" to "he" or "she", only the end of the verb changes.
+
+        | I | he, she | Meaning |
+        |---|---|---|
+        | **पठामि** | **पठति** | reads |
+        | **लिखामि** | **लिखति** | writes |
+        | **गच्छामि** | **गच्छति** | goes |
+        | **हसामि** | **हसति** | laughs |
+
+        - **सः** = he
+        - **सा** = she
+
+        Hindi has two forms, "jātā hai" and "jātī hai". Sanskrit has one: **सः गच्छति** and **सा गच्छति**.
+  - kind: explain
+    text:
+      hi: |
+        ### लोग और काम
+
+        - **बालकः** = लड़का
+        - **बालिका** = लड़की
+        - **नरः** = आदमी
+        - **महिला** = महिला
+        - **तत्र** = वहाँ
+
+        | क्रिया | अर्थ |
+        |---|---|
+        | **वदति** | बोलता है |
+        | **खादति** | खाता है |
+        | **पिबति** | पीता है |
+        | **पश्यति** | देखता है |
+        | **क्रीडति** | खेलता है |
+
+        पीने की धातु **पा** है, देखने की **दृश्**। वर्तमान काल में ये **पिब-** और **पश्य-** बन जाती हैं। ऐसे रूप गिने-चुने हैं; उन्हें शब्द की तरह याद रखिए: **पिबामि**, **पश्यामि**।
+      en: |
+        ### People and actions
+
+        - **बालकः** = boy
+        - **बालिका** = girl
+        - **नरः** = man
+        - **महिला** = woman
+        - **तत्र** = there
+
+        | Verb | Meaning |
+        |---|---|
+        | **वदति** | speaks |
+        | **खादति** | eats |
+        | **पिबति** | drinks |
+        | **पश्यति** | sees |
+        | **क्रीडति** | plays |
+
+        The root for drinking is **पा**, for seeing **दृश्**. In the present they become **पिब-** and **पश्य-**. There are only a few like this; learn them as whole words: **पिबामि**, **पश्यामि**.
+  - {kind: example, example: {text: "बालकः तत्र क्रीडति।", meaning: {hi: "लड़का वहाँ खेलता है।", en: "The boy plays there."}, composed: true}}
+  - {kind: example, example: {text: "सा पठति। अहं लिखामि।", meaning: {hi: "वह पढ़ती है। मैं लिखता/लिखती हूँ।", en: "She reads. I write."}, composed: true}}
+  - {kind: example, example: {text: "सः सदा वदति।", meaning: {hi: "वह हमेशा बोलता रहता है।", en: "He is always talking."}, composed: true}}
+  - kind: table
+    text: {hi: "अभी तक के दो खाने। बाकी खाने समय पर भरेंगे।", en: "The two boxes you have so far. The others will be filled in time."}
+    table: {entry: paW.v1, table: lat.P.active, only: {person: [1, 3], number: [1]}}
+  - kind: exercise
+    exercise:
+      id: A03-1
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**खादति**|खाता है · eats", "**पिबति**|पीता है · drinks", "**पश्यति**|देखता है · sees", "**क्रीडति**|खेलता है · plays", "**वदति**|बोलता है · speaks"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"दर्शन\" और \"दृश्य\" देखने के शब्द हैं, पर वर्तमान में रूप बदल जाता है। \"क्रीड़ा\" और \"संवाद\" याद कीजिए।", en: "Think of the Hindi words “क्रीड़ा” (play) and “संवाद” (talk). The verb for seeing has changed its shape."}]
+      skills: ["word:pA.v1", "word:dfS.v1", "word:krIq.v1"]
+  - kind: exercise
+    exercise:
+      id: A03-2
+      kind: choose
+      prompt: {hi: "\"वह (स्त्री) खाती है\" कौन-सा है?", en: "Which one means \"she eats\"?"}
+      options: ["**सः खादति**", "**सा खादति**", "**सा खादामि**"]
+      answers: ["1"]
+      hints: [{hi: "पहले \"वह\" का स्त्रीलिंग शब्द चुनिए, फिर क्रिया का अंत देखिए।", en: "Choose the word for \"she\" first, then look at the end of the verb."}]
+      skills: [tense.lat.3.s, agree.verb]
+  - kind: exercise
+    exercise:
+      id: A03-3
+      kind: type_form
+      prompt: {hi: "\"मैं\" से \"वह\" में बदलिए।", en: "Change from \"I\" to \"he/she\"."}
+      show: "पश्यामि"
+      answers: ["पश्यति"]
+      hints: [{hi: "**-आमि** हटाइए और **पठति** जैसा अंत लगाइए।", en: "Take off **-आमि** and end it like **पठति**."}]
+      skills: [tense.lat.3.s]
+  - kind: exercise
+    exercise:
+      id: A03-4
+      kind: type_form
+      prompt: {hi: "\"वह\" से \"मैं\" में बदलिए।", en: "Change from \"he/she\" to \"I\"."}
+      show: "पिबति"
+      answers: ["पिबामि"]
+      hints: [{hi: "**पिब-** वही रहता है।", en: "**पिब-** stays as it is."}]
+      skills: [tense.lat.1.s, "word:pA.v1"]
+  - kind: exercise
+    exercise:
+      id: A03-5
+      kind: fill
+      prompt: {hi: "लड़की लिखती है।", en: "The girl writes."}
+      show: "___ लिखति।"
+      answers: ["बालिका"]
+      hints: [{hi: "**बालकः** का स्त्रीलिंग, **लेखिका** जैसा।", en: "The feminine of **बालकः**, made like **लेखिका**."}]
+      skills: ["word:bAlikA.n", case.1.s]
+  - kind: exercise
+    exercise:
+      id: A03-6
+      kind: fix
+      prompt: {hi: "क्रिया गलत है: आदमी वहाँ जाता है।", en: "The verb is wrong: The man goes there."}
+      show: "नरः तत्र गच्छामि।"
+      answers: ["नरः तत्र गच्छति"]
+      hints: [{hi: "**-आमि** किसकी ओर से बोलता है?", en: "For whom does **-आमि** speak?"}]
+      explain: {hi: "क्रिया कर्ता के साथ चलती है: **नरः** के साथ **-ति**।", en: "The verb goes with the subject: **-ति** with **नरः**."}
+      skills: [agree.verb]
+  - kind: exercise
+    exercise:
+      id: A03-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: महिला यहाँ नहीं बोलती।", en: "Build the sentence: The woman does not speak here."}
+      options: ["वदति", "महिला", "न", "अत्र"]
+      answers: ["महिला अत्र न_वदति"]
+      hints: [{hi: "**न** क्रिया से ठीक पहले।", en: "**न** right before the verb."}]
+      skills: [syntax.negation, "word:mahilA.n"]
+  - kind: exercise
+    exercise:
+      id: A03-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अद्य बालकः न क्रीडति। सः पठति।"
+      answers: ["hi:आज लड़का नहीं खेलता। वह पढ़ता है।", "hi:आज लड़का नहीं खेल रहा है। वह पढ़ रहा है।", "en:Today the boy is not playing. He is reading.", "en:Today the boy does not play. He reads."]
+      hints: [{hi: "**सः** उसी लड़के के लिए आया है।", en: "**सः** stands for the same boy."}]
+      skills: [tense.lat.3.s]
+  - kind: exercise
+    exercise:
+      id: A03-9
+      kind: to_sanskrit
+      prompt: {hi: "वह (पुरुष) हँसता है।", en: "He laughs."}
+      answers: ["सः हसति"]
+      hints: [{hi: "दो शब्द: \"वह\" और क्रिया।", en: "Two words: \"he\" and the verb."}]
+      skills: [tense.lat.3.s, "word:tad.pron"]
+  - kind: exercise
+    exercise:
+      id: A03-10
+      kind: to_sanskrit
+      prompt: {hi: "लड़का पढ़ता है। मैं देखता/देखती हूँ।", en: "The boy reads. I watch."}
+      answers: ["(बालकः/बालः) पठति। [अहं] पश्यामि"]
+      hints: [{hi: "दो वाक्य हैं, दो कर्ता हैं, इसलिए क्रिया के दो अलग अंत होंगे।", en: "Two sentences with two subjects, so two different verb endings."}]
+      skills: [tense.lat.3.s, tense.lat.1.s, agree.verb]
+  - kind: write
+    text:
+      hi: "अपने आसपास देखिए। घर का कोई एक व्यक्ति सोचिए: वह अभी क्या कर रहा है? नाम लिख सकते हैं, जैसे **मोहनः पठति**।"
+      en: "Look around you. Think of one person at home: what is he or she doing now? You may use a name, as in **मोहनः पठति**."
+    exercise:
+      id: A03-11
+      kind: free_write
+      prompt: {hi: "किसी एक व्यक्ति के बारे में दो सच्चे वाक्य और अपने बारे में एक।", en: "Two true sentences about one person, and one about yourself."}
+      skills: [tense.lat.3.s, write.day]

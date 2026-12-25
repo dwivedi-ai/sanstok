@@ -1,0 +1,169 @@
+id: B20
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **सह** अपने पड़ोसी से तृतीया माँगता है। ऐसे और भी छोटे शब्द हैं। हिन्दी में इन सबके आगे "के" लगा देते हैं; संस्कृत में हर एक की अपनी माँग है।
+
+        | शब्द | अर्थ | पड़ोसी का रूप | उदाहरण |
+        |---|---|---|---|
+        | **प्रति** | की ओर | द्वितीया | **गृहं प्रति** = घर की ओर |
+        | **विना** | के बिना | तृतीया (द्वितीया, पंचमी भी) | **जलेन विना** = पानी के बिना |
+        | **अलम्** | बस, मत करो | तृतीया | **अलं चिन्तया** = चिंता मत करो |
+        | **पूर्वम्** | से पहले | पंचमी | **भोजनात् पूर्वम्** = भोजन से पहले |
+        | **अनन्तरम्** | के बाद | पंचमी | **भोजनात् अनन्तरम्** = भोजन के बाद |
+        | **प्रभृति** | से लेकर | पंचमी | **बाल्यात् प्रभृति** = बचपन से |
+
+        तीन सहारे: "ओर" में पहुँचना है, इसलिए द्वितीया। "बिना" और "साथ" एक ही जोड़े के हैं, इसलिए तृतीया। "पहले, बाद, से लेकर" में किसी बिंदु से दूरी है, इसलिए पंचमी।
+      en: |
+        **सह** asks its neighbour for the instrumental. There are other small words with demands of this kind. In English they are all just "towards", "without", "before"; in Sanskrit each one decides the case of the word beside it.
+
+        | Word | Meaning | Case of its neighbour | Example |
+        |---|---|---|---|
+        | **प्रति** | towards | accusative | **गृहं प्रति** = towards home |
+        | **विना** | without | instrumental (also accusative, ablative) | **जलेन विना** = without water |
+        | **अलम्** | enough of, stop | instrumental | **अलं चिन्तया** = stop worrying |
+        | **पूर्वम्** | before | ablative | **भोजनात् पूर्वम्** = before the meal |
+        | **अनन्तरम्** | after | ablative | **भोजनात् अनन्तरम्** = after the meal |
+        | **प्रभृति** | since, from … on | ablative | **बाल्यात् प्रभृति** = since childhood |
+
+        Three helps: "towards" is about reaching, so the accusative. "Without" is the partner of "with", so the instrumental. "Before", "after" and "since" measure from a point, so the ablative.
+  - kind: explain
+    text:
+      hi: |
+        ### जगह बताने वाले: सब षष्ठी के साथ
+
+        | शब्द | अर्थ | उदाहरण |
+        |---|---|---|
+        | **समीपे** | के पास | **नद्याः समीपे** |
+        | **उपरि** | के ऊपर | **वृक्षस्य उपरि** |
+        | **अधः** | के नीचे | **वृक्षस्य अधः** |
+        | **पुरतः** | के सामने | **गृहस्य पुरतः** |
+        | **मध्ये** | के बीच | **नगरस्य मध्ये** |
+
+        यहाँ हिन्दी का "के" और संस्कृत की षष्ठी मिल जाते हैं। "मेरे पास" जगह के अर्थ में **मम समीपे** है; "मेरे पास पुस्तक है" के लिए पाठ A15 वाला **मम पुस्तकम् अस्ति**।
+
+        ये शब्द अपने पड़ोसी के बाद आते हैं। केवल **अलम्** आगे आता है।
+
+        - **कोलाहलः** = शोर: **अलं कोलाहलेन** = शोर बंद करो
+        - **विवादः** = विवाद, बहस
+
+        **अलम्** के साथ हिन्दी का "का" देखकर ~~अलं कोलाहलस्य~~ मत लिखिए।
+      en: |
+        ### Words of place: all with the genitive
+
+        | Word | Meaning | Example |
+        |---|---|---|
+        | **समीपे** | near | **नद्याः समीपे** |
+        | **उपरि** | above, on top of | **वृक्षस्य उपरि** |
+        | **अधः** | under | **वृक्षस्य अधः** |
+        | **पुरतः** | in front of | **गृहस्य पुरतः** |
+        | **मध्ये** | in the middle of, among | **नगरस्य मध्ये** |
+
+        Think "in the nearness of", "on the top of": the "of" is the genitive. **मम समीपे** is "near me"; for "I have a book" keep to lesson A15: **मम पुस्तकम् अस्ति**.
+
+        These words come after their neighbour. Only **अलम्** goes in front.
+
+        - **कोलाहलः** = noise: **अलं कोलाहलेन** = stop the noise
+        - **विवादः** = quarrel
+
+        With **अलम्**, "enough of" tempts one to use the genitive: ~~अलं कोलाहलस्य~~ is wrong.
+  - {kind: example, example: {text: "गृहस्य पुरतः महान् वृक्षः अस्ति। तस्य अधः बालकाः क्रीडन्ति।", meaning: {hi: "घर के सामने एक बड़ा पेड़ है। उसके नीचे लड़के खेलते हैं।", en: "In front of the house there is a big tree. The boys play under it."}, composed: true}}
+  - {kind: example, example: {text: "परिश्रमेण विना विद्यां न लभसे।", meaning: {hi: "मेहनत के बिना तुम विद्या नहीं पाते।", en: "Without hard work you do not gain learning."}, composed: true}}
+  - {kind: example, example: {text: "सः बाल्यात् प्रभृति मम मित्रम्।", meaning: {hi: "वह बचपन से मेरा मित्र है।", en: "He has been my friend since childhood."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B20-1
+      kind: match
+      prompt: {hi: "वाक्यांश को अर्थ से जोड़िए।", en: "Match the phrase with its meaning."}
+      options: ["**गृहं प्रति**|घर की ओर · towards home", "**गृहस्य समीपे**|घर के पास · near the house", "**गृहस्य उपरि**|घर के ऊपर · above the house", "**गृहेण विना**|घर के बिना · without a house", "**गृहस्य पुरतः**|घर के सामने · in front of the house"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"उपरि\" और \"समीप\" हिन्दी में भी चलते हैं।", en: "Two of these words are used in Hindi: “ऊपर” (above) and “समीप” (near)."}]
+      skills: [govern.words]
+  - kind: exercise
+    exercise:
+      id: B20-2
+      kind: choose
+      prompt: {hi: "\"पानी के बिना\" के लिए कौन-सा शुद्ध नहीं है?", en: "Which one is NOT correct for \"without water\"?"}
+      options: ["**जलेन विना**", "**जलस्य विना**", "**जलं विना**"]
+      answers: ["1"]
+      hints: [{hi: "हिन्दी का \"के\" किस विभक्ति की याद दिलाता है?", en: "Which of the three cases is missing from the row for \"without\" in the table?"}]
+      skills: [govern.words, "word:vinA.ind"]
+  - kind: exercise
+    exercise:
+      id: B20-3
+      kind: type_form
+      prompt: {hi: "**पूर्वम्** के साथ रखने लायक बनाइए: \"रविवार से पहले\"।", en: "Give the word the form it needs before **पूर्वम्**: \"before Sunday\"."}
+      show: "रविवासरः"
+      answers: ["रविवासरात्"]
+      hints: [{hi: "किसी बिंदु से दूरी: वही रूप जो \"पेड़ से गिरता है\" में था।", en: "Distance from a point: the form used in \"falls from the tree\"."}]
+      skills: [govern.words, case.5.s]
+  - kind: exercise
+    exercise:
+      id: B20-4
+      kind: fix
+      prompt: {hi: "हिन्दी का \"का\" चला आया। सुधारिए: विवाद बंद करो।", en: "The wrong case is used. Repair: Stop quarrelling."}
+      show: "अलं विवादस्य।"
+      answers: ["अलं विवादेन"]
+      hints: [{hi: "**अलं चिन्तया** में **चिन्ता** की कौन-सी विभक्ति है?", en: "Which case of **चिन्ता** stands in **अलं चिन्तया**?"}]
+      skills: [govern.words, "word:alam.ind"]
+  - kind: exercise
+    exercise:
+      id: B20-5
+      kind: fill
+      prompt: {hi: "पक्षी पेड़ के ऊपर बैठा है।", en: "The bird sits on top of the tree."}
+      show: "पक्षी ___ उपरि तिष्ठति।"
+      answers: ["वृक्षस्य"]
+      hints: [{hi: "जगह बताने वाले शब्दों के साथ षष्ठी।", en: "Words of place go with the genitive."}]
+      skills: [govern.words, case.6.s]
+  - kind: exercise
+    exercise:
+      id: B20-6
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: सैनिक नदी की ओर दौड़ते हैं।", en: "Build the sentence: The soldiers run towards the river."}
+      options: ["धावन्ति", "प्रति", "नदीम्", "सैनिकाः"]
+      answers: ["सैनिकाः नदीं_प्रति धावन्ति"]
+      hints: [{hi: "**प्रति** अपने शब्द के ठीक बाद।", en: "**प्रति** comes right after its word."}]
+      skills: [govern.words, stem.ii-f, "word:prati.ind"]
+  - kind: exercise
+    exercise:
+      id: B20-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "भोजनात् पूर्वं हस्तौ प्रक्षालय, भोजनात् अनन्तरं मुखम्।"
+      answers: ["hi:भोजन से पहले हाथ धोओ, भोजन के बाद मुँह", "hi:खाने से पहले दोनों हाथ धोओ, खाने के बाद मुँह", "en:Wash your hands before the meal, and your mouth after it", "en:Before eating wash your hands, after eating your mouth"]
+      hints: [{hi: "**प्रक्षालय** किसी घनिष्ठ से कहा गया है: \"धोओ\"।", en: "**प्रक्षालय** is said to someone close: \"wash!\""}]
+      skills: [govern.words, case.2.d, tense.lot.2.s]
+  - kind: exercise
+    exercise:
+      id: B20-8
+      kind: to_sanskrit
+      prompt: {hi: "मेरा घर नदी के पास है।", en: "My house is near the river."}
+      answers: ["मम_गृहं नद्याः_(समीपे/निकटे/पार्श्वे) [अस्ति]"]
+      hints: [{hi: "\"नदी के\": ई वाले शब्द की षष्ठी।", en: "\"Of the river\": the genitive of a word in ī."}]
+      skills: [govern.words, stem.ii-f, "word:samIpe.ind"]
+  - kind: exercise
+    exercise:
+      id: B20-9
+      kind: to_sanskrit
+      prompt: {hi: "मित्रों के बिना मैं नहीं जाऊँगा/जाऊँगी।", en: "I shall not go without my friends."}
+      answers: ["(मित्रैः/मित्राणि/मित्रेभ्यः)_विना [अहं] न_गमिष्यामि", "(मित्रैः/मित्राणि/मित्रेभ्यः)_विना न_अहं गमिष्यामि", "विना_(मित्रैः/मित्राणि/मित्रेभ्यः) [अहं] न_गमिष्यामि"]
+      hints: [{hi: "मित्र कई हैं। **सह** के साथ जो रूप आता है, वही चलेगा।", en: "There are several friends. The form used before **सह** will do."}]
+      skills: [govern.words, case.3.p, tense.lrt]
+  - kind: exercise
+    exercise:
+      id: B20-10
+      kind: to_sanskrit
+      prompt: {hi: "शहर के बीच में एक बड़ा बगीचा है।", en: "In the middle of the city there is a large garden."}
+      answers: ["नगरस्य_मध्ये [एकं] (महत्/विशालं)_उद्यानम् अस्ति"]
+      hints: [{hi: "बगीचा नपुंसक है; \"बड़ा\" उसी लिंग में।", en: "The word for garden is neuter; \"large\" must match."}]
+      skills: [govern.words, agree.adj, "word:maDya.n"]
+  - kind: write
+    text:
+      hi: "अपने घर तक का रास्ता किसी को समझाइए: क्या किसके सामने है, क्या किसके पास।"
+      en: "Explain to someone the way to your home: what is in front of what, and what is near what."
+    exercise:
+      id: B20-11
+      kind: free_write
+      prompt: {hi: "आठ वाक्य लिखिए, जिनमें इस पाठ के पाँच शब्द आएँ।", en: "Write eight sentences using five of the words from this lesson."}
+      skills: [govern.words, case.6.s, govern.gam]

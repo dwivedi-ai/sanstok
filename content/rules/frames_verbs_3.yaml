@@ -1,0 +1,1724 @@
+# Case frames of verbs, part 3: liking, trust, anger, fear, protection, memory, help, harm.
+# Source: docs/research_notes/How to write correct Sanskrit/06, section 4. Active voice; the subject is added by the program.
+- id: ruc.v1
+  means:
+    hi: (किसी को) अच्छा लगना
+    en: to be pleasing (to someone)
+  rules: ["1.4.33"]
+  frames:
+    - role: agent
+      cases: [1]
+      ask:
+        hi: क्या अच्छा लगता है?
+        en: what is pleasing?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसको अच्छा लगता है?
+        en: who likes it?
+      required: true
+      status: rule
+  note:
+    hi: 'हिन्दी जैसा ही वाक्य: “बच्चे को लड्डू अच्छा लगता है।” जो चीज़ अच्छी लगे वह कर्ता है, और क्रिया उसी के अनुसार
+      चलती है।'
+    en: The thing liked is the subject and the verb agrees with it; the person who likes it is in the dative.
+  examples:
+    - sa: देवदत्ताय रोचते मोदकः
+      hi: देवदत्त को लड्डू अच्छा लगता है
+      en: Devadatta likes the sweet
+      source: kashika 1.4.33
+  sources: [kashika 1.4.33, apte §61]
+
+- id: svad.v1
+  means:
+    hi: स्वादिष्ट लगना
+    en: to taste good to
+  rules: ["1.4.33"]
+  frames:
+    - role: agent
+      cases: [1]
+      ask:
+        hi: क्या स्वादिष्ट लगता है?
+        en: what tastes good?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसको?
+        en: to whom?
+      required: true
+      status: rule
+  examples:
+    - sa: यज्ञदत्ताय स्वदते ऽपूपः
+      hi: यज्ञदत्त को पुआ स्वादिष्ट लगता है
+      en: Yajnadatta likes the cake
+      source: kashika 1.4.33
+  sources: [kashika 1.4.33]
+
+- id: spfh.v10
+  means:
+    hi: चाहना, ललकना
+    en: to long for
+  rules: ["1.4.36"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसकी चाह?
+        en: for what?
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask:
+        hi: किसकी चाह?
+        en: for what?
+      status: rule
+      note:
+        hi: चाह बहुत तीव्र हो तो द्वितीया
+        en: the accusative when the wish is intense
+    - role: object
+      cases: [6]
+      ask:
+        hi: किसकी चाह?
+        en: for what?
+      status: attested
+  examples:
+    - sa: पुष्पेभ्यः स्पृहयति
+      hi: फूलों के लिए ललकता है
+      en: longs for flowers
+      source: kashika 1.4.36
+    - sa: पुष्पाणि स्पृहयति
+      hi: फूल बहुत चाहता है
+      en: wants flowers intensely
+      source: kaumudi 1.4.36
+  sources: [kashika 1.4.36, kaumudi 1.4.36, apte §62, kale §822]
+
+- id: snih.v4
+  means:
+    hi: स्नेह करना
+    en: to feel affection for
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किससे स्नेह?
+        en: for whom?
+      required: true
+      status: rule
+  examples:
+    - sa: पिता पुत्रे स्निह्यति
+      hi: पिता पुत्र से स्नेह करता है
+      en: a father loves his son
+      source: kale §874
+  sources: [kale §874, apte §94]
+
+- id: anu-raYj.v4
+  means:
+    hi: अनुराग होना, लगाव होना
+    en: to be attached to
+  pada: A
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किससे?
+        en: to whom?
+      required: true
+      status: rule
+    - role: other
+      cases: [2]
+      ask:
+        hi: किससे?
+        en: to whom?
+      status: attested
+  examples:
+    - sa: अशुद्धप्रकृतौ राज्ञि जनता नानुरज्यते
+      hi: जिस राजा के मन्त्री बुरे हों, उससे प्रजा को लगाव नहीं होता
+      en: people do not love a king whose ministers are corrupt
+      source: kale §874
+  sources: [kale §874, apte §94]
+
+- id: raYj.v4
+  means:
+    hi: आसक्त होना
+    en: to cling to, to delight in
+  frames:
+    - role: other
+      cases: [7]
+      ask:
+        hi: किससे?
+        en: to whom?
+      required: true
+      status: rule
+  examples:
+    - sa: आढ्ये रज्यन्ति जननिवहाः
+      hi: भीड़ धनी के पीछे लगी रहती है
+      en: crowds cling to a rich man
+      source: speijer §139
+  sources: [speijer §139]
+
+- id: aBi-laz.v1
+  means:
+    hi: चाहना
+    en: to desire
+  frames:
+    - role: object
+      cases: [2, 7]
+      ask: whomwhat
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: मानुषान् अभिलषन्ती
+      hi: मनुष्यों को चाहती हुई
+      en: desiring human beings
+      source: apte §94
+  sources: [kale §874, apte §94]
+
+- id: ram.v1
+  means:
+    hi: रमना, आनन्द लेना
+    en: to take pleasure
+  frames:
+    - role: place
+      cases: [7]
+      ask: in_what
+      status: rule
+    - role: companion
+      cases: [3]
+      ask: with_whom
+      status: rule
+  examples:
+    - sa: रहसि रमते
+      hi: एकान्त में रमता है
+      en: delights in solitude
+      source: kale §874
+  sources: [kale §874, speijer §74]
+
+- id: krIq.v1
+  means:
+    hi: खेलना
+    en: to play
+  frames:
+    - role: companion
+      cases: [3]
+      ask:
+        hi: किससे, किसके साथ?
+        en: with what, with whom?
+      status: rule
+  sources: [speijer §74]
+
+- id: prI.v4
+  means:
+    hi: प्रसन्न होना
+    en: to be pleased
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: by_what
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस पर?
+        en: with whom?
+      status: attested
+  examples:
+    - sa: प्रीये त्वयाहम्
+      hi: मैं तुमसे प्रसन्न हूँ
+      en: I am pleased with you
+      source: speijer §74
+  sources: [speijer §74, speijer §148]
+
+- id: tuz.v4
+  means:
+    hi: सन्तुष्ट होना
+    en: to be satisfied
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+    - role: instrument
+      cases: [6]
+      ask: with_what
+      status: attested
+    - role: other
+      cases: [6]
+      ask:
+        hi: किस पर प्रसन्न?
+        en: pleased with whom?
+      status: rule
+  examples:
+    - sa: कापुरुषः स्वल्पकेनापि तुष्यति
+      hi: ओछा आदमी थोड़े से ही सन्तुष्ट हो जाता है
+      en: a mean man is content with very little
+      source: apte §54
+    - sa: तुतोष तस्य मुनेः
+      hi: उस मुनि पर प्रसन्न हुआ
+      en: was pleased with that sage
+      source: speijer §123
+  sources: [apte §54, speijer §123]
+
+- id: tfp.v4
+  means:
+    hi: तृप्त होना
+    en: to be sated
+  frames:
+    - role: instrument
+      cases: [3, 6, 7]
+      ask: with_what
+      status: rule
+  examples:
+    - sa: नाग्निस् तृप्यति काष्ठानाम्
+      hi: आग लकड़ियों से कभी तृप्त नहीं होती
+      en: fire is never sated with wood
+      source: speijer §123
+  sources: [speijer §123, kaumudi 2.3.50]
+
+- id: pra-sad.v1
+  means:
+    hi: (किसी पर) कृपा करना, प्रसन्न होना
+    en: to be gracious to
+  frames:
+    - role: other
+      cases: [6, 7]
+      ask: on_whom
+      status: rule
+  examples:
+    - sa: प्रसीद नः प्रयाचताम्
+      hi: हम माँगने वालों पर कृपा करो
+      en: be gracious to us who beg
+      source: speijer §131
+  sources: [speijer §131]
+
+- id: vi-Svas.v2
+  means:
+    hi: विश्वास करना
+    en: to trust
+  frames:
+    - role: other
+      cases: [7]
+      ask: in_whom
+      required: true
+      status: rule
+    - role: other
+      cases: [6]
+      ask: in_whom
+      status: attested
+      note:
+        hi: मिलता है, पर आप्टे इसे नियम से हटना मानते हैं
+        en: found, but Apte calls it a deviation
+  examples:
+    - sa: पुंसि विश्वसिति कुत्र कुमारी
+      hi: कुमारी पुरुष पर कब विश्वास करती है?
+      en: when does a maiden trust a man?
+      source: apte §98
+    - sa: न कस्यचिद् विश्वसिति
+      hi: किसी पर विश्वास नहीं करता
+      en: trusts no one
+      source: speijer §131
+  sources: [apte §98, speijer §131, apte §101]
+
+- id: Srad-DA.v3
+  means:
+    hi: विश्वास करना, श्रद्धा रखना
+    en: to believe
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: किस बात पर?
+        en: what?
+      status: rule
+    - role: other
+      cases: [6, 7]
+      ask:
+        hi: किस व्यक्ति पर?
+        en: whom?
+      status: attested
+  passive: [0]
+  examples:
+    - sa: कः श्रद्धास्यति भूतार्थम्
+      hi: सच्ची बात पर कौन विश्वास करेगा?
+      en: who will believe the truth?
+      source: apte §98
+  sources: [apte §98, speijer §86]
+
+- id: A-SaMs.v1
+  means:
+    hi: आशा करना
+    en: to hope
+  pada: A
+  frames:
+    - role: object
+      cases: [2, 4]
+      ask:
+        hi: किस बात की?
+        en: for what?
+      status: rule
+    - role: place
+      cases: [7]
+      ask:
+        hi: किससे आशा?
+        en: resting on whom or what?
+      status: rule
+  examples:
+    - sa: मनोरथाय नाशंसे
+      hi: अपनी चाह पूरी होने की आशा नहीं करता
+      en: I do not hope for my wish
+      source: speijer §89
+  sources: [speijer §89, speijer §139]
+
+- id: luB.v4
+  means:
+    hi: लोभ करना, ललचाना
+    en: to covet
+  frames:
+    - role: other
+      cases: [7, 4]
+      ask:
+        hi: किसका लोभ?
+        en: for what?
+      required: true
+      status: attested
+      note:
+        hi: स्पेयर चतुर्थी का उदाहरण देते हैं, चारुदेव शास्त्री सप्तमी को ठीक मानते हैं
+        en: Speijer records the dative; Charudeva Shastri corrects to the locative
+  examples:
+    - sa: तथापि रामो लुलुभे मृगाय
+      hi: फिर भी राम मृग के लिए ललचा गए
+      en: even so Rama craved the deer
+      source: speijer §89
+  sources: [speijer §89, charudeva]
+
+- id: iz.v6
+  means:
+    hi: चाहना
+    en: to want
+  rules: ["3.3.158"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+      note:
+        hi: 'काम चाहना हो और करने वाला वही हो तो -तुम्: इच्छति भोक्तुम्'
+        en: 'for wanting to do something oneself, use the infinitive: icchati bhoktum'
+  passive: [0]
+  examples:
+    - sa: इच्छति भोक्तुम्
+      hi: खाना चाहता है
+      en: wants to eat
+      source: kashika 3.3.158
+  sources: [speijer §89, kashika 3.3.158]
+
+- id: ud-kaRW.v1
+  means:
+    hi: (किसी के लिए) तड़पना
+    en: to yearn for
+  frames:
+    - role: other
+      cases: [6]
+      ask: for_whom
+      status: attested
+  examples:
+    - sa: अपि भवान् उत्कण्ठते मदयन्तिकायाः
+      hi: क्या आपको मदयन्तिका की याद सताती है?
+      en: do you long for Madayantika?
+      source: speijer §120
+  sources: [speijer §120]
+
+- id: nand.v1
+  means:
+    hi: आनन्दित होना
+    en: to rejoice
+  frames:
+    - role: object
+      cases: [3, 2]
+      ask:
+        hi: किस बात पर?
+        en: at what?
+      status: rule
+  sources: [speijer §42, speijer §74]
+
+- id: kruD.v4
+  means:
+    hi: क्रोध करना
+    en: to be angry
+  rules: ["1.4.37"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: at_whom
+      required: true
+      status: rule
+      note:
+        hi: हिन्दी में “पर”, संस्कृत में चतुर्थी
+        en: Hindi says “on”, Sanskrit uses the dative
+    - role: recipient
+      cases: [6, 7]
+      ask: at_whom
+      status: attested
+      note:
+        hi: षष्ठी के साथ उपरि, द्वितीया के साथ प्रति भी मिलता है
+        en: upari + genitive and prati + accusative are also found
+  examples:
+    - sa: हरये क्रुध्यति
+      hi: हरि पर क्रोध करता है
+      en: is angry with Hari
+      source: kaumudi 1.4.37
+    - sa: देवदत्ताय क्रुध्यति
+      hi: देवदत्त पर क्रोध करता है
+      en: is angry with Devadatta
+      source: kashika 1.4.37
+  sources: [kashika 1.4.37, kaumudi 1.4.37, speijer §83]
+
+- id: kup.v4
+  means:
+    hi: क्रोध करना
+    en: to be angry
+  rules: ["1.4.37"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask: at_whom
+      required: true
+      status: rule
+    - role: recipient
+      cases: [6, 7]
+      ask: at_whom
+      status: attested
+  examples:
+    - sa: चुकोप तस्मै
+      hi: उस पर क्रुद्ध हुआ
+      en: grew angry with him
+      source: prayoga Raghuvamsha 3.56
+  sources: [prayoga Raghuvamsha 3.56, speijer §83, speijer §171]
+
+- id: aBi-kruD.v4
+  same: [sam-kruD.v4]
+  means:
+    hi: (किसी पर) क्रोध करना
+    en: to be angry with
+  rules: ["1.4.38"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: at_whom
+      required: true
+      status: rule
+      note:
+        hi: उपसर्ग लगते ही चतुर्थी की जगह द्वितीया
+        en: with a prefix, accusative instead of dative
+  passive: [0]
+  examples:
+    - sa: क्रूरम् अभिक्रुध्यति
+      hi: क्रूर पर क्रोध करता है
+      en: is angry with the cruel man
+      source: kaumudi 1.4.38
+    - sa: किं मां संक्रुध्यसि
+      hi: मुझ पर क्यों क्रोध करते हो?
+      en: why are you angry with me?
+      source: kale §823
+  sources: [kaumudi 1.4.38, kale §823]
+
+- id: druh.v4
+  means:
+    hi: द्रोह करना, बुरा चाहना
+    en: to bear malice
+  rules: ["1.4.37"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किससे द्रोह?
+        en: against whom?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [2]
+      ask:
+        hi: किससे द्रोह?
+        en: against whom?
+      status: attested
+  examples:
+    - sa: हरये द्रुह्यति
+      hi: हरि से द्रोह करता है
+      en: bears malice towards Hari
+      source: kaumudi 1.4.37
+  sources: [kaumudi 1.4.37, speijer §83, kale §823]
+
+- id: aBi-druh.v4
+  means:
+    hi: द्रोह करना, हानि पहुँचाना
+    en: to plot against, to injure
+  rules: ["1.4.38"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: object
+      cases: [4]
+      ask: whom
+      status: attested
+  passive: [0]
+  examples:
+    - sa: मच्च्छरीरम् अभिद्रोग्धुम्
+      hi: मेरे शरीर को हानि पहुँचाने के लिए
+      en: to harm my body
+      source: apte §63
+  sources: [kashika 1.4.38, apte §63, kale §823]
+
+- id: Irzy.v1
+  means:
+    hi: ईर्ष्या करना; जलन से पहरा रखना
+    en: to envy; to guard jealously
+  rules: ["1.4.37"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किससे ईर्ष्या?
+        en: of whom?
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask:
+        hi: किस पर पहरा?
+        en: guarding whom?
+      status: rule
+  examples:
+    - sa: हरये ईर्ष्यति
+      hi: हरि से ईर्ष्या करता है
+      en: envies Hari
+      source: kaumudi 1.4.37
+    - sa: भार्याम् ईर्ष्यति
+      hi: पत्नी पर जलन से पहरा रखता है
+      en: guards his wife jealously
+      source: kaumudi 1.4.37
+  sources: [kaumudi 1.4.37]
+
+- id: asUya.v1
+  same: [asUya.v10, asUya.v4]
+  means:
+    hi: दोष निकालना, जलना
+    en: to find fault with, to resent
+  rules: ["1.4.37"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसमें, किससे?
+        en: with whom or what?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [2]
+      ask:
+        hi: किसमें, किससे?
+        en: with whom or what?
+      status: attested
+  examples:
+    - sa: असूयन्ति सचिवोपदेशाय
+      hi: मन्त्रियों की सीख से चिढ़ते हैं
+      en: they resent their ministers' advice
+      source: speijer §83
+  sources: [kaumudi 1.4.37, speijer §83]
+
+- id: BI.v3
+  means:
+    hi: डरना
+    en: to fear
+  rules: ["1.4.25"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: of_what
+      status: rule
+    - role: source
+      cases: [6]
+      ask: of_what
+      status: attested
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+      note:
+        hi: 'जहाँ डर लगे वह जगह सप्तमी में ही रहती है: अरण्ये बिभेति'
+        en: 'the place where one is afraid stays in the locative: araṇye bibheti'
+  examples:
+    - sa: चोरेभ्यो बिभेति
+      hi: चोरों से डरता है
+      en: fears thieves
+      source: kashika 1.4.25
+  sources: [kashika 1.4.25, speijer §126]
+
+- id: ud-vij.v6
+  means:
+    hi: घबराना, बचकर हटना
+    en: to shrink from
+  rules: ["1.4.25"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: of_what
+      status: rule
+    - role: source
+      cases: [6]
+      ask: of_what
+      status: attested
+  examples:
+    - sa: तीक्ष्णाद् उद्विजते
+      hi: कठोर आदमी से घबराता है
+      en: shrinks from a harsh man
+      source: apte §78
+  sources: [kashika 1.4.25, apte §78, speijer §126]
+
+- id: tras.v4
+  means:
+    hi: डर जाना
+    en: to be frightened
+  rules: ["1.4.25"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: of_what
+      status: rule
+  examples:
+    - sa: कपेर् अत्रासिषुर् नादात्
+      hi: वानर की गर्जना से डर गए
+      en: they were frightened at the monkey's roar
+      source: kale §834
+  sources: [kale §834, apte §78]
+
+- id: SaNk.v1
+  same: [pari-SaNk.v1]
+  means:
+    hi: शंका करना, सन्देह करना
+    en: to suspect, to mistrust
+  frames:
+    - role: source
+      cases: [5]
+      ask: of_what
+      status: rule
+    - role: object
+      cases: [2]
+      ask:
+        hi: किस बात की शंका?
+        en: what is suspected?
+      status: attested
+  examples:
+    - sa: तृणबिन्दोः परिशङ्कितः
+      hi: तृणबिन्दु से आशंकित
+      en: wary of Trinabindu
+      source: apte §78
+  sources: [apte §78, speijer §97, dcs KSS 10.5]
+
+- id: trE.v1
+  means:
+    hi: बचाना
+    en: to rescue
+  rules: ["1.4.25"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  examples:
+    - sa: भीमाद् दुःशासनं त्रातुम्
+      hi: दुःशासन को भीम से बचाने के लिए
+      en: to save Duhshasana from Bhima
+      source: apte §78
+  sources: [kashika 1.4.25, apte §78]
+
+- id: rakz.v1
+  means:
+    hi: रक्षा करना
+    en: to protect
+  rules: ["1.4.25"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  examples:
+    - sa: चोरेभ्यो रक्षति
+      hi: चोरों से बचाता है
+      en: protects from thieves
+      source: kashika 1.4.25
+  sources: [kashika 1.4.25, speijer §97]
+
+- id: pA.v2
+  means:
+    hi: रक्षा करना
+    en: to protect
+  rules: ["1.4.25"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  examples:
+    - sa: अधर्मात् पाहि मां राजन्
+      hi: राजन्, मुझे अधर्म से बचाइए
+      en: protect me from wrong, O king
+      source: speijer §97
+  sources: [speijer §97]
+
+- id: vf.v10
+  same: [ni-vf.v10]
+  means:
+    hi: रोकना, दूर रखना
+    en: to keep off, to restrain
+  rules: ["1.4.27"]
+  frames:
+    - role: object
+      cases: [2]
+      ask:
+        hi: किसको रोकता है?
+        en: whom does one keep off?
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किस चीज़ से?
+        en: from what?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: यवेभ्यो गा वारयति
+      hi: गायों को जौ से दूर रखता है
+      en: keeps the cows off the barley
+      source: kashika 1.4.27
+  sources: [kashika 1.4.27, kale §834]
+
+- id: ni-siD.v1
+  same: [prati-siD.v1]
+  means:
+    hi: रोकना, मना करना
+    en: to forbid, to hold back
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किस काम से?
+        en: from what?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: मात्रा तपसो निषिद्धा
+      hi: माता द्वारा तप से रोकी गई
+      en: held back from austerity by her mother
+      source: prayoga Kumarasambhava 1.26
+  sources: [prayoga Kumarasambhava 1.26, speijer §97]
+
+- id: jugups.v1
+  means:
+    hi: घृणा करना, बचना
+    en: to shrink from, to be disgusted at
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: of_what
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask: of_what
+      status: rule
+      note:
+        hi: बाद के गद्य में द्वितीया चलती है; स्पेयर पंचमी को पुराना मानते हैं
+        en: later prose uses the accusative; Speijer calls the ablative archaic
+  examples:
+    - sa: अधर्माज् जुगुप्सते
+      hi: अधर्म से घृणा करता है
+      en: shrinks from wrong
+      source: kashika 1.4.24
+  sources: [kashika 1.4.24, speijer §97]
+
+- id: nis-vid.v4
+  means:
+    hi: ऊब जाना
+    en: to be weary of
+  pada: A
+  frames:
+    - role: source
+      cases: [5, 3]
+      ask: of_what
+      status: rule
+    - role: source
+      cases: [2, 6]
+      ask: of_what
+      status: attested
+  examples:
+    - sa: मूषकमांसस्य निर्विण्णाहम्
+      hi: मैं चूहे के मांस से ऊब गई हूँ
+      en: I am sick of mouse meat
+      source: speijer §126
+  sources: [speijer §97, speijer §126]
+
+- id: vi-ram.v1
+  means:
+    hi: रुकना, छोड़ देना
+    en: to stop, to desist
+  pada: P
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  examples:
+    - sa: अधर्माद् विरमति
+      hi: अधर्म से रुकता है
+      en: desists from wrong
+      source: kashika 1.4.24
+    - sa: वत्सैतस्माद् विरम
+      hi: बेटा, इससे रुक जाओ
+      en: stop this, child
+      source: apte §76
+  sources: [kashika 1.4.24, apte §76]
+
+- id: upa-ram.v1
+  means:
+    hi: रुकना, समाप्त करना
+    en: to cease
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  examples:
+    - sa: योगाद् उपरराम
+      hi: ध्यान से उठ गया
+      en: ceased from meditation
+      source: speijer §96
+  sources: [speijer §96]
+
+- id: pra-mad.v4
+  means:
+    hi: चूकना, लापरवाही करना
+    en: to neglect, to be careless
+  rules: ["1.4.24"]
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किस काम में चूक?
+        en: neglecting what?
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किसके प्रति लापरवाह?
+        en: careless about whom?
+      status: rule
+  examples:
+    - sa: धर्मात् प्रमाद्यति
+      hi: धर्म में चूकता है
+      en: neglects his duty
+      source: kashika 1.4.24
+  sources: [kashika 1.4.24, apte §76]
+
+- id: muh.v4
+  means:
+    hi: मोह में पड़ना, भटक जाना
+    en: to go astray, to be confused
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  examples:
+    - sa: धर्मान् मुह्यति
+      hi: धर्म से भटक जाता है
+      en: loses sight of duty
+      source: kale §833
+  sources: [kale §833, apte §76]
+
+- id: parA-ji.v1
+  means:
+    hi: हराना
+    en: to defeat
+  pada: A
+  rules: ["1.4.26"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+  passive: [0]
+  examples:
+    - sa: शत्रून् पराजयते
+      hi: शत्रुओं को हराता है
+      en: defeats his enemies
+      source: kashika 1.4.26
+  sources: [kashika 1.4.26]
+
+- id: parA-ji.v1#unbearable
+  means:
+    hi: (किसी चीज़ को) सह न पाना, हार मान लेना
+    en: to find unbearable, to give up on
+  pada: A
+  rules: ["1.4.26"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: of_what
+      status: rule
+  examples:
+    - sa: अध्ययनात् पराजयते
+      hi: पढ़ाई से हार मान लेता है
+      en: cannot bear study
+      source: kashika 1.4.26
+  sources: [kashika 1.4.26]
+
+- id: antar-DA.v3
+  means:
+    hi: छिप जाना
+    en: to hide oneself
+  pada: A
+  rules: ["1.4.28"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  examples:
+    - sa: उपाध्यायाद् अन्तर्धत्ते
+      hi: गुरु से छिपता है
+      en: hides from the teacher
+      source: kashika 1.4.28
+  sources: [kashika 1.4.28]
+
+- id: ni-lI.v4
+  means:
+    hi: छिप जाना
+    en: to hide oneself
+  rules: ["1.4.28"]
+  frames:
+    - role: source
+      cases: [5]
+      ask: from_whom
+      status: rule
+  examples:
+    - sa: मातुर् निलीयते कृष्णः
+      hi: कृष्ण माता से छिपते हैं
+      en: Krishna hides from his mother
+      source: kaumudi 1.4.28
+  sources: [kaumudi 1.4.28]
+
+- id: hrI.v3
+  means:
+    hi: लजाना
+    en: to be shy
+  frames:
+    - role: source
+      cases: [5]
+      ask:
+        hi: किससे, किसके सामने?
+        en: before whom?
+      status: rule
+  examples:
+    - sa: श्वशुराज् जिह्रेति
+      hi: ससुर से लजाती है
+      en: is shy before her father-in-law
+      source: kaumudi 1.4.31
+  sources: [kaumudi 1.4.31]
+
+- id: lajj.v6
+  means:
+    hi: लज्जित होना
+    en: to be ashamed
+  frames:
+    - role: instrument
+      cases: [3]
+      ask: by_what
+      status: rule
+  examples:
+    - sa: अनेन प्रागल्भ्येन लज्जे
+      hi: इस ढिठाई से मुझे लज्जा आती है
+      en: I am ashamed of this boldness
+      source: apte §54
+  sources: [apte §54]
+
+- id: vaYc.v10
+  same: [vaYc.v1]
+  means:
+    hi: ठगना
+    en: to cheat out of
+  derived: causative
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किस चीज़ से?
+        en: out of what?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: वञ्चयितुं ब्राह्मणं छागलात्
+      hi: ब्राह्मण से बकरा ठगने के लिए
+      en: to cheat the brahmin of his goat
+      source: speijer §96
+  sources: [speijer §96]
+
+- id: vaYc.v10
+  means:
+    hi: ठगना
+    en: to cheat out of
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask:
+        hi: किस चीज़ से?
+        en: out of what?
+      status: rule
+  passive: [0]
+  sources: [speijer §96]
+
+- id: ni-garh.v1
+  means:
+    hi: निन्दा करना
+    en: to disparage
+  rules: ["1.4.32"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसकी?
+        en: whom or what?
+      required: true
+      status: rule
+  examples:
+    - sa: श्राद्धाय निगर्हते
+      hi: श्राद्ध की निन्दा करता है
+      en: speaks ill of the shraddha rite
+      source: kashika 1.4.32
+  sources: [kashika 1.4.32]
+
+- id: smf.v1
+  means:
+    hi: याद करना
+    en: to remember
+  rules: ["2.3.52"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: object
+      cases: [6]
+      ask:
+        hi: किसकी याद?
+        en: whom, with longing?
+      status: rule
+      note:
+        hi: तड़प के साथ याद करना, या केवल सम्बन्ध बताना हो
+        en: when remembering with longing, or as a mere relation
+  passive: [0]
+  examples:
+    - sa: मातुः स्मरति
+      hi: माँ की याद करता है
+      en: thinks fondly of his mother
+      source: kashika 2.3.52
+    - sa: स्मरसि तान्य् अहानि
+      hi: क्या वे दिन याद हैं?
+      en: do you remember those days?
+      source: apte §113
+  sources: [kashika 2.3.52, apte §113]
+
+- id: vi-smf.v1
+  means:
+    hi: भूलना
+    en: to forget
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: object
+      cases: [6]
+      ask: whomwhat
+      status: attested
+      note:
+        hi: षष्ठी केवल भट्टिकाव्य में एक बार मिली
+        en: the genitive is found once, in the Bhattikavya
+  passive: [0]
+  sources: [speijer §120]
+
+- id: day.v1
+  means:
+    hi: दया करना
+    en: to pity
+  rules: ["2.3.52"]
+  frames:
+    - role: object
+      cases: [6, 2]
+      ask: on_whom
+      required: true
+      status: rule
+  examples:
+    - sa: रामस्य दयमानः
+      hi: राम पर दया करता हुआ
+      en: pitying Rama
+      source: kashika 2.3.52
+  sources: [kashika 2.3.52, kale §850, speijer §120]
+
+- id: IS.v2
+  means:
+    hi: (किसी का) स्वामी होना, वश होना
+    en: to be master of
+  rules: ["2.3.52"]
+  frames:
+    - role: object
+      cases: [6]
+      ask: over_whom
+      required: true
+      status: rule
+  examples:
+    - sa: नायं गात्राणाम् ईष्टे
+      hi: इसका अपने अंगों पर वश नहीं
+      en: he has no control of his limbs
+      source: apte §113
+  sources: [kashika 2.3.52, apte §113]
+
+- id: nAT.v1
+  means:
+    hi: (आशीर्वाद के रूप में) कामना करना
+    en: to wish for
+  pada: A
+  rules: ["2.3.55"]
+  frames:
+    - role: object
+      cases: [6]
+      ask:
+        hi: किसकी कामना?
+        en: for what?
+      required: true
+      status: rule
+  examples:
+    - sa: धनस्य नाथते
+      hi: धन की कामना करता है
+      en: wishes for wealth
+      source: kashika 2.3.55
+  sources: [kashika 2.3.55, kale §852]
+
+- id: anu-kf.v8
+  means:
+    hi: नक़ल करना, (किसी) जैसा होना
+    en: to imitate, to resemble
+  pada: P
+  frames:
+    - role: object
+      cases: [6, 2]
+      ask: whose
+      required: true
+      status: rule
+  examples:
+    - sa: शैलाधिपस्यानुचकार लक्ष्मीम्
+      hi: पर्वतराज की शोभा की नक़ल की
+      en: imitated the splendour of the king of mountains
+      source: apte §118
+  sources: [apte §118, speijer §120]
+
+- id: anu-hf.v1
+  means:
+    hi: (किसी) जैसा होना
+    en: to take after, to resemble
+  frames:
+    - role: object
+      cases: [2, 6]
+      ask:
+        hi: किस पर गया है?
+        en: whom does one resemble?
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask:
+        hi: किस बात में?
+        en: in what respect?
+      status: rule
+  examples:
+    - sa: स्वरेण पितरम् अनुहरति
+      hi: आवाज़ में पिता पर गया है
+      en: resembles his father in voice
+      source: kale §817
+  sources: [kale §817, speijer §120]
+
+- id: upa-kf.v8
+  means:
+    hi: उपकार करना, मदद करना
+    en: to help
+  frames:
+    - role: recipient
+      cases: [6, 7]
+      ask:
+        hi: किसका उपकार?
+        en: whom?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसका उपकार?
+        en: whom?
+      status: attested
+      note:
+        hi: स्पेयर के अनुसार चतुर्थी विरल है
+        en: Speijer finds the dative rarely, if at all
+    - role: content
+      cases: [2]
+      ask:
+        hi: क्या भला?
+        en: what good?
+      status: attested
+  examples:
+    - sa: मित्राणाम् उपकुर्वाणः
+      hi: मित्रों की मदद करता हुआ
+      en: helping his friends
+      source: speijer §131
+  sources: [speijer §131, dcs ManuS 2]
+
+- id: apa-kf.v8
+  means:
+    hi: अपकार करना, हानि पहुँचाना
+    en: to harm
+  frames:
+    - role: recipient
+      cases: [6, 7]
+      ask:
+        hi: किसका अपकार?
+        en: whom?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसका अपकार?
+        en: whom?
+      status: attested
+  examples:
+    - sa: किं मया तस्यास् तवापि चापकृतम्
+      hi: मैंने उसका और तुम्हारा क्या बिगाड़ा?
+      en: what harm have I done to her and to you?
+      source: speijer §131
+  sources: [speijer §131]
+
+- id: apa-rAD.v4
+  means:
+    hi: अपराध करना
+    en: to offend, to sin against
+  frames:
+    - role: recipient
+      cases: [7, 6]
+      ask:
+        hi: किसके प्रति?
+        en: against whom?
+      required: true
+      status: rule
+  examples:
+    - sa: कस्मिन्न् अपि पूजार्हे ऽपराद्धा शकुन्तला
+      hi: शकुन्तला ने किसी पूज्य के प्रति अपराध किया
+      en: Shakuntala offended someone worthy of honour
+      source: apte §100
+  sources: [kale §876, apte §100]
+
+- id: rAD.v4
+  means:
+    hi: (किसी का) भाग्य विचारना
+    en: to look into someone's fortune
+  rules: ["1.4.39"]
+  frames:
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसका भाग्य?
+        en: whose fortune?
+      required: true
+      status: rule
+  examples:
+    - sa: देवदत्ताय राध्यति
+      hi: देवदत्त का भाग्य विचारता है
+      en: looks into Devadatta's fortune
+      source: kashika 1.4.39
+  sources: [kashika 1.4.39, speijer §85]
+
+- id: kzam.v1
+  means:
+    hi: क्षमा करना, सहना
+    en: to forgive, to bear with
+  frames:
+    - role: recipient
+      cases: [6]
+      ask:
+        hi: किसको क्षमा?
+        en: whom?
+      required: true
+      status: rule
+    - role: recipient
+      cases: [4]
+      ask:
+        hi: किसको क्षमा?
+        en: whom?
+      status: attested
+    - role: object
+      cases: [2]
+      ask:
+        hi: किस बात को?
+        en: what?
+      status: rule
+  examples:
+    - sa: सर्वे तस्य क्षमामहे
+      hi: हम सब उसे क्षमा करते हैं
+      en: we all bear with him
+      source: speijer §131
+  sources: [speijer §82, speijer §127, speijer §131]
+
+- id: upas-kf.v8
+  means:
+    hi: (किसी चीज़ में) नया गुण लाना
+    en: to give a quality to
+  pada: A
+  rules: ["2.3.53"]
+  frames:
+    - role: object
+      cases: [6]
+      ask:
+        hi: किसमें?
+        en: to what?
+      required: true
+      status: rule
+  examples:
+    - sa: एधोदकस्योपस्कुरुते
+      hi: ईंधन पानी को गरम करता है
+      en: the fuel heats the water
+      source: kashika 2.3.53
+  sources: [kashika 2.3.53, kale §850]
+
+- id: ruj.v6
+  means:
+    hi: (रोग का) पीड़ा देना
+    en: to afflict
+  rules: ["2.3.54"]
+  frames:
+    - role: agent
+      cases: [1]
+      ask:
+        hi: कौन-सा रोग, क्या?
+        en: what illness, what?
+      required: true
+      status: rule
+    - role: object
+      cases: [6, 2]
+      ask: whom
+      required: true
+      status: rule
+  examples:
+    - sa: चोरस्य रुजति रोगः
+      hi: रोग चोर को पीड़ा देता है
+      en: illness afflicts the thief
+      source: kashika 2.3.54
+    - sa: रुजन्ति चेतः
+      hi: मन को पीड़ा देते हैं
+      en: they pain the mind
+      source: prayoga Kiratarjuniya 1.37
+  sources: [kashika 2.3.54, prayoga Kiratarjuniya 1.37]
+
+- id: ud-jas.v10
+  means:
+    hi: मार डालना, दण्ड देना
+    en: to destroy, to punish
+  rules: ["2.3.56"]
+  frames:
+    - role: object
+      cases: [6, 2]
+      ask: whom
+      required: true
+      status: rule
+  examples:
+    - sa: चोरस्योज्जासयति
+      hi: चोर को दण्ड देता है
+      en: punishes the thief
+      source: kashika 2.3.56
+  sources: [kashika 2.3.56, prayoga Shishupalavadha 1.37]
+
+- id: ni-han.v2
+  same: [pra-han.v2]
+  means:
+    hi: मार गिराना
+    en: to strike down
+  rules: ["2.3.56"]
+  frames:
+    - role: object
+      cases: [2, 6]
+      ask: whom
+      required: true
+      status: rule
+      note:
+        hi: साहित्य में द्वितीया सामान्य है
+        en: the accusative is usual in literature
+  passive: [0]
+  examples:
+    - sa: चोरस्य निहन्ति
+      hi: चोर को मार गिराता है
+      en: strikes down the thief
+      source: kashika 2.3.56
+  sources: [kashika 2.3.56, prayoga Shishupalavadha 19.103]
+
+- id: han.v2
+  means:
+    hi: मारना
+    en: to kill, to strike
+  rules: ["2.3.2", "2.3.18"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: whom
+      required: true
+      status: rule
+    - role: instrument
+      cases: [3]
+      ask: with_what
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किस चीज़ के लिए?
+        en: for which part of it?
+      status: rule
+      note:
+        hi: 'जब पाने की चीज़ मारे गए प्राणी का ही अंग हो: चर्मणि द्वीपिनं हन्ति'
+        en: 'when the prize is part of the victim: carmaṇi dvīpinaṃ hanti'
+  passive: [0]
+  examples:
+    - sa: रामेण बाणेन हतो वाली
+      hi: राम ने बाण से वाली को मारा
+      en: Valin was killed by Rama with an arrow
+      source: kaumudi 2.3.18
+    - sa: चर्मणि द्वीपिनं हन्ति
+      hi: चमड़े के लिए चीते को मारता है
+      en: kills the leopard for its skin
+      source: kashika 2.3.36
+  sources: [kaumudi 2.3.18, kashika 2.3.36]
+
+- id: piz.v7
+  means:
+    hi: पीसना
+    en: to grind, to crush
+  rules: ["2.3.56"]
+  frames:
+    - role: object
+      cases: [2]
+      ask: what
+      required: true
+      status: rule
+    - role: object
+      cases: [6]
+      ask:
+        hi: किस प्राणी को?
+        en: which living victim?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: धानाः पिनष्टि
+      hi: दाने पीसता है
+      en: grinds grain
+      source: kashika 2.3.56
+  sources: [kashika 2.3.56]
+
+- id: pra-hf.v1
+  means:
+    hi: प्रहार करना
+    en: to strike at
+  frames:
+    - role: other
+      cases: [7]
+      ask: on_whom
+      required: true
+      status: rule
+    - role: object
+      cases: [2]
+      ask:
+        hi: कौन-सा हथियार चलाया?
+        en: which weapon is hurled?
+      status: attested
+  examples:
+    - sa: न प्रहर्तुम् अनागसि
+      hi: निरपराध पर प्रहार करने के लिए नहीं
+      en: not to strike the innocent
+      source: apte §97
+  sources: [apte §97, speijer §134, dcs MBh 3.124]
+
+- id: kzip.v6
+  same: [as.v4]
+  means:
+    hi: फेंकना, डालना
+    en: to throw, to put
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: place
+      cases: [7]
+      ask: where
+      status: rule
+      note:
+        hi: जिस पर या जिसमें फेंका जाए, वह सप्तमी में
+        en: the thing or person it lands on is locative
+  passive: [0]
+  examples:
+    - sa: बन्धने क्षिप्त्वा
+      hi: क़ैद में डालकर
+      en: having thrown into prison
+      source: apte §98
+  sources: [apte §98, speijer §134]
+
+- id: muc.v6
+  same: [vi-muc.v6]
+  means:
+    hi: छोड़ना, मुक्त करना
+    en: to release, to set free
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: source
+      cases: [5]
+      ask: from_what
+      status: rule
+  passive: [0]
+  examples:
+    - sa: तां बन्धनाद् विमुच्य
+      hi: उसे बन्धन से छुड़ाकर
+      en: freeing her from bonds
+      source: speijer §96
+  sources: [speijer §96]
+
+- id: muc.v6#shoot
+  means:
+    hi: (किसी पर बाण) छोड़ना
+    en: to shoot (at)
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: other
+      cases: [7]
+      ask: on_whom
+      status: rule
+  passive: [0]
+  examples:
+    - sa: मृगेषु शरान् मुमुक्षोः
+      hi: हिरणों पर बाण छोड़ना चाहने वाले का
+      en: of one who wants to shoot arrows at the deer
+      source: apte §98
+  sources: [apte §98]
+
+- id: vft.v1
+  means:
+    hi: होना, रहना; (किसी से) बर्ताव करना; (आज्ञा) मानना
+    en: to be; to behave towards; to abide by
+  frames:
+    - role: other
+      cases: [7]
+      ask: with_whom
+      status: rule
+      note:
+        hi: जिससे बर्ताव किया जाए या जिस नियम को माना जाए, वह सप्तमी में
+        en: the person treated, or the rule obeyed, is locative
+    - role: instrument
+      cases: [3]
+      ask: how
+      status: rule
+  examples:
+    - sa: आर्यो ऽस्मिन् विनयेन वर्तताम्
+      hi: आर्य इसके साथ विनय से बर्ताव करें
+      en: sir, act courteously towards him
+      source: apte §93
+  sources: [apte §93, speijer §138]
+
+- id: sam-BU.v1
+  means:
+    hi: (किसी से) आशा रखना, (किसी में) मानना
+    en: to expect of, to credit with
+  derived: causative
+  frames:
+    - role: object
+      cases: [2]
+      ask: whomwhat
+      required: true
+      status: rule
+    - role: other
+      cases: [7]
+      ask:
+        hi: किससे?
+        en: of whom?
+      status: rule
+    - role: other
+      cases: [6]
+      ask:
+        hi: किससे?
+        en: of whom?
+      status: rule
+  passive: [0]
+  examples:
+    - sa: सर्वं सम्भावयाम्य् अस्मिन्
+      hi: मैं इससे सब कुछ की आशा रखता हूँ
+      en: I expect everything of him
+      source: speijer §140
+  sources: [speijer §140, speijer §127]

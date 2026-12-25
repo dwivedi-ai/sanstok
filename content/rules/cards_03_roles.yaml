@@ -1,0 +1,690 @@
+# Rule cards: the six roles in an action (Ashtadhyayi 1.4.23-55).
+# Source: docs/research_notes/How to write correct Sanskrit/06, section 1.
+- id: case.role
+  level: 1
+  title:
+    hi: पहले काम में भूमिका, फिर विभक्ति
+    en: First the part played, then the case
+  say:
+    hi: 'वाक्य में एक काम होता है और कुछ लोग या चीज़ें उसमें हिस्सा लेती हैं: कौन करता है, किसे करता है, किससे,
+      किसके लिए, कहाँ से, कहाँ। इस हिस्सेदारी को कारक कहते हैं। हर कारक के लिए शब्द का अपना रूप होता है; उस रूप
+      को विभक्ति कहते हैं। पहले सोचिए कि शब्द काम में क्या कर रहा है, फिर रूप चुनिए।'
+    en: 'A sentence has one action, and people or things take part in it: who does it, to what, with what, for whom,
+      from where, where. That part is called a kāraka, a role. Each role has its own form of the word; that form
+      is called a case (vibhakti). First ask what the word does in the action, then choose the form.'
+  detail:
+    hi: कारक काम से जुड़ता है। “पेड़ का पत्ता गिरता है” में पेड़ गिरने में कोई हिस्सा नहीं लेता, वह बस पत्ते का
+      है; इसलिए वह कारक नहीं और उसमें षष्ठी लगती है।
+    en: A role belongs to the action. In “the tree's leaf falls” the tree takes no part in the falling; it only
+      owns the leaf. So it is not a role, and it takes the genitive.
+  examples:
+    - sa: वृक्षस्य पर्णं पतति
+      hi: पेड़ का पत्ता गिरता है।
+      en: The tree's leaf falls.
+      source: kashika 1.4.23
+  sources: [kashika 1.4.23, kashika 1.4.54, kaumudi 2.3.50]
+  see: [case.verb-frame, "1.4.49", "1.4.54"]
+  covers: ["1.4.23"]
+
+- id: "1.4.2"
+  level: 5
+  title:
+    hi: दो नाम लागू हों तो बाद वाला जीतता है
+    en: When two names fit, the later one wins
+  sutra: विप्रतिषेधे परं कार्यम्
+  say:
+    hi: एक शब्द की एक काम में एक ही भूमिका मानी जाती है। दो भूमिकाएँ ठीक लगें, तो पाणिनि की पुस्तक में जो बाद में
+      आती है वही मानी जाती है।
+    en: A word has only one role in one action. If two roles seem to fit, the one that comes later in Pāṇini's book
+      is taken.
+  detail:
+    hi: 'इसीलिए “फूल बहुत चाहता है” में, जब चाह बहुत तेज़ हो, फूल कर्म माना जाता है (पुष्पाणि स्पृहयति): कर्म का
+      सूत्र 1.4.49 बाद में है, चतुर्थी वाला 1.4.36 पहले।'
+    en: 'That is why flowers become the object when the wish is intense (puṣpāṇi spṛhayati): the object rule 1.4.49
+      comes after the dative rule 1.4.36.'
+  examples:
+    - sa: पुष्पाणि स्पृहयति
+      hi: फूल बहुत चाहता है
+      en: longs for flowers
+      source: kaumudi 1.4.36
+  sources: [kashika 1.4.1, kashika 1.4.2, kaumudi 1.4.36]
+  see: [case.role, "1.4.36"]
+  covers: ["1.4.1"]
+
+- id: "1.4.24"
+  level: 1
+  title:
+    hi: जिससे अलग हो, उसमें पञ्चमी
+    en: 'What something moves away from: ablative'
+  sutra: ध्रुवमपायेऽपादानम्
+  say:
+    hi: 'कोई चीज़ जहाँ से अलग होती है, हटती है या गिरती है, उसे अपादान कहते हैं। हिन्दी का “से (दूर)” यही है। इसमें
+      पञ्चमी लगती है: ग्रामात्, गाँव से।'
+    en: 'The point something leaves, falls from or parts from is called apādāna, the source: English “from”. It
+      takes the ablative: grāmāt, from the village.'
+  detail:
+    hi: 'अलग होना मन से भी हो सकता है: घृणा करना, रुकना और लापरवाही करना भी इसी में गिने जाते हैं: अधर्माज् जुगुप्सते
+      (अधर्म से घृणा करता है), अधर्माद् विरमति (अधर्म से रुकता है), धर्मात् प्रमाद्यति (धर्म में चूकता है)।'
+    en: 'The parting can also be in the mind: disgust, stopping and neglect count too: adharmāj jugupsate, shrinks
+      from wrong; adharmād viramati, stops doing wrong; dharmāt pramādyati, neglects duty.'
+  examples:
+    - sa: ग्रामाद् आगच्छति
+      hi: गाँव से आता है।
+      en: He comes from the village.
+      source: kashika 1.4.24
+  wrong:
+    - sa: ग्रामेण आगच्छति
+      hi: गाँव से आता है (ग़लत)
+      en: comes from the village (wrong)
+      composed: true
+  sources: [kashika 1.4.24, kaumudi 2.3.28, varttika 1.4.24]
+  see: ["2.3.28", hindi.se, "1.4.25"]
+
+- id: "1.4.25"
+  level: 2
+  title:
+    hi: जिससे डर या बचाव हो, उसमें पञ्चमी
+    en: 'What you fear or are guarded from: ablative'
+  sutra: भीत्रार्थानां भयहेतुः
+  say:
+    hi: 'डरने और बचाने वाली क्रियाओं के साथ, जिससे डर है वह पञ्चमी में आता है: चउरात्, चोर से।'
+    en: 'With verbs of fearing and protecting, the thing you fear takes the ablative: caurāt, of a thief.'
+  detail:
+    hi: 'डर की जगह अलग बात है, उसमें सप्तमी रहती है: अरण्ये बिभेति (जंगल में डरता है)।'
+    en: 'The place where you are afraid is another matter and stays in the locative: araṇye bibheti, is afraid in
+      the forest.'
+  examples:
+    - sa: चउरेभ्यो बिभेति
+      hi: चोरों से डरता है।
+      en: He is afraid of thieves.
+      source: kashika 1.4.25
+    - sa: चउरेभ्यो रक्षति
+      hi: चोरों से बचाता है।
+      en: He protects from thieves.
+      source: kashika 1.4.25
+  wrong:
+    - sa: चोरैः बिभेति
+      hi: चोरों से डरता है (ग़लत)
+      en: is afraid of thieves (wrong)
+      composed: true
+  sources: [kashika 1.4.25]
+  see: ["1.4.24", hindi.se]
+
+- id: "1.4.26"
+  level: 4
+  title:
+    hi: पढ़ाई से हारना, शत्रु को हराना
+    en: Giving up on study, defeating an enemy
+  sutra: पराजेरसोढः
+  say:
+    hi: 'परा-जि के दो अर्थ हैं। “सह न पाना, हार मान लेना” हो तो वह चीज़ पञ्चमी में: अध्ययनात् पराजयते। “हराना” हो
+      तो द्वितीया: शत्रून् पराजयते।'
+    en: 'parā-ji has two meanings. When it means “find unbearable, give up on”, the thing takes the ablative: adhyayanāt
+      parājayate. When it means “defeat”, it takes the accusative: śatrūn parājayate.'
+  examples:
+    - sa: अध्ययनात् पराजयते
+      hi: पढ़ाई से हार मान लेता है।
+      en: He cannot bear studying.
+      source: kashika 1.4.26
+    - sa: शत्रून् पराजयते
+      hi: शत्रुओं को हराता है।
+      en: He defeats the enemies.
+      source: kashika 1.4.26
+  sources: [kashika 1.4.26]
+  see: ["1.4.24", "1.4.49"]
+
+- id: "1.4.27"
+  level: 3
+  title:
+    hi: जिस चीज़ से दूर रखें, उसमें पञ्चमी
+    en: 'What you keep something away from: ablative'
+  sutra: वारणार्थानामीप्सितः
+  say:
+    hi: 'किसी को रोकना या दूर रखना हो, तो जिस चीज़ को बचाना है वह पञ्चमी में आती है: गायों को जौ से हटाता है।'
+    en: 'When you keep someone or something away, the thing you want to guard takes the ablative: keeps the cows
+      off the barley.'
+  examples:
+    - sa: यवेभ्यो गा वारयति
+      hi: गायों को जौ से दूर रखता है।
+      en: He keeps the cows away from the barley.
+      source: kashika 1.4.27
+  sources: [kashika 1.4.27]
+  see: ["1.4.24"]
+
+- id: "1.4.28"
+  level: 3
+  title:
+    hi: जिससे छिपे, उसमें पञ्चमी
+    en: 'The one you hide from: ablative'
+  sutra: अन्तर्द्धौ येनादर्शनमिच्छति
+  say:
+    hi: छिपने वाली क्रिया के साथ, जिसकी नज़र से बचना है वह पञ्चमी में आता है।
+    en: With a verb of hiding, the person whose eyes you want to avoid takes the ablative.
+  examples:
+    - sa: उपाध्यायाद् अन्तर्धत्ते
+      hi: गुरु से छिपता है।
+      en: He hides from the teacher.
+      source: kashika 1.4.28
+  sources: [kashika 1.4.28]
+  see: ["1.4.24"]
+
+- id: "1.4.29"
+  level: 3
+  title:
+    hi: जिससे पढ़ें, उसमें पञ्चमी
+    en: 'The teacher you learn from: ablative'
+  sutra: आख्यातोपयोगे
+  say:
+    hi: 'नियम से किसी से पढ़ा जाए, तो पढ़ाने वाला पञ्चमी में आता है: उपाध्यायाद् अधीते। यूँ ही किसी को सुन लेना
+      हो तो षष्ठी आती है: नटस्य गाथां शृणोति (नट की गाथा सुनता है)।'
+    en: 'When you study regularly under someone, the teacher takes the ablative: upādhyāyād adhīte. When you merely
+      happen to hear someone, the genitive is used: naṭasya gāthāṃ śṛṇoti, hears the actor''s verse.'
+  examples:
+    - sa: उपाध्यायाद् अधीते
+      hi: गुरु से पढ़ता है।
+      en: He studies under the teacher.
+      source: kashika 1.4.29
+  sources: [kashika 1.4.29]
+  see: ["1.4.24"]
+
+- id: "1.4.30"
+  level: 3
+  title:
+    hi: जिससे जन्म हो, उसमें पञ्चमी
+    en: 'What something is born from: ablative'
+  sutra: जनिकर्तुः प्रकृतिः
+  say:
+    hi: जन्म लेने या निकलने वाली क्रिया के साथ, जिससे वह चीज़ बनी या जहाँ से पहली बार निकली, वह पञ्चमी में आता है।
+    en: With verbs of being born or arising, the thing it comes from takes the ablative, and so does the place where
+      it first appears.
+  detail:
+    hi: माता के लिए सप्तमी भी मिलती है (आप्टे)।
+    en: For the mother the locative is also found (Apte).
+  examples:
+    - sa: गोमयाद् वृश्चिको जायते
+      hi: गोबर से बिच्छू पैदा होता है।
+      en: A scorpion comes from cow dung.
+      source: kashika 1.4.30
+    - sa: हिमवतो गङ्गा प्रभवति
+      hi: गंगा हिमालय से निकलती है।
+      en: The Ganges rises from the Himalaya.
+      source: kashika 1.4.31
+  sources: [kashika 1.4.30, kashika 1.4.31, apte §77]
+  see: ["1.4.24"]
+  covers: ["1.4.31"]
+
+- id: "1.4.32"
+  level: 1
+  title:
+    hi: जिसे दें, उसमें चतुर्थी
+    en: 'The one you give to: dative'
+  sutra: कर्मणा यमभिप्रैति स सम्प्रदानम्
+  say:
+    hi: 'देने में जिस तक चीज़ पहुँचानी हो, उसे सम्प्रदान कहते हैं। इसमें चतुर्थी लगती है। हिन्दी में “को” लगता है,
+      पर यह कर्म वाला “को” नहीं है: बालकाय, बालक को (देना)।'
+    en: 'The person a gift is meant for is called sampradāna, the recipient. It takes the dative: bālakāya, to the
+      boy.'
+  detail:
+    hi: 'काम ही किसी के लिए किया जाए, तब भी यही भूमिका मानी जाती है: युद्धाय संनह्यते (युद्ध के लिए तैयार होता है)।'
+    en: 'The same role is used when the action itself is aimed at someone or something: yuddhāya saṃnahyate, arms
+      for battle.'
+  examples:
+    - sa: उपाध्यायाय गां ददाति
+      hi: गुरु को गाय देता है।
+      en: He gives a cow to the teacher.
+      source: kashika 1.4.32
+  wrong:
+    - sa: उपाध्यायम् गाम् ददाति
+      hi: गुरु को गाय देता है (ग़लत)
+      en: gives a cow to the teacher (wrong)
+      composed: true
+  sources: [kashika 1.4.32, varttika 1.4.32, kaumudi 2.3.13]
+  see: ["2.3.13", hindi.ko]
+
+- id: "1.4.33"
+  level: 1
+  title:
+    hi: 'मुझे अच्छा लगता है: मह्यं रोचते'
+    en: 'I like it: mahyaṃ rocate'
+  sutra: रुच्यर्थानां प्रीयमाणः
+  say:
+    hi: जिसे अच्छा लगे वह चतुर्थी में, और जो चीज़ अच्छी लगे वह प्रथमा में आती है। क्रिया उस चीज़ के साथ मिलती है,
+      आदमी के साथ नहीं। यह हिन्दी के “मुझे लड्डू अच्छा लगता है” जैसा ही है।
+    en: 'Think “it pleases me”. The person takes the dative, the thing liked takes the nominative, and the verb
+      agrees with the thing, not with the person: “the sweet pleases Devadatta”.'
+  examples:
+    - sa: देवदत्ताय रोचते मोदकः
+      hi: देवदत्त को लड्डू अच्छा लगता है।
+      en: Devadatta likes the sweet.
+      source: kashika 1.4.33
+  wrong:
+    - sa: देवदत्तः मोदकं रोचते
+      hi: देवदत्त को लड्डू अच्छा लगता है (ग़लत)
+      en: Devadatta likes the sweet (wrong)
+      composed: true
+  sources: [kashika 1.4.33]
+  see: ["1.4.32", hindi.ko, agree.verb-subject]
+
+- id: "1.4.34"
+  level: 5
+  title:
+    hi: जिसे जताना हो, उसमें चतुर्थी
+    en: 'The one you want to impress: dative'
+  sutra: श्लाघह्नुङ्स्थाशपां ज्ञीप्स्यमानः
+  say:
+    hi: खुशामद करने, छिपाव करने, टिकने और क़सम खाने की क्रियाएँ (श्लाघ्, ह्नु, स्था, शप्) जब किसी को कुछ जताने के
+      लिए हों, तो वह व्यक्ति चतुर्थी में आता है। सीधी प्रशंसा हो तो द्वितीया।
+    en: The verbs for flattering, denying, standing and swearing (ślāgh, hnu, sthā, śap) take the dative of the
+      person you want to let know something. For plain praise use the accusative.
+  examples:
+    - sa: देवदत्ताय श्लाघते
+      hi: देवदत्त की खुशामद करता है।
+      en: He flatters Devadatta.
+      source: kashika 1.4.34
+  sources: [kashika 1.4.34, kale §821]
+  see: ["1.4.32"]
+
+- id: "1.4.35"
+  level: 3
+  title:
+    hi: जिसका उधार हो, उसमें चतुर्थी
+    en: 'The one you owe: dative'
+  sutra: धारेरुत्तमर्णः
+  say:
+    hi: 'किसी का क़र्ज़ हो तो धारयति लिखते हैं: जिसे लौटाना है वह चतुर्थी में, रक़म द्वितीया में।'
+    en: 'For owing, write dhārayati: the person you owe takes the dative and the sum takes the accusative.'
+  examples:
+    - sa: देवदत्ताय शतं धारयति
+      hi: उस पर देवदत्त के सौ रुपये उधार हैं।
+      en: He owes Devadatta a hundred.
+      source: kashika 1.4.35
+  sources: [kashika 1.4.35]
+  see: ["1.4.32"]
+
+- id: "1.4.36"
+  level: 3
+  title:
+    hi: 'जिसकी चाह हो, उसमें चतुर्थी: स्पृह्'
+    en: 'What you long for, with spṛh: dative'
+  sutra: स्पृहेरीप्सितः
+  say:
+    hi: 'स्पृहयति (चाहता है, तरसता है) के साथ मनचाही चीज़ चतुर्थी में आती है। चाह बहुत तेज़ हो तो द्वितीया भी ठीक
+      है: पुष्पाणि स्पृहयति।'
+    en: 'With spṛhayati, longs for, the thing wanted takes the dative. When the desire is very strong the accusative
+      is also right: puṣpāṇi spṛhayati.'
+  examples:
+    - sa: पुष्पेभ्यः स्पृहयति
+      hi: फूलों की चाह रखता है।
+      en: He longs for flowers.
+      source: kashika 1.4.36
+  sources: [kashika 1.4.36, kaumudi 1.4.36]
+  see: ["1.4.32", "1.4.2"]
+
+- id: "1.4.37"
+  level: 2
+  title:
+    hi: जिस पर ग़ुस्सा हो, उसमें चतुर्थी
+    en: 'The one you are angry with: dative'
+  sutra: क्रुधद्रुहेर्ष्याऽसूयार्थानां यं प्रति कोपः
+  say:
+    hi: क्रोध, द्रोह, जलन और दोष निकालने की क्रियाओं के साथ, जिस पर ग़ुस्सा है वह चतुर्थी में आता है। हिन्दी में
+      “पर” कहते हैं, पर संस्कृत में सप्तमी नहीं, चतुर्थी लिखिए।
+    en: With verbs of anger, malice, jealousy and fault-finding, the person you are angry with takes the dative.
+  examples:
+    - sa: हरये क्रुध्यति
+      hi: हरि पर क्रोध करता है।
+      en: He is angry with Hari.
+      source: kaumudi 1.4.37
+  sources: [kaumudi 1.4.37, kashika 1.4.37]
+  see: ["1.4.32", "1.4.38", hindi.mein-par]
+
+- id: "1.4.38"
+  level: 4
+  title:
+    hi: उपसर्ग जुड़ते ही क्रोध में द्वितीया
+    en: 'Anger with a prefix: accusative'
+  sutra: क्रुधद्रुहोरुपसृष्टयोः कर्म
+  say:
+    hi: क्रुध् और द्रुह् के आगे उपसर्ग (जैसे अभि-) जुड़ जाए, तो जिस पर ग़ुस्सा है वह चतुर्थी में नहीं, द्वितीया
+      में आता है। उपसर्ग वह छोटा टुकड़ा है जो धातु के आगे लगकर अर्थ बदलता है।
+    en: When krudh or druh has a prefix such as abhi-, the person you are angry with takes the accusative, not the
+      dative. A prefix is a small piece put before a root that shifts its meaning.
+  examples:
+    - sa: क्रूरम् अभिक्रुध्यति
+      hi: क्रूर आदमी पर क्रोध करता है।
+      en: He is angry with the cruel man.
+      source: kaumudi 1.4.38
+  sources: [kaumudi 1.4.38]
+  see: ["1.4.37", verb.prefix]
+
+- id: "1.4.39"
+  level: 5
+  title:
+    hi: 'दो पुराने प्रयोग: भाग्य पूछना, उत्तर में बोलना'
+    en: 'Two old uses: asking someone''s fate, chanting in reply'
+  sutra: राधीक्ष्योर्यस्य विप्रश्नः
+  say:
+    hi: राध् और ईक्ष् जब किसी का भाग्य देखने के अर्थ में हों, तो वह व्यक्ति चतुर्थी में आता है। यज्ञ में बोलने वाले
+      का साथ देने की क्रिया (अनु-गॄ, प्रति-गॄ) में भी चतुर्थी आती है। आज ये बहुत कम काम आते हैं।
+    en: When rādh and īkṣ mean looking into someone's fate, that person takes the dative. So does the reciter whom
+      another priest answers (anu-gṝ, prati-gṝ). You will rarely need these today.
+  examples:
+    - sa: देवदत्ताय राध्यति
+      hi: देवदत्त का भाग्य देखता है।
+      en: He looks into Devadatta's fate.
+      source: kashika 1.4.39
+  sources: [kashika 1.4.39, kashika 1.4.41]
+  see: ["1.4.32"]
+  covers: ["1.4.41"]
+
+- id: "1.4.40"
+  level: 4
+  title:
+    hi: जिससे वादा किया, उसमें चतुर्थी
+    en: 'The one you promise to: dative'
+  sutra: प्रत्याङ्भ्यां श्रुवः पूर्वस्य कर्ता
+  say:
+    hi: किसी के माँगने पर हामी भरें या वचन दें (प्रति-श्रु, आ-श्रु), तो माँगने वाला चतुर्थी में और वचन दी हुई चीज़
+      द्वितीया में आती है।
+    en: When you promise something to a person who asked (prati-śru, ā-śru), that person takes the dative and the
+      thing promised takes the accusative.
+  examples:
+    - sa: विप्राय गां प्रतिशृणोति
+      hi: ब्राह्मण को गाय देने का वचन देता है।
+      en: He promises the brahmin a cow.
+      source: kaumudi 1.4.40
+  sources: [kaumudi 1.4.40]
+  see: ["1.4.32"]
+
+- id: "1.4.42"
+  level: 1
+  title:
+    hi: जिस साधन से काम हो, उसमें तृतीया
+    en: 'What you do it with: instrumental'
+  sutra: साधकतमं करणम्
+  say:
+    hi: 'काम जिस चीज़ की मदद से पूरा हो, उसे करण कहते हैं: क़लम से लिखना, हाथ से खाना। इसमें तृतीया लगती है। हिन्दी
+      का “से” यहाँ भी आता है, पर यह “दूर होने” वाला “से” नहीं है।'
+    en: 'The thing that gets the job done is called karaṇa, the instrument: writing with a pen, eating with the
+      hand. It takes the instrumental.'
+  examples:
+    - sa: दात्रेण लुनाति
+      hi: हँसिये से काटता है।
+      en: He cuts with a sickle.
+      source: kashika 1.4.42
+  wrong:
+    - sa: दात्रात् लुनाति
+      hi: हँसिये से काटता है (ग़लत)
+      en: cuts with a sickle (wrong)
+      composed: true
+  sources: [kashika 1.4.42, kashika 2.3.18]
+  see: ["2.3.18", hindi.se]
+
+- id: "1.4.43"
+  level: 5
+  title:
+    hi: 'पासा और मज़दूरी: दो विभक्तियाँ ठीक'
+    en: 'Dice and wages: two cases are right'
+  sutra: दिवः कर्म च
+  say:
+    hi: “पासों से खेलना” (दिव्) में पासे तृतीया या द्वितीया में आ सकते हैं। “मज़दूरी पर रखना” (परि-क्री) में मज़दूरी
+      तृतीया या चतुर्थी में आ सकती है।
+    en: When you play dice (div), the dice take the instrumental or the accusative. When you hire someone (pari-krī),
+      the wage takes the instrumental or the dative.
+  examples:
+    - sa: अक्षैर् दीव्यति
+      hi: पासों से खेलता है।
+      en: He plays dice.
+      source: kashika 1.4.43
+    - sa: शताय परिक्रीतः
+      hi: सौ पर रखा हुआ
+      en: hired for a hundred
+      source: kashika 1.4.44
+  sources: [kashika 1.4.43, kashika 1.4.44]
+  see: ["1.4.42"]
+  covers: ["1.4.44"]
+
+- id: "1.4.45"
+  level: 1
+  title:
+    hi: जहाँ हो, उसमें सप्तमी
+    en: 'Where it happens: locative'
+  sutra: आधारोऽधिकरणम्
+  say:
+    hi: 'काम जिस जगह या आधार पर हो, उसे अधिकरण कहते हैं: में, पर। इसमें सप्तमी लगती है: कटे, चटाई पर।'
+    en: 'The place or support of an action is called adhikaraṇa: in, on, at. It takes the locative: kaṭe, on the
+      mat.'
+  detail:
+    hi: 'आधार तीन तरह का हो सकता है: छूने वाला (कटे आस्ते, चटाई पर बैठता है), विषय वाला (मोक्षे इच्छास्ति, मोक्ष
+      की इच्छा है), और सब में फैला हुआ (सर्वस्मिन्न् आत्मास्ति, सब में आत्मा है)।'
+    en: 'The support can be of three kinds: touching (kaṭe āste, sits on the mat), a matter one is concerned with
+      (mokṣe icchāsti, there is a wish for release), and spread through everything (sarvasminn ātmāsti, the self
+      is in all).'
+  examples:
+    - sa: कटे आस्ते
+      hi: चटाई पर बैठता है।
+      en: He sits on the mat.
+      source: kashika 1.4.45
+  sources: [kashika 1.4.45, kaumudi 2.3.36]
+  see: ["2.3.36", hindi.mein-par]
+
+- id: "1.4.46"
+  level: 4
+  title:
+    hi: अधि के साथ जगह में द्वितीया
+    en: With adhi- the place takes the accusative
+  sutra: अधिशीङ्स्थाऽऽसां कर्म
+  say:
+    hi: शी (लेटना), स्था (ठहरना) और आस् (बैठना) के आगे अधि- लगे, तो जगह सप्तमी में नहीं, द्वितीया में आती है। अधि-
+      न हो तो सप्तमी ही रहेगी।
+    en: When adhi- is put before śī, lie, sthā, stand, or ās, sit, the place takes the accusative instead of the
+      locative. Without adhi- keep the locative.
+  detail:
+    hi: 'अभि-नि-विश् (किसी राह या बात पर जमना) में भी द्वितीया आती है: सन्मार्गम् अभिनिविशते। कभी-कभी सप्तमी भी
+      मिलती है।'
+    en: 'abhi-ni-viś, settle on a path or an idea, also takes the accusative: sanmārgam abhiniviśate. The locative
+      is found at times.'
+  examples:
+    - sa: ग्रामम् अधिशेते
+      hi: गाँव में लेटता है।
+      en: He lies in the village.
+      source: kashika 1.4.46
+    - sa: पर्वतम् अध्यास्ते
+      hi: पहाड़ पर बैठता है।
+      en: He sits on the mountain.
+      source: kashika 1.4.46
+  wrong:
+    - sa: ग्रामे अधिशेते
+      hi: गाँव में लेटता है (ग़लत)
+      en: lies in the village (wrong)
+      composed: true
+  sources: [kashika 1.4.46, kashika 1.4.47, kale §802]
+  see: ["1.4.45", verb.prefix]
+  covers: ["1.4.47"]
+
+- id: "1.4.48"
+  level: 4
+  title:
+    hi: 'उप, अनु, अधि, आ + वस्: जगह में द्वितीया'
+    en: 'upa, anu, adhi, ā + vas: the place takes the accusative'
+  sutra: उपान्वध्याङ्वसः
+  say:
+    hi: 'वस् (रहना) अकेला हो तो जगह सप्तमी में आती है: ग्रामे वसति। आगे उप-, अनु-, अधि- या आ- लगे तो द्वितीया: ग्रामम्
+      उपवसति।'
+    en: 'vas, dwell, on its own takes the locative of the place: grāme vasati. With upa-, anu-, adhi- or ā- in front,
+      use the accusative: grāmam upavasati.'
+  detail:
+    hi: 'उप-वस् का दूसरा अर्थ “उपवास करना” है। उसमें जगह सप्तमी में ही रहती है: वने उपवसति (वन में उपवास करता है)।'
+    en: 'upa-vas can also mean “fast”. Then the place stays in the locative: vane upavasati, fasts in the forest.'
+  examples:
+    - sa: ग्रामम् उपवसति
+      hi: गाँव में रहता है।
+      en: He dwells in the village.
+      source: kashika 1.4.48
+  sources: [kashika 1.4.48, kale §803]
+  see: ["1.4.45", "1.4.46"]
+
+- id: "1.4.49"
+  level: 1
+  title:
+    hi: जिस पर काम हो, उसमें द्वितीया
+    en: 'What the action is done to: accusative'
+  sutra: कर्तुरीप्सिततमं कर्म
+  say:
+    hi: 'करने वाला जिस चीज़ को सबसे ज़्यादा पाना या करना चाहता है, उसे कर्म कहते हैं: चटाई बनाना, फल खाना, गाँव
+      जाना। इसमें द्वितीया लगती है: फलं खादति। हिन्दी में कई बार “को” नहीं लगता, पर संस्कृत में रूप हर बार बदलता
+      है।'
+    en: 'The thing the doer most wants to reach or affect is called karman, the object: make a mat, eat a fruit.
+      It takes the accusative: phalaṃ khādati. English shows it only by word order; Sanskrit always changes the
+      form.'
+  detail:
+    hi: 'अनचाही चीज़ भी इसी तरह कर्म होती है: विषं भक्षयति (विष खाता है)।'
+    en: 'An unwanted thing can be the object in the same way: viṣaṃ bhakṣayati, eats poison.'
+  examples:
+    - sa: कटं करोति
+      hi: चटाई बनाता है।
+      en: He makes a mat.
+      source: kashika 1.4.49
+  wrong:
+    - sa: कटः करोति
+      hi: चटाई बनाता है (ग़लत)
+      en: makes a mat (wrong)
+      composed: true
+  sources: [kashika 1.4.49, kashika 1.4.50, kashika 2.3.2]
+  see: ["2.3.2", hindi.ko]
+  covers: ["1.4.50"]
+
+- id: "1.4.51"
+  level: 3
+  title:
+    hi: दो कर्म वाली क्रियाएँ
+    en: Verbs that take two objects
+  sutra: अकथितं च
+  say:
+    hi: 'पूछना, माँगना, कहना, सिखाना, ले जाना और दुहना जैसी कुछ क्रियाओं में दो शब्द द्वितीया में आते हैं: जिससे
+      पूछा वह भी, और जो पूछा वह भी। हिन्दी में “लड़के से रास्ता पूछता है”; संस्कृत में दोनों द्वितीया में।'
+    en: 'A few verbs, such as ask, beg, say, teach, lead and milk, take two words in the accusative: the person
+      you ask and the thing you ask about.'
+  detail:
+    hi: 'लिखने में इन पर भरोसा कीजिए: याच्, भिक्ष्, प्रछ्, ब्रू, शास्, नी, दुह्, दण्ड्, जि। पच्, चि, रुध्, मथ्,
+      मुष् के साथ दूसरी द्वितीया पुस्तकों के उदाहरणों में ही ज़्यादा मिलती है; वहाँ सामान्य पञ्चमी या सप्तमी बेहतर
+      है।'
+    en: For your own writing rely on yāc, bhikṣ, prach, brū, śās, nī, duh, daṇḍ, ji. With pac, ci, rudh, math, muṣ
+      the second accusative is mostly a schoolbook pattern; the ordinary ablative or locative is better there.
+  examples:
+    - sa: माणवकं पन्थानं पृच्छति
+      hi: लड़के से रास्ता पूछता है।
+      en: He asks the boy the way.
+      source: kashika 1.4.51
+    - sa: गां दोग्धि पयः
+      hi: गाय से दूध दुहता है।
+      en: He milks the cow.
+      source: kashika 1.4.51
+  wrong:
+    - sa: माणवकात् पन्थानं पृच्छति
+      hi: लड़के से रास्ता पूछता है (ग़लत)
+      en: asks the boy the way (wrong)
+      composed: true
+  disputed:
+    hi: काशिका में आठ धातुएँ गिनाई गई हैं, सिद्धान्तकौमुदी में सोलह।
+    en: The Kāśikā lists eight such roots, the Siddhāntakaumudī sixteen.
+  sources: [kashika 1.4.51, kaumudi 1.4.51, apte §39, speijer §46]
+  see: ["1.4.49", hindi.se]
+
+- id: "1.4.52"
+  level: 4
+  title:
+    hi: 'किसी से काम करवाना: कब द्वितीया'
+    en: 'Making someone do something: when to use the accusative'
+  sutra: गतिबुद्धिप्रत्यवसानार्थशब्दकर्माकर्मकाणामणि कर्ता स णौ
+  say:
+    hi: '“करवाना, भेजना, खिलाना” जैसी क्रिया को प्रेरणार्थक कहते हैं। जाना, जानना, खाना, बोलना-पढ़ना और बिना कर्म
+      की क्रियाओं में, जिससे काम करवाया वह द्वितीया में आता है: लड़के को गाँव भेजता है।'
+    en: 'A verb that means “make someone do” is called causative. With going, knowing, eating, speaking or reciting,
+      and verbs that have no object, the person made to act takes the accusative: sends the boy to the village.'
+  detail:
+    hi: 'बाक़ी क्रियाओं में वही व्यक्ति तृतीया में आता है: पाचयत्य् ओदनं देवदत्तेन (देवदत्त से भात पकवाता है)। नी,
+      वह्, अद्, खाद् में भी तृतीया आती है। दृश् (दिखाना) में द्वितीया।'
+    en: 'With other verbs the same person takes the instrumental: pācayaty odanaṃ devadattena, has Devadatta cook
+      rice. nī, vah, ad and khād also take the instrumental; dṛś, show, takes the accusative.'
+  examples:
+    - sa: गमयति माणवकं ग्रामम्
+      hi: लड़के को गाँव भेजता है।
+      en: He sends the boy to the village.
+      source: kashika 1.4.52
+    - sa: पाचयत्य् ओदनं देवदत्तेन
+      hi: देवदत्त से भात पकवाता है।
+      en: He has Devadatta cook rice.
+      source: kashika 1.4.52
+  disputed:
+    hi: 'स्पेयर कहते हैं कि असली साहित्य में यह बँटवारा इतना पक्का नहीं: किसी को काम के लिए उकसाएँ तो द्वितीया,
+      किसी के हाथों काम करा लें तो तृतीया। दिखाने और सुनाने में चतुर्थी और षष्ठी ज़्यादा मिलती हैं।'
+    en: 'Speijer says real literature does not follow this split so strictly: accusative when you push someone into
+      acting, instrumental when you simply get it done through someone. With show and recite to, the dative and
+      genitive are commoner.'
+  sources: [kashika 1.4.52, kaumudi 1.4.52, speijer §49, speijer §51]
+  see: [verb.causative, "1.4.53", "1.4.55"]
+
+- id: "1.4.53"
+  level: 4
+  title:
+    hi: कृ और हृ के प्रेरणार्थक में दोनों ठीक
+    en: 'Causatives of kṛ and hṛ: both are right'
+  sutra: हृक्रोरन्यतरस्याम्
+  say:
+    hi: कारयति (करवाता है) और हारयति (उठवाता है) के साथ, जिससे काम करवाया वह द्वितीया में भी आ सकता है और तृतीया
+      में भी।
+    en: With kārayati, has something done, and hārayati, has something carried, the person made to act may take
+      the accusative or the instrumental.
+  examples:
+    - sa: कारयति भृत्येन कटम्
+      hi: नौकर से चटाई बनवाता है।
+      en: He has the servant make a mat.
+      source: kale §809
+    - sa: कारयति भृत्यं कटम्
+      hi: नौकर से चटाई बनवाता है।
+      en: He has the servant make a mat.
+      source: kale §809
+  sources: [kashika 1.4.53, kale §809]
+  see: ["1.4.52"]
+
+- id: "1.4.54"
+  level: 1
+  title:
+    hi: 'करने वाला: कर्ता'
+    en: 'The doer: kartṛ'
+  sutra: स्वतन्त्रः कर्ता
+  say:
+    hi: 'जो काम अपने बल पर करता है, वह कर्ता है। साधारण वाक्य में कर्ता प्रथमा में आता है और क्रिया उसी के साथ मिलती
+      है: बालकः पठति। “ने” के लिए अलग से कुछ नहीं लगता।'
+    en: 'The one who does the action on their own is the kartṛ, the doer. In an ordinary sentence it takes the nominative
+      and the verb agrees with it: bālakaḥ paṭhati, the boy reads.'
+  detail:
+    hi: 'कर्ता वही है जिसे बोलने वाला करने वाला मानकर कहे। “हाँडी पकाती है” में हाँडी ही कर्ता है: स्थाली पचति।'
+    en: 'The doer is whoever the speaker presents as acting. In “the pot cooks” the pot is the doer: sthālī pacati.'
+  examples:
+    - sa: बालकः पठति
+      hi: लड़का पढ़ता है।
+      en: The boy reads.
+      composed: true
+  sources: [kashika 1.4.54, kashika 2.3.18, kaumudi 2.3.46]
+  see: [agree.verb-subject, hindi.ne, "2.3.1"]
+
+- id: "1.4.55"
+  level: 4
+  title:
+    hi: करवाने वाला भी कर्ता है
+    en: The one who gets it done is a doer too
+  sutra: तत्प्रयोजको हेतुश्च
+  say:
+    hi: “मैं नौकर से चटाई बनवाता हूँ” में बनाता नौकर है, पर करवाता मैं हूँ। करवाने वाला प्रथमा में आता है और क्रिया
+      उसी से मिलती है।
+    en: In “I have a mat made by the servant” the servant makes it, but I cause it. The one who causes the action
+      takes the nominative, and the verb agrees with that person.
+  examples:
+    - sa: कटं कारयति
+      hi: चटाई बनवाता है।
+      en: He has a mat made.
+      source: kashika 1.4.55
+  sources: [kashika 1.4.55, kashika 3.1.26]
+  see: [verb.causative, "1.4.52"]

@@ -1,0 +1,222 @@
+id: C15
+steps:
+  - kind: explain
+    text:
+      hi: |
+        **गच्छति** से **गच्छन्** बना। **लभते** वाली क्रियाओं में यही काम **-मान** करता है: **-ते** हटाइए, **-मान** लगाइए।
+
+        | | पुरुष | स्त्री | |
+        |---|---|---|---|
+        | **लभते** | **लभमानः** | **लभमाना** | पाते हुए, पाती हुई |
+        | **सेवते** | **सेवमानः** | **सेवमाना** | सेवा करते, करती हुई |
+        | **यतते** | **यतमानः** | **यतमाना** | यत्न करते, करती हुई |
+        | **प्रतीक्षते** | **प्रतीक्षमाणः** | **प्रतीक्षमाणा** | प्रतीक्षा करते, करती हुई |
+        | **कम्पते** | **कम्पमानः** | **कम्पमाना** | काँपते, काँपती हुई |
+        | **वर्धते** | **वर्धमानः** | **वर्धमाना** | बढ़ते, बढ़ती हुई |
+        | **मोदते** | **मोदमानः** | **मोदमाना** | खुश होते, होती हुई |
+
+        ये **बालकः** और **बालिका** जैसे चलते हैं, इसलिए रूप नए नहीं हैं। **प्रतीक्षमाणः** में ष के कारण न का ण हुआ है।
+
+        दो शब्द अपने ढंग के हैं, और बहुत काम के: **आसीनः** = बैठा हुआ, **शयानः** = लेटा या सोया हुआ।
+
+        दो रूप हिन्दी में भी चलते हैं: **वर्तते** से **वर्तमानः** = जो अभी चल रहा है, **विद्यते** (है, मिलता है) से **विद्यमानः** = जो मौजूद है।
+      en: |
+        **गच्छति** gave **गच्छन्**. For verbs like **लभते** the same work is done by **-मान**: drop **-ते**, add **-मान**.
+
+        | | he | she | |
+        |---|---|---|---|
+        | **लभते** | **लभमानः** | **लभमाना** | getting |
+        | **सेवते** | **सेवमानः** | **सेवमाना** | serving |
+        | **यतते** | **यतमानः** | **यतमाना** | trying |
+        | **प्रतीक्षते** | **प्रतीक्षमाणः** | **प्रतीक्षमाणा** | waiting for |
+        | **कम्पते** | **कम्पमानः** | **कम्पमाना** | trembling |
+        | **वर्धते** | **वर्धमानः** | **वर्धमाना** | growing |
+        | **मोदते** | **मोदमानः** | **मोदमाना** | rejoicing |
+
+        They run like **बालकः** and **बालिका**, so there are no new endings to learn. In **प्रतीक्षमाणः** the n has become ṇ because of the ṣ before it.
+
+        Two words go their own way and are very useful: **आसीनः** = seated, **शयानः** = lying down, asleep.
+
+        Hindi too uses two of these forms: from **वर्तते**, **वर्तमानः** = going on now; from **विद्यते** (exists, is found), **विद्यमानः** = present, existing.
+  - kind: explain
+    text:
+      hi: |
+        ### किया जाता हुआ
+        यही **-मान** कर्मवाच्य से भी जुड़ता है। अब अर्थ उलट जाता है: करने वाला नहीं, वह चीज़ जिस पर काम चल रहा है।
+
+        | करने वाला | | जिस पर काम चल रहा है | |
+        |---|---|---|---|
+        | **पठन् छात्रः** | पढ़ता हुआ छात्र | **पठ्यमाना कथा** | पढ़ी जा रही कहानी |
+        | **कुर्वन् कृषकः** | करता हुआ किसान | **क्रियमाणं कार्यम्** | किया जा रहा काम |
+        | **शृण्वन् बालकः** | सुनता हुआ बच्चा | **श्रूयमाणः ध्वनिः** | सुनाई देती आवाज़ |
+        | **पश्यन् पुरुषः** | देखता हुआ आदमी | **दृश्यमानः सूर्यः** | दिखाई देता सूरज |
+
+        ### छोटा उपवाक्य
+        हिन्दी का "जो ... रहा था" अक्सर इसी एक शब्द में आ जाता है। अपने साथ के शब्द यह अपनी ही विभक्ति में रखता है:
+
+        **पितरं प्रतीक्षमाणः बालकः द्वारे अतिष्ठत्** = पिता की प्रतीक्षा करता हुआ बच्चा दरवाज़े पर खड़ा था
+
+        **कम्पते** = काँपता है। **प्रकाशः** = प्रकाश, उजाला।
+      en: |
+        ### Being done
+        The same **-मान** can be added to the passive. Then the meaning turns round: not the one who does, but the thing on which work is going on.
+
+        | the doer | | the thing being worked on | |
+        |---|---|---|---|
+        | **पठन् छात्रः** | a student reading | **पठ्यमाना कथा** | a story being read |
+        | **कुर्वन् कृषकः** | a farmer doing | **क्रियमाणं कार्यम्** | work being done |
+        | **शृण्वन् बालकः** | a boy hearing | **श्रूयमाणः ध्वनिः** | a sound being heard |
+        | **पश्यन् पुरुषः** | a man seeing | **दृश्यमानः सूर्यः** | the sun being seen |
+
+        ### A small clause
+        "Who was waiting for" often fits into this one word. The words that belong to it keep their own case:
+
+        **पितरं प्रतीक्षमाणः बालकः द्वारे अतिष्ठत्** = the boy, waiting for his father, stood at the door
+
+        **कम्पते** = trembles. **प्रकाशः** = light.
+  - kind: read
+    text:
+      hi: |
+        हितोपदेश की एक कथा, सरल शब्दों में। वहाँ इसका निचोड़ है: केवल आवाज़ से मत डरो, कारण जानो। (**चौरः** = चोर, **घण्टा** = घंटी, **पलायमानः** = भागता हुआ, **व्याघ्रेण** = बाघ के द्वारा, **वानरैः** = बंदरों के द्वारा, **लब्धा** = पाई गई, **राक्षसः** = राक्षस, **गृहीत्वा** = लेकर)
+      en: |
+        A story from the Hitopadeśa in simpler words. Its lesson there: do not fear a mere sound, find out its cause. (**चौरः** = thief, **घण्टा** = bell, **पलायमानः** = fleeing, **व्याघ्रेण** = by a tiger, **वानरैः** = by monkeys, **लब्धा** = found, got, **राक्षसः** = demon, **गृहीत्वा** = having taken)
+    example:
+      text: "एकः चौरः घण्टाम् आदाय पलायमानः व्याघ्रेण खादितः। सा घण्टा वानरैः लब्धा। रात्रौ वने तस्याः ध्वनिः अश्रूयत। नगरस्य जनाः कम्पमानाः अवदन्, \"वने कश्चित् राक्षसः विद्यते।\" ते नगरम् अत्यजन्। किन्तु एका वृद्धा महिला वनम् अगच्छत्। सा वृक्षे आसीनान् वानरान् अपश्यत्। सा तेभ्यः फलानि अयच्छत्। फलानि लभमानाः ते घण्टाम् अत्यजन्। वृद्धा तां गृहीत्वा नगरम् आगच्छत्।"
+      meaning: {hi: "एक चोर घंटी लेकर भाग रहा था कि बाघ ने उसे खा लिया। वह घंटी बंदरों को मिली। रात में वन में उसकी आवाज़ सुनाई देती। नगर के लोग काँपते हुए बोले, \"वन में कोई राक्षस है।\" उन्होंने नगर छोड़ दिया। पर एक बूढ़ी स्त्री वन गई। उसने पेड़ पर बैठे बंदरों को देखा। उसने उन्हें फल दिए। फल पाते हुए उन्होंने घंटी छोड़ दी। बुढ़िया उसे लेकर नगर आ गई।", en: "A thief, running away with a bell, was eaten by a tiger. Monkeys got hold of the bell. At night its sound was heard in the forest. Trembling, the people of the town said, \"There is some demon in the forest.\" They left the town. But one old woman went to the forest. She saw the monkeys sitting in a tree. She gave them fruit. As they were getting the fruit, they let the bell go. The old woman picked it up and came back to town."}
+      composed: true
+  - kind: read
+    text:
+      hi: |
+        आत्मा के बारे में। एक ही क्रिया दो रूपों में: **हन्यते** = मारा जाता है, **हन्यमाने** = जब मारा जा रहा हो। सप्तमी में यह शब्द "जब" का अर्थ कैसे देता है, अगला पाठ बताएगा। (**शरीरे** = शरीर में)
+      en: |
+        Said of the self within. One verb in two forms: **हन्यते** = is killed, **हन्यमाने** = while being killed. How the locative comes to mean "when" is the subject of the next lesson. (**शरीरे** = body, in the locative)
+    example:
+      text: "न हन्यते हन्यमाने शरीरे।"
+      meaning: {hi: "शरीर के मारे जाने पर भी वह (आत्मा) नहीं मारा जाता।", en: "It is not killed when the body is being killed."}
+      source: {id: dcs, where: "Kaṭhopaniṣad 2.19 (DCS: KaṭhUp, 2, 19.2)"}
+  - kind: exercise
+    exercise:
+      id: C15-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**आसीनः**|बैठा हुआ · seated", "**शयानः**|लेटा हुआ · lying down", "**कम्पमानः**|काँपता हुआ · trembling", "**लभमानः**|पाता हुआ · getting", "**क्रियमाणः**|किया जाता हुआ · being done", "**दृश्यमानः**|दिखता हुआ · being seen"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**-यमान** वाले दो शब्दों में काम करने वाला कोई और है।", en: "In the two words with **-यमान** someone else is doing the action."}]
+      skills: [krt.ana, krt.ya-passive]
+  - kind: exercise
+    exercise:
+      id: C15-2
+      kind: type_form
+      prompt: {hi: "\"प्रयत्न करते हुए\" (पुरुष, एक) लिखिए।", en: "Write \"striving\" (a man, one)."}
+      show: "यतते"
+      answers: ["यतमानः"]
+      hints: [{hi: "**-ते** की जगह **-मान**, और **बालकः** जैसा अंत।", en: "**-मान** in place of **-ते**, with the ending of **बालकः**."}]
+      skills: [krt.ana, "word:yat.v1"]
+  - kind: exercise
+    exercise:
+      id: C15-3
+      kind: type_form
+      prompt: {hi: "\"बढ़ती हुई\" (स्त्रीलिंग, एक) लिखिए।", en: "Write \"growing\" (feminine, one)."}
+      show: "वर्धते"
+      answers: ["वर्धमाना"]
+      hints: [{hi: "वही बदलाव, पर अंत **बालिका** जैसा।", en: "The same change, but with the ending of **बालिका**."}]
+      skills: [krt.ana, "word:vfD.v1"]
+  - kind: exercise
+    exercise:
+      id: C15-4
+      kind: choose
+      prompt: {hi: "\"पढ़ी जा रही पुस्तक\" चुनिए।", en: "Choose \"a book that is being read\"."}
+      options: ["**पठत् पुस्तकम्**", "**पठितं पुस्तकम्**", "**पठ्यमानं पुस्तकम्**"]
+      answers: ["2"]
+      hints: [{hi: "पुस्तक स्वयं नहीं पढ़ती। और पढ़ना अभी पूरा नहीं हुआ है।", en: "The book does not read. And the reading is not over yet."}]
+      skills: [krt.ya-passive, krt.at, krt.ta]
+  - kind: exercise
+    exercise:
+      id: C15-5
+      kind: choose
+      prompt: {hi: "कौन-सी क्रिया का \"करते हुए\" रूप **-मान** से बनेगा?", en: "Which verb makes its \"while doing\" form with **-मान**?"}
+      options: ["**गच्छति**", "**मोदते**", "**हसति**"]
+      answers: ["1"]
+      hints: [{hi: "\"वह\" वाले रूप का अंत देखिए।", en: "Look at the ending of the \"he\" form."}]
+      skills: [krt.ana, krt.at]
+  - kind: exercise
+    exercise:
+      id: C15-6
+      kind: fill
+      prompt: {hi: "माँ अपने बेटे की प्रतीक्षा करती हुई नहीं सोई।", en: "Waiting for her son, the mother did not sleep."}
+      show: "पुत्रं ___ माता न सुप्तवती।"
+      answers: ["प्रतीक्षमाणा"]
+      hints: [{hi: "माँ स्त्रीलिंग है। ष के बाद न का क्या होता है?", en: "Mother is feminine. And what happens to n after ṣ?"}]
+      skills: [krt.ana, script.natva, "word:prati-Ikz.v1"]
+  - kind: exercise
+    exercise:
+      id: C15-7
+      kind: fill
+      prompt: {hi: "पेड़ के नीचे बैठे हुए गुरु को शिष्यों ने प्रणाम किया।", en: "The pupils bowed to the teacher seated under the tree."}
+      show: "वृक्षस्य अधः ___ गुरुं शिष्याः प्राणमन्।"
+      answers: ["(आसीनम्/उपविष्टम्/उपविशन्तम्)"]
+      hints: [{hi: "गुरु यहाँ द्वितीया में हैं, इसलिए \"बैठे हुए\" भी।", en: "The teacher is in the accusative here, and so is \"seated\"."}]
+      skills: [krt.ana, agree.adj, "word:AsIna.adj"]
+  - kind: exercise
+    exercise:
+      id: C15-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: काँपता हुआ मूर्ख राजा के सामने खड़ा था।", en: "Build the sentence: The fool stood trembling before the king."}
+      options: ["पुरतः", "कम्पमानः", "अतिष्ठत्", "राज्ञः", "मूर्खः"]
+      answers: ["कम्पमानः मूर्खः राज्ञः_पुरतः अतिष्ठत्"]
+      hints: [{hi: "\"राजा के सामने\" के दो शब्द साथ रहेंगे।", en: "The two words for \"before the king\" stay together."}]
+      skills: [krt.ana, "word:kampamAna.adj", "word:puratas.ind"]
+  - kind: exercise
+    exercise:
+      id: C15-9
+      kind: fix
+      prompt: {hi: "अंत दूसरी टोली का लग गया। सुधारिए: सेवा करता हुआ पुत्र खुश होता है।", en: "The ending is from the other family. Repair: A son who is serving is happy."}
+      show: "सेवन् पुत्रः मोदते।"
+      answers: ["सेवमानः पुत्रः मोदते"]
+      hints: [{hi: "क्रिया **सेवते** है, **-ति** वाली नहीं।", en: "The verb is **सेवते**. It is not a **-ति** verb."}]
+      skills: [krt.ana, "word:sev.v1"]
+  - kind: exercise
+    exercise:
+      id: C15-10
+      kind: fix
+      prompt: {hi: "कहानी स्वयं नहीं पढ़ती। सुधारिए: दादी के द्वारा पढ़ी जा रही कहानी मधुर है।", en: "A story does not read. Repair: The story being read by Grandmother is sweet."}
+      show: "पितामह्या पठन्ती कथा मधुरा अस्ति।"
+      answers: ["पितामह्या पठ्यमाना कथा मधुरा [अस्ति]"]
+      hints: [{hi: "पहले \"पढ़ा जाता है\" बनाइए, फिर उसमें **-मान** लगाइए।", en: "First make \"is read\", then add **-मान** to it."}]
+      skills: [krt.ya-passive, voice.passive]
+  - kind: exercise
+    exercise:
+      id: C15-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "वर्तमाने काले विद्यमानाः सर्वे दोषाः अस्माभिः एव कृताः।"
+      answers: ["hi:वर्तमान समय में मौजूद सब दोष हमने ही किए हैं", "hi:आज के समय में जो दोष हैं, वे सब हमारे ही किए हुए हैं", "en:All the faults existing at the present time were made by us ourselves", "en:All the faults that exist in the present time have been made by us alone"]
+      hints: [{hi: "**विद्यमानाः** को \"जो हैं\" पढ़िए। करने वाला तृतीया में है।", en: "Read **विद्यमानाः** as \"that exist\". The doer is in the instrumental."}]
+      skills: [krt.ana, "word:vidyamAna.adj", "word:vartamAna.adj"]
+  - kind: exercise
+    exercise:
+      id: C15-12
+      kind: to_sanskrit
+      prompt: {hi: "वह (स्त्री) अपने मित्रों को देखकर, आनंदित होती हुई घर आई। (**मोदते** से; क्रिया लङ् में)", en: "Having seen her friends, she came home rejoicing. (From **मोदते**; put the verb in the storytelling past.)"}
+      answers: ["सा (स्वानि/निजानि/आत्मनः)_मित्राणि दृष्ट्वा मोदमाना गृहम् आगच्छत्", "सा मित्राणि दृष्ट्वा मोदमाना गृहम् आगच्छत्"]
+      hints: [{hi: "देखना पहले पूरा हुआ, आनंद चलता रहा। दो अलग रूप चाहिए।", en: "The seeing was over first, the joy went on. You need two different forms."}]
+      skills: [krt.ana, krt.tva, "word:mud.v1"]
+  - kind: exercise
+    exercise:
+      id: C15-13
+      kind: to_sanskrit
+      prompt: {hi: "सूर्य का बढ़ता हुआ प्रकाश घर में आता है।", en: "The growing light of the sun comes into the house."}
+      answers: ["सूर्यस्य वर्धमानः प्रकाशः गृहं (प्रविशति/आगच्छति)", "सूर्यस्य वर्धमानः प्रकाशः गृहे प्रविशति"]
+      hints: [{hi: "**प्रकाशः** पुल्लिंग है, \"बढ़ता हुआ\" उसी से मिलेगा।", en: "**प्रकाशः** is masculine, and \"growing\" agrees with it."}]
+      skills: [krt.ana, "word:prakASa.n"]
+  - kind: write
+    text:
+      hi: |
+        एक समय याद कीजिए जब आप किसी की या किसी बात की प्रतीक्षा कर रहे थे: रेल की, परिणाम की, किसी के घर लौटने की। आप कहाँ बैठे थे, आसपास क्या हो रहा था, मन में क्या था?
+      en: |
+        Remember a time when you were waiting: for a train, a result, someone's return. Where were you sitting, what was going on around you, what was in your mind?
+    exercise:
+      id: C15-14
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **प्रतीक्षमाणः** या **प्रतीक्षमाणा** एक बार आए, **-मान** या **आसीनः** वाले दो और रूप हों।", en: "Write six sentences. Use **प्रतीक्षमाणः** or **प्रतीक्षमाणा** once, and two more forms with **-मान** or **आसीनः**."}
+      skills: [krt.ana, krt.ya-passive]

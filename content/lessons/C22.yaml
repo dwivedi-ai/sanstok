@@ -1,0 +1,240 @@
+id: C22
+steps:
+  - kind: explain
+    text:
+      hi: |
+        ### दो में से एक: "उससे बड़ा"
+        विशेषण में **-तर** जोड़िए। जिससे तुलना हो, वह पंचमी में:
+
+        **पर्वतः वृक्षात् विशालतरः** = पहाड़ पेड़ से बड़ा है
+
+        हिन्दी का "से" यहाँ तीसरी बार रूप बदलता है। "कलम से" में साधन था, "गाँव से" में दूरी; "पेड़ से बड़ा" में भी दूरी ही सोचिए: पेड़ से आगे निकल गया। इसलिए पंचमी।
+
+        ### बहुतों में से एक: "सबसे बड़ा"
+        **-तम** जोड़िए। समूह षष्ठी या सप्तमी के बहुवचन में:
+
+        **सः बालकानां बालकेषु वा बुद्धिमत्तमः** = वह बच्चों में सबसे बुद्धिमान है
+
+        कुछ आम शब्दों का दूसरा, पुराना रूप भी है:
+
+        | | उससे बढ़कर | सबसे बढ़कर |
+        |---|---|---|
+        | **लघुः** = हल्का, छोटा | **लघुतरः**, **लघीयान्** | **लघुतमः**, **लघिष्ठः** |
+        | **गुरुः** = भारी | **गुरुतरः**, **गरीयान्** | **गुरुतमः**, **गरिष्ठः** |
+        | अच्छा | **श्रेयान्** | **श्रेष्ठः** |
+
+        **गरीयान्** "भारी" के साथ "अधिक आदर के योग्य" भी कहता है। इसके बाकी दो रूप: **गरीयः** = नपुंसक, **गरीयसी** = स्त्रीलिंग।
+
+        सारे काम **-तर** और **-तम** से चल जाते हैं। शक हो तो वही लिखिए। बस दो निशान एक साथ मत लगाइए: ~~अधिकं सुन्दरतरम्~~ नहीं; **सुन्दरतरम्**, या **अधिकं सुन्दरम्**।
+      en: |
+        ### One of two: "bigger than"
+        Add **-तर** to the adjective. What you compare with goes into the ablative:
+
+        **पर्वतः वृक्षात् विशालतरः** = the mountain is bigger than the tree
+
+        Think of distance: the mountain has gone beyond the tree, away from it. That is why the ablative is used.
+
+        ### One of many: "the biggest"
+        Add **-तम**. The group is in the genitive or the locative plural:
+
+        **सः बालकानां बालकेषु वा बुद्धिमत्तमः** = he is the cleverest of the children
+
+        A few common words also have another, older form:
+
+        | | more | most |
+        |---|---|---|
+        | **लघुः** = light, small | **लघुतरः**, **लघीयान्** | **लघुतमः**, **लघिष्ठः** |
+        | **गुरुः** = heavy | **गुरुतरः**, **गरीयान्** | **गुरुतमः**, **गरिष्ठः** |
+        | good | **श्रेयान्** | **श्रेष्ठः** |
+
+        Besides "heavier", **गरीयान्** also says "worthy of more respect". Its other two forms: **गरीयः** = neuter, **गरीयसी** = feminine.
+
+        **-तर** and **-तम** will do for everything. When in doubt, write those. Only do not mark the same thing twice: not ~~अधिकं सुन्दरतरम्~~, but **सुन्दरतरम्**, or **अधिकं सुन्दरम्**.
+  - kind: explain
+    text:
+      hi: |
+        ### "जैसा" के तीन रास्ते
+        1. **इव** उस शब्द के ठीक बाद आता है जिससे तुलना हो, और दोनों एक ही विभक्ति में रहते हैं:
+        **मुखं चन्द्रः इव सुन्दरम्** = मुख चाँद जैसा सुंदर है
+
+        2. **समानः** और **सदृशः** के साथ तृतीया या षष्ठी:
+        **सः पित्रा सदृशः** या **पितुः सदृशः** = वह पिता जैसा है
+
+        3. पूरी बात की तुलना पूरी बात से हो तो **यथा ... तथा**, जो आप जानते हैं।
+
+        ### "यह भला, वह नहीं"
+        **वरं मौनं न वादः** = चुप्पी भली, झगड़ा नहीं। **वरम्** आगे, दोनों चीज़ें प्रथमा में, बीच में **न**।
+
+        ### शब्द
+        - **इव** = जैसा, की तरह
+        - **समानः**, **सदृशः** = समान, जैसा
+        - **श्रेष्ठः** = सबसे अच्छा
+        - **अधिकः** = अधिक (जिससे अधिक, वह पंचमी में)
+        - **परमः** = सबसे ऊँचा, परम
+        - **वरम्** = बेहतर है कि, भला
+      en: |
+        ### Three ways to say "like"
+        1. **इव** comes right after the word you compare with, and both words stand in the same case:
+        **मुखं चन्द्रः इव सुन्दरम्** = the face is lovely like the moon
+
+        2. **समानः** and **सदृशः** take the instrumental or the genitive:
+        **सः पित्रा सदृशः** or **पितुः सदृशः** = he is like his father
+
+        3. To compare a whole statement with another, use **यथा ... तथा**, which you know.
+
+        ### "Better this than that"
+        **वरं मौनं न वादः** = better silence than a quarrel. **वरम्** goes first, both things are in the nominative, with **न** between them.
+
+        ### Words
+        - **इव** = like, as
+        - **समानः**, **सदृशः** = equal, similar
+        - **श्रेष्ठः** = best
+        - **अधिकः** = more (what it exceeds is in the ablative)
+        - **परमः** = highest, supreme
+        - **वरम्** = better
+  - kind: read
+    text:
+      hi: |
+        **सदृशम्** के साथ **ज्ञानेन** तृतीया में है। अंत के शब्द अलग करें तो **पवित्रम् इह विद्यते**। (**पवित्रम्** = पवित्र करने वाला, **इह** = यहाँ, **विद्यते** = है)
+      en: |
+        With **सदृशम्** stands **ज्ञानेन**, in the instrumental. The last words taken apart are **पवित्रम् इह विद्यते**. (**पवित्रम्** = something that purifies, **इह** = here, **विद्यते** = exists)
+    example:
+      text: "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।"
+      meaning: {hi: "इस संसार में ज्ञान जैसा पवित्र कुछ नहीं है।", en: "There is nothing here as purifying as knowledge."}
+      source: {id: dcs, where: "Bhagavadgītā 4.38 (DCS: MBh, 6, BhaGī 4, 38.1)"}
+  - kind: read
+    text:
+      hi: |
+        **वरम्** ... **न** का साँचा। यहाँ **पुनः** का अर्थ "लेकिन" है। अलग करें तो **वरं प्राणत्यागः, न पुनः अधमानाम् उपगमः**। (**प्राणत्यागः** = प्राण छोड़ना, **अधमानाम्** = नीच लोगों के, **उपगमः** = पास जाना)
+      en: |
+        The pattern **वरम्** ... **न**. Here **पुनः** means "but". Taken apart: **वरं प्राणत्यागः, न पुनः अधमानाम् उपगमः**. (**प्राणत्यागः** = giving up life, **अधमानाम्** = of base people, **उपगमः** = going near)
+    example:
+      text: "वरं प्राणत्यागो न पुनरधमानामुपगमः।"
+      meaning: {hi: "प्राण छोड़ देना भला, पर नीच लोगों के पास जाना नहीं।", en: "Better to give up one's life than to go to base people."}
+      source: {id: dcs, where: "Hitopadeśa 1.131 (DCS: Hitop, 1, 131.2)"}
+  - kind: exercise
+    exercise:
+      id: C22-1
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**विशालतरः**|और बड़ा · bigger", "**विशालतमः**|सबसे बड़ा · biggest", "**लघुतरः**|और हल्का · lighter", "**श्रेष्ठः**|सबसे अच्छा · best", "**सदृशः**|जैसा, समान · similar", "**परमः**|सबसे ऊँचा · supreme"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "**-तर** दो के बीच, **-तम** बहुतों के बीच।", en: "**-तर** is for two, **-तम** for many."}]
+      skills: [degree.comparative, degree.superlative, syntax.likeness]
+  - kind: exercise
+    exercise:
+      id: C22-2
+      kind: type_form
+      prompt: {hi: "\"और मीठा, अधिक मधुर\" लिखिए (नपुंसक)।", en: "Write \"sweeter\" (neuter)."}
+      show: "मधुरम्"
+      answers: ["मधुरतरम्"]
+      hints: [{hi: "पहले अंत हटाइए, **-तर** लगाइए, फिर वही अंत लौटाइए।", en: "Take the ending off, add **-तर**, put the ending back."}]
+      skills: [degree.comparative, "word:maDura.adj"]
+  - kind: exercise
+    exercise:
+      id: C22-3
+      kind: type_form
+      prompt: {hi: "\"सबसे हल्का\" लिखिए (पुल्लिंग)।", en: "Write \"lightest\" (masculine)."}
+      show: "लघुः"
+      answers: ["(लघुतमः/लघिष्ठः)"]
+      hints: [{hi: "बहुतों के बीच वाला अंत।", en: "The ending for one among many."}]
+      skills: [degree.superlative, "word:laGu.adj"]
+  - kind: exercise
+    exercise:
+      id: C22-4
+      kind: choose
+      prompt: {hi: "\"सीता का घर मेरे घर से बड़ा है।\"", en: "\"Sītā's house is bigger than mine.\""}
+      options: ["**सीतायाः गृहं मम गृहात् विशालतरम्**", "**सीतायाः गृहं मम गृहेण विशालतरम्**", "**सीतायाः गृहं मम गृहे विशालतरम्**"]
+      answers: ["0"]
+      hints: [{hi: "जिससे तुलना है, वह किस विभक्ति में रहता है?", en: "In which case does the thing you compare with stand?"}]
+      skills: [degree.comparative, case.5.s, hindi.se]
+  - kind: exercise
+    exercise:
+      id: C22-5
+      kind: choose
+      prompt: {hi: "\"मुख चाँद जैसा सुंदर है।\" **इव** कहाँ आएगा?", en: "\"The face is lovely like the moon.\" Where does **इव** go?"}
+      options: ["**मुखम् इव चन्द्रः सुन्दरः**", "**इव चन्द्रः मुखं सुन्दरम्**", "**मुखं चन्द्रः इव सुन्दरम्**"]
+      answers: ["2"]
+      hints: [{hi: "उपमा चाँद की दी जा रही है, इसलिए **इव** उसी का हाथ पकड़ेगा।", en: "It is the moon we compare with, so **इव** holds on to the moon."}]
+      skills: [syntax.likeness, "word:iva.ind"]
+  - kind: exercise
+    exercise:
+      id: C22-6
+      kind: fill
+      prompt: {hi: "जल दूध से हल्का है।", en: "Water is lighter than milk."}
+      show: "जलं दुग्धात् ___।"
+      answers: ["(लघुतरम्/लघीयः)"]
+      hints: [{hi: "दो चीज़ों की तुलना है, और **जलम्** नपुंसक है।", en: "Two things are compared, and **जलम्** is neuter."}]
+      skills: [degree.comparative, "word:laGu.adj"]
+  - kind: exercise
+    exercise:
+      id: C22-7
+      kind: fill
+      prompt: {hi: "सब धनों में ज्ञान श्रेष्ठ है।", en: "Of all riches, knowledge is the best."}
+      show: "सर्वेषु धनेषु ज्ञानं ___ अस्ति।"
+      answers: ["(श्रेष्ठम्/उत्तमम्/परमम्/श्रेष्ठतमम्)"]
+      hints: [{hi: "इस पाठ का शब्द, और ज्ञान से मेल खाता रूप।", en: "A word from this lesson, in the form that agrees with knowledge."}]
+      skills: [degree.superlative, agree.adj, "word:SrezWa.adj"]
+  - kind: exercise
+    exercise:
+      id: C22-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: पुत्र पिता की तरह बलवान है।", en: "Build the sentence: The son is strong like his father."}
+      options: ["इव", "पुत्रः", "बलवान्", "पिता", "अस्ति"]
+      answers: ["पुत्रः पिता_इव बलवान् अस्ति"]
+      hints: [{hi: "**इव** किसके ठीक बाद? बलवान कौन, और किस जैसा?", en: "Right after whom does **इव** stand? Who is strong, and like whom?"}]
+      skills: [syntax.likeness, "word:iva.ind"]
+  - kind: exercise
+    exercise:
+      id: C22-9
+      kind: fix
+      prompt: {hi: "\"से\" ने फिर धोखा दिया। सुधारिए: यह कहानी उस कहानी से मधुर है।", en: "The case of the thing compared with is wrong. Repair: This story is sweeter than that story."}
+      show: "इयं कथा तया कथया मधुरतरा।"
+      answers: ["(इयं/एषा) कथा तस्याः_कथायाः मधुरतरा [अस्ति]"]
+      hints: [{hi: "साधन की विभक्ति लगी है, दूरी की चाहिए।", en: "This is the case for a tool. You need the one for distance."}]
+      skills: [degree.comparative, case.5.s, hindi.se]
+  - kind: exercise
+    exercise:
+      id: C22-10
+      kind: fix
+      prompt: {hi: "बढ़कर होना दो बार कह दिया गया। सुधारिए: यह वस्त्र उससे सुंदर है।", en: "\"More\" has been said twice. Repair: This garment is more beautiful than that one."}
+      show: "इदं वस्त्रं तस्मात् अधिकं सुन्दरतरम्।"
+      answers: ["इदं वस्त्रं तस्मात् (सुन्दरतरम्/अधिकं_सुन्दरम्) [अस्ति]"]
+      hints: [{hi: "दो में से एक निशान हटा दीजिए, कोई भी।", en: "Remove one of the two marks, whichever you like."}]
+      skills: [degree.comparative, "word:aDika.adj"]
+  - kind: exercise
+    exercise:
+      id: C22-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "मूर्खस्य बहुभ्यः शब्देभ्यः पण्डितस्य एकः शब्दः गरीयान्।"
+      answers: ["hi:मूर्ख के बहुत से शब्दों से पंडित का एक शब्द बढ़कर है", "hi:मूर्ख के बहुत शब्दों की तुलना में विद्वान का एक शब्द अधिक वज़नदार है", "en:One word of a wise man weighs more than many words of a fool", "en:A single word of a learned person is weightier than the many words of a fool"]
+      hints: [{hi: "**शब्देभ्यः** यहाँ पंचमी है: \"इनसे बढ़कर\"।", en: "**शब्देभ्यः** is ablative here: \"more than these\"."}]
+      skills: [degree.comparative, "word:garIyas.adj", case.5.p]
+  - kind: exercise
+    exercise:
+      id: C22-12
+      kind: to_sanskrit
+      prompt: {hi: "सत्य के समान मित्र नहीं है।", en: "There is no friend like truth."}
+      answers: ["(सत्येन/सत्यस्य) (सदृशं/समानं/समं) [किमपि] मित्रं न (अस्ति/विद्यते)", "सत्यम्_इव मित्रं न (अस्ति/विद्यते)"]
+      hints: [{hi: "\"समान\" के साथ सत्य तृतीया या षष्ठी में, और \"समान\" मित्र से मिलेगा।", en: "With \"similar\", truth is in the instrumental or the genitive, and \"similar\" agrees with friend."}]
+      skills: [syntax.likeness, "word:sadfSa.adj", "word:samAna.adj"]
+  - kind: exercise
+    exercise:
+      id: C22-13
+      kind: to_sanskrit
+      prompt: {hi: "मेरे सब मित्रों में वह (पुरुष) सबसे प्रिय है।", en: "Of all my friends he is the dearest."}
+      answers: ["मम (सर्वेषु_मित्रेषु/सर्वेषां_मित्राणां/मित्रेषु/मित्राणां) सः (प्रियतमः/प्रेष्ठः) [अस्ति]"]
+      hints: [{hi: "समूह षष्ठी या सप्तमी के बहुवचन में, और **प्रियः** में **-तम**।", en: "The group in the genitive or locative plural, and **-तम** on **प्रियः**."}]
+      skills: [degree.superlative, "word:priya.adj", case.7.p]
+  - kind: write
+    text:
+      hi: |
+        आपके जीवन में दो जगहें या दो लोग हैं जिन्हें आप अक्सर मन में तौलते हैं। कौन किससे बड़ा, पुराना, मधुर, प्रिय है? एक तुलना ऐसी दीजिए जो किसी और ने न दी हो: "वह ... की तरह है"।
+      en: |
+        There are two places or two people you often weigh against each other. Which is bigger, sweeter, dearer? Then give one comparison that no one else would give: "she is like ...".
+    exercise:
+      id: C22-14
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए: दो **-तर** वाले, एक **-तम** वाला, एक **इव** वाला, एक **वरम्** वाला, और एक जैसा आप चाहें।", en: "Write six sentences: two with **-तर**, one with **-तम**, one with **इव**, one with **वरम्**, and one of your own choice."}
+      skills: [degree.comparative, degree.superlative, syntax.likeness, "word:varam.ind"]

@@ -1,0 +1,78 @@
+.desk { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); flex: 1; gap: 1.5rem; min-height: 0; }
+.two { grid-template-columns: minmax(0, 1.6923fr) minmax(0, 1fr); }
+.sheet { display: flex; flex-direction: column; min-width: 0; min-height: 0; border: 1px solid var(--card-border); border-radius: 0.875rem; background: var(--desk); box-shadow: var(--shadow-desk); }
+.panel { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); min-width: 0; min-height: 0; }
+
+.toolbar { display: flex; align-items: center; flex-shrink: 0; gap: 0.125rem; min-height: 4rem; padding: 0.5rem 0.75rem 0.5rem 1rem; border-bottom: 1px solid var(--border); }
+.divider { flex-shrink: 0; width: 1px; height: 1.5rem; margin-inline: 0.25rem; background: var(--border); }
+.undo:not(:disabled) { color: var(--ink); }
+.quiet { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.25rem 0.625rem; border-radius: 0.625rem; color: var(--secondary); font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+.quiet:hover, .quiet[aria-expanded="true"], .dots:hover, .dots[aria-expanded="true"] { background: var(--calm); color: var(--ink); }
+.first { margin-left: auto; }
+.dots { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 0.625rem; color: var(--secondary); }
+.way { display: grid; width: min(16rem, 60vw); }
+.way b { font-weight: 600; }
+.way > span { color: var(--secondary); font-size: 0.875rem; font-weight: 400; line-height: 1.375rem; }
+
+/* The paper keeps its margin lines and its lotus while the text scrolls over them. */
+.paper { position: relative; flex: 1; min-height: 0; }
+.paper::before, .paper::after { content: ""; position: absolute; top: 1.4375rem; bottom: 0; width: 1px; background: var(--margin-line); opacity: 0.52; }
+.paper::before { left: 1.4375rem; }
+.paper::after { right: 1.4375rem; }
+.scroll { position: relative; z-index: 1; display: flex; flex-direction: column; height: 100%; overflow-y: auto; overscroll-behavior: contain; padding: 1.75rem 2.75rem 0; scroll-padding-block: 1rem; }
+.head { display: flex; align-items: center; gap: 1rem; }
+.rule { flex-shrink: 0; margin-block: 0 1rem; color: var(--gold); }
+.text { position: relative; flex-shrink: 0; }
+.start { margin-top: -1.25rem; color: var(--secondary); }
+.begin { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.5rem; }
+.rest { flex: 1 0 3rem; cursor: text; }
+.art { position: absolute; right: 1.4375rem; bottom: 0; width: 12.875rem; height: auto; opacity: 0.9; pointer-events: none; transition: opacity 200ms; }
+.art.gone { opacity: 0; }
+
+.counts { display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0 1.875rem 0 2.75rem; color: var(--secondary); font-size: 0.875rem; font-weight: 500; }
+.counts .quiet { font-size: 0.875rem; }
+.counts > :last-child:not(p) { margin-left: auto; }
+.foot { display: flex; align-items: center; flex-shrink: 0; gap: 0.5rem; min-height: 5.5625rem; margin-top: 0.375rem; padding: 0.75rem 1.625rem; border-top: 1px solid var(--border); }
+.checkButton { min-width: 8.625rem; margin-left: auto; }
+.checkButton:disabled:not([aria-busy]) { border-color: var(--border); background: var(--calm); color: var(--secondary); opacity: 1; }
+
+.found { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; padding: 0.5rem 1.375rem; }
+.levels { display: flex; flex-wrap: wrap; gap: 0.375rem; }
+.levels button { display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem; flex: 1 1 auto; min-height: 2.75rem; padding: 0.25rem 0.625rem; border-radius: 0.5rem; background: var(--level-soft); color: var(--level); font-size: 0.875rem; font-weight: 600; }
+.error { --level: var(--error); --level-soft: var(--error-soft); }
+.check { --level: var(--check); --level-soft: var(--check-soft); }
+.suggestion { --level: var(--suggestion); --level-soft: var(--suggestion-soft); }
+.unknown { --level: var(--unknown); --level-soft: var(--unknown-soft); }
+.twig { width: 3.25rem; height: auto; margin: -0.5rem 0.5rem -0.5rem auto; opacity: 0.74; pointer-events: none; }
+.clean { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.375rem 1rem; border-radius: 0.625rem; background: var(--good-soft); color: var(--good); font-weight: 600; }
+
+/* Where there is no room beside the text, the panels lie over it. */
+.over { display: contents; }
+.small .paper::before, .small .paper::after { display: none; }
+.small .scroll { padding-inline: 1.375rem; padding-top: 0.75rem; }
+.small .counts { padding-inline: 1.375rem; }
+.small .foot { padding-inline: 1.25rem; }
+.small .art:not(.gone) { opacity: 0.74; }
+.small .art { right: 1.75rem; bottom: 0.25rem; width: 4.75rem; }
+.small .rule { margin-bottom: 0.5rem; }
+
+@media (max-width: 899px) {
+  .desk { margin: calc(-1 * var(--gutter)); height: calc(100dvh - var(--head-height) - var(--tabs-height) - env(safe-area-inset-bottom)); }
+  .sheet { border: 0; border-radius: 0; box-shadow: none; }
+  /* With large letters the tools take a second line, and the page grows instead of squeezing the paper away. */
+  .desk { min-height: 30rem; }
+  .toolbar, .foot, .counts { flex-wrap: wrap; }
+  .paper { min-height: 9rem; }
+  .covered .paper { min-height: 0; }
+  .toolbar { padding-inline: 0.5rem; }
+  .foot { min-height: 5.625rem; }
+  .foot .quiet { padding-inline: 0.5rem; font-size: 0.875rem; }
+  .foot .checkButton { min-width: 7.125rem; }
+
+  /* A sheet leaves a strip of the paper in view, with the sentence it speaks of. The header stays in reach. */
+  .covered { --strip: min(6.375rem, 20dvh); height: var(--strip); min-height: 0; flex: none; }
+  .covered > .sheet > :not(.paper), .covered .head, .covered .rule, .covered .art { display: none; }
+  .covered .scroll { padding-top: 1rem; }
+  .covered .rest { flex-basis: 8rem; }
+  .covered .over { --sheet-height: calc(100dvh - var(--head-height) - var(--strip)); --veil-top: var(--head-height); --veil-colour: transparent; }
+}

@@ -1,0 +1,226 @@
+id: C20
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मन", "यश", "तेज", "तप", "आयु", "धनुष": हिन्दी में ये सीधे-सादे शब्द हैं। संस्कृत में इनका असली रूप स् पर रुकता है: मनस्, यशस्, आयुस्। वाक्य में अकेले आएँ तो यह स् विसर्ग बन जाता है: **मनः**, **यशः**, **आयुः**।
+
+        देखने में **मनः** और **बालकः** एक-से हैं, पर दोनों अलग परिवार के हैं। आगे अंत लगते ही स् लौट आता है:
+
+        | | मन | आयु |
+        |---|---|---|
+        | वह, उसे | **मनः** | **आयुः** |
+        | से | **मनसा** | **आयुषा** |
+        | का | **मनसः** | **आयुषः** |
+        | में | **मनसि** | **आयुषि** |
+        | बहुत | **मनांसि** | **आयूंषि** |
+
+        इसलिए "मन से" ~~मनेन~~ नहीं, **मनसा** है।
+
+        दूसरी बात लिंग की है: ये सब नपुंसक हैं। "मेरा मन विशाल है" = **मम मनः विशालम्**, ~~विशालः~~ नहीं। विसर्ग देखकर धोखा मत खाइए।
+
+        ### शब्द
+        - **मनः**, **चेतः** = मन, चित्त
+        - **यशः** = यश, कीर्ति
+        - **तेजः** = तेज, चमक
+        - **वचः** = वचन, बात
+        - **तपः** = तपस्या
+        - **आयुः** = आयु, जीवन-काल
+        - **चक्षुः** = आँख
+        - **धनुः** = धनुष
+      en: |
+        Mind, fame, brightness, austerity, life, bow: in Sanskrit the true shape of these words stops at s: manas, yaśas, āyus. Standing alone in a sentence, this s becomes visarga: **मनः**, **यशः**, **आयुः**.
+
+        **मनः** and **बालकः** look alike but belong to different families. As soon as an ending is added, the s comes back:
+
+        | | mind | life |
+        |---|---|---|
+        | subject, object | **मनः** | **आयुः** |
+        | by, with | **मनसा** | **आयुषा** |
+        | of | **मनसः** | **आयुषः** |
+        | in | **मनसि** | **आयुषि** |
+        | many | **मनांसि** | **आयूंषि** |
+
+        So "with the mind" is not ~~मनेन~~ but **मनसा**.
+
+        The second point is gender: they are all neuter. "My mind is wide" = **मम मनः विशालम्**, not ~~विशालः~~. Do not let the visarga deceive you.
+
+        ### Words
+        - **मनः**, **चेतः** = mind
+        - **यशः** = fame
+        - **तेजः** = brightness, inner fire
+        - **वचः** = word, speech
+        - **तपः** = austerity
+        - **आयुः** = length of life
+        - **चक्षुः** = eye
+        - **धनुः** = bow
+  - kind: explain
+    text:
+      hi: |
+        ### **विद्वान्**
+        यह शब्द भी स् वाला है, पर पुल्लिंग, और इसके दो चेहरे हैं:
+
+        | | पुरुष | स्त्री |
+        |---|---|---|
+        | वह | **विद्वान्** | **विदुषी** |
+        | उसे | **विद्वांसम्** | **विदुषीम्** |
+        | उसके द्वारा | **विदुषा** | **विदुष्या** |
+        | उसका | **विदुषः** | **विदुष्याः** |
+        | वे | **विद्वांसः** | **विदुष्यः** |
+
+        पहले पाँच रूपों में (**विद्वान्** से **विद्वांसौ** तक) लंबा आ रहता है, फिर **विदुष्-** आ जाता है। स्त्री के लिए सदा **विदुषी**, जो **नदी** जैसा चलता है।
+      en: |
+        ### **विद्वान्**
+        "Learned, a learned person." This word too ends in s, but it is masculine, and it has two faces:
+
+        | | man | woman |
+        |---|---|---|
+        | subject | **विद्वान्** | **विदुषी** |
+        | object | **विद्वांसम्** | **विदुषीम्** |
+        | by | **विदुषा** | **विदुष्या** |
+        | of | **विदुषः** | **विदुष्याः** |
+        | they | **विद्वांसः** | **विदुष्यः** |
+
+        The first five forms, from **विद्वान्** to **विद्वांसौ**, keep the long ā; after them comes **विदुष्-**. For a woman it is always **विदुषी**, which runs like **नदी**.
+  - kind: table
+    text: {hi: "**मनः** की पूरी तालिका। **मनोभिः** में विसर्ग ओ बन गया है, जैसे **मनोरथः** में।", en: "The whole table of **मनः**. In **मनोभिः** the visarga has turned into o, as it does in **मनोरथः**."}
+    table: {entry: manas.n, table: n}
+  - kind: table
+    text: {hi: "**विद्वान्**, पुल्लिंग।", en: "**विद्वान्**, masculine."}
+    table: {entry: vidvas.adj, table: m}
+  - kind: read
+    text:
+      hi: |
+        तीनों सप्तमियाँ आपकी जानी हुई हैं; आगे स्वर आने से इ का य् हो गया: **मनसि एकम्** से **मनस्येकम्**, **वचसि अन्यत्** से **वचस्यन्यत्**, **कर्मणि एकम्** से **कर्मण्येकम्**। (**दुरात्मनाम्** = बुरे लोगों का, **महात्मनाम्** = महान आत्माओं का)
+      en: |
+        You know all three locatives; before a vowel their i has become y: **मनसि एकम्** gives **मनस्येकम्**, **वचसि अन्यत्** gives **वचस्यन्यत्**, **कर्मणि एकम्** gives **कर्मण्येकम्**. (**दुरात्मनाम्** = of the wicked, **महात्मनाम्** = of the great-souled)
+    example:
+      text: "मनस्यन्यद् वचस्यन्यत् कर्मण्यन्यद् दुरात्मनाम्। मनस्येकं वचस्येकं कर्मण्येकं महात्मनाम्॥"
+      meaning: {hi: "बुरे लोगों के मन में कुछ और, वचन में कुछ और, कर्म में कुछ और होता है। महात्माओं के मन में, वचन में और कर्म में एक ही बात होती है।", en: "In the wicked there is one thing in the mind, another in speech, another in deed. In the great of soul there is one thing in mind, one in speech, one in deed."}
+      source: {id: dcs, where: "Hitopadeśa 1.102 (DCS: Hitop, 1, 102.1–2)"}
+  - kind: exercise
+    exercise:
+      id: C20-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**मनसा**|मन से · with the mind", "**मनसि**|मन में · in the mind", "**चक्षुषा**|आँख से · with the eye", "**आयुषः**|आयु का · of life", "**धनूंषि**|धनुष, बहुत · bows", "**विदुषः**|विद्वान का · of the learned man"]
+      answers: ["0", "1", "2", "3", "4", "5"]
+      hints: [{hi: "स् या ष् के बाद वाला अंत देखिए: आ, इ, अः।", en: "Look at the ending after s or ṣ: ā, i, aḥ."}]
+      skills: [stem.as, stem.is-us, stem.vas]
+  - kind: exercise
+    exercise:
+      id: C20-2
+      kind: type_form
+      prompt: {hi: "\"मन में\" लिखिए।", en: "Write \"in the mind\"."}
+      show: "मनः"
+      answers: ["मनसि"]
+      hints: [{hi: "विसर्ग को स् बनाइए, फिर सप्तमी की छोटी इ।", en: "Turn the visarga back into s, then add the short i of the locative."}]
+      skills: [stem.as, case.7.s, "word:manas.n"]
+  - kind: exercise
+    exercise:
+      id: C20-3
+      kind: type_form
+      prompt: {hi: "\"धनुष से\" लिखिए।", en: "Write \"with a bow\"."}
+      show: "धनुः"
+      answers: ["धनुषा"]
+      hints: [{hi: "यहाँ स् की जगह ष् लौटता है, क्योंकि पहले उ है।", en: "Here ṣ comes back instead of s, because u stands before it."}]
+      skills: [stem.is-us, case.3.s, "word:Danus.n"]
+  - kind: exercise
+    exercise:
+      id: C20-4
+      kind: type_form
+      prompt: {hi: "\"विद्वान लोग\" (कर्ता, बहुवचन) लिखिए।", en: "Write \"learned men\" (subject, many)."}
+      show: "विद्वान्"
+      answers: ["विद्वांसः"]
+      hints: [{hi: "लंबा आ रहता है, और न् अनुस्वार हो जाता है।", en: "The long ā stays, and n becomes anusvāra."}]
+      skills: [stem.vas, case.1.p, "word:vidvas.adj"]
+  - kind: exercise
+    exercise:
+      id: C20-5
+      kind: choose
+      prompt: {hi: "\"उसका मन विशाल है।\"", en: "\"His mind is wide.\""}
+      options: ["**तस्य मनः विशालम् अस्ति**", "**तस्य मनः विशालः अस्ति**", "**तस्य मनसः विशालम् अस्ति**"]
+      answers: ["0"]
+      hints: [{hi: "विसर्ग पुल्लिंग की पहचान नहीं है।", en: "A visarga is no proof of a masculine."}]
+      skills: [stem.as, agree.adj]
+  - kind: exercise
+    exercise:
+      id: C20-6
+      kind: fill
+      prompt: {hi: "उसकी बात मेरे मन में है।", en: "His words are in my mind."}
+      show: "तस्य वचः मम ___ वर्तते।"
+      answers: ["(मनसि/चेतसि)"]
+      hints: [{hi: "शब्द असल में स् पर रुकता है। उस स् को जगाइए।", en: "The word really ends in s: wake it up."}]
+      skills: [stem.as, case.7.s]
+  - kind: exercise
+    exercise:
+      id: C20-7
+      kind: fill
+      prompt: {hi: "लोग विद्वान को प्रणाम करते हैं।", en: "People bow to the learned man."}
+      show: "जनाः ___ नमन्ति।"
+      answers: ["(विद्वांसं/विदुषे)"]
+      hints: [{hi: "कर्म का रूप पहले पाँच में से है।", en: "The object form is one of the first five."}]
+      skills: [stem.vas, case.2.s]
+  - kind: exercise
+    exercise:
+      id: C20-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: राम ने हाथ में धनुष लिया।", en: "Build the sentence: Rāma took the bow in his hand."}
+      options: ["धनुः", "अगृह्णात्", "रामः", "हस्ते"]
+      answers: ["रामः हस्ते धनुः अगृह्णात्"]
+      hints: [{hi: "कौन, कहाँ, क्या, और अंत में क्रिया।", en: "Who, where, what, and the verb last."}]
+      skills: [stem.is-us, tense.lan, "word:Danus.n"]
+  - kind: exercise
+    exercise:
+      id: C20-9
+      kind: fix
+      prompt: {hi: "विशेषण धोखा खा गया। सुधारिए: उसका तेज महान है।", en: "The adjective has been deceived. Repair: His brightness is great."}
+      show: "तस्य तेजः महान् अस्ति।"
+      answers: ["तस्य तेजः महत् [अस्ति]"]
+      hints: [{hi: "**तेजः** नपुंसक है। **महान्** का नपुंसक रूप क्या है?", en: "**तेजः** is neuter. What is the neuter of **महान्**?"}]
+      skills: [stem.as, agree.adj, "word:tejas.n"]
+  - kind: exercise
+    exercise:
+      id: C20-10
+      kind: fix
+      prompt: {hi: "शब्द दूसरे परिवार जैसा चल गया। सुधारिए: मैं मन से पढ़ता हूँ।", en: "The word has been declined like one of another family. Repair: I read with my whole mind."}
+      show: "अहं मनेन पठामि।"
+      answers: ["[अहं] (मनसा/चेतसा) पठामि"]
+      hints: [{hi: "मनस् का स् कहाँ गया?", en: "Where has the s of manas gone?"}]
+      skills: [stem.as, case.3.s, "word:manas.n"]
+  - kind: exercise
+    exercise:
+      id: C20-11
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "विद्वांसः तपसा यशः लभन्ते, न धनेन।"
+      answers: ["hi:विद्वान लोग तपस्या से यश पाते हैं, धन से नहीं", "hi:विद्वानों को तप से यश मिलता है, धन से नहीं", "en:The learned win fame by austerity, not by wealth", "en:Learned men gain fame through tapas, not through money"]
+      hints: [{hi: "पहला शब्द बहुवचन है। दो तृतीयाएँ आमने-सामने हैं।", en: "The first word is plural. Two instrumentals are set against each other."}]
+      skills: [stem.as, stem.vas, "word:tapas.n", "word:yaSas.n"]
+  - kind: exercise
+    exercise:
+      id: C20-12
+      kind: to_sanskrit
+      prompt: {hi: "मुनि की आँखों में तेज है।", en: "There is brightness in the sage's eyes."}
+      answers: ["मुनेः (चक्षुषोः/नेत्रयोः/नयनयोः) तेजः (अस्ति/वर्तते/विद्यते)"]
+      hints: [{hi: "आँखें दो हैं, इसलिए द्विवचन की सप्तमी।", en: "There are two eyes, so use the dual locative."}]
+      skills: [stem.is-us, case.7.d, "word:cakzus.n", "word:tejas.n"]
+  - kind: exercise
+    exercise:
+      id: C20-13
+      kind: to_sanskrit
+      prompt: {hi: "विदुषी की बात सुनो।", en: "Listen to the words of the learned woman."}
+      answers: ["विदुष्याः (वचः/वचनं/वचनानि/वचांसि/वाचं) शृणु", "विदुष्याः (वचः/वचनं) श्रूयताम्"]
+      hints: [{hi: "**विदुषी** **नदी** जैसा चलता है। \"बात\" के लिए इस पाठ का शब्द लीजिए।", en: "**विदुषी** runs like **नदी**. For \"words\" use the word from this lesson."}]
+      skills: [stem.vas, case.6.s, "word:vacas.n", tense.lot]
+  - kind: write
+    text:
+      hi: |
+        अपने मन के बारे में लिखिए। वह कब शीतल रहता है, कब नहीं? किसकी कौन-सी बात उसमें अब तक है? आपके जाने किसी विद्वान या विदुषी में क्या ख़ास है?
+      en: |
+        Write about your own mind. When is it cool and quiet, when is it not? Whose words are still in it? What is special about some learned man or woman you know?
+    exercise:
+      id: C20-14
+      kind: free_write
+      prompt: {hi: "छह वाक्य लिखिए। **मनः** कम से कम तीन अलग रूपों में आए, और **विद्वान्** या **विदुषी** एक बार।", en: "Write six sentences. Use **मनः** in at least three different forms, and **विद्वान्** or **विदुषी** once."}
+      skills: [stem.as, stem.vas]

@@ -1,0 +1,249 @@
+id: D06
+steps:
+  - kind: explain
+    text:
+      hi: |
+        पाठ C23 में आपने दो शब्द जोड़कर एक बनाया था: **राजपुत्रः**, **नीलकमलम्**। वहाँ पिछला शब्द मुख्य था। अब देखिए कि मुख्य कोई और भी हो सकता है।
+
+        | परिवार | मुख्य कौन? | उदाहरण |
+        |---|---|---|
+        | द्वन्द्व | दोनों | **रामलक्ष्मणौ** = राम और लक्ष्मण |
+        | अव्ययीभाव | पहला | **यथाशक्ति** = जितनी शक्ति हो उतना |
+        | बहुव्रीहि | कोई तीसरा | **पीताम्बरः** = जिसके वस्त्र पीले हैं, यानी विष्णु या कृष्ण |
+
+        ### द्वन्द्व: “और” के बिना और
+
+        - दो हों तो द्विवचन: **सुखदुःखे** (सुख और दुःख; **दुःखम्** = दुःख), **मातापितरौ** (माँ-बाप)।
+        - अधिक हों तो बहुवचन: **रामलक्ष्मणभरताः**।
+        - लिंग आखिरी शब्द का: **रामसीते**, पर **सीतारामौ**।
+        - शरीर के अंग मिलकर एक गिने जाते हैं, नपुंसक एकवचन: **हस्तपादम्** (हाथ-पैर)।
+
+        छोटा या अधिक आदरणीय शब्द पहले आता है। माँ-बाप के लिए अकेला **पितरौ** भी चलता है।
+      en: |
+        In lesson C23 you made one word out of two: **राजपुत्रः**, **नीलकमलम्**. There the last word was the main one. Now see that something else can be the main one.
+
+        | Family | Which leads? | Example |
+        |---|---|---|
+        | dvandva, “pair” | both | **रामलक्ष्मणौ** = Rāma and Lakṣmaṇa |
+        | avyayībhāva, adverb | the first | **यथाशक्ति** = as far as one's strength goes |
+        | bahuvrīhi, “whose” | someone else | **पीताम्बरः** = whose clothes are yellow: Viṣṇu or Kṛṣṇa |
+
+        ### Dvandva: “and” without “and”
+
+        - Two take the dual: **सुखदुःखे** (joy and sorrow; **दुःखम्** = sorrow), **मातापितरौ** (mother and father).
+        - More take the plural: **रामलक्ष्मणभरताः**.
+        - The gender is that of the last word: **रामसीते**, but **सीतारामौ**.
+        - Parts of the body count as one whole, neuter singular: **हस्तपादम्** (hands and feet).
+
+        The shorter or the more honoured word goes first. For parents, **पितरौ** alone will also do.
+  - kind: explain
+    text:
+      hi: |
+        ### अव्ययीभाव: जो कभी नहीं बदलता
+
+        **यथाशक्ति**, **प्रतिदिनम्** = हर दिन, **सादरम्**। ये अव्यय हैं: न लिंग, न वचन, न विभक्ति। ~~यथाशक्तिः~~ मत लिखिए।
+
+        ### बहुव्रीहि: “जिसका… वह”
+
+        | खोलकर | समास |
+        |---|---|
+        | **पीतम् अम्बरं यस्य सः** | **पीताम्बरः** |
+        | **विशाले नेत्रे यस्याः सा** | **विशालनेत्रा** |
+        | **कृतः निश्चयः येन सः** | **कृतनिश्चयः** |
+
+        - **पीतः** = पीला
+        - **अम्बरम्** = वस्त्र; आकाश
+        - **कृतनिश्चयः** = जिसने निश्चय कर लिया है
+
+        यह विशेषण है, इसलिए लिंग उसका लेता है जिसके बारे में कहा जा रहा है। **नेत्रम्** नपुंसक है, पर स्त्री **विशालनेत्रा** होगी।
+
+        **स-** भी ऐसा ही समास बनाता है: **सपरिवारः** = परिवार के साथ, **सपुत्रः** = पुत्र के साथ।
+      en: |
+        ### Avyayībhāva: the one that never changes
+
+        **यथाशक्ति**, **प्रतिदिनम्** = every day, **सादरम्**. These are indeclinable: no gender, no number, no case. Do not write ~~यथाशक्तिः~~.
+
+        ### Bahuvrīhi: “the one whose …”
+
+        | Opened out | Compound |
+        |---|---|
+        | **पीतम् अम्बरं यस्य सः** | **पीताम्बरः** |
+        | **विशाले नेत्रे यस्याः सा** | **विशालनेत्रा** |
+        | **कृतः निश्चयः येन सः** | **कृतनिश्चयः** |
+
+        - **पीतः** = yellow
+        - **अम्बरम्** = garment; sky
+        - **कृतनिश्चयः** = one whose mind is made up
+
+        It is an adjective, so it takes the gender of the person or thing described. **नेत्रम्** is neuter, but a woman is **विशालनेत्रा**.
+
+        **स-** makes the same kind of compound: **सपरिवारः** = with the family, **सपुत्रः** = with one's son.
+  - kind: explain
+    text:
+      hi: |
+        ### तीन छोटे औज़ार
+
+        | पहला अंश | अर्थ | उदाहरण |
+        |---|---|---|
+        | **अ-**, स्वर से पहले **अन्-** | नहीं | **अभयम्** = डर का न होना, **अनुचितम्** = जो उचित नहीं |
+        | **दुर्-** | कठिन, बुरा | **दुर्लभः** = कठिनाई से मिलने वाला |
+        | **सु-** | सहज, अच्छा | **सुलभः** = आसानी से मिलने वाला |
+
+        ### कर्म + करने वाला
+
+        **कुम्भं करोति** (घड़ा बनाता है) से **कुम्भकारः** = कुम्हार। **जलं ददाति** से **जलदः** = बादल। **कुम्भः** = घड़ा। यहाँ पिछला टुकड़ा अकेले शब्द की तरह नहीं चलता; वह इसी जोड़ में जीता है। इसे उपपद समास कहते हैं।
+      en: |
+        ### Three small tools
+
+        | First part | Sense | Example |
+        |---|---|---|
+        | **अ-**, before a vowel **अन्-** | not | **अभयम्** = freedom from fear, **अनुचितम्** = not proper |
+        | **दुर्-** | hard, bad | **दुर्लभः** = hard to find |
+        | **सु-** | easy, good | **सुलभः** = easy to find |
+
+        ### Object + doer
+
+        **कुम्भं करोति** (makes a pot) gives **कुम्भकारः** = potter. **जलं ददाति** gives **जलदः** = cloud. **कुम्भः** = pot. The second piece is not used as a word by itself; it lives only in this joint. The name for this is upapada compound.
+  - kind: read
+    text:
+      hi: |
+        रघुवंश का पहला श्लोक। कालिदास अपनी कविता के आरंभ में शिव और पार्वती को प्रणाम करते हैं और उनसे वही माँगते हैं जो हर लिखने वाले को चाहिए। (**सम्पृक्तः** = घुला-मिला, **प्रतिपत्तिः** = ठीक समझ, **पार्वती** = शिव की पत्नी, **परमेश्वरः** = शिव)
+
+        तीन जोड़े हैं: **वागर्थौ** (शब्द और अर्थ), **पितरौ**, **पार्वतीपरमेश्वरौ**। तीनों द्विवचन में हैं, और उपमा इसी पर टिकी है।
+      en: |
+        The first verse of the Raghuvaṃśa. At the start of his poem Kālidāsa bows to Śiva and Pārvatī, and asks them for what every writer needs. (**सम्पृक्तः** = joined, blended; **प्रतिपत्तिः** = right understanding; **पार्वती** = Śiva's wife; **परमेश्वरः** = Śiva)
+
+        There are three pairs: **वागर्थौ** (word and meaning), **पितरौ**, **पार्वतीपरमेश्वरौ**. All three stand in the dual, and the comparison rests on that.
+    example:
+      text: "वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये। जगतः पितरौ वन्दे पार्वतीपरमेश्वरौ॥"
+      meaning: {hi: "शब्द और अर्थ की तरह सदा जुड़े हुए, जगत् के माता-पिता पार्वती और शिव को मैं शब्द और अर्थ की सही समझ के लिए प्रणाम करता हूँ।", en: "For a right understanding of word and meaning I bow to the parents of the world, Pārvatī and Śiva, who are joined as word and meaning are."}
+      source: {id: raghuvamsha, where: "1.1"}
+  - kind: exercise
+    exercise:
+      id: D06-1
+      kind: match
+      prompt: {hi: "समास को अर्थ से जोड़िए।", en: "Match each compound with its meaning."}
+      options: ["**यथाशक्ति**|जितनी शक्ति हो · as far as one can", "**प्रतिदिनम्**|हर दिन · every day", "**सपरिवारः**|परिवार के साथ · with the family", "**कुम्भकारः**|घड़े बनाने वाला · potter", "**दुर्लभः**|मुश्किल से मिलने वाला · hard to find"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "पहले अंश से शुरू कीजिए: यथा, प्रति, स, कुम्भ, दुर्।", en: "Start from the first part of each: yathā, prati, sa, kumbha, dur."}]
+      skills: [compound.avyayibhava, compound.upapada, "word:kumBakAra.n"]
+  - kind: exercise
+    exercise:
+      id: D06-2
+      kind: choose
+      prompt: {hi: "“राम और लक्ष्मण वन को जाते हैं” कौन-सा है?", en: "Which one says “Rāma and Lakṣmaṇa go to the forest”?"}
+      options: ["**रामलक्ष्मणः वनं गच्छति**", "**रामलक्ष्मणाः वनं गच्छन्ति**", "**रामलक्ष्मणौ वनं गच्छतः**"]
+      answers: ["2"]
+      hints: [{hi: "कितने लोग जा रहे हैं? समास और क्रिया दोनों वही गिनती दिखाएँगे।", en: "How many are going? Both the compound and the verb must show that number."}]
+      skills: [compound.dvandva, agree.verb]
+  - kind: exercise
+    exercise:
+      id: D06-3
+      kind: type_form
+      prompt: {hi: "एक समास बनाइए।", en: "Make one compound."}
+      show: "सूर्यः च चन्द्रः च"
+      answers: ["(सूर्यचन्द्रौ/चन्द्रसूर्यौ/सूर्याचन्द्रमसौ)"]
+      hints: [{hi: "पहला शब्द बिना विभक्ति के, और दूसरे में “दो” का रूप।", en: "The first word loses its ending; the second shows “two”."}]
+      explain: {hi: "**सूर्याचन्द्रमसौ** = सूर्य और चंद्र, देवता के रूप में; ग्रंथों में यह भी मिलता है।", en: "**सूर्याचन्द्रमसौ** = Sun and Moon as gods; you will meet this in the books too."}
+      skills: [compound.dvandva]
+  - kind: exercise
+    exercise:
+      id: D06-4
+      kind: choose
+      prompt: {hi: "किस शब्द से पता चलता है कि किसी स्त्री की आँखें बड़ी हैं?", en: "Which word tells you that a woman has large eyes?"}
+      options: ["**विशालनेत्रा**", "**विशालनेत्रे**", "**विशालनेत्रम्**"]
+      answers: ["0"]
+      hints: [{hi: "जो शब्द आँखों का नहीं, स्त्री का विशेषण है, वह स्त्रीलिंग में होगा।", en: "The word that describes the woman and not the eyes will be feminine."}]
+      explain: {hi: "**विशालनेत्रे** “दो बड़ी आँखें” भी हो सकता है: वहाँ आँखें मुख्य हैं।", en: "**विशालनेत्रे** can mean “two large eyes”: there the eyes are the main thing."}
+      skills: [compound.bahuvrihi]
+  - kind: exercise
+    exercise:
+      id: D06-5
+      kind: type_form
+      prompt: {hi: "एक समास से कहिए, जो **जनकः** का विशेषण बने।", en: "Say it in one compound that describes **जनकः**."}
+      show: "पुत्रेण सह"
+      answers: ["(सपुत्रः/सहपुत्रः/सपुत्रकः)"]
+      hints: [{hi: "**सपरिवारः** जैसा।", en: "Like **सपरिवारः**."}]
+      skills: [compound.bahuvrihi]
+  - kind: exercise
+    exercise:
+      id: D06-6
+      kind: fill
+      prompt: {hi: "मैं हर दिन थोड़ा लिखता/लिखती हूँ।", en: "Every day I write a little."}
+      show: "अहं ___ किञ्चित् लिखामि।"
+      answers: ["(प्रतिदिनं/दिने_दिने/अनुदिनं)"]
+      hints: [{hi: "**प्रति** और दिन का समास, जो कभी नहीं बदलता।", en: "A compound of **प्रति** and the word for day; it never changes."}]
+      skills: [compound.avyayibhava, "word:pratidinam.ind"]
+  - kind: exercise
+    exercise:
+      id: D06-7
+      kind: fix
+      prompt: {hi: "एक शब्द में विभक्ति लगा दी गई है जहाँ नहीं लगती। सुधारिए: वह शक्ति भर दूसरों की सेवा करती है।", en: "One word has been given an ending that it cannot take. Repair: She serves others as far as she can."}
+      show: "सा यथाशक्तिः अन्यान् सेवते।"
+      answers: ["सा यथाशक्ति अन्यान् सेवते"]
+      hints: [{hi: "अव्ययीभाव समास अव्यय होता है।", en: "An avyayībhāva is indeclinable."}]
+      skills: [compound.avyayibhava, "word:yaTASakti.ind"]
+  - kind: exercise
+    exercise:
+      id: D06-8
+      kind: fix
+      prompt: {hi: "गिनती गड़बड़ है। सुधारिए: राम और सीता वन में रहते हैं।", en: "The number is off. Repair: Rāma and Sītā live in the forest."}
+      show: "सीतारामाः वने वसन्ति।"
+      answers: ["(सीतारामौ/रामसीते) वने वसतः"]
+      hints: [{hi: "दो लोग हैं। समास का अंत और क्रिया, दोनों बदलेंगे।", en: "There are two people. Both the end of the compound and the verb must change."}]
+      skills: [compound.dvandva, agree.verb]
+  - kind: exercise
+    exercise:
+      id: D06-9
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह (पुरुष) कल परिवार के साथ गाँव से आया।", en: "Build the sentence: Yesterday he came from the village with his family."}
+      options: ["ग्रामात्", "सपरिवारः", "आगच्छत्", "सः", "ह्यः"]
+      answers: ["सः ह्यः सपरिवारः ग्रामात् आगच्छत्"]
+      hints: [{hi: "**सपरिवारः** विशेषण है: कर्ता पुल्लिंग है, इसलिए वह भी।", en: "**सपरिवारः** is an adjective; it is masculine because the doer is."}]
+      skills: [compound.bahuvrihi, "word:saparivAra.adj", tense.lan]
+  - kind: exercise
+    exercise:
+      id: D06-10
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "कुम्भकारस्य कन्या कृतनिश्चया आसीत्। सा प्रतिदिनं रात्रौ अपि अपठत्।"
+      answers: ["hi:कुम्हार की बेटी ने निश्चय कर लिया था। वह हर दिन रात में भी पढ़ती थी।", "hi:कुम्हार की बेटी पक्के इरादे वाली थी। वह रोज़ रात को भी पढ़ती थी।", "en:The potter's daughter had made up her mind. Every day she studied even at night.", "en:The potter's daughter was resolved. She read every day, at night too."]
+      hints: [{hi: "**कृतनिश्चया** को खोलिए: **कृतः निश्चयः यया सा**।", en: "Open out **कृतनिश्चया**: **कृतः निश्चयः यया सा**."}]
+      skills: [compound.bahuvrihi, compound.upapada]
+  - kind: exercise
+    exercise:
+      id: D06-11
+      kind: to_sanskrit
+      prompt: {hi: "मेरे माता-पिता गाँव में रहते हैं।", en: "My parents live in the village."}
+      answers: ["मम (मातापितरौ/पितरौ) ग्रामे (वसतः/निवसतः)", "मम (माता पिता/पिता माता) च ग्रामे (वसतः/निवसतः)"]
+      hints: [{hi: "द्वन्द्व समास, द्विवचन। क्रिया भी द्विवचन।", en: "A pair compound in the dual, and a dual verb."}]
+      skills: [compound.dvandva, agree.verb]
+  - kind: exercise
+    exercise:
+      id: D06-12
+      kind: to_sanskrit
+      prompt: {hi: "अभय के बिना सत्य दुर्लभ है।", en: "Without freedom from fear, truth is hard to find."}
+      answers: ["(अभयं/अभयेन/अभयात्)_विना सत्यं दुर्लभम् [अस्ति]"]
+      hints: [{hi: "**विना** अपने शब्द के बाद। **सत्यम्** नपुंसक है, तो विशेषण भी।", en: "**विना** follows its word. **सत्यम्** is neuter, and so is its adjective."}]
+      skills: [govern.words, "word:aBaya.n", "word:durlaBa.adj"]
+  - kind: write
+    text:
+      hi: |
+        अपने घर के लोगों का चित्र लिखिए, ऐसा कि बीस बरस बाद पढ़कर वे सामने आ खड़े हों। चारों परिवारों से कम-से-कम एक-एक समास लीजिए: एक जोड़ी, एक “हर दिन” जैसा अव्यय, एक “जिसका… वह”, और एक अ-, सु- या दुर्- वाला।
+
+        फिर जाँचिए:
+        - जोड़ी द्विवचन में है, और उसकी क्रिया भी?
+        - “जिसका… वह” वाला शब्द व्यक्ति के लिंग में है?
+        - हर नया समास खोलकर देखिए: अर्थ वही निकला जो आप चाहते थे?
+      en: |
+        Describe the people of your home, so that someone reading in twenty years will see them standing there. Use at least one compound from each family: a pair, an adverb like “every day”, a “whose …” word, and one with a-, su- or dur-.
+
+        Then check:
+        - Is the pair in the dual, and its verb too?
+        - Does the “whose” word have the gender of the person?
+        - Open out each new compound: does it say what you meant?
+    exercise:
+      id: D06-13
+      kind: free_write
+      prompt: {hi: "घर के लोगों का चित्र, आठ-दस वाक्यों में।", en: "A picture of the people of your home, in eight to ten sentences."}
+      skills: [compound.dvandva, compound.avyayibhava, compound.bahuvrihi]

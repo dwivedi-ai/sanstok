@@ -1,0 +1,576 @@
+# Rule cards: passive, words made from verbs, and how to use them.
+# Source: docs/research_notes/How to write correct Sanskrit/05 sections 1 to 5, 04 section 5, 06 sections 2 and 7.
+- id: voice.passive
+  level: 2
+  title:
+    hi: 'किया जाता है: कर्मणि'
+    en: 'Is done: the passive'
+  sutra: सार्वधातुके यक्
+  say:
+    hi: '“राम फल खाता है” को “राम से फल खाया जाता है” कहें, तो फल प्रथमा में, राम तृतीया में आता है, और क्रिया फल
+      से मिलती है: रामेण फलं खाद्यते। क्रिया में -य- और -ते लगते हैं।'
+    en: 'Turn “Rama eats a fruit” into “a fruit is eaten by Rama”: the fruit takes the nominative, Rama the instrumental,
+      and the verb agrees with the fruit: rāmeṇa phalaṃ khādyate. The verb has -ya- and -te.'
+  detail:
+    hi: 'कर्म दो या बहुत हों तो क्रिया भी द्विवचन या बहुवचन में: रामेण फलानि खाद्यन्ते।'
+    en: 'If the things are two or many, the verb is dual or plural: rāmeṇa phalāni khādyante.'
+  examples:
+    - sa: देवदत्तेन ग्रामो गम्यते
+      hi: देवदत्त से गाँव जाया जाता है।
+      en: The village is gone to by Devadatta.
+      source: kashika 3.4.69
+    - sa: रामेण फलानि खाद्यन्ते
+      hi: राम से फल खाए जाते हैं।
+      en: Fruits are eaten by Rama.
+      composed: true
+  wrong:
+    - sa: रामः फलं खाद्यते
+      hi: राम से फल खाया जाता है (ग़लत)
+      en: a fruit is eaten by Rama (wrong)
+      composed: true
+  sources: [sutrapatha 3.1.67, sutrapatha 1.3.13, kashika 3.4.69, whitney §768]
+  see: ["2.3.1", "2.3.18", voice.impersonal, verb.pada, hindi.ne, voice.passive-stem]
+  covers: ["3.1.67", "6.4.62"]
+
+- id: voice.passive-stem
+  level: 4
+  title:
+    hi: कर्मणि में धातु कैसे बदलती है
+    en: How the root changes in the passive
+  say:
+    hi: '-य- के आगे कई धातुएँ हल्की हो जाती हैं: वच् से उच्यते (कहा जाता है), कृ से क्रियते (किया जाता है), दा से
+      दीयते (दिया जाता है), श्रु से श्रूयते (सुना जाता है)। रूप-तालिका से देखकर लिखिए।'
+    en: 'Before -ya- many roots become lighter: vac gives ucyate, is said; kṛ gives kriyate, is done; dā gives dīyate,
+      is given; śru gives śrūyate, is heard. Take them from the form table.'
+  examples:
+    - sa: क्रियते
+      hi: किया जाता है
+      en: is done
+      composed: true
+    - sa: उच्यते
+      hi: कहा जाता है
+      en: is said
+      composed: true
+  sources: [sutrapatha 6.1.15, sutrapatha 6.4.66, sutrapatha 7.4.25, sutrapatha 7.4.28, sutrapatha 7.4.29, sutrapatha
+      6.4.24, sutrapatha 6.4.51, whitney §770]
+  see: [voice.passive]
+  covers: ["6.4.24", "6.4.43", "6.4.44", "6.4.51", "6.4.66", "7.4.22", "7.4.25", "7.4.28", "7.4.29"]
+
+- id: "3.1.66"
+  level: 5
+  title:
+    hi: 'लुङ् में “किया गया”: अकारि'
+    en: '“Was done” in the aorist: akāri'
+  sutra: चिण् भावकर्मणोः
+  say:
+    hi: 'लुङ् में एकवचन का कर्मणि रूप -इ पर ख़त्म होता है: अकारि (किया गया), अवाचि (कहा गया)।'
+    en: 'In the aorist the singular passive ends in -i: akāri, was done; avāci, was said.'
+  examples:
+    - sa: अकारि
+      hi: किया गया
+      en: was done
+      source: whitney §844
+  sources: [sutrapatha 3.1.66, sutrapatha 7.3.33, sutrapatha 7.3.35, whitney §844, whitney §845]
+  see: [tense.lun, voice.passive]
+  covers: ["7.3.33", "7.3.35"]
+
+- id: "3.1.87"
+  level: 4
+  title:
+    hi: 'चावल पक रहा है: कर्म ही करने वाला'
+    en: 'The rice is cooking: the object acts as doer'
+  sutra: कर्मवत् कर्मणा तुल्यक्रियः
+  say:
+    hi: '“चावल पक रहा है”, “लकड़ी टूट रही है” जैसे वाक्य में चीज़ ख़ुद ही करने वाली लगती है। क्रिया का रूप कर्मणि
+      वाला ही रहता है: पच्यत ओदनः।'
+    en: 'In “the rice is cooking” or “the wood is splitting” the thing seems to act by itself. The verb keeps its
+      passive form: pacyata odanaḥ.'
+  examples:
+    - sa: पच्यत ओदनः स्वयम् एव
+      hi: चावल अपने आप पक रहा है।
+      en: The rice is cooking by itself.
+      source: kashika 3.1.67
+  sources: [sutrapatha 3.1.87, kaumudi 3.1.87, kashika 3.1.67]
+  see: [voice.passive]
+
+- id: voice.impersonal
+  level: 3
+  title:
+    hi: 'मुझसे सोया जाता है: भावे'
+    en: '“There is sleeping by me”: the impersonal'
+  sutra: लः कर्मणि च भावे चाकर्मकेभ्यः
+  say:
+    hi: 'जिन क्रियाओं का कर्म नहीं होता (सोना, बैठना, होना), उनसे भी “-या जाता है” बनता है। करने वाला तृतीया में
+      रहता है और क्रिया हमेशा एकवचन की “वह” वाली: मया सुप्यते।'
+    en: 'Verbs without an object, such as sleep, sit, be, also have this form. The doer takes the instrumental and
+      the verb is always the singular he-form: mayā supyate.'
+  detail:
+    hi: 'इसी ढंग से आदर की आज्ञा बनती है: आस्यताम् (बैठिए)।'
+    en: 'Polite requests are made this way: āsyatām, please sit.'
+  examples:
+    - sa: आस्यते देवदत्तेन
+      hi: देवदत्त से बैठा जाता है।
+      en: There is sitting by Devadatta.
+      source: kashika 3.4.69
+    - sa: अस्माभिर् आस्यते
+      hi: हमसे बैठा जाता है।
+      en: There is sitting by us.
+      source: kaumudi 3.1.67
+  wrong:
+    - sa: अस्माभिः आस्यन्ते
+      hi: हमसे बैठा जाता है (ग़लत)
+      en: there is sitting by us (wrong)
+      composed: true
+  sources: [sutrapatha 3.4.69, kashika 3.4.69, kaumudi 3.1.67, speijer §7]
+  see: [voice.passive, verb.polite]
+  covers: ["3.4.69"]
+
+- id: voice.ta
+  level: 2
+  title:
+    hi: '-त: किया हुआ, गया हुआ'
+    en: '-ta: done, gone'
+  sutra: निष्ठा
+  say:
+    hi: 'धातु में -त जोड़ने से “किया हुआ” वाला शब्द बनता है: कृ से कृत, गम् से गत। अर्थ बीते समय का होता है। “राम
+      ने फल खाया” को ऐसे लिखते हैं: रामेण फलं खादितम्।'
+    en: 'Add -ta to a root to get “done, gone”: kṛ gives kṛta, gam gives gata. It speaks of the past. “Rama ate
+      a fruit” becomes rāmeṇa phalaṃ khāditam, a fruit was eaten by Rama.'
+  detail:
+    hi: 'जाने की और बिना कर्म वाली क्रियाओं में करने वाला प्रथमा में आ सकता है: देवदत्तः ग्रामं गतः। कुछ धातुओं
+      में -त की जगह -न आता है: भिन्न (टूटा), पूर्ण (भरा)।'
+    en: 'With verbs of going and verbs without an object, the doer may take the nominative: devadattaḥ grāmaṃ gataḥ.
+      Some roots have -na instead of -ta: bhinna, broken; pūrṇa, full.'
+  examples:
+    - sa: रामेण फलं खादितम्
+      hi: राम ने फल खाया।
+      en: Rama ate a fruit.
+      composed: true
+    - sa: कृतः कटो भवता
+      hi: आपने चटाई बनाई।
+      en: You made the mat.
+      source: kashika 3.4.70
+  wrong:
+    - sa: रामः फलं खादितः
+      hi: राम ने फल खाया (ग़लत)
+      en: Rama ate a fruit (wrong)
+      composed: true
+  sources: [sutrapatha 1.1.26, sutrapatha 3.2.102, kashika 3.4.70, whitney §952]
+  see: [hindi.ne, agree.participle, voice.tavat, "3.4.72", "3.4.70", "8.2.42"]
+  covers: ["3.2.102", "1.1.26"]
+
+- id: "3.4.70"
+  level: 3
+  title:
+    hi: -त और -तव्य कर्म को बताते हैं
+    en: -ta and -tavya speak of the object
+  sutra: तयोरेव कृत्यक्तखलर्थाः
+  say:
+    hi: '-त (किया हुआ) और -तव्य (करने योग्य) वाले शब्द उस चीज़ से मिलते हैं जिस पर काम हुआ, करने वाले से नहीं: कृतः
+      कटः, कृता माला, कृतं कार्यम्। कर्म न हो तो नपुंसक एकवचन: आसितम् भवता।'
+    en: 'Words in -ta, done, and -tavya, to be done, agree with the thing acted on, not with the doer: kṛtaḥ kaṭaḥ,
+      kṛtā mālā, kṛtaṃ kāryam. If there is no object, use the neuter singular: āsitam bhavatā, you sat.'
+  examples:
+    - sa: कृतः कटो भवता
+      hi: आपने चटाई बनाई।
+      en: You made the mat.
+      source: kashika 3.4.70
+  sources: [kashika 3.4.70, kashika 3.4.67]
+  see: [voice.ta, voice.gerundive, agree.participle]
+  covers: ["3.4.67"]
+
+- id: "3.4.72"
+  level: 3
+  title:
+    hi: 'वह गाँव गया: गतः का कर्ता प्रथमा में'
+    en: 'He went to the village: gataḥ with a nominative doer'
+  sutra: गत्यर्थाकर्मकश्लिषशीङ्स्थाऽऽसवसजनरुहजीर्यतिभ्यश्च
+  say:
+    hi: 'जाने की क्रियाओं और बिना कर्म वाली क्रियाओं में -त करने वाले को भी बता सकता है: गतो देवदत्तो ग्रामम् (देवदत्त
+      गाँव गया)। तीनों ढंग ठीक हैं: देवदत्तः ग्रामं गतः, देवदत्तेन ग्रामः गतः, देवदत्तेन गतम्।'
+    en: 'With verbs of going and verbs without an object, -ta may speak of the doer: gato devadatto grāmam, Devadatta
+      went to the village. Three ways are right: devadattaḥ grāmaṃ gataḥ, devadattena grāmaḥ gataḥ, devadattena
+      gatam.'
+  detail:
+    hi: शी (लेटना), स्था (ठहरना), आस् (बैठना), वस् (रहना), जन् (पैदा होना), रुह् (चढ़ना) में भी यही छूट है।
+    en: The same freedom applies to śī, lie, sthā, stand, ās, sit, vas, dwell, jan, be born, and ruh, climb.
+  examples:
+    - sa: गतो देवदत्तो ग्रामम्
+      hi: देवदत्त गाँव गया।
+      en: Devadatta went to the village.
+      source: kashika 3.4.72
+    - sa: गतं देवदत्तेन
+      hi: देवदत्त गया।
+      en: Devadatta went.
+      source: kashika 3.4.72
+  sources: [kashika 3.4.72, kashika 3.4.71, kashika 3.4.76]
+  see: [voice.ta, case.goal, hindi.ne]
+  covers: ["3.4.71", "3.4.76"]
+
+- id: voice.tavat
+  level: 2
+  title:
+    hi: '-तवत्: उसने किया'
+    en: '-tavat: he did'
+  say:
+    hi: '-त के आगे -वत् जोड़ें तो करने वाला प्रथमा में रहता है: रामः फलं खादितवान् (राम ने फल खाया)। शब्द करने वाले
+      से मिलता है: स्त्री के लिए खादितवती, बहुत लोगों के लिए खादितवन्तः।'
+    en: 'Add -vat to -ta and the doer stays in the nominative: rāmaḥ phalaṃ khāditavān, Rama ate a fruit. The word
+      agrees with the doer: khāditavatī for a woman, khāditavantaḥ for several people.'
+  detail:
+    hi: इससे “किया गया” कभी नहीं बनता। “मैं” और “तुम” के साथ अहम्, त्वम् लिखिए, या अस्मि, असि जोड़िए।
+    en: It is never passive. With I and you, write aham, tvam, or add asmi, asi.
+  examples:
+    - sa: सीता फलं खादितवती
+      hi: सीता ने फल खाया।
+      en: Sita ate a fruit.
+      composed: true
+  wrong:
+    - sa: सीतया फलं खादितवती
+      hi: सीता ने फल खाया (ग़लत)
+      en: Sita ate a fruit (wrong)
+      composed: true
+  sources: [sutrapatha 1.1.26, whitney §959, whitney §960, speijer §360, kashika 2.3.69, speijer §11]
+  see: [hindi.ne, voice.ta, tense.past-choice]
+
+- id: voice.present-participle
+  level: 3
+  title:
+    hi: 'करते हुए: -अत्, -मान'
+    en: 'While doing: -at, -māna'
+  sutra: लटः शतृशानचावप्रथमासमानाधिकरणे
+  say:
+    hi: “हँसते हुए बालक को देखो” में “हँसते हुए” विशेषण है। संस्कृत में हसन्तं बालकं पश्य। परस्मैपद धातु में -अत्
+      (गच्छत्), आत्मनेपद में -मान या -आन (लभमान)। रूप नाम जैसा होता है।
+    en: 'In “look at the laughing boy”, laughing is an adjective: hasantaṃ bālakaṃ paśya. Parasmaipada roots take
+      -at (gacchat), ātmanepada roots -māna or -āna (labhamāna). It copies its noun.'
+  detail:
+    hi: यह साथ-साथ होने वाले काम के लिए है। पहले हुए काम के लिए -त्वा लिखिए। “जा रहा है” के लिए अकेला यह शब्द नहीं,
+      लट् लिखिए।
+    en: Use it for things that happen at the same time. For something done before, use -tvā. For “is going” do not
+      use this word alone; use the present.
+  examples:
+    - sa: पचन्तं देवदत्तं पश्य
+      hi: पकाते हुए देवदत्त को देखो।
+      en: Look at Devadatta cooking.
+      source: kashika 3.2.124
+  sources: [kashika 3.2.124, kashika 3.2.126, sutrapatha 7.2.82, sutrapatha 7.2.83, apte §142]
+  see: [hindi.raha-hai, voice.absolutive, agree.participle]
+  covers: ["3.2.124", "3.2.125", "3.2.126", "7.2.82", "7.2.83"]
+
+- id: "3.3.14"
+  level: 5
+  title:
+    hi: 'करने वाला (आगे): करिष्यत्'
+    en: 'About to do: kariṣyat'
+  sutra: लृटः सद् वा
+  say:
+    hi: 'भविष्य के ढाँचे से भी ऐसा शब्द बनता है: करिष्यत् (जो करने वाला है)। करिष्यन्तं देवदत्तं पश्य।'
+    en: 'The same kind of word is made from the future: kariṣyat, about to do. kariṣyantaṃ devadattaṃ paśya, look
+      at Devadatta, who is about to do it.'
+  examples:
+    - sa: करिष्यन्तं देवदत्तं पश्य
+      hi: करने जा रहे देवदत्त को देखो।
+      en: Look at Devadatta, who is about to act.
+      source: kashika 3.3.14
+  sources: [kashika 3.3.14, apte §148, speijer §362]
+  see: [voice.present-participle, tense.lrt]
+
+- id: "3.2.107"
+  level: 5
+  title:
+    hi: 'विद्वान्: पुराने ढंग के कुछ शब्द'
+    en: 'vidvān: a few old forms'
+  sutra: क्वसुश्च
+  say:
+    hi: विद्वान् (जानने वाला, विद्वान) जैसे कुछ शब्द लिट् के ढंग से बने हैं। नए शब्द इस ढंग से मत बनाइए; जो चलते
+      हैं, उन्हें शब्दकोश से लीजिए।
+    en: A few words such as vidvān, learned, are built on the perfect. Do not form new ones; take the current ones
+      from the dictionary.
+  examples:
+    - sa: विद्वान्
+      hi: विद्वान
+      en: learned
+      composed: true
+  sources: [sutrapatha 3.2.107, sutrapatha 3.2.108, sutrapatha 7.1.36, speijer §359, apte §149]
+  see: [tense.lit]
+  covers: ["3.2.105", "3.2.106", "3.2.108", "3.2.109", "7.1.36"]
+
+- id: voice.gerundive
+  level: 3
+  title:
+    hi: 'करना चाहिए, करने योग्य: -तव्य, -अनीय, -य'
+    en: 'Must be done, worth doing: -tavya, -anīya, -ya'
+  sutra: तव्यत्तव्यानीयरः
+  say:
+    hi: '“यह काम करना है, करना चाहिए” के लिए -तव्य, -अनीय या -य: कर्तव्यम्, करणीयम्, कार्यम्। जिस पर काम हो उससे
+      लिंग मिलता है; जिसे करना है वह तृतीया में आता है।'
+    en: 'For “must be done, should be done” use -tavya, -anīya or -ya: kartavyam, karaṇīyam, kāryam. It agrees with
+      the thing; the person who must act takes the instrumental.'
+  detail:
+    hi: 'कर्म न हो तो नपुंसक एकवचन: भवता गन्तव्यम् (आपको जाना है)। करने वाला षष्ठी में भी आ सकता है।'
+    en: 'If there is no object, use the neuter singular: bhavatā gantavyam, you must go. The doer may also stand
+      in the genitive.'
+  examples:
+    - sa: मया पुस्तकं पठितव्यम्
+      hi: मुझे पुस्तक पढ़नी है।
+      en: I must read the book.
+      composed: true
+  wrong:
+    - sa: अहं पुस्तकं पठितव्यम्
+      hi: मुझे पुस्तक पढ़नी है (ग़लत)
+      en: I must read the book (wrong)
+      composed: true
+  sources: [kashika 3.1.96, kashika 3.4.70, kashika 2.3.71, apte §155, speijer §357]
+  see: [hindi.chahiye, "2.3.71", "3.4.70", tense.vidhilin, "3.1.97"]
+  covers: ["3.1.96", "3.4.68"]
+
+- id: "3.1.97"
+  level: 5
+  title:
+    hi: 'गेय, कार्य, शिष्य: -य कैसे लगता है'
+    en: 'geya, kārya, śiṣya: how -ya is added'
+  sutra: अचो यत्
+  say:
+    hi: '-य वाले शब्दों में धातु का स्वर बदल जाता है: गै से गेय (गाने योग्य), कृ से कार्य (करने योग्य), शास् से
+      शिष्य (सिखाने योग्य, शिष्य)।'
+    en: 'In words with -ya the root vowel changes: gai, sing, gives geya; kṛ, do, gives kārya; śās, teach, gives
+      śiṣya.'
+  examples:
+    - sa: गेयम्
+      hi: गाने योग्य
+      en: to be sung
+      source: kashika 3.1.97
+  sources: [kashika 3.1.97, kashika 3.1.98, kashika 3.1.109, kashika 3.1.110, kashika 3.1.120, kashika 3.1.124,
+    sutrapatha 7.3.52]
+  see: [voice.gerundive]
+  covers: ["3.1.98", "3.1.99", "3.1.100", "3.1.109", "3.1.110", "3.1.120", "3.1.124", "3.1.125", "7.3.65", "7.3.67",
+    "7.3.69", "3.1.101", "3.1.102", "3.1.103", "3.1.104", "3.1.105", "3.1.106", "3.1.107", "3.1.108", "3.1.111",
+    "3.1.112", "3.1.113", "3.1.114", "3.1.115", "3.1.116", "3.1.117", "3.1.118", "3.1.119", "6.1.81", "6.1.82",
+    "7.3.66", "7.1.66", "6.4.65"]
+
+- id: voice.absolutive
+  level: 2
+  title:
+    hi: 'खाकर जाता है: -त्वा'
+    en: 'Having eaten, he goes: -tvā'
+  sutra: समानकर्तृकयोः पूर्वकाले
+  say:
+    hi: 'एक ही आदमी एक काम करके दूसरा करे, तो पहले काम में -त्वा लगता है: भुक्त्वा गच्छति (खाकर जाता है)। हिन्दी
+      का “-कर” यही है। यह शब्द कभी नहीं बदलता।'
+    en: 'When one person does one thing and then another, the first takes -tvā: bhuktvā gacchati, having eaten,
+      he goes. The word never changes its form.'
+  detail:
+    hi: 'उपसर्ग हो तो -त्वा की जगह -य: आगत्य (आकर), प्रणम्य (प्रणाम करके)। दोनों काम एक ही आदमी के हों, यह ज़रूरी
+      है।'
+    en: 'With a prefix use -ya instead of -tvā: āgatya, having come; praṇamya, having bowed. Both actions must be
+      done by the same person.'
+  examples:
+    - sa: भुक्त्वा व्रजति
+      hi: खाकर जाता है।
+      en: Having eaten, he goes.
+      source: kashika 3.4.21
+    - sa: स्नात्वा पीत्वा भुक्त्वा दत्त्वा व्रजति
+      hi: नहाकर, पीकर, खाकर, दान देकर जाता है।
+      en: Having bathed, drunk, eaten and given, he goes.
+      source: kashika 3.4.21
+  wrong:
+    - sa: आगत्वा वदति
+      hi: आकर बोलता है (ग़लत)
+      en: having come, he speaks (wrong)
+      composed: true
+  sources: [kashika 3.4.21, whitney §989, apte §158]
+  see: ["7.1.37", voice.absolute, clause.time, "2.3.69"]
+  covers: ["3.4.21", "3.4.22", "3.4.19", "3.4.24", "3.4.26", "3.4.27", "3.4.36", "3.4.46"]
+
+- id: "7.1.37"
+  level: 2
+  title:
+    hi: उपसर्ग हो तो -त्वा नहीं, -य
+    en: 'With a prefix: -ya, not -tvā'
+  sutra: समासेऽनञ्पूर्वे क्त्वो ल्यप्
+  say:
+    hi: 'गम् से गत्वा (जाकर), पर आ-गम् से आगत्य या आगम्य (आकर)। छोटे स्वर वाली धातु में -त्य आता है: विजित्य (जीतकर)।
+      अ- (न करके) के साथ -त्वा ही रहता है: अकृत्वा।'
+    en: 'gam gives gatvā, having gone, but ā-gam gives āgatya or āgamya, having come. After a short vowel use -tya:
+      vijitya, having won. After a-, not, -tvā stays: akṛtvā.'
+  examples:
+    - sa: प्रकृत्य
+      hi: शुरू करके
+      en: having begun
+      source: kashika 7.1.37
+    - sa: विजित्य
+      hi: जीतकर
+      en: having won
+      source: sutrapatha 6.1.71
+  wrong:
+    - sa: आगत्वा
+      hi: आकर (ग़लत)
+      en: having come (wrong)
+      composed: true
+  sources: [kashika 7.1.37, sutrapatha 6.1.71, sutrapatha 6.4.38, sutrapatha 6.4.56, whitney §990]
+  see: [voice.absolutive, verb.prefix]
+  covers: ["6.1.71", "6.4.38", "6.4.56", "6.4.69", "7.4.43", "7.1.38", "6.4.59"]
+
+- id: "3.4.18"
+  level: 3
+  title:
+    hi: 'अलम्: मत करो, बस करो'
+    en: 'alam: do not, enough'
+  sutra: अलङ्खल्वोः प्रतिषेधयोः प्राचां क्त्वा
+  say:
+    hi: 'अलम् या खलु के साथ -त्वा वाला शब्द आए, तो अर्थ है “मत करो”: अलं कृत्वा। तृतीया के साथ भी यही: अलं रोदनेन
+      (रोना बन्द करो)।'
+    en: 'alam or khalu with a -tvā word means “do not”: alaṃ kṛtvā. With the instrumental it means the same: alaṃ
+      rodanena, stop crying.'
+  examples:
+    - sa: अलं रोदनेन
+      hi: रोना बन्द करो।
+      en: Enough of weeping.
+      source: kashika 3.4.18
+  sources: [kashika 3.4.18, speijer §353, speijer §379]
+  see: [neg.ma, "2.3.16"]
+
+- id: voice.infinitive
+  level: 2
+  title:
+    hi: 'पढ़ने जाता है: -तुम्'
+    en: 'Goes to read: -tum'
+  sutra: तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्
+  say:
+    hi: '“पढ़ने के लिए जाता है”, “पढ़ना चाहता है” में -तुम् वाला शब्द आता है: पठितुं गच्छति, पठितुम् इच्छति। यह
+      शब्द नहीं बदलता। दोनों काम एक ही आदमी के होने चाहिए।'
+    en: '“Goes to read” and “wants to read” use the -tum form: paṭhituṃ gacchati, paṭhitum icchati. It never changes.
+      Both actions must belong to the same person.'
+  detail:
+    hi: 'इसे हर जगह मत लगाइए। “पढ़ना भला है” में -तुम् नहीं, नाम आता है: पठनं हितम्। शक्नोति (सकता है), समर्थः (समर्थ),
+      कालः (समय) के साथ यह चलता है।'
+    en: 'Do not use it everywhere. “Reading is good” takes a noun, not -tum: paṭhanaṃ hitam. It goes with śaknoti,
+      is able, samarthaḥ, capable, and kālaḥ, time.'
+  examples:
+    - sa: भोक्तुं व्रजति
+      hi: खाने जाता है।
+      en: He goes to eat.
+      source: kashika 3.3.10
+    - sa: इच्छति भोक्तुम्
+      hi: खाना चाहता है।
+      en: He wants to eat.
+      source: kashika 3.3.158
+  sources: [kashika 3.3.10, kashika 3.3.158, kashika 3.3.167, kashika 3.4.65, kashika 3.4.66, apte §173]
+  see: [clause.purpose, "3.3.157", "3.4.65", "2.3.69"]
+  covers: ["3.3.10", "3.3.167", "3.4.9"]
+
+- id: "3.4.65"
+  level: 4
+  title:
+    hi: सकता है, चाहिए, जानता है के साथ -तुम्
+    en: -tum with can, must, know how
+  sutra: शकधृषज्ञाग्लाघटरभलभक्रमसहार्हास्त्यर्थेषु तुमुन्
+  say:
+    hi: 'शक् (सकना), ज्ञा (जानना), लभ् (पाना), सह् (सहना), अर्ह् (योग्य होना) और “होना” वाली क्रियाओं के साथ -तुम्
+      आता है: शक्नोति भोक्तुम् (खा सकता है), अर्हसि श्रोतुम् (आप सुन लीजिए)।'
+    en: 'śak, can, jñā, know how, labh, get to, sah, bear, arh, ought to, and verbs of being take -tum: śaknoti
+      bhoktum, can eat; arhasi śrotum, please listen.'
+  detail:
+    hi: 'कर्मणि में शक्य उस चीज़ से मिलता है: स द्रष्टुं शक्यः (उसे देखा जा सकता है)।'
+    en: 'In the passive, śakya agrees with the thing: sa draṣṭuṃ śakyaḥ, he can be seen.'
+  examples:
+    - sa: शक्नोति भोक्तुम्
+      hi: खा सकता है।
+      en: He can eat.
+      source: kashika 3.4.65
+  sources: [kashika 3.4.65, kashika 3.4.66, speijer §387, whitney §988]
+  see: [voice.infinitive]
+  covers: ["3.4.66"]
+
+- id: "3.3.126"
+  level: 4
+  title:
+    hi: 'आसान, कठिन: सुकरः, दुष्करः'
+    en: 'Easy, hard: sukaraḥ, duṣkaraḥ'
+  sutra: ईषद्दुःसुषु कृच्छ्राकृच्छ्रार्थेषु खल्
+  say:
+    hi: '“करना आसान है” के लिए -तुम् नहीं, सु- (आसान) या दुस्- (कठिन) लगाते हैं: सुकरः, दुष्करः। करने वाला तृतीया
+      में।'
+    en: 'For “easy to do” do not use -tum; add su-, easy, or dus-, hard: sukaraḥ, duṣkaraḥ. The doer takes the instrumental.'
+  examples:
+    - sa: ईषत्करः कटो भवता
+      hi: आपके लिए चटाई बनाना सहज है।
+      en: The mat is easy for you to make.
+      source: kashika 3.3.126
+  sources: [kashika 3.3.126, kashika 3.3.128, kashika 2.3.69]
+  see: [voice.infinitive, "2.3.69"]
+  covers: ["3.3.128"]
+
+- id: voice.absolute
+  level: 3
+  title:
+    hi: 'सूरज निकलने पर: सती सप्तमी'
+    en: 'When the sun had risen: the absolute'
+  say:
+    hi: 'एक काम के समय दूसरा काम हो और करने वाले अलग हों, तो पहले का नाम और उसका क्रिया वाला शब्द दोनों सप्तमी में:
+      सूर्ये उदिते (सूरज निकलने पर)।'
+    en: 'When one thing happens at the time of another with a different doer, put the first noun and its verb-word
+      both in the locative: sūrye udite, when the sun had risen.'
+  detail:
+    hi: 'करने वाला एक ही हो तो -त्वा लिखिए। वह व्यक्ति आगे के वाक्य में भी आता हो, तो यह ढंग नहीं; उसी को सही विभक्ति
+      दीजिए: आगतेभ्यो विप्रेभ्यो दक्षिणां देहि (आए हुए ब्राह्मणों को दक्षिणा दो)।'
+    en: 'With the same doer use -tvā. If that person also has a part in the main sentence, do not use this pattern;
+      give them the right case: āgatebhyo viprebhyo dakṣiṇāṃ dehi, give the fee to the brahmins who have come.'
+  examples:
+    - sa: गोषु दुह्यमानासु गतः
+      hi: गायें दुही जा रही थीं, तब वह गया।
+      en: He left while the cows were being milked.
+      source: kashika 2.3.37
+  disputed:
+    hi: आप्टे कहते हैं कि जिसका नाम आगे आ रहा हो, उसे अलग सप्तमी में नहीं रखना चाहिए। स्पेयर कहते हैं कि साहित्य
+      में ऐसा मिलता है।
+    en: Apte says a person who comes again in the main sentence must not stand in the absolute. Speijer says literature
+      does it.
+  sources: [kashika 2.3.37, apte §120, apte §125, speijer §371]
+  see: ["2.3.37", "2.3.38", voice.absolutive]
+
+- id: voice.action-noun
+  level: 3
+  title:
+    hi: 'पढ़ना, जाना: पठनम्, गमनम्'
+    en: 'Reading, going: paṭhanam, gamanam'
+  sutra: ल्युट् च
+  say:
+    hi: 'काम का नाम बनाने का सबसे आसान रास्ता -अन है: पठनम् (पढ़ना), गमनम् (जाना)। ये नपुंसक होते हैं। जिस पर काम
+      हो वह षष्ठी में: पुस्तकस्य पठनम् (पुस्तक का पढ़ना)।'
+    en: 'The easiest way to name an action is -ana: paṭhanam, reading; gamanam, going. They are neuter. The object
+      takes the genitive: pustakasya paṭhanam, the reading of the book.'
+  detail:
+    hi: दूसरे ढंग के नाम (पाक, त्याग पुँल्लिङ्ग; कृति, स्तुति स्त्रीलिंग) शब्दकोश से लीजिए।
+    en: Take the other kinds (pāka, tyāga, masculine; kṛti, stuti, feminine) from the dictionary.
+  examples:
+    - sa: हसनम्
+      hi: हँसना
+      en: laughing
+      source: kashika 3.3.115
+  sources: [kashika 3.3.115, kashika 3.3.18, kashika 3.3.94, linganushasana 119, linganushasana 9, linganushasana
+      36, kashika 2.3.65]
+  see: ["2.3.65", voice.agent-noun, hindi.karna]
+  covers: ["3.3.115", "3.3.18", "3.3.19", "3.3.56", "3.3.57", "3.3.94", "3.3.114", "3.3.90", "3.3.102", "3.3.103",
+    "3.3.107", "3.3.117"]
+
+- id: voice.agent-noun
+  level: 3
+  title:
+    hi: 'करने वाला: कारकः, कर्ता'
+    en: 'One who does: kārakaḥ, kartā'
+  sutra: ण्वुल्तृचौ
+  say:
+    hi: 'काम करने वाले के लिए -अक या -तृ जोड़ते हैं: पाठकः (पढ़ने वाला), कर्ता (करने वाला)। जिस पर काम हो वह षष्ठी
+      में: जगतः कर्ता। -इन् से आदत बताते हैं: उष्णभोजी (गरम खाने वाला)।'
+    en: 'For one who does, add -aka or -tṛ: pāṭhakaḥ, reader; kartā, maker. The object takes the genitive: jagataḥ
+      kartā, maker of the world. -in shows a habit: uṣṇabhojī, who eats hot food.'
+  examples:
+    - sa: कारकः
+      hi: करने वाला
+      en: doer
+      source: kashika 3.1.133
+  sources: [kashika 3.1.133, kashika 3.2.78, kashika 3.2.135, kashika 2.3.65, whitney §1182]
+  see: ["2.3.65", voice.action-noun, compound.upapada]
+  covers: ["3.1.133", "3.1.134", "3.1.135", "3.2.78", "3.2.135", "3.2.168", "3.2.136"]

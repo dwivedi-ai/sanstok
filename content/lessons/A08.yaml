@@ -1,0 +1,151 @@
+id: A08
+steps:
+  - kind: explain
+    text:
+      hi: |
+        चार छोटे शब्द वाक्यों को बातचीत बना देते हैं। इनका रूप कभी नहीं बदलता। बस एक बात याद रखनी है: ये कहाँ बैठते हैं।
+
+        | शब्द | अर्थ | जगह |
+        |---|---|---|
+        | **च** | और | दूसरे शब्द के बाद |
+        | **अपि** | भी | जिसके लिए "भी" हो, उसके बाद |
+        | **एव** | ही, केवल | जिसके लिए "ही" हो, उसके बाद |
+        | **वा** | या | दूसरे विकल्प के बाद |
+
+        "भी" और "ही" हिन्दी में भी शब्द के बाद आते हैं, इसलिए **अपि** और **एव** आसान हैं: **अहम् अपि** = मैं भी, **अत्र एव** = यहीं।
+
+        फ़र्क **च** और **वा** में है। हिन्दी में "राम और सीता", संस्कृत में **रामः सीता च**। **च** से वाक्य या जोड़ा शुरू नहीं होता।
+      en: |
+        Four small words turn sentences into talk. They never change their form. There is only one thing to remember: where they stand.
+
+        | Word | Meaning | Place |
+        |---|---|---|
+        | **च** | and | after the second word |
+        | **अपि** | also | after the word it belongs to |
+        | **एव** | only, just, the very | after the word it belongs to |
+        | **वा** | or | after the second choice |
+
+        Hindi also puts its words for "also" and "only" after the word, so these two are easy: **अहम् अपि** = I too, **अत्र एव** = right here.
+
+        The difference lies in **च** and **वा**. English says "Rāma and Sītā"; Sanskrit says **रामः सीता च**. Nothing can begin with **च**.
+  - kind: explain
+    text:
+      hi: |
+        ### दो वाक्य जोड़ना
+        दो वाक्यों के बीच **च** दूसरे वाक्य के पहले शब्द के बाद आता है: **सः पठति, सा च लिखति** = वह पढ़ता है और वह लिखती है।
+
+        "लेकिन" के लिए **किन्तु** = लेकिन। यह अपवाद है: वाक्य के आरंभ में ही आता है, हिन्दी की तरह।
+
+        - **प्रातः** = सुबह
+        - **सायम्** = शाम को
+        - **पुनः** = फिर, दोबारा
+      en: |
+        ### Joining two sentences
+        Between two sentences **च** comes after the first word of the second one: **सः पठति, सा च लिखति** = he reads and she writes.
+
+        For "but" use **किन्तु** = but. This one is different: it stands first, as in English.
+
+        - **प्रातः** = in the morning
+        - **सायम्** = in the evening
+        - **पुनः** = again
+  - {kind: example, example: {text: "अहं फलं दुग्धं च आपणं नयामि।", meaning: {hi: "मैं फल और दूध दुकान ले जाता/जाती हूँ।", en: "I take fruit and milk to the shop."}, composed: true}}
+  - {kind: example, example: {text: "अहं प्रातः पठामि, सायम् अपि पठामि।", meaning: {hi: "मैं सुबह पढ़ता/पढ़ती हूँ, शाम को भी पढ़ता/पढ़ती हूँ।", en: "I read in the morning, and in the evening too."}, composed: true}}
+  - {kind: example, example: {text: "सः वदति किन्तु न लिखति।", meaning: {hi: "वह बोलता है लेकिन लिखता नहीं।", en: "He talks but does not write."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: A08-1
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**च**|और · and", "**अपि**|भी · also", "**एव**|ही · only, just", "**वा**|या · or", "**किन्तु**|लेकिन · but"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"तथापि\" (फिर भी) में \"भी\" छिपा है, \"अथवा\" में \"या\"।", en: "The Hindi word “तथापि” (even so) hides \"also\", and “अथवा” hides \"or\"."}]
+      skills: [syntax.particles]
+  - kind: exercise
+    exercise:
+      id: A08-2
+      kind: choose
+      prompt: {hi: "\"राम और मोहन\" कैसे लिखेंगे?", en: "How do you write \"Rāma and Mohana\"?"}
+      options: ["**रामः च मोहनः**", "**रामः मोहनः च**", "**च रामः मोहनः**"]
+      answers: ["1"]
+      hints: [{hi: "\"और\" बीच में नहीं, जोड़े के अंत में बैठता है।", en: "\"And\" does not stand in the middle but at the end of the pair."}]
+      explain: {hi: "**रामः च मोहनः च** भी सही है: हर नाम के बाद एक **च**।", en: "**रामः च मोहनः च** is also right, with one **च** after each name."}
+      skills: [syntax.particles, "word:ca.ind"]
+  - kind: exercise
+    exercise:
+      id: A08-3
+      kind: choose
+      prompt: {hi: "**मोहनः एव पठति** का अर्थ क्या है?", en: "What does **मोहनः एव पठति** mean?"}
+      options: ["मोहन पढ़ता ही है, और कुछ नहीं करता · Mohana only reads and does nothing else", "मोहन ही पढ़ता है, कोई और नहीं · only Mohana reads, nobody else"]
+      answers: ["1"]
+      hints: [{hi: "**एव** किस शब्द के ठीक बाद है?", en: "Which word does **एव** come right after?"}]
+      skills: [syntax.particles, "word:eva.ind"]
+  - kind: exercise
+    exercise:
+      id: A08-4
+      kind: fill
+      prompt: {hi: "मैं भी घर जाता/जाती हूँ।", en: "I too go home."}
+      show: "अहम् ___ गृहं गच्छामि।"
+      answers: ["अपि"]
+      hints: [{hi: "\"भी\" के लिए दो अक्षरों का शब्द, अ से शुरू।", en: "The word for \"too\" has two syllables and begins with a."}]
+      skills: ["word:api.ind"]
+  - kind: exercise
+    exercise:
+      id: A08-5
+      kind: fix
+      prompt: {hi: "एक शब्द हिन्दी की जगह पर बैठा है। सुधारिए: लड़का और लड़की। (दोनों शब्द कर्ता हैं)", en: "One word stands where Hindi would put it. Repair: the boy and the girl."}
+      show: "बालकः च बालिका"
+      answers: ["बालकः_बालिका_च", "बालकः_च_बालिका_च", "बालिका_बालकः_च"]
+      hints: [{hi: "जोड़ने वाला शब्द दूसरे नाम के पीछे जाएगा।", en: "The joining word moves behind the second noun."}]
+      skills: [syntax.particles]
+  - kind: exercise
+    exercise:
+      id: A08-6
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: वह (स्त्री) फिर गीत गाती है।", en: "Build the sentence: She sings the song again."}
+      options: ["गायति", "पुनः", "गीतम्", "सा"]
+      answers: ["सा पुनः गीतं गायति"]
+      hints: [{hi: "कर्ता पहले, क्रिया अंत में।", en: "The doer first, the verb last."}]
+      skills: ["word:punar.ind", case.2.s]
+  - kind: exercise
+    exercise:
+      id: A08-7
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "किं त्वं दुग्धं पिबसि जलं वा?"
+      answers: ["hi:तुम दूध पीते हो या पानी?", "hi:क्या तुम दूध पीते हो या पानी?", "hi:तुम दूध पीती हो या पानी?", "en:Do you drink milk or water?"]
+      hints: [{hi: "**वा** दूसरे विकल्प के बाद बैठा है।", en: "**वा** stands after the second choice."}]
+      skills: ["word:vA.ind", syntax.question]
+  - kind: exercise
+    exercise:
+      id: A08-8
+      kind: to_sanskrit
+      prompt: {hi: "मैं सुबह विद्यालय जाता/जाती हूँ और शाम को घर आता/आती हूँ।", en: "I go to school in the morning and come home in the evening."}
+      answers: ["[अहं] प्रातः (विद्यालयं/पाठशालां) गच्छामि। (सायं_च_गृहम्/गृहं_च_सायम्)_आगच्छामि", "[अहं] प्रातः (विद्यालयं/पाठशालां) गच्छामि। (सायं_गृहं/गृहं_सायम्)_(च_आगच्छामि/आगच्छामि_च)"]
+      hints: [{hi: "\"और\" को दूसरे वाक्य के पहले शब्द के बाद रखिए।", en: "Put \"and\" after the first word of the second part."}]
+      skills: [syntax.particles, govern.gam, "word:prAtar.ind", "word:sAyam.ind"]
+  - kind: exercise
+    exercise:
+      id: A08-9
+      kind: to_sanskrit
+      prompt: {hi: "राधा पढ़ती है लेकिन मोहन खेलता है।", en: "Rādhā reads but Mohana plays."}
+      answers: ["राधा पठति। (किन्तु/परन्तु)_मोहनः_क्रीडति", "राधा पठति। मोहनः_तु_क्रीडति"]
+      hints: [{hi: "\"लेकिन\" वाला शब्द वहीं आता है जहाँ हिन्दी में।", en: "The word for \"but\" stands just where English has it."}]
+      explain: {hi: "एक और शब्द है **तु** = लेकिन। वह **च** की तरह पहले शब्द के बाद आता है: **मोहनः तु क्रीडति**।", en: "There is another word, **तु** = but. Like **च** it follows the first word: **मोहनः तु क्रीडति**."}
+      skills: ["word:kintu.ind", agree.verb]
+  - kind: exercise
+    exercise:
+      id: A08-10
+      kind: to_sanskrit
+      prompt: {hi: "वह (पुरुष) भी यहीं लिखता है। (यहीं = यहाँ ही)", en: "He too writes right here."}
+      answers: ["सः_अपि अत्र_एव लिखति"]
+      hints: [{hi: "दो छोटे शब्द चाहिए, और दोनों अपने शब्द से सटकर पीछे आते हैं।", en: "You need two small words, each right behind the word it belongs to."}]
+      skills: [syntax.particles, "word:atra.ind"]
+  - kind: write
+    text:
+      hi: "अपनी सुबह और शाम की तुलना कीजिए।"
+      en: "Compare your morning and your evening."
+    exercise:
+      id: A08-11
+      kind: free_write
+      prompt: {hi: "तीन या चार वाक्य लिखिए, जिनमें **च**, **अपि** और **किन्तु** कम से कम एक-एक बार आएँ।", en: "Write three or four sentences that use **च**, **अपि** and **किन्तु** at least once each."}
+      skills: [syntax.particles, write.day]

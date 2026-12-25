@@ -1,0 +1,3474 @@
+about: {hi: पाठों में आने वाले और शब्द, en: More words the lessons use}
+entries:
+
+- id: BU.n
+  lemma: BU
+  pos: n
+  nominal: {stem: BU, genders: [f]}
+  level: 3
+  topics: [nature, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BU.n#1
+      hi: धरती, ज़मीन
+      en: earth, ground
+      usage: classical
+      source: {id: vaidya, where: 'BU, p. 530'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: candramas.n
+  lemma: candramas
+  pos: n
+  nominal: {stem: candramas, genders: [m]}
+  level: 4
+  topics: [nature, light]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: candramas.n#1
+      hi: चाँद
+      en: moon
+      usage: classical
+      source: {id: vaidya, where: 'candramas, p. 266'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarit.n
+  lemma: sarit
+  pos: n
+  nominal: {stem: sarit, genders: [f]}
+  level: 5
+  topics: [nature, water]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sarit.n#1
+      hi: नदी
+      en: river
+      usage: classical
+      source: {id: vaidya, where: 'sarit, p. 766'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sUryodaya.n
+  lemma: sUryodaya
+  pos: n
+  nominal: {stem: sUryodaya, genders: [m]}
+  level: 3
+  topics: [time, light]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: sUryodaya.n#1
+      hi: सूर्योदय
+      en: sunrise
+      usage: classical
+      source: {id: vaidya, where: 'sUryodaya, p. 792'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udaya.n
+  lemma: udaya
+  pos: n
+  nominal: {stem: udaya, genders: [m]}
+  level: 3
+  topics: [time, change]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: udaya.n#1
+      hi: उगना, निकलना
+      en: rising
+      usage: classical
+      source: {id: vaidya, where: 'udaya, p. 129'}
+      hi_by: sanstok
+      reviewed: false
+    - id: udaya.n#2
+      hi: उन्नति
+      en: prosperity, advancement
+      usage: classical
+      source: {id: vaidya, where: 'udaya, p. 129'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: karuRA.n
+  lemma: karuRA
+  pos: n
+  nominal: {stem: karuRA, genders: [f]}
+  level: 3
+  topics: [feelings, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: karuRA.n#1
+      hi: दया, करुणा
+      en: compassion, pity
+      usage: classical
+      source: {id: vaidya, where: 'karuRA, p. 170'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kolAhala.n
+  lemma: kolAhala
+  pos: n
+  nominal: {stem: kolAhala, genders: [m, n]}
+  level: 4
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kolAhala.n#1
+      hi: शोर, हल्ला
+      en: uproar, loud noise
+      usage: classical
+      source: {id: vaidya, where: 'kolAhala, p. 211'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: krandana.n
+  lemma: krandana
+  pos: n
+  nominal: {stem: krandana, genders: [n]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: krandana.n#1
+      hi: रोना, विलाप
+      en: crying, weeping
+      usage: classical
+      source: {id: vaidya, where: 'krandana, p. 213'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sambanDa.n
+  lemma: sambanDa
+  pos: n
+  nominal: {stem: sambanDa, genders: [m]}
+  level: 3
+  topics: [society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sambanDa.n#1
+      hi: रिश्ता, नाता
+      en: relationship, connection
+      usage: classical
+      source: {id: vaidya, where: 'sambanDa, p. 763'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: manoraTa.n
+  lemma: manoraTa
+  pos: n
+  nominal: {stem: manoraTa, genders: [m]}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: manoraTa.n#1
+      hi: मन की चाह
+      en: wish, desire
+      usage: classical
+      source: {id: vaidya, where: 'manoraTa, p. 551'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upahAra.n
+  lemma: upahAra
+  pos: n
+  nominal: {stem: upahAra, genders: [m]}
+  level: 3
+  topics: [giving]
+  false_friend: {hi: हिंदी में "उपहार" कोई भी तोहफ़ा है; पुराने ग्रंथों में प्रायः देवता या बड़े को दी गई भेंट।, en: In Hindi any gift; in old texts mostly an offering to a god or to a superior.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: upahAra.n#1
+      hi: भेंट, तोहफ़ा
+      en: present, gift
+      usage: classical
+      source: {id: vaidya, where: 'upahAra, p. 144'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tvarA.n
+  lemma: tvarA
+  pos: n
+  nominal: {stem: tvarA, genders: [f]}
+  level: 4
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: tvarA.n#1
+      hi: जल्दी, हड़बड़ी
+      en: haste, hurry
+      usage: classical
+      source: {id: vaidya, where: 'tvarA, p. 321'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vikrama.n
+  lemma: vikrama
+  pos: n
+  nominal: {stem: vikrama, genders: [m]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vikrama.n#1
+      hi: पराक्रम, वीरता
+      en: valour, heroism, prowess
+      usage: classical
+      source: {id: vaidya, where: 'vikrama, p. 658'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pariSrama.n
+  lemma: pariSrama
+  pos: n
+  nominal: {stem: pariSrama, genders: [m]}
+  level: 3
+  topics: [work]
+  false_friend: {hi: हिंदी में केवल मेहनत; संस्कृत में मेहनत से हुई थकान भी।, en: In Hindi only hard work; in Sanskrit also the tiredness that follows.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pariSrama.n#1
+      hi: मेहनत
+      en: exertion, labour
+      usage: classical
+      source: {id: vaidya, where: 'pariSrama, p. 421'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pariSrama.n#2
+      hi: थकान
+      en: fatigue, exhaustion
+      usage: classical
+      source: {id: vaidya, where: 'pariSrama, p. 421'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vftta.n
+  lemma: vftta
+  pos: n
+  nominal: {stem: vftta, genders: [n]}
+  level: 4
+  topics: [language, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vftta.n#1
+      hi: घटना, जो हुआ
+      en: event, occurrence
+      usage: classical
+      source: {id: vaidya, where: 'vftta, p. 687'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vftta.n#2
+      hi: चाल-चलन
+      en: behaviour, conduct
+      usage: classical
+      source: {id: vaidya, where: 'vftta, p. 687'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vftta.n#3
+      hi: छंद
+      en: metre
+      usage: classical
+      source: {id: vaidya, where: 'vftta, p. 687'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vacas.n
+  lemma: vacas
+  pos: n
+  nominal: {stem: vacas, genders: [n]}
+  level: 4
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vacas.n#1
+      hi: वचन, बात
+      en: speech, words
+      usage: classical
+      source: {id: vaidya, where: 'vacas, p. 635'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ukti.n
+  lemma: ukti
+  pos: n
+  nominal: {stem: ukti, genders: [f]}
+  level: 4
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ukti.n#1
+      hi: कथन, कही बात
+      en: speech, expression
+      usage: classical
+      source: {id: vaidya, where: 'ukti, p. 121'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kaTana.n
+  lemma: kaTana
+  pos: n
+  nominal: {stem: kaTana, genders: [n]}
+  level: 4
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kaTana.n#1
+      hi: कहना, बताना
+      en: telling, narration
+      usage: classical
+      source: {id: vaidya, where: 'kaTana, p. 163'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nivedana.n
+  lemma: nivedana
+  pos: n
+  nominal: {stem: nivedana, genders: [n]}
+  level: 4
+  topics: [speech]
+  false_friend: {hi: 'हिंदी में "निवेदन" विनती है; संस्कृत में बताना, या अर्पण करना।', en: 'Hindi nivedan is a request; in Sanskrit it is making known, or offering.'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nivedana.n#1
+      hi: बताना, सूचना
+      en: making known, announcement
+      usage: classical
+      source: {id: vaidya, where: 'nivedana, p. 390'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBiprAya.n
+  lemma: aBiprAya
+  pos: n
+  nominal: {stem: aBiprAya, genders: [m]}
+  level: 4
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aBiprAya.n#1
+      hi: इरादा, मतलब
+      en: intention, meaning, purpose
+      usage: classical
+      source: {id: vaidya, where: 'aBiprAya, p. 49'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tAtparya.n
+  lemma: tAtparya
+  pos: n
+  nominal: {stem: tAtparya, genders: [n]}
+  level: 4
+  topics: [thinking, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tAtparya.n#1
+      hi: मतलब, आशय
+      en: meaning, purport, aim
+      usage: classical
+      source: {id: vaidya, where: 'tAtparya, p. 307'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBAva.n
+  lemma: aBAva
+  pos: n
+  nominal: {stem: aBAva, genders: [m]}
+  level: 4
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aBAva.n#1
+      hi: न होना, कमी
+      en: absence, non-existence, want
+      usage: classical
+      source: {id: vaidya, where: 'aBAva, p. 46'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Akzepa.n
+  lemma: Akzepa
+  pos: n
+  nominal: {stem: Akzepa, genders: [m]}
+  level: 5
+  topics: [speech, faults]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Akzepa.n#1
+      hi: उलाहना, निंदा
+      en: censure, blame, abuse
+      usage: classical
+      source: {id: vaidya, where: 'Akzepa, p. 93'}
+      hi_by: sanstok
+      reviewed: false
+    - id: Akzepa.n#2
+      hi: आपत्ति, तर्क से उठाया गया विरोध
+      en: objection
+      usage: classical
+      source: {id: dcs_lookup, where: '61934'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AhvAna.n
+  lemma: AhvAna
+  pos: n
+  nominal: {stem: AhvAna, genders: [n]}
+  level: 4
+  topics: [speech]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: AhvAna.n#1
+      hi: बुलाना, पुकार
+      en: call, invitation, summons
+      usage: classical
+      source: {id: vaidya, where: 'AhvAna, p. 115'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AcaraRa.n
+  lemma: AcaraRa
+  pos: n
+  nominal: {stem: AcaraRa, genders: [n]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: AcaraRa.n#1
+      hi: बरताव, आचरण
+      en: conduct, behaviour
+      usage: classical
+      source: {id: vaidya, where: 'AcaraRa, p. 95'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Ocitya.n
+  lemma: Ocitya
+  pos: n
+  nominal: {stem: Ocitya, genders: [n]}
+  level: 5
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Ocitya.n#1
+      hi: उचित होना
+      en: fitness, suitableness, propriety
+      usage: classical
+      source: {id: dcs_lookup, where: '40193'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sOndarya.n
+  lemma: sOndarya
+  pos: n
+  nominal: {stem: sOndarya, genders: [n]}
+  level: 3
+  topics: [adjectives]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sOndarya.n#1
+      hi: सुंदरता
+      en: beauty, loveliness
+      usage: classical
+      source: {id: vaidya, where: 'sOndarya, p. 799'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mADurya.n
+  lemma: mADurya
+  pos: n
+  nominal: {stem: mADurya, genders: [n]}
+  level: 4
+  topics: [adjectives]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: mADurya.n#1
+      hi: मिठास
+      en: sweetness, charm
+      usage: classical
+      source: {id: vaidya, where: 'mADurya, p. 568'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pratiBA.n
+  lemma: pratiBA
+  pos: n
+  nominal: {stem: pratiBA, genders: [f]}
+  level: 4
+  topics: [thinking, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pratiBA.n#1
+      hi: प्रतिभा, सूझ
+      en: genius, talent, presence of mind
+      usage: classical
+      source: {id: vaidya, where: 'pratiBA, p. 466'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pramARa.n
+  lemma: pramARa
+  pos: n
+  nominal: {stem: pramARa, genders: [n]}
+  level: 4
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pramARa.n#1
+      hi: सबूत, मानक
+      en: authority, standard, means of correct knowledge
+      usage: classical
+      source: {id: vaidya, where: 'pramARa, p. 475'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pramARa.n#2
+      hi: नाप, मात्रा
+      en: measure, extent, size
+      usage: classical
+      source: {id: vaidya, where: 'pramARa, p. 475'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nIti.n
+  lemma: nIti
+  pos: n
+  nominal: {stem: nIti, genders: [f]}
+  level: 3
+  topics: [virtue, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nIti.n#1
+      hi: सही चाल-चलन, नीति
+      en: right conduct, prudence, policy
+      usage: classical
+      source: {id: vaidya, where: 'nIti, p. 396'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maryAdA.n
+  lemma: maryAdA
+  pos: n
+  nominal: {stem: maryAdA, genders: [f]}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: maryAdA.n#1
+      hi: सीमा, हद
+      en: limit, boundary
+      usage: classical
+      source: {id: vaidya, where: 'maryAdA, p. 557'}
+      hi_by: sanstok
+      reviewed: false
+    - id: maryAdA.n#2
+      hi: मर्यादा, शिष्टता
+      en: propriety, bounds of morality
+      usage: classical
+      source: {id: vaidya, where: 'maryAdA, p. 557'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samADAna.n
+  lemma: samADAna
+  pos: n
+  nominal: {stem: samADAna, genders: [n]}
+  level: 5
+  topics: [thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: samADAna.n#1
+      hi: मन को टिकाना
+      en: fixing the mind, contemplation
+      usage: classical
+      source: {id: vaidya, where: 'samADAna, p. 759'}
+      hi_by: sanstok
+      reviewed: false
+    - id: samADAna.n#2
+      hi: हल, निपटारा
+      en: settling, reconciliation
+      usage: classical
+      source: {id: dcs_lookup, where: '29750'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saNketa.n
+  lemma: saNketa
+  pos: n
+  nominal: {stem: saNketa, genders: [m]}
+  level: 4
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: saNketa.n#1
+      hi: इशारा
+      en: sign, gesture, hint
+      usage: classical
+      source: {id: vaidya, where: 'saNketa, p. 746'}
+      hi_by: sanstok
+      reviewed: false
+    - id: saNketa.n#2
+      hi: पहले से तय बात
+      en: agreement, convention
+      usage: classical
+      source: {id: vaidya, where: 'saNketa, p. 746'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prastAvanA.n
+  lemma: prastAvanA
+  pos: n
+  nominal: {stem: prastAvanA, genders: [f]}
+  level: 4
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: prastAvanA.n#1
+      hi: भूमिका, शुरुआत
+      en: introduction, preface, prologue
+      usage: classical
+      source: {id: vaidya, where: 'prastAvanA, p. 483'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: racanA.n
+  lemma: racanA
+  pos: n
+  nominal: {stem: racanA, genders: [f]}
+  level: 4
+  topics: [art, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: racanA.n#1
+      hi: रचना
+      en: composition, literary work
+      usage: classical
+      source: {id: vaidya, where: 'racanA, p. 603'}
+      hi_by: sanstok
+      reviewed: false
+    - id: racanA.n#2
+      hi: सजाना, बनाना
+      en: arrangement, disposition
+      usage: classical
+      source: {id: vaidya, where: 'racanA, p. 603'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rIti.n
+  lemma: rIti
+  pos: n
+  nominal: {stem: rIti, genders: [f]}
+  level: 4
+  topics: [art, manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rIti.n#1
+      hi: तरीक़ा
+      en: manner, method, way
+      usage: classical
+      source: {id: vaidya, where: 'rIti, p. 612'}
+      hi_by: sanstok
+      reviewed: false
+    - id: rIti.n#2
+      hi: लेखन-शैली
+      en: style, diction
+      usage: classical
+      source: {id: vaidya, where: 'rIti, p. 612'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gIti.n
+  lemma: gIti
+  pos: n
+  nominal: {stem: gIti, genders: [f]}
+  level: 4
+  topics: [art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: gIti.n#1
+      hi: गीत
+      en: song
+      usage: classical
+      source: {id: vaidya, where: 'gIti, p. 243'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: laya.n
+  lemma: laya
+  pos: n
+  nominal: {stem: laya, genders: [m]}
+  level: 5
+  topics: [art, change]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: laya.n#1
+      hi: विलीन होना, मिट जाना
+      en: dissolution, disappearance, absorption
+      usage: classical
+      source: {id: vaidya, where: 'laya, p. 622'}
+      hi_by: sanstok
+      reviewed: false
+    - id: laya.n#2
+      hi: संगीत की लय
+      en: time, measure in music
+      usage: classical
+      source: {id: vaidya, where: 'laya, p. 622'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SrI.n
+  lemma: SrI
+  pos: n
+  nominal: {stem: SrI, genders: [f]}
+  level: 3
+  topics: [virtue, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SrI.n#1
+      hi: धन-संपत्ति
+      en: wealth, prosperity, fortune
+      usage: classical
+      source: {id: vaidya, where: 'SrI, p. 732'}
+      hi_by: sanstok
+      reviewed: false
+    - id: SrI.n#2
+      hi: शोभा, सुंदरता
+      en: beauty, splendour
+      usage: classical
+      source: {id: vaidya, where: 'SrI, p. 732'}
+      hi_by: sanstok
+      reviewed: false
+    - id: SrI.n#3
+      hi: लक्ष्मी देवी
+      en: the goddess Lakshmi
+      usage: classical
+      source: {id: vaidya, where: 'SrI, p. 732'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SfNKalA.n
+  lemma: SfNKalA
+  pos: n
+  nominal: {stem: SfNKalA, genders: [f]}
+  level: 5
+  topics: [things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SfNKalA.n#1
+      hi: ज़ंजीर
+      en: chain, fetter
+      usage: classical
+      source: {id: vaidya, where: 'SfNKalA, p. 726'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvandva.n
+  lemma: dvandva
+  pos: n
+  nominal: {stem: dvandva, genders: [n]}
+  level: 5
+  topics: [language, conflict]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: dvandva.n#1
+      hi: जोड़ा
+      en: pair, couple
+      usage: classical
+      source: {id: vaidya, where: 'dvandva, p. 349'}
+      hi_by: sanstok
+      reviewed: false
+    - id: dvandva.n#2
+      hi: झगड़ा, दो की लड़ाई
+      en: quarrel, duel
+      usage: classical
+      source: {id: vaidya, where: 'dvandva, p. 349'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ekAnta.n
+  lemma: ekAnta
+  pos: n
+  nominal: {stem: ekAnta, genders: [m]}
+  level: 4
+  topics: [places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ekAnta.n#1
+      hi: सुनसान जगह, अकेलापन
+      en: lonely place, retired place
+      usage: classical
+      source: {id: vaidya, where: 'ekAnta, p. 152'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svAgata.n
+  lemma: svAgata
+  pos: n
+  nominal: {stem: svAgata, genders: [n]}
+  level: 2
+  topics: [society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: svAgata.n#1
+      hi: स्वागत
+      en: welcome
+      usage: classical
+      source: {id: vaidya, where: 'svAgata, p. 822'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sikzaka.n
+  lemma: Sikzaka
+  pos: n
+  nominal: {stem: Sikzaka, genders: [m]}
+  level: 2
+  topics: [learning, people]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Sikzaka.n#1
+      hi: सिखाने वाला, शिक्षक
+      en: teacher, instructor
+      usage: classical
+      source: {id: vaidya, where: 'Sikzaka, p. 717'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cikitsaka.n
+  lemma: cikitsaka
+  pos: n
+  nominal: {stem: cikitsaka, genders: [m]}
+  level: 3
+  topics: [body, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: cikitsaka.n#1
+      hi: वैद्य, डॉक्टर
+      en: physician
+      usage: classical
+      source: {id: vaidya, where: 'cikitsaka, p. 272'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAkzin.n
+  lemma: sAkzin
+  pos: n
+  nominal: {stem: sAkzin, genders: [m]}
+  level: 4
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAkzin.n#1
+      hi: गवाह
+      en: witness
+      usage: classical
+      source: {id: vaidya, where: 'sAkzin, p. 770'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bftya.n
+  lemma: Bftya
+  pos: n
+  nominal: {stem: Bftya, genders: [m]}
+  level: 4
+  topics: [people, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Bftya.n#1
+      hi: नौकर
+      en: servant
+      usage: classical
+      source: {id: vaidya, where: 'Bftya, p. 536'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rAjaputra.n
+  lemma: rAjaputra
+  pos: n
+  nominal: {stem: rAjaputra, genders: [m]}
+  level: 3
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAjaputra.n#1
+      hi: राजकुमार
+      en: prince
+      usage: classical
+      source: {id: vaidya, where: 'rAjaputra, p. 609'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mahArAja.n
+  lemma: mahArAja
+  pos: n
+  nominal: {stem: mahArAja, genders: [m]}
+  level: 3
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: mahArAja.n#1
+      hi: महाराज, बड़ा राजा
+      en: great king, supreme ruler
+      usage: classical
+      source: {id: vaidya, where: 'mahArAja, p. 560'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puMs.n
+  lemma: puMs
+  pos: n
+  nominal: {stem: puMs, genders: [m]}
+  level: 5
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: puMs.n#1
+      hi: पुरुष
+      en: man, male
+      usage: classical
+      note: {hi: 'रूप: पुमान्, पुमांसम्, पुंसा।', en: 'Forms pumān, pumāṃsam, puṃsā.'}
+      source: {id: vaidya, where: 'puMs, p. 440'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pAlaka.n
+  lemma: pAlaka
+  pos: n
+  nominal: {stem: pAlaka, genders: [m]}
+  level: 4
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pAlaka.n#1
+      hi: पालने वाला, रक्षक
+      en: guardian, protector
+      usage: classical
+      source: {id: vaidya, where: 'pAlaka, p. 434'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DArmika.adj
+  lemma: DArmika
+  pos: adj
+  nominal: {stem: DArmika, genders: [m, f, n], feminine: DArmikI}
+  level: 3
+  topics: [virtue, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: DArmika.adj#1
+      hi: धर्म पर चलने वाला
+      en: righteous, virtuous, pious
+      usage: classical
+      source: {id: vaidya, where: 'DArmika, p. 359'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: guRin.adj
+  lemma: guRin
+  pos: adj
+  nominal: {stem: guRin, genders: [m, f, n], feminine: guRinI}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: guRin.adj#1
+      hi: गुणी
+      en: endowed with good qualities, meritorious
+      usage: classical
+      source: {id: vaidya, where: 'guRin, p. 245'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAnya.adj
+  lemma: mAnya
+  pos: adj
+  nominal: {stem: mAnya, genders: [m, f, n], feminine: mAnyA}
+  level: 4
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAnya.adj#1
+      hi: आदर के योग्य
+      en: respectable, worthy of honour
+      usage: classical
+      source: {id: vaidya, where: 'mAnya, p. 569'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pUjya.adj
+  lemma: pUjya
+  pos: adj
+  nominal: {stem: pUjya, genders: [m, f, n], feminine: pUjyA}
+  level: 4
+  topics: [virtue, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pUjya.adj#1
+      hi: पूजने योग्य
+      en: venerable, respectable
+      usage: classical
+      source: {id: vaidya, where: 'pUjya, p. 448'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saBya.adj
+  lemma: saBya
+  pos: adj
+  nominal: {stem: saBya, genders: [m, f, n], feminine: saByA}
+  level: 4
+  topics: [virtue, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saBya.adj#1
+      hi: शिष्ट, सभ्य
+      en: polite, refined, civilized
+      usage: classical
+      source: {id: vaidya, where: 'saBya, p. 756'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hita.adj
+  lemma: hita
+  pos: adj
+  nominal: {stem: hita, genders: [m, f, n], feminine: hitA}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: hita.adj#1
+      hi: फ़ायदेमंद, भला
+      en: beneficial, good for, salutary
+      usage: classical
+      note: {hi: 'जिसके लिए भला हो, वह चतुर्थी में।', en: The one it is good for is in the dative.}
+      source: {id: vaidya, where: 'hita, p. 833'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samarTa.adj
+  lemma: samarTa
+  pos: adj
+  nominal: {stem: samarTa, genders: [m, f, n], feminine: samarTA}
+  level: 3
+  topics: [virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: samarTa.adj#1
+      hi: समर्थ, जो कर सके
+      en: able, capable, competent
+      usage: classical
+      source: {id: vaidya, where: 'samarTa, p. 758'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Sikzita.adj
+  lemma: Sikzita
+  pos: adj
+  nominal: {stem: Sikzita, genders: [m, f, n], feminine: SikzitA}
+  level: 3
+  topics: [learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Sikzita.adj#1
+      hi: सीखा हुआ, पढ़ा-लिखा
+      en: trained, taught, learned
+      usage: classical
+      source: {id: vaidya, where: 'Sikzita, p. 717'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: darSanIya.adj
+  lemma: darSanIya
+  pos: adj
+  nominal: {stem: darSanIya, genders: [m, f, n], feminine: darSanIyA}
+  level: 4
+  topics: [adjectives]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: darSanIya.adj#1
+      hi: देखने लायक़, सुंदर
+      en: worth seeing, good-looking
+      usage: classical
+      source: {id: vaidya, where: 'darSanIya, p. 326'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SrImat.adj
+  lemma: SrImat
+  pos: adj
+  nominal: {stem: SrImat, genders: [m, f, n], feminine: SrImatI}
+  level: 4
+  topics: [adjectives]
+  false_friend: {hi: 'हिंदी में "श्रीमान्" और "श्रीमती" नाम से पहले लगते हैं; पुराने संस्कृत में विशेषण: धनी, शोभा वाला।', en: 'In Hindi śrīmān and śrīmatī are Mr and Mrs; in old Sanskrit the word is an adjective, "wealthy, splendid".'}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: SrImat.adj#1
+      hi: धनी
+      en: wealthy, prosperous
+      usage: classical
+      source: {id: vaidya, where: 'SrImat, p. 732'}
+      hi_by: sanstok
+      reviewed: false
+    - id: SrImat.adj#2
+      hi: मशहूर, आदरणीय
+      en: illustrious, eminent
+      usage: classical
+      source: {id: vaidya, where: 'SrImat, p. 732'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: duHsaha.adj
+  lemma: duHsaha
+  pos: adj
+  nominal: {stem: duHsaha, genders: [m, f, n], feminine: duHsahA}
+  level: 4
+  topics: [feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: duHsaha.adj#1
+      hi: जो सहा न जाए
+      en: unbearable, difficult to be borne
+      usage: classical
+      source: {id: vaidya, where: 'duHsaha, p. 338'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: jijYAsu.adj
+  lemma: jijYAsu
+  pos: adj
+  nominal: {stem: jijYAsu, genders: [m, f, n], feminine: jijYAsu}
+  level: 4
+  topics: [learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: jijYAsu.adj#1
+      hi: जानने का इच्छुक
+      en: desirous of knowing, curious, inquisitive
+      usage: classical
+      source: {id: vaidya, where: 'jijYAsu, p. 290'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nija.adj
+  lemma: nija
+  pos: adj
+  nominal: {stem: nija, genders: [m, f, n], feminine: nijA}
+  level: 4
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nija.adj#1
+      hi: अपना
+      en: one's own
+      usage: classical
+      source: {id: vaidya, where: 'nija, p. 378'}
+      hi_by: sanstok
+      reviewed: false
+    - id: nija.adj#2
+      hi: जन्म से, स्वाभाविक
+      en: innate, native
+      usage: classical
+      source: {id: vaidya, where: 'nija, p. 378'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAmAjika.n
+  lemma: sAmAjika
+  pos: n
+  nominal: {stem: sAmAjika, genders: [m]}
+  level: 5
+  topics: [society]
+  false_friend: {hi: हिंदी में "सामाजिक" = समाज से जुड़ा; पुराने संस्कृत में सभा या नाटक का दर्शक।, en: Hindi sāmājik means "social"; in old Sanskrit it is a spectator at an assembly or play.}
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAmAjika.n#1
+      hi: सभा का सदस्य, दर्शक
+      en: member of an assembly, spectator
+      usage: classical
+      source: {id: vaidya, where: 'sAmAjika, p. 759'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: para.pron
+  lemma: para
+  pos: pron
+  nominal: {stem: para, genders: [m, f, n], feminine: parA}
+  level: 3
+  topics: [number, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: para.pron#1
+      hi: दूसरा, पराया
+      en: other, another
+      usage: classical
+      source: {id: vaidya, where: 'para, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+    - id: para.pron#2
+      hi: परे, आगे का
+      en: far, following
+      usage: classical
+      source: {id: vaidya, where: 'para, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+    - id: para.pron#3
+      hi: सबसे ऊँचा
+      en: best, highest
+      usage: classical
+      source: {id: vaidya, where: 'para, p. 411'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: uBaya.pron
+  lemma: uBaya
+  pos: pron
+  nominal: {stem: uBaya, genders: [m, f, n], feminine: uBayI}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: uBaya.pron#1
+      hi: दोनों
+      en: both
+      usage: classical
+      note: {hi: एकवचन और बहुवचन में चलता है; द्विवचन में प्रायः नहीं। दो के लिए "उभ" शब्द द्विवचन में है।, en: 'Used in the singular and plural, hardly ever in the dual. The word ubha, always dual, also means "both".'}
+      source: {id: vaidya, where: 'uBaya, p. 146'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: praTamam.ind
+  lemma: praTamam
+  pos: ind
+  level: 2
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: praTamam.ind#1
+      hi: पहले, सबसे पहले
+      en: first, at first
+      usage: classical
+      examples:
+        - {sa: praTamam jalam Anaya, hi: पहले पानी लाओ।, en: First bring water., composed: true}
+      source: {id: vaidya, where: 'praTama, p. 471'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: akasmAt.ind
+  lemma: akasmAt
+  pos: ind
+  level: 3
+  topics: [manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: akasmAt.ind#1
+      hi: अचानक
+      en: suddenly
+      usage: classical
+      source: {id: vaidya, where: 'akasmAt, p. 2'}
+      hi_by: sanstok
+      reviewed: false
+    - id: akasmAt.ind#2
+      hi: बिना कारण
+      en: without any cause
+      usage: classical
+      source: {id: vaidya, where: 'akasmAt, p. 2'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kvacit.ind
+  lemma: kvacit
+  pos: ind
+  level: 4
+  topics: [places, time]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: kvacit.ind#1
+      hi: कहीं-कहीं, कभी-कभी
+      en: somewhere, in some places, sometimes
+      usage: classical
+      note: {hi: 'न के साथ: न क्वचित् = कहीं नहीं, कभी नहीं।', en: 'With na: na kvacit = nowhere, never.'}
+      source: {id: vaidya, where: 'kva, p. 217'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nu.ind
+  lemma: nu
+  pos: ind
+  level: 5
+  topics: [question]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: nu.ind#1
+      hi: क्या भला (संदेह या जिज्ञासा)
+      en: now, I wonder (doubt in a question)
+      usage: classical
+      source: {id: vaidya, where: 'nu, p. 397'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAdaram.ind
+  lemma: sAdaram
+  pos: ind
+  level: 4
+  topics: [manner]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sAdaram.ind#1
+      hi: आदर से
+      en: respectfully
+      usage: classical
+      source: {id: dcs_lookup, where: '112107'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yasmAt.ind
+  lemma: yasmAt
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yasmAt.ind#1
+      hi: क्योंकि, जिस कारण
+      en: because, since
+      usage: classical
+      source: {id: vaidya, where: 'yad, p. 592'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yena.ind
+  lemma: yena
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yena.ind#1
+      hi: जिससे, ताकि
+      en: by which, so that, because
+      usage: classical
+      source: {id: vaidya, where: 'yena, p. 599'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Ap.v5
+  lemma: Ap
+  pos: v
+  verb: {root: Ap, gana: 5, prefixes: [], upadesha: A\px~, padas: [P]}
+  present: Apnoti
+  level: 4
+  topics: [motion, giving]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: Ap.v5#1
+      hi: पाना, पहुँचना
+      en: to obtain, to reach
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'Ap, p. 102'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ci.v5
+  lemma: ci
+  pos: v
+  verb: {root: ci, gana: 5, prefixes: [], upadesha: ci\Y, padas: [P, A]}
+  present: cinoti
+  level: 4
+  topics: [work]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ci.v5#1
+      hi: चुनना, इकट्ठा करना
+      en: to collect, to gather, to pile up
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      examples:
+        - {sa: bAlikA puzpARi cinoti, hi: लड़की फूल चुनती है।, en: The girl gathers flowers., composed: true}
+      source: {id: vaidya, where: 'ci, p. 271'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-cint.v10
+  lemma: vicint
+  pos: v
+  verb: {root: cint, gana: 10, prefixes: [vi], upadesha: citi~, padas: [P]}
+  present: vicintayati
+  level: 4
+  topics: [thinking]
+  checked: [dcs_lookup, ashtadhyayi]
+  senses:
+    - id: vi-cint.v10#1
+      hi: सोच-विचार करना
+      en: to think over, to reflect on
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: dcs_lookup, where: '163297'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vi-hA.v3
+  lemma: vihA
+  pos: v
+  verb: {root: hA, gana: 3, prefixes: [vi], upadesha: o~hA\k, padas: [P]}
+  present: vijahAti
+  level: 4
+  topics: [giving, change]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: vi-hA.v3#1
+      hi: छोड़ देना
+      en: to leave, to abandon, to give up
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'hA, p. 830'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: prati-vas.v1
+  lemma: prativas
+  pos: v
+  verb: {root: vas, gana: 1, prefixes: [prati], upadesha: va\sa~, padas: [P]}
+  present: prativasati
+  level: 3
+  topics: [places]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: prati-vas.v1#1
+      hi: रहना, बसना
+      en: to live, to dwell
+      usage: classical
+      cases: {hi: 'जहाँ, वह सप्तमी (रामे) में।', en: The place is in the locative (rāme).}
+      examples:
+        - {sa: asmin grAme brAhmaRaH prativasati, hi: इस गाँव में एक ब्राह्मण रहता है।, en: In this village there lives a brahmin., composed: true}
+      source: {id: vaidya, where: 'vas, p. 646'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pU.v9
+  lemma: pU
+  pos: v
+  verb: {root: pU, gana: 9, prefixes: [], upadesha: pUY, padas: [P, A]}
+  present: punAti
+  level: 4
+  topics: [religion]
+  checked: [vaidya, dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pU.v9#1
+      hi: पवित्र करना, साफ़ करना
+      en: to purify, to cleanse
+      usage: classical
+      cases: {hi: 'जिसे या जिस चीज़ को, वह द्वितीया (रामम्) में।', en: The object goes in the accusative (rāmam).}
+      source: {id: vaidya, where: 'pU, p. 448'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upasarga.n
+  lemma: upasarga
+  pos: n
+  nominal: {stem: upasarga, genders: [m]}
+  level: 4
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: upasarga.n#1
+      hi: उपसर्ग (क्रिया से पहले जुड़ने वाला शब्द)
+      en: prefix, preposition joined to a root
+      usage: technical
+      source: {id: vaidya, where: 'upasarga, p. 143'}
+      hi_by: sanstok
+      reviewed: false
+    - id: upasarga.n#2
+      hi: मुसीबत, रोग
+      en: misfortune, trouble
+      usage: classical
+      source: {id: vaidya, where: 'upasarga, p. 143'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samboDana.n
+  lemma: samboDana
+  pos: n
+  nominal: {stem: samboDana, genders: [n]}
+  level: 3
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: samboDana.n#1
+      hi: संबोधन
+      en: vocative, addressing
+      usage: technical
+      source: {id: vaidya, where: 'samboDana, p. 764'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: visarga.n
+  lemma: visarga
+  pos: n
+  nominal: {stem: visarga, genders: [m]}
+  level: 3
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: visarga.n#1
+      hi: विसर्ग (ः)
+      en: visarga, the sign ḥ
+      usage: technical
+      source: {id: wiktionary, where: 'skt:visarga'}
+      hi_by: sanstok
+      reviewed: false
+    - id: visarga.n#2
+      hi: छोड़ना, त्याग
+      en: letting go, emission, abandonment
+      usage: classical
+      source: {id: vaidya, where: 'visarga, p. 682'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyaYjana.n
+  lemma: vyaYjana
+  pos: n
+  nominal: {stem: vyaYjana, genders: [n]}
+  level: 3
+  topics: [language, food]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vyaYjana.n#1
+      hi: व्यंजन (क, ख, ग ...)
+      en: consonant
+      usage: technical
+      source: {id: vaidya, where: 'vyaYjana, p. 696'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vyaYjana.n#2
+      hi: चटनी, तरकारी
+      en: sauce, condiment
+      usage: classical
+      source: {id: vaidya, where: 'vyaYjana, p. 696'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viSezaRa.n
+  lemma: viSezaRa
+  pos: n
+  nominal: {stem: viSezaRa, genders: [n]}
+  level: 4
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viSezaRa.n#1
+      hi: विशेषण
+      en: adjective, qualifying word
+      usage: technical
+      source: {id: vaidya, where: 'viSezaRa, p. 678'}
+      hi_by: sanstok
+      reviewed: false
+    - id: viSezaRa.n#2
+      hi: पहचान, ख़ास गुण
+      en: distinguishing mark, attribute
+      usage: classical
+      source: {id: vaidya, where: 'viSezaRa, p. 678'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vAsara.n
+  lemma: vAsara
+  pos: n
+  nominal: {stem: vAsara, genders: [m, n]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vAsara.n#1
+      hi: दिन
+      en: day
+      usage: classical
+      source: {id: vaidya, where: 'vAsara, p. 656'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ravivAsara.n
+  lemma: ravivAsara
+  pos: n
+  nominal: {stem: ravivAsara, genders: [m, n]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: ravivAsara.n#1
+      hi: रविवार, इतवार
+      en: Sunday
+      usage: classical
+      source: {id: vaidya, where: 'ravivAsara, p. 606'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: somavAsara.n
+  lemma: somavAsara
+  pos: n
+  nominal: {stem: somavAsara, genders: [m, n]}
+  level: 3
+  topics: [time]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: somavAsara.n#1
+      hi: सोमवार
+      en: Monday
+      usage: classical
+      source: {id: dcs_lookup, where: '101271'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: maNgalavAsara.n
+  lemma: maNgalavAsara
+  pos: n
+  nominal: {stem: maNgalavAsara, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: maNgalavAsara.n#1
+      hi: मंगलवार
+      en: Tuesday
+      usage: classical
+      source: {id: dcs_lookup, where: '26673'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: buDavAsara.n
+  lemma: buDavAsara
+  pos: n
+  nominal: {stem: buDavAsara, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [vaidya]
+  senses:
+    - id: buDavAsara.n#1
+      hi: बुधवार
+      en: Wednesday
+      usage: classical
+      source: {id: vaidya, where: 'buDavAsara, p. 511'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: guruvAsara.n
+  lemma: guruvAsara
+  pos: n
+  nominal: {stem: guruvAsara, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [vaidya]
+  senses:
+    - id: guruvAsara.n#1
+      hi: गुरुवार, बृहस्पतिवार
+      en: Thursday
+      usage: classical
+      source: {id: vaidya, where: 'guruvAsara, p. 246'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SukravAsara.n
+  lemma: SukravAsara
+  pos: n
+  nominal: {stem: SukravAsara, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: SukravAsara.n#1
+      hi: शुक्रवार
+      en: Friday
+      usage: classical
+      source: {id: vaidya, where: 'SukravAsara, p. 722'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SanivAsara.n
+  lemma: SanivAsara
+  pos: n
+  nominal: {stem: SanivAsara, genders: [m]}
+  level: 3
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: SanivAsara.n#1
+      hi: शनिवार
+      en: Saturday
+      usage: classical
+      source: {id: vaidya, where: 'SanivAsara, p. 707'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samAcArapatra.n
+  lemma: samAcArapatra
+  pos: n
+  nominal: {stem: samAcArapatra, genders: [n]}
+  level: 2
+  topics: [modern, language]
+  checked: [by_rule]
+  senses:
+    - id: samAcArapatra.n#1
+      hi: अख़बार, समाचारपत्र
+      en: newspaper
+      usage: modern
+      source: {id: by_rule, where: 'samAcAra + patra (2.2.8)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sasneham.ind
+  lemma: sasneham
+  pos: ind
+  level: 3
+  topics: [feelings, language]
+  checked: [vidyut_kosha]
+  senses:
+    - id: sasneham.ind#1
+      hi: प्यार से, सस्नेह
+      en: with love, affectionately
+      usage: classical
+      note: {hi: 'पत्र के शुरू या अंत में बराबर वालों और छोटों के लिए।', en: 'In a letter it is for equals and younger people.'}
+      source: {id: by_rule, where: 'sa + sneha (2.1.6, 6.3.81)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: smaraRIya.adj
+  lemma: smaraRIya
+  pos: adj
+  nominal: {stem: smaraRIya, genders: [m, f, n], feminine: smaraRIyA}
+  level: 3
+  topics: [memory]
+  checked: [vidyut_kosha]
+  senses:
+    - id: smaraRIya.adj#1
+      hi: याद रखने योग्य, स्मरणीय
+      en: to be remembered, memorable
+      usage: classical
+      source: {id: by_rule, where: 'smf + anIyar (3.1.96)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Dyeya.adj
+  lemma: Dyeya
+  pos: adj
+  nominal: {stem: Dyeya, genders: [m, f, n], feminine: DyeyA}
+  level: 4
+  topics: [thinking]
+  checked: [vidyut_kosha]
+  senses:
+    - id: Dyeya.adj#1
+      hi: ध्यान करने योग्य, जिस पर ध्यान रखना है
+      en: to be kept in mind, to be meditated on
+      usage: classical
+      source: {id: by_rule, where: 'DyE + yat (3.1.97)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rudat.adj
+  lemma: rudat
+  pos: adj
+  nominal: {stem: rudat, genders: [m, f, n], feminine: rudatI}
+  level: 3
+  topics: [feelings]
+  checked: [vidyut_kosha]
+  senses:
+    - id: rudat.adj#1
+      hi: रोता हुआ
+      en: weeping, crying
+      usage: classical
+      source: {id: by_rule, where: 'rud + Satf (3.2.124)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SayAna.adj
+  lemma: SayAna
+  pos: adj
+  nominal: {stem: SayAna, genders: [m, f, n], feminine: SayAnA}
+  level: 3
+  topics: [body, home]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: SayAna.adj#1
+      hi: लेटा हुआ, सोता हुआ
+      en: lying down, sleeping
+      usage: classical
+      source: {id: by_rule, where: 'SI + SAnac (3.2.124)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AsIna.adj
+  lemma: AsIna
+  pos: adj
+  nominal: {stem: AsIna, genders: [m, f, n], feminine: AsInA}
+  level: 3
+  topics: [body, home]
+  checked: [vidyut_kosha]
+  senses:
+    - id: AsIna.adj#1
+      hi: बैठा हुआ
+      en: seated, sitting
+      usage: classical
+      source: {id: by_rule, where: 'As + SAnac (3.2.124, 7.2.83)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kampamAna.adj
+  lemma: kampamAna
+  pos: adj
+  nominal: {stem: kampamAna, genders: [m, f, n], feminine: kampamAnA}
+  level: 3
+  topics: [body, feelings]
+  checked: [vidyut_kosha]
+  senses:
+    - id: kampamAna.adj#1
+      hi: काँपता हुआ
+      en: trembling, shaking
+      usage: classical
+      source: {id: by_rule, where: 'kamp + SAnac (3.2.124, 7.2.82)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dinANka.n
+  lemma: dinANka
+  pos: n
+  nominal: {stem: dinANka, genders: [m]}
+  level: 3
+  topics: [modern, time]
+  checked: [notes-dates]
+  senses:
+    - id: dinANka.n#1
+      hi: तारीख, दिनांक
+      en: date (day of the month)
+      usage: modern
+      source: {id: notes-dates, where: 'A5'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mahattA.n
+  lemma: mahattA
+  pos: n
+  nominal: {stem: mahattA, genders: [f]}
+  level: 4
+  topics: [virtue]
+  checked: [vidyut_kosha]
+  senses:
+    - id: mahattA.n#1
+      hi: बड़प्पन, महत्ता
+      en: greatness
+      usage: classical
+      note: {hi: '“महत्त्वम्” का भी यही अर्थ है और वह अधिक चलता है।', en: 'The word mahattvam means the same and is commoner.'}
+      source: {id: by_rule, where: 'mahat + tal (5.1.119)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vidvattA.n
+  lemma: vidvattA
+  pos: n
+  nominal: {stem: vidvattA, genders: [f]}
+  level: 4
+  topics: [learning, virtue]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vidvattA.n#1
+      hi: विद्वत्ता, पांडित्य
+      en: learning, scholarship
+      usage: classical
+      source: {id: by_rule, where: 'vidvas + tal (5.1.119)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: manuzyatva.n
+  lemma: manuzyatva
+  pos: n
+  nominal: {stem: manuzyatva, genders: [n]}
+  level: 4
+  topics: [people, virtue]
+  checked: [vidyut_kosha]
+  senses:
+    - id: manuzyatva.n#1
+      hi: मनुष्य होना, मनुष्यता
+      en: being human, humanity
+      usage: classical
+      source: {id: by_rule, where: 'manuzya + tva (5.1.119)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saparivAra.adj
+  lemma: saparivAra
+  pos: adj
+  nominal: {stem: saparivAra, genders: [m, f, n], feminine: saparivArA}
+  level: 3
+  topics: [family]
+  checked: [vidyut_kosha]
+  senses:
+    - id: saparivAra.adj#1
+      hi: परिवार के साथ, सपरिवार
+      en: with one's family or attendants
+      usage: classical
+      source: {id: by_rule, where: 'sa + parivAra (2.2.28, 6.3.82)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pratiSata.n
+  lemma: pratiSata
+  pos: n
+  nominal: {stem: pratiSata, genders: [n]}
+  level: 4
+  topics: [modern, number]
+  checked: [notes-dates]
+  senses:
+    - id: pratiSata.n#1
+      hi: प्रतिशत, सैकड़े में
+      en: per cent
+      usage: modern
+      note: {hi: 'संख्या के साथ “प्रतिशतम्” नहीं बदलता।', en: 'After a number the form pratiśatam does not change.'}
+      source: {id: notes-dates, where: 'A2'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dedIpyamAna.adj
+  lemma: dedIpyamAna
+  pos: adj
+  nominal: {stem: dedIpyamAna, genders: [m, f, n], feminine: dedIpyamAnA}
+  level: 5
+  topics: [light]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: dedIpyamAna.adj#1
+      hi: खूब चमकता हुआ, दमकता हुआ
+      en: blazing, shining brightly
+      usage: classical
+      source: {id: vaidya, where: 'dedIpyamAna, p. 342'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SrotfgaRa.n
+  lemma: SrotfgaRa
+  pos: n
+  nominal: {stem: SrotfgaRa, genders: [m]}
+  level: 4
+  topics: [speech, people]
+  checked: [by_rule]
+  senses:
+    - id: SrotfgaRa.n#1
+      hi: सुनने वाले, श्रोतागण
+      en: audience, listeners
+      usage: classical
+      source: {id: by_rule, where: 'Srotf + gaRa (2.2.8)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udDIpana.n
+  lemma: udDIpana
+  pos: n
+  nominal: {stem: udDIpana, genders: [n]}
+  level: 5
+  topics: [feelings, art]
+  checked: [by_rule]
+  senses:
+    - id: udDIpana.n#1
+      hi: भड़काना, तेज़ करना
+      en: kindling, stirring up
+      usage: classical
+      source: {id: by_rule, where: 'ud + dIp + lyuw (3.3.115)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kavitva.n
+  lemma: kavitva
+  pos: n
+  nominal: {stem: kavitva, genders: [n]}
+  level: 4
+  topics: [art, language]
+  checked: [vidyut_kosha]
+  senses:
+    - id: kavitva.n#1
+      hi: कवि होना, कविता की शक्ति
+      en: being a poet, poetic power
+      usage: classical
+      source: {id: by_rule, where: 'kavi + tva (5.1.119)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: leKikA.n
+  lemma: leKikA
+  pos: n
+  nominal: {stem: leKikA, genders: [f]}
+  level: 1
+  topics: [language, people]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: leKikA.n#1
+      hi: लेखिका, लिखने वाली
+      en: woman writer
+      usage: classical
+      source: {id: by_rule, where: 'leKaka + wAp (4.1.4, 7.3.44)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aDyApikA.n
+  lemma: aDyApikA
+  pos: n
+  nominal: {stem: aDyApikA, genders: [f]}
+  level: 1
+  topics: [learning, people]
+  checked: [by_rule]
+  senses:
+    - id: aDyApikA.n#1
+      hi: अध्यापिका, शिक्षिका
+      en: teacher (woman)
+      usage: modern
+      source: {id: by_rule, where: 'aDyApaka + wAp (4.1.4, 7.3.44)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kavayitrI.n
+  lemma: kavayitrI
+  pos: n
+  nominal: {stem: kavayitrI, genders: [f]}
+  level: 2
+  topics: [language, people]
+  checked: [by_rule]
+  senses:
+    - id: kavayitrI.n#1
+      hi: कवयित्री
+      en: poetess, woman poet
+      usage: modern
+      source: {id: by_rule, where: 'kavayitf + NIp (4.1.5)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: atyuttama.adj
+  lemma: atyuttama
+  pos: adj
+  nominal: {stem: atyuttama, genders: [m, f, n], feminine: atyuttamA}
+  level: 2
+  topics: [virtue]
+  checked: [dcs_lookup]
+  senses:
+    - id: atyuttama.adj#1
+      hi: अत्युत्तम, बहुत बढ़िया
+      en: excellent, the very best
+      usage: classical
+      source: {id: by_rule, where: 'ati + uttama (2.2.18)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BAratIya.adj
+  lemma: BAratIya
+  pos: adj
+  nominal: {stem: BAratIya, genders: [m, f, n], feminine: BAratIyA}
+  level: 1
+  topics: [places, people]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: BAratIya.adj#1
+      hi: भारतीय, भारत का
+      en: Indian, of India
+      usage: modern
+      note: {hi: 'पुराने साहित्य में इसका अर्थ है “भरत या महाभारत का”।', en: 'In old texts it means “of Bharata” or “of the Mahābhārata”.'}
+      source: {id: by_rule, where: 'BArata + Ca (4.2.114)'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kalama.n
+  lemma: kalama
+  pos: n
+  nominal: {stem: kalama, genders: [m]}
+  level: 1
+  topics: [language, things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kalama.n#1
+      hi: कलम
+      en: pen
+      usage: classical
+      note: {hi: '“लेखनी” भी यही है। संस्कृत में कलम पुल्लिंग है।', en: 'The word lekhanī means the same. It is masculine in Sanskrit.'}
+      source: {id: vaidya, where: 'kalama, p. 174'}
+      hi_by: sanstok
+      reviewed: false
+    - id: kalama.n#2
+      hi: एक तरह का धान
+      en: a kind of rice
+      usage: classical
+      source: {id: vaidya, where: 'kalama, p. 174'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vAdana.n
+  lemma: vAdana
+  pos: n
+  nominal: {stem: vAdana, genders: [n]}
+  level: 2
+  topics: [time, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vAdana.n#1
+      hi: बजे (घड़ी का समय)
+      en: o'clock
+      usage: modern
+      note: {hi: '“दशवादने” = दस बजे।', en: 'So daśavādane means “at ten o''clock”.'}
+      source: {id: notes-dates, where: 'A6'}
+      hi_by: sanstok
+      reviewed: false
+    - id: vAdana.n#2
+      hi: बजाना, वादन
+      en: playing an instrument
+      usage: classical
+      source: {id: vaidya, where: 'vAdana, p. 652'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BavadIya.adj
+  lemma: BavadIya
+  pos: adj
+  nominal: {stem: BavadIya, genders: [m, f, n], feminine: BavadIyA}
+  level: 2
+  topics: [language, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BavadIya.adj#1
+      hi: आपका
+      en: your (respectful)
+      usage: classical
+      source: {id: vaidya, where: 'BavadIya, p. 521'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: DAvana.n
+  lemma: DAvana
+  pos: n
+  nominal: {stem: DAvana, genders: [n]}
+  level: 2
+  topics: [motion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: DAvana.n#1
+      hi: दौड़, दौड़ना
+      en: running
+      usage: classical
+      source: {id: vaidya, where: 'DAvana, p. 359'}
+      hi_by: sanstok
+      reviewed: false
+    - id: DAvana.n#2
+      hi: धोना, साफ़ करना
+      en: washing, cleaning
+      usage: classical
+      source: {id: vaidya, where: 'DAvana, p. 359'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mUzika.n
+  lemma: mUzika
+  pos: n
+  nominal: {stem: mUzika, genders: [m]}
+  level: 2
+  topics: [animals]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mUzika.n#1
+      hi: चूहा
+      en: mouse, rat
+      usage: classical
+      source: {id: vaidya, where: 'mUzika, p. 581'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ava-DA.v3
+  lemma: avaDA
+  pos: v
+  verb: {root: DA, gana: 3, prefixes: [ava], upadesha: 'quDA\Y', padas: [A, P]}
+  present: avadaDAti
+  level: 3
+  topics: [thinking]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: ava-DA.v3#1
+      hi: ध्यान देना
+      en: to pay attention
+      usage: classical
+      note: {hi: '“अवधेहि” = ध्यान दो।', en: 'So avadhehi means “pay attention”.'}
+      source: {id: dcs_lookup, where: '159534'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ava-DA.v3#2
+      hi: रखना, भीतर रखना
+      en: to place, to put in
+      usage: classical
+      source: {id: dcs_lookup, where: '159534'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBi-lakz.v10
+  lemma: aBilakzay
+  pos: v
+  verb: {root: lakz, gana: 10, prefixes: [aBi], upadesha: 'lakza~', padas: [P, A]}
+  present: aBilakzayati
+  level: 4
+  topics: [senses, thinking]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: aBi-lakz.v10#1
+      hi: ध्यान से देखना, पहचानना
+      en: to notice, to recognise
+      usage: classical
+      source: {id: dcs_lookup, where: '158925'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pA.v1.2
+  lemma: pAyay
+  pos: v
+  verb: {root: pA, gana: 1, prefixes: [], upadesha: 'pA\', padas: [P], derived: causative}
+  present: pAyayati
+  level: 3
+  topics: [food, giving]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pA.v1.2#1
+      hi: पिलाना
+      en: to give to drink
+      usage: classical
+      source: {id: vaidya, where: 'pA, p. 426'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: karmakAra.n
+  lemma: karmakAra
+  pos: n
+  nominal: {stem: karmakAra, genders: [m]}
+  level: 3
+  topics: [work, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: karmakAra.n#1
+      hi: कारीगर, काम करने वाला
+      en: workman, artisan
+      usage: classical
+      source: {id: vaidya, where: 'karmakAra, p. 172'}
+      hi_by: sanstok
+      reviewed: false
+    - id: karmakAra.n#2
+      hi: लोहार
+      en: blacksmith
+      usage: classical
+      source: {id: vaidya, where: 'karmakAra, p. 172'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: samrAj.n
+  lemma: samrAj
+  pos: n
+  nominal: {stem: samrAj, genders: [m]}
+  level: 4
+  topics: [people, society]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: samrAj.n#1
+      hi: सम्राट, राजाओं का राजा
+      en: emperor, sovereign
+      usage: classical
+      source: {id: vaidya, where: 'samrAj, p. 765'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: garIyas.adj
+  lemma: garIyas
+  pos: adj
+  nominal: {stem: garIyas, genders: [m, f, n], feminine: garIyasI}
+  level: 4
+  topics: [size, virtue]
+  checked: [vaidya, dcs_lookup, wiktionary]
+  senses:
+    - id: garIyas.adj#1
+      hi: अधिक भारी, अधिक महत्त्व का
+      en: heavier, more important
+      usage: classical
+      note: {hi: '“गुरु” (भारी, बड़ा) का तुलना वाला रूप। जिससे तुलना हो, वह पंचमी में।', en: 'This is the comparative of guru. What it is compared with stands in the ablative.'}
+      source: {id: vaidya, where: 'garIyas, p. 236'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vidyArTa.n
+  lemma: vidyArTa
+  pos: n
+  nominal: {stem: vidyArTa, genders: [m]}
+  level: 4
+  topics: [learning]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: vidyArTa.n#1
+      hi: विद्या की चाह, विद्या का प्रयोजन
+      en: the pursuit of learning
+      usage: classical
+      note: {hi: '“विद्यार्थम्” = विद्या के लिए।', en: 'So vidyārtham means “for the sake of learning”.'}
+      source: {id: vaidya, where: 'vidyArTa, p. 664'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tadanantaram.ind
+  lemma: tadanantaram
+  pos: ind
+  level: 3
+  topics: [time, linking]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: tadanantaram.ind#1
+      hi: उसके बाद, इसके तुरंत बाद
+      en: after that, thereupon
+      usage: classical
+      source: {id: vaidya, where: 'tadanantaram, p. 301'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pragfhya.n
+  lemma: pragfhya
+  pos: n
+  nominal: {stem: pragfhya, genders: [n, m]}
+  level: 5
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pragfhya.n#1
+      hi: प्रगृह्य (वह स्वर जो अगले स्वर से नहीं जुड़ता)
+      en: a vowel or word kept apart from sandhi
+      usage: technical
+      source: {id: vaidya, where: 'pragfhya, p. 458'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: tyAgin.adj
+  lemma: tyAgin
+  pos: adj
+  nominal: {stem: tyAgin, genders: [m, f, n], feminine: tyAginI}
+  level: 4
+  topics: [virtue, giving]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: tyAgin.adj#1
+      hi: त्यागी, छोड़ने वाला
+      en: giving up, renouncing
+      usage: classical
+      source: {id: vaidya, where: 'tyAgin, p. 317'}
+      hi_by: sanstok
+      reviewed: false
+    - id: tyAgin.adj#2
+      hi: दानी, देने वाला
+      en: generous, giving
+      usage: classical
+      source: {id: vaidya, where: 'tyAgin, p. 317'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sAmAjika.adj
+  lemma: sAmAjika
+  pos: adj
+  nominal: {stem: sAmAjika, genders: [m, f, n], feminine: sAmAjikI}
+  level: 4
+  topics: [society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sAmAjika.adj#1
+      hi: सामाजिक, समाज का
+      en: social
+      usage: modern
+      note: {hi: 'पुराने साहित्य में इसका अर्थ है “सभा का”। पुल्लिंग संज्ञा का अर्थ है “दर्शक”।', en: 'In old texts it means “of an assembly” or, as a masculine noun, “spectator”.'}
+      source: {id: vaidya, where: 'sAmAjika, p. 774'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rAzwrIya.adj
+  lemma: rAzwrIya
+  pos: adj
+  nominal: {stem: rAzwrIya, genders: [m, f, n], feminine: rAzwrIyA}
+  level: 4
+  topics: [society]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAzwrIya.adj#1
+      hi: राष्ट्रीय, देश का
+      en: national
+      usage: modern
+      note: {hi: 'पुराना रूप “राष्ट्रिय” है (४.२.९३)।', en: 'The older form is rāṣṭriya (4.2.93).'}
+      source: {id: wiktionary, where: 'राष्ट्रीय'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yaTASakti.ind
+  lemma: yaTASakti
+  pos: ind
+  level: 3
+  topics: [manner]
+  checked: [vaidya, dcs_lookup]
+  senses:
+    - id: yaTASakti.ind#1
+      hi: शक्ति भर, जितना हो सके
+      en: as far as one can, to the best of one's power
+      usage: classical
+      source: {id: vaidya, where: 'yaTASakti, p. 591'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pItAmbara.n
+  lemma: pItAmbara
+  pos: n
+  nominal: {stem: pItAmbara, genders: [m]}
+  level: 4
+  topics: [religion, names]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pItAmbara.n#1
+      hi: पीतांबर, विष्णु या कृष्ण (पीले वस्त्र वाले)
+      en: Viṣṇu or Kṛṣṇa, the one in yellow garments
+      usage: classical
+      source: {id: vaidya, where: 'pItAmbara, p. 440'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: klizwa.adj
+  lemma: klizwa
+  pos: adj
+  nominal: {stem: klizwa, genders: [m, f, n], feminine: klizwA}
+  level: 4
+  topics: [language, thinking]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: klizwa.adj#1
+      hi: उलझा हुआ, समझने में कठिन
+      en: hard to understand, laboured (of language)
+      usage: classical
+      source: {id: dcs_lookup, where: '134704'}
+      hi_by: sanstok
+      reviewed: false
+    - id: klizwa.adj#2
+      hi: दुखी, सताया हुआ
+      en: distressed, afflicted
+      usage: classical
+      source: {id: dcs_lookup, where: '134704'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: no.ind
+  lemma: 'no'
+  pos: ind
+  level: 4
+  topics: [linking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: no.ind#1
+      hi: नहीं
+      en: not
+      usage: classical
+      note: {hi: '“नो चेत्” = नहीं तो।', en: 'The phrase no cet means “otherwise”.'}
+      source: {id: vaidya, where: 'no, p. 399'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pariBAzA.n
+  lemma: pariBAzA
+  pos: n
+  nominal: {stem: pariBAzA, genders: [f]}
+  level: 4
+  topics: [language, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pariBAzA.n#1
+      hi: परिभाषा, पारिभाषिक शब्द
+      en: definition, technical term
+      usage: classical
+      source: {id: vaidya, where: 'pariBAzA, p. 418'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AsTAna.n
+  lemma: AsTAna
+  pos: n
+  nominal: {stem: AsTAna, genders: [n]}
+  level: 5
+  topics: [places, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AsTAna.n#1
+      hi: राजसभा, दरबार
+      en: royal court, hall of audience
+      usage: classical
+      source: {id: vaidya, where: 'AsTAna, p. 113'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dvaya.n
+  lemma: dvaya
+  pos: n
+  nominal: {stem: dvaya, genders: [n]}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: dvaya.n#1
+      hi: दो का समूह, जोड़ा
+      en: a pair, two together
+      usage: classical
+      source: {id: vaidya, where: 'dvaya, p. 349'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mumukzu.adj
+  lemma: mumukzu
+  pos: adj
+  nominal: {stem: mumukzu, genders: [m, f, n], feminine: mumukzu}
+  level: 5
+  topics: [religion, wish]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: mumukzu.adj#1
+      hi: मोक्ष चाहने वाला
+      en: longing for liberation
+      usage: classical
+      source: {id: vaidya, where: 'mumukzu, p. 578'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kf.v8.3
+  lemma: cikIrz
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [], upadesha: 'qukf\Y', padas: [P], derived: desiderative}
+  present: cikIrzati
+  level: 5
+  topics: [wish, work]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: kf.v8.3#1
+      hi: करना चाहना
+      en: to wish to do
+      usage: classical
+      source: {id: dcs_lookup, where: '169939'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: svI-kf.v8
+  lemma: svIkf
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [svI], upadesha: 'qukf\Y', padas: [P, A]}
+  present: svIkaroti
+  level: 4
+  topics: [giving, thinking]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: svI-kf.v8#1
+      hi: अपनाना, स्वीकार करना
+      en: to make one's own, to accept
+      usage: classical
+      source: {id: dcs_lookup, where: '167424'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: spazwI-kf.v8
+  lemma: spazwIkf
+  pos: v
+  verb: {root: kf, gana: 8, prefixes: [spazwI], upadesha: 'qukf\Y', padas: [P, A]}
+  present: spazwIkaroti
+  level: 4
+  topics: [speech, learning]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: spazwI-kf.v8#1
+      hi: स्पष्ट करना, समझाना
+      en: to make clear, to explain
+      usage: classical
+      source: {id: dcs_lookup, where: '170105'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: nizkarza.n
+  lemma: nizkarza
+  pos: n
+  nominal: {stem: nizkarza, genders: [m]}
+  level: 5
+  topics: [thinking, language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: nizkarza.n#1
+      hi: निचोड़, निष्कर्ष, सार
+      en: the essence, conclusion
+      usage: classical
+      source: {id: vaidya, where: 'nizkarza, p. 392'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upasaMhAra.n
+  lemma: upasaMhAra
+  pos: n
+  nominal: {stem: upasaMhAra, genders: [m]}
+  level: 5
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: upasaMhAra.n#1
+      hi: समापन, उपसंहार
+      en: conclusion, summing up
+      usage: classical
+      source: {id: vaidya, where: 'upasaMhAra, p. 142'}
+      hi_by: sanstok
+      reviewed: false
+    - id: upasaMhAra.n#2
+      hi: समेटना, पीछे खींचना
+      en: drawing in, withdrawing
+      usage: classical
+      source: {id: vaidya, where: 'upasaMhAra, p. 142'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saBya.n
+  lemma: saBya
+  pos: n
+  nominal: {stem: saBya, genders: [m]}
+  level: 4
+  topics: [society, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saBya.n#1
+      hi: सभा का सदस्य, सभा में बैठा व्यक्ति
+      en: member of an assembly
+      usage: classical
+      note: {hi: 'हिन्दी का “सभ्य” (शिष्ट) संस्कृत में विशेषण है।', en: 'As an adjective it means “polite”, as in Hindi.'}
+      source: {id: vaidya, where: 'saBya, p. 756'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBinandana.n
+  lemma: aBinandana
+  pos: n
+  nominal: {stem: aBinandana, genders: [n]}
+  level: 4
+  topics: [speech, feelings]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: aBinandana.n#1
+      hi: बधाई, अभिनंदन, सराहना
+      en: congratulation, praise
+      usage: classical
+      note: {hi: 'जिसे बधाई दें, वह चतुर्थी में रखा जाता है।', en: 'The person congratulated is put in the dative.'}
+      source: {id: vaidya, where: 'aBinandana, p. 48'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: udDaraRa.n
+  lemma: udDaraRa
+  pos: n
+  nominal: {stem: udDaraRa, genders: [n]}
+  level: 5
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: udDaraRa.n#1
+      hi: उद्धरण
+      en: quotation
+      usage: modern
+      note: {hi: 'मूल अर्थ है “निकालना”। “उद्धरण” वाला अर्थ आज का है।', en: 'It is literally “taking out”, and the sense “quotation” is modern.'}
+      source: {id: vaidya, where: 'udDaraRa, p. 132'}
+      hi_by: sanstok
+      reviewed: false
+    - id: udDaraRa.n#2
+      hi: निकालना, उबारना
+      en: taking out, rescuing
+      usage: classical
+      source: {id: vaidya, where: 'udDaraRa, p. 132'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kartftva.n
+  lemma: kartftva
+  pos: n
+  nominal: {stem: kartftva, genders: [n]}
+  level: 5
+  topics: [work, language]
+  checked: [vidyut_kosha, wiktionary]
+  senses:
+    - id: kartftva.n#1
+      hi: रचयिता होना, कर्ता होना
+      en: authorship, being the doer
+      usage: classical
+      source: {id: wiktionary, where: 'कर्तृत्व'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: punarukti.n
+  lemma: punarukti
+  pos: n
+  nominal: {stem: punarukti, genders: [f]}
+  level: 5
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: punarukti.n#1
+      hi: दोहराना, पुनरुक्ति
+      en: repetition, saying again
+      usage: classical
+      source: {id: vaidya, where: 'punarukti, p. 443'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aprasidDa.adj
+  lemma: aprasidDa
+  pos: adj
+  nominal: {stem: aprasidDa, genders: [m, f, n], feminine: aprasidDA}
+  level: 4
+  topics: [knowing]
+  checked: [dcs_lookup, vidyut_kosha]
+  senses:
+    - id: aprasidDa.adj#1
+      hi: अनजाना, जो प्रसिद्ध नहीं
+      en: little known, obscure
+      usage: classical
+      source: {id: dcs_lookup, where: '21794'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ojas.n
+  lemma: ojas
+  pos: n
+  nominal: {stem: ojas, genders: [n]}
+  level: 4
+  topics: [body, virtue]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ojas.n#1
+      hi: तेज, बल, ओज
+      en: vigour, strength
+      usage: classical
+      source: {id: vaidya, where: 'ojas, p. 155'}
+      hi_by: sanstok
+      reviewed: false
+    - id: ojas.n#2
+      hi: ओज (लेख का बल, समास-भरी शैली)
+      en: force of style, rich in compounds
+      usage: technical
+      source: {id: vaidya, where: 'ojas, p. 155'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rUpaka.n
+  lemma: rUpaka
+  pos: n
+  nominal: {stem: rUpaka, genders: [n]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rUpaka.n#1
+      hi: रूपक (जहाँ एक चीज़ को दूसरी ही कह दें)
+      en: metaphor
+      usage: technical
+      source: {id: vaidya, where: 'rUpaka, p. 614'}
+      hi_by: sanstok
+      reviewed: false
+    - id: rUpaka.n#2
+      hi: नाटक, दृश्य काव्य
+      en: drama, a play
+      usage: technical
+      source: {id: vaidya, where: 'rUpaka, p. 614'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upameya.n
+  lemma: upameya
+  pos: n
+  nominal: {stem: upameya, genders: [n]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: upameya.n#1
+      hi: उपमेय (जिसकी तुलना की जाए)
+      en: the thing compared
+      usage: technical
+      source: {id: vaidya, where: 'upameya, p. 140'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: upamAna.n
+  lemma: upamAna
+  pos: n
+  nominal: {stem: upamAna, genders: [n]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: upamAna.n#1
+      hi: उपमान (जिससे तुलना की जाए)
+      en: what something is compared to
+      usage: technical
+      source: {id: vaidya, where: 'upamAna, p. 140'}
+      hi_by: sanstok
+      reviewed: false
+    - id: upamAna.n#2
+      hi: तुलना
+      en: comparison
+      usage: classical
+      source: {id: vaidya, where: 'upamAna, p. 140'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yamaka.n
+  lemma: yamaka
+  pos: n
+  nominal: {stem: yamaka, genders: [n]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: yamaka.n#1
+      hi: यमक (वही अक्षर दूसरे अर्थ में दोहराना)
+      en: repetition of the same syllables in another sense
+      usage: technical
+      source: {id: vaidya, where: 'yamaka, p. 594'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyaYjanA.n
+  lemma: vyaYjanA
+  pos: n
+  nominal: {stem: vyaYjanA, genders: [f]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: vyaYjanA.n#1
+      hi: व्यंजना, शब्दों से झलकने वाला अर्थ
+      en: suggestion, implied meaning
+      usage: technical
+      source: {id: dcs_lookup, where: '120950'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anukaraRa.n
+  lemma: anukaraRa
+  pos: n
+  nominal: {stem: anukaraRa, genders: [n]}
+  level: 4
+  topics: [learning, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: anukaraRa.n#1
+      hi: नकल, अनुकरण
+      en: imitation
+      usage: classical
+      source: {id: vaidya, where: 'anukaraRa, p. 22'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yati.n
+  lemma: yati
+  pos: n
+  nominal: {stem: yati, genders: [f]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yati.n#1
+      hi: यति, छंद में ठहराव
+      en: caesura, the pause in a verse
+      usage: technical
+      note: {hi: '“यतिः” (संन्यासी) पुल्लिंग है और अलग शब्द है।', en: 'The masculine yatiḥ, “ascetic”, is a different word.'}
+      source: {id: vaidya, where: 'yati, p. 590'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yati.n.2
+  lemma: yati
+  pos: n
+  nominal: {stem: yati, genders: [m]}
+  level: 5
+  topics: [religion, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yati.n.2#1
+      hi: संन्यासी, यति
+      en: ascetic
+      usage: classical
+      note: {hi: '“यतिः” (छंद का ठहराव) स्त्रीलिंग है और अलग शब्द है।', en: 'The feminine yatiḥ, “pause in a verse”, is a different word.'}
+      source: {id: vaidya, where: 'yati, p. 590'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anuzwuB.n
+  lemma: anuzwuB
+  pos: n
+  nominal: {stem: anuzwuB, genders: [f]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anuzwuB.n#1
+      hi: अनुष्टुभ् छंद (आठ अक्षर के चार पाद)
+      en: the anuṣṭubh metre, four quarters of eight syllables
+      usage: technical
+      source: {id: vaidya, where: 'anuzwuB, p. 27'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pUrvArDa.n
+  lemma: pUrvArDa
+  pos: n
+  nominal: {stem: pUrvArDa, genders: [m]}
+  level: 5
+  topics: [language, time]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: pUrvArDa.n#1
+      hi: पहला आधा, पूर्वार्ध
+      en: the first half
+      usage: classical
+      source: {id: vaidya, where: 'pUrvArDa, p. 449'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pUraRa.n
+  lemma: pUraRa
+  pos: n
+  nominal: {stem: pUraRa, genders: [n]}
+  level: 5
+  topics: [learning, work]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pUraRa.n#1
+      hi: पूरा करना, भरना
+      en: completing, filling
+      usage: classical
+      note: {hi: '“समस्यापूरणम्” = दी हुई पंक्ति से श्लोक पूरा करना।', en: 'So samasyāpūraṇam is completing a verse from a given line.'}
+      source: {id: dcs_lookup, where: '145576'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vasantatilakA.n
+  lemma: vasantatilakA
+  pos: n
+  nominal: {stem: vasantatilakA, genders: [f]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, vidyut_kosha]
+  senses:
+    - id: vasantatilakA.n#1
+      hi: वसंततिलका छंद (चौदह अक्षर का पाद)
+      en: the vasantatilakā metre, fourteen syllables to a quarter
+      usage: technical
+      source: {id: vaidya, where: 'vasantatilakA, p. 647'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: AryA.n
+  lemma: AryA
+  pos: n
+  nominal: {stem: AryA, genders: [f]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: AryA.n#1
+      hi: आर्या छंद (मात्राओं से गिना जाता है)
+      en: the āryā metre, counted by length and not by syllables
+      usage: technical
+      source: {id: vaidya, where: 'AryA, p. 108'}
+      hi_by: sanstok
+      reviewed: false
+    - id: AryA.n#2
+      hi: आदरणीय स्त्री
+      en: a respectable lady
+      usage: classical
+      source: {id: vaidya, where: 'AryA, p. 108'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMsmaraRa.n
+  lemma: saMsmaraRa
+  pos: n
+  nominal: {stem: saMsmaraRa, genders: [n]}
+  level: 4
+  topics: [memory, language]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: saMsmaraRa.n#1
+      hi: याद करना, स्मरण
+      en: remembering, recollection
+      usage: classical
+      source: {id: wiktionary, where: 'संस्मरण'}
+      hi_by: sanstok
+      reviewed: false
+    - id: saMsmaraRa.n#2
+      hi: संस्मरण (यादों का लेख)
+      en: memoir
+      usage: modern
+      source: {id: wiktionary, where: 'संस्मरण'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: padacCeda.n
+  lemma: padacCeda
+  pos: n
+  nominal: {stem: padacCeda, genders: [m]}
+  level: 5
+  topics: [language]
+  checked: [vaidya]
+  senses:
+    - id: padacCeda.n#1
+      hi: पद अलग करना, पदच्छेद
+      en: splitting a sentence into its words
+      usage: technical
+      source: {id: vaidya, where: 'padacCeda, p. 409'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anvaya.n
+  lemma: anvaya
+  pos: n
+  nominal: {stem: anvaya, genders: [m]}
+  level: 5
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: anvaya.n#1
+      hi: अन्वय (श्लोक के शब्द सीधे क्रम में)
+      en: the words of a verse put in prose order
+      usage: technical
+      source: {id: vaidya, where: 'anvaya, p. 34'}
+      hi_by: sanstok
+      reviewed: false
+    - id: anvaya.n#2
+      hi: वंश, संबंध
+      en: family line, connection
+      usage: classical
+      source: {id: vaidya, where: 'anvaya, p. 34'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: saMvat.ind
+  lemma: saMvat
+  pos: ind
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: saMvat.ind#1
+      hi: संवत्, विक्रम संवत् का वर्ष
+      en: a year, a year of the Vikrama era
+      usage: classical
+      source: {id: vaidya, where: 'saMvat, p. 740'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: CAtrA.n
+  lemma: CAtrA
+  pos: n
+  nominal: {stem: CAtrA, genders: [f]}
+  level: 1
+  topics: [learning, people]
+  checked: [vidyut_kosha, wiktionary]
+  senses:
+    - id: CAtrA.n#1
+      hi: छात्रा, पढ़ने वाली
+      en: student (girl), pupil
+      usage: classical
+      source: {id: wiktionary, where: 'छात्रा'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: SikzikA.n
+  lemma: SikzikA
+  pos: n
+  nominal: {stem: SikzikA, genders: [f]}
+  level: 1
+  topics: [learning, people]
+  checked: [vaidya, wiktionary]
+  senses:
+    - id: SikzikA.n#1
+      hi: शिक्षिका, अध्यापिका
+      en: teacher (woman)
+      usage: classical
+      source: {id: wiktionary, where: 'शिक्षिका'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: cikitsikA.n
+  lemma: cikitsikA
+  pos: n
+  nominal: {stem: cikitsikA, genders: [f]}
+  level: 2
+  topics: [work, body]
+  checked: [wiktionary]
+  senses:
+    - id: cikitsikA.n#1
+      hi: डॉक्टर (महिला), चिकित्सिका
+      en: doctor (woman)
+      usage: classical
+      source: {id: wiktionary, where: 'चिकित्सिका'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Bikzuka.n
+  lemma: Bikzuka
+  pos: n
+  nominal: {stem: Bikzuka, genders: [m]}
+  level: 2
+  topics: [people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Bikzuka.n#1
+      hi: भिखारी, भिक्षुक
+      en: beggar, mendicant
+      usage: classical
+      source: {id: vaidya, where: 'Bikzuka, p. 527'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dUraBAza.n
+  lemma: dUraBAza
+  pos: n
+  nominal: {stem: dUraBAza, genders: [m]}
+  level: 2
+  topics: [modern, things]
+  checked: [wiktionary]
+  senses:
+    - id: dUraBAza.n#1
+      hi: फ़ोन, टेलीफ़ोन
+      en: telephone
+      usage: modern
+      note: {hi: '“दूरवाणी” भी चलता है।', en: 'The word dūravāṇī is used too.'}
+      source: {id: wiktionary, where: 'दूरभाष'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Danavat.adj
+  lemma: Danavat
+  pos: adj
+  nominal: {stem: Danavat, genders: [m, f, n], feminine: DanavatI}
+  level: 2
+  topics: [trade, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Danavat.adj#1
+      hi: धनवान, अमीर
+      en: rich, wealthy
+      usage: classical
+      source: {id: vaidya, where: 'Danavat, p. 352'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sEnya.n
+  lemma: sEnya
+  pos: n
+  nominal: {stem: sEnya, genders: [n]}
+  level: 3
+  topics: [conflict, people]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: sEnya.n#1
+      hi: सेना
+      en: army
+      usage: classical
+      note: {hi: 'शब्द नपुंसक है। पुल्लिंग “सैन्यः” का अर्थ है “सैनिक”।', en: 'The word is neuter. The masculine sainyaḥ means “a soldier”.'}
+      source: {id: vaidya, where: 'sEnya, p. 796'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viDAna.n
+  lemma: viDAna
+  pos: n
+  nominal: {stem: viDAna, genders: [n]}
+  level: 4
+  topics: [work, manner]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: viDAna.n#1
+      hi: करने का ढंग, विधि
+      en: way of doing, method
+      usage: classical
+      source: {id: vaidya, where: 'viDAna, p. 665'}
+      hi_by: sanstok
+      reviewed: false
+    - id: viDAna.n#2
+      hi: बनाना, रचना
+      en: making, creating
+      usage: classical
+      source: {id: vaidya, where: 'viDAna, p. 665'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vidyamAna.adj
+  lemma: vidyamAna
+  pos: adj
+  nominal: {stem: vidyamAna, genders: [m, f, n], feminine: vidyamAnA}
+  level: 3
+  topics: [being]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vidyamAna.adj#1
+      hi: मौजूद, जो है
+      en: existing, present
+      usage: classical
+      source: {id: dcs_lookup, where: '121399'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: asta.n
+  lemma: asta
+  pos: n
+  nominal: {stem: asta, genders: [m]}
+  level: 3
+  topics: [nature, time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: asta.n#1
+      hi: डूबना, अस्त (सूरज या चाँद का)
+      en: setting (of the sun or moon)
+      usage: classical
+      note: {hi: '“अस्तं गच्छति” = डूबता है।', en: 'So astaṃ gacchati means “sets”.'}
+      source: {id: vaidya, where: 'asta, p. 88'}
+      hi_by: sanstok
+      reviewed: false
+    - id: asta.n#2
+      hi: पश्चिम का पर्वत, जिसके पीछे सूरज डूबता है
+      en: the western mountain behind which the sun sets
+      usage: classical
+      source: {id: vaidya, where: 'asta, p. 88'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: avagraha.n
+  lemma: avagraha
+  pos: n
+  nominal: {stem: avagraha, genders: [m]}
+  level: 4
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: avagraha.n#1
+      hi: 'अवग्रह (ऽ): यहाँ एक अ था'
+      en: the avagraha sign, written where an a has dropped out
+      usage: technical
+      source: {id: wiktionary, where: 'अवग्रह'}
+      hi_by: sanstok
+      reviewed: false
+    - id: avagraha.n#2
+      hi: सूखा, वर्षा का रुकना
+      en: drought
+      usage: classical
+      source: {id: vaidya, where: 'avagraha, p. 72'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pari-BU.v1
+  lemma: pariBU
+  pos: v
+  verb: {root: BU, gana: 1, prefixes: [pari], upadesha: 'BU', padas: [P]}
+  present: pariBavati
+  level: 4
+  topics: [conflict, faults]
+  checked: [dcs_lookup, ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: pari-BU.v1#1
+      hi: अपमान करना, नीचा दिखाना, हराना
+      en: to humiliate, to defeat
+      usage: classical
+      source: {id: dcs_lookup, where: '162103'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pari-BU.v1#2
+      hi: घेरना
+      en: to surround
+      usage: classical
+      source: {id: dcs_lookup, where: '162103'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pratIti.n
+  lemma: pratIti
+  pos: n
+  nominal: {stem: pratIti, genders: [f]}
+  level: 4
+  topics: [knowing, thinking]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pratIti.n#1
+      hi: समझ में आना, स्पष्ट ज्ञान
+      en: understanding, clear knowledge
+      usage: classical
+      source: {id: vaidya, where: 'pratIti, p. 468'}
+      hi_by: sanstok
+      reviewed: false
+    - id: pratIti.n#2
+      hi: विश्वास
+      en: conviction, trust
+      usage: classical
+      source: {id: vaidya, where: 'pratIti, p. 468'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: viSezya.n
+  lemma: viSezya
+  pos: n
+  nominal: {stem: viSezya, genders: [n]}
+  level: 4
+  topics: [language]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: viSezya.n#1
+      hi: विशेष्य, जिसकी विशेषता बताई जाए
+      en: the noun that an adjective describes
+      usage: technical
+      source: {id: vaidya, where: 'viSezya, p. 678'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yugala.n
+  lemma: yugala
+  pos: n
+  nominal: {stem: yugala, genders: [n]}
+  level: 4
+  topics: [number]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: yugala.n#1
+      hi: जोड़ी, युगल
+      en: a pair, couple
+      usage: classical
+      source: {id: vaidya, where: 'yugala, p. 598'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: anuprAsa.n
+  lemma: anuprAsa
+  pos: n
+  nominal: {stem: anuprAsa, genders: [m]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: anuprAsa.n#1
+      hi: अनुप्रास, एक ही व्यंजन का पास-पास लौटना
+      en: alliteration
+      usage: technical
+      source: {id: vaidya, where: 'anuprAsa, p. 24'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: avasAna.n
+  lemma: avasAna
+  pos: n
+  nominal: {stem: avasAna, genders: [n]}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: avasAna.n#1
+      hi: अंत, समाप्ति
+      en: end, conclusion
+      usage: classical
+      source: {id: vaidya, where: 'avasAna, p. 76'}
+      hi_by: sanstok
+      reviewed: false
+    - id: avasAna.n#2
+      hi: रुकना, ठहराव
+      en: a pause
+      usage: technical
+      source: {id: vaidya, where: 'avasAna, p. 76'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: aBinava.adj
+  lemma: aBinava
+  pos: adj
+  nominal: {stem: aBinava, genders: [m, f, n], feminine: aBinavA}
+  level: 4
+  topics: [time]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: aBinava.adj#1
+      hi: नया, ताज़ा
+      en: new, fresh
+      usage: classical
+      source: {id: vaidya, where: 'aBinava, p. 48'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mAtrA.n
+  lemma: mAtrA
+  pos: n
+  nominal: {stem: mAtrA, genders: [f]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mAtrA.n#1
+      hi: मात्रा (छोटा अ बोलने जितना समय)
+      en: mora, the time it takes to say a short a
+      usage: technical
+      source: {id: dcs_lookup, where: '78193'}
+      hi_by: sanstok
+      reviewed: false
+    - id: mAtrA.n#2
+      hi: माप, परिमाण
+      en: measure, quantity
+      usage: classical
+      note: {hi: 'हिन्दी में “मात्रा” स्वर का चिह्न भी है (ि, ी)।', en: 'In Hindi the word also names a vowel sign.'}
+      source: {id: vaidya, where: 'mAtrA, p. 567'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: puzpikA.n
+  lemma: puzpikA
+  pos: n
+  nominal: {stem: puzpikA, genders: [f]}
+  level: 5
+  topics: [language, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: puzpikA.n#1
+      hi: पुष्पिका (रचना के अंत में नाम, तिथि और स्थान की पंक्ति)
+      en: colophon, the closing words of a chapter or manuscript
+      usage: technical
+      source: {id: vaidya, where: 'puzpikA, p. 447'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pratilipi.n
+  lemma: pratilipi
+  pos: n
+  nominal: {stem: pratilipi, genders: [f]}
+  level: 5
+  topics: [language, things]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: pratilipi.n#1
+      hi: प्रतिलिपि, नकल
+      en: a copy, transcript
+      usage: classical
+      source: {id: vaidya, where: 'pratilipi, p. 461'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dA.v1
+  lemma: dA
+  pos: v
+  verb: {root: dA, gana: 1, prefixes: [], upadesha: 'dA\R', padas: [P]}
+  present: yacCati
+  level: 1
+  topics: [giving]
+  checked: [ashtadhyayi, vidyut_kosha]
+  senses:
+    - id: dA.v1#1
+      hi: देना
+      en: to give
+      usage: classical
+      note: {hi: 'वर्तमान में “यच्छति”। वही अर्थ “ददाति” (दा, तीसरा गण) का है।', en: 'Its present is yacchati. It means the same as dadāti (dā, class 3).'}
+      source: {id: ashtadhyayi, where: '01.1079'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Aspada.n
+  lemma: Aspada
+  pos: n
+  nominal: {stem: Aspada, genders: [n]}
+  level: 4
+  topics: [places, society]
+  checked: [vaidya, dcs_lookup, vidyut_kosha]
+  senses:
+    - id: Aspada.n#1
+      hi: जगह, आधार, पात्र (जिस पर कोई भाव टिके)
+      en: seat, ground, object (of a feeling)
+      usage: classical
+      source: {id: vaidya, where: 'Aspada, p. 113'}
+      hi_by: sanstok
+      reviewed: false

@@ -1,0 +1,177 @@
+# Eight figures of speech to learn first.
+
+- id: upama
+  order: 1
+  name: उपमा
+  does:
+    hi: एक चीज़ को दूसरी जैसी बताती है
+    en: Likens one thing to another
+  how:
+    hi: 'चार हिस्से होते हैं: जिसकी बात है, जिससे तुलना है, दोनों का साझा गुण, और इव (जैसा)। इव तुलनावाली चीज़ के ठीक बाद आता है'
+    en: 'It has four parts: the thing, what it is compared to, the shared quality, and iva, "like". iva stands right after the thing compared to'
+  example:
+    sa: कमलमिव मुखं मनोज्ञमेतत्
+    hi: यह मुख कमल जैसा सुंदर है
+    en: this face is lovely like a lotus
+    source:
+      id: kavyaprakasa
+      where: '9'
+      url: https://sa.wikisource.org/wiki/काव्यप्रकाशः/नवम_उल्लासः
+  try_it:
+    hi: अपने किसी प्रिय का एक गुण लीजिए और रोज़ दिखनेवाली किसी चीज़ से मिलाइए
+    en: Take one quality of someone dear and match it to something you see every day
+  check: checked
+
+- id: arthantaranyasa
+  order: 2
+  name: अर्थान्तरन्यासः
+  does:
+    hi: अपनी बात के साथ एक ऐसा सच रखता है जिसे सब मानते हैं
+    en: Backs a particular case with a truth everyone accepts, or the reverse
+  how:
+    hi: पहले अपनी बात कहिए, फिर एक सामान्य सच; बीच में प्रायः हि आता है। क्रम उलटा भी हो सकता है
+    en: State the case, then a general truth, often with hi, "for". The order may be reversed
+  example:
+    sa: बृहत्सहायः कार्यान्तं क्षोदीयानपि गच्छति । संभूयाम्भोधिमभ्येति महानद्या नगापगा
+    hi: बड़ा सहायक मिले तो छोटा भी काम पूरा कर लेता है; पहाड़ी नाला बड़ी नदी से मिलकर समुद्र तक पहुँच जाता है
+    en: 'With a great ally even the small reach their goal: a hill stream joined to a great river reaches the sea'
+    source:
+      id: sahityadarpana
+      where: '10'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/दशमः_परिच्छेदः
+  try_it:
+    hi: अपने जीवन की एक छोटी घटना लिखिए और उसके नीचे वह सच जो सब पर लागू हो
+    en: Write one small event of your life, and under it the truth that holds for everyone
+  check: checked
+
+- id: parikara
+  order: 3
+  name: परिकरः
+  does:
+    hi: हर विशेषण किसी कारण से आता है
+    en: Makes every adjective carry a reason
+  how:
+    hi: ऐसा विशेषण चुनिए जो माँगी जा रही बात का कारण हो। ताप हरने को उसी से कहिए जिसके माथे पर चाँद है
+    en: Choose the adjective that explains the request. Ask relief from heat of the one who wears the moon
+  example:
+    sa: सुधांशुकलितोत्तंसस्तापं हरतु वः शिवः
+    hi: चाँद को माथे पर धरनेवाले शिव आपका ताप हरें
+    en: May Śiva, whose crest holds the moon, take away your heat
+    source:
+      id: candraloka
+      where: '5.39'
+      url: https://sa.wikisource.org/wiki/चन्द्रालोकः/पञ्चमो_मयूखः
+  try_it:
+    hi: किसी से एक विनती कीजिए और उसके लिए ऐसा विशेषण दीजिए जो विनती का कारण हो
+    en: Make a request, and call the person by the quality that makes the request natural
+  check: checked
+
+- id: tulyayogita
+  order: 4
+  name: तुल्ययोगिता
+  does:
+    hi: कई बातों को एक ही क्रिया में बाँधती है
+    en: Yokes several things to one verb
+  how:
+    hi: जोड़ों की सूची बनाइए और क्रिया केवल एक बार, अंत में दीजिए
+    en: Make a list of pairs and give the verb once, at the end
+  example:
+    sa: दानं वित्तादृतं वाचः कीर्तिधर्मौ तथायुषः । परोपकरणं कायादसारात् सारमाहरेत्
+    hi: 'धन से दान, वाणी से सत्य, आयु से कीर्ति और धर्म, शरीर से परोपकार: इस तरह असार से सार निकाले'
+    en: 'From wealth take giving, from speech truth, from life fame and dharma, from the body help to others: so draw what is worth from what is worthless'
+    source:
+      id: sahityadarpana
+      where: '10'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/दशमः_परिच्छेदः
+  try_it:
+    hi: तीन जोड़े लिखिए, "इससे यह", और अंत में एक ही क्रिया
+    en: Write three pairs, "from this, that", and one verb at the end
+  check: checked
+
+- id: parisankhya
+  order: 5
+  name: परिसंख्या
+  does:
+    hi: यह कहकर अर्थ साफ़ करती है कि क्या है और क्या नहीं
+    en: Defines by saying "this, not that"
+  how:
+    hi: प्रश्न पूछिए, सही उत्तर दीजिए, और जिसे लोग उत्तर समझते हैं उसे न से हटाइए
+    en: Ask, give the true answer, and set aside with na what people take for the answer
+  example:
+    sa: किं भूषणं सुदृढमत्र यशो न रत्नं
+    hi: यहाँ टिकनेवाला गहना क्या है? यश, रत्न नहीं
+    en: What is a lasting ornament here? Fame, not a jewel
+    source:
+      id: sahityadarpana
+      where: '10'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/दशमः_परिच्छेदः
+  try_it:
+    hi: '"किं धनम्?" से शुरू कीजिए और अपना उत्तर दीजिए: यह, वह नहीं'
+    en: 'Begin with kiṃ dhanam, "what is wealth?", and answer: this, not that'
+  check: checked
+
+- id: karanamala
+  order: 6
+  name: कारणमाला
+  does:
+    hi: एक बात से दूसरी, दूसरी से तीसरी निकलती जाती है
+    en: Makes a chain in which each result causes the next
+  how:
+    hi: पिछले वाक्य का फल अगले वाक्य में तृतीया या पंचमी में रखिए
+    en: Put the result of one clause into the next in the instrumental or ablative
+  example:
+    sa: नयेन श्रीः श्रिया त्यागस्त्यागेन विपुलं यशः
+    hi: नीति से धन, धन से दान, दान से बड़ा यश
+    en: By good policy, wealth; by wealth, giving; by giving, wide fame
+    source:
+      id: candraloka
+      where: '5.86'
+      url: https://sa.wikisource.org/wiki/चन्द्रालोकः/पञ्चमो_मयूखः
+  try_it:
+    hi: '"पढ़ने से…" से शुरू करके तीन कड़ियाँ जोड़िए'
+    en: Start with "by reading …" and join three links
+  check: checked
+
+- id: visheshokti
+  order: 7
+  name: विशेषोक्तिः
+  does:
+    hi: कारण है, फिर भी वैसा फल नहीं
+    en: 'Gives the cause without its usual effect: "though X, not Y"'
+  how:
+    hi: अपि (भी) के साथ वह बात रखिए जिससे दोष की आशंका हो, फिर न से दोष को हटाइए। किसी व्यक्ति के चित्र में बहुत असर करता है
+    en: Put with api, "even", what might lead to a fault, then deny the fault. It is strong in a portrait
+  example:
+    sa: धनिनोऽपि निरुन्मादा युवानोऽपि न चञ्चलाः । प्रभवोऽप्यप्रमत्तास्ते महामहिमशालिनः
+    hi: 'धनी होकर भी घमंडी नहीं, जवान होकर भी चंचल नहीं, अधिकार पाकर भी लापरवाह नहीं: वे सचमुच महान हैं'
+    en: 'Rich yet not giddy, young yet not fickle, powerful yet not careless: they are truly great'
+    source:
+      id: sahityadarpana
+      where: '10'
+      url: https://sa.wikisource.org/wiki/साहित्यदर्पणम्/दशमः_परिच्छेदः
+  try_it:
+    hi: जिसका आप आदर करते हैं, उसके बारे में "…होकर भी … नहीं" वाले तीन वाक्य लिखिए
+    en: Write three "though …, not …" sentences about someone you respect
+  check: checked
+
+- id: kva-kva
+  order: 8
+  name: विषमम्
+  does:
+    hi: दो बातों के बीच का बहुत बड़ा अंतर दिखाता है
+    en: Shows a gap that nothing can bridge
+  how:
+    hi: 'क्व (कहाँ) को दो बार रखिए: कहाँ यह, कहाँ वह। विनम्र भूमिका के लिए बहुत अच्छा है'
+    en: 'Use kva, "where", twice: where is this, and where is that! Very good for a modest preface'
+  example:
+    sa: क्व सूर्यप्रभवो वंशः क्व चाल्पविषया मतिः
+    hi: कहाँ सूर्य से निकला वंश, और कहाँ मेरी छोटी-सी बुद्धि!
+    en: Where is the line sprung from the Sun, and where my mind of small scope!
+    source:
+      id: raghuvamsa
+      where: '1.2'
+      url: https://sa.wikisource.org/wiki/रघुवंशम्/प्रथमः_सर्गः
+  try_it:
+    hi: '"कहाँ संस्कृत का सागर, कहाँ …" जैसा एक वाक्य अपनी पुस्तक के लिए लिखिए'
+    en: 'Write one for your own book: where is the ocean of Sanskrit, and where …'
+  check: checked

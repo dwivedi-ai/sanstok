@@ -1,0 +1,200 @@
+id: B03
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मैंने लिखा", पर "मैं गया"। हिन्दी जाने, आने, सोने और गिरने में "ने" नहीं लगाती। संस्कृत भी यही करती है: वही **-त** वाला शब्द, पर अब कर्ता के साथ।
+
+        | पुरुष | स्त्री | अर्थ |
+        |---|---|---|
+        | **सः गतः** | **सा गता** | गया, गई |
+        | **सः आगतः** | **सा आगता** | आया, आई |
+        | **सः सुप्तः** | **सा सुप्ता** | सो गया, सो गई |
+        | **सः स्थितः** | **सा स्थिता** | खड़ा रहा, ठहरा |
+
+        नियम: क्रिया में कर्म न हो, या बात चलने की हो, तो **-त** वाला शब्द कर्ता के साथ चलता है।
+
+        **सः गतः** और **सः गतवान्** दोनों सही हैं। **तेन गतम्** = उससे जाया गया, वह गया, भी शुद्ध है; पुस्तकों में मिले तो चौंकिए मत।
+      en: |
+        Hindi says "by me written" but simply "I went": with going, coming, sleeping and falling it drops its “ने”. Sanskrit does the same. It uses the same word in **-त**, but now it goes with the doer.
+
+        | A man | A woman | Meaning |
+        |---|---|---|
+        | **सः गतः** | **सा गता** | went, has gone |
+        | **सः आगतः** | **सा आगता** | came, has come |
+        | **सः सुप्तः** | **सा सुप्ता** | fell asleep |
+        | **सः स्थितः** | **सा स्थिता** | stood, stayed |
+
+        The rule: when the verb has no object, or is about moving somewhere, the word in **-त** goes with the doer.
+
+        **सः गतः** and **सः गतवान्** are both right. **तेन गतम्** = he went (word for word "by him it was gone") is also correct; do not be startled when you meet it in a book.
+  - kind: explain
+    text:
+      hi: |
+        ### इसी तरह के और शब्द
+
+        | वर्तमान | भूत | अर्थ |
+        |---|---|---|
+        | **पतति** | **पतितः** | गिरा |
+        | **उत्तिष्ठति** | **उत्थितः** | उठा |
+        | **प्रविशति** | **प्रविष्टः** | भीतर गया |
+        | **आरोहति** | **आरूढः** | चढ़ा |
+
+        कुछ क्रियाएँ आप पहले भूत में ही सीख लीजिए; वे प्रायः वहीं मिलती हैं:
+
+        - **जातः** = जन्मा, पैदा हुआ; हो गया
+        - **मृतः** = मर गया
+        - **भीतः** = डर गया, डरा हुआ
+        - **श्रान्तः** = थक गया, थका हुआ
+
+        ये शब्द विशेषण का काम भी करते हैं: **श्रान्तः कृषकः** = थका हुआ किसान।
+
+        - **वृद्धः** = बूढ़ा, **वृद्धा** = बूढ़ी
+        - **रुग्णः** = बीमार
+        - **सहसा** = अचानक
+
+        "अचानक" के लिए हिन्दी में "सहसा" भी है, अर्थ वही है।
+      en: |
+        ### More words of this kind
+
+        | Present | Past | Meaning |
+        |---|---|---|
+        | **पतति** | **पतितः** | fell |
+        | **उत्तिष्ठति** | **उत्थितः** | got up |
+        | **प्रविशति** | **प्रविष्टः** | entered |
+        | **आरोहति** | **आरूढः** | climbed, mounted |
+
+        Some verbs are best learnt in the past first, for that is where you meet them:
+
+        - **जातः** = born; became
+        - **मृतः** = died, dead
+        - **भीतः** = got frightened, afraid
+        - **श्रान्तः** = got tired, tired
+
+        These words serve as adjectives too: **श्रान्तः कृषकः** = a tired farmer.
+
+        - **वृद्धः** = old (a man), **वृद्धा** = old (a woman)
+        - **रुग्णः** = ill
+        - **सहसा** = suddenly
+  - {kind: example, example: {text: "बालकः वृक्षम् आरूढः, सहसा च पतितः।", meaning: {hi: "लड़का पेड़ पर चढ़ा और अचानक गिर गया।", en: "The boy climbed the tree and suddenly fell."}, composed: true}}
+  - {kind: example, example: {text: "अतिथयः आगताः। वृद्धा महिला श्रान्ता, सा सुप्ता।", meaning: {hi: "मेहमान आ गए। बूढ़ी महिला थकी हुई है, वह सो गई। (**अतिथयः** = मेहमान)", en: "The guests have come. The old lady is tired; she has fallen asleep. (**अतिथयः** = guests)"}, composed: true}}
+  - {kind: example, example: {text: "अहं ग्रामे जातः, नगरे वसामि।", meaning: {hi: "मैं गाँव में जन्मा, शहर में रहता हूँ।", en: "I was born in a village and live in a city. (a man speaking)"}, composed: true}}
+  - kind: explain
+    text:
+      hi: |
+        ### कौन-सा भूतकाल चुनूँ?
+
+        | पूछिए | लिखिए |
+        |---|---|
+        | कुछ किया, जिसका कर्म है? | **मया पत्रं लिखितम्** या **अहं पत्रं लिखितवान्** |
+        | गए, आए, सोए, गिरे? | **अहं गतः** या **अहं गतवान्** |
+
+        हिन्दी में "ने" लगता हो तो पहली पंक्ति, नहीं तो प्रायः दूसरी। "लाना" और "भूलना" अपवाद हैं।
+      en: |
+        ### Which past should I use?
+
+        | Ask | Write |
+        |---|---|
+        | Was something done to an object? | **मया पत्रं लिखितम्** or **अहं पत्रं लिखितवान्** |
+        | Did someone go, come, sleep, fall? | **अहं गतः** or **अहं गतवान्** |
+
+        If your Hindi sentence has “ने”, use the first row; if not, usually the second. Bringing and forgetting are exceptions.
+  - kind: exercise
+    exercise:
+      id: B03-1
+      kind: choose
+      prompt: {hi: "\"राधा घर आई\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"Rādhā came home\"."}
+      options: ["**राधा गृहम् आगतम्**", "**राधा गृहम् आगता**", "**राधा गृहम् आगतः**"]
+      answers: ["1"]
+      hints: [{hi: "आने वाली राधा है। शब्द उसी के साथ चलेगा।", en: "Rādhā does the coming, so the word goes with her."}]
+      skills: [krt.ta-motion, agree.ta]
+  - kind: exercise
+    exercise:
+      id: B03-2
+      kind: match
+      prompt: {hi: "शब्द को अर्थ से जोड़िए।", en: "Match the word with its meaning."}
+      options: ["**भीतः**|डरा हुआ · afraid", "**श्रान्तः**|थका हुआ · tired", "**मृतः**|मर गया · died", "**जातः**|जन्मा · was born", "**रुग्णः**|बीमार · ill"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "\"भयभीत\", \"परिश्रम\", \"मृत्यु\", \"जन्मजात\", \"रोग\": पाँचों के रिश्तेदार हिन्दी में हैं।", en: "All five have relatives in Hindi: “भयभीत”, “परिश्रम”, “मृत्यु”, “जन्मजात”, “रोग”."}]
+      skills: [krt.ta-motion, "word:BI.v3", "word:rugRa.adj"]
+  - kind: exercise
+    exercise:
+      id: B03-3
+      kind: type_form
+      prompt: {hi: "कई लोगों के लिए बदलिए: \"सो गया\" से \"सो गए\"।", en: "Change it for several people: \"fell asleep\"."}
+      show: "सुप्तः"
+      answers: ["सुप्ताः"]
+      hints: [{hi: "**बालकः** का बहुवचन जैसे बनता है, वैसे ही।", en: "Make it the way you make the plural of **बालकः**."}]
+      skills: [krt.ta-motion, case.1.p]
+  - kind: exercise
+    exercise:
+      id: B03-4
+      kind: fill
+      prompt: {hi: "फल पेड़ से गिरा।", en: "The fruit fell from the tree."}
+      show: "वृक्षात् फलं ___।"
+      answers: ["पतितम्", "पतितवत्"]
+      hints: [{hi: "गिरने वाला फल है, और वह नपुंसक है।", en: "It is the fruit that fell, and it is neuter."}]
+      skills: [krt.ta-motion, agree.ta, "word:pat.v1"]
+  - kind: exercise
+    exercise:
+      id: B03-5
+      kind: fix
+      prompt: {hi: "एक शब्द का लिंग गलत है। सुधारिए: बूढ़ी महिला बीमार है।", en: "One word has the wrong gender. Repair: The old woman is ill."}
+      show: "वृद्धा महिला रुग्णः।"
+      answers: ["वृद्धा (महिला/नारी/स्त्री) रुग्णा [अस्ति]"]
+      hints: [{hi: "महिला के बारे में जो शब्द हैं, सब एक-से अंत लेंगे।", en: "All the words that describe the woman share one ending."}]
+      skills: [agree.adj, "word:vfdDa.adj"]
+  - kind: exercise
+    exercise:
+      id: B03-6
+      kind: choose
+      prompt: {hi: "इनमें से कौन-सा वाक्य गलत है?", en: "Which of these sentences is wrong?"}
+      options: ["**सः ग्रामं गतः**", "**तेन ग्रामः गतः**", "**तेन पत्रं लिखितः**", "**सः पत्रं लिखितवान्**"]
+      answers: ["2"]
+      hints: [{hi: "हर वाक्य में **-त** वाला शब्द किसके साथ मेल खा रहा है, यह देखिए।", en: "In each sentence, check what the word in **-त** agrees with."}]
+      explain: {hi: "**पत्रम्** नपुंसक है, इसलिए **तेन पत्रं लिखितम्**। **तेन ग्रामः गतः** शुद्ध है: गाँव वह जगह है जहाँ उसके द्वारा जाया गया।", en: "**पत्रम्** is neuter, so **तेन पत्रं लिखितम्**. **तेन ग्रामः गतः** is correct: the village was \"gone to\" by him."}
+      skills: [agree.ta, krt.ta, krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: B03-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: सैनिक घोड़े पर चढ़ा।", en: "Build the sentence: The soldier mounted the horse."}
+      options: ["आरूढः", "अश्वम्", "सैनिकः"]
+      answers: ["सैनिकः अश्वम् आरूढः"]
+      hints: [{hi: "चढ़ने वाला, फिर जिस पर चढ़ा, फिर क्रिया।", en: "The rider, then the horse, then the verb."}]
+      explain: {hi: "**आरोहति** में जिस पर चढ़ें, वह द्वितीया में आता है: **अश्वम्**। **अश्वे** भी मिलता है।", en: "With **आरोहति** the thing climbed is in the accusative: **अश्वम्**. You may also meet **अश्वे**."}
+      skills: ["word:A-ruh.v1", krt.ta-motion]
+  - kind: exercise
+    exercise:
+      id: B03-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "भीताः खगाः सहसा वनं गताः।"
+      answers: ["hi:डरे हुए पक्षी अचानक वन को चले गए", "hi:डरे हुए पक्षी अचानक वन गए", "hi:डरे हुए पक्षी सहसा जंगल में चले गए", "en:The frightened birds suddenly went to the forest", "en:The frightened birds suddenly flew off to the forest"]
+      hints: [{hi: "**भीताः** यहाँ विशेषण है।", en: "**भीताः** is an adjective here."}]
+      skills: [krt.ta-motion, "word:sahasA.ind", agree.adj]
+  - kind: exercise
+    exercise:
+      id: B03-9
+      kind: to_sanskrit
+      prompt: {hi: "लड़का सो गया।", en: "The boy fell asleep."}
+      answers: ["(बालकः/बालः/शिशुः) (सुप्तः/सुप्तवान्/शयितः)", "(बालकेन/बालेन) सुप्तम्"]
+      hints: [{hi: "\"सोना\" में कर्म नहीं होता, इसलिए शब्द लड़के के साथ।", en: "Sleeping has no object, so the word goes with the boy."}]
+      skills: [krt.ta-motion, "word:svap.v2"]
+  - kind: exercise
+    exercise:
+      id: B03-10
+      kind: to_sanskrit
+      prompt: {hi: "मैंने पत्र पढ़ा और दफ़्तर गया। (पुरुष)", en: "I read the letter and went to the office. (a man speaking)"}
+      answers: ["मया पत्रं पठितम्। अहं_च कार्यालयं (गतः/गतवान्)", "मया पत्रं पठितम्। कार्यालयं_च [अहं] (गतः/गतवान्)", "अहं पत्रं पठितवान्। कार्यालयं_च (गतः/गतवान्)", "अहं पत्रं पठितवान्। कार्यालयं_गतवान्_च", "मया पत्रं पठितम्। ततः [अहं] कार्यालयं (गतः/गतवान्)"]
+      hints: [{hi: "पहले भाग में \"ने\" है, दूसरे में नहीं। \"और\" की जगह याद है?", en: "The first part has an object, the second is about going. Do you remember where \"and\" stands?"}]
+      skills: [krt.ta, krt.ta-motion, syntax.particles]
+  - kind: write
+    text:
+      hi: "कोई छोटी घटना याद कीजिए: कोई गिरा, कोई डर गया, कोई अचानक आ गया।"
+      en: "Recall a small incident: someone fell, someone got a fright, someone turned up all of a sudden."
+    exercise:
+      id: B03-11
+      kind: free_write
+      prompt: {hi: "उसे पाँच या छह वाक्यों में बताइए। \"ने\" वाले और बिना \"ने\" वाले, दोनों तरह के वाक्य आएँ।", en: "Tell it in five or six sentences. Use both kinds of past: something done to an object, and someone going, coming or falling."}
+      skills: [krt.ta, krt.ta-motion, write.day]

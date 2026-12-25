@@ -1,0 +1,467 @@
+about: {hi: 'नाम: देवता, लोग, जगहें', en: 'Names: gods, people, places'}
+entries:
+
+- id: rAma.name
+  lemma: rAma
+  pos: name
+  nominal: {stem: rAma, genders: [m]}
+  level: 1
+  topics: [names]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAma.name#1
+      hi: राम
+      en: Rama
+      usage: classical
+      source: {id: vaidya, where: 'rAma, p. 611'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sItA.name
+  lemma: sItA
+  pos: name
+  nominal: {stem: sItA, genders: [f]}
+  level: 1
+  topics: [names]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sItA.name#1
+      hi: सीता
+      en: Sita
+      usage: classical
+      source: {id: vaidya, where: 'sItA, p. 781'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kfzRa.name
+  lemma: kfzRa
+  pos: name
+  nominal: {stem: kfzRa, genders: [m]}
+  level: 1
+  topics: [names]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kfzRa.name#1
+      hi: कृष्ण
+      en: Krishna
+      usage: classical
+      source: {id: vaidya, where: 'kfzRa, p. 206'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: arjuna.name
+  lemma: arjuna
+  pos: name
+  nominal: {stem: arjuna, genders: [m]}
+  level: 2
+  topics: [names]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: arjuna.name#1
+      hi: अर्जुन
+      en: Arjuna
+      usage: classical
+      source: {id: vaidya, where: 'arjuna, p. 64'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: Siva.name
+  lemma: Siva
+  pos: name
+  nominal: {stem: Siva, genders: [m]}
+  level: 2
+  topics: [names, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: Siva.name#1
+      hi: शिव
+      en: Shiva
+      usage: classical
+      source: {id: vaidya, where: 'Siva, p. 720'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vizRu.name
+  lemma: vizRu
+  pos: name
+  nominal: {stem: vizRu, genders: [m]}
+  level: 2
+  topics: [names, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vizRu.name#1
+      hi: विष्णु
+      en: Vishnu
+      usage: classical
+      source: {id: vaidya, where: 'vizRu, p. 681'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: indra.name
+  lemma: indra
+  pos: name
+  nominal: {stem: indra, genders: [m]}
+  level: 2
+  topics: [names, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: indra.name#1
+      hi: इंद्र
+      en: Indra
+      usage: classical
+      source: {id: vaidya, where: 'indra, p. 118'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: lakzmI.name
+  lemma: lakzmI
+  pos: name
+  nominal: {stem: lakzmI, genders: [f]}
+  level: 2
+  topics: [names, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: lakzmI.name#1
+      hi: लक्ष्मी
+      en: Lakshmi, goddess of fortune
+      usage: classical
+      note: {hi: 'प्रथमा एकवचन लक्ष्मीः, विसर्ग के साथ।', en: 'The nominative singular is lakṣmīḥ, with visarga.'}
+      source: {id: vaidya, where: 'lakzmI, p. 617'}
+      hi_by: sanstok
+      reviewed: false
+    - id: lakzmI.name#2
+      hi: सौभाग्य, धन-संपत्ति
+      en: good fortune, prosperity, wealth
+      usage: classical
+      source: {id: vaidya, where: 'lakzmI, p. 617'}
+      hi_by: sanstok
+      reviewed: false
+    - id: lakzmI.name#3
+      hi: शोभा, सौंदर्य
+      en: beauty, loveliness, grace, splendour
+      usage: classical
+      source: {id: vaidya, where: 'lakzmI, p. 617'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: sarasvatI.name
+  lemma: sarasvatI
+  pos: name
+  nominal: {stem: sarasvatI, genders: [f]}
+  level: 2
+  topics: [names, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: sarasvatI.name#1
+      hi: सरस्वती
+      en: Sarasvati, goddess of speech and learning
+      usage: classical
+      source: {id: vaidya, where: 'sarasvatI, p. 766'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gaReSa.name
+  lemma: gaReSa
+  pos: name
+  nominal: {stem: gaReSa, genders: [m]}
+  level: 2
+  topics: [names, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gaReSa.name#1
+      hi: गणेश
+      en: Ganesha
+      usage: classical
+      source: {id: vaidya, where: 'gaReSa, p. 230'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: hanumat.name
+  lemma: hanumat
+  pos: name
+  nominal: {stem: hanumat, genders: [m]}
+  level: 3
+  topics: [names, religion]
+  checked: [vaidya, vidyut_kosha, wiktionary]
+  senses:
+    - id: hanumat.name#1
+      hi: हनुमान
+      en: Hanuman
+      usage: classical
+      note: {hi: 'रूप: हनुमान्, हनुमन्तम्, हनुमता।', en: 'Forms hanumān, hanumantam, hanumatā.'}
+      source: {id: vaidya, where: 'hanumat, p. 826'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yama.name
+  lemma: yama
+  pos: name
+  nominal: {stem: yama, genders: [m]}
+  level: 3
+  topics: [names, death]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yama.name#1
+      hi: यम, मृत्यु के देवता
+      en: Yama, god of death
+      usage: classical
+      source: {id: vaidya, where: 'yama, p. 594'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: gaNgA.name
+  lemma: gaNgA
+  pos: name
+  nominal: {stem: gaNgA, genders: [f]}
+  level: 2
+  topics: [names, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: gaNgA.name#1
+      hi: गंगा
+      en: Ganga, the Ganges
+      usage: classical
+      source: {id: vaidya, where: 'gaNgA, p. 229'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: yamunA.name
+  lemma: yamunA
+  pos: name
+  nominal: {stem: yamunA, genders: [f]}
+  level: 3
+  topics: [names, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: yamunA.name#1
+      hi: यमुना
+      en: Yamuna, the river Jumna
+      usage: classical
+      source: {id: vaidya, where: 'yamunA, p. 594'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: himAlaya.name
+  lemma: himAlaya
+  pos: name
+  nominal: {stem: himAlaya, genders: [m]}
+  level: 2
+  topics: [names, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: himAlaya.name#1
+      hi: हिमालय
+      en: the Himalaya
+      usage: classical
+      source: {id: vaidya, where: 'himAlaya, p. 833'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: himavat.name
+  lemma: himavat
+  pos: name
+  nominal: {stem: himavat, genders: [m]}
+  level: 4
+  topics: [names, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: himavat.name#1
+      hi: हिमालय
+      en: the Himalaya
+      usage: classical
+      source: {id: vaidya, where: 'himavat, p. 833'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BArata.name
+  lemma: BArata
+  pos: name
+  nominal: {stem: BArata, genders: [n]}
+  level: 2
+  topics: [names, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BArata.name#1
+      hi: भारत देश
+      en: India, Bharata-varsha
+      usage: classical
+      source: {id: vaidya, where: 'BArata, p. 524'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vAlmIki.name
+  lemma: vAlmIki
+  pos: name
+  nominal: {stem: vAlmIki, genders: [m]}
+  level: 3
+  topics: [names, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vAlmIki.name#1
+      hi: वाल्मीकि
+      en: Valmiki, author of the Ramayana
+      usage: classical
+      source: {id: vaidya, where: 'vAlmIki, p. 655'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: vyAsa.name
+  lemma: vyAsa
+  pos: name
+  nominal: {stem: vyAsa, genders: [m]}
+  level: 3
+  topics: [names, art]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: vyAsa.name#1
+      hi: व्यास
+      en: Vyasa, to whom the Mahabharata is ascribed
+      usage: classical
+      source: {id: vaidya, where: 'vyAsa, p. 701'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kAlidAsa.name
+  lemma: kAlidAsa
+  pos: name
+  nominal: {stem: kAlidAsa, genders: [m]}
+  level: 3
+  topics: [names, art]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: kAlidAsa.name#1
+      hi: कालिदास
+      en: Kalidasa, the poet
+      usage: classical
+      source: {id: dcs_lookup, where: '22946'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: pARini.name
+  lemma: pARini
+  pos: name
+  nominal: {stem: pARini, genders: [m]}
+  level: 4
+  topics: [names, learning]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: pARini.name#1
+      hi: पाणिनि
+      en: Panini, the grammarian
+      usage: classical
+      source: {id: vaidya, where: 'pARini, p. 428'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: budDa.name
+  lemma: budDa
+  pos: name
+  nominal: {stem: budDa, genders: [m]}
+  level: 3
+  topics: [names, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: budDa.name#1
+      hi: बुद्ध
+      en: the Buddha
+      usage: classical
+      source: {id: dcs_lookup, where: '148995'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: kASI.name
+  lemma: kASI
+  pos: name
+  nominal: {stem: kASI, genders: [f]}
+  level: 3
+  topics: [names, places]
+  checked: [vaidya, vidyut_kosha, wiktionary]
+  senses:
+    - id: kASI.name#1
+      hi: काशी, बनारस
+      en: Kashi, Varanasi
+      usage: classical
+      source: {id: wiktionary, where: 'skt:kASI'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: ayoDyA.name
+  lemma: ayoDyA
+  pos: name
+  nominal: {stem: ayoDyA, genders: [f]}
+  level: 3
+  topics: [names, places]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: ayoDyA.name#1
+      hi: अयोध्या
+      en: Ayodhya
+      usage: classical
+      source: {id: vaidya, where: 'ayoDyA, p. 61'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: rAmAyaRa.n
+  lemma: rAmAyaRa
+  pos: n
+  nominal: {stem: rAmAyaRa, genders: [n]}
+  level: 3
+  topics: [language, religion]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: rAmAyaRa.n#1
+      hi: रामायण
+      en: the Ramayana
+      usage: classical
+      source: {id: dcs_lookup, where: '71034'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: mahABArata.n
+  lemma: mahABArata
+  pos: n
+  nominal: {stem: mahABArata, genders: [n]}
+  level: 3
+  topics: [language, religion]
+  checked: [vaidya, dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: mahABArata.n#1
+      hi: महाभारत
+      en: the Mahabharata
+      usage: classical
+      source: {id: vaidya, where: 'mahABArata, p. 560'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: BagavadgItA.n
+  lemma: BagavadgItA
+  pos: n
+  nominal: {stem: BagavadgItA, genders: [f]}
+  level: 3
+  topics: [language, religion]
+  checked: [dcs_lookup, vidyut_kosha, wiktionary]
+  senses:
+    - id: BagavadgItA.n#1
+      hi: भगवद्गीता
+      en: the Bhagavad Gita
+      usage: classical
+      source: {id: dcs_lookup, where: '48504'}
+      hi_by: sanstok
+      reviewed: false
+
+- id: dillI.name
+  lemma: dillI
+  pos: name
+  nominal: {stem: dillI, genders: [f]}
+  level: 1
+  topics: [names, places]
+  checked: []
+  senses:
+    - id: dillI.name#1
+      hi: दिल्ली
+      en: Delhi, the capital of India
+      usage: modern
+      note: {hi: 'दिल्ली में = दिल्ल्याम्। देहली भी लिखा जाता है।', en: 'In Delhi = dillyām. Also written dehalī.'}
+      source: {id: notes-modern, where: §3}
+      hi_by: sanstok
+      reviewed: false

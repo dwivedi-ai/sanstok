@@ -1,0 +1,183 @@
+id: B24
+steps:
+  - kind: explain
+    text:
+      hi: |
+        पत्र वह जगह है जहाँ अब तक सीखी हर चीज़ काम आती है। आपके पास पत्र का पूरा व्याकरण है; केवल कुछ बँधे हुए वाक्य चाहिए।
+
+        ### आरंभ
+
+        | किसे | संबोधन | अभिवादन |
+        |---|---|---|
+        | मित्र को | **प्रिय मोहन**, **प्रिये राधे** | **सस्नेहं नमः** |
+        | बड़ों को | **पूज्य पितः** | **सादरं प्रणामाः** |
+
+        - **सस्नेहम्** = स्नेह के साथ, **सादरम्** = आदर के साथ
+        - **प्रणामः** = प्रणाम, **पूज्यः** = पूज्य, आदरणीय
+
+        ### कुशल
+
+        - **कुशलम्** = कुशल, सब ठीक: **अत्र सर्वं कुशलम्** = यहाँ सब कुशल है (**सर्वम्** = सब)
+        - **भवतः स्वास्थ्यं कथम् अस्ति?** = आपका स्वास्थ्य कैसा है? (**स्वास्थ्यम्** = स्वास्थ्य)
+        - **तव पत्रं प्राप्य अहं मोदे** = तुम्हारा पत्र पाकर मैं प्रसन्न हूँ (**प्राप्य** = पाकर)
+
+        ### समाप्ति
+
+        - **तव उत्तरं प्रतीक्षे** = तुम्हारे उत्तर की प्रतीक्षा करता/करती हूँ (**उत्तरम्** = उत्तर, **प्रतीक्षे** = प्रतीक्षा करता/करती हूँ)
+        - **इति शम्** = बस इतना, कल्याण हो (**शम्** = कल्याण)
+        - **भवदीयः** = आपका (लिखने वाला पुरुष), **भवदीया** = आपकी (लिखने वाली स्त्री)
+      en: |
+        A letter is where everything you have learnt comes into use. You already have all the grammar you need; only a few set phrases are missing.
+
+        ### Opening
+
+        | To whom | Address | Greeting |
+        |---|---|---|
+        | a friend | **प्रिय मोहन**, **प्रिये राधे** | **सस्नेहं नमः** |
+        | an elder | **पूज्य पितः** | **सादरं प्रणामाः** |
+
+        - **सस्नेहम्** = with affection, **सादरम्** = with respect
+        - **प्रणामः** = respectful greeting, **पूज्यः** = revered
+
+        ### How are you
+
+        - **कुशलम्** = well-being: **अत्र सर्वं कुशलम्** = all is well here (**सर्वम्** = all)
+        - **भवतः स्वास्थ्यं कथम् अस्ति?** = how is your health? (**स्वास्थ्यम्** = health)
+        - **तव पत्रं प्राप्य अहं मोदे** = I am happy to have your letter (**प्राप्य** = having received)
+
+        ### Closing
+
+        - **तव उत्तरं प्रतीक्षे** = I look forward to your answer (**उत्तरम्** = answer, **प्रतीक्षे** = I wait for)
+        - **इति शम्** = that is all, be well (**शम्** = well-being)
+        - **भवदीयः** = yours (a man writing), **भवदीया** = yours (a woman writing)
+  - kind: explain
+    text:
+      hi: |
+        ### तीन सावधानियाँ
+
+        1. पूरे पत्र में या तो **त्वम्** रखिए या **भवान्**, दोनों नहीं।
+        2. "समाचार" की जगह **वार्ता** लिखिए। "समाचार" का पुराना अर्थ है आचरण, व्यवहार। आज के पाठक "ख़बर" समझेंगे, पुराने ग्रंथों का पाठक रुक जाएगा; **वार्ता** दोनों के लिए साफ़ है।
+        3. **भवदीयः** लिखने वाले के लिंग में रहता है, पाने वाले के नहीं।
+
+        पत्र का अपना मन बीच में होता है। बँधे वाक्य केवल दरवाज़े हैं।
+      en: |
+        ### Three cautions
+
+        1. Keep to **त्वम्** or to **भवान्** through the whole letter, never both.
+        2. For "news" write **वार्ता**, not the word Hindi uses, “समाचार”. In the older language that word means conduct. A modern reader will take it as news, a reader of old books will stumble; **वार्ता** is clear to both.
+        3. **भवदीयः** takes the gender of the writer, not of the reader.
+
+        The heart of a letter is in the middle. The set phrases are only its doors.
+  - kind: read
+    text:
+      hi: "एक पूरा पत्र। पहले बिना रुके पढ़ जाइए, फिर हर वाक्य का अर्थ मिलाइए। दो नए रूप: **आसीः** = तुम थे/थीं, **स्मृतवन्तौ** = (दो ने) याद किया।"
+      en: "A whole letter. First read it through without stopping, then check each sentence. Two new forms: **आसीः** = you were, **स्मृतवन्तौ** = the two remembered."
+    example:
+      text: "प्रिय मोहन, सस्नेहं नमः। अत्र सर्वं कुशलम्। तव पत्रं प्राप्य अहम् अतीव मोदे। त्वं रुग्णः आसीः इति मया ज्ञातम्। अधुना तव स्वास्थ्यं कथम् अस्ति? ह्यः अहं भ्रात्रा सह गङ्गायाः तीरं गतवती। तत्र वृक्षस्य अधः उपविश्य आवां बाल्यस्य कथाः स्मृतवन्तौ। यदि त्वं रविवासरे आगमिष्यसि तर्हि वयं सर्वे पुनः तत्र गमिष्यामः। मम माता तुभ्यं मोदकान् अपि दास्यति। तव उत्तरं प्रतीक्षे। इति शम्। तव मित्रम्, राधा।"
+      meaning:
+        hi: "प्रिय मोहन, सस्नेह नमस्कार। यहाँ सब कुशल है। तुम्हारा पत्र पाकर मुझे बहुत ख़ुशी हुई। मुझे पता चला कि तुम बीमार थे। अब तुम्हारा स्वास्थ्य कैसा है? कल मैं भाई के साथ गंगा के किनारे गई। वहाँ पेड़ के नीचे बैठकर हम दोनों ने बचपन की कहानियाँ याद कीं। यदि तुम रविवार को आओगे तो हम सब फिर वहाँ जाएँगे। मेरी माँ तुम्हें लड्डू भी देंगी। तुम्हारे उत्तर की प्रतीक्षा है। इति शम्। तुम्हारी मित्र, राधा।"
+        en: "Dear Mohana, greetings with affection. All is well here. Your letter has made me very happy. I learnt that you had been ill. How is your health now? Yesterday I went to the bank of the Gaṅgā with my brother. Sitting under a tree there, the two of us remembered the stories of our childhood. If you come on Sunday, we shall all go there again. My mother will give you laddus too. I look forward to your answer. Be well. Your friend, Rādhā."
+      composed: true
+  - kind: exercise
+    exercise:
+      id: B24-1
+      kind: match
+      prompt: {hi: "वाक्यांश को उसके काम से जोड़िए।", en: "Match the phrase with its job."}
+      options: ["**पूज्य पितः**|बड़े को संबोधन · addressing an elder", "**सस्नेहं नमः**|मित्र को अभिवादन · greeting a friend", "**अत्र सर्वं कुशलम्**|अपना हाल · saying you are well", "**इति शम्**|समाप्ति · closing", "**भवदीया**|लिखने वाली का संबंध · signing off (a woman)"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "पत्र को ऊपर से नीचे मन में चलाइए।", en: "Run through a letter from top to bottom in your mind."}]
+      skills: [write.letter]
+  - kind: exercise
+    exercise:
+      id: B24-2
+      kind: choose
+      prompt: {hi: "गीता अपने अध्यापक को लिखती है। अंत में कौन-सा शब्द आएगा?", en: "Gītā is writing to her teacher, a man. How does she sign off?"}
+      options: ["**भवदीयः, गीता**", "**भवदीया, गीता**"]
+      answers: ["1"]
+      hints: [{hi: "लिंग लिखने वाले का है या पाने वाले का?", en: "Whose gender counts, the writer's or the reader's?"}]
+      skills: [write.letter, "word:BavadIya.adj"]
+  - kind: exercise
+    exercise:
+      id: B24-3
+      kind: choose
+      prompt: {hi: "\"मैंने तुम्हारी ख़बर सुनी\" के लिए ऐसा वाक्य चुनिए जो हर युग में साफ़ हो।", en: "Choose the sentence for \"I heard your news\" that is clear in every age."}
+      options: ["**मया तव वार्ता श्रुता**", "**मया तव कथा श्रुता**", "**मया तव निन्दा श्रुता**"]
+      answers: ["0"]
+      hints: [{hi: "एक का अर्थ कहानी है, एक का बुराई।", en: "One means a story, one means ill talk."}]
+      skills: [hindi.friends, krt.ta]
+  - kind: exercise
+    exercise:
+      id: B24-4
+      kind: type_form
+      prompt: {hi: "\"राधा\" को पत्र के आरंभ में संबोधित कीजिए।", en: "Address Rādhā at the head of a letter."}
+      show: "प्रिया राधा"
+      answers: ["प्रिये राधे"]
+      hints: [{hi: "दोनों शब्द बुलाने वाले रूप में, **हे सीते** जैसे।", en: "Both words take the calling form, as in **हे सीते**."}]
+      skills: [case.8.s, write.letter]
+  - kind: exercise
+    exercise:
+      id: B24-5
+      kind: fill
+      prompt: {hi: "मैं तुम्हारे पत्र की प्रतीक्षा करता/करती हूँ।", en: "I am waiting for your letter."}
+      show: "अहं तव पत्रं ___।"
+      answers: ["प्रतीक्षे"]
+      hints: [{hi: "जिसकी प्रतीक्षा हो, वह कर्म है। क्रिया **मन्ये** जैसे अंत वाली है।", en: "What you wait for is the object. The verb ends like **मन्ये**."}]
+      skills: ["word:prati-Ikz.v1", verb.atmanepada]
+  - kind: exercise
+    exercise:
+      id: B24-6
+      kind: fix
+      prompt: {hi: "एक ही वाक्य में \"आप\" और \"तुम\" मिल गए हैं। आदर वाले ढंग से सुधारिए: जब आप (पुरुष) आएँगे तब मैं आपको पुस्तक दूँगा/दूँगी।", en: "Two ways of saying \"you\" are mixed. Repair it in the respectful way: When you come, sir, I shall give you the book."}
+      show: "यदा भवान् आगमिष्यति तदा अहं तुभ्यं पुस्तकं दास्यामि।"
+      answers: ["यदा_भवान्_आगमिष्यति तदा_[अहं]_भवते_पुस्तकं_दास्यामि"]
+      hints: [{hi: "**भवत्** से पाने वाले का रूप पाठ B18 में है।", en: "The receiver form of **भवत्** is in lesson B18."}]
+      skills: [use.bhavat, stem.vat, syntax.pairs]
+  - kind: exercise
+    exercise:
+      id: B24-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: तुम्हारा पत्र पाकर मैं प्रसन्न हूँ।", en: "Build the sentence: I am happy to have your letter."}
+      options: ["मोदे", "अहम्", "प्राप्य", "पत्रम्", "तव"]
+      answers: ["तव_पत्रं_प्राप्य अहं मोदे"]
+      hints: [{hi: "पहला काम पाना, उपसर्ग वाले रूप में; दूसरा प्रसन्न होना।", en: "The first action is receiving, the second being happy."}]
+      skills: [krt.ya, write.letter]
+  - kind: exercise
+    exercise:
+      id: B24-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "पूज्य पितामह, सादरं प्रणामाः। भवतः स्वास्थ्यं कथम् अस्ति इति माता पृच्छति।"
+      answers: ["hi:पूज्य दादाजी, सादर प्रणाम। माँ पूछती हैं कि आपका स्वास्थ्य कैसा है।", "hi:पूज्य दादाजी, सादर प्रणाम। आपका स्वास्थ्य कैसा है, यह माँ पूछ रही हैं।", "en:Revered grandfather, respectful greetings. Mother asks how your health is.", "en:Revered grandfather, greetings with respect. Mother is asking how you are keeping."]
+      hints: [{hi: "**इति** तक माँ का प्रश्न है।", en: "Everything up to **इति** is mother's question."}]
+      skills: [write.letter, syntax.iti, "word:svAsTya.n"]
+  - kind: exercise
+    exercise:
+      id: B24-9
+      kind: to_sanskrit
+      prompt: {hi: "यहाँ सब कुशल है। तुम्हारा स्वास्थ्य कैसा है?", en: "All is well here. How is your health? (to a friend)"}
+      answers: ["अत्र सर्वं_कुशलम् [अस्ति]। तव स्वास्थ्यं कथम् [अस्ति]"]
+      hints: [{hi: "ऊपर के वाक्य में आदर वाला \"आपका\" है; मित्र के लिए क्या होगा?", en: "The model has the polite \"your\". What do you say to a friend?"}]
+      skills: [write.letter, "word:kuSala.n"]
+  - kind: exercise
+    exercise:
+      id: B24-10
+      kind: to_sanskrit
+      prompt: {hi: "यदि तुम सोमवार को आओगे तो हम दोनों नदी के किनारे जाएँगे।", en: "If you come on Monday, the two of us will go to the river bank."}
+      answers: ["यदि_[त्वं]_सोमवासरे_आगमिष्यसि तर्हि_[आवां]_(नद्याः_तीरं/नदीतीरं)_गमिष्यावः"]
+      hints: [{hi: "किनारा लक्ष्य है। \"हम दोनों\" भविष्य में भी दो ही रहेंगे।", en: "The bank is the goal. The future, too, has a form for two."}]
+      skills: [syntax.pairs, tense.lrt, govern.gam]
+  - kind: write
+    text:
+      hi: |
+        यह दूसरे चरण का अंतिम काम है। अब एक सच्चा पत्र लिखिए, ऐसे व्यक्ति को जिससे बहुत दिन से बात नहीं हुई।
+
+        लिखने से पहले अपनी भाषा में एक पंक्ति में सोचिए: यह पत्र पढ़कर वे क्या महसूस करें? फिर उसी के लिए लिखिए। भेज भी सकते हैं।
+      en: |
+        This is the last task of the second stage. Now write a real letter to someone you have not spoken to for a long time.
+
+        Before you begin, say to yourself in one line: what should they feel when they have read it? Then write for that. You might even send it.
+    exercise:
+      id: B24-11
+      kind: free_write
+      prompt: {hi: "दस से पंद्रह वाक्यों का पत्र: संबोधन, अभिवादन, कुशल, एक घटना, एक प्रश्न, एक आशा, समाप्ति।", en: "A letter of ten to fifteen sentences: address, greeting, news of yourself, one incident, one question, one hope, close."}
+      skills: [write.letter, syntax.iti, krt.ta]

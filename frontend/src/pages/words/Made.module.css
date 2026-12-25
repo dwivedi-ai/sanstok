@@ -1,0 +1,15 @@
+.parts { color: var(--accent); font: 400 1.875rem/3.25rem var(--sanskrit); overflow-wrap: anywhere; }
+.plus { color: var(--secondary); }
+.meanings { display: grid; gap: 0.25rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border); color: var(--secondary); font-size: 0.9375rem; line-height: 1.625rem; }
+.title { padding-top: 0.75rem; border-top: 1px solid var(--border); font-size: 1.0625rem; font-weight: 600; }
+.steps { display: grid; gap: 1.125rem; }
+.step { display: flex; gap: 0.875rem; }
+.number { display: grid; place-items: center; flex-shrink: 0; width: 2.125rem; height: 2.125rem; border-radius: 50%; background: var(--soft); color: var(--accent); font-size: 0.9375rem; font-weight: 600; }
+.stepText { display: grid; justify-items: start; gap: 0.25rem; min-width: 0; padding-top: 0.25rem; }
+.change { font: 400 1.25rem/2.125rem var(--sanskrit); overflow-wrap: anywhere; }
+.change strong { color: var(--accent); }
+.rule { min-height: 2.75rem; color: var(--accent); font-size: 0.9375rem; font-weight: 600; }
+.rule:hover { text-decoration: underline; text-underline-offset: 0.25rem; }
+.examples { display: grid; gap: 0.75rem; }
+.note { color: var(--secondary); font-size: 0.9375rem; }
+.sutra { padding: 0.75rem 0; border-block: 1px solid var(--border); color: var(--secondary); }

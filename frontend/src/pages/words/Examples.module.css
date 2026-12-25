@@ -1,0 +1,5 @@
+.part { display: grid; gap: 1rem; }
+.example { display: grid; gap: 0.25rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
+.text { font: 400 1.375rem/2.375rem var(--sanskrit); overflow-wrap: anywhere; }
+.hit { color: var(--accent); font-weight: 700; }
+.source { color: var(--secondary); font-size: 0.875rem; line-height: 1.375rem; }

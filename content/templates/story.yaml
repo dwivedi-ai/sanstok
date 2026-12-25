@@ -1,0 +1,54 @@
+title: {hi: "कथा", en: "Story"}
+what:
+  hi: "कोई बात सीधे कहने के बजाय घटते हुए दिखाने के लिए।"
+  en: "For showing something happen instead of saying it outright."
+parts:
+  - id: opening
+    title: {hi: "स्थान और पात्र", en: "Place and people"}
+    what:
+      hi: "पुरानी कथाएँ सीधे शुरू होती हैं: एक नगर है, वहाँ एक राजा था। पहले दो वाक्यों में जगह और पात्र दे दीजिए।"
+      en: "Old tales start plainly: there is a city, a king lived there. Give the place and the person in the first two sentences."
+    questions:
+      - {hi: "कहानी कहाँ की है? वहाँ कौन रहता है?", en: "Where does it happen? Who lives there?"}
+      - {hi: "उसे सबसे अधिक क्या चाहिए?", en: "What do they want most?"}
+  - id: trouble
+    title: {hi: "अड़चन", en: "Trouble"}
+    what:
+      hi: "कुछ ऐसा हो जिससे चाह पूरी न हो सके। यहीं से कहानी चलती है।"
+      en: "Something gets in the way. This is where the story begins to move."
+    questions:
+      - {hi: "क्या बिगड़ता है? डर किस बात का है?", en: "What goes wrong? What is there to fear?"}
+      - {hi: "वह पहले क्या करता या करती है, और वह क्यों नहीं चलता?", en: "What do they try first, and why does it fail?"}
+  - id: heart
+    title: {hi: "मार्मिक क्षण", en: "The heart of it"}
+    what:
+      hi: "बीच में वह क्षण जहाँ पाठक का मन भर आए।"
+      en: "The moment in the middle that moves the reader."
+    questions:
+      - {hi: "पात्र को सबसे कठिन चुनाव कब करना पड़ता है?", en: "When must they make the hardest choice?"}
+  - id: ending
+    title: {hi: "अंत", en: "Ending"}
+    what:
+      hi: "अंत थोड़ा चौंकाए, पर बाद में लगे कि यही होना था।"
+      en: "Let the end surprise a little, yet seem right afterwards."
+    questions:
+      - {hi: "अंत में क्या बदल गया?", en: "What has changed by the end?"}
+      - {hi: "क्या सीख अपने आप समझ आ रही है, या बतानी पड़ रही है?", en: "Is the lesson clear on its own, or do you have to state it?"}
+tips:
+  - hi: "अग्निपुराण की 'कथानिका' का नक्शा: भय जो सुख में बदले, बीच में करुणा, अंत में अचरज, और कसी हुई घटनाएँ।"
+    en: "The Agnipurāṇa's plan for a kathānikā: fear that turns to happiness, pathos in the middle, wonder at the end, a well-made plot."
+  - hi: "कहानी पात्र खुद सुनाए या कोई और, दोनों ठीक हैं; दण्डी इन्हें एक ही जाति मानते हैं।"
+    en: "The hero or someone else may tell it. Daṇḍin counts both as one kind."
+  - {hi: "छोटे वाक्य, कम समास, और बोलते हुए पात्र।", en: "Short sentences, few compounds, and characters who speak."}
+formulas:
+  - part: opening
+    text: "अस्ति भागीरथीतीरे पाटलिपुत्रनामधेयं नगरम् ।"
+    meaning: {hi: "गंगा के किनारे पाटलिपुत्र नाम का एक नगर है।", en: "On the bank of the Ganges there is a city called Pāṭaliputra."}
+    note:
+      hi: "पुरानी कथा की सीधी शुरुआत: पहले 'अस्ति', फिर स्थान, फिर नाम।"
+      en: "The plain opening of old tales: first अस्ति 'there is', then the place, then its name."
+    source: {id: hitopadesha, where: "कथामुख"}
+sources:
+  - {id: agnipurana, where: "336.20"}
+  - {id: kavyadarsha, where: "1.28"}
+  - {id: hitopadesha, where: "कथामुख"}

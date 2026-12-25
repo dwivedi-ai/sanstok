@@ -1,0 +1,210 @@
+id: D18
+steps:
+  - kind: explain
+    text:
+      hi: |
+        निबंध में आप पाठक को अपने साथ सोचने के लिए बुलाते हैं। उसके पास एक बात होनी चाहिए जो आप सचमुच मानते हैं।
+
+        | भाग | संस्कृत नाम | उसका काम |
+        |---|---|---|
+        | आरंभ | **प्रस्तावना** = भूमिका | प्रश्न खड़ा करना, दो-तीन वाक्यों में |
+        | आपकी बात | **मतम्** = मत | एक वाक्य में साफ़ कहना |
+        | कारण | **तर्कः** = तर्क | हर अनुच्छेद में एक ही |
+        | दूसरा पक्ष | **विरोधः** = विरोध | उसकी सबसे अच्छी बात मान लेना |
+        | निचोड़ | **निष्कर्षः** = निष्कर्ष | क्या तय हुआ |
+        | अंत | **उपसंहारः** = समापन | शुरुआत को फिर छूकर छोड़ देना |
+
+        **विचारः** = सोचना, विचार। लिखने से पहले उसे बोलकर देखिए। जो बोला नहीं जाता, वह प्रायः अभी साफ़ नहीं हुआ।
+
+        भूमिका छोटी रखिए; ओसारा घर से बड़ा नहीं होता।
+      en: |
+        In an essay you invite the reader to think with you. It needs one thing that you truly hold.
+
+        | Part | Sanskrit name | Its work |
+        |---|---|---|
+        | opening | **प्रस्तावना** = introduction | raise the question in two or three sentences |
+        | your view | **मतम्** = view, opinion | say it plainly in one sentence |
+        | reasons | **तर्कः** = reasoning | one to a paragraph |
+        | the other side | **विरोधः** = opposition | grant its best point |
+        | outcome | **निष्कर्षः** = conclusion | what has been settled |
+        | close | **उपसंहारः** = closing | touch the opening again, and let go |
+
+        **विचारः** = thinking, thought. Before writing it, say it aloud. What cannot be said is usually not yet clear.
+
+        Keep the opening short; a porch is never larger than the house.
+  - kind: explain
+    text:
+      hi: |
+        ### निबंध के जोड़
+
+        - **मम मतम् एतत्, यत् …** = मेरा मत यह है कि …
+        - **प्रथमम् … अपि च … किं च …** = पहले … और भी … इसके अलावा …
+        - **केचित् वदन्ति … इति।** = कुछ लोग कहते हैं कि …
+        - **सत्यम्। तथापि …** = यह सच है। फिर भी …
+        - **अतः एव …** = इसी कारण …
+        - **एवम् …** = इस प्रकार … (समेटने के लिए)
+
+        **सत्यम्** अकेला भी पूरा वाक्य है: दूसरे की बात मान ली। इसके बाद का **तथापि** तब अधिक असर करता है।
+
+        ### मन से लिखने से पहले, हाथ से सीखिए
+
+        आज एक पुराना अभ्यास कीजिए। नीचे का अनुच्छेद पढ़िए, अर्थ अपनी भाषा में लिखिए, संस्कृत ढक दीजिए। एक घंटे बाद अपने अर्थ से उसे फिर संस्कृत बनाइए, और मूल से मिलाइए। जहाँ आपका वाक्य लंबा निकला, वहीं सीखने की बात है।
+      en: |
+        ### The joints of an essay
+
+        - **मम मतम् एतत्, यत् …** = my view is that …
+        - **प्रथमम् … अपि च … किं च …** = first … also … besides …
+        - **केचित् वदन्ति … इति।** = some say that …
+        - **सत्यम्। तथापि …** = true. Even so …
+        - **अतः एव …** = for this very reason …
+        - **एवम् …** = in this way … (to gather things up)
+
+        **सत्यम्** by itself is a whole sentence: you have granted the other side its point. The **तथापि** that follows then has more force.
+
+        ### Learn with the hand before you write from the mind
+
+        Do an old exercise today. Read the paragraph below, write its meaning in your own language, and cover the Sanskrit. An hour later turn your version back into Sanskrit and compare. Wherever your sentence came out longer, there is something to learn.
+  - kind: read
+    text:
+      hi: |
+        चरकसंहिता आयुर्वेद का ग्रंथ है। यहाँ उसके सामने प्रश्न है: जो दिखता नहीं, क्या वह है ही नहीं? (**नास्तिक्यबुद्धिः** = “कुछ नहीं है” वाली सोच, **जह्यात्** = छोड़ दे, **विचिकित्सा** = संदेह, **प्रत्यक्षम्** = जो सामने दिखे, **अल्पम्** = थोड़ा, **इन्द्रियम्** = इंद्रिय, **उपलभ्यते** = पाया जाता है)
+
+        मत एक वाक्य में। **कस्मात्**। कारण छह शब्दों में, और उसमें **अल्पम् / अनल्पम्** का पलटाव। फिर ऐसा प्रमाण जिसे पाठक अपने ऊपर परख ले: आँख सब देखती है, पर अपने को नहीं देखती।
+      en: |
+        The Carakasaṃhitā is a book of medicine. Here it faces a question: if a thing cannot be seen, is it not there at all? (**नास्तिक्यबुद्धिः** = the thought that “there is nothing”, **जह्यात्** = should give up, **विचिकित्सा** = doubt, **प्रत्यक्षम्** = what is directly perceived, **अल्पम्** = little, **इन्द्रियम्** = sense organ, **उपलभ्यते** = is found)
+
+        The view in one sentence. **कस्मात्**. The reason in six words, with the turn **अल्पम् / अनल्पम्**. Then a proof that readers can test on themselves: the eye sees everything, and does not see itself.
+    example:
+      text: "तत्र बुद्धिमान् नास्तिक्यबुद्धिं जह्याद् विचिकित्सां च। कस्मात्? प्रत्यक्षं ह्यल्पम्, अनल्पमप्रत्यक्षमस्ति … यैरेव तावदिन्द्रियैः प्रत्यक्षमुपलभ्यते, तान्येव सन्ति चाप्रत्यक्षाणि।"
+      meaning: {hi: "इसमें समझदार व्यक्ति “कुछ नहीं है” वाली सोच और संदेह को छोड़ दे। क्यों? क्योंकि जो सामने दिखता है वह थोड़ा है, और जो नहीं दिखता वह थोड़ा नहीं … जिन इंद्रियों से हम देखते-जानते हैं, वे स्वयं ही दिखाई नहीं देतीं।", en: "In this matter a wise person should give up the thought that there is nothing, and doubt with it. Why? Because what is perceived is little, and what is not perceived is not little … The very senses by which we perceive are themselves not perceived."}
+      source: {id: dcs, where: "Carakasaṃhitā, Sūtrasthāna 11.7 (extract)"}
+  - kind: exercise
+    exercise:
+      id: D18-1
+      kind: match
+      prompt: {hi: "नाम को काम से जोड़िए।", en: "Match the name with its work."}
+      options: ["**प्रस्तावना**|प्रश्न खड़ा करना · to raise the question", "**मतम्**|अपनी बात कहना · to state your view", "**तर्कः**|कारण देना · to give a reason", "**विरोधः**|दूसरे पक्ष की बात · the other side's point", "**निष्कर्षः**|क्या तय हुआ · what has been settled"]
+      answers: ["0", "1", "2", "3", "4"]
+      hints: [{hi: "पहली तालिका।", en: "The first table."}]
+      skills: [write.essay]
+  - kind: exercise
+    exercise:
+      id: D18-2
+      kind: choose
+      prompt: {hi: "निबंध के विषय के लिए कौन-सा वाक्य सचमुच एक मत है?", en: "Which sentence is really a view that an essay could defend?"}
+      options: ["**पुस्तकानि बहूनि सन्ति।**", "**पुस्तकं मित्रात् अपि सत्यं वदति।**", "**अहं ह्यः पुस्तकम् अपठम्।**"]
+      answers: ["1"]
+      hints: [{hi: "किस वाक्य से कोई असहमत हो सकता है?", en: "With which of them could someone disagree?"}]
+      skills: [write.essay, "word:mata.n"]
+  - kind: exercise
+    exercise:
+      id: D18-3
+      kind: fill
+      prompt: {hi: "यह सच है। फिर भी मैं आशा नहीं छोड़ता/छोड़ती।", en: "That is true. Even so I do not give up hope."}
+      show: "सत्यम्। ___ अहम् आशां न त्यजामि।"
+      answers: ["(तथापि/तथा अपि/किन्तु/परन्तु)"]
+      hints: [{hi: "“फिर भी”: **तथा** से बनता है।", en: "“Even so” is made from **तथा**."}]
+      skills: [write.essay, syntax.concession]
+  - kind: exercise
+    exercise:
+      id: D18-4
+      kind: fill
+      prompt: {hi: "मेरा मत यह है कि भाषा नदी के समान है।", en: "My view is that a language is like a river."}
+      show: "मम मतम् एतत्, ___ भाषा नद्या समाना।"
+      answers: ["यत्"]
+      hints: [{hi: "हिन्दी के “कि” की जगह आने वाला शब्द।", en: "The word that stands for “that” before a clause."}]
+      skills: [write.essay, syntax.linking]
+  - kind: exercise
+    exercise:
+      id: D18-5
+      kind: type_form
+      prompt: {hi: "तर्क में “होना चाहिए / छोड़ दे” के लिए विधिलिङ् आता है। **त्यजति** से “वह छोड़ दे” लिखिए।", en: "An argument says “should” with the optative. From **त्यजति** write “one should give up”."}
+      show: "त्यजति"
+      answers: ["त्यजेत्"]
+      hints: [{hi: "**पठेत्** के समान।", en: "Like **पठेत्**."}]
+      skills: [tense.vidhilin]
+  - kind: exercise
+    exercise:
+      id: D18-6
+      kind: fix
+      prompt: {hi: "एक ही वाक्य में “यद्यपि” और “किन्तु” नहीं चलते। सुधारिए: यद्यपि मार्ग लंबा है, तो भी हम चलेंगे।", en: "“Although” and “but” should not share one sentence. Repair: Although the road is long, we shall go."}
+      show: "यद्यपि मार्गः दीर्घः, किन्तु वयं चलिष्यामः।"
+      answers: ["यद्यपि मार्गः दीर्घः [अस्ति] (तथापि/तथा अपि) वयं (चलिष्यामः/गमिष्यामः)", "मार्गः दीर्घः [अस्ति] किन्तु वयं (चलिष्यामः/गमिष्यामः)"]
+      hints: [{hi: "**यद्यपि** का जोड़ीदार कौन है?", en: "Who is the partner of **यद्यपि**?"}]
+      skills: [syntax.concession, write.essay]
+  - kind: exercise
+    exercise:
+      id: D18-7
+      kind: fix
+      prompt: {hi: "दूसरे की बात कहकर **इति** छूट गया है। सुधारिए: कुछ लोग कहते हैं कि धन ही सुख है।", en: "Another's view is quoted, and **इति** is missing. Repair: Some say that wealth itself is happiness."}
+      show: "केचित् वदन्ति धनम् एव सुखम्।"
+      answers: ["धनम्_एव_सुखम्_इति केचित् (वदन्ति/कथयन्ति)", "केचित् (वदन्ति/कथयन्ति) धनम्_एव_सुखम्_इति"]
+      hints: [{hi: "कही हुई बात के ठीक बाद उसका बंद होना दिखाइए।", en: "Right after the quoted words, show that they are closed."}]
+      skills: [syntax.iti, write.essay]
+  - kind: exercise
+    exercise:
+      id: D18-8
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: इसी कारण बूढ़े लोग कथाएँ सुनाते हैं।", en: "Build the sentence: For this very reason old people tell stories."}
+      options: ["वृद्धाः", "एव", "कथयन्ति", "अतः", "कथाः"]
+      answers: ["अतः_एव वृद्धाः कथाः कथयन्ति"]
+      hints: [{hi: "ज़ोर देने वाला शब्द “इसलिए” के ठीक बाद।", en: "The word of stress comes right after “therefore”."}]
+      skills: [write.essay, syntax.particles]
+  - kind: exercise
+    exercise:
+      id: D18-9
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "केचित् वदन्ति पुरातनी भाषा मृता इति। सत्यम्, अल्पाः तां वदन्ति। तथापि यः पठति, तस्य सा जीवति।"
+      answers: ["hi:कुछ लोग कहते हैं कि पुरानी भाषा मर गई है। सच है, उसे थोड़े लोग बोलते हैं। फिर भी जो पढ़ता है, उसके लिए वह जीती है।", "hi:कुछ कहते हैं कि प्राचीन भाषा मृत है। यह सही है कि कम लोग उसे बोलते हैं, पर जो पढ़ता है उसके लिए वह जीवित है।", "en:Some say the old language is dead. True, few speak it. Even so, for one who reads, it lives.", "en:Some people say that the ancient language is dead. It is true that only a few speak it, but for whoever reads it is alive."]
+      hints: [{hi: "पहले उनकी बात, फिर मान लेना, फिर मोड़।", en: "First their view, then the granting, then the turn."}]
+      skills: [write.essay, "word:viroDa.n"]
+  - kind: exercise
+    exercise:
+      id: D18-10
+      kind: to_sanskrit
+      prompt: {hi: "जो दिखता नहीं, वह भी है। (**दृश्यते** = दिखता है)", en: "What is not seen also exists. (**दृश्यते** = is seen)"}
+      answers: ["यत् न दृश्यते तत्_अपि (अस्ति/भवति/वर्तते/विद्यते)"]
+      hints: [{hi: "**यत् … तत्**, और “भी” दूसरे के साथ।", en: "**यत् … तत्**, with “also” beside the second."}]
+      skills: [syntax.relative, voice.passive, write.essay]
+  - kind: exercise
+    exercise:
+      id: D18-11
+      kind: to_sanskrit
+      prompt: {hi: "इस प्रकार श्रम से ही विद्या आती है।", en: "In this way learning comes only through effort."}
+      answers: ["एवं (श्रमेण/परिश्रमेण/प्रयत्नेन)_एव विद्या (आगच्छति/आयाति/लभ्यते/भवति/प्राप्यते)", "एवं (श्रमात्/परिश्रमात्/प्रयत्नात्)_एव विद्या (आगच्छति/आयाति/लभ्यते/भवति/प्राप्यते)"]
+      hints: [{hi: "समेटने वाला शब्द पहले; “ही” श्रम के साथ।", en: "The gathering word comes first; “only” stays with effort."}]
+      skills: [write.essay, case.3.s, syntax.particles]
+  - kind: write
+    text:
+      hi: |
+        अब अपना निबंध। विषय वह लीजिए जिस पर आप घर में बहस कर चुके हैं। लगभग बीस छोटे वाक्य:
+
+        1. **प्रस्तावना**: एक दृश्य या प्रश्न (2 वाक्य)।
+        2. **मतम्**: एक वाक्य।
+        3. दो **तर्कौ**, हर एक के साथ एक उदाहरण।
+        4. **विरोधः**: सामने वाले की सबसे अच्छी बात, फिर **सत्यम्। तथापि …**।
+        5. **उपसंहारः**: पहले वाक्य की ओर लौटिए।
+
+        फिर जाँचिए:
+        - क्या मत को अकेले पढ़कर भी समझा जा सकता है?
+        - सामने वाला अपना पक्ष पढ़कर कहेगा, “हाँ, मैं यही कहता हूँ”?
+        - कोई वाक्य पंद्रह शब्दों से लंबा हो तो तोड़िए।
+      en: |
+        Now your essay. Take a subject you have already argued about at home. About twenty short sentences:
+
+        1. **प्रस्तावना**: a scene or a question (2 sentences).
+        2. **मतम्**: one sentence.
+        3. Two reasons (**तर्कौ**), each with an example.
+        4. **विरोधः**: the best point on the other side, then **सत्यम्। तथापि …**.
+        5. **उपसंहारः**: go back towards the first sentence.
+
+        Then check:
+        - Can your view be understood when it is read alone?
+        - Would the other side say, “Yes, that is what I say”?
+        - If a sentence is longer than fifteen words, break it.
+    exercise:
+      id: D18-12
+      kind: free_write
+      prompt: {hi: "अपने मत का निबंध, लगभग बीस वाक्यों में।", en: "An essay with a view of your own, in about twenty sentences."}
+      skills: [write.essay]

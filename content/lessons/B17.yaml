@@ -1,0 +1,178 @@
+id: B17
+steps:
+  - kind: explain
+    text:
+      hi: |
+        "मंत्री", "विद्यार्थी", "पक्षी", "स्वामी", "योगी": हिन्दी ने केवल कर्ता-रूप लिया है। मूल **मन्त्रिन्** है, न् के साथ। वह न् बाकी रूपों में दिखता है।
+
+        | हिन्दी | **मन्त्री** | कई |
+        |---|---|---|
+        | कर्ता | **मन्त्री** | **मन्त्रिणः** |
+        | को (कर्म) | **मन्त्रिणम्** | **मन्त्रिणः** |
+        | ने, के साथ | **मन्त्रिणा** | **मन्त्रिभिः** |
+        | को (देना), के लिए | **मन्त्रिणे** | **मन्त्रिभ्यः** |
+        | से (अलग) | **मन्त्रिणः** | **मन्त्रिभ्यः** |
+        | का | **मन्त्रिणः** | **मन्त्रिणाम्** |
+        | में, पर | **मन्त्रिणि** | **मन्त्रिषु** |
+        | हे | **मन्त्रिन्** | **मन्त्रिणः** |
+
+        अंत सीधे-सादे हैं: **-अम्**, **-आ**, **-ए**, **-अः**, **-इ**। बस उनके पहले **-इन्** रहता है। दो मंत्री: **मन्त्रिणौ**।
+
+        शब्द में र या ष न हो तो न ही रहता है: **स्वामिनः**, **योगिना**।
+      en: |
+        “मंत्री” (minister), “विद्यार्थी” (student), “पक्षी” (bird), “स्वामी” (master), “योगी” (yogi): Hindi has kept only the subject form. The stem is **मन्त्रिन्**, with an n, and that n shows in the other forms.
+
+        | Meaning | **मन्त्री** | Several |
+        |---|---|---|
+        | subject | **मन्त्री** | **मन्त्रिणः** |
+        | object | **मन्त्रिणम्** | **मन्त्रिणः** |
+        | by, with | **मन्त्रिणा** | **मन्त्रिभिः** |
+        | to, for | **मन्त्रिणे** | **मन्त्रिभ्यः** |
+        | from | **मन्त्रिणः** | **मन्त्रिभ्यः** |
+        | of | **मन्त्रिणः** | **मन्त्रिणाम्** |
+        | in, on | **मन्त्रिणि** | **मन्त्रिषु** |
+        | O | **मन्त्रिन्** | **मन्त्रिणः** |
+
+        The endings are plain: **-अम्**, **-आ**, **-ए**, **-अः**, **-इ**. They simply have **-इन्** before them. Two ministers: **मन्त्रिणौ**.
+
+        If the word has no r or ṣ, the n stays: **स्वामिनः**, **योगिना**.
+  - kind: explain
+    text:
+      hi: |
+        ### "वाला" बनाने का ढंग
+        **-इन्** का अर्थ है "जिसके पास हो"। इसी से विशेषण बनते हैं:
+
+        | पुरुष | स्त्री | अर्थ |
+        |---|---|---|
+        | **धनी** | **धनिनी** | धनवाला, धनी |
+        | **सुखी** | **सुखिनी** | सुखी |
+        | **गुणी** | **गुणिनी** | गुणवान |
+
+        कई पुरुष: **धनिनः**, **सुखिनः**। "सर्वे भवन्तु सुखिनः" में यही रूप है: सब सुखी हों।
+
+        ### लोग और पक्षी
+
+        - **विद्यार्थी** = विद्यार्थी; **विद्यार्थिनः** = विद्यार्थी (कई), विद्यार्थी का
+        - **स्वामी** = मालिक, स्वामी, **योगी** = योगी
+        - **पक्षी** = पक्षी; **पक्षिणः** = पक्षी (कई)
+
+        सावधान: "विद्यार्थी" ई पर समाप्त होता है, पर **नदी** के परिवार का नहीं है। वह पुल्लिंग है।
+      en: |
+        ### How to say "one who has"
+        **-इन्** means "having". It makes adjectives:
+
+        | A man | A woman | Meaning |
+        |---|---|---|
+        | **धनी** | **धनिनी** | wealthy |
+        | **सुखी** | **सुखिनी** | happy |
+        | **गुणी** | **गुणिनी** | having good qualities |
+
+        Several men: **धनिनः**, **सुखिनः**. The well-known prayer “सर्वे भवन्तु सुखिनः” has this very form: may all be happy.
+
+        ### People and birds
+
+        - **विद्यार्थी** = student; **विद्यार्थिनः** = students, of the student
+        - **स्वामी** = master, owner, **योगी** = yogi
+        - **पक्षी** = bird; **पक्षिणः** = birds
+
+        Take care: **विद्यार्थी** ends in ī but does not belong to the family of **नदी**. It is masculine.
+  - {kind: example, example: {text: "पक्षिणः प्रातः गायन्ति।", meaning: {hi: "पक्षी सुबह गाते हैं।", en: "The birds sing in the morning."}, composed: true}}
+  - {kind: example, example: {text: "राजा मन्त्रिणम् आहूय पृष्टवान्।", meaning: {hi: "राजा ने मंत्री को बुलाकर पूछा। (**आहूय** = बुलाकर)", en: "The king called the minister and asked him. (**आहूय** = having called)"}, composed: true}}
+  - {kind: example, example: {text: "धनी सदा सुखी न भवति।", meaning: {hi: "धनी हमेशा सुखी नहीं होता।", en: "A rich person is not always happy."}, composed: true}}
+  - kind: exercise
+    exercise:
+      id: B17-1
+      kind: match
+      prompt: {hi: "रूप को अर्थ से जोड़िए।", en: "Match the form with its meaning."}
+      options: ["**मन्त्रिणा**|मंत्री ने, मंत्री के साथ · by or with the minister", "**मन्त्रिणे**|मंत्री को (देता है) · to the minister", "**मन्त्रिणाम्**|मंत्रियों का · of the ministers", "**मन्त्रिणम्**|मंत्री को (देखता है) · the minister (object)"]
+      answers: ["0", "1", "2", "3"]
+      hints: [{hi: "**राज्ञा**, **राज्ञे**, **राज्ञाम्**, **राजानम्** के अंत वही हैं।", en: "The endings are those of **राज्ञा**, **राज्ञे**, **राज्ञाम्**, **राजानम्**."}]
+      skills: [stem.in]
+  - kind: exercise
+    exercise:
+      id: B17-2
+      kind: type_form
+      prompt: {hi: "\"पक्षी\" का बहुवचन (कर्ता) लिखिए।", en: "Write \"birds\" as the subject."}
+      show: "पक्षी"
+      answers: ["पक्षिणः"]
+      hints: [{hi: "न् लौटेगा, और क्ष में छिपा ष उसे बदल देगा।", en: "The n returns, and the ṣ hidden in kṣ changes it."}]
+      skills: [stem.in, script.natva, "word:pakzin.n"]
+  - kind: exercise
+    exercise:
+      id: B17-3
+      kind: type_form
+      prompt: {hi: "\"स्वामी का\" लिखिए।", en: "Write \"of the master\"."}
+      show: "स्वामी"
+      answers: ["स्वामिनः"]
+      hints: [{hi: "**मन्त्रिणः** जैसा, पर इस शब्द में र या ष नहीं है।", en: "Like **मन्त्रिणः**, but this word has no r or ṣ."}]
+      skills: [stem.in, "word:svAmin.n"]
+  - kind: exercise
+    exercise:
+      id: B17-4
+      kind: choose
+      prompt: {hi: "\"विद्यार्थियों को पुस्तकें देता है\" के लिए सही वाक्य चुनिए।", en: "Choose the sentence for \"gives books to the students\"."}
+      options: ["**विद्यार्थिनः पुस्तकानि यच्छति**", "**विद्यार्थिभ्यः पुस्तकानि यच्छति**", "**विद्यार्थिषु पुस्तकानि यच्छति**"]
+      answers: ["1"]
+      hints: [{hi: "पाने वालों का बहुवचन: **बालकेभ्यः** का अंत।", en: "The plural for receivers: the ending of **बालकेभ्यः**."}]
+      skills: [stem.in, govern.dA]
+  - kind: exercise
+    exercise:
+      id: B17-5
+      kind: fix
+      prompt: {hi: "यहाँ **नदी** वाली पट्टी चढ़ गई है। सुधारिए: मंत्री के साथ राजा आया।", en: "The word follows **नदी** by mistake. Repair: The king came with the minister."}
+      show: "मन्त्र्या सह राजा आगतः।"
+      answers: ["मन्त्रिणा_सह (राजा/नृपः) (आगतः/आगतवान्)"]
+      hints: [{hi: "मंत्री पुल्लिंग है और उसका मूल न् पर समाप्त होता है।", en: "The minister is masculine and his stem ends in n."}]
+      skills: [stem.in, govern.saha]
+  - kind: exercise
+    exercise:
+      id: B17-6
+      kind: fill
+      prompt: {hi: "सब सुखी हों।", en: "May all be happy."}
+      show: "सर्वे भवन्तु ___।"
+      answers: ["सुखिनः"]
+      hints: [{hi: "यह प्रार्थना आपने सुनी है। \"सब\" बहुवचन है।", en: "\"All\" is plural, so the adjective is too."}]
+      skills: [stem.in, agree.adj, tense.lot.3.p]
+  - kind: exercise
+    exercise:
+      id: B17-7
+      kind: order
+      prompt: {hi: "वाक्य बनाइए: योगी धनी लोगों के घर नहीं जाता।", en: "Build the sentence: The yogi does not go to the houses of the rich."}
+      options: ["गच्छति", "न", "गृहाणि", "धनिनाम्", "योगी"]
+      answers: ["योगी धनिनां_गृहाणि न_गच्छति"]
+      hints: [{hi: "घर लक्ष्य हैं, धनी उनके मालिक।", en: "The houses are the goal, the rich their owners."}]
+      skills: [stem.in, govern.gam, case.6.p]
+  - kind: exercise
+    exercise:
+      id: B17-8
+      kind: from_sanskrit
+      prompt: {hi: "अर्थ लिखिए।", en: "Write the meaning."}
+      show: "अश्वाः स्वामिनः शब्दं श्रुत्वा शीघ्रम् आगच्छन्ति।"
+      answers: ["hi:घोड़े मालिक की आवाज़ सुनकर जल्दी आते हैं", "hi:घोड़े स्वामी का शब्द सुनकर जल्दी आ जाते हैं", "en:Hearing their master's voice, the horses come quickly", "en:The horses come quickly when they hear the voice of the master"]
+      hints: [{hi: "**स्वामिनः** यहाँ \"का\" है या कई मालिक? अगला शब्द देखिए।", en: "Is **स्वामिनः** here \"of the master\" or \"masters\"? Look at the next word."}]
+      skills: [stem.in, "word:svAmin.n", krt.tva]
+  - kind: exercise
+    exercise:
+      id: B17-9
+      kind: to_sanskrit
+      prompt: {hi: "मंत्री ने राजा से कहा।", en: "The minister said to the king."}
+      answers: ["मन्त्री राजानम् उक्तवान्", "मन्त्रिणा राजा उक्तः", "मन्त्रिणा राज्ञे (कथितम्/उक्तम्)", "मन्त्री राज्ञे (कथितवान्/उक्तवान्)"]
+      hints: [{hi: "जिससे कहा, वह पूछने की तरह कर्म हो सकता है, या \"को\" वाला पाने वाला।", en: "The one spoken to may be an object, as with asking, or a receiver."}]
+      skills: [stem.in, stem.an, "word:vac.v2"]
+  - kind: exercise
+    exercise:
+      id: B17-10
+      kind: to_sanskrit
+      prompt: {hi: "गुणी लोग सुखी होते हैं।", en: "People of good qualities are happy."}
+      answers: ["गुणिनः [जनाः] सुखिनः (भवन्ति/सन्ति)", "गुणिनः [जनाः] सुखिनः"]
+      hints: [{hi: "दोनों विशेषण बहुवचन में, एक ही अंत के साथ।", en: "Both adjectives are plural, with the same ending."}]
+      skills: [stem.in, agree.adj, "word:suKin.adj"]
+  - kind: write
+    text:
+      hi: "एक पक्षी, एक विद्यार्थी और एक मालिक: तीनों को एक ही छोटी कथा में लाइए।"
+      en: "A bird, a student and a master: bring all three into one small story."
+    exercise:
+      id: B17-11
+      kind: free_write
+      prompt: {hi: "आठ वाक्य लिखिए। **-इन्** वाले शब्दों के पाँच रूप आएँ।", en: "Write eight sentences with five forms of words in **-इन्**."}
+      skills: [stem.in, krt.ta, krt.tva]
